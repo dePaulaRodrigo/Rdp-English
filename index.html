@@ -249,6 +249,8 @@ h2.area{margin:28px 0 12px}
 .pldots i.on{background:var(--brand)}
 .plsug{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .plactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.dlg{display:inline-block;vertical-align:top}
+.dlg>span{display:block}
 .prow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;margin-top:8px}
 .prow:hover{border-color:var(--sel)}
 .prow .pi{font-size:24px;flex:none}
@@ -1191,7 +1193,7 @@ function plDots(cur){ return `<div class="pldots">${PL_LV.map((_,i)=>`<i class="
 function plBlockView(run){
   const b = run.blk, base = b*8, n = run.a.slice(base, base+8).filter(x=>x>=0).length;
   const qs = PLACEMENT.blocks[b].items.map((it,k)=>{
-    const i = base+k, q = esc(it.q).replace("___",'<b style="letter-spacing:2px">_____</b>');
+    const i = base+k, q = fmtQ(it.q);
     const opts = run.ord[i].map((j,pos)=>`<button class="opt ${run.a[i]===j?"sel":""}" data-i="${i}" data-o="${j}">${String.fromCharCode(97+pos)}) ${esc(it.o[j])}</button>`).join("");
     return `<div class="q"><div lang="en"><span class="qn">${k+1}</span>${q}</div><div class="opts" lang="en">${opts}</div></div>`;
   }).join("");
@@ -1362,6 +1364,18 @@ function shuffledIdx(n, avoid){
   }
   return a;
 }
+/* Enunciado da múltipla escolha. Troca de falas escrita como "Fala A" — "Fala B" vira uma fala por linha,
+   aberta por travessão e sem aspas (norma dos diálogos em português). Texto depois das falas: na mesma linha,
+   ou numa linha própria quando começa com →. */
+const BLANK_HTML = '<b style="letter-spacing:2px">_____</b>';
+function fmtQ(q){
+  const m = q.match(/^("[^"]*"(?:\s*—\s*"[^"]*")+)(.*)$/);
+  if(!m) return esc(q).replace("___", BLANK_HTML);
+  const lines = m[1].match(/"[^"]*"/g).map(x=>"— "+x.slice(1,-1));
+  const rest = m[2].trim();
+  if(rest){ if(rest.startsWith("→")) lines.push(rest); else lines[lines.length-1] += " "+rest; }
+  return `<span class="dlg">${lines.map(l=>`<span>${esc(l)}</span>`).join("")}</span>`.replace("___", BLANK_HTML);
+}
 function renderMC(l, ex){
   const p = progEx(l, ex);
   const box = $("#exBody");
@@ -1374,7 +1388,7 @@ function renderMC(l, ex){
   box.innerHTML = ex.items.map((it,i)=>{
     const ans = p.answers[i];
     const shown = atEnd ? p.checked : ans!==undefined;
-    const q = esc(it.q).replace("___",'<b style="letter-spacing:2px">_____</b>');
+    const q = fmtQ(it.q);
     const opts = p.order[i].map((j,pos)=>{
       const o = it.o[j];
       let cls="opt";

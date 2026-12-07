@@ -92,3 +92,8 @@ Nada precisa mudar na lição: depois de salvar os arquivos, rode `node tools/bu
 - `area:"Inglês Cotidiano"`: aparece na aba Inglês Cotidiano da página inicial.
 - Inglês Profissional: `area` é o id de uma área de `lessons/_fields.json` (medicina, advocacia, ti, marketing, empreendedorismo) e, se houver, `sub` é o id da especialidade (ex.: `area:"medicina", sub:"medicina-de-familia"`). Lições sem `sub` aparecem em "Geral".
 - Para criar uma área ou especialidade, acrescente-a em `_fields.json` e rode o build.
+
+## Troca de falas na múltipla escolha (07/12/2026)
+Escreva o enunciado como `"Fala A" — "Fala B"` (aspas retas, travessão entre as falas). O site mostra uma fala por linha,
+aberta por travessão e sem aspas, como nos diálogos em português. Texto depois das falas fica na mesma linha da última fala;
+se começar com `→`, vai para uma linha própria. Vale também para o teste de nivelamento.
