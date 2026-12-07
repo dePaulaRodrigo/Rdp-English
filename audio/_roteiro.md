@@ -1697,40 +1697,41 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | Arquivo | Voz | Texto | Feito |
 | --- | --- | --- | --- |
 | dialogue-medium-1.mp3 | Theo | Mom, I need help with my family tree for school. |  |
-| dialogue-medium-2.mp3 | Marina | Great! Let's start with my grandparents' (grandparents) farm in Minas. Everything started there. |  |
-| dialogue-medium-3.mp3 | Theo | Was it your grandfather's (grandfather) idea to buy it? |  |
-| dialogue-medium-4.mp3 | Marina | Yes. And my grandmother's (grandmother) cheese made the farm famous! |  |
+| dialogue-medium-2.mp3 | Marina | Great! Let's start with my grandparents' farm in Minas. Grandpa and Grandma bought it in 1960. |  |
+| dialogue-medium-3.mp3 | Theo | Was it your grandfather's idea to buy it? |  |
+| dialogue-medium-4.mp3 | Marina | Yes. And my grandmother's cheese made the farm famous! |  |
 | dialogue-medium-5.mp3 | Theo | Cool. Who are these two men? |  |
-| dialogue-medium-6.mp3 | Marina | They're my aunts' (aunts) husbands, Uncle Zé and Uncle Beto. |  |
+| dialogue-medium-6.mp3 | Marina | My mom had two sisters, Rosa and Lena. These are my aunts' husbands. |  |
 | dialogue-medium-7.mp3 | Theo | And this baby? |  |
-| dialogue-medium-8.mp3 | Marina | That's your cousin's (cousin) son, Miguel. He was born last month. |  |
+| dialogue-medium-8.mp3 | Marina | That's Bia's son, Miguel. Bia is your cousin. He was born last month. |  |
 | dialogue-medium-9.mp3 | Theo | Where do I put Dad's family? |  |
-| dialogue-medium-10.mp3 | Marina | Here. Your father's (father) parents go above him. |  |
-| dialogue-medium-11.mp3 | Theo | Grandpa Carlos's (Grandpa Carlos) birthday is next week, right? |  |
-| dialogue-medium-12.mp3 | Marina | Yes! We're having lunch at Grandma's (Grandma) on Sunday. |  |
-| dialogue-medium-13.mp3 | Theo | Can I use the children's (children) photos from the farm? |  |
-| dialogue-medium-14.mp3 | Marina | Of course. They're in the box on Grandpa and Grandma's (Grandpa and Grandma) desk. |  |
-| dialogue-medium-15.mp3 | Theo | This is going to be the best project in the class's (class) history! |  |
+| dialogue-medium-10.mp3 | Marina | Here. Your father's parents go above him. |  |
+| dialogue-medium-11.mp3 | Theo | Grandpa Carlos's birthday is next week, right? |  |
+| dialogue-medium-12.mp3 | Marina | Yes! We're having lunch at Grandma's on Sunday. |  |
+| dialogue-medium-13.mp3 | Theo | Can I use the children's photos from the farm? |  |
+| dialogue-medium-14.mp3 | Marina | Of course. They're in the box on Grandpa and Grandma's desk. |  |
+| dialogue-medium-15.mp3 | Theo | This is going to be the best project in the class's history! |  |
 
-## possessive-s › dialogue-hard  (0/15)
+## possessive-s › dialogue-hard  (0/16)
 
 | Arquivo | Voz | Texto | Feito |
 | --- | --- | --- | --- |
 | dialogue-hard-1.mp3 | Gabi | What a party! Whose sunglasses are these? |  |
-| dialogue-hard-2.mp3 | Rui | They're Aunt Lúcia's. She always forgets something. |  |
+| dialogue-hard-2.mp3 | Rui | They're Aunt Lúcia's. Our aunt always forgets something. |  |
 | dialogue-hard-3.mp3 | Gabi | And this tiny jacket? |  |
 | dialogue-hard-4.mp3 | Rui | It's one of the kids'. Six of them were running around the yard all day. |  |
 | dialogue-hard-5.mp3 | Gabi | And the cake plate? Is it ours? |  |
 | dialogue-hard-6.mp3 | Rui | No, it's the Silvas'. Mr. and Mrs. Silva brought the cake. |  |
 | dialogue-hard-7.mp3 | Gabi | I loved the top of the cake: all those strawberries! |  |
-| dialogue-hard-8.mp3 | Rui | Yeah. And she's the best baker on our street, Mrs. Silva. |  |
+| dialogue-hard-8.mp3 | Rui | Yeah. And Mrs. Silva's recipe is a family secret. She never tells anyone. |  |
 | dialogue-hard-9.mp3 | Gabi | True. Hey, did you see today's newspaper? There's a photo of Grandpa's old band! |  |
-| dialogue-hard-10.mp3 | Rui | No way! I'll take it to Grandpa's tomorrow. He's going to love it. |  |
-| dialogue-hard-11.mp3 | Gabi | Take the children's toys too. They forgot them in the yard. |  |
+| dialogue-hard-10.mp3 | Rui | No way! I'll drop it off at Grandpa's tomorrow. |  |
+| dialogue-hard-11.mp3 | Gabi | Take the children's toys too. The kids forgot them in the yard. |  |
 | dialogue-hard-12.mp3 | Rui | OK. And these keys? They're Mom and Dad's, right? The house keys. |  |
 | dialogue-hard-13.mp3 | Gabi | Yes. Oh, and did you see Ana and Lia's new car? Our cousins bought it together. |  |
-| dialogue-hard-14.mp3 | Rui | I did. And Lia's already scratched it! |  |
-| dialogue-hard-15.mp3 | Gabi | Ha! That's this week's best story. |  |
+| dialogue-hard-14.mp3 | Rui | I did. It cost them two years' salary! |  |
+| dialogue-hard-15.mp3 | Gabi | And Lia already scratched it on the corner of the street, on the way here. |  |
+| dialogue-hard-16.mp3 | Rui | Ha! That's the best story of the day. |  |
 
 ## prepositions-place › dialogue-medium  (0/13)
 
@@ -2242,6 +2243,23 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-hard-10.mp3 | Rita | He offered to pay for a new vase with his allowance. |  |
 | dialogue-hard-11.mp3 | Nelson | That's fair. And Júlia? |  |
 | dialogue-hard-12.mp3 | Rita | She asked me to tell you she was the one who told the truth! |  |
+
+## s-possession-is-has › dialogue-medium  (0/12)
+
+| Arquivo | Voz | Texto | Feito |
+| --- | --- | --- | --- |
+| dialogue-medium-1.mp3 | Carla | Who's (is) that in the photo? |  |
+| dialogue-medium-2.mp3 | Bruno | That's (is) my cousin Rafa. He's (has) just moved to Curitiba. |  |
+| dialogue-medium-3.mp3 | Carla | Curitiba? Isn't it cold there? |  |
+| dialogue-medium-4.mp3 | Bruno | Very! But Rafa's (is) happy there. He's (has) got a huge coat. |  |
+| dialogue-medium-5.mp3 | Carla | And this dog? |  |
+| dialogue-medium-6.mp3 | Bruno | That's Rafa's (possession) dog, Tobias. He's (is) ten years old. |  |
+| dialogue-medium-7.mp3 | Carla | So cute! Is Rafa's (possession) apartment big? |  |
+| dialogue-medium-8.mp3 | Bruno | No, it's tiny. But the building's (has) got a garden. |  |
+| dialogue-medium-9.mp3 | Carla | Nice. And Rafa's (possession) girlfriend? Does she live there too? |  |
+| dialogue-medium-10.mp3 | Bruno | Not yet. Júlia's (is) finishing her degree in São Paulo. She's (has) been there since 2022. |  |
+| dialogue-medium-11.mp3 | Carla | Long distance… That's hard. |  |
+| dialogue-medium-12.mp3 | Bruno | Yes, but Júlia's (has) found a job in Curitiba. She moves in March! |  |
 
 ## second-conditional › dialogue-medium  (0/12)
 

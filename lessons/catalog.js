@@ -233,18 +233,18 @@ const CATALOG = [
    "family tree",
    "belongings"
   ],
-  "v": "ba39a099",
+  "v": "64b5cf6f",
   "exercises": [
    {
     "id": "mc-easy",
     "type": "mc",
-    "n": 16
+    "n": 20
    },
    {
     "id": "mc-hard",
     "type": "mc",
     "reveal": "end",
-    "n": 17
+    "n": 20
    },
    {
     "id": "dialogue-medium",
@@ -1132,6 +1132,44 @@ const CATALOG = [
    },
    {
     "id": "dialogue-hard",
+    "type": "gap",
+    "n": 13
+   }
+  ]
+ },
+ {
+  "id": "s-possession-is-has",
+  "title": "'S: Possession, Is or Has?",
+  "area": "Inglês Cotidiano",
+  "icon": "🔍",
+  "color": "#efe9f3",
+  "level": "A2",
+  "part": 5,
+  "order": 25.1,
+  "tags": [
+   "'s",
+   "contractions",
+   "possessive 's",
+   "is",
+   "has",
+   "it's / its",
+   "who's / whose"
+  ],
+  "v": "e4b71da4",
+  "exercises": [
+   {
+    "id": "mc-easy",
+    "type": "mc",
+    "n": 16
+   },
+   {
+    "id": "mc-hard",
+    "type": "mc",
+    "reveal": "end",
+    "n": 18
+   },
+   {
+    "id": "dialogue-medium",
     "type": "gap",
     "n": 13
    }
