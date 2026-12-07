@@ -60,6 +60,12 @@ input.code{width:100%;font:inherit;font-size:18px;padding:12px 14px;border:1.5px
 input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 .bigcode{font-size:22px;font-weight:600;letter-spacing:.01em;background:var(--sel-soft);color:var(--ink);padding:14px 16px;border-radius:12px;word-spacing:6px;text-align:center}
 .note{background:var(--warn-soft);border-radius:10px;padding:10px 14px;font-size:14px}
+.gate-new{background:var(--soft);border:1.5px solid var(--brand);border-radius:14px;padding:18px;margin:18px 0 6px}
+.gate-new h2{margin:0 0 6px;font-size:20px}
+.gate-new .btn{width:100%;font-size:18px;padding:15px 18px;margin-top:10px}
+.gate-new .err:empty{min-height:0;margin:0}
+.gate-or{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px;margin:18px 0 4px}
+.gate-or::before,.gate-or::after{content:"";flex:1;height:1px;background:var(--line)}
 .err{color:var(--bad);font-size:14px;min-height:20px;margin-top:6px}
 /* library */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:16px}
@@ -268,7 +274,8 @@ const UI_LANGS = ["pt"];
 const UI = { pt:{
   loading:"Carregando…", loadingLesson:"Carregando a lição…",
   loadFail:"Não foi possível carregar a lição. Verifique a conexão com a internet.", retry:"Tentar novamente", back:"Voltar",
-  gateTitle:"Pratique inglês com o seu código", gateSub:"Sem login e sem senha. Seu código guarda o seu progresso.",
+  gateTitle:"Pratique inglês com o seu código", gateSub:"Sem login e sem senha: um código de quatro palavras guarda o seu progresso.",
+  newHere:"Primeira vez aqui? Comece por aqui.", newHereSub:"O site cria o seu código. Anote-o: é com ele que você volta ao seu progresso, em qualquer aparelho.", orWord:"ou",
   haveCode:"Já tem um código?", codePlaceholder:"ex.: piano tiger orbit honey", enter:"Entrar", entering:"Entrando…",
   firstTime:"Primeira vez?", generate:"Gerar meu código", generating:"Gerando…", anyDevice:"O mesmo código funciona em qualquer aparelho. Em computadores compartilhados, toque em Sair ao terminar.",
   codeWords:"O código tem 4 palavras.", codeNotFound:"Código não encontrado. Confira as 4 palavras.",
@@ -864,15 +871,20 @@ function renderGate(msg){
   <div class="card" style="max-width:520px;margin:24px auto">
     <h1>${t("gateTitle")}</h1>
     <p class="muted">${t("gateSub")}</p>
+    <div class="gate-new">
+      <h2>${t("newHere")}</h2>
+      <p class="small muted" style="margin:0">${t("newHereSub")}</p>
+      <button class="btn" id="new">${t("generate")}</button>
+      <div class="err" id="err2"></div>
+    </div>
+    <div class="gate-or">${t("orWord")}</div>
     <h3>${t("haveCode")}</h3>
     <input class="code" id="codeIn" placeholder="${t("codePlaceholder")}" autocomplete="off" autocapitalize="off" spellcheck="false">
     <div class="err" id="err">${msg||""}</div>
-    <div class="row"><button class="btn" id="enter">${t("enter")}</button></div>
-    <h3 style="margin-top:26px">${t("firstTime")}</h3>
-    <button class="btn ghost" id="new">${t("generate")}</button>
+    <div class="row"><button class="btn ghost" id="enter">${t("enter")}</button></div>
     <p class="small muted" style="margin-top:22px">${t("anyDevice")}</p>
   </div>`;
-  const busy = (on, label) => { ["#enter","#new"].forEach(id=>$(id).disabled=on); if(label) $("#err").textContent=label; };
+  const busy = (on, label, box) => { ["#enter","#new"].forEach(id=>$(id).disabled=on); if(label) $(box||"#err").textContent=label; };
   const go = async () => {
     const c = normCode($("#codeIn").value);
     if(c.split(" ").length!==4){ $("#err").textContent=t("codeWords"); return; }
@@ -883,9 +895,10 @@ function renderGate(msg){
   $("#enter").onclick = go;
   $("#codeIn").onkeydown = e => { if(e.key==="Enter") go(); };
   $("#new").onclick = async () => {
-    busy(true, t("generating"));
+    $("#err").textContent = "";
+    busy(true, t("generating"), "#err2");
     try{ const c = await newCode(); await login(c, true); track("code",{d:"new"}); }
-    catch(e){ busy(false); $("#err").textContent = e.limit ? t("noNewCodes") : t("serverDown"); }
+    catch(e){ busy(false); $("#err2").textContent = e.limit ? t("noNewCodes") : t("serverDown"); }
   };
 }
 
