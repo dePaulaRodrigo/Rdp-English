@@ -416,8 +416,8 @@ en:`
         {q:"12 ÷ 4 = 3 → ___", o:["twelve divided by four equals three","twenty divided by four equals three","twelve divided for four equals three","twelve divides four equals three"], a:0, sub:"math",
          why:{pt:"O sinal ÷ é lido como divided by.", en:"The ÷ sign is read as divided by."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: At the Farmers' Market", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo com o número por extenso. O número aparece entre parênteses. Toque em uma lacuna e escolha a palavra.", en:"Complete the dialogue with the number in words. The number is in parentheses. Tap a blank and choose the word."},
+    { id:"dialogue-medium", title:"Dialogue: At the Farmers' Market", type:"gap", layout:"dialogue", rev:1,
+      instructions:{pt:"Complete o diálogo com o número por extenso. O número aparece entre parênteses. Toque em uma lacuna e escolha a forma correta.", en:"Complete the dialogue with the number in words. The number is in parentheses. Tap a blank and choose the correct form."},
       scene:{pt:"Ana mora em Boston. No sábado de manhã, ela compra frutas e ovos na feira do bairro para o aniversário da mãe.", en:"Ana lives in Boston. On Saturday morning, she buys fruit and eggs at the neighborhood farmers' market for her mother's birthday."},
       lines:[
         ["Seller","Good morning! What can I get for you?"],
@@ -440,7 +440,12 @@ en:`
         ["Ana","Perfect. Have a nice day!"],
         ["Seller","You too! And happy [[12]] (60th) birthday to your mom!"]
       ],
-      bank:["eight","fifteen","fifty","fiveteen","fivety","fourteen","fourteenth","half","nine","second","sixteen","sixtieth","sixty","ten","thirteen","thirty","three","twelfth","twelve","twentieth","twenty","two"],
+      opts:{
+        1:["two","second","twenty"], 2:["three","third","thirty"], 3:["fifty","fifteen","fivety"],
+        4:["twelve","twenty","twelfth"], 5:["sixty","sixteen","sixtieth"], 6:["fourteenth","fourteen","fortieth"],
+        7:["second","two","twentieth"], 8:["ten","tenth","twelve"], 9:["nine","ninth","nineteen"],
+        10:["half","quarter","halve"], 11:["eight","eighth","eighteen"], 12:["sixtieth","sixty","sixteenth"]
+      },
       answers:{1:["two"],2:["three"],3:["fifty"],4:["twelve"],5:["sixty"],6:["fourteenth"],7:["second"],8:["ten"],9:["nine"],10:["half"],11:["eight"],12:["sixtieth"]},
       sub:{1:"prices",2:"cardinals",3:"prices",4:"cardinals",5:"teen / ty",6:"dates; ordinals",7:"dates; ordinals",8:"prices",9:"prices",10:"fractions",11:"cardinals",12:"ordinals"},
       why:{
@@ -457,8 +462,8 @@ en:`
         11:{pt:"Para dizer as horas, usa-se o cardinal — 8 eight.", en:"To tell the time, we use the cardinal number — 8 eight."},
         12:{pt:"Aniversários se contam com ordinal; nas dezenas, o Y vira IE — 60th sixtieth.", en:"Birthdays are counted with ordinal numbers; in the tens, Y becomes IE — 60th sixtieth."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Grandma's Eightieth", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Não há números entre parênteses: descubra cada número pelo contexto e escolha a palavra.", en:"Complete the dialogue. There are no numbers in parentheses: work out each number from the context and choose the word."},
+    { id:"dialogue-hard", title:"Dialogue: Grandma's Eightieth", type:"gap", layout:"dialogue", rev:1,
+      instructions:{pt:"Complete o diálogo. Não há números entre parênteses: descubra cada número pelo contexto. Cada lacuna tem quatro opções.", en:"Complete the dialogue. There are no numbers in parentheses: work out each number from the context. Each blank has four options."},
       scene:{pt:"Júlia e Lucas, irmãos brasileiros que moram em Miami, planejam a festa de aniversário da avó. É junho de 2026.", en:"Júlia and Lucas, a Brazilian brother and sister who live in Miami, are planning their grandmother's birthday party. It is June 2026."},
       lines:[
         ["Júlia","Look, Grandma's invitations are ready. The party is on 6/13."],
@@ -482,7 +487,14 @@ en:`
         ["Júlia","Great. Do you think she'll live to one hundred?"],
         ["Lucas","Of course! Only [[12]] more years to go."]
       ],
-      bank:["eight","eighteen","eighth","eighty","fifteen","fifty","fiveteen","fivety","forties","forty","half","June","quarter","second","September","seventeen","seventy","seventy-five","third","thirteen","thirty","thirty-five","twelfth","twelve","twentieth","twenty","two"],
+      opts:{
+        1:["June","July","September","January"], 2:["eighty","eighteen","eightieth","seventy"],
+        3:["forties","forty","fourties","fortieth"], 4:["twenty","twelve","twentieth","thirty"],
+        5:["two","second","twelve","ten"], 6:["seventy","seventeen","seventy-five","fifty"],
+        7:["fifty","fifteen","fivety","half"], 8:["thirty-five","thirty five","thirteen-five","seventy"],
+        9:["eight","eighty","eighth","eighteen"], 10:["quarter","half","third","quart"],
+        11:["twelfth","twelve","twentieth","twelveth"], 12:["twenty","twelve","eighty","twentieth"]
+      },
       answers:{1:["June"],2:["eighty"],3:["forties"],4:["twenty"],5:["two"],6:["seventy"],7:["fifty"],8:["thirty-five"],9:["eight"],10:["quarter"],11:["twelfth"],12:["twenty"]},
       sub:{1:"dates",2:"teen / ty",3:"decades",4:"cardinals",5:"cardinals",6:"teen / ty",7:"percent",8:"cardinals",9:"cardinals",10:"fractions",11:"ordinals",12:"cardinals"},
       why:{

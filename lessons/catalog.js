@@ -61,7 +61,7 @@ const CATALOG = [
    "market",
    "birthdays"
   ],
-  "v": "cf481abe",
+  "v": "0a37fdbc",
   "exercises": [
    {
     "id": "mc-easy",
