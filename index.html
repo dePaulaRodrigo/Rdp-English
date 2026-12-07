@@ -81,14 +81,15 @@ input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 .tab.on{background:var(--card);color:var(--ink);box-shadow:inset 0 3px 0 var(--brand)}
 .panel{border-top-left-radius:0}
 .lnav{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:stretch;margin:4px 0 14px}
-.lnav.bottom{margin:18px 0 0}
+.lnav.lnav-bottom{margin:18px 0 0}
 .lnav .ln{display:flex;flex-direction:column;gap:2px;min-width:0;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 12px;text-align:left;cursor:pointer}
 .lnav .ln.next{text-align:right;align-items:flex-end}
 .lnav .ln b{font-size:14px;font-weight:600}
 .lnav .ln span{font-size:13px;color:var(--muted);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lnav .ln.prog{justify-content:center;align-items:center;text-align:center}
 .lnav .gap{visibility:hidden}
-@media (max-width:520px){.lnav .ln span{display:none}.lnav .ln{padding:8px 10px}}
+.lnav .short{display:none}
+@media (max-width:520px){.lnav .ln span{display:none}.lnav .ln{padding:8px 10px}.lnav .full{display:none}.lnav .short{display:inline}}
 .pager{display:flex;gap:6px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
 .pg{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;position:relative}
 .pg.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
@@ -304,7 +305,7 @@ const UI = { pt:{
   listen:"Ouvir", playAll:"▶ Ouvir o diálogo inteiro", stopAll:"■ Parar", audioFail:"Não foi possível tocar o áudio.",
   showAnswers:"Revelar respostas certas", hideAnswers:"Mostrar minhas respostas",
   blank:"Lacuna {n}", also:"também aceito", chooseOption:"Escolha a opção", clear:"Limpar", close:"Fechar",
-  progress:"Progressão", seeProgress:"Ver progressão", prevLesson:"← Lição anterior", nextLesson:"Próxima lição →", yourLevel:"Seu nível", nextStep:"Próximo passo", continueBtn:"Continuar", open:"Abrir",
+  progress:"Progressão", seeProgress:"Ver progressão", prevLesson:"← Lição anterior", nextLesson:"Próxima lição →", prevLessonShort:"← Anterior", nextLessonShort:"Próxima →", yourLevel:"Seu nível", nextStep:"Próximo passo", continueBtn:"Continuar", open:"Abrir",
   concluded:"Concluída", lessonDoneToast:"Lição concluída.", levelUpToast:"Parabéns: você passou para o nível {l}.",
   progSub:"A trilha sugere a próxima lição de acordo com o seu nível. Ela não trava nada: você pode abrir qualquer lição.",
   progRule:"Uma lição está concluída quando cada exercício dela tem melhor nota de pelo menos 70%. Você passa ao nível seguinte ao concluir 80% das lições do nível atual.",
@@ -599,7 +600,7 @@ const accepts = (ex,list,v) => list.some(a=>same(ex,a,v));
 const CORRECT = {pt:"Correto.", en:"Correct.", es:"Correcto.", it:"Corretto.", fr:"Correct."};
 /* Abas e paginador da lição seguem o idioma das explicações (como o rótulo de acerto). */
 const LESSON_UI = {
-  en:{prevLesson:"← Previous lesson", nextLesson:"Next lesson →", progress:"Progress", tabExpl:"Explanation", tabPractice:"Practice", tabVocab:"Vocabulary", exercises:"Exercises:",
+  en:{prevLessonShort:"← Previous", nextLessonShort:"Next →", prevLesson:"← Previous lesson", nextLesson:"Next lesson →", progress:"Progress", tabExpl:"Explanation", tabPractice:"Practice", tabVocab:"Vocabulary", exercises:"Exercises:",
     answered:"{n} of {total} answered", filled:"{n} of {total} filled in", check:"Check answers",
     missingItem1:"1 item has no answer; it counts as a mistake.", missingItemN:"{n} items have no answer; they count as mistakes.",
     missingBlank1:"1 blank has no answer; it counts as a mistake.", missingBlankN:"{n} blanks have no answer; they count as mistakes.",
@@ -609,7 +610,7 @@ const LESSON_UI = {
     showAnswers:"Show the correct answers", hideAnswers:"Show my answers",
     blank:"Blank {n}", also:"also accepted", chooseOption:"Choose an option", clear:"Clear", close:"Close",
     lessonDoneToast:"Lesson completed.", levelUpToast:"Congratulations: you have moved up to level {l}.", concluded:"Completed"},
-  es:{prevLesson:"← Lección anterior", nextLesson:"Próxima lección →", progress:"Progresión", tabExpl:"Explicación", tabPractice:"Práctica", tabVocab:"Vocabulario", exercises:"Ejercicios:",
+  es:{prevLessonShort:"← Anterior", nextLessonShort:"Siguiente →", prevLesson:"← Lección anterior", nextLesson:"Próxima lección →", progress:"Progresión", tabExpl:"Explicación", tabPractice:"Práctica", tabVocab:"Vocabulario", exercises:"Ejercicios:",
     answered:"{n} de {total} respondidas", filled:"{n} de {total} completadas", check:"Corregir respuestas",
     missingItem1:"Hay 1 ítem sin respuesta; cuenta como error.", missingItemN:"Hay {n} ítems sin respuesta; cuentan como errores.",
     missingBlank1:"Hay 1 espacio sin respuesta; cuenta como error.", missingBlankN:"Hay {n} espacios sin respuesta; cuentan como errores.",
@@ -619,7 +620,7 @@ const LESSON_UI = {
     showAnswers:"Mostrar las respuestas correctas", hideAnswers:"Mostrar mis respuestas",
     blank:"Espacio {n}", also:"también se acepta", chooseOption:"Elija una opción", clear:"Borrar", close:"Cerrar",
     lessonDoneToast:"Lección completada.", levelUpToast:"Felicidades: usted pasó al nivel {l}.", concluded:"Completada"},
-  it:{prevLesson:"← Lezione precedente", nextLesson:"Lezione successiva →", progress:"Progressione", tabExpl:"Spiegazione", tabPractice:"Pratica", tabVocab:"Vocabolario", exercises:"Esercizi:",
+  it:{prevLessonShort:"← Precedente", nextLessonShort:"Successiva →", prevLesson:"← Lezione precedente", nextLesson:"Lezione successiva →", progress:"Progressione", tabExpl:"Spiegazione", tabPractice:"Pratica", tabVocab:"Vocabolario", exercises:"Esercizi:",
     answered:"{n} di {total} risposte", filled:"{n} di {total} completati", check:"Correggi le risposte",
     missingItem1:"C'è 1 domanda senza risposta; conta come errore.", missingItemN:"Ci sono {n} domande senza risposta; contano come errori.",
     missingBlank1:"C'è 1 spazio vuoto; conta come errore.", missingBlankN:"Ci sono {n} spazi vuoti; contano come errori.",
@@ -629,7 +630,7 @@ const LESSON_UI = {
     showAnswers:"Mostra le risposte corrette", hideAnswers:"Mostra le mie risposte",
     blank:"Spazio {n}", also:"accettato anche", chooseOption:"Scegli un'opzione", clear:"Cancella", close:"Chiudi",
     lessonDoneToast:"Lezione completata.", levelUpToast:"Complimenti: sei passato al livello {l}.", concluded:"Completata"},
-  fr:{prevLesson:"← Leçon précédente", nextLesson:"Leçon suivante →", progress:"Progression", tabExpl:"Explication", tabPractice:"Pratique", tabVocab:"Vocabulaire", exercises:"Exercices:",
+  fr:{prevLessonShort:"← Précédente", nextLessonShort:"Suivante →", prevLesson:"← Leçon précédente", nextLesson:"Leçon suivante →", progress:"Progression", tabExpl:"Explication", tabPractice:"Pratique", tabVocab:"Vocabulaire", exercises:"Exercices:",
     answered:"{n} sur {total} répondues", filled:"{n} sur {total} remplies", check:"Corriger les réponses",
     missingItem1:"1 question est sans réponse ; elle compte comme une erreur.", missingItemN:"{n} questions sont sans réponse ; elles comptent comme des erreurs.",
     missingBlank1:"1 blanc est sans réponse ; il compte comme une erreur.", missingBlankN:"{n} blancs sont sans réponse ; ils comptent comme des erreurs.",
@@ -1087,7 +1088,7 @@ function lessonSeq(l){
 }
 function lessonNav(l, cls){
   const {prev, next} = lessonSeq(l);
-  const btn = (m, k, c) => m ? `<button class="ln ${c}" data-go="${m.id}"><b>${lt(k)}</b><span>${esc(m.title)}</span></button>` : `<span class="ln gap"></span>`;
+  const btn = (m, k, c) => m ? `<button class="ln ${c}" data-go="${m.id}"><b><i class="full" style="font-style:normal">${lt(k)}</i><i class="short" style="font-style:normal">${lt(k+"Short")}</i></b><span>${esc(m.title)}</span></button>` : `<span class="ln gap"></span>`;
   return `<nav class="lnav ${cls}">${btn(prev,"prevLesson","prev")}<button class="ln prog" data-go="progressao"><b>${lt("progress")}</b></button>${btn(next,"nextLesson","next")}</nav>`;
 }
 function renderLesson(){
@@ -1113,12 +1114,12 @@ function renderLesson(){
   }
   app.innerHTML = `
     <div class="crumb"><a id="back">${t("lessons")}</a> › ${fieldOf(l.area)?`<a id="backField">${esc(nameOf(fieldOf(l.area)))}</a> › `:""}${esc(l.title)}</div>
-    ${lessonNav(l,"top")}
+    ${lessonNav(l,"lnav-top")}
     <h1>${l.icon} ${esc(l.title)}</h1>
     <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
     <div class="tabs"><button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt("tabExpl")}</button><button class="tab ${S.tab==="ex"?"on":""}" data-t="ex">${lt("tabPractice")}</button>${l.vocab?`<button class="tab ${S.tab==="vocab"?"on":""}" data-t="vocab">${lt("tabVocab")}</button>`:""}</div>
     <div class="card panel">${body}</div>
-    ${lessonNav(l,"bottom")}`;
+    ${lessonNav(l,"lnav-bottom")}`;
   app.querySelectorAll(".lnav [data-go]").forEach(b=> b.onclick = () => { closeSheet(); location.hash = b.dataset.go; });
   $("#back").onclick = () => { S.home = fieldOf(l.area) ? "pro" : "daily"; location.hash=""; };
   const bf = $("#backField"); if(bf) bf.onclick = () => { location.hash = "area/"+l.area; };
