@@ -32,7 +32,7 @@ pt:`
       <li>Quando os dois lados sabem de qual se fala, inclusive na segunda menção: I bought a book. <b>The</b> book is great.</li>
       <li>O que é único: <b>the</b> sun<br><b>the</b> internet<br><b>the</b> world</li>
       <li>Superlativos e ordinais: <b>the</b> best<br><b>the</b> first</li>
-      <li>Instrumentos musicais: I play <b>the</b> piano.</li>
+      <li>Instrumentos musicais: I play <b>the</b> piano. No inglês americano, também se diz sem artigo: I play piano.</li>
       <li>Oceanos, rios, cadeias de montanhas, desertos: <b>the</b> Atlantic<br><b>the</b> Amazon<br><b>the</b> Andes</li>
       <li>Países com plural ou com <i>States, Kingdom, Republic</i>: <b>the</b> United States<br><b>the</b> UK<br><b>the</b> Netherlands</li>
       <li>Museus, hotéis, teatros: <b>the</b> Louvre<br><b>the</b> Ritz</li>
@@ -86,7 +86,7 @@ en:`
       <li>When both sides know which one, including second mention: I bought a book. <b>The</b> book is great.</li>
       <li>Unique things: <b>the</b> sun<br><b>the</b> internet<br><b>the</b> world</li>
       <li>Superlatives and ordinals: <b>the</b> best<br><b>the</b> first</li>
-      <li>Musical instruments: I play <b>the</b> piano.</li>
+      <li>Musical instruments: I play <b>the</b> piano. In American English, no article is also common: I play piano.</li>
       <li>Oceans, rivers, mountain ranges, deserts: <b>the</b> Atlantic<br><b>the</b> Amazon<br><b>the</b> Andes</li>
       <li>Countries with a plural or with <i>States, Kingdom, Republic</i>: <b>the</b> United States<br><b>the</b> UK<br><b>the</b> Netherlands</li>
       <li>Museums, hotels, theaters: <b>the</b> Louvre<br><b>the</b> Ritz</li>
@@ -182,7 +182,7 @@ en:`
     <p class="note">In American English, the <i>subway</i> is the underground train. In British English, a <i>subway</i> is a pedestrian underpass.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — a, an, the or no article", type:"mc",
+    { id:"mc-easy", title:"Multiple choice — a, an, the or no article", type:"mc", rev:1,
       instructions:{pt:"Escolha o artigo correto. O traço (—) significa sem artigo.", en:"Choose the correct article. The dash (—) means no article."},
       items:[
         {q:"Is there ___ pharmacy near here?", o:["a","an","the","—"], a:0, sub:"a / an",
@@ -207,8 +207,8 @@ en:`
          why:{pt:"Idiomas não levam artigo.", en:"Languages take no article."}},
         {q:"I go to ___ work by subway.", o:["a","an","the","—"], a:3, sub:"places by purpose",
          why:{pt:"Lugares pela função (work, school, bed, church) não levam artigo.", en:"Places used for their purpose (work, school, bed, church) take no article."}},
-        {q:"She plays ___ piano beautifully.", o:["a","an","the","—"], a:2, sub:"the",
-         why:{pt:"Instrumentos musicais levam the.", en:"Musical instruments take the."}},
+        {q:"She plays ___ piano beautifully.", o:["a","an","the","one"], a:2, sub:"the",
+         why:{pt:"Instrumentos musicais levam the (no inglês americano, também sem artigo).", en:"Musical instruments take the (in American English, also no article)."}},
         {q:"A subway ride costs three dollars ___ ride.", o:["a","an","the","—"], a:0, sub:"a = per",
          why:{pt:"A / an pode significar \"por\": twice a week, three dollars a ride.", en:"A / an can mean \"per\": twice a week, three dollars a ride."}},
         {q:"___ Amazon is the largest rainforest in the world.", o:["A","An","The","—"], a:2, sub:"the",
@@ -297,8 +297,8 @@ en:`
         15:{pt:"O metrô da cidade, que os dois conhecem: the.", en:"The city's subway, which both know: the."},
         16:{pt:"An antes de som de vogal.", en:"An before a vowel sound."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Neighbors", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo escolhendo a forma certa: com artigo, sem artigo ou com preposição. O banco tem opções a mais.", en:"Complete the dialogue by choosing the correct form: with an article, without one, or with a preposition. The bank has extra options."},
+    { id:"dialogue-hard", title:"Dialogue: Neighbors", type:"gap", layout:"dialogue", rev:1,
+      instructions:{pt:"Complete o diálogo escolhendo a forma certa: com artigo, sem artigo ou com preposição. Toque em uma lacuna para ver as opções dela.", en:"Complete the dialogue by choosing the correct form: with an article, without one, or with a preposition. Tap a blank to see its options."},
       scene:{pt:"Helena e Jorge são vizinhos em São Paulo. Eles se encontram na calçada, numa terça-feira de manhã.", en:"Helena and Jorge are neighbors in São Paulo. They meet on the sidewalk on a Tuesday morning."},
       lines:[
         ["Helena","Good morning, Jorge! Do your kids walk [[1]] every day?"],
@@ -316,8 +316,17 @@ en:`
         ["Helena","Mine too. Well, I have to go [[13]] now. I'm cooking [[14]] for my parents tonight."],
         ["Jorge","Enjoy! [[15]] is short. Eat well!"]
       ],
-      bank:["to school","to the school","the school","school","breakfast","the breakfast","at home","at the home","English","the English","Spanish","the Spanish","soccer","the soccer","the guitar","guitar","to church","to the church","the church","church","the history","history","home","to home","dinner","the dinner","life","the life"],
-      answers:{1:["to school"],2:["the school"],3:["breakfast"],4:["at home"],5:["English"],6:["Spanish"],7:["soccer"],8:["the guitar"],9:["to church"],10:["the church"],11:["the history"],12:["history"],13:["home"],14:["dinner"],15:["life"]},
+      opts:{
+        1:["to school","to the school","school","the school"], 2:["the school","school","to school"],
+        3:["breakfast","the breakfast","a breakfast"], 4:["at home","at the home","in home"],
+        5:["English","the English","an English"], 6:["Spanish","the Spanish","a Spanish"],
+        7:["soccer","the soccer","a soccer"], 8:["the guitar","a guitar","the guitars"],
+        9:["to church","to the church","church","the church"], 10:["the church","church","to church"],
+        11:["the history","history","a history"], 12:["history","the history","a history"],
+        13:["home","to home","at home","the home"], 14:["dinner","the dinner","dinners"],
+        15:["life","the life","a life"]
+      },
+      answers:{1:["to school"],2:["the school"],3:["breakfast"],4:["at home"],5:["English"],6:["Spanish"],7:["soccer"],8:["the guitar","guitar"],9:["to church"],10:["the church"],11:["the history"],12:["history"],13:["home"],14:["dinner"],15:["life"]},
       sub:{1:"places by purpose",2:"specific",3:"no article",4:"places by purpose",5:"no article",6:"no article",7:"no article",8:"the",9:"places by purpose",10:"specific",11:"general ideas",12:"no article",13:"places by purpose",14:"no article",15:"general ideas"},
       why:{
         1:{pt:"Ir à escola para estudar é usar o lugar pela função: sem artigo.", en:"Going to school to study is using the place for its purpose: no article."},
@@ -327,7 +336,7 @@ en:`
         5:{pt:"Idiomas não levam artigo.", en:"Languages take no article."},
         6:{pt:"Idiomas não levam artigo.", en:"Languages take no article."},
         7:{pt:"Esportes não levam artigo.", en:"Sports take no article."},
-        8:{pt:"Instrumentos musicais levam the.", en:"Musical instruments take the."},
+        8:{pt:"Instrumentos musicais levam the (no inglês americano, também sem artigo).", en:"Musical instruments take the (in American English, also no article)."},
         9:{pt:"Ir à igreja para a missa é usar o lugar pela função.", en:"Going to church for Mass is using the place for its purpose."},
         10:{pt:"O prédio específico, definido pela frase: the.", en:"A specific building, defined by the sentence: the."},
         11:{pt:"Ideia delimitada (of São Paulo) leva the.", en:"A limited idea (of São Paulo) takes the."},
