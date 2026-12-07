@@ -237,6 +237,18 @@ h2.area{margin:28px 0 12px}
 .lvh{display:flex;align-items:center;gap:8px}
 .lvrow .bar{margin-top:8px}
 .lvrow.on .bar>i{background:var(--brand)}
+.plcard{border:1.5px solid var(--brand)}
+.plcard h2{margin:0 0 6px;font-size:20px}
+.plsteps{margin:10px 0 4px;padding-left:20px}
+.plsteps li{margin:4px 0}
+.plhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.plhead .spacer{flex:1}
+.pldots{display:flex;gap:6px;margin:6px 0 14px}
+.pldots i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.pldots i.done{background:var(--ink)}
+.pldots i.on{background:var(--brand)}
+.plsug{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.plactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .prow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;margin-top:8px}
 .prow:hover{border-color:var(--sel)}
 .prow .pi{font-size:24px;flex:none}
@@ -318,6 +330,22 @@ const UI = { pt:{
   progRule:"Uma lição está concluída quando cada exercício dela tem melhor nota de pelo menos 70%. Você passa ao nível seguinte ao concluir 80% das lições do nível atual.",
   chooseLevel:"Mudar o nível:", levelNoteDefault:"Sem teste de nivelamento, você começa no A1. Se já estudou inglês, escolha o seu nível.",
   levelChosen:"Nível alterado para {l}.",
+  plTitle:"Teste de nível", plIntroSub:"Um teste de gramática opcional, com até 40 questões do A1 ao C1. No final, você recebe uma sugestão de nível, as lições em que deve focar e o próximo passo.",
+  plStep1:"São cinco blocos de 8 questões, do mais fácil ao mais difícil.", plStep2:"Responda sem consultar nada. Se não souber, deixe em branco: questões em branco contam como erro.",
+  plStep3:"Você pode parar e continuar depois, em qualquer aparelho.", plStep4:"Leva cerca de 15 minutos.",
+  plStart:"Começar o teste", plResume:"Continuar o teste", plBlock:"Bloco {n} de 5", plAnswered:"{n} de 8 respondidas",
+  plNextBlock:"Próximo bloco", plFinish:"Ver resultado", plLeave:"Sair e continuar depois",
+  plWarnTitle:"Daqui para a frente, o teste estará além do seu nível atual.", plWarnSub:"Neste bloco, você acertou {c} de 8. Quer continuar mesmo assim ou parar aqui?",
+  plContinue:"Continuar mesmo assim", plStop:"Parar aqui e ver o resultado",
+  plResultTitle:"Seu resultado", plSuggested:"Nível sugerido", plEstimate:"Estimativa feita a partir de {n} questões de gramática, em {date}. Não é um certificado.",
+  plAllPassed:"Você foi bem em todos os blocos e domina a gramática do teste. O C1 é o nível mais alto que o site trabalha a fundo.",
+  plScore:"{c} de 8", plNotTaken:"não feito", plFocus:"Para focar", plFocusSub:"As lições dos itens que você errou, até o seu nível, das mais básicas para as mais avançadas.",
+  plFocusNone:"Você não errou nenhum item até o seu nível.", plAccept:"Começar no {l}", plAccepted:"Seu nível agora é {l}.",
+  plAcceptedNote:"Você já está no {l} a partir deste resultado.", plRedo:"Refazer o teste",
+  plCardTitle:"Descubra o seu nível", plCardSub:"Um teste de gramática opcional, de cerca de 15 minutos, sugere por onde começar e em que focar.",
+  plCardResume:"Você tem um teste de nível em andamento.", plLast:"Último teste de nível ({date}): nível sugerido {l}.", plSeeResult:"Ver resultado",
+  plInvite:"Opcional: faça o teste de nível (cerca de 15 minutos) para saber por onde começar.", plInviteBtn:"Fazer o teste de nível",
+  plLoadFail:"Não foi possível carregar o teste. Verifique a conexão com a internet.",
   toNext:"Para passar ao {next}: concluir {need} das {total} lições do {lv}. Faltam {left}.", toNext1:"Para passar ao {next}: concluir {need} das {total} lições do {lv}. Falta 1.",
   toC2:"Para chegar ao C2: concluir {need} das {total} lições do C1 e todas as lições do C2.",
   levelTop:"Você está no nível mais alto da trilha.",
@@ -485,7 +513,33 @@ function sanitize(d){
     }
   }
   const lv = cleanLevels(d.levels); if(lv) out.levels = lv;
+  const pl = cleanPlacement(d.placement); if(pl) out.placement = pl;
   return out;
+}
+/* ---------- Teste de nivelamento: dados ----------
+   placement.run:  teste em andamento — a (resposta de cada um dos 40 itens: 0–3, ou -1 em branco), ord (ordem das opções),
+                   blk (bloco atual, 0–4), warn (bloco não aprovado, à espera de "continuar" ou "parar").
+   placement.last: último resultado — at (data), sc (acertos por bloco, -1 se não feito), sug (nível sugerido),
+                   miss (lições dos itens errados até o nível sugerido), acc (o aluno aceitou o nível). */
+const PL_N = 40;
+function cleanPlacement(v){
+  if(!isObj(v)) return null;
+  const o = {};
+  if(typeof v.t==="number") o.t = v.t;
+  const r = v.run;
+  if(isObj(r) && Array.isArray(r.a) && r.a.length===PL_N && r.a.every(x=>Number.isInteger(x) && x>=-1 && x<=3)
+     && Number.isInteger(r.blk) && r.blk>=0 && r.blk<=4){
+    o.run = {a: r.a.slice(), blk: r.blk};
+    if(Array.isArray(r.ord) && r.ord.length===PL_N && r.ord.every(x=>isPerm(x,4))) o.run.ord = r.ord.map(x=>x.slice());
+    if(Number.isInteger(r.warn) && r.warn>=0 && r.warn<=4) o.run.warn = r.warn;
+  }
+  const l = v.last;
+  if(isObj(l) && typeof l.at==="string" && /^\d{4}-\d{2}-\d{2}$/.test(l.at) && CEFR.includes(l.sug)
+     && Array.isArray(l.sc) && l.sc.length===5 && l.sc.every(x=>Number.isInteger(x) && x>=-1 && x<=8)){
+    o.last = {at:l.at, sug:l.sug, sc:l.sc.slice(), acc: l.acc===true,
+      miss: Array.isArray(l.miss) ? l.miss.filter(x=>typeof x==="string" && /^[a-z0-9-]{1,40}$/.test(x)).slice(0,40) : []};
+  }
+  return (o.run || o.last) ? o : null;
 }
 /* ---------- Níveis do aluno (preparado para o teste de nivelamento e a trilha) ----------
    levels.start: nível inicial (primeiro resultado do teste de nivelamento; não muda depois).
@@ -542,6 +596,7 @@ function merge(a, b){
   }
   if(b.prefs && (!out.prefs || (b.prefs.t||0) > (out.prefs.t||0))) out.prefs = b.prefs;
   const lv = mergeLevels(out.levels, b.levels); if(lv) out.levels = lv;
+  if(b.placement && (!out.placement || (b.placement.t||0) > (out.placement.t||0))) out.placement = b.placement;
   return out;
 }
 /* Envia ao servidor: lê o que está lá, junta com o local e grava o resultado.
@@ -786,6 +841,7 @@ function route(){
     if(on){ S.data.prefs.noStats = true; STQ.length = 0; } else delete S.data.prefs.noStats;
     persist(S.data.prefs); toast(t(on?"noStatsOn":"noStatsOff")); location.hash = ""; return;
   }
+  if(h==="nivelamento"){ S.lesson=null; S.exKey=null; renderPlacement(); window.scrollTo(0,0); return; }
   if(h==="progressao"){ S.lesson=null; S.exKey=null; track("home",{d:"progress"}); renderProgress(); window.scrollTo(0,0); return; }
   if(h.startsWith("area/")){ const f = fieldOf(h.slice(5)); if(f){ S.lesson=null; S.exKey=null; track("area",{d:f.id}); renderField(f); window.scrollTo(0,0); return; } }
   const meta = CATALOG.find(x=>x.id===h);
@@ -940,7 +996,11 @@ function renderNewCode(){
       <button class="btn plain" id="cp">${t("copyCode")}</button>
       <button class="btn" id="go">${t("noted")}</button>
     </div>
+    <div class="gate-or" style="margin-top:22px"></div>
+    <p class="small muted">${t("plInvite")}</p>
+    <button class="btn ghost" id="pl">${t("plInviteBtn")}</button>
   </div>`;
+  $("#pl").onclick = () => { location.hash = "nivelamento"; };
   $("#cp").onclick = copyCode;
   $("#go").onclick = () => { location.hash=""; route(); };
 }
@@ -1046,6 +1106,7 @@ function renderProgress(){
     <div class="crumb"><a id="back">${t("lessons")}</a> › ${t("progress")}</div>
     <h1>${t("progress")}</h1>
     <p class="muted">${t("progSub")}</p>
+    ${placementCard()}
     <div class="card">
       <div class="lvtop"><div><span class="small muted">${t("yourLevel")}</span><div class="biglv">${cur}</div></div>
         <label class="lvpick small"><span>${t("chooseLevel")}</span><select id="lvSel">${CEFR.map(lv=>`<option value="${lv}" ${lv===cur?"selected":""}>${lv}</option>`).join("")}</select></label></div>
@@ -1068,6 +1129,154 @@ function renderProgress(){
     setLevel(lv, "choice"); track("home",{d:"level-"+lv}); toast(t("levelChosen",{l:lv})); renderProgress();
   };
   wireTrail();
+}
+/* ---------- Teste de nivelamento: telas ---------- */
+let PLACEMENT = null, plPending = null;
+function addPlacement(o){ PLACEMENT = o; if(plPending){ plPending.res(o); plPending = null; } }
+function loadPlacement(){
+  if(PLACEMENT) return Promise.resolve(PLACEMENT);
+  if(plPending) return plPending.p;
+  let res, rej; const p = new Promise((a,b)=>{ res=a; rej=b; });
+  plPending = {p, res};
+  const sc = document.createElement("script");
+  sc.src = `lessons/_placement.js?v=${typeof PLACEMENT_V!=="undefined" ? PLACEMENT_V : ""}`;
+  sc.onerror = () => { plPending = null; sc.remove(); rej(new Error("load")); };
+  document.head.appendChild(sc);
+  return p;
+}
+const PL_LV = ["A1","A2","B1","B2","C1"];
+const plData = () => S.data.placement || null;
+function plSave(){ const P = S.data.placement = S.data.placement || {}; persist(P); }
+const plItem = i => PLACEMENT.blocks[Math.floor(i/8)].items[i%8];
+function plBlockScore(run, b){ let c = 0; for(let k=b*8; k<b*8+8; k++) if(run.a[k]===plItem(k).a) c++; return c; }
+/* Cartão da tela de Progressão: convite em destaque, teste em andamento ou resumo do último resultado. */
+function placementCard(){
+  const P = plData();
+  if(P && P.run) return `<div class="card plcard"><h2>${t("plTitle")}</h2><p class="small muted" style="margin:0">${t("plCardResume")}</p>
+    <div class="plactions"><button class="btn" data-go="nivelamento">${t("plResume")}</button></div></div>`;
+  if(P && P.last) return `<div class="card"><p style="margin:0">${t("plLast",{date:fmtDate(P.last.at), l:P.last.sug})}</p>
+    <div class="plactions"><button class="btn sm plain" data-go="nivelamento">${t("plSeeResult")}</button></div></div>`;
+  return `<div class="card plcard"><h2>${t("plCardTitle")}</h2><p class="small muted" style="margin:0">${t("plCardSub")}</p>
+    <div class="plactions"><button class="btn" data-go="nivelamento">${t("plInviteBtn")}</button></div></div>`;
+}
+function fmtDate(iso){ const [y,m,d] = iso.split("-"); return `${d}/${m}/${y}`; }
+function renderPlacement(){
+  setHeader();
+  if(!PLACEMENT){
+    app.innerHTML = `<p class="muted center">${t("loadingLesson")}</p>`;
+    loadPlacement().then(()=>{ if(location.hash==="#nivelamento") renderPlacement(); }).catch(()=>{
+      app.innerHTML = `<div class="card center" style="max-width:520px;margin:24px auto"><p>${t("plLoadFail")}</p><div class="row" style="justify-content:center"><button class="btn" id="retry">${t("retry")}</button></div></div>`;
+      $("#retry").onclick = renderPlacement;
+    });
+    return;
+  }
+  const P = plData();
+  const crumb = `<div class="crumb"><a id="back">${t("lessons")}</a> › <a data-go="progressao">${t("progress")}</a> › ${t("plTitle")}</div>`;
+  let body;
+  if(P && P.run) body = P.run.warn!==undefined ? plWarnView(P.run) : plBlockView(P.run);
+  else if(P && P.last && !S.plIntro) body = plResultView(P.last);
+  else body = plIntroView();
+  app.innerHTML = `<div style="max-width:760px;margin:0 auto">${crumb}${body}</div>`;
+  $("#back").onclick = () => { S.home = "daily"; location.hash = ""; };
+  app.querySelectorAll("[data-go]").forEach(b=> b.onclick = () => { S.plIntro = false; location.hash = b.dataset.go; });
+  wirePlacement();
+}
+function plIntroView(){
+  const P = plData();
+  return `<h1>${t("plTitle")}</h1><div class="card plcard"><p style="margin-top:0">${t("plIntroSub")}</p>
+    <ul class="plsteps small"><li>${t("plStep1")}</li><li>${t("plStep2")}</li><li>${t("plStep3")}</li><li>${t("plStep4")}</li></ul>
+    <div class="plactions"><button class="btn" id="plStart">${t("plStart")}</button>${P && P.last ? `<button class="btn plain" id="plBackRes">${t("plSeeResult")}</button>` : ""}</div></div>`;
+}
+function plDots(cur){ return `<div class="pldots">${PL_LV.map((_,i)=>`<i class="${i<cur?"done":i===cur?"on":""}"></i>`).join("")}</div>`; }
+function plBlockView(run){
+  const b = run.blk, base = b*8, n = run.a.slice(base, base+8).filter(x=>x>=0).length;
+  const qs = PLACEMENT.blocks[b].items.map((it,k)=>{
+    const i = base+k, q = esc(it.q).replace("___",'<b style="letter-spacing:2px">_____</b>');
+    const opts = run.ord[i].map((j,pos)=>`<button class="opt ${run.a[i]===j?"sel":""}" data-i="${i}" data-o="${j}">${String.fromCharCode(97+pos)}) ${esc(it.o[j])}</button>`).join("");
+    return `<div class="q"><div lang="en"><span class="qn">${k+1}</span>${q}</div><div class="opts" lang="en">${opts}</div></div>`;
+  }).join("");
+  return `<div class="plhead"><h1 style="margin:0">${t("plTitle")}</h1><span class="spacer"></span><span class="tag lv">${PL_LV[b]}</span></div>
+    <div class="small muted">${t("plBlock",{n:b+1})}</div>${plDots(b)}
+    <div class="card">${qs}
+      <p class="small muted center" id="plCount">${t("plAnswered",{n})}</p>
+      <div class="plactions" style="justify-content:space-between"><button class="btn plain" data-go="progressao">${t("plLeave")}</button><button class="btn" id="plNext">${t(b===4?"plFinish":"plNextBlock")}</button></div>
+    </div>`;
+}
+function plWarnView(run){
+  const c = plBlockScore(run, run.warn);
+  return `<h1>${t("plTitle")}</h1>${plDots(run.warn)}<div class="card plcard"><h2>${t("plWarnTitle")}</h2>
+    <p class="muted">${t("plWarnSub",{c})}</p>
+    <div class="plactions">${run.warn<4 ? `<button class="btn" id="plCont">${t("plContinue")}</button>` : ""}<button class="btn ${run.warn<4?"ghost":""}" id="plStop">${t("plStop")}</button></div></div>`;
+}
+function plResultView(last){
+  const done = last.sc.filter(x=>x>=0).length;
+  const allPassed = last.sc.every(x=>x>=5);
+  const bars = PL_LV.map((lv,i)=>{ const c = last.sc[i]; return `<div class="lvrow ${lv===last.sug?"on":""}">
+    <div class="lvh"><b>${lv}</b><span class="spacer"></span><span class="small muted">${c<0 ? t("plNotTaken") : t("plScore",{c})}</span></div>
+    <div class="bar"><i style="width:${c<0?0:Math.round(100*c/8)}%"></i></div></div>`; }).join("");
+  const focus = last.miss.map(id=>CATALOG.find(x=>x.id===id)).filter(Boolean);
+  const accepted = last.acc && curLevel()===last.sug;
+  return `<h1>${t("plResultTitle")}</h1>
+    <div class="card plcard"><div class="plsug"><div><span class="small muted">${t("plSuggested")}</span><div class="biglv">${last.sug}</div></div></div>
+      <p class="small muted">${t("plEstimate",{n:done*8, date:fmtDate(last.at)})}</p>
+      ${allPassed ? `<p>${t("plAllPassed")}</p>` : ""}
+      <div class="plactions">${accepted ? `<p class="small" style="margin:0">✓ ${t("plAcceptedNote",{l:last.sug})}</p>` : `<button class="btn" id="plAccept">${t("plAccept",{l:last.sug})}</button>`}<button class="btn plain" data-go="progressao">${t("seeProgress")}</button></div>
+    </div>
+    <div class="card">${bars}</div>
+    <h2 class="area">${t("plFocus")}</h2>
+    <div class="card">${focus.length ? `<p class="small muted" style="margin-top:0">${t("plFocusSub")}</p>${focus.map(l=>progRow(l, esc(partName(l.part)))).join("")}` : `<p class="muted" style="margin:0">${t("plFocusNone")}</p>`}</div>
+    <div class="plactions"><button class="btn plain" id="plRedo">${t("plRedo")}</button></div>`;
+}
+function plStartRun(){
+  const P = S.data.placement = S.data.placement || {};
+  P.run = {a: Array(PL_N).fill(-1), ord: Array.from({length:PL_N}, ()=>shuffledIdx(4)), blk:0};
+  S.plIntro = false; track("ex", {l:"placement", x:"test"}); plSave(); renderPlacement(); window.scrollTo(0,0);
+}
+function plFinish(run, lastBlk){
+  const sc = PL_LV.map((_,b)=> b<=lastBlk ? plBlockScore(run, b) : -1);
+  const fail = sc.findIndex(x=>x>=0 && x<5);
+  const sugI = fail<0 ? 4 : fail, sug = PL_LV[sugI];
+  const miss = [];
+  for(let i=0; i<(sugI+1)*8; i++) if(run.a[i]!==plItem(i).a && !miss.includes(plItem(i).lesson)) miss.push(plItem(i).lesson);
+  const P = S.data.placement;
+  delete P.run;
+  P.last = {at: new Date().toISOString().slice(0,10), sc, sug, miss, acc:false};
+  const answered = sc.filter(x=>x>=0).length*8;
+  track("done", {l:"placement", x:"test", s: answered ? Math.round(100*sc.filter(x=>x>=0).reduce((s,x)=>s+x,0)/answered) : 0, d:sug});
+  plSave(); renderPlacement(); window.scrollTo(0,0);
+}
+function wirePlacement(){
+  const P = plData();
+  const st = $("#plStart"); if(st) st.onclick = plStartRun;
+  const br = $("#plBackRes"); if(br) br.onclick = () => { S.plIntro = false; renderPlacement(); };
+  const rd = $("#plRedo"); if(rd) rd.onclick = () => { S.plIntro = true; renderPlacement(); window.scrollTo(0,0); };
+  const ac = $("#plAccept"); if(ac) ac.onclick = () => {
+    const l = P.last.sug; setLevel(l, "test"); P.last.acc = true; plSave();
+    track("home", {d:"placement-accept-"+l}); toast(t("plAccepted",{l})); location.hash = "progressao";
+  };
+  if(!P || !P.run) return;
+  const run = P.run;
+  app.querySelectorAll(".opt[data-i]").forEach(b=> b.onclick = () => {
+    const i = +b.dataset.i, o = +b.dataset.o;
+    run.a[i] = run.a[i]===o ? -1 : o; plSave();
+    b.parentNode.querySelectorAll(".opt").forEach(x=>x.classList.toggle("sel", +x.dataset.o===run.a[i]));
+    const base = run.blk*8; $("#plCount").textContent = t("plAnswered",{n: run.a.slice(base, base+8).filter(x=>x>=0).length});
+  });
+  const nx = $("#plNext"); if(nx) nx.onclick = () => {
+    const b = run.blk, base = b*8, left = run.a.slice(base, base+8).filter(x=>x<0).length;
+    if(left>0) toast(left===1 ? t("missingItem1") : t("missingItemN",{n:left}));
+    for(let k=base; k<base+8; k++){ const it = plItem(k), a = run.a[k]; track("answer", {l:"placement", x:PL_LV[b], i:k-base+1, ok: a===it.a ? 1 : 2, d: a<0 ? "" : it.o[a]}); }
+    if(plBlockScore(run, b) < 5){ run.warn = b; plSave(); renderPlacement(); window.scrollTo(0,0); return; }
+    if(b===4){ plFinish(run, 4); return; }
+    run.blk = b+1; plSave(); renderPlacement(); window.scrollTo(0,0);
+  };
+  const co = $("#plCont"); if(co) co.onclick = () => {
+    track("home", {d:"placement-continue-"+PL_LV[run.warn]});
+    run.blk = run.warn+1; delete run.warn; plSave(); renderPlacement(); window.scrollTo(0,0);
+  };
+  const sp = $("#plStop"); if(sp) sp.onclick = () => {
+    const w = run.warn; track("home", {d:"placement-stop-"+PL_LV[w]}); plFinish(run, w);
+  };
 }
 /* Página de uma área profissional: especialidades (quando houver) e lições. */
 function renderField(f){

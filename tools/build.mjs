@@ -114,10 +114,39 @@ for (const f of files) {
   });
 }
 
+// Teste de nivelamento (lessons/_placement.js): cinco blocos A1–C1, oito itens cada, quatro opções, uma lição por item.
+let PLACEMENT_V = "";
+{
+  const f = "_placement.js", src = fs.readFileSync(path.join(DIR, f), "utf8");
+  let P = null;
+  try { vm.runInNewContext(src, { addPlacement: o => { P = o; } }, { filename: f }); }
+  catch (e) { err(f, "erro de sintaxe — " + e.message); }
+  const LV = ["A1", "A2", "B1", "B2", "C1"];
+  if (P) {
+    if (!Array.isArray(P.blocks) || P.blocks.map(b => b.l).join() !== LV.join()) err(f, "os blocos precisam ser, nesta ordem: " + LV.join(", "));
+    else P.blocks.forEach(b => {
+      const where = `${f} › bloco ${b.l}`;
+      if (!Array.isArray(b.items) || b.items.length !== 8) { err(where, "precisa de 8 itens"); return; }
+      const seen = new Set();
+      b.items.forEach((it, i) => {
+        if (!it.q || !it.q.includes("___")) err(where, `item ${i + 1}: falta ___ na frase`);
+        if (!Array.isArray(it.o) || it.o.length !== 4) err(where, `item ${i + 1}: precisa de 4 opções`);
+        else if (new Set(it.o).size !== 4) err(where, `item ${i + 1}: opções repetidas`);
+        if (!(Number.isInteger(it.a) && it.a >= 0 && it.a < 4)) err(where, `item ${i + 1}: resposta "a" fora das opções`);
+        const m = catalog.find(l => l.id === it.lesson);
+        if (!m) err(where, `item ${i + 1}: lição "${it.lesson}" não existe`);
+        else if (m.level !== b.l || m.area !== "Inglês Cotidiano") err(where, `item ${i + 1}: lição "${it.lesson}" não é do Inglês Cotidiano ${b.l}`);
+        if (seen.has(it.lesson)) err(where, `item ${i + 1}: lição "${it.lesson}" repetida no bloco`); seen.add(it.lesson);
+      });
+    });
+  } else err(f, "não chama addPlacement(...)");
+  PLACEMENT_V = crypto.createHash("sha1").update(src).digest("hex").slice(0, 8);
+}
+
 if (errors.length) { console.error("ERROS:\n- " + errors.join("\n- ")); process.exit(1); }
 catalog.sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 fs.writeFileSync(path.join(DIR, "catalog.js"),
-  "// Gerado por tools/build.mjs — não editar à mão.\nconst PARTS = " + JSON.stringify(PARTS) + ";\nconst FIELDS = " + JSON.stringify(FIELDS) + ";\nconst CATALOG = " + JSON.stringify(catalog, null, 1) + ";\n");
+  "// Gerado por tools/build.mjs — não editar à mão.\nconst PARTS = " + JSON.stringify(PARTS) + ";\nconst FIELDS = " + JSON.stringify(FIELDS) + ";\nconst PLACEMENT_V = " + JSON.stringify(PLACEMENT_V) + ";\nconst CATALOG = " + JSON.stringify(catalog, null, 1) + ";\n");
 let md = "# Roteiro de áudios\n\nGerado por tools/build.mjs — não editar à mão.\n\nSalve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.mjs`. Os botões de áudio aparecem sozinhos.\n";
 for (const g of script) {
   md += `\n## ${g.lesson} › ${g.ex}  (${g.rows.filter(r => g.have.includes(r[0])).length}/${g.rows.length})\n\n| Arquivo | Voz | Texto | Feito |\n| --- | --- | --- | --- |\n`;
