@@ -42,8 +42,10 @@ Quatro exercícios, ids fixos: `mc-easy`, `mc-hard`, `dialogue-medium`, `dialogu
   - No `text`, uma linha que começa com `"## "` aparece como título de seção (ex.: dois textos no mesmo exercício, com o mesmo banco).
   - `answers:{1:["resposta principal","alternativa aceita"]}`, `why:{1:"..."}`
   - `opts` (opcional): `{1:["Certa","errada",...]}` — opções próprias de cada lacuna, mostradas em ordem embaralhada. O banco geral (`bank`) também aparece embaralhado; a ordem muda a cada "Apagar respostas".
-    Use só quando as opções são variações da mesma palavra (ex.: Capital Letters: China / china). Nos diálogos de
-    gramática (ex.: There Be vs. Have), o padrão é o banco geral com todas as opções juntas.
+    Regra do Rodrigo (07/12/2026): o banco geral serve aos exercícios de vocabulário e de escolha entre palavras
+    (phrasal verbs, preposições, There Be vs. Have). Quando as opções de cada lacuna são variações da mesma forma
+    (Capital Letters: China / china; Possessive 's: sister's / sisters' / of my sister), use `opts` por lacuna:
+    o banco geral, nesses casos, fica trabalhoso e não ensina mais.
   - `bank` (opcional): lista fixa de opções, permite incluir distratores. Sem ela, o banco são as respostas principais.
   - `sub` (opcional): `{1:"subponto"}`
   - `caseSensitive:true` (opcional): maiúsculas e minúsculas contam na correção (ex.: lição de Capital Letters).
