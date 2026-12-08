@@ -1,4 +1,4 @@
--- English Practice — proteção contra abuso (rodar uma vez no SQL Editor do Supabase, depois do supabase-setup.sql)
+-- Four Words — proteção contra abuso (rodar uma vez no SQL Editor do Supabase, depois do supabase-setup.sql)
 -- Pode ser rodado mais de uma vez sem problema.
 --
 -- O que este script faz:

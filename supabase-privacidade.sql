@@ -1,4 +1,4 @@
--- English Practice — privacidade dos endereços de internet (rodar no SQL Editor do Supabase,
+-- Four Words — privacidade dos endereços de internet (rodar no SQL Editor do Supabase,
 -- depois de supabase-setup.sql, supabase-protecao.sql e supabase-estatisticas.sql).
 -- Pode ser rodado mais de uma vez sem problema.
 --

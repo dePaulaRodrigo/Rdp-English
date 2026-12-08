@@ -1,4 +1,4 @@
--- English Practice — configuração do banco (rodar uma vez no SQL Editor do Supabase)
+-- Four Words — configuração do banco (rodar uma vez no SQL Editor do Supabase)
 
 -- 1. Tabela das sessões. O código em si nunca é guardado: só o hash dele.
 create table if not exists public.sessions (

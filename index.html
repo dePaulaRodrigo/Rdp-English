@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src https://xmvjxzqpwnwxjouxaoar.supabase.co; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <script>(function(){var t=null;try{t=localStorage.getItem("ep-theme");}catch(e){}if(t!=="light"&&t!=="dark")t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";document.documentElement.dataset.theme=t;})();</script>
-<title>English Practice</title>
+<title>Four Words</title>
 <link rel="preload" href="fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Lexend (SIL Open Font License, fonts/OFL-Lexend.txt), hospedada no próprio site: nenhum dado do aluno vai para terceiros. */
@@ -287,7 +287,7 @@ h2.area{margin:28px 0 12px}
 </head>
 <body>
 <header class="top"><div class="in">
-  <div class="brand" id="brand"><span class="dot">✓</span>English Practice</div>
+  <div class="brand" id="brand"><span class="dot">✓</span>Four Words</div>
   <div class="spacer"></div>
   <button class="codepill" id="codepill" hidden></button>
   <button class="themebtn" id="themeBtn" type="button"></button>
@@ -327,7 +327,7 @@ const UI = { pt:{
   copyCode:"Copiar código", copy:"Copiar", noted:"Anotei, continuar", copied:"Código copiado.", copyFail:"Não foi possível copiar. Anote o código.",
   yourCode:"Seu código", logout:"Sair", logoutNote:"Ao sair, o progresso continua guardado com este código.",
   lessons:"Lições", lessonsSub:"Gramática praticada com o vocabulário da sua área.",
-  welcomeTitle:"Bem-vindo ao English Practice",
+  welcomeTitle:"Bem-vindo ao Four Words",
   welcome1:"Aqui você pratica a gramática do inglês com exercícios corrigidos na hora. Cada lição traz a explicação do tópico, exercícios de dificuldade crescente e, em muitos casos, uma lista de vocabulário.",
   welcome2:"O seu progresso fica guardado no seu código. Com ele, você continua de onde parou em qualquer aparelho.",
   noStatsOn:"Este código não entra mais nas estatísticas.", noStatsOff:"Este código voltou a entrar nas estatísticas.",
@@ -887,7 +887,7 @@ function route(){
 /* ---------- Privacidade e termos de uso ----------
    Contato público do responsável (canal exigido pela LGPD para agentes de pequeno porte). */
 const PRIVACY_CONTACT = "rodrigogp98@gmail.com";
-const PRIVACY_UPDATED = "23/11/2026";
+const PRIVACY_UPDATED = "08/12/2026";
 function renderPrivacy(){
   setHeader();
   const contact = PRIVACY_CONTACT ? `<a href="mailto:${esc(PRIVACY_CONTACT)}">${esc(PRIVACY_CONTACT)}</a>` : "fale diretamente com o professor Rodrigo de Paula";
@@ -895,7 +895,7 @@ function renderPrivacy(){
   <div class="card legal" style="max-width:720px;margin:24px auto">
     <h1>Privacidade e termos de uso</h1>
     <p class="small muted">Última atualização: ${PRIVACY_UPDATED}</p>
-    <p>O English Practice é um site gratuito de exercícios de inglês, mantido pelo professor Rodrigo de Paula. Ele foi feito para guardar o mínimo possível sobre quem o usa: não há cadastro, e o site não pede nome, e-mail, telefone nem idade.</p>
+    <p>O Four Words é um site gratuito de exercícios de inglês, mantido pelo professor Rodrigo de Paula. Ele foi feito para guardar o mínimo possível sobre quem o usa: não há cadastro, e o site não pede nome, e-mail, telefone nem idade.</p>
     <h2>O que o site guarda</h2>
     <ul>
       <li><b>O seu progresso</b>, ligado ao seu código de quatro palavras. O servidor recebe só uma versão embaralhada do código (um <i>hash</i>), nunca o código em si.</li>

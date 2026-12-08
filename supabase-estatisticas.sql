@@ -1,4 +1,4 @@
--- English Practice — estatísticas de uso (rodar no SQL Editor do Supabase, depois de supabase-protecao.sql)
+-- Four Words — estatísticas de uso (rodar no SQL Editor do Supabase, depois de supabase-protecao.sql)
 -- Pode ser rodado mais de uma vez sem problema.
 --
 -- O que é guardado: só contadores por dia. Ex.: "lição numbers, aba Explicação, em PT, Brasil, celular: 7 vezes".
