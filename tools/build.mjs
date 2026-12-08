@@ -55,6 +55,16 @@ for (const f of files) {
   if (!PARTS.some(p => p.n === L.part)) err(f, `part "${L.part}" não existe em _parts.json`);
   if (!(Number.isFinite(L.order) && L.order > 0)) err(f, "falta order (número do capítulo no ebook; capítulo curto 49A = 49.1)");
   if (!textOk(L.explanation)) err(f, "explanation vazia ou bilíngue sem pt/en");
+  // Leitura do Inglês Profissional: um texto em várias versões (uma lição por nível, mesmo "set").
+  if (L.kind !== undefined && L.kind !== "reading") err(f, `kind desconhecido "${L.kind}" (só "reading")`);
+  if (L.kind === "reading") {
+    if (L.area === "Inglês Cotidiano") err(f, "leitura (kind:\"reading\") só no Inglês Profissional");
+    if (!/^[a-z0-9-]+$/.test(L.set || "")) err(f, "leitura precisa de set (id do texto, letras minúsculas e hífens)");
+    if (!L.setTitle) err(f, "leitura precisa de setTitle (título do texto, igual nas versões)");
+    if (typeof L.explanation !== "string") err(f, "na leitura, explanation é o texto em inglês (texto simples, não bilíngue)");
+    if (!L.writing || !textOk(L.writing.task) || typeof L.writing.prompt !== "string" || !L.writing.prompt.trim()) err(f, "leitura precisa de writing {task, prompt}");
+    if (!Array.isArray(L.sources) || !L.sources.length || L.sources.some(x => !x || !x.title || (x.url && !/^https:\/\//.test(x.url)))) err(f, "leitura precisa de sources [{title, url https}]");
+  } else if (L.set || L.writing) err(f, "set e writing só valem para leituras (kind:\"reading\")");
   if (L.vocab !== undefined && !textOk(L.vocab)) err(f, "vocab vazio ou bilíngue sem pt/en");
   if (!Array.isArray(L.exercises) || !L.exercises.length) { err(f, "sem exercícios"); continue; }
   const exIds = new Set();
@@ -119,6 +129,7 @@ for (const f of files) {
   catalog.push({
     id: L.id, title: L.title, area: L.area, ...(L.sub ? { sub: L.sub } : {}), icon: L.icon, color: L.color, level: L.level,
     part: L.part, order: L.order, tags: L.tags || [], kw: headingsOf(L.explanation),
+    ...(L.kind ? { kind: L.kind, set: L.set, setTitle: L.setTitle, ...(L.setSub ? { setSub: L.setSub } : {}) } : {}),
     v: crypto.createHash("sha1").update(src).digest("hex").slice(0, 8),
     // Exercícios de áudio (listen) só entram no catálogo quando todos os áudios existem.
     exercises: L.exercises.filter(e => e._ready).map(e => ({ id: e.id, type: e.type, ...(e.reveal ? { reveal: e.reveal } : {}), ...(e.listen ? { listen: true } : {}),
@@ -155,6 +166,15 @@ let PLACEMENT_V = "";
   PLACEMENT_V = crypto.createHash("sha1").update(src).digest("hex").slice(0, 8);
 }
 
+{ // leituras: as versões de um mesmo set têm níveis diferentes e o mesmo setTitle
+  const sets = {};
+  for (const c of catalog) if (c.set) (sets[c.set] = sets[c.set] || []).push(c);
+  for (const [id, cs] of Object.entries(sets)) {
+    if (new Set(cs.map(c => c.level)).size !== cs.length) err(id, "set com dois textos no mesmo nível");
+    if (new Set(cs.map(c => c.setTitle)).size !== 1) err(id, "set com setTitle diferente entre as versões");
+    if (new Set(cs.map(c => c.area + "/" + (c.sub || ""))).size !== 1) err(id, "set com versões em áreas diferentes");
+  }
+}
 { // busca: tira os títulos de seção comuns a muitas lições
   const key = h => h.toLowerCase();
   const freq = new Map();

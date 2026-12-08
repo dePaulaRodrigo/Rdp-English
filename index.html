@@ -133,7 +133,7 @@ input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 .revealbar{display:flex;justify-content:flex-end;margin-top:10px}
 /* resposta digitada */
 .blank.typed{cursor:text}
-.tin{font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:var(--field);border:0;border-bottom:2px solid var(--optline);border-radius:5px 5px 0 0;padding:1px 6px;min-width:6ch;max-width:100%}
+.tin{font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:var(--field);border:0;border-bottom:2px solid var(--optline);border-radius:5px 5px 0 0;padding:1px 6px;min-width:6ch;max-width:min(100%, calc(100vw - 110px))}
 .tin:focus{outline:none;border-color:var(--sel);background:var(--sel-soft)}
 .hint{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted);margin-left:4px}
 .lines.text p{margin:0 0 12px;line-height:2}
@@ -217,6 +217,24 @@ h2.area{margin:28px 0 12px}
 .sortbar button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
 .lvhead{margin:22px 0 10px;font-size:20px}
 .lvhead .small{font-weight:400;margin-left:6px}
+/* leituras profissionais */
+.lvsw{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.lvsw button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;cursor:pointer}
+.lvsw button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.rtext p{margin:0 0 14px;line-height:1.7}
+.rtext h2{margin-top:0}
+.rtext blockquote{margin:10px 0 14px;padding:6px 14px;border-left:3px solid var(--brand);background:var(--soft);border-radius:0}
+details.reread{margin:12px 0 16px;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--soft)}
+details.reread summary{cursor:pointer;font-weight:600;font-size:15px}
+details.reread .rtext{margin-top:10px;font-size:16px}
+.srch{font-size:17px;margin:22px 0 6px}
+.srcs{padding-left:20px} .srcs li{margin:4px 0}
+pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;margin:8px 0 12px}
+.setcard{margin-top:16px;padding:18px}
+.sethead{display:flex;gap:12px;align-items:flex-start}
+.sethead .pi{font-size:30px;line-height:1}
+.sethead h3{margin:0;font-size:19px}
+.sethead p{margin:4px 0 0}
 /* busca e lista compacta (08/12/2026) */
 .searchbox{position:relative;margin:2px 0 10px}
 .searchbox svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
@@ -346,6 +364,10 @@ const UI = { pt:{
   content:"Conteúdo em inglês", contentSub:"Indicações de conteúdo original em inglês para praticar fora dos exercícios: leitura, áudio e vídeo. Os links levam aos sites oficiais.",
   pro:"Inglês Profissional", proSub:"Os mesmos tópicos de gramática, com o vocabulário da sua área de atuação. Escolha a sua área e, quando houver, a sua especialidade.",
   soon:"Em preparação", fieldEmpty:"Os exercícios desta área estão em preparação.", general:"Geral", nLesson1:"1 lição", nLessonN:"{n} lições", exDone:"{done} de {total} exercícios feitos",
+  tabText:"Texto", tabGlossary:"Glossário", tabWriting:"Escrita", reread:"Reler o texto", textLevel:"Nível do texto:",
+  sources:"Fontes", promptTitle:"Prompt para a sua IA", promptHow:"Copie o prompt, cole-o no ChatGPT, no Gemini ou em outra IA e, logo abaixo, cole o seu texto.",
+  copyPrompt:"Copiar o prompt", promptCopied:"Prompt copiado.", promptCopyFail:"Não foi possível copiar. Selecione o texto e copie à mão.",
+  chooseTextLevel:"O mesmo texto em quatro níveis. Escolha o seu:",
   exercises:"Exercícios:", tabExpl:"Explicação", tabPractice:"Prática", tabVocab:"Vocabulário", explLang:"Idioma das explicações",
   correct:"Correto.", answered:"{n} de {total} respondidas", filled:"{n} de {total} preenchidas", check:"Corrigir respostas",
   missingItem1:"Há 1 item sem resposta; ele conta como erro.", missingItemN:"Há {n} itens sem resposta; eles contam como erros.",
@@ -693,7 +715,10 @@ const accepts = (ex,list,v) => list.some(a=>same(ex,a,v));
 const CORRECT = {pt:"Correto.", en:"Correct.", es:"Correcto.", it:"Corretto.", fr:"Correct."};
 /* Abas e paginador da lição seguem o idioma das explicações (como o rótulo de acerto). */
 const LESSON_UI = {
-  en:{prevLessonShort:"← Previous", nextLessonShort:"Next →", prevLesson:"← Previous lesson", nextLesson:"Next lesson →", progress:"Progress", tabExpl:"Explanation", tabPractice:"Practice", tabVocab:"Vocabulary", exercises:"Exercises:",
+  en:{tabText:"Text", tabGlossary:"Glossary", tabWriting:"Writing", reread:"Read the text again", textLevel:"Text level:", sources:"Sources",
+    promptTitle:"Prompt for your AI", promptHow:"Copy the prompt, paste it into ChatGPT, Gemini or another AI, and paste your text right below it.",
+    copyPrompt:"Copy the prompt", promptCopied:"Prompt copied.", promptCopyFail:"Could not copy. Select the text and copy it by hand.",
+    prevLessonShort:"← Previous", nextLessonShort:"Next →", prevLesson:"← Previous lesson", nextLesson:"Next lesson →", progress:"Progress", tabExpl:"Explanation", tabPractice:"Practice", tabVocab:"Vocabulary", exercises:"Exercises:",
     answered:"{n} of {total} answered", filled:"{n} of {total} filled in", check:"Check answers",
     missingItem1:"1 item has no answer; it counts as a mistake.", missingItemN:"{n} items have no answer; they count as mistakes.",
     missingBlank1:"1 blank has no answer; it counts as a mistake.", missingBlankN:"{n} blanks have no answer; they count as mistakes.",
@@ -740,8 +765,10 @@ const isBi = v => v && typeof v==="object" && (v.pt||v.en);
 /* Idiomas de conteúdo, na ordem do seletor. O idioma nativo padrão do aluno é o português. */
 const LANG_ORDER = ["en","pt","es","it","fr"];
 const langsOf = v => isBi(v) ? LANG_ORDER.filter(k=>v[k]) : [];
+/* Leituras profissionais: o texto é sempre em inglês; o seletor de idioma vale para instruções e correções. */
+const langSrc = l => l.kind==="reading" ? ((l.exercises||[])[0]||{}).instructions : l.explanation;
 function lessonLang(l){
-  const avail = langsOf(l.explanation), pr = S.data.prefs || {};
+  const avail = langsOf(langSrc(l)), pr = S.data.prefs || {};
   const native = pr.native || "pt";
   const want = pr.lang || (/^A[12]/.test(l.level) ? native : "en");
   return avail.includes(want) ? want : (avail.includes(native) ? native : (avail[0] || "en"));
@@ -877,7 +904,7 @@ function route(){
   if(h.startsWith("area/")){ const f = fieldOf(h.slice(5)); if(f){ S.lesson=null; S.exKey=null; track("area",{d:f.id}); renderField(f); window.scrollTo(0,0); return; } }
   const meta = CATALOG.find(x=>x.id===h);
   if(!meta){ S.lesson=null; S.exKey=null; track("home",{d:S.home||"daily"}); renderLibrary(); window.scrollTo(0,0); return; }
-  const show = l => { if(location.hash.replace("#","")!==h) return; if(S.lesson!==l){ S.lesson=l; S.ex=0; S.tab="ex"; S.exKey=null; S.lang=lessonLang(l); track("lesson",{l:l.id}); track("tab",{l:l.id, d:"ex"}); } renderLesson(); window.scrollTo(0,0); };
+  const show = l => { if(location.hash.replace("#","")!==h) return; if(S.lesson!==l){ S.lesson=l; S.ex=0; S.tab = l.kind==="reading" ? "expl" : "ex"; S.exKey=null; S.lang=lessonLang(l); track("lesson",{l:l.id}); track("tab",{l:l.id, d:S.tab}); } renderLesson(); window.scrollTo(0,0); };
   if(LOADED[h]){ show(LOADED[h]); return; }
   setHeader();
   app.innerHTML = `<p class="muted center">${t("loadingLesson")}</p>`;
@@ -1087,7 +1114,7 @@ function searchIndex(){
     const f = fieldOf(l.area), sb = f && l.sub && f.subs.find(x=>x.id===l.sub), p = PARTS.find(x=>x.n===l.part);
     return { l, title: fold(l.title), lv: String(l.level||"").toLowerCase(),
       tags: (l.tags||[]).map(x=>[x, fold(x)]), kw: (l.kw||[]).map(x=>[x, fold(x)]),
-      ctx: fold([f ? "" : "cotidiano", f&&f.pt, f&&f.en, sb&&sb.pt, sb&&sb.en, p&&p.pt, p&&p.en].join(" ")) };
+      ctx: fold([l.setTitle||"", f ? "" : "cotidiano", f&&f.pt, f&&f.en, sb&&sb.pt, sb&&sb.en, p&&p.pt, p&&p.en].join(" ")) };
   });
   return SEARCH_IX;
 }
@@ -1429,7 +1456,14 @@ function wirePlacement(){
 function renderField(f){
   setHeader();
   const ls = CATALOG.filter(l=>l.area===f.id);
-  const grid = arr => `<div class="grid">${arr.map(lessonCard).join("")}</div>`;
+  /* Leituras: um bloco por texto, com as versões por nível em lista compacta. */
+  const grid = arr => {
+    const plain = arr.filter(l=>!l.set), sets = [...new Set(arr.filter(l=>l.set).map(l=>l.set))];
+    return (plain.length ? `<div class="grid">${plain.map(lessonCard).join("")}</div>` : "")
+      + sets.map(id => { const ls = setOf(arr.find(l=>l.set===id)); const h = ls[0];
+          return `<div class="card setcard"><div class="sethead"><span class="pi">${h.icon}</span><div><h3>${esc(h.setTitle||h.title)}</h3>${h.setSub?`<p class="small muted">${esc(tx(h.setSub))}</p>`:""}</div></div>
+            <p class="small muted" style="margin:8px 0 0">${t("chooseTextLevel")}</p><div class="llist">${ls.map(x=>lessonRow(x, "")).join("")}</div></div>`; }).join("");
+  };
   let body;
   if(!ls.length) body = `<p class="muted">${t("fieldEmpty")}</p>`;
   else {
@@ -1460,6 +1494,28 @@ function lessonNav(l, cls){
   const btn = (m, k, c) => m ? `<button class="ln ${c}" data-go="${m.id}"><b><i class="full" style="font-style:normal">${lt(k)}</i><i class="short" style="font-style:normal">${lt(k+"Short")}</i></b><span>${esc(m.title)}</span></button>` : `<span class="ln gap"></span>`;
   return `<nav class="lnav ${cls}">${btn(prev,"prevLesson","prev")}<button class="ln prog" data-go="progressao"><b>${lt("progress")}</b></button>${btn(next,"nextLesson","next")}</nav>`;
 }
+/* ---------- Leituras do Inglês Profissional (08/12/2026) ----------
+   Um texto em quatro versões (A2–C1), cada versão numa lição própria com o mesmo "set".
+   Abas: Texto (explanation, em inglês), Prática, Glossário (vocab) e Escrita (writing: tarefa e prompt para IA). */
+const setOf = l => CATALOG.filter(x=>x.set && x.set===l.set).sort((a,b)=> CEFR.indexOf(a.level)-CEFR.indexOf(b.level));
+function levelSwitch(l){
+  const sib = setOf(l); if(sib.length<2) return "";
+  return `<div class="lvsw" role="group" aria-label="${lt("textLevel")}"><span class="small muted">${lt("textLevel")}</span>${sib.map(x=>`<button data-go="${x.id}" data-lv="${x.level}" class="${x.id===l.id?"on":""}" aria-pressed="${x.id===l.id}">${x.level}</button>`).join("")}</div>`;
+}
+function readingText(l){
+  const src = (l.sources||[]).map(s=>`<li>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`:esc(s.title)}${s.note?` — ${esc(tx(s.note))}`:""}</li>`).join("");
+  return `<div class="expl rtext" lang="en">${l.explanation}</div>
+    ${l.credit?`<p class="small muted">${esc(tx(l.credit))}</p>`:""}
+    ${src?`<h3 class="srch">${lt("sources")}</h3><ul class="small srcs">${src}</ul>`:""}`;
+}
+function writingPanel(l){
+  const w = l.writing;
+  return `<div class="expl" lang="${S.lang==="en"?"en":"pt-BR"}">${tx(w.task)}</div>
+    <h3 class="srch">${lt("promptTitle")}</h3>
+    <p class="small muted">${esc(lt("promptHow"))}</p>
+    <pre class="prompt" lang="en">${esc(w.prompt.trimEnd())}</pre>
+    <button class="btn sm" id="copyPrompt">${lt("copyPrompt")}</button>`;
+}
 function renderLesson(){
   setHeader();
   stopAudio();
@@ -1467,16 +1523,19 @@ function renderLesson(){
   if(!(S.ex < exs.length)) S.ex = 0;
   const ex = exs[S.ex];
   S.lang = lessonLang(l);
-  const langs = langsOf(l.explanation), bi = langs.length > 1;
+  const langs = langsOf(langSrc(l)), bi = langs.length > 1, rd = l.kind==="reading";
   if(S.tab==="vocab" && !l.vocab) S.tab="ex";
+  if(S.tab==="write" && !l.writing) S.tab="ex";
   const pager = exs.length>1 ? `<div class="pager"><span class="small muted">${lt("exercises")}</span>${
     exs.map((e,i)=>`<button class="pg ${i===S.ex?"on":""} ${exDone(l,e)?"done":""}" data-i="${i}" title="${esc(tx(e.title))}">${i+1}</button>`).join("")}</div>` : "";
   let body;
-  if(S.tab==="expl"){ body = `<div class="expl" lang="${S.lang==="en"?"en":"pt-BR"}">${tx(l.explanation)}</div>`; }
+  if(S.tab==="expl"){ body = rd ? readingText(l) : `<div class="expl" lang="${S.lang==="en"?"en":"pt-BR"}">${tx(l.explanation)}</div>`; }
+  else if(S.tab==="write"){ body = writingPanel(l); }
   else if(S.tab==="vocab"){ body = `<div class="expl">${tx(l.vocab)}</div>`; }
   else {
     body = `${pager}<h2 style="margin-top:6px">${esc(tx(ex.title))}</h2>
       <div class="instr">${esc(tx(ex.instructions))}</div>
+      ${rd ? `<details class="reread"><summary>${lt("reread")}</summary><div class="expl rtext" lang="en">${l.explanation}</div></details>` : ""}
       <div class="resetbar" id="resetbar"></div>
       <div id="exBody"></div>
       ${exs.length>1 ? `<div style="margin-top:24px">${pager}</div>`:""}`;
@@ -1485,8 +1544,8 @@ function renderLesson(){
     <div class="crumb"><a id="back">${t("lessons")}</a> › ${fieldOf(l.area)?`<a id="backField">${esc(nameOf(fieldOf(l.area)))}</a> › `:""}${esc(l.title)}</div>
     ${lessonNav(l,"lnav-top")}
     <h1>${l.icon} ${esc(l.title)}</h1>
-    <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
-    <div class="tabs"><button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt("tabExpl")}</button><button class="tab ${S.tab==="ex"?"on":""}" data-t="ex">${lt("tabPractice")}</button>${l.vocab?`<button class="tab ${S.tab==="vocab"?"on":""}" data-t="vocab">${lt("tabVocab")}</button>`:""}</div>
+    <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${rd ? levelSwitch(l) : ""}${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
+    <div class="tabs"><button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt(rd?"tabText":"tabExpl")}</button><button class="tab ${S.tab==="ex"?"on":""}" data-t="ex">${lt("tabPractice")}</button>${l.vocab?`<button class="tab ${S.tab==="vocab"?"on":""}" data-t="vocab">${lt(rd?"tabGlossary":"tabVocab")}</button>`:""}${l.writing?`<button class="tab ${S.tab==="write"?"on":""}" data-t="write">${lt("tabWriting")}</button>`:""}</div>
     <div class="card panel">${body}</div>
     ${lessonNav(l,"lnav-bottom")}`;
   app.querySelectorAll(".lnav [data-go]").forEach(b=> b.onclick = () => { closeSheet(); location.hash = b.dataset.go; });
@@ -1495,6 +1554,10 @@ function renderLesson(){
   app.querySelectorAll(".tab").forEach(b=> b.onclick=()=>{ if(S.tab!==b.dataset.t) track("tab",{l:l.id, d:b.dataset.t}); S.tab=b.dataset.t; closeSheet(); renderLesson(); });
   app.querySelectorAll(".langsw button").forEach(b=> b.onclick=()=>{ S.data.prefs = Object.assign({}, S.data.prefs, {lang:b.dataset.l}); persist(S.data.prefs); track("lang",{l:l.id, g:b.dataset.l}); const y=window.scrollY; renderLesson(); window.scrollTo(0,y); });
   app.querySelectorAll(".pg").forEach(b=> b.onclick=()=>{ S.ex=+b.dataset.i; closeSheet(); renderLesson(); window.scrollTo(0,0); });
+  app.querySelectorAll(".lvsw [data-go]").forEach(b=> b.onclick=()=>{ track("home",{d:"text-level-"+b.dataset.lv}); location.hash = b.dataset.go; });
+  const cp = $("#copyPrompt"); if(cp) cp.onclick = () => {
+    navigator.clipboard.writeText(l.writing.prompt).then(()=>{ toast(lt("promptCopied")); track("tab",{l:l.id, d:"prompt-copy"}); }, ()=>toast(lt("promptCopyFail")));
+  };
   if(S.tab==="ex"){ trackEx(l, ex); ex.type==="mc" ? renderMC(l,ex) : renderGap(l,ex); }
 }
 

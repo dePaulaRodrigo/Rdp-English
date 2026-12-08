@@ -98,3 +98,12 @@ Nada precisa mudar na lição: depois de salvar os arquivos, rode `node tools/bu
 Escreva o enunciado como `"Fala A" — "Fala B"` (aspas retas, travessão entre as falas). O site mostra uma fala por linha,
 aberta por travessão e sem aspas, como nos diálogos em português. Texto depois das falas fica na mesma linha da última fala;
 se começar com `→`, vai para uma linha própria. Vale também para o teste de nivelamento.
+
+## Leituras do Inglês Profissional (08/12/2026)
+Um texto em quatro versões (A2, B1, B2, C1), cada versão num arquivo próprio (`<set>-a2.js` etc.). Na página da área, as versões aparecem juntas num cartão; dentro da lição, "Nível do texto" troca de versão.
+- `kind:"reading"`, `set` (id do texto, igual nas versões), `setTitle` (igual nas versões), `setSub` (opcional, bilíngue).
+- `explanation`: o texto, em inglês (texto simples, não bilíngue). Aparece na aba Texto e em "Reler o texto" acima de cada exercício.
+- `vocab`: glossário (aba Glossário). `credit` (bilíngue) e `sources:[{title, url}]` aparecem abaixo do texto.
+- `writing:{task:{pt,en}, prompt:"..."}`: aba Escrita, com a tarefa e o prompt para o aluno copiar numa IA.
+- O seletor EN | PT segue as instruções do primeiro exercício. A lição abre na aba Texto.
+- Quatro exercícios por versão, do mais fácil ao mais difícil. Direitos autorais: texto original só se for de domínio público; senão, texto escrito a partir de fontes, com a lista de fontes.

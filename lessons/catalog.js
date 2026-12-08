@@ -4788,5 +4788,473 @@ const CATALOG = [
     "n": 7
    }
   ]
+ },
+ {
+  "id": "patentes-stf-a2",
+  "title": "Patents and Brazil's Supreme Court",
+  "area": "advocacia",
+  "icon": "💊",
+  "color": "#efe9f7",
+  "level": "A2",
+  "part": 1,
+  "order": 101,
+  "tags": [
+   "patents",
+   "intellectual property",
+   "propriedade intelectual",
+   "patente",
+   "STF",
+   "ADI 5529",
+   "INPI",
+   "generic medicines",
+   "unconstitutional",
+   "past simple"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "patentes-stf",
+  "setTitle": "Patents and Brazil's Supreme Court",
+  "setSub": {
+   "pt": "ADI 5529: o STF e a extensão do prazo das patentes (2021)",
+   "en": "ADI 5529: the STF and patent term extensions (2021)"
+  },
+  "v": "fe67d586",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 6
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 7
+   },
+   {
+    "id": "past-simple",
+    "type": "gap",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "id": "patentes-stf-b1",
+  "title": "Patents and Brazil's Supreme Court",
+  "area": "advocacia",
+  "icon": "💊",
+  "color": "#efe9f7",
+  "level": "B1",
+  "part": 1,
+  "order": 102,
+  "tags": [
+   "patents",
+   "intellectual property",
+   "propriedade intelectual",
+   "patente",
+   "STF",
+   "ADI 5529",
+   "INPI",
+   "backlog",
+   "generic medicines",
+   "unconstitutional",
+   "utility model"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "patentes-stf",
+  "setTitle": "Patents and Brazil's Supreme Court",
+  "setSub": {
+   "pt": "ADI 5529: o STF e a extensão do prazo das patentes (2021)",
+   "en": "ADI 5529: the STF and patent term extensions (2021)"
+  },
+  "v": "8dfb599b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 6
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 7
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "patentes-stf-b2",
+  "title": "Patents and Brazil's Supreme Court",
+  "area": "advocacia",
+  "icon": "💊",
+  "color": "#efe9f7",
+  "level": "B2",
+  "part": 1,
+  "order": 103,
+  "tags": [
+   "patents",
+   "intellectual property",
+   "propriedade intelectual",
+   "patente",
+   "STF",
+   "ADI 5529",
+   "INPI",
+   "backlog",
+   "legal certainty",
+   "segurança jurídica",
+   "modulation of effects",
+   "modulação de efeitos",
+   "generic medicines"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "patentes-stf",
+  "setTitle": "Patents and Brazil's Supreme Court",
+  "setSub": {
+   "pt": "ADI 5529: o STF e a extensão do prazo das patentes (2021)",
+   "en": "ADI 5529: the STF and patent term extensions (2021)"
+  },
+  "v": "2d945da7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "patentes-stf-c1",
+  "title": "Patents and Brazil's Supreme Court",
+  "area": "advocacia",
+  "icon": "💊",
+  "color": "#efe9f7",
+  "level": "C1",
+  "part": 1,
+  "order": 104,
+  "tags": [
+   "patents",
+   "intellectual property",
+   "propriedade intelectual",
+   "patente",
+   "STF",
+   "ADI 5529",
+   "INPI",
+   "backlog",
+   "legal certainty",
+   "segurança jurídica",
+   "modulation of effects",
+   "modulação de efeitos",
+   "ex nunc",
+   "patent term adjustment",
+   "comparative law",
+   "direito comparado"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "patentes-stf",
+  "setTitle": "Patents and Brazil's Supreme Court",
+  "setSub": {
+   "pt": "ADI 5529: o STF e a extensão do prazo das patentes (2021)",
+   "en": "ADI 5529: the STF and patent term extensions (2021)"
+  },
+  "v": "f1da6546",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 7
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "id": "ftc-microsoft-a2",
+  "title": "Microsoft, Activision and the FTC",
+  "area": "advocacia",
+  "icon": "🎮",
+  "color": "#efe9f7",
+  "level": "A2",
+  "part": 1,
+  "order": 111,
+  "tags": [
+   "mergers and acquisitions",
+   "M&A",
+   "fusões e aquisições",
+   "antitrust",
+   "competition law",
+   "direito concorrencial",
+   "FTC",
+   "CADE",
+   "Microsoft",
+   "Activision Blizzard",
+   "Call of Duty",
+   "video games",
+   "past simple"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ftc-microsoft",
+  "setTitle": "Microsoft, Activision and the FTC",
+  "setSub": {
+   "pt": "FTC v. Microsoft: a compra da Activision Blizzard (2022–2025)",
+   "en": "FTC v. Microsoft: the Activision Blizzard acquisition (2022–2025)"
+  },
+  "v": "182729b2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 6
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 7
+   },
+   {
+    "id": "past-simple",
+    "type": "gap",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "id": "ftc-microsoft-b1",
+  "title": "Microsoft, Activision and the FTC",
+  "area": "advocacia",
+  "icon": "🎮",
+  "color": "#efe9f7",
+  "level": "B1",
+  "part": 1,
+  "order": 112,
+  "tags": [
+   "mergers and acquisitions",
+   "M&A",
+   "fusões e aquisições",
+   "antitrust",
+   "competition law",
+   "direito concorrencial",
+   "FTC",
+   "CADE",
+   "CMA",
+   "preliminary injunction",
+   "liminar",
+   "appeal",
+   "cloud gaming",
+   "Microsoft",
+   "Activision Blizzard",
+   "Call of Duty"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ftc-microsoft",
+  "setTitle": "Microsoft, Activision and the FTC",
+  "setSub": {
+   "pt": "FTC v. Microsoft: a compra da Activision Blizzard (2022–2025)",
+   "en": "FTC v. Microsoft: the Activision Blizzard acquisition (2022–2025)"
+  },
+  "v": "ea7b875e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 6
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 7
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ftc-microsoft-b2",
+  "title": "Microsoft, Activision and the FTC",
+  "area": "advocacia",
+  "icon": "🎮",
+  "color": "#efe9f7",
+  "level": "B2",
+  "part": 1,
+  "order": 113,
+  "tags": [
+   "mergers and acquisitions",
+   "M&A",
+   "fusões e aquisições",
+   "antitrust",
+   "competition law",
+   "direito concorrencial",
+   "FTC",
+   "Clayton Act",
+   "vertical merger",
+   "concentração vertical",
+   "foreclosure",
+   "fechamento de mercado",
+   "preliminary injunction",
+   "liminar",
+   "relevant market",
+   "mercado relevante",
+   "Ninth Circuit"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ftc-microsoft",
+  "setTitle": "Microsoft, Activision and the FTC",
+  "setSub": {
+   "pt": "FTC v. Microsoft: a compra da Activision Blizzard (2022–2025)",
+   "en": "FTC v. Microsoft: the Activision Blizzard acquisition (2022–2025)"
+  },
+  "v": "4bfa43cc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ftc-microsoft-c1",
+  "title": "Microsoft, Activision and the FTC",
+  "area": "advocacia",
+  "icon": "🎮",
+  "color": "#efe9f7",
+  "level": "C1",
+  "part": 1,
+  "order": 114,
+  "tags": [
+   "mergers and acquisitions",
+   "M&A",
+   "fusões e aquisições",
+   "antitrust",
+   "competition law",
+   "direito concorrencial",
+   "FTC",
+   "CADE",
+   "CMA",
+   "European Commission",
+   "Clayton Act",
+   "vertical merger",
+   "foreclosure",
+   "behavioral remedies",
+   "remédios comportamentais",
+   "structural remedies",
+   "preliminary injunction",
+   "abuse of discretion",
+   "comparative law",
+   "direito comparado"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ftc-microsoft",
+  "setTitle": "Microsoft, Activision and the FTC",
+  "setSub": {
+   "pt": "FTC v. Microsoft: a compra da Activision Blizzard (2022–2025)",
+   "en": "FTC v. Microsoft: the Activision Blizzard acquisition (2022–2025)"
+  },
+  "v": "81f12f54",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 6
+   }
+  ]
  }
 ];
