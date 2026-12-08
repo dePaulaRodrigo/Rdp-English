@@ -3,6 +3,7 @@ addLesson({
   title:"Patents and Brazil's Supreme Court",
   kind:"reading", set:"patentes-stf", setTitle:"Patents and Brazil's Supreme Court",
   setSub:{pt:"ADI 5529: o STF e a extensão do prazo das patentes (2021)", en:"ADI 5529: the STF and patent term extensions (2021)"},
+  setSum:{pt:"A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.", en:"Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."},
   area:"advocacia", icon:"💊", color:"#efe9f7", level:"B1", part:1, order:102,
   tags:["patents","intellectual property","propriedade intelectual","patente","STF","ADI 5529","INPI","backlog","generic medicines","unconstitutional","utility model"],
   explanation:`

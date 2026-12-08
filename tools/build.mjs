@@ -129,7 +129,7 @@ for (const f of files) {
   catalog.push({
     id: L.id, title: L.title, area: L.area, ...(L.sub ? { sub: L.sub } : {}), icon: L.icon, color: L.color, level: L.level,
     part: L.part, order: L.order, tags: L.tags || [], kw: headingsOf(L.explanation),
-    ...(L.kind ? { kind: L.kind, set: L.set, setTitle: L.setTitle, ...(L.setSub ? { setSub: L.setSub } : {}) } : {}),
+    ...(L.kind ? { kind: L.kind, set: L.set, setTitle: L.setTitle, ...(L.setSub ? { setSub: L.setSub } : {}), ...(L.setSum ? { setSum: L.setSum } : {}) } : {}),
     v: crypto.createHash("sha1").update(src).digest("hex").slice(0, 8),
     // Exercícios de áudio (listen) só entram no catálogo quando todos os áudios existem.
     exercises: L.exercises.filter(e => e._ready).map(e => ({ id: e.id, type: e.type, ...(e.reveal ? { reveal: e.reveal } : {}), ...(e.listen ? { listen: true } : {}),

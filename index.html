@@ -44,6 +44,11 @@ button{font:inherit;cursor:pointer;color:inherit;-webkit-text-fill-color:current
 .brand .logo text{font-family:Lexend,system-ui,sans-serif;font-weight:600;font-size:10px}
 .spacer{flex:1}
 .codepill{font-size:13px;background:rgba(255,255,255,.12);border:0;color:var(--on-top);padding:6px 10px;border-radius:999px;max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hdrlang{flex:none}
+.themebtn{flex:none}
+.codepill{min-width:0;flex:0 1 auto}
+@media (max-width:480px){ .top .in{gap:8px;padding:10px 12px} .brand{font-size:16px;gap:6px} .brand .logo{width:24px;height:32px} .codepill{max-width:30vw;padding:6px 8px} }
+@media (max-width:360px){ .brand .bname{display:none} }
 .themebtn{flex:none;width:34px;height:34px;border:0;border-radius:999px;background:rgba(255,255,255,.12);color:var(--on-top);display:grid;place-items:center;padding:0}
 .themebtn svg{width:18px;height:18px}
 main{max-width:820px;margin:0 auto;padding:20px 16px 120px}
@@ -235,6 +240,8 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 .sethead .pi{font-size:30px;line-height:1}
 .sethead h3{margin:0;font-size:19px}
 .sethead p{margin:4px 0 0}
+.setsum{margin:12px 0 0;line-height:1.65}
+.setpick{margin:14px 0 0;font-weight:600}
 /* busca e lista compacta (08/12/2026) */
 .searchbox{position:relative;margin:2px 0 10px}
 .searchbox svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
@@ -262,6 +269,9 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 .langsw{display:flex;margin-left:auto;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .langsw button{border:0;background:transparent;padding:6px 12px;font-weight:600;font-size:13px;color:var(--muted);cursor:pointer}
 .langsw button.on{background:var(--primary);color:var(--on-primary)}
+.hdrlang{margin-left:0;border-color:rgba(255,255,255,.25)}
+.hdrlang button{color:rgba(255,255,255,.7);padding:5px 9px;font-size:12px}
+.hdrlang button.on{background:#f3eee9;color:#1d1b19}
 /* trilha */
 .tag.okt{background:var(--ok-soft);color:var(--ok)}
 .trailcard{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 18px;margin:0 0 14px}
@@ -307,13 +317,14 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 </head>
 <body>
 <header class="top"><div class="in">
-  <div class="brand" id="brand"><svg class="logo" viewBox="0 0 30 40" aria-hidden="true"><text x="15" y="9" text-anchor="middle" fill="currentColor">word</text><text x="15" y="19.5" text-anchor="middle" fill="currentColor">word</text><text x="15" y="30" text-anchor="middle" fill="#c98a5e">word</text><text x="15" y="40.5" text-anchor="middle" fill="#c98a5e">word</text></svg>Four Words</div>
+  <div class="brand" id="brand"><svg class="logo" viewBox="0 0 30 40" aria-hidden="true"><text x="15" y="9" text-anchor="middle" fill="currentColor">word</text><text x="15" y="19.5" text-anchor="middle" fill="currentColor">word</text><text x="15" y="30" text-anchor="middle" fill="#c98a5e">word</text><text x="15" y="40.5" text-anchor="middle" fill="#c98a5e">word</text></svg><span class="bname">Four Words</span></div>
   <div class="spacer"></div>
   <button class="codepill" id="codepill" hidden></button>
+  <div class="langsw hdrlang" id="hdrLang" role="group"></div>
   <button class="themebtn" id="themeBtn" type="button"></button>
 </div></header>
 <main id="app"></main>
-<footer class="foot"><a href="#conteudo">Conteúdo em inglês</a><a href="#privacidade">Privacidade e termos de uso</a></footer>
+<footer class="foot" id="foot"><a href="#conteudo">Conteúdo em inglês</a><a href="#privacidade">Privacidade e termos de uso</a></footer>
 <div class="sheet" id="sheet"><div class="in">
   <div class="hd"><span id="sheetTitle"></span><span class="spacer"></span><button class="x" id="sheetClear"></button><button class="x" id="sheetClose"></button></div>
   <div class="chips" id="chips"></div>
@@ -327,7 +338,7 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
    TEXTOS DA INTERFACE
    Para acrescentar um idioma: copie o bloco "pt", traduza e acrescente o código em UI_LANGS.
    ============================================================ */
-const UI_LANGS = ["pt"];
+const UI_LANGS = ["pt","en"];
 const UI = { pt:{
   loading:"Carregando…", loadingLesson:"Carregando a lição…",
   loadFail:"Não foi possível carregar a lição. Verifique a conexão com a internet.", retry:"Tentar novamente", back:"Voltar",
@@ -362,12 +373,12 @@ const UI = { pt:{
   searchFound1:"1 lição encontrada.", searchFoundN:"{n} lições encontradas.", searchNone:"Nenhuma lição encontrada para “{q}”.",
   searchTip:"Tente uma palavra só, o nome da estrutura (ex.: present perfect) ou um nível (ex.: B1).", searchNoneLv:"Nenhuma lição neste nível.",
   content:"Conteúdo em inglês", contentSub:"Indicações de conteúdo original em inglês para praticar fora dos exercícios: leitura, áudio e vídeo. Os links levam aos sites oficiais.",
-  pro:"Inglês Profissional", proSub:"Os mesmos tópicos de gramática, com o vocabulário da sua área de atuação. Escolha a sua área e, quando houver, a sua especialidade.",
+  pro:"Inglês Profissional", proSub:"Textos reais da sua área de atuação, cada um em quatro níveis, com exercícios e uma tarefa de escrita. Escolha a sua área e, quando houver, a sua especialidade.",
   soon:"Em preparação", fieldEmpty:"Os exercícios desta área estão em preparação.", general:"Geral", nLesson1:"1 lição", nLessonN:"{n} lições", exDone:"{done} de {total} exercícios feitos",
   tabText:"Texto", tabGlossary:"Glossário", tabWriting:"Escrita", reread:"Reler o texto", textLevel:"Nível do texto:",
   sources:"Fontes", promptTitle:"Prompt para a sua IA", promptHow:"Copie o prompt, cole-o no ChatGPT, no Gemini ou em outra IA e, logo abaixo, cole o seu texto.",
   copyPrompt:"Copiar o prompt", promptCopied:"Prompt copiado.", promptCopyFail:"Não foi possível copiar. Selecione o texto e copie à mão.",
-  chooseTextLevel:"O mesmo texto em quatro níveis. Escolha o seu:",
+  chooseTextLevel:"Escolha o nível do texto:",
   exercises:"Exercícios:", tabExpl:"Explicação", tabPractice:"Prática", tabVocab:"Vocabulário", explLang:"Idioma das explicações",
   correct:"Correto.", answered:"{n} de {total} respondidas", filled:"{n} de {total} preenchidas", check:"Corrigir respostas",
   missingItem1:"Há 1 item sem resposta; ele conta como erro.", missingItemN:"Há {n} itens sem resposta; eles contam como erros.",
@@ -408,9 +419,114 @@ const UI = { pt:{
   allDone:"Você concluiu todas as lições do seu nível. Veja abaixo as lições para revisar.",
   byLevel:"Por nível", lessonsDone:"{done} de {total} lições concluídas", lessonsDone1:"{done} de 1 lição concluída", current:"atual",
   toReview:"Para revisar", toReviewSub:"Lições começadas e ainda não concluídas.", exPassed:"{n} de {total} exercícios com 70% ou mais",
-  behind:"Lições de níveis anteriores ainda não concluídas ({n})", reviewNone:"Nenhuma lição para revisar."
-}};
-function uiLang(){ const l = S.data && S.data.prefs && S.data.prefs.ui; return UI_LANGS.includes(l) ? l : UI_LANGS[0]; }
+  behind:"Lições de níveis anteriores ainda não concluídas ({n})", reviewNone:"Nenhuma lição para revisar.",
+  howToUse:"Como usar:", contentNote:"Os níveis vão de A1 (básico) a C1 (avançado). Os links abrem os sites em outra aba; eles têm regras de privacidade próprias. Lista revisada em {d}.",
+  footContent:"Conteúdo em inglês", footPrivacy:"Privacidade e termos de uso", privacyPtOnly:"", siteLang:"Idioma do site"
+},
+en:{
+  loading:"Loading…", loadingLesson:"Loading the lesson…",
+  loadFail:"The lesson could not be loaded. Check your internet connection.", retry:"Try again", back:"Back",
+  gateTitle:"Practice English with your code", gateSub:"No login and no password: a four-word code keeps your progress.",
+  newHere:"First time here? Start here.", newHereSub:"The site creates your code. Write it down: it is how you get back to your progress, on any device.", orWord:"or",
+  haveCode:"Already have a code?", codePlaceholder:"e.g. piano tiger orbit honey", enter:"Enter", entering:"Entering…",
+  firstTime:"First time?", generate:"Create my code", generating:"Creating…",
+  anyDevice:"The same code works on any device. On shared computers, tap Log out when you finish.",
+  codeWords:"The code has 4 words.", codeNotFound:"Code not found. Check the 4 words.",
+  serverDown:"No connection to the server. Try again in a moment.",
+  tooManyTries:"Too many attempts with codes that do not exist from this connection. Wait an hour and try again.",
+  noNewCodes:"New codes cannot be created right now. Try again later.",
+  offlineCached:"No connection. Using the progress saved on this device.",
+  offlineSaved:"No connection. Your progress was saved on this device and will be sent when the internet is back.",
+  saveRejected:"The server refused your progress. It is still saved on this device.",
+  logoutPending:"No connection: the progress not yet sent stays on this device and will be sent the next time you enter this code here.",
+  newCodeTitle:"This is your code",
+  newCodeSub:"Write it down somewhere safe. It is how you get back to your progress. Anyone with the code can see your session.",
+  copyCode:"Copy code", copy:"Copy", noted:"I wrote it down, continue", copied:"Code copied.", copyFail:"Could not copy. Write the code down.",
+  yourCode:"Your code", logout:"Log out", logoutNote:"After you log out, your progress stays saved with this code.",
+  lessons:"Lessons", lessonsSub:"Grammar practice with the vocabulary of your field.",
+  welcomeTitle:"Welcome to Four Words",
+  welcome1:"Here you practice English grammar with exercises that are corrected instantly. Each lesson has an explanation of the topic, exercises of increasing difficulty and, in many cases, a vocabulary list.",
+  welcome2:"Your progress is saved with your code. With it, you can continue where you left off on any device.",
+  noStatsOn:"This code is no longer included in the statistics.", noStatsOff:"This code is included in the statistics again.",
+  noStatsNote:"Teacher code: its use is not included in the statistics.",
+  themeDark:"Turn on dark mode", themeLight:"Turn on light mode",
+  welcome3:"To improve the exercises, the site records anonymous usage statistics, such as the lessons opened, right and wrong answers and the country of access. These statistics do not store your code or your internet address. Details in Privacy and terms of use, at the bottom of the page.",
+  aboutShow:"About the site", aboutHide:"Hide",
+  daily:"Everyday English", dailySub:"Grammar applied to everyday situations: family, shopping, travel, restaurants and plans.",
+  sortBy:"Sort:", sortBook:"By topic", sortLevel:"By level", otherLevels:"Other",
+  viewBy:"Show:", viewList:"List", viewCards:"Cards", levelF:"Level:", allLevels:"All", groupDone:"{d} of {n} completed",
+  searchPh:"Search for a lesson or topic (e.g. past, did, would)", searchLabel:"Search lessons", searchClear:"Clear the search",
+  searchFound1:"1 lesson found.", searchFoundN:"{n} lessons found.", searchNone:"No lessons found for “{q}”.",
+  searchTip:"Try a single word, the name of the structure (e.g. present perfect) or a level (e.g. B1).", searchNoneLv:"No lessons at this level.",
+  content:"English content", contentSub:"Original content in English to practice outside the exercises: reading, audio and video. The links go to the official websites.",
+  pro:"Professional English", proSub:"Real texts from your field, each in four levels, with exercises and a writing task. Choose your field and, when available, your specialty.",
+  soon:"Coming soon", fieldEmpty:"The exercises for this field are being prepared.", general:"General",
+  nLesson1:"1 lesson", nLessonN:"{n} lessons", exDone:"{done} of {total} exercises done",
+  chooseTextLevel:"Choose the text level:", explLang:"Language", correct:"Correct.",
+  seeProgress:"See progress", yourLevel:"Your level", nextStep:"Next step", continueBtn:"Continue", open:"Open",
+  progSub:"The path suggests the next lesson for your level. It does not lock anything: you can open any lesson.",
+  progRule:"A lesson is complete when each of its exercises has a best score of at least 70%. You move up a level when you complete 80% of the lessons at your current level.",
+  chooseLevel:"Change level:", levelNoteDefault:"Without a placement test, you start at A1. If you have studied English before, choose your level.",
+  levelChosen:"Level changed to {l}.",
+  plTitle:"Placement test",
+  plIntroSub:"An optional grammar test with up to 40 questions from A1 to C1. At the end, you get a suggested level, the lessons to focus on and your next step.",
+  plStep1:"There are five blocks of 8 questions, from easiest to hardest.",
+  plStep2:"Answer without looking anything up. If you do not know, leave it blank: blank questions count as wrong.",
+  plStep3:"You can stop and continue later, on any device.", plStep4:"It takes about 15 minutes.",
+  plStart:"Start the test", plResume:"Continue the test", plBlock:"Block {n} of 5", plAnswered:"{n} of 8 answered",
+  plNextBlock:"Next block", plFinish:"See result", plLeave:"Leave and continue later",
+  plWarnTitle:"From here on, the test will be above your current level.",
+  plWarnSub:"In this block, you got {c} of 8 right. Do you want to continue anyway or stop here?",
+  plContinue:"Continue anyway", plStop:"Stop here and see the result",
+  plResultTitle:"Your result", plSuggested:"Suggested level",
+  plEstimate:"Estimate based on {n} grammar questions, on {date}. It is not a certificate.",
+  plAllPassed:"You did well in every block and have a good command of the grammar in the test. C1 is the highest level the site covers in depth.",
+  plScore:"{c} of 8", plNotTaken:"not taken", plFocus:"Focus on",
+  plFocusSub:"The lessons for the items you got wrong, up to your level, from the most basic to the most advanced.",
+  plFocusNone:"You did not get any item wrong up to your level.",
+  plAccept:"Start at {l}", plAccepted:"Your level is now {l}.", plAcceptedNote:"You are already at {l} based on this result.",
+  plRedo:"Take the test again", plCardTitle:"Find your level",
+  plCardSub:"An optional grammar test of about 15 minutes suggests where to start and what to focus on.",
+  plCardResume:"You have a placement test in progress.", plLast:"Last placement test ({date}): suggested level {l}.",
+  plSeeResult:"See result", plInvite:"Optional: take the placement test (about 15 minutes) to find out where to start.",
+  plInviteBtn:"Take the placement test", plLoadFail:"The test could not be loaded. Check your internet connection.",
+  toNext:"To move up to {next}: complete {need} of the {total} {lv} lessons. {left} to go.",
+  toNext1:"To move up to {next}: complete {need} of the {total} {lv} lessons. 1 to go.",
+  toC2:"To reach C2: complete {need} of the {total} C1 lessons and all C2 lessons.",
+  levelTop:"You are at the highest level of the path.",
+  recTitle:"Recommended next lesson", recSub:"The first lesson at your level that you have not started yet, in book order.",
+  recSubOther:"You have started every lesson at your level. This is the first one not yet started at another level.",
+  recNone:"You have started every lesson on the path.",
+  allDone:"You have completed every lesson at your level. See the lessons to review below.",
+  byLevel:"By level", lessonsDone:"{done} of {total} lessons completed", lessonsDone1:"{done} of 1 lesson completed", current:"current",
+  toReview:"To review", toReviewSub:"Lessons started and not yet completed.", exPassed:"{n} of {total} exercises at 70% or more",
+  behind:"Lessons from earlier levels not yet completed ({n})", reviewNone:"No lessons to review.",
+  howToUse:"How to use:", contentNote:"Levels go from A1 (basic) to C1 (advanced). The links open the websites in another tab; they have their own privacy rules. List reviewed on {d}.",
+  footContent:"English content", footPrivacy:"Privacy and terms of use", privacyPtOnly:"This page is available in Portuguese only.", siteLang:"Site language"
+}
+};
+/* Idioma do site (08/12/2026): um só para a interface e para as lições, escolhido no cabeçalho ou na lição.
+   Fica nos dados do código (prefs.lang) e, antes da entrada, no aparelho (localStorage "fw_lang"). */
+function savedLang(){ try{ return localStorage.getItem("fw_lang"); }catch(e){ return null; } }
+function uiLang(){
+  const pr = (S.data && S.data.prefs) || {};
+  for(const l of [pr.lang, pr.ui, savedLang()]) if(UI_LANGS.includes(l)) return l;
+  return UI_LANGS[0];
+}
+function setLang(l){
+  if(!UI_LANGS.includes(l)) return;
+  try{ localStorage.setItem("fw_lang", l); }catch(e){}
+  if(S.data){ S.data.prefs = Object.assign({}, S.data.prefs, {lang:l}); persist(S.data.prefs); }
+  document.documentElement.lang = l==="en" ? "en" : "pt-BR";
+  track("lang",{l:(S.lesson && location.hash.replace("#","")===S.lesson.id) ? S.lesson.id : "site", g:l});
+  const y = window.scrollY; route(); window.scrollTo(0, y);
+}
+function renderChrome(){
+  const cur = uiLang(), box = $("#hdrLang");
+  if(box){ box.setAttribute("aria-label", t("siteLang")); box.innerHTML = UI_LANGS.map(k=>`<button type="button" data-l="${k}" class="${cur===k?"on":""}" aria-pressed="${cur===k}">${k.toUpperCase()}</button>`).join("");
+    box.querySelectorAll("button").forEach(b=> b.onclick = () => setLang(b.dataset.l)); }
+  const f = $("#foot"); if(f) f.innerHTML = `<a href="#conteudo">${t("footContent")}</a><a href="#privacidade">${t("footPrivacy")}</a>`;
+}
 function t(key, vars){
   let s = (UI[uiLang()]||{})[key] ?? UI.pt[key] ?? key;
   if(vars) for(const k in vars) s = s.split("{"+k+"}").join(vars[k]);
@@ -759,6 +875,8 @@ const LESSON_UI = {
     blank:"Blanc {n}", also:"également accepté", chooseOption:"Choisissez une option", clear:"Effacer", close:"Fermer",
     lessonDoneToast:"Leçon terminée.", levelUpToast:"Félicitations : vous êtes passé au niveau {l}.", concluded:"Terminée"}
 };
+/* A interface em inglês reaproveita os textos de lição em inglês que ainda não estão em UI.en. */
+for(const k in LESSON_UI.en) if(!(k in UI.en)) UI.en[k] = LESSON_UI.en[k];
 const lt = (key, vars) => { const v = (LESSON_UI[S.lang]||{})[key]; if(v==null) return t(key, vars); let r=v; if(vars) for(const k in vars) r = r.split("{"+k+"}").join(vars[k]); return r; };
 const tx = v => v==null ? "" : (typeof v==="string" ? v : (v[S.lang]||v.en||v.pt||""));
 const isBi = v => v && typeof v==="object" && (v.pt||v.en);
@@ -770,7 +888,7 @@ const langSrc = l => l.kind==="reading" ? ((l.exercises||[])[0]||{}).instruction
 function lessonLang(l){
   const avail = langsOf(langSrc(l)), pr = S.data.prefs || {};
   const native = pr.native || "pt";
-  const want = pr.lang || (/^A[12]/.test(l.level) ? native : "en");
+  const want = pr.lang || savedLang() || (/^A[12]/.test(l.level) ? native : "en");
   return avail.includes(want) ? want : (avail.includes(native) ? native : (avail[0] || "en"));
 }
 function toast(msg){ const el=$("#toast"); el.textContent=msg; el.classList.add("on"); clearTimeout(el._h); el._h=setTimeout(()=>el.classList.remove("on"),3200); }
@@ -885,7 +1003,7 @@ function nextStep(){
    TELAS
    ============================================================ */
 function route(){
-  closeSheet(); stopAudio();
+  closeSheet(); stopAudio(); renderChrome();
   const h = location.hash.replace("#","");
   /* lições unidas: o endereço antigo leva à lição nova */
   const MERGED = {"going-to":"will"};
@@ -922,7 +1040,8 @@ function renderPrivacy(){
   const contact = PRIVACY_CONTACT ? `<a href="mailto:${esc(PRIVACY_CONTACT)}">${esc(PRIVACY_CONTACT)}</a>` : "fale diretamente com o professor Rodrigo de Paula";
   app.innerHTML = `
   <div class="card legal" style="max-width:720px;margin:24px auto">
-    <h1>Privacidade e termos de uso</h1>
+    ${t("privacyPtOnly") ? `<p class="small" lang="en" style="background:var(--soft);padding:10px 14px;border-radius:10px">${t("privacyPtOnly")}</p>` : ""}
+    <h1 lang="pt-BR">Privacidade e termos de uso</h1>
     <p class="small muted">Última atualização: ${PRIVACY_UPDATED}</p>
     <p>O Four Words é um site gratuito de exercícios de inglês, mantido pelo professor Rodrigo de Paula. Ele foi feito para guardar o mínimo possível sobre quem o usa: não há cadastro, e o site não pede nome, e-mail, telefone nem idade.</p>
     <h2>O que o site guarda</h2>
@@ -962,19 +1081,20 @@ function renderContent(){
     <section class="card sec" id="c-${esc(sec.id)}">
       <h2><span aria-hidden="true">${sec.icon}</span>${esc(sec.title)}</h2>
       <p>${esc(sec.intro)}</p>
-      <p class="how"><b>Como usar:</b> ${esc(sec.how)}</p>
+      <p class="how"><b>${t("howToUse")}</b> ${esc(sec.how)}</p>
       <ul>${sec.items.map(it => `<li>${it.url ? `<a class="nm" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" lang="en">${esc(it.name)}</a>` : `<span class="nm" lang="en"><b>${esc(it.name)}</b></span>`}<span class="lv">${esc(it.level)}</span><div class="small muted">${esc(it.note)}</div></li>`).join("")}</ul>
     </section>`).join("");
   app.innerHTML = `
   <div class="cur">
     <div class="card"><h1>${t("content")}</h1><p>${t("contentSub")}</p>
-      <p class="small muted">Os níveis vão de A1 (básico) a C1 (avançado). Os links abrem os sites em outra aba; eles têm regras de privacidade próprias. Lista revisada em ${CURATED_UPDATED || ""}.</p></div>
+      <p class="small muted">${t("contentNote",{d:CURATED_UPDATED || ""})}</p></div>
     ${secs || `<div class="card sec"><p class="muted">${t("soon")}.</p></div>`}
     <div class="row" style="margin:22px 0"><button class="btn" id="curBack">${t("back")}</button></div>
   </div>`;
   $("#curBack").onclick = () => { location.hash = ""; };
 }
 function setHeader(){
+  renderChrome();
   const p = $("#codepill");
   if(S.code){ p.hidden=false; p.textContent="🔑 "+S.code; } else p.hidden=true;
 }
@@ -1461,8 +1581,9 @@ function renderField(f){
     const plain = arr.filter(l=>!l.set), sets = [...new Set(arr.filter(l=>l.set).map(l=>l.set))];
     return (plain.length ? `<div class="grid">${plain.map(lessonCard).join("")}</div>` : "")
       + sets.map(id => { const ls = setOf(arr.find(l=>l.set===id)); const h = ls[0];
-          return `<div class="card setcard"><div class="sethead"><span class="pi">${h.icon}</span><div><h3>${esc(h.setTitle||h.title)}</h3>${h.setSub?`<p class="small muted">${esc(tx(h.setSub))}</p>`:""}</div></div>
-            <p class="small muted" style="margin:8px 0 0">${t("chooseTextLevel")}</p><div class="llist">${ls.map(x=>lessonRow(x, "")).join("")}</div></div>`; }).join("");
+          return `<div class="card setcard"><div class="sethead"><span class="pi">${h.icon}</span><div><h3>${esc(h.setTitle||h.title)}</h3>${h.setSub?`<p class="small muted">${esc(txUI(h.setSub))}</p>`:""}</div></div>
+            ${h.setSum?`<p class="setsum">${esc(txUI(h.setSum))}</p>`:""}
+            <p class="setpick">${t("chooseTextLevel")}</p><div class="llist">${ls.map(x=>lessonRow(x, "")).join("")}</div></div>`; }).join("");
   };
   let body;
   if(!ls.length) body = `<p class="muted">${t("fieldEmpty")}</p>`;
@@ -1497,6 +1618,7 @@ function lessonNav(l, cls){
 /* ---------- Leituras do Inglês Profissional (08/12/2026) ----------
    Um texto em quatro versões (A2–C1), cada versão numa lição própria com o mesmo "set".
    Abas: Texto (explanation, em inglês), Prática, Glossário (vocab) e Escrita (writing: tarefa e prompt para IA). */
+const txUI = v => v==null ? "" : (typeof v==="string" ? v : (v[uiLang()] || v.pt || v.en || ""));
 const setOf = l => CATALOG.filter(x=>x.set && x.set===l.set).sort((a,b)=> CEFR.indexOf(a.level)-CEFR.indexOf(b.level));
 function levelSwitch(l){
   const sib = setOf(l); if(sib.length<2) return "";
@@ -1552,7 +1674,7 @@ function renderLesson(){
   $("#back").onclick = () => { S.home = fieldOf(l.area) ? "pro" : "daily"; location.hash=""; };
   const bf = $("#backField"); if(bf) bf.onclick = () => { location.hash = "area/"+l.area; };
   app.querySelectorAll(".tab").forEach(b=> b.onclick=()=>{ if(S.tab!==b.dataset.t) track("tab",{l:l.id, d:b.dataset.t}); S.tab=b.dataset.t; closeSheet(); renderLesson(); });
-  app.querySelectorAll(".langsw button").forEach(b=> b.onclick=()=>{ S.data.prefs = Object.assign({}, S.data.prefs, {lang:b.dataset.l}); persist(S.data.prefs); track("lang",{l:l.id, g:b.dataset.l}); const y=window.scrollY; renderLesson(); window.scrollTo(0,y); });
+  app.querySelectorAll(".metarow .langsw button").forEach(b=> b.onclick=()=> setLang(b.dataset.l));
   app.querySelectorAll(".pg").forEach(b=> b.onclick=()=>{ S.ex=+b.dataset.i; closeSheet(); renderLesson(); window.scrollTo(0,0); });
   app.querySelectorAll(".lvsw [data-go]").forEach(b=> b.onclick=()=>{ track("home",{d:"text-level-"+b.dataset.lv}); location.hash = b.dataset.go; });
   const cp = $("#copyPrompt"); if(cp) cp.onclick = () => {

@@ -3,6 +3,7 @@ addLesson({
   title:"Microsoft, Activision and the FTC",
   kind:"reading", set:"ftc-microsoft", setTitle:"Microsoft, Activision and the FTC",
   setSub:{pt:"FTC v. Microsoft: a compra da Activision Blizzard (2022–2025)", en:"FTC v. Microsoft: the Activision Blizzard acquisition (2022–2025)"},
+  setSum:{pt:"Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.", en:"In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."},
   area:"advocacia", icon:"🎮", color:"#efe9f7", level:"C1", part:1, order:114,
   tags:["mergers and acquisitions","M&A","fusões e aquisições","antitrust","competition law","direito concorrencial","FTC","CADE","CMA","European Commission","Clayton Act","vertical merger","foreclosure","behavioral remedies","remédios comportamentais","structural remedies","preliminary injunction","abuse of discretion","comparative law","direito comparado"],
   explanation:`
