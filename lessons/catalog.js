@@ -18,6 +18,16 @@ const CATALOG = [
    "days and months",
    "travel"
   ],
+  "kw": [
+   "Nacionalidades e idiomas",
+   "Nacionalidade × idioma",
+   "Outros casos",
+   "Mais casos",
+   "Nationalities and languages",
+   "Nationality × language",
+   "Other cases",
+   "More cases"
+  ],
   "v": "e04dcd83",
   "exercises": [
    {
@@ -61,6 +71,24 @@ const CATALOG = [
    "math",
    "market",
    "birthdays"
+  ],
+  "kw": [
+   "Números cardinais",
+   "Casas decimais",
+   "Preços",
+   "Onzecentos",
+   "Anos",
+   "Números ordinais",
+   "Datas",
+   "Matemática",
+   "Cardinal numbers",
+   "Decimals",
+   "Prices",
+   "Hundreds for thousands",
+   "Years",
+   "Ordinal numbers",
+   "Dates",
+   "Math"
   ],
   "v": "0a37fdbc",
   "exercises": [
@@ -106,6 +134,18 @@ const CATALOG = [
    "market",
    "home"
   ],
+  "kw": [
+   "Singular e plural",
+   "Plurais irregulares",
+   "O plural genérico",
+   "Substantivos com -ER e -OR",
+   "Contáveis e incontáveis",
+   "Singular and plural",
+   "Irregular plurals",
+   "The generic plural",
+   "Nouns with -ER and -OR",
+   "Countable and uncountable"
+  ],
   "v": "ced9b08f",
   "exercises": [
    {
@@ -150,6 +190,18 @@ const CATALOG = [
    "neighborhood",
    "directions"
   ],
+  "kw": [
+   "A ou AN: o que conta é o som",
+   "Quando usar A / AN",
+   "Quando usar THE",
+   "Quando NÃO usar artigo",
+   "Preposição + artigo",
+   "A or AN: the sound is what counts",
+   "When to use A / AN",
+   "When to use THE",
+   "When NOT to use an article",
+   "Preposition + article"
+  ],
   "v": "3900efb0",
   "exercises": [
    {
@@ -193,6 +245,16 @@ const CATALOG = [
    "it's",
    "family"
   ],
+  "kw": [
+   "O sujeito é obrigatório",
+   "A ordem da frase",
+   "Adjetivos possessivos",
+   "Palavras com o mesmo som",
+   "The subject is required",
+   "Word order",
+   "Possessive adjectives",
+   "Words that sound the same"
+  ],
   "v": "5b90880f",
   "exercises": [
    {
@@ -233,6 +295,16 @@ const CATALOG = [
    "of",
    "family tree",
    "belongings"
+  ],
+  "kw": [
+   "Onde vai o apóstrofo",
+   "Dois donos",
+   "'S sem o substantivo",
+   "'S ou OF?",
+   "Where the apostrophe goes",
+   "Two owners",
+   "'S without the noun",
+   "'S or OF?"
   ],
   "v": "64b5cf6f",
   "exercises": [
@@ -277,6 +349,18 @@ const CATALOG = [
    "one",
    "shopping"
   ],
+  "kw": [
+   "Com o substantivo ou sozinhos",
+   "No tempo",
+   "Apresentações e telefone",
+   "Retomar e anunciar",
+   "Expressões",
+   "With a noun or alone",
+   "In time",
+   "Introductions and the phone",
+   "Referring back and forward",
+   "Expressions"
+  ],
   "v": "44244263",
   "exercises": [
    {
@@ -320,6 +404,20 @@ const CATALOG = [
    "mine",
    "hobbies"
   ],
+  "kw": [
+   "Quando usar o reflexivo",
+   "Verbos que NÃO são reflexivos em inglês",
+   "Ênfase: \"eu mesmo\"",
+   "BY + reflexivo = sozinho",
+   "Reflexivo × EACH OTHER",
+   "Pronomes possessivos",
+   "When to use a reflexive",
+   "Verbs that are NOT reflexive in English",
+   "Emphasis",
+   "BY + reflexive = alone",
+   "Reflexive × EACH OTHER",
+   "Possessive pronouns"
+  ],
   "v": "7e1ae0ee",
   "exercises": [
    {
@@ -362,6 +460,13 @@ const CATALOG = [
    "relative clauses",
    "lost and found",
    "family"
+  ],
+  "kw": [
+   "WHOSE em perguntas: \"de quem\"",
+   "WHOSE ligando frases: \"cujo\"",
+   "WHOM (formal)",
+   "WHOSE in questions",
+   "WHOSE joining sentences"
   ],
   "v": "77115123",
   "exercises": [
@@ -407,6 +512,21 @@ const CATALOG = [
    "subject questions",
    "meeting people"
   ],
+  "kw": [
+   "WHAT × WHICH",
+   "HOW + adjetivo",
+   "Como é × como está",
+   "A ordem da pergunta",
+   "Pergunta sobre o sujeito: sem DO",
+   "Preposição no fim",
+   "Pergunta indireta",
+   "HOW + adjective",
+   "What is it like × how is it",
+   "Word order",
+   "Subject questions: no DO",
+   "Prepositions at the end",
+   "Indirect questions"
+  ],
   "v": "fe7d1bbe",
   "exercises": [
    {
@@ -451,6 +571,12 @@ const CATALOG = [
    "introductions",
    "family"
   ],
+  "kw": [
+   "\"Ter\" e \"estar com\" em inglês",
+   "Pergunta e resposta curta",
+   "Where Portuguese uses \"ter\" or \"estar com\"",
+   "Questions and short answers"
+  ],
   "v": "d8e2ff40",
   "exercises": [
    {
@@ -493,6 +619,17 @@ const CATALOG = [
    "will be",
    "last weekend",
    "memories"
+  ],
+  "kw": [
+   "Negativa, pergunta e resposta curta",
+   "Nascer = BE BORN",
+   "Expressões de passado",
+   "There was, there were",
+   "O futuro do To Be",
+   "Negatives, questions and short answers",
+   "BE BORN",
+   "Past time expressions",
+   "To Be in the future"
   ],
   "v": "ca65f42a",
   "exercises": [
@@ -538,6 +675,14 @@ const CATALOG = [
    "neighborhood",
    "city"
   ],
+  "kw": [
+   "There be × have",
+   "There is × is",
+   "Negativa, pergunta e resposta curta",
+   "Outros tempos",
+   "Negatives, questions and short answers",
+   "Other tenses"
+  ],
   "v": "054375d5",
   "exercises": [
    {
@@ -574,6 +719,11 @@ const CATALOG = [
   "part": 2,
   "order": 14,
   "tags": [],
+  "kw": [
+   "THERE BE changes tense like any verb",
+   "Agreement",
+   "Dynamic HAVE"
+  ],
   "v": "bd3b4987",
   "exercises": [
    {
@@ -605,6 +755,12 @@ const CATALOG = [
    "existence",
    "customs",
    "curiosities"
+  ],
+  "kw": [
+   "EXIST × THERE BE",
+   "There is no such thing as…",
+   "BE A THING — \"isso existe?\"",
+   "BE A THING"
   ],
   "v": "d15a21b3",
   "exercises": [
@@ -649,6 +805,14 @@ const CATALOG = [
    "routine",
    "commute"
   ],
+  "kw": [
+   "Afirmativa: o S da terceira pessoa",
+   "Negativa e pergunta: DO e DOES",
+   "Advérbios de frequência",
+   "Affirmative: third person S",
+   "Negatives and questions: DO and DOES",
+   "Frequency adverbs"
+  ],
   "v": "c60096da",
   "exercises": [
    {
@@ -692,6 +856,7 @@ const CATALOG = [
    "instructions",
    "recipes"
   ],
+  "kw": [],
   "v": "60969cb4",
   "exercises": [
    {
@@ -729,6 +894,15 @@ const CATALOG = [
    "present simple vs continuous",
    "right now",
    "home"
+  ],
+  "kw": [
+   "A grafia do -ING",
+   "Present Simple × Present Continuous",
+   "Verbos de estado",
+   "Being: \"estar sendo\"",
+   "-ING spelling",
+   "Stative verbs",
+   "Being"
   ],
   "v": "e930b96e",
   "exercises": [
@@ -773,6 +947,18 @@ const CATALOG = [
    "guests",
    "restaurant"
   ],
+  "kw": [
+   "Posse — \"ter\"",
+   "Consumir — comer ou beber",
+   "Experiências e eventos",
+   "Receber visitas — HAVE SOMEONE OVER",
+   "Cuidado: o nosso \"tomar\"",
+   "Possession",
+   "Eating and drinking",
+   "Experiences and events",
+   "Guests — HAVE SOMEONE OVER",
+   "Careful: Portuguese \"tomar\""
+  ],
   "v": "966ccf70",
   "exercises": [
    {
@@ -816,6 +1002,16 @@ const CATALOG = [
    "family",
    "belongings"
   ],
+  "kw": [
+   "Mesmo sentido: posse",
+   "Negativa, pergunta e resposta curta",
+   "Onde o HAVE GOT não entra",
+   "HAVE GOT TO = have to",
+   "Got × gotten",
+   "Same meaning: possession",
+   "Negatives, questions and short answers",
+   "Where HAVE GOT does not work"
+  ],
   "v": "3bb3b705",
   "exercises": [
    {
@@ -858,6 +1054,16 @@ const CATALOG = [
    "did",
    "a past trip",
    "travel"
+  ],
+  "kw": [
+   "Regulares: -ED",
+   "A pronúncia do -ED",
+   "Irregulares mais comuns",
+   "Negativa e pergunta: DID",
+   "Regular verbs: -ED",
+   "Pronouncing -ED",
+   "Common irregular verbs",
+   "Negatives and questions: DID"
   ],
   "v": "32bb9a61",
   "exercises": [
@@ -903,6 +1109,13 @@ const CATALOG = [
    "interrupted actions",
    "commute"
   ],
+  "kw": [
+   "WHEN × WHILE",
+   "Negativa e pergunta",
+   "Cuidado: nem todo \"estava\" é -ING",
+   "Negatives and questions",
+   "Careful: not every \"estava\" is -ING"
+  ],
   "v": "ab89982d",
   "exercises": [
    {
@@ -946,6 +1159,17 @@ const CATALOG = [
    "childhood",
    "nostalgia"
   ],
+  "kw": [
+   "Negativa e pergunta",
+   "Used to só existe no passado",
+   "Not … anymore / no longer",
+   "WOULD para hábitos do passado",
+   "Os três WOULDs mais comuns",
+   "Negatives and questions",
+   "Used to is past only",
+   "WOULD for past habits",
+   "The three most common WOULDs"
+  ],
   "v": "b77b25a4",
   "exercises": [
    {
@@ -987,6 +1211,16 @@ const CATALOG = [
    "-ing after prepositions",
    "moving abroad",
    "adaptation"
+  ],
+  "kw": [
+   "BE USED TO = estar acostumado",
+   "GET USED TO = se acostumar",
+   "Não confunda",
+   "Cuidado: BE USED TO + verbo normal",
+   "BE USED TO = be accustomed to",
+   "GET USED TO = become accustomed to",
+   "Don't mix them up",
+   "Careful: BE USED TO + base verb"
   ],
   "v": "779792f4",
   "exercises": [
@@ -1030,6 +1264,16 @@ const CATALOG = [
    "'d had or would",
    "travel problems"
   ],
+  "kw": [
+   "Pergunta e resposta curta",
+   "Palavras que acompanham",
+   "WHEN muda o sentido",
+   "'D: HAD ou WOULD?",
+   "Questions and short answers",
+   "Common time words",
+   "WHEN changes the meaning",
+   "'D: HAD or WOULD?"
+  ],
   "v": "10ad6e09",
   "exercises": [
    {
@@ -1072,6 +1316,9 @@ const CATALOG = [
    "how long",
    "travel problems"
   ],
+  "kw": [
+   "Past Perfect × Past Perfect Continuous"
+  ],
   "v": "662e5eac",
   "exercises": [
    {
@@ -1112,6 +1359,17 @@ const CATALOG = [
    "been vs gone",
    "life experiences",
    "travel"
+  ],
+  "kw": [
+   "Como se forma",
+   "Past Simple × Present Perfect",
+   "Os usos",
+   "Ever, never, already, yet, just, still",
+   "Been × gone",
+   "Superlativo e \"primeira vez\"",
+   "How to form it",
+   "The uses",
+   "Superlatives and \"the first time\""
   ],
   "v": "2d7f6ed0",
   "exercises": [
@@ -1156,6 +1414,12 @@ const CATALOG = [
    "it's / its",
    "who's / whose"
   ],
+  "kw": [
+   "Como descobrir",
+   "Depois de pronome",
+   "How to tell",
+   "After a pronoun"
+  ],
   "v": "e4b71da4",
   "exercises": [
    {
@@ -1194,6 +1458,16 @@ const CATALOG = [
    "present perfect",
    "family",
    "work"
+  ],
+  "kw": [
+   "FOR = há, durante (um período)",
+   "SINCE = desde (um ponto de partida)",
+   "AGO = atrás",
+   "O \"há\" do português",
+   "FOR + a period",
+   "SINCE + a starting point",
+   "AGO = back from now",
+   "The Portuguese \"há\""
   ],
   "v": "6183a90a",
   "exercises": [
@@ -1237,6 +1511,13 @@ const CATALOG = [
    "how long",
    "hobbies",
    "projects"
+  ],
+  "kw": [
+   "Usos",
+   "Present Perfect × Present Perfect Continuous",
+   "Cuidado: \"estou … há\"",
+   "Uses",
+   "Careful: \"estou … há\""
   ],
   "v": "77f9740f",
   "exercises": [
@@ -1284,6 +1565,23 @@ const CATALOG = [
    "plans",
    "restaurant"
   ],
+  "kw": [
+   "WILL",
+   "GOING TO",
+   "PRESENT CONTINUOUS",
+   "Qual escolher",
+   "A posição de probably",
+   "Sem futuro depois de WHEN",
+   "WAS GOING TO = ia",
+   "BE ABOUT TO ≃ estar prestes a",
+   "Ofertas: should no inglês americano",
+   "Which one to choose",
+   "Where probably goes",
+   "No future after WHEN",
+   "WAS GOING TO",
+   "BE ABOUT TO",
+   "Offers: should in American English"
+  ],
   "v": "f21090b2",
   "exercises": [
    {
@@ -1326,6 +1624,14 @@ const CATALOG = [
    "this time next week",
    "polite questions",
    "planning a trip"
+  ],
+  "kw": [
+   "Perguntas educadas",
+   "Cuidado com o gerundismo",
+   "Future Perfect: WILL HAVE + particípio",
+   "Polite questions",
+   "Careful with \"gerundismo\"",
+   "Future Perfect: WILL HAVE + past participle"
   ],
   "v": "335e066c",
   "exercises": [
@@ -1370,6 +1676,16 @@ const CATALOG = [
    "can see",
    "skills",
    "hobbies"
+  ],
+  "kw": [
+   "CAN é modal",
+   "Com os sentidos",
+   "Pronúncia: CAN × CAN'T",
+   "Expressões com CAN'T",
+   "CAN is a modal",
+   "With the senses",
+   "Pronunciation: CAN × CAN'T",
+   "Expressions with CAN'T"
   ],
   "v": "a084f63b",
   "exercises": [
@@ -1416,6 +1732,18 @@ const CATALOG = [
    "childhood",
    "hotel"
   ],
+  "kw": [
+   "O passado de CAN",
+   "Pedidos educados",
+   "\"Poderia\": possibilidade e sugestão",
+   "Os quatro COULDs",
+   "Regras de modal",
+   "The past of CAN",
+   "Polite requests",
+   "Possibility and suggestions",
+   "The four COULDs",
+   "Modal rules"
+  ],
   "v": "962ec9eb",
   "exercises": [
    {
@@ -1457,6 +1785,12 @@ const CATALOG = [
    "managed to",
    "was able to",
    "personal goals"
+  ],
+  "kw": [
+   "Quando o BE ABLE TO é obrigatório",
+   "Conquista numa ocasião: WAS ABLE TO / MANAGED TO",
+   "When BE ABLE TO is required",
+   "Achievement on one occasion: WAS ABLE TO / MANAGED TO"
   ],
   "v": "8be8ea88",
   "exercises": [
@@ -1502,6 +1836,16 @@ const CATALOG = [
    "obligation",
    "travel rules"
   ],
+  "kw": [
+   "HAVE TO = ter que",
+   "MUST",
+   "NEED TO = precisar",
+   "MUSTN'T × DON'T HAVE TO",
+   "Cuidado: o nosso \"deve\"",
+   "HAVE TO",
+   "NEED TO",
+   "Careful: Portuguese \"deve\""
+  ],
   "v": "765a7583",
   "exercises": [
    {
@@ -1544,6 +1888,7 @@ const CATALOG = [
    "travel rules",
    "plans"
   ],
+  "kw": [],
   "v": "a0903f0f",
   "exercises": [
    {
@@ -1584,6 +1929,16 @@ const CATALOG = [
    "deduction",
    "advice",
    "planning a trip"
+  ],
+  "kw": [
+   "As regras",
+   "Cada modal",
+   "Dedução no presente",
+   "Negativas",
+   "The rules",
+   "Each modal",
+   "Deduction in the present",
+   "Negatives"
   ],
   "v": "2786e31f",
   "exercises": [
@@ -1627,6 +1982,7 @@ const CATALOG = [
    "'d better",
    "choosing a restaurant"
   ],
+  "kw": [],
   "v": "cfebc76e",
   "exercises": [
    {
@@ -1666,6 +2022,20 @@ const CATALOG = [
    "needn't have",
    "past deduction",
    "regrets"
+  ],
+  "kw": [
+   "Arrependimento e crítica",
+   "Dedução sobre o passado",
+   "Os dois sentidos de COULD HAVE",
+   "SHOULD HAVE × MUST HAVE",
+   "DIDN'T NEED TO × NEEDN'T HAVE",
+   "Na fala",
+   "Cuidado: o nosso \"devia ter\"",
+   "Regrets and criticism",
+   "Deduction about the past",
+   "The two meanings of COULD HAVE",
+   "In speech",
+   "Careful: Portuguese \"devia ter\""
   ],
   "v": "913e66ec",
   "exercises": [
@@ -1710,6 +2080,20 @@ const CATALOG = [
    "nationalities",
    "-ish",
    "describing home and city"
+  ],
+  "kw": [
+   "O adjetivo vem antes",
+   "Depois do verbo",
+   "Vários adjetivos",
+   "Substantivo como adjetivo",
+   "As exceções: adjetivo depois",
+   "Outros casos",
+   "The adjective comes first",
+   "After the verb",
+   "Several adjectives",
+   "Nouns as adjectives",
+   "The exceptions: adjective after",
+   "Other cases"
   ],
   "v": "8a8a4b27",
   "exercises": [
@@ -1757,6 +2141,18 @@ const CATALOG = [
    "pretty",
    "hobbies and sports"
   ],
+  "kw": [
+   "-LY = -mente",
+   "Sem -LY",
+   "Cuidado: o -LY muda o sentido",
+   "Adjetivos em -LY",
+   "Onde fica",
+   "-LY",
+   "Without -LY",
+   "Careful: -LY changes the meaning",
+   "Adjectives ending in -LY",
+   "Position"
+  ],
   "v": "422bbbcf",
   "exercises": [
    {
@@ -1801,6 +2197,14 @@ const CATALOG = [
    "suffixes",
    "reviews"
   ],
+  "kw": [
+   "Verbos de ligação pedem adjetivo",
+   "WELL também é adjetivo",
+   "Famílias de palavras",
+   "Linking verbs take adjectives",
+   "WELL is also an adjective",
+   "Word families"
+  ],
   "v": "37cf4787",
   "exercises": [
    {
@@ -1844,6 +2248,14 @@ const CATALOG = [
    "tired of",
    "pronunciation of -ed",
    "movies books music"
+  ],
+  "kw": [
+   "Os pares mais comuns",
+   "As preposições do -ED",
+   "Pronúncia do -ED",
+   "The most common pairs",
+   "Prepositions after -ED",
+   "Pronouncing -ED"
   ],
   "v": "10f38d12",
   "exercises": [
@@ -1892,6 +2304,18 @@ const CATALOG = [
    "fewer",
    "countries and cities"
   ],
+  "kw": [
+   "Comparativo: -ER ou MORE + THAN",
+   "Superlativo: THE -EST ou THE MOST",
+   "A ortografia",
+   "Irregulares",
+   "Outras comparações",
+   "Comparative: -ER or MORE + THAN",
+   "Superlative: THE -EST or THE MOST",
+   "Spelling",
+   "Irregulars",
+   "Other comparisons"
+  ],
   "v": "87f3bbb6",
   "exercises": [
    {
@@ -1933,6 +2357,16 @@ const CATALOG = [
    "the more the merrier",
    "word order",
    "habits and study"
+  ],
+  "kw": [
+   "A versão curta",
+   "A ordem das palavras",
+   "Com LESS e FEWER",
+   "Sem o verbo BE",
+   "The short version",
+   "Word order",
+   "With LESS and FEWER",
+   "Without BE"
   ],
   "v": "3edf1840",
   "exercises": [
@@ -1981,6 +2415,17 @@ const CATALOG = [
    "such as",
    "memorable trip"
   ],
+  "kw": [
+   "TOO + adjetivo + TO = impossível",
+   "SO × SUCH",
+   "Com consequência: SO / SUCH … (THAT)",
+   "Quantidades",
+   "Expressões",
+   "TOO + adjective + TO = impossible",
+   "With a result: SO / SUCH … (THAT)",
+   "Quantities",
+   "Expressions"
+  ],
   "v": "e6aa465f",
   "exercises": [
    {
@@ -2027,6 +2472,15 @@ const CATALOG = [
    "fair enough",
    "money and time for a trip"
   ],
+  "kw": [
+   "A posição: a regra que mais confunde",
+   "Com TO e FOR",
+   "ENOUGH sozinho",
+   "NOT … ENOUGH × TOO",
+   "Position: the most confusing rule",
+   "With TO and FOR",
+   "ENOUGH alone"
+  ],
   "v": "67433e3e",
   "exercises": [
    {
@@ -2071,6 +2525,20 @@ const CATALOG = [
    "mother-in-law",
    "log in vs login",
    "house and city"
+  ],
+  "kw": [
+   "Junto, separado ou com hífen",
+   "O plural vai na palavra principal",
+   "-ING + substantivo = finalidade",
+   "Verbo separado, substantivo junto",
+   "Número + substantivo: hífen e sem plural",
+   "Outros tipos",
+   "One word, two words or hyphen",
+   "The plural goes on the main word",
+   "-ING + noun = purpose",
+   "Verb apart, noun together",
+   "Number + noun: hyphen and no plural",
+   "Other types"
   ],
   "v": "d1a2b302",
   "exercises": [
@@ -2118,6 +2586,19 @@ const CATALOG = [
    "advice",
    "news",
    "at the supermarket"
+  ],
+  "kw": [
+   "Contável × incontável",
+   "How much × how many",
+   "Incontáveis que surpreendem",
+   "Como contar um incontável",
+   "Mesma palavra, outro sentido",
+   "Cuidado: o nosso \"muito\"",
+   "Countable × uncountable",
+   "Surprising uncountables",
+   "Counting uncountables",
+   "Same word, different meaning",
+   "Careful: Portuguese \"muito\""
   ],
   "v": "faddf957",
   "exercises": [
@@ -2169,6 +2650,13 @@ const CATALOG = [
    "double negative",
    "kitchen and pantry"
   ],
+  "kw": [
+   "Some, any, no, none",
+   "Os compostos",
+   "Só uma negação",
+   "Compounds",
+   "Only one negative"
+  ],
   "v": "c221422d",
   "exercises": [
    {
@@ -2215,6 +2703,16 @@ const CATALOG = [
    "neither do I",
    "either at the end",
    "choosing a restaurant or hotel"
+  ],
+  "kw": [
+   "As estruturas",
+   "Com OF",
+   "A posição de BOTH",
+   "Concordar: eu também, eu também não",
+   "The structures",
+   "With OF",
+   "Position of BOTH",
+   "Agreeing: me too, me neither"
   ],
   "v": "071bfd6c",
   "exercises": [
@@ -2263,6 +2761,21 @@ const CATALOG = [
    "everything",
    "family routine"
   ],
+  "kw": [
+   "EVERY = todo, cada (o grupo como conjunto)",
+   "EACH = cada (um por um)",
+   "Intervalos",
+   "ALL = todos, tudo",
+   "WHOLE = inteiro",
+   "EVERY DAY × ALL DAY",
+   "EVERYONE e EVERYTHING",
+   "EVERY (the group as a whole)",
+   "EACH (one by one)",
+   "Intervals",
+   "ALL",
+   "WHOLE",
+   "EVERYONE and EVERYTHING"
+  ],
   "v": "6c6f633b",
   "exercises": [
    {
@@ -2305,6 +2818,12 @@ const CATALOG = [
    "the others",
    "shopping"
   ],
+  "kw": [
+   "Sozinhos, sem o substantivo",
+   "Expressões",
+   "On their own, without the noun",
+   "Expressions"
+  ],
   "v": "cf47b657",
   "exercises": [
    {
@@ -2343,6 +2862,7 @@ const CATALOG = [
    "the majority",
    "family routine"
   ],
+  "kw": [],
   "v": "729992e5",
   "exercises": [
    {
@@ -2381,6 +2901,14 @@ const CATALOG = [
    "by vs until",
    "on time vs in time",
    "schedules and birthdays"
+  ],
+  "kw": [
+   "Quando o dia aparece, ele manda",
+   "Sem preposição",
+   "Outros casos",
+   "When the day appears, it wins",
+   "No preposition",
+   "Other cases"
   ],
   "v": "c2eabe63",
   "exercises": [
@@ -2430,6 +2958,21 @@ const CATALOG = [
    "to vs for",
    "directions"
   ],
+  "kw": [
+   "Arrive in × arrive at",
+   "Go to… e go sem TO",
+   "Transporte",
+   "Posição",
+   "Movimento",
+   "To × for (finalidade)",
+   "Outras preposições do dia a dia",
+   "Go to… and go without TO",
+   "Transportation",
+   "Position",
+   "Movement",
+   "To × for (purpose)",
+   "Other everyday prepositions"
+  ],
   "v": "61820249",
   "exercises": [
    {
@@ -2477,6 +3020,18 @@ const CATALOG = [
    "likely",
    "family resemblance"
   ],
+  "kw": [
+   "LOOK × LOOK LIKE",
+   "Três perguntas diferentes",
+   "Os verbos dos sentidos",
+   "FEEL LIKE = estar com vontade de",
+   "LIKE × AS",
+   "A família de LIKE",
+   "Three different questions",
+   "Sense verbs",
+   "FEEL LIKE = want",
+   "The LIKE family"
+  ],
   "v": "b309a005",
   "exercises": [
    {
@@ -2522,6 +3077,20 @@ const CATALOG = [
    "decided not to",
    "to = para",
    "hobbies"
+  ],
+  "kw": [
+   "Verbos que pedem TO",
+   "Verbos que pedem -ING",
+   "Os dois, sem mudar o sentido",
+   "A negativa",
+   "TO = para (finalidade)",
+   "Cuidado: \"quero que você…\"",
+   "Verbs followed by TO",
+   "Verbs followed by -ING",
+   "Both, with no change in meaning",
+   "Negatives",
+   "TO for purpose",
+   "Careful: \"quero que você…\""
   ],
   "v": "1ab43516",
   "exercises": [
@@ -2569,6 +3138,13 @@ const CATALOG = [
    "see him cross / crossing",
    "habits and memories"
   ],
+  "kw": [
+   "Verbo + pessoa + TO",
+   "Verbos dos sentidos + objeto + verbo",
+   "Like to × like -ING",
+   "Verb + person + TO",
+   "Sense verbs + object + verb"
+  ],
   "v": "eb36173e",
   "exercises": [
    {
@@ -2613,6 +3189,16 @@ const CATALOG = [
    "to as a preposition",
    "-ing as subject",
    "interests and plans"
+  ],
+  "kw": [
+   "Expressões comuns",
+   "O TO que é preposição",
+   "-ING como sujeito",
+   "Os usos do -ING",
+   "Common expressions",
+   "When TO is a preposition",
+   "-ING as a subject",
+   "Uses of -ING"
   ],
   "v": "b72b834a",
   "exercises": [
@@ -2661,6 +3247,17 @@ const CATALOG = [
    "it's getting late",
    "commute"
   ],
+  "kw": [
+   "Os três \"ficar\": GET × STAY × BE",
+   "O mapa do GET",
+   "Phrasal verbs com GET",
+   "GOT × GOTTEN",
+   "GETTING = mudança em andamento",
+   "GET × STAY × BE",
+   "The GET map",
+   "Phrasal verbs with GET",
+   "GETTING = change in progress"
+  ],
   "v": "a79f2d60",
   "exercises": [
    {
@@ -2707,6 +3304,13 @@ const CATALOG = [
    "do homework",
    "childhood rules"
   ],
+  "kw": [
+   "Na passiva",
+   "MAKE + objeto + adjetivo",
+   "LET'S × LET US",
+   "In the passive",
+   "MAKE + object + adjective"
+  ],
   "v": "faaad84c",
   "exercises": [
    {
@@ -2750,6 +3354,16 @@ const CATALOG = [
    "have someone do",
    "get someone to do",
    "services"
+  ],
+  "kw": [
+   "Em todos os tempos",
+   "Coisas ruins que acontecem",
+   "Com a pessoa que faz",
+   "GET … DONE = terminar",
+   "In every tense",
+   "Bad things that happen",
+   "With the person who does it",
+   "GET … DONE = finish"
   ],
   "v": "bba58de6",
   "exercises": [
@@ -2798,6 +3412,24 @@ const CATALOG = [
    "find out vs discover",
    "everyday life"
   ],
+  "kw": [
+   "O sentido literal: a direção",
+   "O sentido figurado",
+   "Separáveis e inseparáveis",
+   "A ideia de cada partícula",
+   "De três palavras",
+   "Um phrasal verb, vários sentidos",
+   "Informal × formal: o verbo latino",
+   "Quando evitar",
+   "The literal meaning: direction",
+   "The figurative meaning",
+   "Separable and inseparable",
+   "What each particle suggests",
+   "Three-word phrasal verbs",
+   "One phrasal verb, many meanings",
+   "Informal × formal: the Latin verb",
+   "When to avoid them"
+  ],
   "v": "8c8c9c6f",
   "exercises": [
    {
@@ -2842,6 +3474,14 @@ const CATALOG = [
    "happened (no passive)",
    "it is said that",
    "inventions and buildings"
+  ],
+  "kw": [
+   "Estrutura",
+   "Detalhes importantes",
+   "Cuidado: o nosso \"se\"",
+   "Structure",
+   "Important details",
+   "Careful: Portuguese \"se\""
   ],
   "v": "0db4ce9b",
   "exercises": [
@@ -2888,6 +3528,18 @@ const CATALOG = [
    "be vs get passive",
    "travel mishaps"
   ],
+  "kw": [
+   "Quando usar o BE",
+   "Expressões fixas",
+   "Perguntas e negativas com DO",
+   "Em todos os tempos",
+   "GET × HAVE (causativo)",
+   "When to use BE",
+   "Fixed expressions",
+   "Questions and negatives with DO",
+   "In every tense",
+   "GET × HAVE (causative)"
+  ],
   "v": "d21da844",
   "exercises": [
    {
@@ -2933,6 +3585,22 @@ const CATALOG = [
    "in case",
    "plans and consequences"
   ],
+  "kw": [
+   "Zero conditional: verdades gerais",
+   "First conditional: possibilidades reais",
+   "Nunca WILL depois do IF",
+   "A vírgula",
+   "Imperativo na consequência",
+   "WHEN × IF",
+   "Unless, as long as, in case",
+   "Cuidado: o futuro do subjuntivo",
+   "Zero conditional: general truths",
+   "First conditional: real possibilities",
+   "Never WILL after IF",
+   "The comma",
+   "Imperative in the result",
+   "Careful: the Portuguese future subjunctive"
+  ],
   "v": "eb795743",
   "exercises": [
    {
@@ -2977,6 +3645,21 @@ const CATALOG = [
    "first vs second conditional",
    "what if",
    "dreams"
+  ],
+  "kw": [
+   "WOULD = o nosso \"-ia\"",
+   "IF I WERE",
+   "Primeira × segunda: a probabilidade",
+   "COULD e MIGHT",
+   "Nunca WOULD depois do IF",
+   "'D = would ou had",
+   "What if e suppose",
+   "WOULD",
+   "First × second: probability",
+   "COULD and MIGHT",
+   "Never WOULD after IF",
+   "'D = would or had",
+   "What if and suppose"
   ],
   "v": "e7514c1b",
   "exercises": [
@@ -3024,6 +3707,19 @@ const CATALOG = [
    "would've",
    "regrets"
   ],
+  "kw": [
+   "Com outros modais",
+   "As contrações",
+   "Nunca WOULD HAVE depois do IF",
+   "A inversão sem IF (formal)",
+   "Sem o IF",
+   "IF × WHETHER",
+   "With other modals",
+   "Contractions",
+   "Never WOULD HAVE after IF",
+   "Inversion without IF (formal)",
+   "Without IF"
+  ],
   "v": "b9a1b21a",
   "exercises": [
    {
@@ -3066,6 +3762,24 @@ const CATALOG = [
    "present affects past",
    "time markers",
    "life choices"
+  ],
+  "kw": [
+   "As peças",
+   "Passado que afeta o presente",
+   "Presente que afeta o passado",
+   "O português já faz isso",
+   "Como escolher",
+   "Com outros modais",
+   "O 'd ambíguo",
+   "Sem if, na escrita formal",
+   "The pieces",
+   "Past affecting the present",
+   "Present affecting the past",
+   "Portuguese already does this",
+   "How to choose",
+   "With other modals",
+   "The ambiguous 'd",
+   "Without if, in formal writing"
   ],
   "v": "4c2c40b9",
   "exercises": [
@@ -3112,6 +3826,17 @@ const CATALOG = [
    "it's time we left",
    "regret and nostalgia"
   ],
+  "kw": [
+   "WERE com WISH",
+   "IF ONLY = quem me dera",
+   "WISH × HOPE",
+   "Arrependimento com SHOULD HAVE",
+   "Outras estruturas com passado irreal",
+   "WERE with WISH",
+   "IF ONLY",
+   "Regret with SHOULD HAVE",
+   "Other unreal-past structures"
+  ],
   "v": "356f791f",
   "exercises": [
    {
@@ -3154,6 +3879,10 @@ const CATALOG = [
    "formal English",
    "rules and recommendations"
   ],
+  "kw": [
+   "Expressões fixas",
+   "Fixed expressions"
+  ],
   "v": "17dde18e",
   "exercises": [
    {
@@ -3194,6 +3923,18 @@ const CATALOG = [
    "omitting the pronoun",
    "no repeated pronoun",
    "describing people and places"
+  ],
+  "kw": [
+   "Quando o pronome pode sair",
+   "THAT obrigatório",
+   "Nada de pronome repetido",
+   "WHERE × THAT para lugares",
+   "WHAT = o que (a coisa que)",
+   "When the pronoun can be dropped",
+   "THAT is required",
+   "No repeated pronoun",
+   "WHERE × THAT for places",
+   "WHAT = the thing that"
   ],
   "v": "f1c3bd67",
   "exercises": [
@@ -3240,6 +3981,19 @@ const CATALOG = [
    "the first to",
    "cities and peoples"
   ],
+  "kw": [
+   "As regras da oração com vírgula",
+   "WHICH para a frase inteira",
+   "WHO × WHOM",
+   "Quantidade + OF WHOM / OF WHICH",
+   "Orações reduzidas",
+   "WHOSE para coisas / WHERE e WHEN com vírgula",
+   "Rules for clauses with commas",
+   "WHICH for a whole clause",
+   "Quantity + OF WHOM / OF WHICH",
+   "Reduced clauses",
+   "WHOSE for things / WHERE and WHEN with commas"
+  ],
   "v": "81110de9",
   "exercises": [
    {
@@ -3284,6 +4038,9 @@ const CATALOG = [
    "no matter",
    "cities and travel"
   ],
+  "kw": [
+   "NO MATTER + WH-word"
+  ],
   "v": "e8fcd8f6",
   "exercises": [
    {
@@ -3321,6 +4078,7 @@ const CATALOG = [
    "-ed clause",
    "cities and peoples"
   ],
+  "kw": [],
   "v": "1ae28db2",
   "exercises": [
    {
@@ -3364,6 +4122,17 @@ const CATALOG = [
    "moreover",
    "not only but also",
    "opinions about books and movies"
+  ],
+  "kw": [
+   "\"Apesar de\"",
+   "EVEN THOUGH × EVEN IF",
+   "Mais contraste",
+   "Adição",
+   "A pontuação",
+   "Despite / although",
+   "More contrast",
+   "Addition",
+   "Punctuation"
   ],
   "v": "1ddad05e",
   "exercises": [
@@ -3415,6 +4184,9 @@ const CATALOG = [
    "that's why",
    "planning a trip"
   ],
+  "kw": [
+   "SO × SO THAT"
+  ],
   "v": "fcb6bba5",
   "exercises": [
    {
@@ -3461,6 +4233,16 @@ const CATALOG = [
    "denied -ing",
    "telling what someone said"
   ],
+  "kw": [
+   "O tempo \"volta\" um passo",
+   "Tempo, lugar e pronomes",
+   "Ordens e pedidos",
+   "Verbos de relato",
+   "The tense moves back",
+   "Time, place and pronouns",
+   "Orders and requests",
+   "Reporting verbs"
+  ],
   "v": "9051d991",
   "exercises": [
    {
@@ -3505,6 +4287,18 @@ const CATALOG = [
    "I was wondering if",
    "ask vs ask for",
    "hotel check-in and interviews"
+  ],
+  "kw": [
+   "Sim / não → IF ou WHETHER",
+   "Com WH-word",
+   "WHO / WHAT como sujeito",
+   "Perguntas indiretas (educadas)",
+   "WHETHER",
+   "ASK × ASK FOR",
+   "Yes / no → IF or WHETHER",
+   "With a WH-word",
+   "WHO / WHAT as subject",
+   "Indirect (polite) questions"
   ],
   "v": "aefff7af",
   "exercises": [
@@ -3551,6 +4345,22 @@ const CATALOG = [
    "reply questions",
    "right?",
    "chatting with friends"
+  ],
+  "kw": [
+   "Como montar",
+   "Sem auxiliar: DO / DOES / DID",
+   "Palavras negativas",
+   "Casos especiais",
+   "Respondendo a perguntas negativas",
+   "Entonação",
+   "Informal e perguntas-eco",
+   "How to form them",
+   "No auxiliary: DO / DOES / DID",
+   "Negative words",
+   "Special cases",
+   "Answering negative questions",
+   "Intonation",
+   "Informal and reply questions"
   ],
   "v": "75f4dd85",
   "exercises": [
@@ -3599,6 +4409,16 @@ const CATALOG = [
    "here comes",
    "memorable stories"
   ],
+  "kw": [
+   "Mais expressões",
+   "Nas condicionais (sem IF)",
+   "SO e SUCH no começo",
+   "Inversão de lugar (fala, sem DO)",
+   "More expressions",
+   "In conditionals (without IF)",
+   "SO and SUCH at the start",
+   "Place inversion (speech, no DO)"
+  ],
   "v": "f87f6140",
   "exercises": [
    {
@@ -3642,6 +4462,7 @@ const CATALOG = [
    "the reason why",
    "memorable stories"
   ],
+  "kw": [],
   "v": "070ffa5e",
   "exercises": [
    {
@@ -3686,6 +4507,14 @@ const CATALOG = [
    "than vs then",
    "everyday messages"
   ],
+  "kw": [
+   "Sempre juntos ou sempre separados",
+   "Verbo separado, substantivo junto",
+   "Os erros que até os nativos cometem",
+   "Always one word or always two",
+   "Verb apart, noun together",
+   "Mistakes even native speakers make"
+  ],
   "v": "d30cc4ec",
   "exercises": [
    {
@@ -3727,6 +4556,14 @@ const CATALOG = [
    "highly unlikely",
    "pay attention",
    "traffic and weather"
+  ],
+  "kw": [
+   "Verbo + substantivo",
+   "Adjetivo + substantivo",
+   "Advérbio + adjetivo",
+   "Verb + noun",
+   "Adjective + noun",
+   "Adverb + adjective"
   ],
   "v": "1660c0fd",
   "exercises": [
@@ -3770,6 +4607,12 @@ const CATALOG = [
    "emails",
    "making plans"
   ],
+  "kw": [
+   "Fórmulas de e-mail",
+   "Expressões do e-mail formal",
+   "Email formulas",
+   "Formal email phrases"
+  ],
   "v": "6932dc83",
   "exercises": [
    {
@@ -3812,6 +4655,12 @@ const CATALOG = [
    "historic vs historical",
    "continual vs continuous",
    "books and biographies"
+  ],
+  "kw": [
+   "Positivo × negativo",
+   "Pares que o próprio nativo confunde",
+   "Positive × negative",
+   "Pairs that even native speakers confuse"
   ],
   "v": "2300b5ab",
   "exercises": [
@@ -3858,6 +4707,12 @@ const CATALOG = [
    "have you been",
    "a new job"
   ],
+  "kw": [
+   "Falsos cognatos de vocabulário culto",
+   "Estruturas do português",
+   "False friends from formal vocabulary",
+   "Portuguese structures"
+  ],
   "v": "25ce3a8b",
   "exercises": [
    {
@@ -3902,6 +4757,12 @@ const CATALOG = [
    "suggest",
    "tend to",
    "cities and transportation"
+  ],
+  "kw": [
+   "Conectivos por função",
+   "Despite × although",
+   "Hedging",
+   "Linking words by function"
   ],
   "v": "353affc3",
   "exercises": [

@@ -15,6 +15,7 @@ gera `lessons/catalog.js`, que é o índice usado na tela inicial. Sem esse pass
 - `part`: número da parte do ebook (lista em `lessons/_parts.json`).
 - `order`: número do capítulo no ebook. Define a ordem no catálogo e na trilha.
 - `tags` (opcional): ex. `["future simple", "planning a trip"]`
+  As tags entram na busca da página inicial, junto com o título, os títulos das seções (`<h3>`) da explicação, a parte do ebook, a área e o nível. Títulos de seção que aparecem em 4 lições ou mais ("Cuidado", "Quando usar") ficam de fora da busca.
 - `explanation`: HTML da aba Explicação
 - `vocab` (opcional): HTML da aba Vocabulário
 - `exercises`: lista de exercícios

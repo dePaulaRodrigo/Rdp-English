@@ -24,6 +24,18 @@ const catalog = [];
 // Texto simples ou bilíngue {pt, en}: o bilíngue precisa das duas versões.
 const textOk = v => typeof v === "string" ? v.trim() !== "" : !!(v && typeof v === "object" && v.pt && v.en);
 const ids = new Set();
+// Títulos das seções da explicação (<h3>), em todos os idiomas, para a busca do site.
+// Os que se repetem em muitas lições ("Cuidado", "Quando usar") saem depois do laço: não ajudam a achar nada.
+const headingsOf = expl => {
+  const html = typeof expl === "string" ? expl : Object.values(expl || {}).join("\n");
+  const out = [];
+  for (const m of html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)) {
+    const h = m[1].replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+    if (h && !out.includes(h)) out.push(h);
+  }
+  return out;
+};
+const KW_MAX_LESSONS = 4;
 
 for (const f of files) {
   const src = fs.readFileSync(path.join(DIR, f), "utf8");
@@ -106,7 +118,7 @@ for (const f of files) {
   });
   catalog.push({
     id: L.id, title: L.title, area: L.area, ...(L.sub ? { sub: L.sub } : {}), icon: L.icon, color: L.color, level: L.level,
-    part: L.part, order: L.order, tags: L.tags || [],
+    part: L.part, order: L.order, tags: L.tags || [], kw: headingsOf(L.explanation),
     v: crypto.createHash("sha1").update(src).digest("hex").slice(0, 8),
     // Exercícios de áudio (listen) só entram no catálogo quando todos os áudios existem.
     exercises: L.exercises.filter(e => e._ready).map(e => ({ id: e.id, type: e.type, ...(e.reveal ? { reveal: e.reveal } : {}), ...(e.listen ? { listen: true } : {}),
@@ -143,6 +155,12 @@ let PLACEMENT_V = "";
   PLACEMENT_V = crypto.createHash("sha1").update(src).digest("hex").slice(0, 8);
 }
 
+{ // busca: tira os títulos de seção comuns a muitas lições
+  const key = h => h.toLowerCase();
+  const freq = new Map();
+  for (const c of catalog) for (const h of new Set(c.kw.map(key))) freq.set(h, (freq.get(h) || 0) + 1);
+  for (const c of catalog) c.kw = c.kw.filter(h => freq.get(key(h)) < KW_MAX_LESSONS);
+}
 if (errors.length) { console.error("ERROS:\n- " + errors.join("\n- ")); process.exit(1); }
 catalog.sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 fs.writeFileSync(path.join(DIR, "catalog.js"),

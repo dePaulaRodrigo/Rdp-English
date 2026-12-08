@@ -214,6 +214,29 @@ h2.area{margin:28px 0 12px}
 .sortbar button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
 .sortbar button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
 .lvhead{margin:22px 0 10px;font-size:20px}
+.lvhead .small{font-weight:400;margin-left:6px}
+/* busca e lista compacta (08/12/2026) */
+.searchbox{position:relative;margin:2px 0 10px}
+.searchbox svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
+.searchbox input{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 44px;border:1.5px solid var(--optline);border-radius:12px;background:var(--field);color:var(--ink)}
+.searchbox input:focus{outline:2px solid var(--focus);border-color:transparent}
+.searchbox input::placeholder{color:var(--muted)}
+.searchbox .qx{position:absolute;right:5px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font-size:24px;line-height:1;width:38px;height:38px;border-radius:999px;cursor:pointer}
+.searchbox .qx:hover{background:var(--chip);color:var(--ink)}
+.libctl{display:flex;flex-wrap:wrap;gap:0 18px}
+.libctl .sortbar{margin:6px 0 2px}
+.llist{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.lrow{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 12px;font:inherit;cursor:pointer}
+.lrow:hover{border-color:var(--sel)}
+.lrow .pi{font-size:22px;flex:none;width:28px;text-align:center}
+.lrow .pt{flex:1;display:flex;flex-direction:column;min-width:0}
+.lrow .pt b{font-weight:600;font-size:16px;line-height:1.3}
+.lrow .okm{color:var(--ok)}
+.dots{display:flex;gap:4px;flex:none}
+.dots i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--optline);box-sizing:border-box}
+.dots i.part{border-color:var(--brand);background:linear-gradient(90deg,var(--brand) 50%,transparent 50%)}
+.dots i.ok{border-color:var(--ok);background:var(--ok)}
+@media (max-width:420px){ .lrow{gap:9px;padding:8px 10px} .lrow .pi{width:24px;font-size:20px} .dots{gap:3px} .dots i{width:8px;height:8px} }
 .lcard .art.soon{filter:grayscale(.6);opacity:.75}
 .metarow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .langsw{display:flex;margin-left:auto;border:1px solid var(--line);border-radius:999px;overflow:hidden}
@@ -314,6 +337,10 @@ const UI = { pt:{
   aboutShow:"Sobre o site", aboutHide:"Ocultar",
   daily:"Inglês Cotidiano", dailySub:"A gramática aplicada a situações do dia a dia: família, compras, viagens, restaurantes e planos.",
   sortBy:"Ordenar:", sortBook:"Por tópico", sortLevel:"Por nível", otherLevels:"Outros",
+  viewBy:"Exibir:", viewList:"Lista", viewCards:"Cartões", levelF:"Nível:", allLevels:"Todos", groupDone:"{d} de {n} concluídas",
+  searchPh:"Buscar lição ou tópico (ex.: passado, did, would)", searchLabel:"Buscar lições", searchClear:"Limpar a busca",
+  searchFound1:"1 lição encontrada.", searchFoundN:"{n} lições encontradas.", searchNone:"Nenhuma lição encontrada para “{q}”.",
+  searchTip:"Tente uma palavra só, o nome da estrutura (ex.: present perfect) ou um nível (ex.: B1).", searchNoneLv:"Nenhuma lição neste nível.",
   content:"Conteúdo em inglês", contentSub:"Indicações de conteúdo original em inglês para praticar fora dos exercícios: leitura, áudio e vídeo. Os links levam aos sites oficiais.",
   pro:"Inglês Profissional", proSub:"Os mesmos tópicos de gramática, com o vocabulário da sua área de atuação. Escolha a sua área e, quando houver, a sua especialidade.",
   soon:"Em preparação", fieldEmpty:"Os exercícios desta área estão em preparação.", general:"Geral", nLesson1:"1 lição", nLessonN:"{n} lições", exDone:"{done} de {total} exercícios feitos",
@@ -490,7 +517,7 @@ function sanitize(d){
   if(!isObj(d)) return out;
   if(isObj(d.prefs)){
     out.prefs = {};
-    for(const k of ["lang","native","ui","theme","sort"]) if(typeof d.prefs[k]==="string" && d.prefs[k].length<=8) out.prefs[k]=d.prefs[k];
+    for(const k of ["lang","native","ui","theme","sort","view"]) if(typeof d.prefs[k]==="string" && d.prefs[k].length<=8) out.prefs[k]=d.prefs[k];
     if(typeof d.prefs.t==="number") out.prefs.t = d.prefs.t;
     if(d.prefs.noStats===true) out.prefs.noStats = true;
   }
@@ -1026,54 +1053,170 @@ function lessonCard(l){
       <div class="small muted" style="margin-top:6px">${t("exDone",{done, total:l.exercises.length})}</div>
     </div></button>`;
 }
-function wireCards(){ app.querySelectorAll(".lcard[data-id]").forEach(b=> b.onclick = () => { location.hash = b.dataset.id; }); }
+function wireCards(){ app.querySelectorAll(".lcard[data-id], .lrow[data-id]").forEach(b=> b.onclick = () => { location.hash = b.dataset.id; }); }
+
+/* ---------- Lista compacta e busca (08/12/2026) ----------
+   Lista: uma linha por lição, com uma bolinha por exercício (cheia: 70% ou mais; meia: começado; vazia: não começado).
+   Busca: título, tags, títulos das seções da explicação (kw, gerado pelo build), parte do ebook, área e nível.
+   Sem acento e sem diferença de maiúsculas; cada palavra digitada precisa aparecer em algum campo.
+   O texto da busca nunca vai para as estatísticas. */
+const LV_ALL = ["A1","A2","B1","B2","C1","C2"];
+const fold = s => String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+function exDots(l){
+  const pr = (S.data.progress||{})[l.id] || {}, st = lessonState(l);
+  const dots = l.exercises.map(e => {
+    const p = pr[e.id];
+    const ok = p && p.best>=PASS, part = p && (p.best>=0 || Object.keys(p.answers||{}).length>0);
+    return `<i class="${ok?"ok":part?"part":""}"></i>`;
+  }).join("");
+  const lab = t("exPassed",{n:st.passed, total:st.total});
+  return `<span class="dots" role="img" aria-label="${lab}" title="${lab}">${dots}</span>`;
+}
+function lessonRow(l, extra){
+  const done = lessonState(l).done;
+  return `<button class="lrow" data-id="${l.id}"><span class="pi" aria-hidden="true">${l.icon}</span>
+    <span class="pt"><b>${esc(l.title)}${done?` <span class="okm" title="${t("concluded")}">✓</span>`:""}</b>${extra?`<span class="small muted">${extra}</span>`:""}</span>
+    ${exDots(l)}<span class="tag lv">${l.level}</span></button>`;
+}
+let SEARCH_IX = null;
+function searchIndex(){
+  if(SEARCH_IX) return SEARCH_IX;
+  SEARCH_IX = CATALOG.map(l => {
+    const f = fieldOf(l.area), sb = f && l.sub && f.subs.find(x=>x.id===l.sub), p = PARTS.find(x=>x.n===l.part);
+    return { l, title: fold(l.title), lv: String(l.level||"").toLowerCase(),
+      tags: (l.tags||[]).map(x=>[x, fold(x)]), kw: (l.kw||[]).map(x=>[x, fold(x)]),
+      ctx: fold([f ? "" : "cotidiano", f&&f.pt, f&&f.en, sb&&sb.pt, sb&&sb.en, p&&p.pt, p&&p.en].join(" ")) };
+  });
+  return SEARCH_IX;
+}
+/* Palavra digitada no começo de uma palavra do campo (ex.: "pass" acha "passado" e "passive"). */
+const hasWord = (hay, w) => (" "+hay).includes(" "+w);
+function searchLessons(q){
+  const words = fold(q).split(" ").filter(Boolean);
+  if(!words.length) return [];
+  const out = [];
+  for(const x of searchIndex()){
+    let score = 0, hint = "", ok = true;
+    for(const w of words){
+      let s = 0, h = "";
+      if(x.lv===w) s = 3;
+      if(hasWord(x.title, w)) s = Math.max(s, x.title.startsWith(w) ? 9 : 7);
+      const tg = x.tags.find(([,n])=>hasWord(n, w));
+      if(tg && s<5){ s = 5; h = tg[0]; }
+      const kw = x.kw.find(([,n])=>hasWord(n, w));
+      if(kw && s<4){ s = 4; h = kw[0]; }
+      if(!s && hasWord(x.ctx, w)) s = 2;
+      if(!s && w.length>=4 && (x.title.includes(w) || x.tags.some(([,n])=>n.includes(w)))) s = 1;
+      if(!s){ ok = false; break; }
+      score += s; if(h && !hint) hint = h;
+    }
+    if(ok) out.push({l:x.l, score, hint});
+  }
+  return out.sort((a,b)=> b.score-a.score || byBook(a.l,b.l));
+}
+function searchBox(){
+  return `<div class="searchbox" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="q" type="text" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="${t("searchPh")}" aria-label="${t("searchLabel")}" value="${esc(S.q||"")}">
+    <button id="qx" class="qx" type="button" aria-label="${t("searchClear")}" ${S.q?"":"hidden"}>×</button>
+  </div>`;
+}
+function searchResults(q){
+  const res = searchLessons(q);
+  if(!res.length) return `<p class="muted homesub">${t("searchNone",{q:esc(q)})}</p><p class="small muted">${t("searchTip")}</p>`;
+  return `<p class="muted homesub">${t(res.length===1?"searchFound1":"searchFoundN",{n:res.length})}</p>
+    <div class="llist">${res.map(r => lessonRow(r.l, esc(areaLabel(r.l)) + (r.hint ? ` — ${esc(r.hint)}` : ""))).join("")}</div>`;
+}
 function renderLibrary(){
   setHeader();
   const isNew = !Object.keys(S.data.progress||{}).length;
   const about = isNew || S.about;
+  const tab = S.q ? "" : (S.home || "daily");
+  app.innerHTML = `
+    ${about ? `<div class="card welcome"><h1>${t("welcomeTitle")}</h1><p>${t("welcome1")}</p><p>${t("welcome2")}</p><p class="small muted">${t("welcome3")}</p>${isNew?"":`<button class="linkbtn about" id="aboutBtn">${t("aboutHide")}</button>`}</div>`
+            : `<div style="text-align:right"><button class="linkbtn about" id="aboutBtn">${t("aboutShow")}</button></div>`}
+    ${trailCard()}
+    ${searchBox()}
+    <div class="hometabs"><button data-h="daily" class="${tab==="daily"?"on":""}">${t("daily")}</button><button data-h="pro" class="${tab==="pro"?"on":""}">${t("pro")}</button><button data-h="content">${t("content")}</button></div>
+    <div id="libBody"></div>`;
+  const ab = $("#aboutBtn"); if(ab) ab.onclick = () => { S.about = !S.about; renderLibrary(); };
+  app.querySelectorAll(".hometabs button").forEach(b=> b.onclick = () => {
+    if(b.dataset.h==="content"){ location.hash = "conteudo"; return; }
+    S.q = ""; S.home = b.dataset.h; track("home",{d:S.home}); renderLibrary();
+  });
+  const qi = $("#q"), qx = $("#qx");
+  const onQuery = () => {
+    const had = !!S.q;
+    S.q = qi.value.slice(0, 60);
+    qx.hidden = !S.q;
+    if(S.q && !S.searched){ S.searched = true; track("home",{d:"search"}); }
+    if(had !== !!S.q) app.querySelectorAll(".hometabs button").forEach(b=> b.classList.toggle("on", !S.q && b.dataset.h===(S.home||"daily")));
+    renderLibBody();
+  };
+  qi.oninput = onQuery;
+  qi.onkeydown = e => { if(e.key==="Escape" && qi.value){ qi.value = ""; onQuery(); } else if(e.key==="Enter") qi.blur(); };
+  qx.onclick = () => { qi.value = ""; onQuery(); qi.focus(); };
+  wireTrail();
+  renderLibBody();
+}
+/* Corpo da página inicial: resultados da busca ou a aba escolhida. Separado para a busca não recriar o campo a cada letra. */
+function renderLibBody(){
+  const box = $("#libBody"); if(!box) return;
+  const q = (S.q||"").trim();
+  if(q){ box.innerHTML = searchResults(q); wireCards(); return; }
   const tab = S.home || "daily";
-  let body;
   if(tab==="daily"){
     const daily = CATALOG.filter(l=>l.area==="Inglês Cotidiano");
-    const byLevel = (S.data.prefs||{}).sort==="level";
-    const sortBar = `<div class="sortbar" role="group" aria-label="${t("sortBy")}"><span class="small muted">${t("sortBy")}</span><button data-sort="book" class="${byLevel?"":"on"}" aria-pressed="${!byLevel}">${t("sortBook")}</button><button data-sort="level" class="${byLevel?"on":""}" aria-pressed="${byLevel}">${t("sortLevel")}</button></div>`;
-    let grid;
+    const pr = S.data.prefs || {}, byLevel = pr.sort==="level", cards = pr.view==="cards";
+    const lvs = LV_ALL.filter(lv => daily.some(l=>l.level===lv));
+    const lvf = lvs.includes(S.lvf) ? S.lvf : "";
+    const bar = (label, key, opts, cur) => `<div class="sortbar" role="group" aria-label="${label}"><span class="small muted">${label}</span>${opts.map(([v,txt]) => `<button data-${key}="${v}" class="${cur===v?"on":""}" aria-pressed="${cur===v}">${txt}</button>`).join("")}</div>`;
+    const controls = `<div class="libctl">
+      ${bar(t("viewBy"), "view", [["list",t("viewList")],["cards",t("viewCards")]], cards?"cards":"list")}
+      ${bar(t("sortBy"), "sort", [["book",t("sortBook")],["level",t("sortLevel")]], byLevel?"level":"book")}
+      ${bar(t("levelF"), "lvf", [["",t("allLevels")]].concat(lvs.map(lv=>[lv,lv])), lvf)}</div>`;
+    const shown = daily.filter(l => !lvf || l.level===lvf);
+    let groups;
     if(byLevel){
-      const LV = ["A1","A2","B1","B2","C1","C2"];
-      const rank = l => { const i = LV.indexOf(l.level); return i<0 ? 99 : i; };
-      const sorted = daily.slice().sort((a,b)=> rank(a)-rank(b) || (a.order||0)-(b.order||0));
-      grid = LV.concat([""]).map(lv => {
-        const ls = sorted.filter(l => lv ? l.level===lv : rank(l)===99);
-        return ls.length ? `<h2 class="lvhead">${lv || t("otherLevels")}</h2><div class="grid">${ls.map(lessonCard).join("")}</div>` : "";
-      }).join("");
-    } else grid = `<div class="grid">${daily.map(lessonCard).join("")}</div>`;
-    body = `<p class="muted homesub">${t("dailySub")}</p>${sortBar}${grid}`;
+      const rank = l => { const i = LV_ALL.indexOf(l.level); return i<0 ? 99 : i; };
+      groups = LV_ALL.concat([""]).map(lv => [lv || t("otherLevels"), shown.filter(l => lv ? l.level===lv : rank(l)===99).sort(byBook)]);
+    } else groups = PARTS.map(p => [nameOf(p), shown.filter(l=>l.part===p.n).sort(byBook)]);
+    groups = groups.filter(g => g[1].length);
+    const inner = ls => cards ? `<div class="grid">${ls.map(lessonCard).join("")}</div>`
+      : `<div class="llist">${ls.map(l => lessonRow(l, byLevel ? esc(partName(l.part)) : "")).join("")}</div>`;
+    const list = groups.map(([h, ls]) => {
+      const d = ls.filter(l=>lessonState(l).done).length;
+      return `<h2 class="lvhead">${esc(h)} <span class="small muted">${t("groupDone",{d, n:ls.length})}</span></h2>${inner(ls)}`;
+    }).join("");
+    box.innerHTML = `<p class="muted homesub">${t("dailySub")}</p>${controls}${list || `<p class="muted">${t("searchNoneLv")}</p>`}`;
+    box.querySelectorAll(".sortbar button").forEach(b => b.onclick = () => {
+      const d = b.dataset;
+      if("lvf" in d){ S.lvf = d.lvf; track("home",{d:"filter-"+(d.lvf||"all")}); renderLibBody(); return; }
+      S.data.prefs = Object.assign({}, S.data.prefs);
+      if("view" in d){ if(d.view==="cards") S.data.prefs.view = "cards"; else delete S.data.prefs.view; track("home",{d:"view-"+d.view}); }
+      else { if(d.sort==="level") S.data.prefs.sort = "level"; else delete S.data.prefs.sort; track("home",{d:"sort-"+d.sort}); }
+      persist(S.data.prefs); renderLibBody();
+    });
   } else {
-    body = `<p class="muted homesub">${t("proSub")}</p><div class="grid">${FIELDS.map(f=>{
+    box.innerHTML = `<p class="muted homesub">${t("proSub")}</p><div class="grid">${FIELDS.map(f=>{
       const n = CATALOG.filter(l=>l.area===f.id).length;
       return `<button class="lcard" data-field="${f.id}">
         <div class="art ${n?"":"soon"}" style="background:${f.color}">${f.icon}</div>
         <div class="body"><div class="t">${esc(nameOf(f))}</div>
         <div class="small muted" style="margin-top:6px">${n ? (n===1?t("nLesson1"):t("nLessonN",{n})) : t("soon")}</div></div></button>`;
     }).join("")}</div>`;
+    box.querySelectorAll(".lcard[data-field]").forEach(b=> b.onclick = () => { location.hash = "area/"+b.dataset.field; });
   }
-  app.innerHTML = `
-    ${about ? `<div class="card welcome"><h1>${t("welcomeTitle")}</h1><p>${t("welcome1")}</p><p>${t("welcome2")}</p><p class="small muted">${t("welcome3")}</p>${isNew?"":`<button class="linkbtn about" id="aboutBtn">${t("aboutHide")}</button>`}</div>`
-            : `<div style="text-align:right"><button class="linkbtn about" id="aboutBtn">${t("aboutShow")}</button></div>`}
-    ${trailCard()}
-    <div class="hometabs"><button data-h="daily" class="${tab==="daily"?"on":""}">${t("daily")}</button><button data-h="pro" class="${tab==="pro"?"on":""}">${t("pro")}</button><button data-h="content">${t("content")}</button></div>
-    ${body}`;
-  const ab = $("#aboutBtn"); if(ab) ab.onclick = () => { S.about = !S.about; renderLibrary(); };
-  app.querySelectorAll(".hometabs button").forEach(b=> b.onclick = () => { if(b.dataset.h==="content"){ location.hash = "conteudo"; return; } S.home = b.dataset.h; track("home",{d:S.home}); renderLibrary(); });
-  app.querySelectorAll(".sortbar button").forEach(b=> b.onclick = () => {
-    S.data.prefs = Object.assign({}, S.data.prefs);
-    if(b.dataset.sort==="level") S.data.prefs.sort = "level"; else delete S.data.prefs.sort;
-    persist(S.data.prefs); track("home",{d:"sort-"+b.dataset.sort}); renderLibrary();
-  });
-  app.querySelectorAll(".lcard[data-field]").forEach(b=> b.onclick = () => { location.hash = "area/"+b.dataset.field; });
-  wireTrail();
   wireCards();
 }
+/* Tecla / leva à busca na página inicial (como em muitos sites); Ctrl+F continua com o navegador. */
+document.addEventListener("keydown", e => {
+  if(e.key!=="/" || e.ctrlKey || e.metaKey || e.altKey) return;
+  const tg = e.target, tn = tg && tg.tagName;
+  if(tn==="INPUT" || tn==="TEXTAREA" || tn==="SELECT" || (tg && tg.isContentEditable)) return;
+  const qi = document.getElementById("q"); if(!qi) return;
+  e.preventDefault(); qi.focus(); qi.select();
+});
 /* Resumo da trilha na página inicial: nível atual e próximo passo. */
 function trailCard(){
   const n = nextStep();
