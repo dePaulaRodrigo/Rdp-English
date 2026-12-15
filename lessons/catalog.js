@@ -5490,5 +5490,721 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "semmelweis-a2",
+  "title": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "area": "medicina",
+  "icon": "🧼",
+  "color": "#e4f1ee",
+  "level": "A2",
+  "part": 1,
+  "order": 131,
+  "tags": [
+   "medicine",
+   "medicina",
+   "hand hygiene",
+   "higiene das mãos",
+   "Semmelweis",
+   "puerperal fever",
+   "febre puerperal",
+   "infection control",
+   "obstetrics",
+   "obstetrícia",
+   "history of medicine"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "semmelweis",
+  "setTitle": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "setSub": {
+   "pt": "Ignaz Semmelweis e a febre puerperal em Viena (1847)",
+   "en": "Ignaz Semmelweis and childbed fever in Vienna (1847)"
+  },
+  "setSum": {
+   "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
+   "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
+  },
+  "v": "29fc5891",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-simple",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "semmelweis-b1",
+  "title": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "area": "medicina",
+  "icon": "🧼",
+  "color": "#e4f1ee",
+  "level": "B1",
+  "part": 1,
+  "order": 132,
+  "tags": [
+   "medicine",
+   "medicina",
+   "hand hygiene",
+   "higiene das mãos",
+   "Semmelweis",
+   "puerperal fever",
+   "febre puerperal",
+   "infection control",
+   "obstetrics",
+   "obstetrícia",
+   "history of medicine"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "semmelweis",
+  "setTitle": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "setSub": {
+   "pt": "Ignaz Semmelweis e a febre puerperal em Viena (1847)",
+   "en": "Ignaz Semmelweis and childbed fever in Vienna (1847)"
+  },
+  "setSum": {
+   "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
+   "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
+  },
+  "v": "ba515660",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "semmelweis-b2",
+  "title": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "area": "medicina",
+  "icon": "🧼",
+  "color": "#e4f1ee",
+  "level": "B2",
+  "part": 1,
+  "order": 133,
+  "tags": [
+   "medicine",
+   "medicina",
+   "hand hygiene",
+   "higiene das mãos",
+   "Semmelweis",
+   "puerperal fever",
+   "febre puerperal",
+   "infection control",
+   "obstetrics",
+   "obstetrícia",
+   "history of medicine"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "semmelweis",
+  "setTitle": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "setSub": {
+   "pt": "Ignaz Semmelweis e a febre puerperal em Viena (1847)",
+   "en": "Ignaz Semmelweis and childbed fever in Vienna (1847)"
+  },
+  "setSum": {
+   "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
+   "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
+  },
+  "v": "8bfce884",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "semmelweis-c1",
+  "title": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "area": "medicina",
+  "icon": "🧼",
+  "color": "#e4f1ee",
+  "level": "C1",
+  "part": 1,
+  "order": 134,
+  "tags": [
+   "medicine",
+   "medicina",
+   "hand hygiene",
+   "higiene das mãos",
+   "Semmelweis",
+   "puerperal fever",
+   "febre puerperal",
+   "infection control",
+   "obstetrics",
+   "obstetrícia",
+   "history of medicine"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "semmelweis",
+  "setTitle": "The Doctor Who Asked Doctors to Wash Their Hands",
+  "setSub": {
+   "pt": "Ignaz Semmelweis e a febre puerperal em Viena (1847)",
+   "en": "Ignaz Semmelweis and childbed fever in Vienna (1847)"
+  },
+  "setSum": {
+   "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
+   "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
+  },
+  "v": "677fffbd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lind-trials-a2",
+  "title": "Lemons at Sea: The First Clinical Trial",
+  "area": "medicina",
+  "icon": "🍋",
+  "color": "#e4f1ee",
+  "level": "A2",
+  "part": 1,
+  "order": 141,
+  "tags": [
+   "medicine",
+   "medicina",
+   "clinical trial",
+   "ensaio clínico",
+   "scurvy",
+   "escorbuto",
+   "James Lind",
+   "randomized controlled trial",
+   "evidence-based medicine",
+   "medicina baseada em evidências",
+   "vitamin C"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lind-trials",
+  "setTitle": "Lemons at Sea: The First Clinical Trial",
+  "setSub": {
+   "pt": "James Lind, o escorbuto (1747) e o nascimento do ensaio clínico",
+   "en": "James Lind, scurvy (1747) and the birth of the clinical trial"
+  },
+  "setSum": {
+   "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
+   "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
+  },
+  "v": "d3bda7c7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lind-trials-b1",
+  "title": "Lemons at Sea: The First Clinical Trial",
+  "area": "medicina",
+  "icon": "🍋",
+  "color": "#e4f1ee",
+  "level": "B1",
+  "part": 1,
+  "order": 142,
+  "tags": [
+   "medicine",
+   "medicina",
+   "clinical trial",
+   "ensaio clínico",
+   "scurvy",
+   "escorbuto",
+   "James Lind",
+   "randomized controlled trial",
+   "evidence-based medicine",
+   "medicina baseada em evidências",
+   "vitamin C"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lind-trials",
+  "setTitle": "Lemons at Sea: The First Clinical Trial",
+  "setSub": {
+   "pt": "James Lind, o escorbuto (1747) e o nascimento do ensaio clínico",
+   "en": "James Lind, scurvy (1747) and the birth of the clinical trial"
+  },
+  "setSum": {
+   "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
+   "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
+  },
+  "v": "ed3f8bac",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "lind-trials-b2",
+  "title": "Lemons at Sea: The First Clinical Trial",
+  "area": "medicina",
+  "icon": "🍋",
+  "color": "#e4f1ee",
+  "level": "B2",
+  "part": 1,
+  "order": 143,
+  "tags": [
+   "medicine",
+   "medicina",
+   "clinical trial",
+   "ensaio clínico",
+   "scurvy",
+   "escorbuto",
+   "James Lind",
+   "randomized controlled trial",
+   "evidence-based medicine",
+   "medicina baseada em evidências",
+   "vitamin C"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lind-trials",
+  "setTitle": "Lemons at Sea: The First Clinical Trial",
+  "setSub": {
+   "pt": "James Lind, o escorbuto (1747) e o nascimento do ensaio clínico",
+   "en": "James Lind, scurvy (1747) and the birth of the clinical trial"
+  },
+  "setSum": {
+   "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
+   "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
+  },
+  "v": "d3e9f8ae",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lind-trials-c1",
+  "title": "Lemons at Sea: The First Clinical Trial",
+  "area": "medicina",
+  "icon": "🍋",
+  "color": "#e4f1ee",
+  "level": "C1",
+  "part": 1,
+  "order": 144,
+  "tags": [
+   "medicine",
+   "medicina",
+   "clinical trial",
+   "ensaio clínico",
+   "scurvy",
+   "escorbuto",
+   "James Lind",
+   "randomized controlled trial",
+   "evidence-based medicine",
+   "medicina baseada em evidências",
+   "vitamin C"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lind-trials",
+  "setTitle": "Lemons at Sea: The First Clinical Trial",
+  "setSub": {
+   "pt": "James Lind, o escorbuto (1747) e o nascimento do ensaio clínico",
+   "en": "James Lind, scurvy (1747) and the birth of the clinical trial"
+  },
+  "setSum": {
+   "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
+   "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
+  },
+  "v": "36e4f7ad",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "antibiotic-resistance-a2",
+  "title": "When Antibiotics Stop Working",
+  "area": "medicina",
+  "icon": "🦠",
+  "color": "#e4f1ee",
+  "level": "A2",
+  "part": 1,
+  "order": 151,
+  "tags": [
+   "medicine",
+   "medicina",
+   "antibiotics",
+   "antibióticos",
+   "antimicrobial resistance",
+   "resistência antimicrobiana",
+   "penicillin",
+   "penicilina",
+   "Fleming",
+   "WHO",
+   "OMS",
+   "Anvisa",
+   "stewardship"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "antibiotic-resistance",
+  "setTitle": "When Antibiotics Stop Working",
+  "setSub": {
+   "pt": "Da penicilina de Fleming (1928) à resistência antimicrobiana hoje",
+   "en": "From Fleming's penicillin (1928) to antimicrobial resistance today"
+  },
+  "setSum": {
+   "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
+   "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
+  },
+  "v": "262e8f38",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "must-should",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "antibiotic-resistance-b1",
+  "title": "When Antibiotics Stop Working",
+  "area": "medicina",
+  "icon": "🦠",
+  "color": "#e4f1ee",
+  "level": "B1",
+  "part": 1,
+  "order": 152,
+  "tags": [
+   "medicine",
+   "medicina",
+   "antibiotics",
+   "antibióticos",
+   "antimicrobial resistance",
+   "resistência antimicrobiana",
+   "penicillin",
+   "penicilina",
+   "Fleming",
+   "WHO",
+   "OMS",
+   "Anvisa",
+   "stewardship"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "antibiotic-resistance",
+  "setTitle": "When Antibiotics Stop Working",
+  "setSub": {
+   "pt": "Da penicilina de Fleming (1928) à resistência antimicrobiana hoje",
+   "en": "From Fleming's penicillin (1928) to antimicrobial resistance today"
+  },
+  "setSum": {
+   "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
+   "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
+  },
+  "v": "dda7ad9a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "antibiotic-resistance-b2",
+  "title": "When Antibiotics Stop Working",
+  "area": "medicina",
+  "icon": "🦠",
+  "color": "#e4f1ee",
+  "level": "B2",
+  "part": 1,
+  "order": 153,
+  "tags": [
+   "medicine",
+   "medicina",
+   "antibiotics",
+   "antibióticos",
+   "antimicrobial resistance",
+   "resistência antimicrobiana",
+   "penicillin",
+   "penicilina",
+   "Fleming",
+   "WHO",
+   "OMS",
+   "Anvisa",
+   "stewardship"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "antibiotic-resistance",
+  "setTitle": "When Antibiotics Stop Working",
+  "setSub": {
+   "pt": "Da penicilina de Fleming (1928) à resistência antimicrobiana hoje",
+   "en": "From Fleming's penicillin (1928) to antimicrobial resistance today"
+  },
+  "setSum": {
+   "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
+   "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
+  },
+  "v": "07038362",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "antibiotic-resistance-c1",
+  "title": "When Antibiotics Stop Working",
+  "area": "medicina",
+  "icon": "🦠",
+  "color": "#e4f1ee",
+  "level": "C1",
+  "part": 1,
+  "order": 154,
+  "tags": [
+   "medicine",
+   "medicina",
+   "antibiotics",
+   "antibióticos",
+   "antimicrobial resistance",
+   "resistência antimicrobiana",
+   "penicillin",
+   "penicilina",
+   "Fleming",
+   "WHO",
+   "OMS",
+   "Anvisa",
+   "stewardship"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "antibiotic-resistance",
+  "setTitle": "When Antibiotics Stop Working",
+  "setSub": {
+   "pt": "Da penicilina de Fleming (1928) à resistência antimicrobiana hoje",
+   "en": "From Fleming's penicillin (1928) to antimicrobial resistance today"
+  },
+  "setSum": {
+   "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
+   "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
+  },
+  "v": "855e2301",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
