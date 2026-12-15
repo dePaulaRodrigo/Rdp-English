@@ -7686,5 +7686,753 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "brooklyn-bridge-a2",
+  "title": "The Family That Built the Brooklyn Bridge",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "A2",
+  "part": 1,
+  "order": 221,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "suspension bridge",
+   "ponte pênsil",
+   "Brooklyn Bridge",
+   "Roebling",
+   "caisson",
+   "steel cable",
+   "cabo de aço",
+   "history"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brooklyn-bridge",
+  "setTitle": "The Family That Built the Brooklyn Bridge",
+  "setSub": {
+   "pt": "John, Washington e Emily Roebling e a ponte de 1883",
+   "en": "John, Washington and Emily Roebling and the bridge of 1883"
+  },
+  "setSum": {
+   "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
+   "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
+  },
+  "v": "1b556ae7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "passive",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brooklyn-bridge-b1",
+  "title": "The Family That Built the Brooklyn Bridge",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "B1",
+  "part": 1,
+  "order": 222,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "suspension bridge",
+   "ponte pênsil",
+   "Brooklyn Bridge",
+   "Roebling",
+   "caisson",
+   "steel cable",
+   "cabo de aço",
+   "history"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brooklyn-bridge",
+  "setTitle": "The Family That Built the Brooklyn Bridge",
+  "setSub": {
+   "pt": "John, Washington e Emily Roebling e a ponte de 1883",
+   "en": "John, Washington and Emily Roebling and the bridge of 1883"
+  },
+  "setSum": {
+   "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
+   "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
+  },
+  "v": "de55505a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "brooklyn-bridge-b2",
+  "title": "The Family That Built the Brooklyn Bridge",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "B2",
+  "part": 1,
+  "order": 223,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "suspension bridge",
+   "ponte pênsil",
+   "Brooklyn Bridge",
+   "Roebling",
+   "caisson",
+   "steel cable",
+   "cabo de aço",
+   "history"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brooklyn-bridge",
+  "setTitle": "The Family That Built the Brooklyn Bridge",
+  "setSub": {
+   "pt": "John, Washington e Emily Roebling e a ponte de 1883",
+   "en": "John, Washington and Emily Roebling and the bridge of 1883"
+  },
+  "setSum": {
+   "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
+   "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
+  },
+  "v": "74f9f6b9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brooklyn-bridge-c1",
+  "title": "The Family That Built the Brooklyn Bridge",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "C1",
+  "part": 1,
+  "order": 224,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "suspension bridge",
+   "ponte pênsil",
+   "Brooklyn Bridge",
+   "Roebling",
+   "caisson",
+   "steel cable",
+   "cabo de aço",
+   "history"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brooklyn-bridge",
+  "setTitle": "The Family That Built the Brooklyn Bridge",
+  "setSub": {
+   "pt": "John, Washington e Emily Roebling e a ponte de 1883",
+   "en": "John, Washington and Emily Roebling and the bridge of 1883"
+  },
+  "setSum": {
+   "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
+   "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
+  },
+  "v": "e9036831",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "tacoma-narrows-a2",
+  "title": "Galloping Gertie",
+  "area": "engenharia",
+  "icon": "🌬️",
+  "color": "#f1ece3",
+  "level": "A2",
+  "part": 1,
+  "order": 231,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "Tacoma Narrows",
+   "aerodynamics",
+   "aerodinâmica",
+   "flutter",
+   "resonance",
+   "ressonância",
+   "structural failure",
+   "falha estrutural",
+   "wind tunnel"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tacoma-narrows",
+  "setTitle": "Galloping Gertie",
+  "setSub": {
+   "pt": "O colapso da ponte de Tacoma Narrows (1940) e a aerodinâmica das pontes",
+   "en": "The Tacoma Narrows Bridge collapse (1940) and bridge aerodynamics"
+  },
+  "setSum": {
+   "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
+   "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
+  },
+  "v": "ec19b064",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-simple-irregular",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "tacoma-narrows-b1",
+  "title": "Galloping Gertie",
+  "area": "engenharia",
+  "icon": "🌬️",
+  "color": "#f1ece3",
+  "level": "B1",
+  "part": 1,
+  "order": 232,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "Tacoma Narrows",
+   "aerodynamics",
+   "aerodinâmica",
+   "flutter",
+   "resonance",
+   "ressonância",
+   "structural failure",
+   "falha estrutural",
+   "wind tunnel"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tacoma-narrows",
+  "setTitle": "Galloping Gertie",
+  "setSub": {
+   "pt": "O colapso da ponte de Tacoma Narrows (1940) e a aerodinâmica das pontes",
+   "en": "The Tacoma Narrows Bridge collapse (1940) and bridge aerodynamics"
+  },
+  "setSum": {
+   "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
+   "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
+  },
+  "v": "cf98caf6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "tacoma-narrows-b2",
+  "title": "Galloping Gertie",
+  "area": "engenharia",
+  "icon": "🌬️",
+  "color": "#f1ece3",
+  "level": "B2",
+  "part": 1,
+  "order": 233,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "Tacoma Narrows",
+   "aerodynamics",
+   "aerodinâmica",
+   "flutter",
+   "resonance",
+   "ressonância",
+   "structural failure",
+   "falha estrutural",
+   "wind tunnel"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tacoma-narrows",
+  "setTitle": "Galloping Gertie",
+  "setSub": {
+   "pt": "O colapso da ponte de Tacoma Narrows (1940) e a aerodinâmica das pontes",
+   "en": "The Tacoma Narrows Bridge collapse (1940) and bridge aerodynamics"
+  },
+  "setSum": {
+   "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
+   "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
+  },
+  "v": "96aac0f6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "tacoma-narrows-c1",
+  "title": "Galloping Gertie",
+  "area": "engenharia",
+  "icon": "🌬️",
+  "color": "#f1ece3",
+  "level": "C1",
+  "part": 1,
+  "order": 234,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "civil engineering",
+   "engenharia civil",
+   "bridge",
+   "ponte",
+   "Tacoma Narrows",
+   "aerodynamics",
+   "aerodinâmica",
+   "flutter",
+   "resonance",
+   "ressonância",
+   "structural failure",
+   "falha estrutural",
+   "wind tunnel"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tacoma-narrows",
+  "setTitle": "Galloping Gertie",
+  "setSub": {
+   "pt": "O colapso da ponte de Tacoma Narrows (1940) e a aerodinâmica das pontes",
+   "en": "The Tacoma Narrows Bridge collapse (1940) and bridge aerodynamics"
+  },
+  "setSum": {
+   "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
+   "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
+  },
+  "v": "054a7467",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "itaipu-a2",
+  "title": "Itaipu: Power on the Border",
+  "area": "engenharia",
+  "icon": "💧",
+  "color": "#f1ece3",
+  "level": "A2",
+  "part": 1,
+  "order": 241,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "hydroelectric",
+   "hidrelétrica",
+   "Itaipu",
+   "dam",
+   "barragem",
+   "Paraguay",
+   "Paraguai",
+   "renewable energy",
+   "energia renovável",
+   "HVDC",
+   "Sete Quedas",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "itaipu",
+  "setTitle": "Itaipu: Power on the Border",
+  "setSub": {
+   "pt": "A usina binacional de Brasil e Paraguai e os seus desafios de engenharia",
+   "en": "The Brazil–Paraguay binational dam and its engineering challenges"
+  },
+  "setSum": {
+   "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
+   "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
+  },
+  "v": "1a9ff548",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "numbers",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "itaipu-b1",
+  "title": "Itaipu: Power on the Border",
+  "area": "engenharia",
+  "icon": "💧",
+  "color": "#f1ece3",
+  "level": "B1",
+  "part": 1,
+  "order": 242,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "hydroelectric",
+   "hidrelétrica",
+   "Itaipu",
+   "dam",
+   "barragem",
+   "Paraguay",
+   "Paraguai",
+   "renewable energy",
+   "energia renovável",
+   "HVDC",
+   "Sete Quedas",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "itaipu",
+  "setTitle": "Itaipu: Power on the Border",
+  "setSub": {
+   "pt": "A usina binacional de Brasil e Paraguai e os seus desafios de engenharia",
+   "en": "The Brazil–Paraguay binational dam and its engineering challenges"
+  },
+  "setSum": {
+   "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
+   "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
+  },
+  "v": "b789d56d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "itaipu-b2",
+  "title": "Itaipu: Power on the Border",
+  "area": "engenharia",
+  "icon": "💧",
+  "color": "#f1ece3",
+  "level": "B2",
+  "part": 1,
+  "order": 243,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "hydroelectric",
+   "hidrelétrica",
+   "Itaipu",
+   "dam",
+   "barragem",
+   "Paraguay",
+   "Paraguai",
+   "renewable energy",
+   "energia renovável",
+   "HVDC",
+   "Sete Quedas",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "itaipu",
+  "setTitle": "Itaipu: Power on the Border",
+  "setSub": {
+   "pt": "A usina binacional de Brasil e Paraguai e os seus desafios de engenharia",
+   "en": "The Brazil–Paraguay binational dam and its engineering challenges"
+  },
+  "setSum": {
+   "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
+   "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
+  },
+  "v": "0430950e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "itaipu-c1",
+  "title": "Itaipu: Power on the Border",
+  "area": "engenharia",
+  "icon": "💧",
+  "color": "#f1ece3",
+  "level": "C1",
+  "part": 1,
+  "order": 244,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "hydroelectric",
+   "hidrelétrica",
+   "Itaipu",
+   "dam",
+   "barragem",
+   "Paraguay",
+   "Paraguai",
+   "renewable energy",
+   "energia renovável",
+   "HVDC",
+   "Sete Quedas",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "itaipu",
+  "setTitle": "Itaipu: Power on the Border",
+  "setSub": {
+   "pt": "A usina binacional de Brasil e Paraguai e os seus desafios de engenharia",
+   "en": "The Brazil–Paraguay binational dam and its engineering challenges"
+  },
+  "setSum": {
+   "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
+   "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
+  },
+  "v": "9d5d5633",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
