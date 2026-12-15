@@ -1645,7 +1645,7 @@ function lessonNav(l, cls){
 }
 /* ---------- Leituras do Inglês Profissional (08/12/2026) ----------
    Um texto em quatro versões (A2–C1), cada versão numa lição própria com o mesmo "set".
-   Abas: Texto (explanation, em inglês), Prática, Glossário (vocab) e Escrita (writing: tarefa e prompt para IA). */
+   Abas: Texto (explanation, em inglês), Glossário (vocab), Prática e Escrita (writing: tarefa e prompt para IA). */
 const txUI = v => v==null ? "" : (typeof v==="string" ? v : (v[uiLang()] || v.pt || v.en || ""));
 const setOf = l => CATALOG.filter(x=>x.set && x.set===l.set).sort((a,b)=> CEFR.indexOf(a.level)-CEFR.indexOf(b.level));
 function levelSwitch(l){
@@ -1695,7 +1695,14 @@ function renderLesson(){
     ${lessonNav(l,"lnav-top")}
     <h1>${l.icon} ${esc(l.title)}</h1>
     <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${rd ? levelSwitch(l) : ""}${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
-    <div class="tabs"><button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt(rd?"tabText":"tabExpl")}</button><button class="tab ${S.tab==="ex"?"on":""}" data-t="ex">${lt("tabPractice")}</button>${l.vocab?`<button class="tab ${S.tab==="vocab"?"on":""}" data-t="vocab">${lt(rd?"tabGlossary":"tabVocab")}</button>`:""}${l.writing?`<button class="tab ${S.tab==="write"?"on":""}" data-t="write">${lt("tabWriting")}</button>`:""}</div>
+    <div class="tabs">${(()=>{
+      /* Leituras: Texto, Glossário, Prática, Escrita. Lições de gramática: Explicação, Prática, Vocabulário. */
+      const tExpl = `<button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt(rd?"tabText":"tabExpl")}</button>`;
+      const tEx = `<button class="tab ${S.tab==="ex"?"on":""}" data-t="ex">${lt("tabPractice")}</button>`;
+      const tVoc = l.vocab ? `<button class="tab ${S.tab==="vocab"?"on":""}" data-t="vocab">${lt(rd?"tabGlossary":"tabVocab")}</button>` : "";
+      const tWr = l.writing ? `<button class="tab ${S.tab==="write"?"on":""}" data-t="write">${lt("tabWriting")}</button>` : "";
+      return rd ? tExpl + tVoc + tEx + tWr : tExpl + tEx + tVoc + tWr;
+    })()}</div>
     <div class="card panel">${body}</div>
     ${lessonNav(l,"lnav-bottom")}`;
   app.querySelectorAll(".lnav [data-go]").forEach(b=> b.onclick = () => { closeSheet(); location.hash = b.dataset.go; });
