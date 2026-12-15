@@ -2410,38 +2410,6 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-hard-12.mp3 | Roberto | Tomorrow at six. And remember: the earlier you go to bed, the earlier you can wake up. |  |
 | dialogue-hard-13.mp3 | Ana | Six?! OK… the earlier, the better, I guess. |  |
 
-## there-be-have › dialogue  (0/27)
-
-| Arquivo | Voz | Texto | Feito |
-| --- | --- | --- | --- |
-| dialogue-1.mp3 | Dr. Prado | Lucas, do you have a minute? there's a patient in room 4 I'd like you to see before he goes home. |  |
-| dialogue-2.mp3 | Lucas | Sure. What's his story? |  |
-| dialogue-3.mp3 | Dr. Prado | Mr. Antônio Ferreira, 54, bus driver. He has been having headaches for about three weeks. He came in today because last night he had an episode of projectile vomiting. |  |
-| dialogue-4.mp3 | Lucas | has he had anything like this before? |  |
-| dialogue-5.mp3 | Dr. Prado | Never. He told me he had never had a headache like this in his entire life. |  |
-| dialogue-6.mp3 | Lucas | Any red flags? |  |
-| dialogue-7.mp3 | Dr. Prado | Several. The pain is worse in the morning, and when I examined him, there was some weakness in his left hand. His wife also says that over the past week there have been moments when he seems confused. |  |
-| dialogue-8.mp3 | Lucas | That's worrying. is there any history of cancer in the family? |  |
-| dialogue-9.mp3 | Dr. Prado | His father had lung cancer, and Mr. Ferreira himself smoked for thirty years. |  |
-| dialogue-10.mp3 | Lucas | So we could be looking at a metastasis... or a primary brain tumor. Honestly, this is exactly the kind of case that made me want to become a neurosurgeon. |  |
-| dialogue-11.mp3 | Dr. Prado | I know — you remind me every day. But remember: there would be no neurosurgical cases at all if family doctors didn't catch the red flags first. |  |
-| dialogue-12.mp3 | Lucas | Fair point. What's the plan? |  |
-| dialogue-13.mp3 | Dr. Prado | I've already called the regional hospital. there's going to be a CT slot for him tomorrow at 8 a.m. |  |
-| dialogue-14.mp3 | Lucas | And if there is a mass? |  |
-| dialogue-15.mp3 | Dr. Prado | Then he will have an urgent appointment with neurosurgery. I'll make sure of it. |  |
-| dialogue-16.mp3 | Lucas | Could I go with him? Surely there must be another resident who can cover my patients here. |  |
-| dialogue-17.mp3 | Dr. Prado | Nice try. You will have plenty of time in the operating room in a few years. Right now, there are eleven patients waiting for you. |  |
-| dialogue-18.mp3 | Lucas | Eleven? When I left for lunch, there were only four! |  |
-| dialogue-19.mp3 | Dr. Prado | Welcome to primary care. While you were having lunch, a school van full of kids with conjunctivitis showed up. |  |
-| dialogue-20.mp3 | Lucas | By the end of this rotation, I will have had more patients than I saw in all of med school. |  |
-| dialogue-21.mp3 | Dr. Prado | Good. Last year I had a resident just like you — obsessed with neurosurgery. |  |
-| dialogue-22.mp3 | Lucas | What happened to him? |  |
-| dialogue-23.mp3 | Dr. Prado | He's a neurosurgery R3 now. He told me that if he hadn't had his rotation here, he would never have learned to really listen to patients. |  |
-| dialogue-24.mp3 | Lucas | have there been many residents like him over the years? |  |
-| dialogue-25.mp3 | Dr. Prado | Plenty. When I started here, there used to be only two doctors in this unit. Now we're six, and half of the residents I've trained have had big plans for surgery. |  |
-| dialogue-26.mp3 | Lucas | Then I'm in good company. Let's go see Mr. Ferreira. |  |
-| dialogue-27.mp3 | Dr. Prado | Go. And Lucas — there's never been a good neurosurgeon who wasn't a good clinician first. |  |
-
 ## there-be › dialogue-medium  (0/13)
 
 | Arquivo | Voz | Texto | Feito |

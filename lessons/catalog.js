@@ -1,6 +1,6 @@
 // Gerado por tools/build.mjs — não editar à mão.
 const PARTS = [{"n":1,"pt":"Fundamentos","en":"Fundamentals"},{"n":2,"pt":"Os verbos To Be e There Be","en":"To Be and There Be"},{"n":3,"pt":"O presente","en":"The present"},{"n":4,"pt":"O passado","en":"The past"},{"n":5,"pt":"O Present Perfect","en":"The Present Perfect"},{"n":6,"pt":"O futuro","en":"The future"},{"n":7,"pt":"Verbos modais","en":"Modal verbs"},{"n":8,"pt":"Adjetivos, advérbios e comparações","en":"Adjectives, adverbs and comparisons"},{"n":9,"pt":"Quantificadores","en":"Quantifiers"},{"n":10,"pt":"Preposições","en":"Prepositions"},{"n":11,"pt":"Padrões verbais e verbos versáteis","en":"Verb patterns and versatile verbs"},{"n":12,"pt":"Voz passiva","en":"The passive voice"},{"n":13,"pt":"Condicionais, desejos e arrependimentos","en":"Conditionals, wishes and regrets"},{"n":14,"pt":"Frases complexas","en":"Complex sentences"},{"n":15,"pt":"Escrita","en":"Writing"},{"n":16,"pt":"Precisão e naturalidade","en":"Precision and natural English"}];
-const FIELDS = [{"id":"medicina","pt":"Medicina","en":"Medicine","icon":"🩺","color":"#e4f1ee","subs":[{"id":"medicina-de-familia","pt":"Medicina de Família","en":"Family Medicine"}]},{"id":"advocacia","pt":"Advocacia","en":"Law","icon":"⚖️","color":"#efe9f7","subs":[]},{"id":"ti","pt":"TI","en":"IT","icon":"💻","color":"#e3edf9","subs":[]},{"id":"marketing","pt":"Marketing","en":"Marketing","icon":"📣","color":"#fbe9e4","subs":[]},{"id":"empreendedorismo","pt":"Empreendedorismo","en":"Entrepreneurship","icon":"🚀","color":"#fdf3d8","subs":[]}];
+const FIELDS = [{"id":"medicina","pt":"Medicina","en":"Medicine","icon":"🩺","color":"#e4f1ee","subs":[]},{"id":"advocacia","pt":"Advocacia","en":"Law","icon":"⚖️","color":"#efe9f7","subs":[]},{"id":"ti","pt":"TI","en":"IT","icon":"💻","color":"#e3edf9","subs":[]},{"id":"tecnologia","pt":"Tecnologia","en":"Technology","icon":"🤖","color":"#e6eef5","subs":[]},{"id":"engenharia","pt":"Engenharia","en":"Engineering","icon":"🏗️","color":"#f1ece3","subs":[]},{"id":"negocios","pt":"Negócios","en":"Business","icon":"🏢","color":"#e8ecf2","subs":[]},{"id":"empreendedorismo","pt":"Empreendedorismo","en":"Entrepreneurship","icon":"🚀","color":"#fdf3d8","subs":[]},{"id":"vida-corporativa","pt":"Vida corporativa","en":"Corporate Life","icon":"💼","color":"#efeae6","subs":[]},{"id":"marketing","pt":"Marketing","en":"Marketing","icon":"📣","color":"#fbe9e4","subs":[]},{"id":"financas","pt":"Finanças e economia","en":"Finance & Economics","icon":"💰","color":"#e7f2e4","subs":[]},{"id":"educacao","pt":"Educação","en":"Education","icon":"🎓","color":"#f4eedf","subs":[]},{"id":"saude","pt":"Saúde e corpo","en":"Health & Body","icon":"💪","color":"#fbe8ea","subs":[]},{"id":"ciencia","pt":"Ciência e natureza","en":"Science & Nature","icon":"🔬","color":"#e3f1f0","subs":[]},{"id":"historia","pt":"História","en":"History","icon":"🏛️","color":"#f2ebe0","subs":[]},{"id":"cultura","pt":"Cultura","en":"Culture","icon":"🎨","color":"#f5e8f1","subs":[]},{"id":"entretenimento","pt":"Entretenimento","en":"Entertainment","icon":"🎬","color":"#ece6f5","subs":[]},{"id":"viagem","pt":"Viagem e turismo","en":"Travel & Tourism","icon":"✈️","color":"#e2eff8","subs":[]},{"id":"esportes","pt":"Esportes","en":"Sports","icon":"⚽","color":"#e9f3e2","subs":[]}];
 const PLACEMENT_V = "a074aed5";
 const CATALOG = [
  {
@@ -705,36 +705,6 @@ const CATALOG = [
     "id": "dialogue-hard",
     "type": "gap",
     "n": 12
-   }
-  ]
- },
- {
-  "id": "there-be-have",
-  "title": "There Be vs. Have",
-  "area": "medicina",
-  "sub": "medicina-de-familia",
-  "icon": "🩺",
-  "color": "#e4f1ee",
-  "level": "B2",
-  "part": 2,
-  "order": 14,
-  "tags": [],
-  "kw": [
-   "THERE BE changes tense like any verb",
-   "Agreement",
-   "Dynamic HAVE"
-  ],
-  "v": "bd3b4987",
-  "exercises": [
-   {
-    "id": "mc",
-    "type": "mc",
-    "n": 20
-   },
-   {
-    "id": "dialogue",
-    "type": "gap",
-    "n": 26
    }
   ]
  },
@@ -5286,6 +5256,238 @@ const CATALOG = [
     "id": "transformation",
     "type": "gap",
     "n": 6
+   }
+  ]
+ },
+ {
+  "id": "miranda-a2",
+  "title": "The Right to Remain Silent",
+  "area": "advocacia",
+  "icon": "🚔",
+  "color": "#efe9f7",
+  "level": "A2",
+  "part": 1,
+  "order": 121,
+  "tags": [
+   "criminal law",
+   "direito penal",
+   "processo penal",
+   "Miranda",
+   "right to remain silent",
+   "direito ao silêncio",
+   "confession",
+   "confissão",
+   "Fifth Amendment",
+   "Supreme Court"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "miranda",
+  "setTitle": "The Right to Remain Silent",
+  "setSub": {
+   "pt": "Miranda v. Arizona (1966) e o direito ao silêncio no Brasil",
+   "en": "Miranda v. Arizona (1966) and the right to silence in Brazil"
+  },
+  "setSum": {
+   "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
+   "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
+  },
+  "v": "1a1eb4a6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 6
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "modals",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "miranda-b1",
+  "title": "The Right to Remain Silent",
+  "area": "advocacia",
+  "icon": "🚔",
+  "color": "#efe9f7",
+  "level": "B1",
+  "part": 1,
+  "order": 122,
+  "tags": [
+   "criminal law",
+   "direito penal",
+   "processo penal",
+   "Miranda",
+   "right to remain silent",
+   "direito ao silêncio",
+   "confession",
+   "confissão",
+   "Fifth Amendment",
+   "Supreme Court"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "miranda",
+  "setTitle": "The Right to Remain Silent",
+  "setSub": {
+   "pt": "Miranda v. Arizona (1966) e o direito ao silêncio no Brasil",
+   "en": "Miranda v. Arizona (1966) and the right to silence in Brazil"
+  },
+  "setSum": {
+   "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
+   "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
+  },
+  "v": "c9111ad2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 6
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "miranda-b2",
+  "title": "The Right to Remain Silent",
+  "area": "advocacia",
+  "icon": "🚔",
+  "color": "#efe9f7",
+  "level": "B2",
+  "part": 1,
+  "order": 123,
+  "tags": [
+   "criminal law",
+   "direito penal",
+   "processo penal",
+   "Miranda",
+   "right to remain silent",
+   "direito ao silêncio",
+   "confession",
+   "confissão",
+   "Fifth Amendment",
+   "Supreme Court"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "miranda",
+  "setTitle": "The Right to Remain Silent",
+  "setSub": {
+   "pt": "Miranda v. Arizona (1966) e o direito ao silêncio no Brasil",
+   "en": "Miranda v. Arizona (1966) and the right to silence in Brazil"
+  },
+  "setSum": {
+   "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
+   "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
+  },
+  "v": "1fab9f5a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 7
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "miranda-c1",
+  "title": "The Right to Remain Silent",
+  "area": "advocacia",
+  "icon": "🚔",
+  "color": "#efe9f7",
+  "level": "C1",
+  "part": 1,
+  "order": 124,
+  "tags": [
+   "criminal law",
+   "direito penal",
+   "processo penal",
+   "Miranda",
+   "right to remain silent",
+   "direito ao silêncio",
+   "confession",
+   "confissão",
+   "Fifth Amendment",
+   "Supreme Court"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "miranda",
+  "setTitle": "The Right to Remain Silent",
+  "setSub": {
+   "pt": "Miranda v. Arizona (1966) e o direito ao silêncio no Brasil",
+   "en": "Miranda v. Arizona (1966) and the right to silence in Brazil"
+  },
+  "setSum": {
+   "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
+   "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
+  },
+  "v": "dc2fa158",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 7
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
    }
   ]
  }

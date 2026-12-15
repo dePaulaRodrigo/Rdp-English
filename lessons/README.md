@@ -91,7 +91,7 @@ Nada precisa mudar na lição: depois de salvar os arquivos, rode `node tools/bu
 
 ## Áreas
 - `area:"Inglês Cotidiano"`: aparece na aba Inglês Cotidiano da página inicial.
-- Inglês Profissional: `area` é o id de uma área de `lessons/_fields.json` (medicina, advocacia, ti, marketing, empreendedorismo) e, se houver, `sub` é o id da especialidade (ex.: `area:"medicina", sub:"medicina-de-familia"`). Lições sem `sub` aparecem em "Geral".
+- Inglês por Tema (antes, Inglês Profissional): `area` é o id de um tema de `lessons/_fields.json` (18 temas desde 15/12/2026) e, se houver, `sub` é o id da especialidade. Lições sem `sub` aparecem em "Geral".
 - Para criar uma área ou especialidade, acrescente-a em `_fields.json` e rode o build.
 
 ## Troca de falas na múltipla escolha (07/12/2026)
@@ -99,7 +99,8 @@ Escreva o enunciado como `"Fala A" — "Fala B"` (aspas retas, travessão entre 
 aberta por travessão e sem aspas, como nos diálogos em português. Texto depois das falas fica na mesma linha da última fala;
 se começar com `→`, vai para uma linha própria. Vale também para o teste de nivelamento.
 
-## Leituras do Inglês Profissional (08/12/2026)
+## Leituras do Inglês por Tema (08/12/2026)
+Desde 15/12/2026, as leituras novas são geradas a partir de `tools/readings/<set>.mjs` por `node tools/build-readings.mjs` (ver `tools/readings/README.md`).
 Um texto em quatro versões (A2, B1, B2, C1), cada versão num arquivo próprio (`<set>-a2.js` etc.). Na página da área, as versões aparecem juntas num cartão; dentro da lição, "Nível do texto" troca de versão.
 - `kind:"reading"`, `set` (id do texto, igual nas versões), `setTitle` (igual nas versões), `setSub` (opcional, bilíngue).
 - `explanation`: o texto, em inglês (texto simples, não bilíngue). Aparece na aba Texto e em "Reler o texto" acima de cada exercício.

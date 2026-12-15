@@ -1,7 +1,20 @@
 [
- {"id":"medicina","pt":"Medicina","en":"Medicine","icon":"🩺","color":"#e4f1ee","subs":[{"id":"medicina-de-familia","pt":"Medicina de Família","en":"Family Medicine"}]},
- {"id":"advocacia","pt":"Advocacia","en":"Law","icon":"⚖️","color":"#efe9f7","subs":[]},
- {"id":"ti","pt":"TI","en":"IT","icon":"💻","color":"#e3edf9","subs":[]},
- {"id":"marketing","pt":"Marketing","en":"Marketing","icon":"📣","color":"#fbe9e4","subs":[]},
- {"id":"empreendedorismo","pt":"Empreendedorismo","en":"Entrepreneurship","icon":"🚀","color":"#fdf3d8","subs":[]}
+ {"id": "medicina", "pt": "Medicina", "en": "Medicine", "icon": "🩺", "color": "#e4f1ee", "subs": []},
+ {"id": "advocacia", "pt": "Advocacia", "en": "Law", "icon": "⚖️", "color": "#efe9f7", "subs": []},
+ {"id": "ti", "pt": "TI", "en": "IT", "icon": "💻", "color": "#e3edf9", "subs": []},
+ {"id": "tecnologia", "pt": "Tecnologia", "en": "Technology", "icon": "🤖", "color": "#e6eef5", "subs": []},
+ {"id": "engenharia", "pt": "Engenharia", "en": "Engineering", "icon": "🏗️", "color": "#f1ece3", "subs": []},
+ {"id": "negocios", "pt": "Negócios", "en": "Business", "icon": "🏢", "color": "#e8ecf2", "subs": []},
+ {"id": "empreendedorismo", "pt": "Empreendedorismo", "en": "Entrepreneurship", "icon": "🚀", "color": "#fdf3d8", "subs": []},
+ {"id": "vida-corporativa", "pt": "Vida corporativa", "en": "Corporate Life", "icon": "💼", "color": "#efeae6", "subs": []},
+ {"id": "marketing", "pt": "Marketing", "en": "Marketing", "icon": "📣", "color": "#fbe9e4", "subs": []},
+ {"id": "financas", "pt": "Finanças e economia", "en": "Finance & Economics", "icon": "💰", "color": "#e7f2e4", "subs": []},
+ {"id": "educacao", "pt": "Educação", "en": "Education", "icon": "🎓", "color": "#f4eedf", "subs": []},
+ {"id": "saude", "pt": "Saúde e corpo", "en": "Health & Body", "icon": "💪", "color": "#fbe8ea", "subs": []},
+ {"id": "ciencia", "pt": "Ciência e natureza", "en": "Science & Nature", "icon": "🔬", "color": "#e3f1f0", "subs": []},
+ {"id": "historia", "pt": "História", "en": "History", "icon": "🏛️", "color": "#f2ebe0", "subs": []},
+ {"id": "cultura", "pt": "Cultura", "en": "Culture", "icon": "🎨", "color": "#f5e8f1", "subs": []},
+ {"id": "entretenimento", "pt": "Entretenimento", "en": "Entertainment", "icon": "🎬", "color": "#ece6f5", "subs": []},
+ {"id": "viagem", "pt": "Viagem e turismo", "en": "Travel & Tourism", "icon": "✈️", "color": "#e2eff8", "subs": []},
+ {"id": "esportes", "pt": "Esportes", "en": "Sports", "icon": "⚽", "color": "#e9f3e2", "subs": []}
 ]
