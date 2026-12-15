@@ -6206,5 +6206,737 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "crowdstrike-outage-a2",
+  "title": "The Update That Stopped the World",
+  "area": "ti",
+  "icon": "🟦",
+  "color": "#e3edf9",
+  "level": "A2",
+  "part": 1,
+  "order": 161,
+  "tags": [
+   "IT",
+   "TI",
+   "outage",
+   "pane",
+   "CrowdStrike",
+   "Windows",
+   "software update",
+   "atualização",
+   "kernel",
+   "cybersecurity",
+   "segurança da informação",
+   "incident response",
+   "blue screen"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "crowdstrike-outage",
+  "setTitle": "The Update That Stopped the World",
+  "setSub": {
+   "pt": "A pane da CrowdStrike, 19 de julho de 2024",
+   "en": "The CrowdStrike outage, 19 July 2024"
+  },
+  "setSum": {
+   "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
+   "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
+  },
+  "v": "0c0fe4f8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-continuous",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "crowdstrike-outage-b1",
+  "title": "The Update That Stopped the World",
+  "area": "ti",
+  "icon": "🟦",
+  "color": "#e3edf9",
+  "level": "B1",
+  "part": 1,
+  "order": 162,
+  "tags": [
+   "IT",
+   "TI",
+   "outage",
+   "pane",
+   "CrowdStrike",
+   "Windows",
+   "software update",
+   "atualização",
+   "kernel",
+   "cybersecurity",
+   "segurança da informação",
+   "incident response",
+   "blue screen"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "crowdstrike-outage",
+  "setTitle": "The Update That Stopped the World",
+  "setSub": {
+   "pt": "A pane da CrowdStrike, 19 de julho de 2024",
+   "en": "The CrowdStrike outage, 19 July 2024"
+  },
+  "setSum": {
+   "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
+   "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
+  },
+  "v": "22d564d8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "crowdstrike-outage-b2",
+  "title": "The Update That Stopped the World",
+  "area": "ti",
+  "icon": "🟦",
+  "color": "#e3edf9",
+  "level": "B2",
+  "part": 1,
+  "order": 163,
+  "tags": [
+   "IT",
+   "TI",
+   "outage",
+   "pane",
+   "CrowdStrike",
+   "Windows",
+   "software update",
+   "atualização",
+   "kernel",
+   "cybersecurity",
+   "segurança da informação",
+   "incident response",
+   "blue screen"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "crowdstrike-outage",
+  "setTitle": "The Update That Stopped the World",
+  "setSub": {
+   "pt": "A pane da CrowdStrike, 19 de julho de 2024",
+   "en": "The CrowdStrike outage, 19 July 2024"
+  },
+  "setSum": {
+   "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
+   "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
+  },
+  "v": "8d194438",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "crowdstrike-outage-c1",
+  "title": "The Update That Stopped the World",
+  "area": "ti",
+  "icon": "🟦",
+  "color": "#e3edf9",
+  "level": "C1",
+  "part": 1,
+  "order": 164,
+  "tags": [
+   "IT",
+   "TI",
+   "outage",
+   "pane",
+   "CrowdStrike",
+   "Windows",
+   "software update",
+   "atualização",
+   "kernel",
+   "cybersecurity",
+   "segurança da informação",
+   "incident response",
+   "blue screen"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "crowdstrike-outage",
+  "setTitle": "The Update That Stopped the World",
+  "setSub": {
+   "pt": "A pane da CrowdStrike, 19 de julho de 2024",
+   "en": "The CrowdStrike outage, 19 July 2024"
+  },
+  "setSum": {
+   "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
+   "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
+  },
+  "v": "927724f2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "transformers-a2",
+  "title": "Attention Is All You Need",
+  "area": "ti",
+  "icon": "🧠",
+  "color": "#e3edf9",
+  "level": "A2",
+  "part": 1,
+  "order": 171,
+  "tags": [
+   "IT",
+   "TI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "AI",
+   "IA",
+   "machine learning",
+   "transformer",
+   "attention",
+   "large language model",
+   "LLM",
+   "neural network",
+   "rede neural"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "transformers",
+  "setTitle": "Attention Is All You Need",
+  "setSub": {
+   "pt": "O artigo de 2017 que deu origem aos grandes modelos de linguagem",
+   "en": "The 2017 paper behind today's large language models"
+  },
+  "setSum": {
+   "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
+   "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
+  },
+  "v": "243eb60c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "present-simple",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "transformers-b1",
+  "title": "Attention Is All You Need",
+  "area": "ti",
+  "icon": "🧠",
+  "color": "#e3edf9",
+  "level": "B1",
+  "part": 1,
+  "order": 172,
+  "tags": [
+   "IT",
+   "TI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "AI",
+   "IA",
+   "machine learning",
+   "transformer",
+   "attention",
+   "large language model",
+   "LLM",
+   "neural network",
+   "rede neural"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "transformers",
+  "setTitle": "Attention Is All You Need",
+  "setSub": {
+   "pt": "O artigo de 2017 que deu origem aos grandes modelos de linguagem",
+   "en": "The 2017 paper behind today's large language models"
+  },
+  "setSum": {
+   "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
+   "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
+  },
+  "v": "06e7afb2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "transformers-b2",
+  "title": "Attention Is All You Need",
+  "area": "ti",
+  "icon": "🧠",
+  "color": "#e3edf9",
+  "level": "B2",
+  "part": 1,
+  "order": 173,
+  "tags": [
+   "IT",
+   "TI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "AI",
+   "IA",
+   "machine learning",
+   "transformer",
+   "attention",
+   "large language model",
+   "LLM",
+   "neural network",
+   "rede neural"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "transformers",
+  "setTitle": "Attention Is All You Need",
+  "setSub": {
+   "pt": "O artigo de 2017 que deu origem aos grandes modelos de linguagem",
+   "en": "The 2017 paper behind today's large language models"
+  },
+  "setSum": {
+   "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
+   "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
+  },
+  "v": "769b5a34",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "transformers-c1",
+  "title": "Attention Is All You Need",
+  "area": "ti",
+  "icon": "🧠",
+  "color": "#e3edf9",
+  "level": "C1",
+  "part": 1,
+  "order": 174,
+  "tags": [
+   "IT",
+   "TI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "AI",
+   "IA",
+   "machine learning",
+   "transformer",
+   "attention",
+   "large language model",
+   "LLM",
+   "neural network",
+   "rede neural"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "transformers",
+  "setTitle": "Attention Is All You Need",
+  "setSub": {
+   "pt": "O artigo de 2017 que deu origem aos grandes modelos de linguagem",
+   "en": "The 2017 paper behind today's large language models"
+  },
+  "setSum": {
+   "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
+   "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
+  },
+  "v": "a0a7d13b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "internet-protocols-a2",
+  "title": "\"LO\": How the Internet Began",
+  "area": "ti",
+  "icon": "🌐",
+  "color": "#e3edf9",
+  "level": "A2",
+  "part": 1,
+  "order": 181,
+  "tags": [
+   "IT",
+   "TI",
+   "internet",
+   "ARPANET",
+   "TCP/IP",
+   "packet switching",
+   "comutação de pacotes",
+   "networks",
+   "redes",
+   "protocol",
+   "protocolo",
+   "World Wide Web",
+   "history of computing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "internet-protocols",
+  "setTitle": "\"LO\": How the Internet Began",
+  "setSub": {
+   "pt": "Da ARPANET (1969) ao TCP/IP (1983) e à Web (1989)",
+   "en": "From ARPANET (1969) to TCP/IP (1983) and the Web (1989)"
+  },
+  "setSum": {
+   "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
+   "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
+  },
+  "v": "1e7242ef",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "prepositions-time",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "internet-protocols-b1",
+  "title": "\"LO\": How the Internet Began",
+  "area": "ti",
+  "icon": "🌐",
+  "color": "#e3edf9",
+  "level": "B1",
+  "part": 1,
+  "order": 182,
+  "tags": [
+   "IT",
+   "TI",
+   "internet",
+   "ARPANET",
+   "TCP/IP",
+   "packet switching",
+   "comutação de pacotes",
+   "networks",
+   "redes",
+   "protocol",
+   "protocolo",
+   "World Wide Web",
+   "history of computing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "internet-protocols",
+  "setTitle": "\"LO\": How the Internet Began",
+  "setSub": {
+   "pt": "Da ARPANET (1969) ao TCP/IP (1983) e à Web (1989)",
+   "en": "From ARPANET (1969) to TCP/IP (1983) and the Web (1989)"
+  },
+  "setSum": {
+   "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
+   "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
+  },
+  "v": "b671c986",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "internet-protocols-b2",
+  "title": "\"LO\": How the Internet Began",
+  "area": "ti",
+  "icon": "🌐",
+  "color": "#e3edf9",
+  "level": "B2",
+  "part": 1,
+  "order": 183,
+  "tags": [
+   "IT",
+   "TI",
+   "internet",
+   "ARPANET",
+   "TCP/IP",
+   "packet switching",
+   "comutação de pacotes",
+   "networks",
+   "redes",
+   "protocol",
+   "protocolo",
+   "World Wide Web",
+   "history of computing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "internet-protocols",
+  "setTitle": "\"LO\": How the Internet Began",
+  "setSub": {
+   "pt": "Da ARPANET (1969) ao TCP/IP (1983) e à Web (1989)",
+   "en": "From ARPANET (1969) to TCP/IP (1983) and the Web (1989)"
+  },
+  "setSum": {
+   "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
+   "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
+  },
+  "v": "cb6cd386",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "internet-protocols-c1",
+  "title": "\"LO\": How the Internet Began",
+  "area": "ti",
+  "icon": "🌐",
+  "color": "#e3edf9",
+  "level": "C1",
+  "part": 1,
+  "order": 184,
+  "tags": [
+   "IT",
+   "TI",
+   "internet",
+   "ARPANET",
+   "TCP/IP",
+   "packet switching",
+   "comutação de pacotes",
+   "networks",
+   "redes",
+   "protocol",
+   "protocolo",
+   "World Wide Web",
+   "history of computing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "internet-protocols",
+  "setTitle": "\"LO\": How the Internet Began",
+  "setSub": {
+   "pt": "Da ARPANET (1969) ao TCP/IP (1983) e à Web (1989)",
+   "en": "From ARPANET (1969) to TCP/IP (1983) and the Web (1989)"
+  },
+  "setSum": {
+   "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
+   "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
+  },
+  "v": "280b0f47",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
