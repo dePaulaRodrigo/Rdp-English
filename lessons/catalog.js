@@ -6938,5 +6938,753 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "evtol-a2",
+  "title": "Flying Cars, at Last?",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "A2",
+  "part": 1,
+  "order": 191,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "eVTOL",
+   "flying car",
+   "carro voador",
+   "electric aircraft",
+   "aeronave elétrica",
+   "Embraer",
+   "Eve",
+   "EHang",
+   "urban air mobility",
+   "mobilidade aérea urbana",
+   "battery",
+   "ANAC"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "evtol",
+  "setTitle": "Flying Cars, at Last?",
+  "setSub": {
+   "pt": "Os eVTOLs, o Eve da Embraer e o desafio da certificação",
+   "en": "eVTOLs, Embraer's Eve and the certification challenge"
+  },
+  "setSum": {
+   "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
+   "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
+  },
+  "v": "c6097582",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "will-going-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "evtol-b1",
+  "title": "Flying Cars, at Last?",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "B1",
+  "part": 1,
+  "order": 192,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "eVTOL",
+   "flying car",
+   "carro voador",
+   "electric aircraft",
+   "aeronave elétrica",
+   "Embraer",
+   "Eve",
+   "EHang",
+   "urban air mobility",
+   "mobilidade aérea urbana",
+   "battery",
+   "ANAC"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "evtol",
+  "setTitle": "Flying Cars, at Last?",
+  "setSub": {
+   "pt": "Os eVTOLs, o Eve da Embraer e o desafio da certificação",
+   "en": "eVTOLs, Embraer's Eve and the certification challenge"
+  },
+  "setSum": {
+   "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
+   "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
+  },
+  "v": "37f6cc69",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "evtol-b2",
+  "title": "Flying Cars, at Last?",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "B2",
+  "part": 1,
+  "order": 193,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "eVTOL",
+   "flying car",
+   "carro voador",
+   "electric aircraft",
+   "aeronave elétrica",
+   "Embraer",
+   "Eve",
+   "EHang",
+   "urban air mobility",
+   "mobilidade aérea urbana",
+   "battery",
+   "ANAC"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "evtol",
+  "setTitle": "Flying Cars, at Last?",
+  "setSub": {
+   "pt": "Os eVTOLs, o Eve da Embraer e o desafio da certificação",
+   "en": "eVTOLs, Embraer's Eve and the certification challenge"
+  },
+  "setSum": {
+   "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
+   "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
+  },
+  "v": "aa924c7b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "evtol-c1",
+  "title": "Flying Cars, at Last?",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "C1",
+  "part": 1,
+  "order": 194,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "eVTOL",
+   "flying car",
+   "carro voador",
+   "electric aircraft",
+   "aeronave elétrica",
+   "Embraer",
+   "Eve",
+   "EHang",
+   "urban air mobility",
+   "mobilidade aérea urbana",
+   "battery",
+   "ANAC"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "evtol",
+  "setTitle": "Flying Cars, at Last?",
+  "setSub": {
+   "pt": "Os eVTOLs, o Eve da Embraer e o desafio da certificação",
+   "en": "eVTOLs, Embraer's Eve and the certification challenge"
+  },
+  "setSum": {
+   "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
+   "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
+  },
+  "v": "0fc00ccf",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "smr-nuclear-a2",
+  "title": "Small Reactors, Big Hopes",
+  "area": "tecnologia",
+  "icon": "⚛️",
+  "color": "#e6eef5",
+  "level": "A2",
+  "part": 1,
+  "order": 201,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "nuclear energy",
+   "energia nuclear",
+   "small modular reactor",
+   "SMR",
+   "reator modular",
+   "NuScale",
+   "Darlington",
+   "data centers",
+   "centros de dados",
+   "Angra",
+   "electricity",
+   "energia elétrica"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "smr-nuclear",
+  "setTitle": "Small Reactors, Big Hopes",
+  "setSub": {
+   "pt": "Os pequenos reatores modulares e o retorno da energia nuclear",
+   "en": "Small modular reactors and the nuclear comeback"
+  },
+  "setSum": {
+   "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
+   "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
+  },
+  "v": "4fc6bf21",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "smr-nuclear-b1",
+  "title": "Small Reactors, Big Hopes",
+  "area": "tecnologia",
+  "icon": "⚛️",
+  "color": "#e6eef5",
+  "level": "B1",
+  "part": 1,
+  "order": 202,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "nuclear energy",
+   "energia nuclear",
+   "small modular reactor",
+   "SMR",
+   "reator modular",
+   "NuScale",
+   "Darlington",
+   "data centers",
+   "centros de dados",
+   "Angra",
+   "electricity",
+   "energia elétrica"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "smr-nuclear",
+  "setTitle": "Small Reactors, Big Hopes",
+  "setSub": {
+   "pt": "Os pequenos reatores modulares e o retorno da energia nuclear",
+   "en": "Small modular reactors and the nuclear comeback"
+  },
+  "setSum": {
+   "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
+   "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
+  },
+  "v": "eb2a8308",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "smr-nuclear-b2",
+  "title": "Small Reactors, Big Hopes",
+  "area": "tecnologia",
+  "icon": "⚛️",
+  "color": "#e6eef5",
+  "level": "B2",
+  "part": 1,
+  "order": 203,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "nuclear energy",
+   "energia nuclear",
+   "small modular reactor",
+   "SMR",
+   "reator modular",
+   "NuScale",
+   "Darlington",
+   "data centers",
+   "centros de dados",
+   "Angra",
+   "electricity",
+   "energia elétrica"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "smr-nuclear",
+  "setTitle": "Small Reactors, Big Hopes",
+  "setSub": {
+   "pt": "Os pequenos reatores modulares e o retorno da energia nuclear",
+   "en": "Small modular reactors and the nuclear comeback"
+  },
+  "setSum": {
+   "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
+   "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
+  },
+  "v": "67f6cc9a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "smr-nuclear-c1",
+  "title": "Small Reactors, Big Hopes",
+  "area": "tecnologia",
+  "icon": "⚛️",
+  "color": "#e6eef5",
+  "level": "C1",
+  "part": 1,
+  "order": 204,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "nuclear energy",
+   "energia nuclear",
+   "small modular reactor",
+   "SMR",
+   "reator modular",
+   "NuScale",
+   "Darlington",
+   "data centers",
+   "centros de dados",
+   "Angra",
+   "electricity",
+   "energia elétrica"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "smr-nuclear",
+  "setTitle": "Small Reactors, Big Hopes",
+  "setSub": {
+   "pt": "Os pequenos reatores modulares e o retorno da energia nuclear",
+   "en": "Small modular reactors and the nuclear comeback"
+  },
+  "setSum": {
+   "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
+   "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
+  },
+  "v": "98ed33fd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "industrial-robots-a2",
+  "title": "Five Million Robots",
+  "area": "tecnologia",
+  "icon": "🦾",
+  "color": "#e6eef5",
+  "level": "A2",
+  "part": 1,
+  "order": 211,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "robotics",
+   "robótica",
+   "industrial robots",
+   "robôs industriais",
+   "automation",
+   "automação",
+   "Unimate",
+   "cobot",
+   "humanoid",
+   "humanoide",
+   "IFR",
+   "manufacturing",
+   "indústria"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "industrial-robots",
+  "setTitle": "Five Million Robots",
+  "setSub": {
+   "pt": "Do Unimate (1961) aos robôs colaborativos e humanoides",
+   "en": "From Unimate (1961) to collaborative and humanoid robots"
+  },
+  "setSum": {
+   "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
+   "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
+  },
+  "v": "63eb5511",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "can-could",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "industrial-robots-b1",
+  "title": "Five Million Robots",
+  "area": "tecnologia",
+  "icon": "🦾",
+  "color": "#e6eef5",
+  "level": "B1",
+  "part": 1,
+  "order": 212,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "robotics",
+   "robótica",
+   "industrial robots",
+   "robôs industriais",
+   "automation",
+   "automação",
+   "Unimate",
+   "cobot",
+   "humanoid",
+   "humanoide",
+   "IFR",
+   "manufacturing",
+   "indústria"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "industrial-robots",
+  "setTitle": "Five Million Robots",
+  "setSub": {
+   "pt": "Do Unimate (1961) aos robôs colaborativos e humanoides",
+   "en": "From Unimate (1961) to collaborative and humanoid robots"
+  },
+  "setSum": {
+   "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
+   "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
+  },
+  "v": "3f1888a8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "industrial-robots-b2",
+  "title": "Five Million Robots",
+  "area": "tecnologia",
+  "icon": "🦾",
+  "color": "#e6eef5",
+  "level": "B2",
+  "part": 1,
+  "order": 213,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "robotics",
+   "robótica",
+   "industrial robots",
+   "robôs industriais",
+   "automation",
+   "automação",
+   "Unimate",
+   "cobot",
+   "humanoid",
+   "humanoide",
+   "IFR",
+   "manufacturing",
+   "indústria"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "industrial-robots",
+  "setTitle": "Five Million Robots",
+  "setSub": {
+   "pt": "Do Unimate (1961) aos robôs colaborativos e humanoides",
+   "en": "From Unimate (1961) to collaborative and humanoid robots"
+  },
+  "setSum": {
+   "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
+   "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
+  },
+  "v": "c2c5d34b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "industrial-robots-c1",
+  "title": "Five Million Robots",
+  "area": "tecnologia",
+  "icon": "🦾",
+  "color": "#e6eef5",
+  "level": "C1",
+  "part": 1,
+  "order": 214,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "robotics",
+   "robótica",
+   "industrial robots",
+   "robôs industriais",
+   "automation",
+   "automação",
+   "Unimate",
+   "cobot",
+   "humanoid",
+   "humanoide",
+   "IFR",
+   "manufacturing",
+   "indústria"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "industrial-robots",
+  "setTitle": "Five Million Robots",
+  "setSub": {
+   "pt": "Do Unimate (1961) aos robôs colaborativos e humanoides",
+   "en": "From Unimate (1961) to collaborative and humanoid robots"
+  },
+  "setSum": {
+   "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
+   "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
+  },
+  "v": "1c0f306b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
