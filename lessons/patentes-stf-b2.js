@@ -76,7 +76,7 @@ Do not change my opinion or add legal arguments of your own. My text:
          why:{pt:"Medicamentos e produtos de saúde ficaram fora da modulação e voltaram aos 20 anos.", en:"Medicines and health products were excluded and returned to the 20-year term."}}
       ]},
     { id:"open-cloze", title:"Open Cloze", type:"gap", layout:"text", input:"type",
-      instructions:{pt:"Digite uma palavra em cada lacuna. Não há banco de opções.", en:"Type one word in each blank. There is no word bank."},
+      instructions:{pt:"Leia o texto e pense na palavra que melhor completa cada lacuna. Digite uma só palavra em cada lacuna; não há opções para escolher.\nAs palavras que faltam costumam ser palavras gramaticais curtas (preposições, artigos, pronomes, verbos auxiliares, conectivos) ou parte de uma expressão fixa. Leia a frase inteira antes de responder: as palavras depois da lacuna muitas vezes decidem a resposta.\n\nExemplo: The court ruled ___ favor of the company.\nResposta: in", en:"Read the text and think of the word that best fits each gap. Type one word only in each gap; there are no options to choose from.\nThe missing words are usually short grammar words (prepositions, articles, pronouns, auxiliary verbs, linking words) or part of a fixed expression. Read the whole sentence before you answer: the words after the gap often decide the answer.\n\nExample: The court ruled ___ favor of the company.\nAnswer: in"},
       lines:[
         "The sole paragraph guaranteed that a patent would last at [[1]] ten years after it was granted.",
         "The longer INPI took, [[2]] longer the patent lasted.",
@@ -95,7 +95,7 @@ Do not change my opinion or add legal arguments of your own. My text:
         6:{pt:"Except for — com exceção de.", en:"Except for — not including."}
       }},
     { id:"word-formation", title:"Word Formation", type:"gap", layout:"text", input:"type",
-      instructions:{pt:"Digite a forma certa da palavra em maiúsculas ao lado de cada lacuna.", en:"Type the correct form of the word in capitals next to each blank."},
+      instructions:{pt:"Leia o texto. Ao lado de cada lacuna há uma palavra em maiúsculas. Transforme essa palavra para que ela caiba na lacuna e digite a forma nova.\nPode ser preciso mudar a classe da palavra (substantivo, verbo, adjetivo ou advérbio), acrescentar um prefixo (un-, in-, dis-, mis-), acrescentar um sufixo (-tion, -ment, -ful, -ly) ou passá-la para o plural. Confira se a frase pede um sentido positivo ou negativo. Digite uma só palavra.\n\nExemplo: Many lawyers thought the new rule was ___. (FAIR)\nResposta: unfair", en:"Read the text. Next to each gap there is a word in capitals. Change that word so that it fits the gap, and type the new form.\nYou may need to change the word class (noun, verb, adjective or adverb), add a prefix (un-, in-, dis-, mis-), add a suffix (-tion, -ment, -ful, -ly) or make it plural. Check whether the sentence needs a positive or a negative meaning. Type one word only.\n\nExample: Many lawyers thought the new rule was ___. (FAIR)\nAnswer: unfair"},
       lines:[
         "The Constitution makes the [[1]] nature of patents explicit.",
         "Examining an application could take more than a decade, which was clearly [[2]].",
@@ -115,7 +115,7 @@ Do not change my opinion or add legal arguments of your own. My text:
         6:{pt:"Repeal também é substantivo, sem sufixo — the repeal.", en:"Repeal is also a noun, with no suffix — the repeal."}
       }},
     { id:"transformation", title:"Key Word Transformation", type:"gap", layout:"transform", input:"type",
-      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em maiúsculas sem alterá-la, com duas a cinco palavras no total.", en:"Complete the second sentence so that it means the same as the first. Use the word in capitals without changing it, in two to five words in total."},
+      instructions:{pt:"Complete a segunda frase para que ela tenha sentido semelhante ao da primeira, usando a palavra dada em maiúsculas.\nNão altere a palavra dada. Digite de duas a cinco palavras, contando a palavra dada. Formas contraídas contam como duas palavras (don't = do not).\n\nExemplo: The court did not accept the appeal. (REJECTED)\nThe appeal ___ the court.\nResposta: was rejected by", en:"Complete the second sentence so that it has a similar meaning to the first sentence, using the word given in capitals.\nDo not change the word given. Type between two and five words, including the word given. Contractions count as two words (don't = do not).\n\nExample: The court did not accept the appeal. (REJECTED)\nThe appeal ___ the court.\nAnswer: was rejected by"},
       lines:[
         {src:"INPI took so long that the patent lasted more than 20 years.", key:"SUCH", text:"INPI took [[1]] time that the patent lasted more than 20 years."},
         {src:"The Prosecutor General filed the action in 2016.", key:"BY", text:"The action [[2]] the Prosecutor General in 2016."},

@@ -108,7 +108,7 @@ input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 .pg{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;position:relative}
 .pg.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
 .pg.done::after{content:"";position:absolute;right:-3px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--ok);border:2px solid var(--card)}
-.instr{background:var(--soft);border-radius:10px;padding:12px 14px;margin:12px 0 18px;font-size:15px}
+.instr{background:var(--soft);border-radius:10px;padding:12px 14px;margin:12px 0 18px;font-size:15px;white-space:pre-line}
 /* MC */
 .q{padding:16px 0;border-top:1px solid var(--line)}
 .q:first-of-type{border-top:0}
@@ -229,7 +229,8 @@ h2.area{margin:28px 0 12px}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);display:inline-flex;align-items:center;gap:8px}
 .btn.ghost:hover{background:var(--ink);color:var(--card)}
 /* leituras profissionais */
-.lvsw{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.lvsw{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 14px}
+.lvsw .small{margin-right:2px}
 .lvsw button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;cursor:pointer}
 .lvsw button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
 .rtext p{margin:0 0 14px;line-height:1.7}
@@ -382,7 +383,7 @@ const UI = { pt:{
   content:"Conteúdo em inglês", contentSub:"Indicações de conteúdo original em inglês para praticar fora dos exercícios: leitura, áudio e vídeo. Os links levam aos sites oficiais.",
   pro:"Inglês Profissional", proSub:"Textos reais da sua área de atuação, cada um em quatro níveis, com exercícios e uma tarefa de escrita. Escolha a sua área e, quando houver, a sua especialidade.",
   soon:"Em preparação", fieldEmpty:"Os exercícios desta área estão em preparação.", general:"Geral", nLesson1:"1 lição", nLessonN:"{n} lições", exDone:"{done} de {total} exercícios feitos",
-  tabText:"Texto", tabGlossary:"Glossário", tabWriting:"Escrita", reread:"Reler o texto", textLevel:"Nível do texto:",
+  tabText:"Texto", tabGlossary:"Glossário", tabWriting:"Escrita", reread:"Reler o texto", textLevel:"Escolha o nível:",
   sources:"Fontes", promptTitle:"Prompt para a sua IA", promptHow:"Copie o prompt, cole-o no ChatGPT, no Gemini ou em outra IA e, logo abaixo, cole o seu texto.",
   copyPrompt:"Copiar o prompt", promptCopied:"Prompt copiado.", promptCopyFail:"Não foi possível copiar. Selecione o texto e copie à mão.",
   chooseTextLevel:"Escolha o nível do texto:",
@@ -858,7 +859,7 @@ const accepts = (ex,list,v) => list.some(a=>same(ex,a,v));
 const CORRECT = {pt:"Correto.", en:"Correct.", es:"Correcto.", it:"Corretto.", fr:"Correct."};
 /* Abas e paginador da lição seguem o idioma das explicações (como o rótulo de acerto). */
 const LESSON_UI = {
-  en:{tabText:"Text", tabGlossary:"Glossary", tabWriting:"Writing", reread:"Read the text again", textLevel:"Text level:", sources:"Sources",
+  en:{tabText:"Text", tabGlossary:"Glossary", tabWriting:"Writing", reread:"Read the text again", textLevel:"Choose level:", sources:"Sources",
     promptTitle:"Prompt for your AI", promptHow:"Copy the prompt, paste it into ChatGPT, Gemini or another AI, and paste your text right below it.",
     copyPrompt:"Copy the prompt", promptCopied:"Prompt copied.", promptCopyFail:"Could not copy. Select the text and copy it by hand.",
     prevLessonShort:"← Previous", nextLessonShort:"Next →", prevLesson:"← Previous lesson", nextLesson:"Next lesson →", progress:"Progress", tabExpl:"Explanation", tabPractice:"Practice", tabVocab:"Vocabulary", exercises:"Exercises:",
@@ -1694,7 +1695,8 @@ function renderLesson(){
     <div class="crumb"><a id="back">${t("lessons")}</a> › ${fieldOf(l.area)?`<a id="backField">${esc(nameOf(fieldOf(l.area)))}</a> › `:""}${esc(l.title)}</div>
     ${lessonNav(l,"lnav-top")}
     <h1>${l.icon} ${esc(l.title)}</h1>
-    <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${rd ? levelSwitch(l) : ""}${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
+    ${rd ? levelSwitch(l) : ""}
+    <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
     <div class="tabs">${(()=>{
       /* Leituras: Texto, Glossário, Prática, Escrita. Lições de gramática: Explicação, Prática, Vocabulário. */
       const tExpl = `<button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt(rd?"tabText":"tabExpl")}</button>`;

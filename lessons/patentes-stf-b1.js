@@ -92,7 +92,7 @@ Do not change my ideas or my opinion. My text:
         7:{pt:"Unconstitutional — contrário à Constituição.", en:"Unconstitutional — against the Constitution."}
       }},
     { id:"word-forms", title:"Word Formation", type:"gap", layout:"list", input:"type",
-      instructions:{pt:"Digite a forma certa da palavra ao lado de cada lacuna (substantivo, adjetivo, verbo ou advérbio).", en:"Type the correct form of the word next to each blank (noun, adjective, verb or adverb)."},
+      instructions:{pt:"Leia o texto. Ao lado de cada lacuna há uma palavra em maiúsculas. Transforme essa palavra para que ela caiba na lacuna e digite a forma nova.\nPode ser preciso mudar a classe da palavra (substantivo, verbo, adjetivo ou advérbio), acrescentar um prefixo (un-, in-, dis-, mis-), acrescentar um sufixo (-tion, -ment, -ful, -ly) ou passá-la para o plural. Confira se a frase pede um sentido positivo ou negativo. Digite uma só palavra.\n\nExemplo: Many lawyers thought the new rule was ___. (FAIR)\nResposta: unfair", en:"Read the text. Next to each gap there is a word in capitals. Change that word so that it fits the gap, and type the new form.\nYou may need to change the word class (noun, verb, adjective or adverb), add a prefix (un-, in-, dis-, mis-), add a suffix (-tion, -ment, -ful, -ly) or make it plural. Check whether the sentence needs a positive or a negative meaning. Type one word only.\n\nExample: Many lawyers thought the new rule was ___. (FAIR)\nAnswer: unfair"},
       lines:[
         "The rule made the length of patents [[1]].",
         "A patent protects an [[2]] for a limited time.",

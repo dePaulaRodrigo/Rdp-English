@@ -77,7 +77,7 @@ Do not change my reasoning or my conclusion, and do not add arguments of your ow
          why:{pt:"Sem a liminar, a FTC passou a contestar uma operação já consumada.", en:"Without the injunction, the FTC was challenging a consummated merger."}}
       ]},
     { id:"open-cloze", title:"Open Cloze", type:"gap", layout:"text", input:"type",
-      instructions:{pt:"Digite uma palavra em cada lacuna. Não há banco de opções.", en:"Type one word in each blank. There is no word bank."},
+      instructions:{pt:"Leia o texto e pense na palavra que melhor completa cada lacuna. Digite uma só palavra em cada lacuna; não há opções para escolher.\nAs palavras que faltam costumam ser palavras gramaticais curtas (preposições, artigos, pronomes, verbos auxiliares, conectivos) ou parte de uma expressão fixa. Leia a frase inteira antes de responder: as palavras depois da lacuna muitas vezes decidem a resposta.\n\nExemplo: The court ruled ___ favor of the company.\nResposta: in", en:"Read the text and think of the word that best fits each gap. Type one word only in each gap; there are no options to choose from.\nThe missing words are usually short grammar words (prepositions, articles, pronouns, auxiliary verbs, linking words) or part of a fixed expression. Read the whole sentence before you answer: the words after the gap often decide the answer.\n\nExample: The court ruled ___ favor of the company.\nAnswer: in"},
       lines:[
         "Each authority reviewed the same transaction, yet each reached a different conclusion [[1]] a different route.",
         "Having acquired Call of Duty, Microsoft would have [[2]] the ability and the incentive to withhold it.",
@@ -100,7 +100,7 @@ Do not change my reasoning or my conclusion, and do not add arguments of your ow
         8:{pt:"Depending on — dependendo de.", en:"Depending on."}
       }},
     { id:"word-formation", title:"Word Formation", type:"gap", layout:"text", input:"type",
-      instructions:{pt:"Digite a forma certa da palavra em maiúsculas ao lado de cada lacuna.", en:"Type the correct form of the word in capitals next to each blank."},
+      instructions:{pt:"Leia o texto. Ao lado de cada lacuna há uma palavra em maiúsculas. Transforme essa palavra para que ela caiba na lacuna e digite a forma nova.\nPode ser preciso mudar a classe da palavra (substantivo, verbo, adjetivo ou advérbio), acrescentar um prefixo (un-, in-, dis-, mis-), acrescentar um sufixo (-tion, -ment, -ful, -ly) ou passá-la para o plural. Confira se a frase pede um sentido positivo ou negativo. Digite uma só palavra.\n\nExemplo: Many lawyers thought the new rule was ___. (FAIR)\nResposta: unfair", en:"Read the text. Next to each gap there is a word in capitals. Change that word so that it fits the gap, and type the new form.\nYou may need to change the word class (noun, verb, adjective or adverb), add a prefix (un-, in-, dis-, mis-), add a suffix (-tion, -ment, -ful, -ly) or make it plural. Check whether the sentence needs a positive or a negative meaning. Type one word only.\n\nExample: Many lawyers thought the new rule was ___. (FAIR)\nAnswer: unfair"},
       lines:[
         "The FTC alleged that the merger was likely to lessen competition [[1]].",
         "The American system imposes no [[2]] approval requirement before closing.",
@@ -120,7 +120,7 @@ Do not change my reasoning or my conclusion, and do not add arguments of your ow
         6:{pt:"Adjetivo de institution: -AL — institutional.", en:"Adjective from institution: -AL — institutional."}
       }},
     { id:"transformation", title:"Key Word Transformation", type:"gap", layout:"transform", input:"type",
-      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em maiúsculas sem alterá-la, com três a seis palavras no total.", en:"Complete the second sentence so that it means the same as the first. Use the word in capitals without changing it, in three to six words in total."},
+      instructions:{pt:"Complete a segunda frase para que ela tenha sentido semelhante ao da primeira, usando a palavra dada em maiúsculas.\nNão altere a palavra dada. Digite de três a seis palavras, contando a palavra dada. Formas contraídas contam como duas palavras (don't = do not).\n\nExemplo: The court did not accept the appeal. (REJECTED)\nThe appeal ___ the court.\nResposta: was rejected by", en:"Complete the second sentence so that it has a similar meaning to the first sentence, using the word given in capitals.\nDo not change the word given. Type between three and six words, including the word given. Contractions count as two words (don't = do not).\n\nExample: The court did not accept the appeal. (REJECTED)\nThe appeal ___ the court.\nAnswer: was rejected by"},
       lines:[
         {src:"The FTC did not obtain an injunction, so the deal closed.", key:"HAD", text:"[[1]] an injunction, the deal would not have closed."},
         {src:"The CMA approved the deal only after Microsoft restructured it.", key:"UNTIL", text:"The CMA did [[2]] Microsoft restructured it."},

@@ -4881,7 +4881,7 @@ const CATALOG = [
    "pt": "A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.",
    "en": "Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."
   },
-  "v": "b34d665d",
+  "v": "042fdd08",
   "exercises": [
    {
     "id": "comprehension",
@@ -4942,7 +4942,7 @@ const CATALOG = [
    "pt": "A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.",
    "en": "Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."
   },
-  "v": "1102a401",
+  "v": "1aebdff6",
   "exercises": [
    {
     "id": "comprehension",
@@ -5006,7 +5006,7 @@ const CATALOG = [
    "pt": "A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.",
    "en": "Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."
   },
-  "v": "ac335c43",
+  "v": "30247aee",
   "exercises": [
    {
     "id": "comprehension",
@@ -5131,7 +5131,7 @@ const CATALOG = [
    "pt": "Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.",
    "en": "In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."
   },
-  "v": "e5a038f5",
+  "v": "1178ca97",
   "exercises": [
    {
     "id": "comprehension",
@@ -5196,7 +5196,7 @@ const CATALOG = [
    "pt": "Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.",
    "en": "In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."
   },
-  "v": "2d372842",
+  "v": "38c0fefa",
   "exercises": [
    {
     "id": "comprehension",
@@ -5264,7 +5264,7 @@ const CATALOG = [
    "pt": "Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.",
    "en": "In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."
   },
-  "v": "ba4c46f7",
+  "v": "43fbe594",
   "exercises": [
    {
     "id": "comprehension",
