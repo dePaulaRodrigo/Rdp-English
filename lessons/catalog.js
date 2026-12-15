@@ -8434,5 +8434,753 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "container-revolution-a2",
+  "title": "The Box That Changed the World",
+  "area": "negocios",
+  "icon": "🚢",
+  "color": "#e8ecf2",
+  "level": "A2",
+  "part": 1,
+  "order": 251,
+  "tags": [
+   "business",
+   "negócios",
+   "logistics",
+   "logística",
+   "shipping container",
+   "contêiner",
+   "globalization",
+   "globalização",
+   "supply chain",
+   "cadeia de suprimentos",
+   "McLean",
+   "Maersk",
+   "Suez Canal",
+   "trade",
+   "comércio exterior"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "container-revolution",
+  "setTitle": "The Box That Changed the World",
+  "setSub": {
+   "pt": "Malcom McLean, o contêiner e a globalização (1956)",
+   "en": "Malcom McLean, the shipping container and globalization (1956)"
+  },
+  "setSum": {
+   "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
+   "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
+  },
+  "v": "34ffce41",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "used-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "container-revolution-b1",
+  "title": "The Box That Changed the World",
+  "area": "negocios",
+  "icon": "🚢",
+  "color": "#e8ecf2",
+  "level": "B1",
+  "part": 1,
+  "order": 252,
+  "tags": [
+   "business",
+   "negócios",
+   "logistics",
+   "logística",
+   "shipping container",
+   "contêiner",
+   "globalization",
+   "globalização",
+   "supply chain",
+   "cadeia de suprimentos",
+   "McLean",
+   "Maersk",
+   "Suez Canal",
+   "trade",
+   "comércio exterior"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "container-revolution",
+  "setTitle": "The Box That Changed the World",
+  "setSub": {
+   "pt": "Malcom McLean, o contêiner e a globalização (1956)",
+   "en": "Malcom McLean, the shipping container and globalization (1956)"
+  },
+  "setSum": {
+   "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
+   "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
+  },
+  "v": "229c5407",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "container-revolution-b2",
+  "title": "The Box That Changed the World",
+  "area": "negocios",
+  "icon": "🚢",
+  "color": "#e8ecf2",
+  "level": "B2",
+  "part": 1,
+  "order": 253,
+  "tags": [
+   "business",
+   "negócios",
+   "logistics",
+   "logística",
+   "shipping container",
+   "contêiner",
+   "globalization",
+   "globalização",
+   "supply chain",
+   "cadeia de suprimentos",
+   "McLean",
+   "Maersk",
+   "Suez Canal",
+   "trade",
+   "comércio exterior"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "container-revolution",
+  "setTitle": "The Box That Changed the World",
+  "setSub": {
+   "pt": "Malcom McLean, o contêiner e a globalização (1956)",
+   "en": "Malcom McLean, the shipping container and globalization (1956)"
+  },
+  "setSum": {
+   "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
+   "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
+  },
+  "v": "beb9ae4a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "container-revolution-c1",
+  "title": "The Box That Changed the World",
+  "area": "negocios",
+  "icon": "🚢",
+  "color": "#e8ecf2",
+  "level": "C1",
+  "part": 1,
+  "order": 254,
+  "tags": [
+   "business",
+   "negócios",
+   "logistics",
+   "logística",
+   "shipping container",
+   "contêiner",
+   "globalization",
+   "globalização",
+   "supply chain",
+   "cadeia de suprimentos",
+   "McLean",
+   "Maersk",
+   "Suez Canal",
+   "trade",
+   "comércio exterior"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "container-revolution",
+  "setTitle": "The Box That Changed the World",
+  "setSub": {
+   "pt": "Malcom McLean, o contêiner e a globalização (1956)",
+   "en": "Malcom McLean, the shipping container and globalization (1956)"
+  },
+  "setSum": {
+   "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
+   "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
+  },
+  "v": "a3c3bbfe",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "toyota-lean-a2",
+  "title": "The Toyota Way",
+  "area": "negocios",
+  "icon": "🏭",
+  "color": "#e8ecf2",
+  "level": "A2",
+  "part": 1,
+  "order": 261,
+  "tags": [
+   "business",
+   "negócios",
+   "Toyota",
+   "lean",
+   "produção enxuta",
+   "just-in-time",
+   "kaizen",
+   "kanban",
+   "andon",
+   "operations",
+   "operações",
+   "manufacturing",
+   "manufatura",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "toyota-lean",
+  "setTitle": "The Toyota Way",
+  "setSub": {
+   "pt": "O Sistema Toyota de Produção, o just-in-time e a produção enxuta",
+   "en": "The Toyota Production System, just-in-time and lean manufacturing"
+  },
+  "setSum": {
+   "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
+   "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
+  },
+  "v": "e4b48c6f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "only-when",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "toyota-lean-b1",
+  "title": "The Toyota Way",
+  "area": "negocios",
+  "icon": "🏭",
+  "color": "#e8ecf2",
+  "level": "B1",
+  "part": 1,
+  "order": 262,
+  "tags": [
+   "business",
+   "negócios",
+   "Toyota",
+   "lean",
+   "produção enxuta",
+   "just-in-time",
+   "kaizen",
+   "kanban",
+   "andon",
+   "operations",
+   "operações",
+   "manufacturing",
+   "manufatura",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "toyota-lean",
+  "setTitle": "The Toyota Way",
+  "setSub": {
+   "pt": "O Sistema Toyota de Produção, o just-in-time e a produção enxuta",
+   "en": "The Toyota Production System, just-in-time and lean manufacturing"
+  },
+  "setSum": {
+   "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
+   "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
+  },
+  "v": "91444a51",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "toyota-lean-b2",
+  "title": "The Toyota Way",
+  "area": "negocios",
+  "icon": "🏭",
+  "color": "#e8ecf2",
+  "level": "B2",
+  "part": 1,
+  "order": 263,
+  "tags": [
+   "business",
+   "negócios",
+   "Toyota",
+   "lean",
+   "produção enxuta",
+   "just-in-time",
+   "kaizen",
+   "kanban",
+   "andon",
+   "operations",
+   "operações",
+   "manufacturing",
+   "manufatura",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "toyota-lean",
+  "setTitle": "The Toyota Way",
+  "setSub": {
+   "pt": "O Sistema Toyota de Produção, o just-in-time e a produção enxuta",
+   "en": "The Toyota Production System, just-in-time and lean manufacturing"
+  },
+  "setSum": {
+   "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
+   "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
+  },
+  "v": "6a4f531d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "toyota-lean-c1",
+  "title": "The Toyota Way",
+  "area": "negocios",
+  "icon": "🏭",
+  "color": "#e8ecf2",
+  "level": "C1",
+  "part": 1,
+  "order": 264,
+  "tags": [
+   "business",
+   "negócios",
+   "Toyota",
+   "lean",
+   "produção enxuta",
+   "just-in-time",
+   "kaizen",
+   "kanban",
+   "andon",
+   "operations",
+   "operações",
+   "manufacturing",
+   "manufatura",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "toyota-lean",
+  "setTitle": "The Toyota Way",
+  "setSub": {
+   "pt": "O Sistema Toyota de Produção, o just-in-time e a produção enxuta",
+   "en": "The Toyota Production System, just-in-time and lean manufacturing"
+  },
+  "setSum": {
+   "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
+   "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
+  },
+  "v": "2e0c1040",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "kodak-a2",
+  "title": "Kodak and the Camera It Invented",
+  "area": "negocios",
+  "icon": "📷",
+  "color": "#e8ecf2",
+  "level": "A2",
+  "part": 1,
+  "order": 271,
+  "tags": [
+   "business",
+   "negócios",
+   "Kodak",
+   "digital camera",
+   "câmera digital",
+   "innovation",
+   "inovação",
+   "disruption",
+   "disrupção",
+   "strategy",
+   "estratégia",
+   "bankruptcy",
+   "recuperação judicial",
+   "innovator's dilemma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kodak",
+  "setTitle": "Kodak and the Camera It Invented",
+  "setSub": {
+   "pt": "A empresa que inventou a câmera digital e quase desapareceu por causa dela",
+   "en": "The company that invented the digital camera and nearly disappeared because of it"
+  },
+  "setSum": {
+   "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
+   "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
+  },
+  "v": "7e869529",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "because-so",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "kodak-b1",
+  "title": "Kodak and the Camera It Invented",
+  "area": "negocios",
+  "icon": "📷",
+  "color": "#e8ecf2",
+  "level": "B1",
+  "part": 1,
+  "order": 272,
+  "tags": [
+   "business",
+   "negócios",
+   "Kodak",
+   "digital camera",
+   "câmera digital",
+   "innovation",
+   "inovação",
+   "disruption",
+   "disrupção",
+   "strategy",
+   "estratégia",
+   "bankruptcy",
+   "recuperação judicial",
+   "innovator's dilemma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kodak",
+  "setTitle": "Kodak and the Camera It Invented",
+  "setSub": {
+   "pt": "A empresa que inventou a câmera digital e quase desapareceu por causa dela",
+   "en": "The company that invented the digital camera and nearly disappeared because of it"
+  },
+  "setSum": {
+   "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
+   "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
+  },
+  "v": "1b98d0f8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "kodak-b2",
+  "title": "Kodak and the Camera It Invented",
+  "area": "negocios",
+  "icon": "📷",
+  "color": "#e8ecf2",
+  "level": "B2",
+  "part": 1,
+  "order": 273,
+  "tags": [
+   "business",
+   "negócios",
+   "Kodak",
+   "digital camera",
+   "câmera digital",
+   "innovation",
+   "inovação",
+   "disruption",
+   "disrupção",
+   "strategy",
+   "estratégia",
+   "bankruptcy",
+   "recuperação judicial",
+   "innovator's dilemma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kodak",
+  "setTitle": "Kodak and the Camera It Invented",
+  "setSub": {
+   "pt": "A empresa que inventou a câmera digital e quase desapareceu por causa dela",
+   "en": "The company that invented the digital camera and nearly disappeared because of it"
+  },
+  "setSum": {
+   "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
+   "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
+  },
+  "v": "dfdfa357",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "kodak-c1",
+  "title": "Kodak and the Camera It Invented",
+  "area": "negocios",
+  "icon": "📷",
+  "color": "#e8ecf2",
+  "level": "C1",
+  "part": 1,
+  "order": 274,
+  "tags": [
+   "business",
+   "negócios",
+   "Kodak",
+   "digital camera",
+   "câmera digital",
+   "innovation",
+   "inovação",
+   "disruption",
+   "disrupção",
+   "strategy",
+   "estratégia",
+   "bankruptcy",
+   "recuperação judicial",
+   "innovator's dilemma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kodak",
+  "setTitle": "Kodak and the Camera It Invented",
+  "setSub": {
+   "pt": "A empresa que inventou a câmera digital e quase desapareceu por causa dela",
+   "en": "The company that invented the digital camera and nearly disappeared because of it"
+  },
+  "setSum": {
+   "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
+   "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
+  },
+  "v": "a5009305",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
