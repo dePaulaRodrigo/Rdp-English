@@ -366,6 +366,20 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 .lvpick2:hover{border-color:var(--ink)}
 .lvpick2 .okm{color:var(--ok);font-size:14px}
 .lvpick2.done{border-color:var(--ok)}
+/* Inglês por Tema em lista (16/12/2026) */
+.lrow.soonrow .pi{filter:grayscale(.6);opacity:.7}
+.trow{display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px}
+.trow .pi{font-size:22px;flex:none;width:28px;text-align:center}
+.trow .pt{flex:1 1 220px;display:flex;flex-direction:column;min-width:0}
+.trow .pt b{font-weight:600;font-size:16px;line-height:1.3}
+.minilv{display:flex;gap:6px;flex:none}
+.minilv button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 11px;font-size:13.5px;font-weight:600;min-height:36px;min-width:44px}
+.minilv button:hover{border-color:var(--ink)}
+.minilv button.part{border-color:var(--brand)}
+.minilv button.done{border-color:var(--ok);color:var(--ok);background:var(--ok-soft)}
+@media (max-width:520px){ .minilv{width:100%;padding-left:40px} .minilv button{flex:1} }
+.resbar+.grid,.resbar+.llist{margin-top:12px}
+h1+.resbar{margin-top:8px}
 </style>
 </head>
 <body>
@@ -476,7 +490,7 @@ const UI = { pt:{
   howToUse:"Como usar:", contentNote:"Os níveis vão de A1 (básico) a C1 (avançado). Os links abrem os sites em outra aba; eles têm regras de privacidade próprias. Lista revisada em {d}.",
   footContent:"Conteúdo em inglês", footPrivacy:"Privacidade e termos de uso", privacyPtOnly:"", siteLang:"Idioma do site",
   settings:"Configurações", themeLbl:"Tema", themeL:"Claro", themeD:"Escuro", codeOnScreen:"Código", codeHid:"Oculto", codeVis:"Visível",
-  dailyShort:"Cotidiano", proShort:"Por Tema", contentShort:"Conteúdo", nShown1:"1 lição", nShownN:"{n} lições"
+  dailyShort:"Cotidiano", proShort:"Por Tema", contentShort:"Conteúdo", nShown1:"1 lição", nShownN:"{n} lições", nText1:"1 texto", nTextN:"{n} textos", nTopicN:"{n} temas"
 },
 en:{
   loading:"Loading…", loadingLesson:"Loading the lesson…",
@@ -559,7 +573,7 @@ en:{
   howToUse:"How to use:", contentNote:"Levels go from A1 (basic) to C1 (advanced). The links open the websites in another tab; they have their own privacy rules. List reviewed on {d}.",
   footContent:"English content", footPrivacy:"Privacy and terms of use", privacyPtOnly:"This page is available in Portuguese only.", siteLang:"Site language",
   settings:"Settings", themeLbl:"Theme", themeL:"Light", themeD:"Dark", codeOnScreen:"Code", codeHid:"Hidden", codeVis:"Visible",
-  dailyShort:"Everyday", proShort:"By Topic", contentShort:"Content", nShown1:"1 lesson", nShownN:"{n} lessons"
+  dailyShort:"Everyday", proShort:"By Topic", contentShort:"Content", nShown1:"1 lesson", nShownN:"{n} lessons", nText1:"1 text", nTextN:"{n} texts", nTopicN:"{n} topics"
 }
 };
 /* Idioma do site (08/12/2026): um só para a interface e para as lições, escolhido no cabeçalho ou na lição.
@@ -1280,6 +1294,25 @@ function areaLabel(l){
   const sb = l.sub && f.subs.find(x=>x.id===l.sub);
   return sb ? nameOf(sb) : nameOf(f);
 }
+/* Exibição em lista ou cartões (prefs.view): uma escolha só, que vale para lições, temas e textos. */
+const ICON_LIST = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>';
+const ICON_GRID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>';
+const isCards = () => ((S.data && S.data.prefs) || {}).view==="cards";
+function viewSwitch(){
+  const cur = isCards() ? "cards" : "list";
+  return `<div class="seg icons" role="group" aria-label="${t("viewBy").replace(/:$/,"")}">${[["list",ICON_LIST,t("viewList")],["cards",ICON_GRID,t("viewCards")]].map(([v,ic,lb])=>`<button data-view="${v}" class="${cur===v?"on":""}" aria-pressed="${cur===v}" aria-label="${lb}" title="${lb}">${ic}</button>`).join("")}</div>`;
+}
+function wireView(root, rerender){
+  root.querySelectorAll("[data-view]").forEach(b => b.onclick = () => {
+    if((b.dataset.view==="cards") === isCards()) return;
+    track("home",{d:"view-"+b.dataset.view});
+    S.data.prefs = Object.assign({}, S.data.prefs);
+    if(b.dataset.view==="cards") S.data.prefs.view = "cards"; else delete S.data.prefs.view;
+    persist(S.data.prefs); rerender();
+  });
+}
+/* Número de textos de uma lista de lições do Inglês por Tema: cada texto (set) conta uma vez, com todas as versões por nível. */
+const textCount = arr => arr.filter(l=>!l.set).length + new Set(arr.filter(l=>l.set).map(l=>l.set)).size;
 function lessonCard(l){
   const done = l.exercises.filter(e=>exDone(l,e)).length;
   return `<button class="lcard" data-id="${l.id}">
@@ -1291,7 +1324,7 @@ function lessonCard(l){
       <div class="small muted" style="margin-top:6px">${t("exDone",{done, total:l.exercises.length})}</div>
     </div></button>`;
 }
-function wireCards(){ app.querySelectorAll(".lcard[data-id], .lrow[data-id], .lvpick2[data-id]").forEach(b=> b.onclick = () => { location.hash = b.dataset.id; }); }
+function wireCards(){ app.querySelectorAll(".lcard[data-id], .lrow[data-id], .lvpick2[data-id], .minilv [data-id]").forEach(b=> b.onclick = () => { location.hash = b.dataset.id; }); }
 
 /* ---------- Lista compacta e busca (08/12/2026) ----------
    Lista: uma linha por lição, com uma bolinha por exercício (cheia: 70% ou mais; meia: começado; vazia: não começado).
@@ -1408,14 +1441,12 @@ function renderLibBody(){
     const pr = S.data.prefs || {}, byLevel = pr.sort==="level", cards = pr.view==="cards";
     const lvs = LV_ALL.filter(lv => daily.some(l=>l.level===lv));
     const lvf = lvs.includes(S.lvf) ? S.lvf : "";
-    const ICON_LIST = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>';
-    const ICON_GRID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>';
     const shown = daily.filter(l => !lvf || l.level===lvf);
     /* Filtro de nível em chips; ordem e exibição ficam discretas, ao lado da contagem de resultados.
        Com um nível filtrado, ordenar por nível não muda nada: a ordem some e vale a do ebook. */
     const chips = `<div class="lvchips" role="group" aria-label="${t("levelF").replace(/:$/,"")}">${[["",t("allLevels")]].concat(lvs.map(lv=>[lv,lv])).map(([v,txt])=>`<button data-lvf="${v}" class="${lvf===v?"on":""}" aria-pressed="${lvf===v}">${txt}</button>`).join("")}</div>`;
     const sortSel = lvf ? "" : `<label class="sortsel"><span>${t("sortBy")}</span><select id="sortSel"><option value="book" ${byLevel?"":"selected"}>${t("sortBook")}</option><option value="level" ${byLevel?"selected":""}>${t("sortLevel")}</option></select></label>`;
-    const viewSw = `<div class="seg icons" role="group" aria-label="${t("viewBy").replace(/:$/,"")}">${[["list",ICON_LIST,t("viewList")],["cards",ICON_GRID,t("viewCards")]].map(([v,ic,lb])=>`<button data-view="${v}" class="${(cards?"cards":"list")===v?"on":""}" aria-pressed="${(cards?"cards":"list")===v}" aria-label="${lb}" title="${lb}">${ic}</button>`).join("")}</div>`;
+    const viewSw = viewSwitch();
     const controls = `${chips}<div class="resbar"><span class="cnt">${t(shown.length===1?"nShown1":"nShownN",{n:shown.length})}</span>${sortSel}${viewSw}</div>`;
     let groups;
     if(byLevel && !lvf){
@@ -1432,17 +1463,22 @@ function renderLibBody(){
     box.innerHTML = `${controls}${list || `<p class="muted">${t("searchNoneLv")}</p>`}`;
     box.querySelectorAll("[data-lvf]").forEach(b => b.onclick = () => { S.lvf = b.dataset.lvf; track("home",{d:"filter-"+(S.lvf||"all")}); renderLibBody(); });
     const setPref = (k, v, on) => { S.data.prefs = Object.assign({}, S.data.prefs); if(on) S.data.prefs[k] = v; else delete S.data.prefs[k]; persist(S.data.prefs); renderLibBody(); };
-    box.querySelectorAll("[data-view]").forEach(b => b.onclick = () => { track("home",{d:"view-"+b.dataset.view}); setPref("view", "cards", b.dataset.view==="cards"); });
+    wireView(box, renderLibBody);
     const ss = $("#sortSel"); if(ss) ss.onchange = () => { track("home",{d:"sort-"+ss.value}); setPref("sort", "level", ss.value==="level"); };
   } else {
-    box.innerHTML = `<p class="muted homesub">${t("proSub")}</p><div class="grid">${FIELDS.map(f=>{
-      const n = CATALOG.filter(l=>l.area===f.id).length;
-      return `<button class="lcard" data-field="${f.id}">
+    const cards = isCards();
+    const items = FIELDS.map(f => {
+      const n = textCount(CATALOG.filter(l=>l.area===f.id)), sub = n ? t(n===1?"nText1":"nTextN",{n}) : t("soon");
+      return cards ? `<button class="lcard" data-field="${f.id}">
         <div class="art ${n?"":"soon"}" style="background:${f.color}">${f.icon}</div>
         <div class="body"><div class="t">${esc(nameOf(f))}</div>
-        <div class="small muted" style="margin-top:6px">${n ? (n===1?t("nLesson1"):t("nLessonN",{n})) : t("soon")}</div></div></button>`;
-    }).join("")}</div>`;
-    box.querySelectorAll(".lcard[data-field]").forEach(b=> b.onclick = () => { location.hash = "area/"+b.dataset.field; });
+        <div class="small muted" style="margin-top:6px">${sub}</div></div></button>`
+      : `<button class="lrow ${n?"":"soonrow"}" data-field="${f.id}"><span class="pi" aria-hidden="true">${f.icon}</span><span class="pt"><b>${esc(nameOf(f))}</b></span><span class="small muted">${sub}</span></button>`;
+    }).join("");
+    box.innerHTML = `<p class="muted homesub">${t("proSub")}</p><div class="resbar"><span class="cnt">${t("nTopicN",{n:FIELDS.length})}</span>${viewSwitch()}</div>
+      ${cards ? `<div class="grid">${items}</div>` : `<div class="llist">${items}</div>`}`;
+    wireView(box, renderLibBody);
+    box.querySelectorAll("[data-field]").forEach(b=> b.onclick = () => { location.hash = "area/"+b.dataset.field; });
   }
   wireCards();
 }
@@ -1666,8 +1702,15 @@ function renderField(f){
   setHeader();
   const ls = CATALOG.filter(l=>l.area===f.id);
   /* Leituras: um bloco por texto, com as versões por nível em lista compacta. */
+  const cards = isCards();
+  /* Lista: uma linha por texto, com os níveis ao lado. Cartões: o texto com resumo e botões de nível. */
+  const textRow = ls => { const h = ls[0];
+    return `<div class="trow"><span class="pi" aria-hidden="true">${h.icon}</span><span class="pt"><b>${esc(h.setTitle||h.title)}</b>${h.setSub?`<span class="small muted">${esc(txUI(h.setSub))}</span>`:""}</span>
+      <span class="minilv" role="group" aria-label="${t("chooseTextLevel").replace(/:$/,"")}">${ls.map(x=>{ const st = lessonState(x);
+        return `<button class="${st.done?"done":st.started?"part":""}" data-id="${x.id}" aria-label="${esc(x.title)} — ${x.level}">${x.level}${st.done?" ✓":""}</button>`; }).join("")}</span></div>`; };
   const grid = arr => {
     const plain = arr.filter(l=>!l.set), sets = [...new Set(arr.filter(l=>l.set).map(l=>l.set))];
+    if(!cards) return `<div class="llist">${plain.map(l=>lessonRow(l,"")).join("")}${sets.map(id=>textRow(setOf(arr.find(l=>l.set===id)))).join("")}</div>`;
     return (plain.length ? `<div class="grid">${plain.map(lessonCard).join("")}</div>` : "")
       + sets.map(id => { const ls = setOf(arr.find(l=>l.set===id)); const h = ls[0];
           return `<div class="card setcard"><div class="sethead"><span class="pi">${h.icon}</span><div><h3>${esc(h.setTitle||h.title)}</h3>${h.setSub?`<p class="small muted">${esc(txUI(h.setSub))}</p>`:""}</div></div>
@@ -1682,8 +1725,11 @@ function renderField(f){
     body = (general.length ? (f.subs.length ? `<h2 class="area">${t("general")}</h2>` : "") + grid(general) : "")
       + f.subs.map(sb=>{ const a = ls.filter(l=>l.sub===sb.id); return a.length ? `<h2 class="area">${esc(nameOf(sb))}</h2>${grid(a)}` : ""; }).join("");
   }
-  app.innerHTML = `<div class="crumb"><a id="back">${t("lessons")}</a> › ${t("pro")}</div><h1>${f.icon} ${esc(nameOf(f))}</h1>${body}`;
+  const n = textCount(ls);
+  app.innerHTML = `<div class="crumb"><a id="back">${t("lessons")}</a> › ${t("pro")}</div><h1>${f.icon} ${esc(nameOf(f))}</h1>
+    ${n ? `<div class="resbar"><span class="cnt">${t(n===1?"nText1":"nTextN",{n})}</span>${viewSwitch()}</div>` : ""}${body}`;
   $("#back").onclick = () => { S.home="pro"; location.hash=""; };
+  wireView(app, () => { const y = window.scrollY; renderField(f); window.scrollTo(0, y); });
   wireCards();
 }
 
