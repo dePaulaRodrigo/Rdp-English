@@ -10,6 +10,7 @@ addLesson({
     pt:"Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
     en:"In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
   },
+  year:1891,
   area:"esportes",
   icon:"🏀",
   color:"#e9f3e2",

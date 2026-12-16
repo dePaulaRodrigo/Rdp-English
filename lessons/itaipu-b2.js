@@ -13,6 +13,7 @@ addLesson({
     pt:"Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
     en:"Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
   },
+  year:1984,
   area:"engenharia",
   icon:"💧",
   color:"#f1ece3",

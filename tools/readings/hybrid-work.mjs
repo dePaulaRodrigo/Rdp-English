@@ -1,5 +1,5 @@
 export default {
-  set: "hybrid-work", area: "vida-corporativa", icon: "🏠", order: 321,
+  set: "hybrid-work", area: "vida-corporativa", icon: "🏠", order: 321, year: 2024,
   title: "Two Days at Home",
   sub: { pt: "O experimento da Trip.com sobre trabalho híbrido (Nature, 2024)", en: "The Trip.com experiment on hybrid work (Nature, 2024)" },
   sum: { pt: "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.", en: "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study." },

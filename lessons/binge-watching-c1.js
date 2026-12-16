@@ -13,6 +13,7 @@ addLesson({
     pt:"Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
     en:"On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
   },
+  year:2013,
   area:"entretenimento",
   icon:"📺",
   color:"#ece6f5",

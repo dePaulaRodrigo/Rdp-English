@@ -382,6 +382,9 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 h1+.resbar{margin-top:8px}
 .gatetitle .hl{color:var(--brand);display:block}
 .gatetitle.inl .hl{display:inline;white-space:nowrap}
+.tag.era{margin-right:6px;vertical-align:1px;font-size:11.5px;letter-spacing:.02em}
+.tag.era.rec{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--brand)}
+.tags .tag.era{margin-right:0}
 </style>
 </head>
 <body>
@@ -492,7 +495,7 @@ const UI = { pt:{
   howToUse:"Como usar:", contentNote:"Os níveis vão de A1 (básico) a C1 (avançado). Os links abrem os sites em outra aba; eles têm regras de privacidade próprias. Lista revisada em {d}.",
   footContent:"Conteúdo em inglês", footPrivacy:"Privacidade e termos de uso", privacyPtOnly:"", siteLang:"Idioma do site",
   settings:"Configurações", themeLbl:"Tema", themeL:"Claro", themeD:"Escuro", codeOnScreen:"Código", codeHid:"Oculto", codeVis:"Visível",
-  dailyShort:"Gramática", proShort:"Leitura", contentShort:"Conteúdo", nShown1:"1 lição", nShownN:"{n} lições", nText1:"1 texto", nTextN:"{n} textos", nTopicN:"{n} temas"
+  dailyShort:"Gramática", proShort:"Leitura", contentShort:"Conteúdo", nShown1:"1 lição", nShownN:"{n} lições", nText1:"1 texto", nTextN:"{n} textos", nTopicN:"{n} temas", eraRecent:"Recente", eraHist:"Histórico", eraTip:"Recente: dos últimos 15 anos."
 },
 en:{
   loading:"Loading…", loadingLesson:"Loading the lesson…",
@@ -575,7 +578,7 @@ en:{
   howToUse:"How to use:", contentNote:"Levels go from A1 (basic) to C1 (advanced). The links open the websites in another tab; they have their own privacy rules. List reviewed on {d}.",
   footContent:"English content", footPrivacy:"Privacy and terms of use", privacyPtOnly:"This page is available in Portuguese only.", siteLang:"Site language",
   settings:"Settings", themeLbl:"Theme", themeL:"Light", themeD:"Dark", codeOnScreen:"Code", codeHid:"Hidden", codeVis:"Visible",
-  dailyShort:"Grammar", proShort:"Reading", contentShort:"Content", nShown1:"1 lesson", nShownN:"{n} lessons", nText1:"1 text", nTextN:"{n} texts", nTopicN:"{n} topics"
+  dailyShort:"Grammar", proShort:"Reading", contentShort:"Content", nShown1:"1 lesson", nShownN:"{n} lessons", nText1:"1 text", nTextN:"{n} texts", nTopicN:"{n} topics", eraRecent:"Recent", eraHist:"Historical", eraTip:"Recent: from the last 15 years."
 }
 };
 /* Idioma do site (08/12/2026): um só para a interface e para as lições, escolhido no cabeçalho ou na lição.
@@ -1314,6 +1317,12 @@ function wireView(root, rerender){
   });
 }
 /* Número de textos de uma lista de lições do Inglês por Tema: cada texto (set) conta uma vez, com todas as versões por nível. */
+/* Etiqueta de época das leituras (16/12/2026): recente se o fato central for dos últimos 15 anos; histórico, se mais antigo. */
+function eraTag(l){
+  if(!l || !Number.isInteger(l.year)) return "";
+  const rec = new Date().getFullYear() - l.year <= 15;
+  return `<span class="tag era ${rec?"rec":"hist"}" title="${t("eraTip")}">${t(rec?"eraRecent":"eraHist")}</span>`;
+}
 const textCount = arr => arr.filter(l=>!l.set).length + new Set(arr.filter(l=>l.set).map(l=>l.set)).size;
 function lessonCard(l){
   const done = l.exercises.filter(e=>exDone(l,e)).length;
@@ -1707,7 +1716,7 @@ function renderField(f){
   const cards = isCards();
   /* Lista: uma linha por texto, com os níveis ao lado. Cartões: o texto com resumo e botões de nível. */
   const textRow = ls => { const h = ls[0];
-    return `<div class="trow"><span class="pi" aria-hidden="true">${h.icon}</span><span class="pt"><b>${esc(h.setTitle||h.title)}</b>${h.setSub?`<span class="small muted">${esc(txUI(h.setSub))}</span>`:""}</span>
+    return `<div class="trow"><span class="pi" aria-hidden="true">${h.icon}</span><span class="pt"><b>${esc(h.setTitle||h.title)}</b><span class="small muted">${eraTag(h)}${h.setSub?esc(txUI(h.setSub)):""}</span></span>
       <span class="minilv" role="group" aria-label="${t("chooseTextLevel").replace(/:$/,"")}">${ls.map(x=>{ const st = lessonState(x);
         return `<button class="${st.done?"done":st.started?"part":""}" data-id="${x.id}" aria-label="${esc(x.title)} — ${x.level}">${x.level}${st.done?" ✓":""}</button>`; }).join("")}</span></div>`; };
   const grid = arr => {
@@ -1715,7 +1724,7 @@ function renderField(f){
     if(!cards) return `<div class="llist">${plain.map(l=>lessonRow(l,"")).join("")}${sets.map(id=>textRow(setOf(arr.find(l=>l.set===id)))).join("")}</div>`;
     return (plain.length ? `<div class="grid">${plain.map(lessonCard).join("")}</div>` : "")
       + sets.map(id => { const ls = setOf(arr.find(l=>l.set===id)); const h = ls[0];
-          return `<div class="card setcard"><div class="sethead"><span class="pi">${h.icon}</span><div><h3>${esc(h.setTitle||h.title)}</h3>${h.setSub?`<p class="small muted">${esc(txUI(h.setSub))}</p>`:""}</div></div>
+          return `<div class="card setcard"><div class="sethead"><span class="pi">${h.icon}</span><div><h3>${esc(h.setTitle||h.title)}</h3><p class="small muted">${eraTag(h)}${h.setSub?esc(txUI(h.setSub)):""}</p></div></div>
             ${h.setSum?`<p class="setsum">${esc(txUI(h.setSum))}</p>`:""}
             <p class="setpick">${t("chooseTextLevel")}</p><div class="lvpicks">${ls.map(x=>{ const st = lessonState(x);
               return `<button class="lvpick2 ${st.done?"done":""}" data-id="${x.id}" aria-label="${esc(x.title)} — ${x.level}">${x.level}${st.done?` <span class="okm">✓</span>`:""}${exDots(x)}</button>`; }).join("")}</div></div>`; }).join("");
@@ -1812,7 +1821,7 @@ function renderLesson(){
     <div class="crumbrow"><div class="crumb"><a id="back">${t("lessons")}</a> › ${fieldOf(l.area)?`<a id="backField">${esc(nameOf(fieldOf(l.area)))}</a> › `:""}${esc(l.title)}</div>${lessonArrows(l)}</div>
     <h1>${l.icon} ${esc(l.title)}</h1>
     ${rd ? levelSwitch(l) : ""}
-    <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
+    <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${eraTag(metaOf(l)||l)}${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
     <div class="tabs">${(()=>{
       /* Leituras: Texto, Glossário, Prática, Escrita. Lições de gramática: Explicação, Prática, Vocabulário. */
       const tExpl = `<button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt(rd?"tabText":"tabExpl")}</button>`;

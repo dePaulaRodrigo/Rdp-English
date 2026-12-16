@@ -1,5 +1,5 @@
 export default {
-  set: "pong-1972", area: "entretenimento", icon: "🕹️", order: 561,
+  set: "pong-1972", area: "entretenimento", icon: "🕹️", order: 561, year: 1972,
   title: "The Machine Is Broken",
   sub: { pt: "Pong (1972) e o nascimento da indústria de videogames", en: "Pong (1972) and the birth of the video game industry" },
   sum: { pt: "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.", en: "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit." },

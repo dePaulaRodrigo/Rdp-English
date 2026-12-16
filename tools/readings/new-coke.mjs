@@ -1,5 +1,5 @@
 export default {
-  set: "new-coke", area: "marketing", icon: "🥤", order: 341,
+  set: "new-coke", area: "marketing", icon: "🥤", order: 341, year: 1985,
   title: "The 79 Days of New Coke",
   sub: { pt: "A troca de fórmula da Coca-Cola em 1985 e o valor da marca", en: "Coca-Cola's 1985 formula change and brand equity" },
   sum: { pt: "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.", en: "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed." },

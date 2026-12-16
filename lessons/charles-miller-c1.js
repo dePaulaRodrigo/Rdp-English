@@ -13,6 +13,7 @@ addLesson({
     pt:"Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
     en:"In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
   },
+  year:1895,
   area:"esportes",
   icon:"⚽",
   color:"#e9f3e2",

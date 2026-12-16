@@ -13,6 +13,7 @@ addLesson({
     pt:"No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
     en:"In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
   },
+  year:1636,
   area:"financas",
   icon:"🌷",
   color:"#e7f2e4",

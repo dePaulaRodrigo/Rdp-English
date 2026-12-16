@@ -10,6 +10,7 @@ addLesson({
     pt:"Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
     en:"On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
   },
+  year:1841,
   area:"viagem",
   icon:"🚂",
   color:"#e2eff8",

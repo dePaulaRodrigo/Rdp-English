@@ -13,6 +13,7 @@ addLesson({
     pt:"Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
     en:"Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
   },
+  year:1885,
   area:"educacao",
   icon:"🧠",
   color:"#f4eedf",

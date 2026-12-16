@@ -10,6 +10,7 @@ addLesson({
     pt:"Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
     en:"In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
   },
+  year:1976,
   area:"empreendedorismo",
   icon:"🤝",
   color:"#fdf3d8",

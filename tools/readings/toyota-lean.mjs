@@ -1,5 +1,5 @@
 export default {
-  set: "toyota-lean", area: "negocios", icon: "🏭", order: 261,
+  set: "toyota-lean", area: "negocios", icon: "🏭", order: 261, year: 1950,
   title: "The Toyota Way",
   sub: { pt: "O Sistema Toyota de Produção, o just-in-time e a produção enxuta", en: "The Toyota Production System, just-in-time and lean manufacturing" },
   sum: { pt: "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.", en: "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages." },

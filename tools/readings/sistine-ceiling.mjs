@@ -1,5 +1,5 @@
 export default {
-  set: "sistine-ceiling", area: "cultura", icon: "🖌️", order: 541,
+  set: "sistine-ceiling", area: "cultura", icon: "🖌️", order: 541, year: 1508,
   title: "Four Years Under the Vault",
   sub: { pt: "Michelangelo e o teto da Capela Sistina (1508–1512)", en: "Michelangelo and the Sistine Chapel ceiling (1508–1512)" },
   sum: { pt: "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.", en: "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994." },

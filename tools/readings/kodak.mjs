@@ -1,5 +1,5 @@
 export default {
-  set: "kodak", area: "negocios", icon: "📷", order: 271,
+  set: "kodak", area: "negocios", icon: "📷", order: 271, year: 1975,
   title: "Kodak and the Camera It Invented",
   sub: { pt: "A empresa que inventou a câmera digital e quase desapareceu por causa dela", en: "The company that invented the digital camera and nearly disappeared because of it" },
   sum: { pt: "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.", en: "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates." },

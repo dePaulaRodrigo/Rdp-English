@@ -13,6 +13,7 @@ addLesson({
     pt:"Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
     en:"Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
   },
+  year:1700,
   area:"viagem",
   icon:"🧳",
   color:"#e2eff8",

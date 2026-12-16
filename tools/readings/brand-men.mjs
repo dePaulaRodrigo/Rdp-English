@@ -1,5 +1,5 @@
 export default {
-  set: "brand-men", area: "marketing", icon: "🧼", order: 351,
+  set: "brand-men", area: "marketing", icon: "🧼", order: 351, year: 1931,
   title: "Three Pages About Soap",
   sub: { pt: "O memorando de Neil McElroy (1931) e o nascimento da gestão de marcas", en: "Neil McElroy's 1931 memo and the birth of brand management" },
   sum: { pt: "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.", en: "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager." },

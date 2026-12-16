@@ -1,5 +1,5 @@
 export default {
-  set: "first-banner-ad", area: "marketing", icon: "🖱️", order: 361,
+  set: "first-banner-ad", area: "marketing", icon: "🖱️", order: 361, year: 1994,
   title: "Have You Ever Clicked Here?",
   sub: { pt: "O primeiro banner da web (1994) e a \"cegueira de banner\"", en: "The web's first banner ad (1994) and banner blindness" },
   sum: { pt: "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.", en: "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation." },

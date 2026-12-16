@@ -1,5 +1,5 @@
 export default {
-  set: "mei-brazil", area: "empreendedorismo", icon: "🧾", order: 281,
+  set: "mei-brazil", area: "empreendedorismo", icon: "🧾", order: 281, year: 2008,
   title: "Going Formal: Brazil's MEI",
   sub: { pt: "O Microempreendedor Individual e a formalização dos pequenos negócios", en: "The Individual Microentrepreneur and the formalization of small businesses" },
   sum: { pt: "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.", en: "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are." },

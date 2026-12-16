@@ -1,5 +1,5 @@
 export default {
-  set: "itaipu", area: "engenharia", icon: "💧", order: 241,
+  set: "itaipu", area: "engenharia", icon: "💧", order: 241, year: 1984,
   title: "Itaipu: Power on the Border",
   sub: { pt: "A usina binacional de Brasil e Paraguai e os seus desafios de engenharia", en: "The Brazil–Paraguay binational dam and its engineering challenges" },
   sum: { pt: "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.", en: "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls." },

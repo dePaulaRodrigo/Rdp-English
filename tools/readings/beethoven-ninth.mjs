@@ -1,5 +1,5 @@
 export default {
-  set: "beethoven-ninth", area: "cultura", icon: "🎼", order: 531,
+  set: "beethoven-ninth", area: "cultura", icon: "🎼", order: 531, year: 1824,
   title: "The Applause He Couldn't Hear",
   sub: { pt: "A estreia da Nona Sinfonia de Beethoven (Viena, 1824)", en: "The premiere of Beethoven's Ninth Symphony (Vienna, 1824)" },
   sum: { pt: "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.", en: "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world." },

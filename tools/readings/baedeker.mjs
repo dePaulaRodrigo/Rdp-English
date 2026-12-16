@@ -1,5 +1,5 @@
 export default {
-  set: "baedeker", area: "viagem", icon: "📕", order: 601,
+  set: "baedeker", area: "viagem", icon: "📕", order: 601, year: 1839,
   title: "Worth a Star",
   sub: { pt: "Karl Baedeker, os guias de capa vermelha e as estrelas de avaliação (século XIX)", en: "Karl Baedeker, the red guidebooks and star ratings (19th century)" },
   sum: { pt: "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.", en: "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today." },

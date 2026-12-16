@@ -10,6 +10,7 @@ addLesson({
     pt:"Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
     en:"In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
   },
+  year:1961,
   area:"tecnologia",
   icon:"🦾",
   color:"#e6eef5",

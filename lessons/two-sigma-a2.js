@@ -13,6 +13,7 @@ addLesson({
     pt:"Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
     en:"In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
   },
+  year:1984,
   area:"educacao",
   icon:"🎯",
   color:"#f4eedf",

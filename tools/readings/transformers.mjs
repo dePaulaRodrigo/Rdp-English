@@ -1,5 +1,5 @@
 export default {
-  set: "transformers", area: "ti", icon: "🧠", order: 171,
+  set: "transformers", area: "ti", icon: "🧠", order: 171, year: 2017,
   title: "Attention Is All You Need",
   sub: { pt: "O artigo de 2017 que deu origem aos grandes modelos de linguagem", en: "The 2017 paper behind today's large language models" },
   sum: { pt: "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.", en: "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are." },

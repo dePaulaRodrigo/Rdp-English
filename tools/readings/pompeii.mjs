@@ -1,5 +1,5 @@
 export default {
-  set: "pompeii", area: "historia", icon: "🌋", order: 511,
+  set: "pompeii", area: "historia", icon: "🌋", order: 511, year: 79,
   title: "The City Under the Ash",
   sub: { pt: "Pompeia: a erupção do Vesúvio (79 d.C.) e a redescoberta (1748)", en: "Pompeii: the eruption of Vesuvius (AD 79) and its rediscovery (1748)" },
   sum: { pt: "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.", en: "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology." },

@@ -9,6 +9,7 @@ Instruções, títulos dos exercícios, crédito e prompt de escrita saem do ger
 
 ## Campos
 - `set`, `area` (id de `lessons/_fields.json`), `icon`, `order` (base; as versões usam order, +1, +2, +3), `title`
+- `year`: ano do fato central (inteiro; antes de Cristo, negativo). O site mostra a etiqueta "Recente" se o fato for dos últimos 15 anos e "Histórico" se for mais antigo (calculado na hora, então os textos envelhecem sozinhos).
 - `sub` e `sum` `{pt, en}`: subtítulo e resumo do cartão na página da área
 - `tags`, `sources: [[título, url], ...]`, `credit` (opcional; padrão: texto escrito pelo Claude a partir das fontes)
 - Prompt de escrita: `about` ("about ..."), `pro` (profissão, para B2/C1; opcional), `vocabCheck` (passo 3 do B2) e

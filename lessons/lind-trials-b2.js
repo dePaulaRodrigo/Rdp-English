@@ -13,6 +13,7 @@ addLesson({
     pt:"Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
     en:"In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
   },
+  year:1747,
   area:"medicina",
   icon:"🍋",
   color:"#e4f1ee",

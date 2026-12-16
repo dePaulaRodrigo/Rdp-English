@@ -10,6 +10,7 @@ addLesson({
     pt:"Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
     en:"In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
   },
+  year:1956,
   area:"negocios",
   icon:"🚢",
   color:"#e8ecf2",

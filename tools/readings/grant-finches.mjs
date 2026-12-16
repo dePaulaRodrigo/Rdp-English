@@ -1,5 +1,5 @@
 export default {
-  set: "grant-finches", area: "ciencia", icon: "🐦", order: 481,
+  set: "grant-finches", area: "ciencia", icon: "🐦", order: 481, year: 1977,
   title: "Evolution in Real Time",
   sub: { pt: "Peter e Rosemary Grant e os tentilhões de Daphne Major", en: "Peter and Rosemary Grant and the finches of Daphne Major" },
   sum: { pt: "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.", en: "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction." },

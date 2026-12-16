@@ -1,5 +1,5 @@
 export default {
-  set: "evtol", area: "tecnologia", icon: "🚁", order: 191,
+  set: "evtol", area: "tecnologia", icon: "🚁", order: 191, year: 2024,
   title: "Flying Cars, at Last?",
   sub: { pt: "Os eVTOLs, o Eve da Embraer e o desafio da certificação", en: "eVTOLs, Embraer's Eve and the certification challenge" },
   sum: { pt: "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.", en: "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety." },

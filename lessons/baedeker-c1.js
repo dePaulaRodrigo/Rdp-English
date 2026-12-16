@@ -13,6 +13,7 @@ addLesson({
     pt:"No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
     en:"In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
   },
+  year:1839,
   area:"viagem",
   icon:"📕",
   color:"#e2eff8",

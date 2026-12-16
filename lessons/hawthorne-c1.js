@@ -13,6 +13,7 @@ addLesson({
     pt:"Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
     en:"At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
   },
+  year:1924,
   area:"vida-corporativa",
   icon:"💡",
   color:"#efeae6",

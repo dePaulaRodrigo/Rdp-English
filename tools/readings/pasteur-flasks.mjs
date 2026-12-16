@@ -1,5 +1,5 @@
 export default {
-  set: "pasteur-flasks", area: "ciencia", icon: "🧪", order: 471,
+  set: "pasteur-flasks", area: "ciencia", icon: "🧪", order: 471, year: 1859,
   title: "The Flask with a Swan's Neck",
   sub: { pt: "Pasteur e o fim da geração espontânea (1859–1864)", en: "Pasteur and the end of spontaneous generation (1859–1864)" },
   sum: { pt: "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.", en: "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory." },

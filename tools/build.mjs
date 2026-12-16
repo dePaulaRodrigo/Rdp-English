@@ -61,6 +61,7 @@ for (const f of files) {
     if (L.area === "Inglês Cotidiano") err(f, "leitura (kind:\"reading\") só no Inglês Profissional");
     if (!/^[a-z0-9-]+$/.test(L.set || "")) err(f, "leitura precisa de set (id do texto, letras minúsculas e hífens)");
     if (!L.setTitle) err(f, "leitura precisa de setTitle (título do texto, igual nas versões)");
+    if (!Number.isInteger(L.year) || L.year < -3000 || L.year > 2100) err(f, "leitura precisa de year (ano do fato central, inteiro; antes de Cristo, negativo)");
     if (typeof L.explanation !== "string") err(f, "na leitura, explanation é o texto em inglês (texto simples, não bilíngue)");
     if (!L.writing || !textOk(L.writing.task) || typeof L.writing.prompt !== "string" || !L.writing.prompt.trim()) err(f, "leitura precisa de writing {task, prompt}");
     if (!Array.isArray(L.sources) || !L.sources.length || L.sources.some(x => !x || !x.title || (x.url && !/^https:\/\//.test(x.url)))) err(f, "leitura precisa de sources [{title, url https}]");
@@ -129,7 +130,7 @@ for (const f of files) {
   catalog.push({
     id: L.id, title: L.title, area: L.area, ...(L.sub ? { sub: L.sub } : {}), icon: L.icon, color: L.color, level: L.level,
     part: L.part, order: L.order, tags: L.tags || [], kw: headingsOf(L.explanation),
-    ...(L.kind ? { kind: L.kind, set: L.set, setTitle: L.setTitle, ...(L.setSub ? { setSub: L.setSub } : {}), ...(L.setSum ? { setSum: L.setSum } : {}) } : {}),
+    ...(L.kind ? { kind: L.kind, set: L.set, setTitle: L.setTitle, ...(L.setSub ? { setSub: L.setSub } : {}), ...(L.setSum ? { setSum: L.setSum } : {}), year: L.year } : {}),
     v: crypto.createHash("sha1").update(src).digest("hex").slice(0, 8),
     // Exercícios de áudio (listen) só entram no catálogo quando todos os áudios existem.
     exercises: L.exercises.filter(e => e._ready).map(e => ({ id: e.id, type: e.type, ...(e.reveal ? { reveal: e.reveal } : {}), ...(e.listen ? { listen: true } : {}),

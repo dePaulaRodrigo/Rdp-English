@@ -13,6 +13,7 @@ addLesson({
     pt:"Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
     en:"Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
   },
+  year:1940,
   area:"engenharia",
   icon:"🌬️",
   color:"#f1ece3",

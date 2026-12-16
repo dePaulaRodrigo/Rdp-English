@@ -1,5 +1,5 @@
 export default {
-  set: "eratosthenes", area: "ciencia", icon: "🌍", order: 461,
+  set: "eratosthenes", area: "ciencia", icon: "🌍", order: 461, year: -240,
   title: "Measuring the World with a Shadow",
   sub: { pt: "Eratóstenes e o tamanho da Terra (c. 240 a.C.)", en: "Eratosthenes and the size of the Earth (c. 240 BC)" },
   sum: { pt: "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.", en: "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle." },

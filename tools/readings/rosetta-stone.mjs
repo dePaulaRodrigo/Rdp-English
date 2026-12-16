@@ -1,5 +1,5 @@
 export default {
-  set: "rosetta-stone", area: "historia", icon: "🪨", order: 491,
+  set: "rosetta-stone", area: "historia", icon: "🪨", order: 491, year: 1799,
   title: "One Decree, Three Scripts",
   sub: { pt: "A Pedra de Roseta (1799) e a decifração dos hieróglifos (1822)", en: "The Rosetta Stone (1799) and the decipherment of hieroglyphs (1822)" },
   sum: { pt: "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.", en: "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked." },

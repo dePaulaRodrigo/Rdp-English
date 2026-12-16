@@ -1,5 +1,5 @@
 export default {
-  set: "eight-glasses", area: "saude", icon: "💧", order: 441,
+  set: "eight-glasses", area: "saude", icon: "💧", order: 441, year: 1945,
   title: "Eight Glasses a Day?",
   sub: { pt: "De onde veio a regra dos oito copos de água — e o que a ciência diz", en: "Where the eight-glasses-of-water rule came from — and what science says" },
   sum: { pt: "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.", en: "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more." },

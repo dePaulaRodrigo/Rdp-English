@@ -1,5 +1,5 @@
 export default {
-  set: "industrial-robots", area: "tecnologia", icon: "🦾", order: 211,
+  set: "industrial-robots", area: "tecnologia", icon: "🦾", order: 211, year: 1961,
   title: "Five Million Robots",
   sub: { pt: "Do Unimate (1961) aos robôs colaborativos e humanoides", en: "From Unimate (1961) to collaborative and humanoid robots" },
   sum: { pt: "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.", en: "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work." },

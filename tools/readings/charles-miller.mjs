@@ -1,5 +1,5 @@
 export default {
-  set: "charles-miller", area: "esportes", icon: "⚽", order: 631,
+  set: "charles-miller", area: "esportes", icon: "⚽", order: 631, year: 1895,
   title: "Two Balls in a Suitcase",
   sub: { pt: "Charles Miller e o início do futebol em São Paulo (1894–1895)", en: "Charles Miller and the beginnings of soccer in São Paulo (1894–1895)" },
   sum: { pt: "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.", en: "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories." },

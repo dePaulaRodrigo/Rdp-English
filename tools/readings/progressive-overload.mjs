@@ -1,5 +1,5 @@
 export default {
-  set: "progressive-overload", area: "saude", icon: "🏋️", order: 431,
+  set: "progressive-overload", area: "saude", icon: "🏋️", order: 431, year: 1945,
   title: "From a Calf to a Bull",
   sub: { pt: "Thomas DeLorme (1945) e o princípio da sobrecarga progressiva", en: "Thomas DeLorme (1945) and the principle of progressive overload" },
   sum: { pt: "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.", en: "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers." },

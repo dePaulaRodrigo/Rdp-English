@@ -1,5 +1,5 @@
 export default {
-  set: "great-fire-london", area: "historia", icon: "🔥", order: 501,
+  set: "great-fire-london", area: "historia", icon: "🔥", order: 501, year: 1666,
   title: "Four Days in September",
   sub: { pt: "O Grande Incêndio de Londres (1666) e a cidade que nasceu depois", en: "The Great Fire of London (1666) and the city that came after" },
   sum: { pt: "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.", en: "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt." },

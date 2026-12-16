@@ -1,5 +1,5 @@
 export default {
-  set: "index-fund", area: "financas", icon: "📈", order: 391,
+  set: "index-fund", area: "financas", icon: "📈", order: 391, year: 1976,
   title: "Bogle's Folly",
   sub: { pt: "O primeiro fundo de índice para o público (1976) e a ascensão do investimento passivo", en: "The first index fund for the public (1976) and the rise of passive investing" },
   sum: { pt: "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.", en: "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones." },

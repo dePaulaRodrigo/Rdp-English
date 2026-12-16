@@ -1,5 +1,5 @@
 export default {
-  set: "double-entry", area: "financas", icon: "📒", order: 381,
+  set: "double-entry", area: "financas", icon: "📒", order: 381, year: 1494,
   title: "Every Debit Has a Credit",
   sub: { pt: "Luca Pacioli (1494) e o método das partidas dobradas", en: "Luca Pacioli (1494) and double-entry bookkeeping" },
   sum: { pt: "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.", en: "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today." },

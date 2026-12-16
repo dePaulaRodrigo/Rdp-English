@@ -13,6 +13,7 @@ addLesson({
     pt:"Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
     en:"In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
   },
+  year:1799,
   area:"historia",
   icon:"🪨",
   color:"#f2ebe0",

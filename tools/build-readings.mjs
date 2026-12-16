@@ -129,12 +129,13 @@ for (const f of files) {
   if (R.set + ".mjs" !== f) throw new Error(`${f}: set "${R.set}" diferente do nome do arquivo`);
   const fd = FIELDS.find(x => x.id === R.area);
   if (!fd) throw new Error(`${f}: área "${R.area}" não existe em _fields.json`);
+  if (!Number.isInteger(R.year)) throw new Error(`${f}: falta year (ano do fato central)`);
   LV.forEach((lv, i) => {
     const L = R.levels[lv];
     if (!L) throw new Error(`${f}: falta o nível ${lv}`);
     const lesson = {
       id: `${R.set}-${lv.toLowerCase()}`,
-      title: R.title, kind: "reading", set: R.set, setTitle: R.title, setSub: R.sub, setSum: R.sum,
+      title: R.title, kind: "reading", set: R.set, setTitle: R.title, setSub: R.sub, setSum: R.sum, year: R.year,
       area: R.area, icon: R.icon, color: fd.color, level: lv, part: 1, order: R.order + i,
       tags: [...new Set([...(R.tags || []), ...(L.tags || [])])],
       explanation: "\n" + L.text.trim().split("\n").map(s => "    " + s.trim()).join("\n"),

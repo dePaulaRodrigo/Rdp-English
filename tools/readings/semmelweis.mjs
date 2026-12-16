@@ -1,5 +1,5 @@
 export default {
-  set: "semmelweis", area: "medicina", icon: "🧼", order: 131,
+  set: "semmelweis", area: "medicina", icon: "🧼", order: 131, year: 1847,
   title: "The Doctor Who Asked Doctors to Wash Their Hands",
   sub: { pt: "Ignaz Semmelweis e a febre puerperal em Viena (1847)", en: "Ignaz Semmelweis and childbed fever in Vienna (1847)" },
   sum: { pt: "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.", en: "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change." },

@@ -13,6 +13,7 @@ addLesson({
     pt:"Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
     en:"On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
   },
+  year:1895,
   area:"entretenimento",
   icon:"🎞️",
   color:"#ece6f5",

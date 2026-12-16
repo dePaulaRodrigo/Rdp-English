@@ -1,5 +1,5 @@
 export default {
-  set: "athens-1896", area: "esportes", icon: "🏅", order: 621,
+  set: "athens-1896", area: "esportes", icon: "🏅", order: 621, year: 1896,
   title: "The Games Reborn",
   sub: { pt: "Atenas 1896: os primeiros Jogos Olímpicos da era moderna", en: "Athens 1896: the first Olympic Games of the modern era" },
   sum: { pt: "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.", en: "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history." },

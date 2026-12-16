@@ -1,5 +1,5 @@
 export default {
-  set: "brooklyn-bridge", area: "engenharia", icon: "🌉", order: 221,
+  set: "brooklyn-bridge", area: "engenharia", icon: "🌉", order: 221, year: 1883,
   title: "The Family That Built the Brooklyn Bridge",
   sub: { pt: "John, Washington e Emily Roebling e a ponte de 1883", en: "John, Washington and Emily Roebling and the bridge of 1883" },
   sum: { pt: "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.", en: "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables." },

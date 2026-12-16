@@ -4792,7 +4792,8 @@ const CATALOG = [
    "pt": "A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.",
    "en": "Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."
   },
-  "v": "d8ecac35",
+  "year": 2021,
+  "v": "7efbbfc2",
   "exercises": [
    {
     "id": "comprehension",
@@ -4851,7 +4852,8 @@ const CATALOG = [
    "pt": "A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.",
    "en": "Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."
   },
-  "v": "042fdd08",
+  "year": 2021,
+  "v": "5edfac74",
   "exercises": [
    {
     "id": "comprehension",
@@ -4912,7 +4914,8 @@ const CATALOG = [
    "pt": "A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.",
    "en": "Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."
   },
-  "v": "1aebdff6",
+  "year": 2021,
+  "v": "dc552ef9",
   "exercises": [
    {
     "id": "comprehension",
@@ -4976,7 +4979,8 @@ const CATALOG = [
    "pt": "A Lei da Propriedade Industrial garantia a toda patente pelo menos 10 anos de vigência depois de concedida. Como o INPI demorava anos para examinar os pedidos, muitas patentes passavam de 20 anos e atrasavam a chegada de medicamentos genéricos. Em 2021, na ADI 5529, o STF declarou a regra inconstitucional e decidiu que as patentes de medicamentos e de produtos de saúde perderiam a extensão; meses depois, o Congresso revogou o dispositivo.",
    "en": "Brazil's Industrial Property Law guaranteed every patent at least 10 years of protection after it was granted. Because INPI took years to examine applications, many patents lasted well over 20 years and delayed generic medicines. In 2021, in ADI 5529, the Supreme Court struck the rule down and decided that patents for medicines and health products would lose their extension; months later, Congress repealed the provision."
   },
-  "v": "30247aee",
+  "year": 2021,
+  "v": "4a86b97c",
   "exercises": [
    {
     "id": "comprehension",
@@ -5037,7 +5041,8 @@ const CATALOG = [
    "pt": "Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.",
    "en": "In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."
   },
-  "v": "57707565",
+  "year": 2023,
+  "v": "a5a96064",
   "exercises": [
    {
     "id": "comprehension",
@@ -5101,7 +5106,8 @@ const CATALOG = [
    "pt": "Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.",
    "en": "In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."
   },
-  "v": "1178ca97",
+  "year": 2023,
+  "v": "0641f5f9",
   "exercises": [
    {
     "id": "comprehension",
@@ -5166,7 +5172,8 @@ const CATALOG = [
    "pt": "Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.",
    "en": "In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."
   },
-  "v": "38c0fefa",
+  "year": 2023,
+  "v": "1b114556",
   "exercises": [
    {
     "id": "comprehension",
@@ -5234,7 +5241,8 @@ const CATALOG = [
    "pt": "Em 2022, a Microsoft anunciou a compra da Activision Blizzard, dona de Call of Duty, por 68,7 bilhões de dólares. A FTC, órgão americano que analisa fusões e aquisições, tentou barrar a operação por temer que a Microsoft tirasse o jogo dos consoles concorrentes. A Justiça negou o pedido em 2023 e confirmou a decisão em 2025; a FTC, então, arquivou o caso.",
    "en": "In 2022, Microsoft announced it would buy Activision Blizzard, the owner of Call of Duty, for $68.7 billion. The FTC, the U.S. agency that reviews mergers and acquisitions, tried to block the deal, fearing that Microsoft would take the game away from rival consoles. The courts refused to stop the deal in 2023 and confirmed that decision in 2025; the FTC then dropped the case."
   },
-  "v": "43fbe594",
+  "year": 2023,
+  "v": "8eb2cdaf",
   "exercises": [
    {
     "id": "comprehension",
@@ -5292,7 +5300,8 @@ const CATALOG = [
    "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
    "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
   },
-  "v": "1a1eb4a6",
+  "year": 1966,
+  "v": "ddfb5fa5",
   "exercises": [
    {
     "id": "comprehension",
@@ -5350,7 +5359,8 @@ const CATALOG = [
    "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
    "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
   },
-  "v": "c9111ad2",
+  "year": 1966,
+  "v": "2358b224",
   "exercises": [
    {
     "id": "comprehension",
@@ -5408,7 +5418,8 @@ const CATALOG = [
    "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
    "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
   },
-  "v": "1fab9f5a",
+  "year": 1966,
+  "v": "5399f523",
   "exercises": [
    {
     "id": "comprehension",
@@ -5466,7 +5477,8 @@ const CATALOG = [
    "pt": "Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
    "en": "In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
   },
-  "v": "dc2fa158",
+  "year": 1966,
+  "v": "823cd5d5",
   "exercises": [
    {
     "id": "comprehension",
@@ -5525,7 +5537,8 @@ const CATALOG = [
    "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
    "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
   },
-  "v": "29fc5891",
+  "year": 1847,
+  "v": "e30558eb",
   "exercises": [
    {
     "id": "comprehension",
@@ -5584,7 +5597,8 @@ const CATALOG = [
    "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
    "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
   },
-  "v": "ba515660",
+  "year": 1847,
+  "v": "c6bc6bac",
   "exercises": [
    {
     "id": "comprehension",
@@ -5643,7 +5657,8 @@ const CATALOG = [
    "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
    "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
   },
-  "v": "8bfce884",
+  "year": 1847,
+  "v": "0623c374",
   "exercises": [
    {
     "id": "comprehension",
@@ -5702,7 +5717,8 @@ const CATALOG = [
    "pt": "No Hospital Geral de Viena, as mães morriam muito mais na clínica dos médicos do que na das parteiras. Em 1847, Ignaz Semmelweis exigiu que os médicos lavassem as mãos com solução de cloro, e as mortes despencaram. Mesmo assim, as ideias dele foram rejeitadas por anos. O texto conta o caso e o que ele ainda ensina sobre evidência e resistência a mudanças.",
    "en": "At the Vienna General Hospital, mothers died far more often in the doctors' clinic than in the midwives' clinic. In 1847, Ignaz Semmelweis made doctors wash their hands in a chlorine solution, and deaths fell sharply. Even so, his ideas were rejected for years. The text tells the story and what it still teaches about evidence and resistance to change."
   },
-  "v": "677fffbd",
+  "year": 1847,
+  "v": "5b536103",
   "exercises": [
    {
     "id": "comprehension",
@@ -5761,7 +5777,8 @@ const CATALOG = [
    "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
    "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
   },
-  "v": "d3bda7c7",
+  "year": 1747,
+  "v": "bf31482c",
   "exercises": [
    {
     "id": "comprehension",
@@ -5820,7 +5837,8 @@ const CATALOG = [
    "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
    "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
   },
-  "v": "ed3f8bac",
+  "year": 1747,
+  "v": "d1af9b12",
   "exercises": [
    {
     "id": "comprehension",
@@ -5879,7 +5897,8 @@ const CATALOG = [
    "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
    "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
   },
-  "v": "d3e9f8ae",
+  "year": 1747,
+  "v": "0e0e56bb",
   "exercises": [
    {
     "id": "comprehension",
@@ -5938,7 +5957,8 @@ const CATALOG = [
    "pt": "Em 1747, a bordo do navio Salisbury, o cirurgião James Lind dividiu doze marinheiros com escorbuto em seis pares e deu um tratamento diferente a cada um. Só os que comeram laranjas e limões melhoraram depressa. O texto mostra por que esse experimento é considerado o primeiro ensaio clínico controlado e o que faltava nele para chegar ao ensaio randomizado moderno, de 1948.",
    "en": "In 1747, aboard HMS Salisbury, the surgeon James Lind divided twelve sailors with scurvy into six pairs and gave each pair a different treatment. Only those who ate oranges and lemons recovered quickly. The text shows why this experiment is considered the first controlled clinical trial and what it lacked compared with the modern randomized trial of 1948."
   },
-  "v": "36e4f7ad",
+  "year": 1747,
+  "v": "d8cceb78",
   "exercises": [
    {
     "id": "comprehension",
@@ -5999,7 +6019,8 @@ const CATALOG = [
    "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
    "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
   },
-  "v": "262e8f38",
+  "year": 1928,
+  "v": "7363bcbb",
   "exercises": [
    {
     "id": "comprehension",
@@ -6060,7 +6081,8 @@ const CATALOG = [
    "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
    "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
   },
-  "v": "dda7ad9a",
+  "year": 1928,
+  "v": "63480ed1",
   "exercises": [
    {
     "id": "comprehension",
@@ -6121,7 +6143,8 @@ const CATALOG = [
    "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
    "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
   },
-  "v": "07038362",
+  "year": 1928,
+  "v": "aa9891bb",
   "exercises": [
    {
     "id": "comprehension",
@@ -6182,7 +6205,8 @@ const CATALOG = [
    "pt": "Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
    "en": "Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
   },
-  "v": "855e2301",
+  "year": 1928,
+  "v": "831b5e5d",
   "exercises": [
    {
     "id": "comprehension",
@@ -6243,7 +6267,8 @@ const CATALOG = [
    "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
    "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
   },
-  "v": "0c0fe4f8",
+  "year": 2024,
+  "v": "c4a0bdfe",
   "exercises": [
    {
     "id": "comprehension",
@@ -6304,7 +6329,8 @@ const CATALOG = [
    "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
    "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
   },
-  "v": "22d564d8",
+  "year": 2024,
+  "v": "92670b74",
   "exercises": [
    {
     "id": "comprehension",
@@ -6365,7 +6391,8 @@ const CATALOG = [
    "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
    "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
   },
-  "v": "8d194438",
+  "year": 2024,
+  "v": "bce74d17",
   "exercises": [
    {
     "id": "comprehension",
@@ -6426,7 +6453,8 @@ const CATALOG = [
    "pt": "Em 19 de julho de 2024, uma atualização com defeito do software de segurança Falcon, da CrowdStrike, derrubou cerca de 8,5 milhões de computadores Windows em todo o mundo. Aeroportos, hospitais e bancos pararam. O texto explica o erro técnico, por que a recuperação foi tão lenta e o que o caso ensina sobre testes, implantação gradual e dependência de poucos fornecedores.",
    "en": "On 19 July 2024, a faulty update to CrowdStrike's Falcon security software crashed about 8.5 million Windows computers around the world. Airports, hospitals and banks came to a halt. The text explains the technical error, why recovery was so slow and what the case teaches about testing, staged rollouts and dependence on a few vendors."
   },
-  "v": "927724f2",
+  "year": 2024,
+  "v": "6aebcd17",
   "exercises": [
    {
     "id": "comprehension",
@@ -6487,7 +6515,8 @@ const CATALOG = [
    "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
    "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
   },
-  "v": "243eb60c",
+  "year": 2017,
+  "v": "211a9c56",
   "exercises": [
    {
     "id": "comprehension",
@@ -6548,7 +6577,8 @@ const CATALOG = [
    "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
    "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
   },
-  "v": "06e7afb2",
+  "year": 2017,
+  "v": "c2e462e2",
   "exercises": [
    {
     "id": "comprehension",
@@ -6609,7 +6639,8 @@ const CATALOG = [
    "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
    "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
   },
-  "v": "769b5a34",
+  "year": 2017,
+  "v": "9ecef74c",
   "exercises": [
    {
     "id": "comprehension",
@@ -6670,7 +6701,8 @@ const CATALOG = [
    "pt": "Em 2017, oito pesquisadores do Google publicaram um artigo que propunha uma nova arquitetura de rede neural, o Transformer, baseada num mecanismo chamado atenção. Ele era mais rápido de treinar e melhor em tradução automática. Em poucos anos, tornou-se a base de modelos como o GPT e o BERT e de assistentes como o ChatGPT. O texto explica a ideia central, por que ela funcionou e quais são os seus limites.",
    "en": "In 2017, eight Google researchers published a paper proposing a new neural network architecture, the Transformer, based on a mechanism called attention. It was faster to train and better at machine translation. Within a few years it became the basis of models such as GPT and BERT and of assistants such as ChatGPT. The text explains the central idea, why it worked and what its limits are."
   },
-  "v": "a0a7d13b",
+  "year": 2017,
+  "v": "e313e7c9",
   "exercises": [
    {
     "id": "comprehension",
@@ -6731,7 +6763,8 @@ const CATALOG = [
    "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
    "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
   },
-  "v": "1e7242ef",
+  "year": 1969,
+  "v": "af68a451",
   "exercises": [
    {
     "id": "comprehension",
@@ -6792,7 +6825,8 @@ const CATALOG = [
    "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
    "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
   },
-  "v": "b671c986",
+  "year": 1969,
+  "v": "b2204008",
   "exercises": [
    {
     "id": "comprehension",
@@ -6853,7 +6887,8 @@ const CATALOG = [
    "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
    "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
   },
-  "v": "cb6cd386",
+  "year": 1969,
+  "v": "e45d480d",
   "exercises": [
    {
     "id": "comprehension",
@@ -6914,7 +6949,8 @@ const CATALOG = [
    "pt": "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.",
    "en": "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins."
   },
-  "v": "280b0f47",
+  "year": 1969,
+  "v": "79c22939",
   "exercises": [
    {
     "id": "comprehension",
@@ -6976,7 +7012,8 @@ const CATALOG = [
    "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
    "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
   },
-  "v": "c6097582",
+  "year": 2024,
+  "v": "619d06e9",
   "exercises": [
    {
     "id": "comprehension",
@@ -7038,7 +7075,8 @@ const CATALOG = [
    "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
    "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
   },
-  "v": "37f6cc69",
+  "year": 2024,
+  "v": "bc15f563",
   "exercises": [
    {
     "id": "comprehension",
@@ -7100,7 +7138,8 @@ const CATALOG = [
    "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
    "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
   },
-  "v": "aa924c7b",
+  "year": 2024,
+  "v": "1afcf504",
   "exercises": [
    {
     "id": "comprehension",
@@ -7162,7 +7201,8 @@ const CATALOG = [
    "pt": "Os chamados \"carros voadores\" de hoje são aeronaves elétricas de decolagem e pouso vertical, os eVTOLs. Em 2023, a China certificou o primeiro deles, o EH216-S, que voa sem piloto. No Brasil, o Eve, da Embraer, fez o primeiro voo do protótipo em tamanho real em dezembro de 2025 e mira 2027. O texto explica a tecnologia, as promessas e os obstáculos: baterias, ruído, infraestrutura e segurança.",
    "en": "Today's so-called \"flying cars\" are electric vertical take-off and landing aircraft, or eVTOLs. In 2023, China certified the first of them, the pilotless EH216-S. In Brazil, Embraer's Eve flew its full-scale prototype for the first time in December 2025 and is aiming for 2027. The text explains the technology, the promises and the obstacles: batteries, noise, infrastructure and safety."
   },
-  "v": "0fc00ccf",
+  "year": 2024,
+  "v": "ec562561",
   "exercises": [
    {
     "id": "comprehension",
@@ -7224,7 +7264,8 @@ const CATALOG = [
    "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
    "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
   },
-  "v": "4fc6bf21",
+  "year": 2023,
+  "v": "f54aa30d",
   "exercises": [
    {
     "id": "comprehension",
@@ -7286,7 +7327,8 @@ const CATALOG = [
    "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
    "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
   },
-  "v": "eb2a8308",
+  "year": 2023,
+  "v": "ef1d66d3",
   "exercises": [
    {
     "id": "comprehension",
@@ -7348,7 +7390,8 @@ const CATALOG = [
    "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
    "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
   },
-  "v": "67f6cc9a",
+  "year": 2023,
+  "v": "a3211bad",
   "exercises": [
    {
     "id": "comprehension",
@@ -7410,7 +7453,8 @@ const CATALOG = [
    "pt": "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.",
    "en": "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain."
   },
-  "v": "98ed33fd",
+  "year": 2023,
+  "v": "df3fff62",
   "exercises": [
    {
     "id": "comprehension",
@@ -7473,7 +7517,8 @@ const CATALOG = [
    "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
    "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
   },
-  "v": "63eb5511",
+  "year": 1961,
+  "v": "65e8099a",
   "exercises": [
    {
     "id": "comprehension",
@@ -7536,7 +7581,8 @@ const CATALOG = [
    "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
    "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
   },
-  "v": "3f1888a8",
+  "year": 1961,
+  "v": "99555a13",
   "exercises": [
    {
     "id": "comprehension",
@@ -7599,7 +7645,8 @@ const CATALOG = [
    "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
    "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
   },
-  "v": "c2c5d34b",
+  "year": 1961,
+  "v": "8abbcea1",
   "exercises": [
    {
     "id": "comprehension",
@@ -7662,7 +7709,8 @@ const CATALOG = [
    "pt": "Em 1961, um braço mecânico chamado Unimate começou a trabalhar numa fábrica da General Motors. Hoje, segundo a Federação Internacional de Robótica, cinco milhões de robôs industriais operam no mundo, mais da metade deles instalados recentemente na China. O texto conta essa história, explica o que mudou com os robôs colaborativos e discute o que a automação significa para o trabalho.",
    "en": "In 1961, a mechanical arm called Unimate started work at a General Motors factory. Today, according to the International Federation of Robotics, five million industrial robots are in operation worldwide, with China installing more than half of the new ones. The text tells this story, explains what changed with collaborative robots and discusses what automation means for work."
   },
-  "v": "1c0f306b",
+  "year": 1961,
+  "v": "663a9ada",
   "exercises": [
    {
     "id": "comprehension",
@@ -7724,7 +7772,8 @@ const CATALOG = [
    "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
    "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
   },
-  "v": "1b556ae7",
+  "year": 1883,
+  "v": "8897c7e3",
   "exercises": [
    {
     "id": "comprehension",
@@ -7786,7 +7835,8 @@ const CATALOG = [
    "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
    "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
   },
-  "v": "de55505a",
+  "year": 1883,
+  "v": "ad443ded",
   "exercises": [
    {
     "id": "comprehension",
@@ -7848,7 +7898,8 @@ const CATALOG = [
    "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
    "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
   },
-  "v": "74f9f6b9",
+  "year": 1883,
+  "v": "27d3a725",
   "exercises": [
    {
     "id": "comprehension",
@@ -7910,7 +7961,8 @@ const CATALOG = [
    "pt": "Inaugurada em 1883, a Ponte do Brooklyn foi a maior ponte pênsil do mundo e a primeira com cabos de aço. O projetista, John Roebling, morreu antes do início das obras; o filho, Washington, ficou incapacitado pela doença dos caixões; e a nora, Emily, tornou-se a ponte entre o engenheiro-chefe e a obra. O texto conta a história e explica as soluções técnicas, das fundações aos cabos.",
    "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world and the first to use steel wire cables. Its designer, John Roebling, died before construction began; his son Washington was disabled by caisson disease; and Washington's wife, Emily, became the link between the chief engineer and the work site. The text tells the story and explains the technical solutions, from the foundations to the cables."
   },
-  "v": "e9036831",
+  "year": 1883,
+  "v": "1ee3d346",
   "exercises": [
    {
     "id": "comprehension",
@@ -7973,7 +8025,8 @@ const CATALOG = [
    "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
    "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
   },
-  "v": "ec19b064",
+  "year": 1940,
+  "v": "523a750f",
   "exercises": [
    {
     "id": "comprehension",
@@ -8036,7 +8089,8 @@ const CATALOG = [
    "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
    "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
   },
-  "v": "cf98caf6",
+  "year": 1940,
+  "v": "4ffbbf0b",
   "exercises": [
    {
     "id": "comprehension",
@@ -8099,7 +8153,8 @@ const CATALOG = [
    "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
    "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
   },
-  "v": "96aac0f6",
+  "year": 1940,
+  "v": "f69fe012",
   "exercises": [
    {
     "id": "comprehension",
@@ -8162,7 +8217,8 @@ const CATALOG = [
    "pt": "Quatro meses depois de inaugurada, em 7 de novembro de 1940, a ponte de Tacoma Narrows, nos Estados Unidos, começou a torcer com um vento moderado e desabou. O colapso foi filmado e se tornou o caso mais famoso de falha estrutural do século XX. O texto explica o que deu errado, desfaz o mito da \"ressonância\" e mostra como o desastre mudou o projeto de pontes.",
    "en": "Four months after it opened, on 7 November 1940, the Tacoma Narrows Bridge in the United States began to twist in a moderate wind and collapsed. The collapse was filmed and became the most famous structural failure of the twentieth century. The text explains what went wrong, corrects the \"resonance\" myth and shows how the disaster changed bridge design."
   },
-  "v": "054a7467",
+  "year": 1940,
+  "v": "204eb43b",
   "exercises": [
    {
     "id": "comprehension",
@@ -8224,7 +8280,8 @@ const CATALOG = [
    "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
    "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
   },
-  "v": "1a9ff548",
+  "year": 1984,
+  "v": "b764c357",
   "exercises": [
    {
     "id": "comprehension",
@@ -8286,7 +8343,8 @@ const CATALOG = [
    "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
    "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
   },
-  "v": "b789d56d",
+  "year": 1984,
+  "v": "e1904dca",
   "exercises": [
    {
     "id": "comprehension",
@@ -8348,7 +8406,8 @@ const CATALOG = [
    "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
    "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
   },
-  "v": "0430950e",
+  "year": 1984,
+  "v": "2f6c9b32",
   "exercises": [
    {
     "id": "comprehension",
@@ -8410,7 +8469,8 @@ const CATALOG = [
    "pt": "Itaipu, no rio Paraná, tem 20 turbinas de 700 MW e, em 2016, produziu 103 milhões de MWh, recorde mundial na época. Metade das máquinas gera em 50 Hz, a frequência do Paraguai, e metade em 60 Hz, a do Brasil. O texto explica como a usina foi construída, as soluções técnicas incomuns e o custo ambiental e social, como o desaparecimento das Sete Quedas.",
    "en": "Itaipu, on the Paraná River, has 20 turbines of 700 MW and in 2016 produced 103 million MWh, a world record at the time. Half of its machines generate at 50 Hz, Paraguay's frequency, and half at 60 Hz, Brazil's. The text explains how the dam was built, its unusual technical solutions and its environmental and social cost, including the loss of the Sete Quedas falls."
   },
-  "v": "9d5d5633",
+  "year": 1984,
+  "v": "7cbbd774",
   "exercises": [
    {
     "id": "comprehension",
@@ -8473,7 +8533,8 @@ const CATALOG = [
    "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
    "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
   },
-  "v": "34ffce41",
+  "year": 1956,
+  "v": "585cda0d",
   "exercises": [
    {
     "id": "comprehension",
@@ -8536,7 +8597,8 @@ const CATALOG = [
    "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
    "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
   },
-  "v": "229c5407",
+  "year": 1956,
+  "v": "c5741d39",
   "exercises": [
    {
     "id": "comprehension",
@@ -8599,7 +8661,8 @@ const CATALOG = [
    "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
    "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
   },
-  "v": "beb9ae4a",
+  "year": 1956,
+  "v": "9a52999d",
   "exercises": [
    {
     "id": "comprehension",
@@ -8662,7 +8725,8 @@ const CATALOG = [
    "pt": "Em abril de 1956, o navio Ideal X saiu de Newark para Houston com 58 contêineres. O dono, o empresário de transporte rodoviário Malcom McLean, calculou que carregar um navio assim custava menos de 16 centavos por tonelada, contra quase seis dólares no método tradicional. O texto mostra como uma caixa de metal padronizada transformou portos, empregos e o comércio mundial — e o que o bloqueio do canal de Suez em 2021 revelou sobre essa dependência.",
    "en": "In April 1956, the ship Ideal X sailed from Newark to Houston with 58 containers. Its owner, the trucking businessman Malcom McLean, calculated that loading a ship this way cost under 16 cents a ton, compared with almost six dollars by the traditional method. The text shows how a standardized metal box transformed ports, jobs and world trade — and what the 2021 Suez Canal blockage revealed about that dependence."
   },
-  "v": "a3c3bbfe",
+  "year": 1956,
+  "v": "af94cfb0",
   "exercises": [
    {
     "id": "comprehension",
@@ -8724,7 +8788,8 @@ const CATALOG = [
    "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
    "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
   },
-  "v": "e4b48c6f",
+  "year": 1950,
+  "v": "3be0bfca",
   "exercises": [
    {
     "id": "comprehension",
@@ -8786,7 +8851,8 @@ const CATALOG = [
    "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
    "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
   },
-  "v": "91444a51",
+  "year": 1950,
+  "v": "15296772",
   "exercises": [
    {
     "id": "comprehension",
@@ -8848,7 +8914,8 @@ const CATALOG = [
    "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
    "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
   },
-  "v": "6a4f531d",
+  "year": 1950,
+  "v": "b3db6ae4",
   "exercises": [
    {
     "id": "comprehension",
@@ -8910,7 +8977,8 @@ const CATALOG = [
    "pt": "Depois da Segunda Guerra, a Toyota não tinha dinheiro nem espaço para copiar as gigantescas fábricas americanas. Taiichi Ohno criou então um sistema baseado em produzir só o necessário, na hora certa, e em parar a linha ao primeiro defeito. O modelo virou referência mundial com o nome de \"produção enxuta\". O texto explica as ideias centrais e os limites do just-in-time revelados por desastres e pela falta de chips.",
    "en": "After the Second World War, Toyota had neither the money nor the space to copy the huge American factories. Taiichi Ohno created a system based on producing only what is needed, when it is needed, and on stopping the line at the first defect. The model became a global reference under the name \"lean production\". The text explains the core ideas and the limits of just-in-time revealed by disasters and chip shortages."
   },
-  "v": "2e0c1040",
+  "year": 1950,
+  "v": "c4bf509a",
   "exercises": [
    {
     "id": "comprehension",
@@ -8972,7 +9040,8 @@ const CATALOG = [
    "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
    "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
   },
-  "v": "7e869529",
+  "year": 1975,
+  "v": "132824eb",
   "exercises": [
    {
     "id": "comprehension",
@@ -9034,7 +9103,8 @@ const CATALOG = [
    "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
    "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
   },
-  "v": "1b98d0f8",
+  "year": 1975,
+  "v": "2eed4729",
   "exercises": [
    {
     "id": "comprehension",
@@ -9096,7 +9166,8 @@ const CATALOG = [
    "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
    "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
   },
-  "v": "dfdfa357",
+  "year": 1975,
+  "v": "3fd6fb8c",
   "exercises": [
    {
     "id": "comprehension",
@@ -9158,7 +9229,8 @@ const CATALOG = [
    "pt": "Em 1975, o engenheiro Steven Sasson construiu na Kodak a primeira câmera digital portátil. A empresa, que dominava o mercado de filmes, demorou a apostar na tecnologia que ameaçava o seu negócio mais lucrativo. Em 2012, pediu recuperação judicial. O texto conta o caso e discute o \"dilema da inovação\" que ele ilustra.",
    "en": "In 1975, the engineer Steven Sasson built the first portable digital camera at Kodak. The company, which dominated the film market, was slow to bet on a technology that threatened its most profitable business. In 2012, it filed for bankruptcy protection. The text tells the story and discusses the \"innovator's dilemma\" it illustrates."
   },
-  "v": "a5009305",
+  "year": 1975,
+  "v": "03ec24c8",
   "exercises": [
    {
     "id": "comprehension",
@@ -9219,7 +9291,8 @@ const CATALOG = [
    "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
    "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
   },
-  "v": "4d3ea5f9",
+  "year": 2008,
+  "v": "d4f34a18",
   "exercises": [
    {
     "id": "comprehension",
@@ -9280,7 +9353,8 @@ const CATALOG = [
    "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
    "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
   },
-  "v": "449305c9",
+  "year": 2008,
+  "v": "7d81d79b",
   "exercises": [
    {
     "id": "comprehension",
@@ -9341,7 +9415,8 @@ const CATALOG = [
    "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
    "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
   },
-  "v": "96cf5fa5",
+  "year": 2008,
+  "v": "3e222396",
   "exercises": [
    {
     "id": "comprehension",
@@ -9402,7 +9477,8 @@ const CATALOG = [
    "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
    "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
   },
-  "v": "55ac6d8f",
+  "year": 2008,
+  "v": "8f9825bf",
   "exercises": [
    {
     "id": "comprehension",
@@ -9462,7 +9538,8 @@ const CATALOG = [
    "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
    "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
   },
-  "v": "c26ccd33",
+  "year": 2008,
+  "v": "e1b32611",
   "exercises": [
    {
     "id": "comprehension",
@@ -9522,7 +9599,8 @@ const CATALOG = [
    "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
    "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
   },
-  "v": "dcf8325f",
+  "year": 2008,
+  "v": "27e864fb",
   "exercises": [
    {
     "id": "comprehension",
@@ -9582,7 +9660,8 @@ const CATALOG = [
    "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
    "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
   },
-  "v": "861e6836",
+  "year": 2008,
+  "v": "ba9c2c85",
   "exercises": [
    {
     "id": "comprehension",
@@ -9642,7 +9721,8 @@ const CATALOG = [
    "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
    "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
   },
-  "v": "b1b2cba2",
+  "year": 2008,
+  "v": "136f8267",
   "exercises": [
    {
     "id": "comprehension",
@@ -9704,7 +9784,8 @@ const CATALOG = [
    "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
    "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
   },
-  "v": "e06148f5",
+  "year": 1976,
+  "v": "47f91ca8",
   "exercises": [
    {
     "id": "comprehension",
@@ -9766,7 +9847,8 @@ const CATALOG = [
    "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
    "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
   },
-  "v": "87e098d1",
+  "year": 1976,
+  "v": "9e9ee834",
   "exercises": [
    {
     "id": "comprehension",
@@ -9828,7 +9910,8 @@ const CATALOG = [
    "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
    "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
   },
-  "v": "90e66459",
+  "year": 1976,
+  "v": "cf272cc9",
   "exercises": [
    {
     "id": "comprehension",
@@ -9890,7 +9973,8 @@ const CATALOG = [
    "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
    "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
   },
-  "v": "a8055013",
+  "year": 1976,
+  "v": "88b25129",
   "exercises": [
    {
     "id": "comprehension",
@@ -9952,7 +10036,8 @@ const CATALOG = [
    "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
    "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
   },
-  "v": "c5eeed2d",
+  "year": 1924,
+  "v": "b035d663",
   "exercises": [
    {
     "id": "comprehension",
@@ -10014,7 +10099,8 @@ const CATALOG = [
    "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
    "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
   },
-  "v": "6e0ee41a",
+  "year": 1924,
+  "v": "34e43b9e",
   "exercises": [
    {
     "id": "comprehension",
@@ -10076,7 +10162,8 @@ const CATALOG = [
    "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
    "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
   },
-  "v": "440b47c0",
+  "year": 1924,
+  "v": "89353045",
   "exercises": [
    {
     "id": "comprehension",
@@ -10138,7 +10225,8 @@ const CATALOG = [
    "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
    "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
   },
-  "v": "a0d9837b",
+  "year": 1924,
+  "v": "449c6693",
   "exercises": [
    {
     "id": "comprehension",
@@ -10201,7 +10289,8 @@ const CATALOG = [
    "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
    "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
   },
-  "v": "b5f16fd9",
+  "year": 2024,
+  "v": "f6ce10ba",
   "exercises": [
    {
     "id": "comprehension",
@@ -10264,7 +10353,8 @@ const CATALOG = [
    "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
    "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
   },
-  "v": "42c75c2c",
+  "year": 2024,
+  "v": "6c592097",
   "exercises": [
    {
     "id": "comprehension",
@@ -10327,7 +10417,8 @@ const CATALOG = [
    "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
    "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
   },
-  "v": "b7a858c4",
+  "year": 2024,
+  "v": "0149c91e",
   "exercises": [
    {
     "id": "comprehension",
@@ -10390,7 +10481,8 @@ const CATALOG = [
    "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
    "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
   },
-  "v": "79c82109",
+  "year": 2024,
+  "v": "b0aed8f4",
   "exercises": [
    {
     "id": "comprehension",
@@ -10451,7 +10543,8 @@ const CATALOG = [
    "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
    "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
   },
-  "v": "b0b383ec",
+  "year": 2001,
+  "v": "3c2a8773",
   "exercises": [
    {
     "id": "comprehension",
@@ -10512,7 +10605,8 @@ const CATALOG = [
    "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
    "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
   },
-  "v": "518f7e4b",
+  "year": 2001,
+  "v": "a33224b9",
   "exercises": [
    {
     "id": "comprehension",
@@ -10573,7 +10667,8 @@ const CATALOG = [
    "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
    "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
   },
-  "v": "1e3ebb4f",
+  "year": 2001,
+  "v": "5dcb49e4",
   "exercises": [
    {
     "id": "comprehension",
@@ -10634,7 +10729,8 @@ const CATALOG = [
    "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
    "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
   },
-  "v": "2889dfe3",
+  "year": 2001,
+  "v": "64216e72",
   "exercises": [
    {
     "id": "comprehension",
@@ -10693,7 +10789,8 @@ const CATALOG = [
    "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
    "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
   },
-  "v": "bd4aa449",
+  "year": 1985,
+  "v": "157d6323",
   "exercises": [
    {
     "id": "comprehension",
@@ -10752,7 +10849,8 @@ const CATALOG = [
    "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
    "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
   },
-  "v": "621441a7",
+  "year": 1985,
+  "v": "fa96424c",
   "exercises": [
    {
     "id": "comprehension",
@@ -10811,7 +10909,8 @@ const CATALOG = [
    "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
    "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
   },
-  "v": "50c281c3",
+  "year": 1985,
+  "v": "1511159a",
   "exercises": [
    {
     "id": "comprehension",
@@ -10870,7 +10969,8 @@ const CATALOG = [
    "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
    "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
   },
-  "v": "24ed9d48",
+  "year": 1985,
+  "v": "b272ae90",
   "exercises": [
    {
     "id": "comprehension",
@@ -10931,7 +11031,8 @@ const CATALOG = [
    "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
    "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
   },
-  "v": "74ce9320",
+  "year": 1931,
+  "v": "07fe0150",
   "exercises": [
    {
     "id": "comprehension",
@@ -10992,7 +11093,8 @@ const CATALOG = [
    "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
    "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
   },
-  "v": "4bcd63a9",
+  "year": 1931,
+  "v": "a5d77c9b",
   "exercises": [
    {
     "id": "comprehension",
@@ -11053,7 +11155,8 @@ const CATALOG = [
    "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
    "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
   },
-  "v": "aab754db",
+  "year": 1931,
+  "v": "bf137bd7",
   "exercises": [
    {
     "id": "comprehension",
@@ -11114,7 +11217,8 @@ const CATALOG = [
    "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
    "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
   },
-  "v": "4a6cb536",
+  "year": 1931,
+  "v": "0db845fd",
   "exercises": [
    {
     "id": "comprehension",
@@ -11176,7 +11280,8 @@ const CATALOG = [
    "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
    "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
   },
-  "v": "756a9030",
+  "year": 1994,
+  "v": "d52b536a",
   "exercises": [
    {
     "id": "comprehension",
@@ -11238,7 +11343,8 @@ const CATALOG = [
    "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
    "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
   },
-  "v": "22ef32c3",
+  "year": 1994,
+  "v": "ea2149f0",
   "exercises": [
    {
     "id": "comprehension",
@@ -11300,7 +11406,8 @@ const CATALOG = [
    "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
    "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
   },
-  "v": "7ef98176",
+  "year": 1994,
+  "v": "8ee7d069",
   "exercises": [
    {
     "id": "comprehension",
@@ -11362,7 +11469,8 @@ const CATALOG = [
    "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
    "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
   },
-  "v": "0da428c9",
+  "year": 1994,
+  "v": "f6bac6b8",
   "exercises": [
    {
     "id": "comprehension",
@@ -11424,7 +11532,8 @@ const CATALOG = [
    "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
    "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
   },
-  "v": "2b275503",
+  "year": 1636,
+  "v": "ff81797b",
   "exercises": [
    {
     "id": "comprehension",
@@ -11486,7 +11595,8 @@ const CATALOG = [
    "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
    "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
   },
-  "v": "681491ce",
+  "year": 1636,
+  "v": "f9acf932",
   "exercises": [
    {
     "id": "comprehension",
@@ -11548,7 +11658,8 @@ const CATALOG = [
    "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
    "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
   },
-  "v": "f12d86ad",
+  "year": 1636,
+  "v": "7dc2badf",
   "exercises": [
    {
     "id": "comprehension",
@@ -11610,7 +11721,8 @@ const CATALOG = [
    "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
    "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
   },
-  "v": "6b873fcd",
+  "year": 1636,
+  "v": "4d8215ce",
   "exercises": [
    {
     "id": "comprehension",
@@ -11675,7 +11787,8 @@ const CATALOG = [
    "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
    "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
   },
-  "v": "d6b858c4",
+  "year": 1494,
+  "v": "1274245c",
   "exercises": [
    {
     "id": "comprehension",
@@ -11740,7 +11853,8 @@ const CATALOG = [
    "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
    "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
   },
-  "v": "24535a05",
+  "year": 1494,
+  "v": "8176e4bf",
   "exercises": [
    {
     "id": "comprehension",
@@ -11805,7 +11919,8 @@ const CATALOG = [
    "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
    "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
   },
-  "v": "e78107e8",
+  "year": 1494,
+  "v": "797dd888",
   "exercises": [
    {
     "id": "comprehension",
@@ -11870,7 +11985,8 @@ const CATALOG = [
    "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
    "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
   },
-  "v": "7ff4327f",
+  "year": 1494,
+  "v": "67e57545",
   "exercises": [
    {
     "id": "comprehension",
@@ -11934,7 +12050,8 @@ const CATALOG = [
    "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
    "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
   },
-  "v": "f239e22e",
+  "year": 1976,
+  "v": "e9ac5760",
   "exercises": [
    {
     "id": "comprehension",
@@ -11998,7 +12115,8 @@ const CATALOG = [
    "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
    "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
   },
-  "v": "4e0529aa",
+  "year": 1976,
+  "v": "4b455299",
   "exercises": [
    {
     "id": "comprehension",
@@ -12062,7 +12180,8 @@ const CATALOG = [
    "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
    "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
   },
-  "v": "087965c9",
+  "year": 1976,
+  "v": "154cab83",
   "exercises": [
    {
     "id": "comprehension",
@@ -12126,7 +12245,8 @@ const CATALOG = [
    "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
    "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
   },
-  "v": "760e94fc",
+  "year": 1976,
+  "v": "9faca6da",
   "exercises": [
    {
     "id": "comprehension",
@@ -12189,7 +12309,8 @@ const CATALOG = [
    "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
    "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
   },
-  "v": "45b8838a",
+  "year": 1885,
+  "v": "0c210123",
   "exercises": [
    {
     "id": "comprehension",
@@ -12252,7 +12373,8 @@ const CATALOG = [
    "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
    "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
   },
-  "v": "68405dd7",
+  "year": 1885,
+  "v": "a00e2740",
   "exercises": [
    {
     "id": "comprehension",
@@ -12315,7 +12437,8 @@ const CATALOG = [
    "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
    "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
   },
-  "v": "419fed2d",
+  "year": 1885,
+  "v": "c1ba1b92",
   "exercises": [
    {
     "id": "comprehension",
@@ -12378,7 +12501,8 @@ const CATALOG = [
    "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
    "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
   },
-  "v": "9594330f",
+  "year": 1885,
+  "v": "7664c2bf",
   "exercises": [
    {
     "id": "comprehension",
@@ -12440,7 +12564,8 @@ const CATALOG = [
    "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
    "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
   },
-  "v": "05adeb60",
+  "year": 1907,
+  "v": "96dab8fc",
   "exercises": [
    {
     "id": "comprehension",
@@ -12502,7 +12627,8 @@ const CATALOG = [
    "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
    "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
   },
-  "v": "eebc8d91",
+  "year": 1907,
+  "v": "95a69ccb",
   "exercises": [
    {
     "id": "comprehension",
@@ -12564,7 +12690,8 @@ const CATALOG = [
    "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
    "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
   },
-  "v": "b48bfe08",
+  "year": 1907,
+  "v": "fb207cab",
   "exercises": [
    {
     "id": "comprehension",
@@ -12626,7 +12753,8 @@ const CATALOG = [
    "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
    "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
   },
-  "v": "85a86990",
+  "year": 1907,
+  "v": "d18fa264",
   "exercises": [
    {
     "id": "comprehension",
@@ -12689,7 +12817,8 @@ const CATALOG = [
    "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
    "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
   },
-  "v": "bce06201",
+  "year": 1984,
+  "v": "f55f23d4",
   "exercises": [
    {
     "id": "comprehension",
@@ -12752,7 +12881,8 @@ const CATALOG = [
    "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
    "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
   },
-  "v": "8fd19531",
+  "year": 1984,
+  "v": "cd1cf61c",
   "exercises": [
    {
     "id": "comprehension",
@@ -12815,7 +12945,8 @@ const CATALOG = [
    "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
    "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
   },
-  "v": "45ffe654",
+  "year": 1984,
+  "v": "e03f67c3",
   "exercises": [
    {
     "id": "comprehension",
@@ -12878,7 +13009,8 @@ const CATALOG = [
    "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
    "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
   },
-  "v": "668748a5",
+  "year": 1984,
+  "v": "c1719ae5",
   "exercises": [
    {
     "id": "comprehension",
@@ -12940,7 +13072,8 @@ const CATALOG = [
    "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
    "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
   },
-  "v": "0ddb4300",
+  "year": 1945,
+  "v": "abbae259",
   "exercises": [
    {
     "id": "comprehension",
@@ -13002,7 +13135,8 @@ const CATALOG = [
    "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
    "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
   },
-  "v": "493ac23a",
+  "year": 1945,
+  "v": "c71daaaa",
   "exercises": [
    {
     "id": "comprehension",
@@ -13064,7 +13198,8 @@ const CATALOG = [
    "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
    "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
   },
-  "v": "3b0c03d7",
+  "year": 1945,
+  "v": "742efe68",
   "exercises": [
    {
     "id": "comprehension",
@@ -13126,7 +13261,8 @@ const CATALOG = [
    "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
    "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
   },
-  "v": "47e87355",
+  "year": 1945,
+  "v": "f0ae744a",
   "exercises": [
    {
     "id": "comprehension",
@@ -13188,7 +13324,8 @@ const CATALOG = [
    "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
    "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
   },
-  "v": "c510457d",
+  "year": 1945,
+  "v": "503b3338",
   "exercises": [
    {
     "id": "comprehension",
@@ -13250,7 +13387,8 @@ const CATALOG = [
    "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
    "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
   },
-  "v": "fa63738a",
+  "year": 1945,
+  "v": "cee4eaa4",
   "exercises": [
    {
     "id": "comprehension",
@@ -13312,7 +13450,8 @@ const CATALOG = [
    "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
    "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
   },
-  "v": "b271c8a5",
+  "year": 1945,
+  "v": "eba72454",
   "exercises": [
    {
     "id": "comprehension",
@@ -13374,7 +13513,8 @@ const CATALOG = [
    "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
    "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
   },
-  "v": "231ea4f1",
+  "year": 1945,
+  "v": "5aa115b1",
   "exercises": [
    {
     "id": "comprehension",
@@ -13438,7 +13578,8 @@ const CATALOG = [
    "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
    "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
   },
-  "v": "5ba95dda",
+  "year": 1958,
+  "v": "2f8df9ea",
   "exercises": [
    {
     "id": "comprehension",
@@ -13502,7 +13643,8 @@ const CATALOG = [
    "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
    "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
   },
-  "v": "bf2d53fa",
+  "year": 1958,
+  "v": "c8ce942a",
   "exercises": [
    {
     "id": "comprehension",
@@ -13566,7 +13708,8 @@ const CATALOG = [
    "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
    "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
   },
-  "v": "5f00d708",
+  "year": 1958,
+  "v": "c36571de",
   "exercises": [
    {
     "id": "comprehension",
@@ -13630,7 +13773,8 @@ const CATALOG = [
    "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
    "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
   },
-  "v": "065cffd2",
+  "year": 1958,
+  "v": "29131ca9",
   "exercises": [
    {
     "id": "comprehension",
@@ -13695,7 +13839,8 @@ const CATALOG = [
    "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
    "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
   },
-  "v": "09f81688",
+  "year": -240,
+  "v": "c344e800",
   "exercises": [
    {
     "id": "comprehension",
@@ -13760,7 +13905,8 @@ const CATALOG = [
    "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
    "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
   },
-  "v": "64e501dd",
+  "year": -240,
+  "v": "9c70457b",
   "exercises": [
    {
     "id": "comprehension",
@@ -13825,7 +13971,8 @@ const CATALOG = [
    "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
    "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
   },
-  "v": "7368eb50",
+  "year": -240,
+  "v": "f91f7e50",
   "exercises": [
    {
     "id": "comprehension",
@@ -13890,7 +14037,8 @@ const CATALOG = [
    "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
    "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
   },
-  "v": "e925a404",
+  "year": -240,
+  "v": "41f6e1b6",
   "exercises": [
    {
     "id": "comprehension",
@@ -13953,7 +14101,8 @@ const CATALOG = [
    "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
    "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
   },
-  "v": "f6fcbe77",
+  "year": 1859,
+  "v": "7ace1774",
   "exercises": [
    {
     "id": "comprehension",
@@ -14016,7 +14165,8 @@ const CATALOG = [
    "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
    "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
   },
-  "v": "c0b1b351",
+  "year": 1859,
+  "v": "14e0bcdf",
   "exercises": [
    {
     "id": "comprehension",
@@ -14079,7 +14229,8 @@ const CATALOG = [
    "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
    "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
   },
-  "v": "ee3e5f22",
+  "year": 1859,
+  "v": "f6800b56",
   "exercises": [
    {
     "id": "comprehension",
@@ -14142,7 +14293,8 @@ const CATALOG = [
    "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
    "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
   },
-  "v": "e4b7fab6",
+  "year": 1859,
+  "v": "018ab82e",
   "exercises": [
    {
     "id": "comprehension",
@@ -14208,7 +14360,8 @@ const CATALOG = [
    "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
    "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
   },
-  "v": "13ec68e1",
+  "year": 1977,
+  "v": "2b4b2b1e",
   "exercises": [
    {
     "id": "comprehension",
@@ -14274,7 +14427,8 @@ const CATALOG = [
    "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
    "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
   },
-  "v": "8d1888e1",
+  "year": 1977,
+  "v": "737ad3d5",
   "exercises": [
    {
     "id": "comprehension",
@@ -14340,7 +14494,8 @@ const CATALOG = [
    "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
    "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
   },
-  "v": "c28bc890",
+  "year": 1977,
+  "v": "0dafd797",
   "exercises": [
    {
     "id": "comprehension",
@@ -14406,7 +14561,8 @@ const CATALOG = [
    "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
    "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
   },
-  "v": "ab36d666",
+  "year": 1977,
+  "v": "0a949f28",
   "exercises": [
    {
     "id": "comprehension",
@@ -14470,7 +14626,8 @@ const CATALOG = [
    "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
    "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
   },
-  "v": "43057a17",
+  "year": 1799,
+  "v": "7ad4d80b",
   "exercises": [
    {
     "id": "comprehension",
@@ -14534,7 +14691,8 @@ const CATALOG = [
    "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
    "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
   },
-  "v": "487482bc",
+  "year": 1799,
+  "v": "95f4486f",
   "exercises": [
    {
     "id": "comprehension",
@@ -14598,7 +14756,8 @@ const CATALOG = [
    "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
    "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
   },
-  "v": "f8e197be",
+  "year": 1799,
+  "v": "0ba220ca",
   "exercises": [
    {
     "id": "comprehension",
@@ -14662,7 +14821,8 @@ const CATALOG = [
    "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
    "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
   },
-  "v": "229f7660",
+  "year": 1799,
+  "v": "1ab70a26",
   "exercises": [
    {
     "id": "comprehension",
@@ -14724,7 +14884,8 @@ const CATALOG = [
    "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
    "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
   },
-  "v": "2fe88c3c",
+  "year": 1666,
+  "v": "42f75bd9",
   "exercises": [
    {
     "id": "comprehension",
@@ -14786,7 +14947,8 @@ const CATALOG = [
    "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
    "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
   },
-  "v": "3873a0f9",
+  "year": 1666,
+  "v": "f9809e2f",
   "exercises": [
    {
     "id": "comprehension",
@@ -14848,7 +15010,8 @@ const CATALOG = [
    "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
    "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
   },
-  "v": "3d7bdb43",
+  "year": 1666,
+  "v": "7eb51a62",
   "exercises": [
    {
     "id": "comprehension",
@@ -14910,7 +15073,8 @@ const CATALOG = [
    "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
    "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
   },
-  "v": "585fa8e7",
+  "year": 1666,
+  "v": "68d74a0a",
   "exercises": [
    {
     "id": "comprehension",
@@ -14974,7 +15138,8 @@ const CATALOG = [
    "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
    "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
   },
-  "v": "c1920844",
+  "year": 79,
+  "v": "967408c0",
   "exercises": [
    {
     "id": "comprehension",
@@ -15038,7 +15203,8 @@ const CATALOG = [
    "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
    "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
   },
-  "v": "cd3cf29c",
+  "year": 79,
+  "v": "8778308a",
   "exercises": [
    {
     "id": "comprehension",
@@ -15102,7 +15268,8 @@ const CATALOG = [
    "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
    "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
   },
-  "v": "10a240e3",
+  "year": 79,
+  "v": "449e6e0f",
   "exercises": [
    {
     "id": "comprehension",
@@ -15166,7 +15333,8 @@ const CATALOG = [
    "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
    "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
   },
-  "v": "5d7f51fd",
+  "year": 79,
+  "v": "955d0329",
   "exercises": [
    {
     "id": "comprehension",
@@ -15231,7 +15399,8 @@ const CATALOG = [
    "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
    "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
   },
-  "v": "64ebe908",
+  "year": 1874,
+  "v": "4689c5c4",
   "exercises": [
    {
     "id": "comprehension",
@@ -15296,7 +15465,8 @@ const CATALOG = [
    "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
    "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
   },
-  "v": "b95d7b0d",
+  "year": 1874,
+  "v": "e4b5f770",
   "exercises": [
    {
     "id": "comprehension",
@@ -15361,7 +15531,8 @@ const CATALOG = [
    "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
    "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
   },
-  "v": "c5c7af62",
+  "year": 1874,
+  "v": "bcf0093a",
   "exercises": [
    {
     "id": "comprehension",
@@ -15426,7 +15597,8 @@ const CATALOG = [
    "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
    "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
   },
-  "v": "3c7d1459",
+  "year": 1874,
+  "v": "8a212d72",
   "exercises": [
    {
     "id": "comprehension",
@@ -15491,7 +15663,8 @@ const CATALOG = [
    "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
    "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
   },
-  "v": "c1f5681f",
+  "year": 1824,
+  "v": "4ca656c0",
   "exercises": [
    {
     "id": "comprehension",
@@ -15556,7 +15729,8 @@ const CATALOG = [
    "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
    "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
   },
-  "v": "85a84c35",
+  "year": 1824,
+  "v": "df1d7725",
   "exercises": [
    {
     "id": "comprehension",
@@ -15621,7 +15795,8 @@ const CATALOG = [
    "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
    "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
   },
-  "v": "f4f3ed86",
+  "year": 1824,
+  "v": "cf173b72",
   "exercises": [
    {
     "id": "comprehension",
@@ -15686,7 +15861,8 @@ const CATALOG = [
    "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
    "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
   },
-  "v": "d2053454",
+  "year": 1824,
+  "v": "20e6e235",
   "exercises": [
    {
     "id": "comprehension",
@@ -15753,7 +15929,8 @@ const CATALOG = [
    "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
    "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
   },
-  "v": "25f63716",
+  "year": 1508,
+  "v": "9caf52fc",
   "exercises": [
    {
     "id": "comprehension",
@@ -15820,7 +15997,8 @@ const CATALOG = [
    "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
    "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
   },
-  "v": "311d6cd9",
+  "year": 1508,
+  "v": "fa075514",
   "exercises": [
    {
     "id": "comprehension",
@@ -15887,7 +16065,8 @@ const CATALOG = [
    "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
    "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
   },
-  "v": "b2eedaf7",
+  "year": 1508,
+  "v": "974b349f",
   "exercises": [
    {
     "id": "comprehension",
@@ -15954,7 +16133,8 @@ const CATALOG = [
    "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
    "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
   },
-  "v": "c269009e",
+  "year": 1508,
+  "v": "2a829f44",
   "exercises": [
    {
     "id": "comprehension",
@@ -16017,7 +16197,8 @@ const CATALOG = [
    "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
    "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
   },
-  "v": "73659cae",
+  "year": 1895,
+  "v": "fba55eec",
   "exercises": [
    {
     "id": "comprehension",
@@ -16080,7 +16261,8 @@ const CATALOG = [
    "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
    "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
   },
-  "v": "0c179269",
+  "year": 1895,
+  "v": "dde7f00b",
   "exercises": [
    {
     "id": "comprehension",
@@ -16143,7 +16325,8 @@ const CATALOG = [
    "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
    "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
   },
-  "v": "20792aba",
+  "year": 1895,
+  "v": "bb05650f",
   "exercises": [
    {
     "id": "comprehension",
@@ -16206,7 +16389,8 @@ const CATALOG = [
    "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
    "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
   },
-  "v": "8bb1dd60",
+  "year": 1895,
+  "v": "840916d8",
   "exercises": [
    {
     "id": "comprehension",
@@ -16269,7 +16453,8 @@ const CATALOG = [
    "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
    "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
   },
-  "v": "97659133",
+  "year": 1972,
+  "v": "82cce397",
   "exercises": [
    {
     "id": "comprehension",
@@ -16332,7 +16517,8 @@ const CATALOG = [
    "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
    "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
   },
-  "v": "ab0a81c1",
+  "year": 1972,
+  "v": "b54cea26",
   "exercises": [
    {
     "id": "comprehension",
@@ -16395,7 +16581,8 @@ const CATALOG = [
    "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
    "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
   },
-  "v": "bd3c4895",
+  "year": 1972,
+  "v": "04b99344",
   "exercises": [
    {
     "id": "comprehension",
@@ -16458,7 +16645,8 @@ const CATALOG = [
    "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
    "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
   },
-  "v": "88fe541c",
+  "year": 1972,
+  "v": "49a7c365",
   "exercises": [
    {
     "id": "comprehension",
@@ -16518,7 +16706,8 @@ const CATALOG = [
    "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
    "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
   },
-  "v": "18f60caa",
+  "year": 2013,
+  "v": "f1fb1ca8",
   "exercises": [
    {
     "id": "comprehension",
@@ -16578,7 +16767,8 @@ const CATALOG = [
    "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
    "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
   },
-  "v": "7923918e",
+  "year": 2013,
+  "v": "d6051f27",
   "exercises": [
    {
     "id": "comprehension",
@@ -16638,7 +16828,8 @@ const CATALOG = [
    "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
    "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
   },
-  "v": "d8fbf7c0",
+  "year": 2013,
+  "v": "3f17a9c6",
   "exercises": [
    {
     "id": "comprehension",
@@ -16698,7 +16889,8 @@ const CATALOG = [
    "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
    "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
   },
-  "v": "e1ea18fd",
+  "year": 2013,
+  "v": "25cc2998",
   "exercises": [
    {
     "id": "comprehension",
@@ -16762,7 +16954,8 @@ const CATALOG = [
    "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
    "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
   },
-  "v": "199db5f8",
+  "year": 1700,
+  "v": "d1223f17",
   "exercises": [
    {
     "id": "comprehension",
@@ -16826,7 +17019,8 @@ const CATALOG = [
    "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
    "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
   },
-  "v": "18bf93e0",
+  "year": 1700,
+  "v": "b6cbd387",
   "exercises": [
    {
     "id": "comprehension",
@@ -16890,7 +17084,8 @@ const CATALOG = [
    "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
    "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
   },
-  "v": "01be6a99",
+  "year": 1700,
+  "v": "42d6d271",
   "exercises": [
    {
     "id": "comprehension",
@@ -16954,7 +17149,8 @@ const CATALOG = [
    "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
    "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
   },
-  "v": "ebd14999",
+  "year": 1700,
+  "v": "4b387d83",
   "exercises": [
    {
     "id": "comprehension",
@@ -17017,7 +17213,8 @@ const CATALOG = [
    "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
    "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
   },
-  "v": "e65e9999",
+  "year": 1841,
+  "v": "95d86601",
   "exercises": [
    {
     "id": "comprehension",
@@ -17080,7 +17277,8 @@ const CATALOG = [
    "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
    "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
   },
-  "v": "2d534022",
+  "year": 1841,
+  "v": "e704dee2",
   "exercises": [
    {
     "id": "comprehension",
@@ -17143,7 +17341,8 @@ const CATALOG = [
    "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
    "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
   },
-  "v": "0e201135",
+  "year": 1841,
+  "v": "57ac71c5",
   "exercises": [
    {
     "id": "comprehension",
@@ -17206,7 +17405,8 @@ const CATALOG = [
    "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
    "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
   },
-  "v": "a0ace9ae",
+  "year": 1841,
+  "v": "6ed13ea7",
   "exercises": [
    {
     "id": "comprehension",
@@ -17270,7 +17470,8 @@ const CATALOG = [
    "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
    "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
   },
-  "v": "8b416adc",
+  "year": 1839,
+  "v": "a6aa3e7c",
   "exercises": [
    {
     "id": "comprehension",
@@ -17334,7 +17535,8 @@ const CATALOG = [
    "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
    "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
   },
-  "v": "76824061",
+  "year": 1839,
+  "v": "4e10bf09",
   "exercises": [
    {
     "id": "comprehension",
@@ -17398,7 +17600,8 @@ const CATALOG = [
    "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
    "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
   },
-  "v": "bd438811",
+  "year": 1839,
+  "v": "262106df",
   "exercises": [
    {
     "id": "comprehension",
@@ -17462,7 +17665,8 @@ const CATALOG = [
    "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
    "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
   },
-  "v": "0b7137e6",
+  "year": 1839,
+  "v": "c7e86da6",
   "exercises": [
    {
     "id": "comprehension",
@@ -17527,7 +17731,8 @@ const CATALOG = [
    "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
    "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
   },
-  "v": "8045521c",
+  "year": 1891,
+  "v": "cca8660f",
   "exercises": [
    {
     "id": "comprehension",
@@ -17592,7 +17797,8 @@ const CATALOG = [
    "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
    "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
   },
-  "v": "804714d3",
+  "year": 1891,
+  "v": "f00db072",
   "exercises": [
    {
     "id": "comprehension",
@@ -17657,7 +17863,8 @@ const CATALOG = [
    "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
    "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
   },
-  "v": "1c3ffee5",
+  "year": 1891,
+  "v": "843a834a",
   "exercises": [
    {
     "id": "comprehension",
@@ -17722,7 +17929,8 @@ const CATALOG = [
    "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
    "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
   },
-  "v": "4fdcfb4e",
+  "year": 1891,
+  "v": "675c6b40",
   "exercises": [
    {
     "id": "comprehension",
@@ -17786,7 +17994,8 @@ const CATALOG = [
    "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
    "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
   },
-  "v": "f82cea99",
+  "year": 1896,
+  "v": "6f61e1d2",
   "exercises": [
    {
     "id": "comprehension",
@@ -17850,7 +18059,8 @@ const CATALOG = [
    "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
    "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
   },
-  "v": "5bb5ece7",
+  "year": 1896,
+  "v": "9ab970d2",
   "exercises": [
    {
     "id": "comprehension",
@@ -17914,7 +18124,8 @@ const CATALOG = [
    "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
    "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
   },
-  "v": "9a813666",
+  "year": 1896,
+  "v": "449f03c9",
   "exercises": [
    {
     "id": "comprehension",
@@ -17978,7 +18189,8 @@ const CATALOG = [
    "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
    "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
   },
-  "v": "22be121b",
+  "year": 1896,
+  "v": "e9569793",
   "exercises": [
    {
     "id": "comprehension",
@@ -18041,7 +18253,8 @@ const CATALOG = [
    "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
    "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
   },
-  "v": "cd527873",
+  "year": 1895,
+  "v": "8cab66d3",
   "exercises": [
    {
     "id": "comprehension",
@@ -18104,7 +18317,8 @@ const CATALOG = [
    "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
    "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
   },
-  "v": "9699d49b",
+  "year": 1895,
+  "v": "270895af",
   "exercises": [
    {
     "id": "comprehension",
@@ -18167,7 +18381,8 @@ const CATALOG = [
    "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
    "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
   },
-  "v": "26df438b",
+  "year": 1895,
+  "v": "8db9175a",
   "exercises": [
    {
     "id": "comprehension",
@@ -18230,7 +18445,8 @@ const CATALOG = [
    "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
    "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
   },
-  "v": "e05ebf75",
+  "year": 1895,
+  "v": "2dbbc84a",
   "exercises": [
    {
     "id": "comprehension",

@@ -10,6 +10,7 @@ addLesson({
     pt:"Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
     en:"On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
   },
+  year:1907,
   area:"educacao",
   icon:"🧸",
   color:"#f4eedf",

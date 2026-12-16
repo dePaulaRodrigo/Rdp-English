@@ -1,5 +1,5 @@
 export default {
-  set: "tulip-mania", area: "financas", icon: "🌷", order: 371,
+  set: "tulip-mania", area: "financas", icon: "🌷", order: 371, year: 1636,
   title: "The Winter of the Tulips",
   sub: { pt: "A tulipomania holandesa (1636–1637): mito e realidade de uma bolha", en: "The Dutch tulip mania (1636–1637): myth and reality of a bubble" },
   sum: { pt: "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.", en: "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated." },

@@ -10,6 +10,7 @@ addLesson({
     pt:"Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
     en:"In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
   },
+  year:1985,
   area:"marketing",
   icon:"🥤",
   color:"#fbe9e4",

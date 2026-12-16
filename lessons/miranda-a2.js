@@ -10,6 +10,7 @@ addLesson({
     pt:"Em 1963, Ernesto Miranda confessou um crime grave à polícia de Phoenix sem saber que podia ficar calado e ter um advogado. Em 1966, a Suprema Corte dos EUA anulou a condenação e criou os avisos que todo preso americano ouve. O texto compara o caso com o direito ao silêncio da Constituição de 1988 e do Código de Processo Penal.",
     en:"In 1963, Ernesto Miranda confessed to a serious crime to the Phoenix police without knowing he could stay silent and have a lawyer. In 1966, the U.S. Supreme Court overturned his conviction and created the warnings every arrested American hears. The text compares the case with the right to silence in Brazil's 1988 Constitution and Code of Criminal Procedure."
   },
+  year:1966,
   area:"advocacia",
   icon:"🚔",
   color:"#efe9f7",

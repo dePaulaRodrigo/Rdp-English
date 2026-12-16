@@ -1,5 +1,5 @@
 export default {
-  set: "impressionism-1874", area: "cultura", icon: "🎨", order: 521,
+  set: "impressionism-1874", area: "cultura", icon: "🎨", order: 521, year: 1874,
   title: "An Impression of Sunrise",
   sub: { pt: "A primeira exposição impressionista (Paris, 1874)", en: "The first Impressionist exhibition (Paris, 1874)" },
   sum: { pt: "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.", en: "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work." },

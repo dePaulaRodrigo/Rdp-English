@@ -1,5 +1,5 @@
 export default {
-  set: "smr-nuclear", area: "tecnologia", icon: "⚛️", order: 201,
+  set: "smr-nuclear", area: "tecnologia", icon: "⚛️", order: 201, year: 2023,
   title: "Small Reactors, Big Hopes",
   sub: { pt: "Os pequenos reatores modulares e o retorno da energia nuclear", en: "Small modular reactors and the nuclear comeback" },
   sum: { pt: "Depois de décadas de usinas caras e atrasadas, a indústria nuclear aposta em reatores pequenos, fabricados em série. Em 2023, o primeiro projeto americano certificado foi cancelado por custos; em 2025, o Canadá autorizou a construção do primeiro pequeno reator do G7, e grandes empresas de tecnologia passaram a comprar energia nuclear para seus centros de dados. O texto explica a tecnologia, os argumentos a favor e as dúvidas que continuam.", en: "After decades of expensive, delayed power plants, the nuclear industry is betting on small reactors built in series. In 2023, the first certified American design lost its first project because of costs; in 2025, Canada licensed construction of the first small reactor in the G7, and big tech companies began buying nuclear power for their data centers. The text explains the technology, the arguments for it and the doubts that remain." },

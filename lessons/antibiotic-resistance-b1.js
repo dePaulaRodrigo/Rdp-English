@@ -13,6 +13,7 @@ addLesson({
     pt:"Alexander Fleming descobriu a penicilina em 1928 e, ao receber o Nobel em 1945, avisou que o mau uso criaria bactérias resistentes. Hoje, a resistência antimicrobiana causa mais de um milhão de mortes por ano. O texto explica como a resistência surge, o que dizem os números da OMS e de estudos recentes e como o Brasil controla a venda de antibióticos.",
     en:"Alexander Fleming discovered penicillin in 1928 and, when he received the Nobel Prize in 1945, warned that misuse would create resistant bacteria. Today, antimicrobial resistance causes more than a million deaths a year. The text explains how resistance develops, what WHO figures and recent studies say, and how Brazil controls the sale of antibiotics."
   },
+  year:1928,
   area:"medicina",
   icon:"🦠",
   color:"#e4f1ee",

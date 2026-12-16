@@ -1,5 +1,5 @@
 export default {
-  set: "internet-protocols", area: "ti", icon: "🌐", order: 181,
+  set: "internet-protocols", area: "ti", icon: "🌐", order: 181, year: 1969,
   title: "\"LO\": How the Internet Began",
   sub: { pt: "Da ARPANET (1969) ao TCP/IP (1983) e à Web (1989)", en: "From ARPANET (1969) to TCP/IP (1983) and the Web (1989)" },
   sum: { pt: "Em 29 de outubro de 1969, um computador da UCLA tentou enviar a palavra LOGIN a outro, em Stanford, e travou depois de duas letras. Assim começou a ARPANET. O texto conta como a comutação de pacotes, o TCP/IP e a World Wide Web transformaram uma rede de pesquisa na internet, e desfaz um mito comum sobre a sua origem.", en: "On 29 October 1969, a computer at UCLA tried to send the word LOGIN to another one at Stanford and crashed after two letters. That was the start of ARPANET. The text tells how packet switching, TCP/IP and the World Wide Web turned a research network into the internet, and corrects a common myth about its origins." },

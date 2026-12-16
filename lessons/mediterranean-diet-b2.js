@@ -10,6 +10,7 @@ addLesson({
     pt:"Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
     en:"In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
   },
+  year:1958,
   area:"saude",
   icon:"🫒",
   color:"#fbe8ea",

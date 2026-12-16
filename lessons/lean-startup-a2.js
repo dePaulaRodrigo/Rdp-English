@@ -10,6 +10,7 @@ addLesson({
     pt:"Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
     en:"Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
   },
+  year:2008,
   area:"empreendedorismo",
   icon:"🧪",
   color:"#fdf3d8",

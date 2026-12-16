@@ -1,5 +1,5 @@
 export default {
-  set: "agile-manifesto", area: "vida-corporativa", icon: "🗂️", order: 331,
+  set: "agile-manifesto", area: "vida-corporativa", icon: "🗂️", order: 331, year: 2001,
   title: "Seventeen People at a Ski Resort",
   sub: { pt: "O Manifesto Ágil (2001) e a gestão de projetos", en: "The Agile Manifesto (2001) and project management" },
   sum: { pt: "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.", en: "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only." },
