@@ -26870,5 +26870,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "steps-study-a2",
+  "title": "Do You Really Need 10,000 Steps?",
+  "area": "saude",
+  "icon": "👟",
+  "color": "#fbe8ea",
+  "level": "A2",
+  "part": 1,
+  "order": 971,
+  "tags": [
+   "health",
+   "saúde",
+   "walking",
+   "caminhada",
+   "steps",
+   "passos",
+   "physical activity",
+   "atividade física",
+   "research",
+   "pesquisa",
+   "wearables",
+   "fitness",
+   "exercise",
+   "exercício",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "steps-study",
+  "setTitle": "Do You Really Need 10,000 Steps?",
+  "setSub": {
+   "pt": "O estudo de 2019 que questionou a meta dos 10 mil passos",
+   "en": "The 2019 study that questioned the 10,000-step goal"
+  },
+  "setSum": {
+   "pt": "Quase todo relógio inteligente sugere 10 mil passos por dia. Mas de onde vem esse número? Em 2019, uma pesquisadora de Harvard descobriu que ele nasceu de uma campanha de marketing japonesa dos anos 1960. Seu estudo com quase 17 mil mulheres mostrou benefícios já a partir de cerca de 4.400 passos, com ganhos que se estabilizavam por volta de 7.500. O texto explica o estudo, seus limites e o que ele significa para quem quer se mexer mais.",
+   "en": "Almost every smartwatch suggests 10,000 steps a day. But where does that number come from? In 2019, a Harvard researcher found that it was born in a Japanese marketing campaign in the 1960s. Her study of almost 17,000 women showed benefits from about 4,400 steps, with gains levelling off at around 7,500. The text explains the study, its limits and what it means for anyone who wants to move more."
+  },
+  "year": 2019,
+  "v": "2c0422af",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives-adverbs",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "steps-study-b1",
+  "title": "Do You Really Need 10,000 Steps?",
+  "area": "saude",
+  "icon": "👟",
+  "color": "#fbe8ea",
+  "level": "B1",
+  "part": 1,
+  "order": 972,
+  "tags": [
+   "health",
+   "saúde",
+   "walking",
+   "caminhada",
+   "steps",
+   "passos",
+   "physical activity",
+   "atividade física",
+   "research",
+   "pesquisa",
+   "wearables",
+   "fitness",
+   "exercise",
+   "exercício",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "steps-study",
+  "setTitle": "Do You Really Need 10,000 Steps?",
+  "setSub": {
+   "pt": "O estudo de 2019 que questionou a meta dos 10 mil passos",
+   "en": "The 2019 study that questioned the 10,000-step goal"
+  },
+  "setSum": {
+   "pt": "Quase todo relógio inteligente sugere 10 mil passos por dia. Mas de onde vem esse número? Em 2019, uma pesquisadora de Harvard descobriu que ele nasceu de uma campanha de marketing japonesa dos anos 1960. Seu estudo com quase 17 mil mulheres mostrou benefícios já a partir de cerca de 4.400 passos, com ganhos que se estabilizavam por volta de 7.500. O texto explica o estudo, seus limites e o que ele significa para quem quer se mexer mais.",
+   "en": "Almost every smartwatch suggests 10,000 steps a day. But where does that number come from? In 2019, a Harvard researcher found that it was born in a Japanese marketing campaign in the 1960s. Her study of almost 17,000 women showed benefits from about 4,400 steps, with gains levelling off at around 7,500. The text explains the study, its limits and what it means for anyone who wants to move more."
+  },
+  "year": 2019,
+  "v": "6b87454a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "steps-study-b2",
+  "title": "Do You Really Need 10,000 Steps?",
+  "area": "saude",
+  "icon": "👟",
+  "color": "#fbe8ea",
+  "level": "B2",
+  "part": 1,
+  "order": 973,
+  "tags": [
+   "health",
+   "saúde",
+   "walking",
+   "caminhada",
+   "steps",
+   "passos",
+   "physical activity",
+   "atividade física",
+   "research",
+   "pesquisa",
+   "wearables",
+   "fitness",
+   "exercise",
+   "exercício",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "steps-study",
+  "setTitle": "Do You Really Need 10,000 Steps?",
+  "setSub": {
+   "pt": "O estudo de 2019 que questionou a meta dos 10 mil passos",
+   "en": "The 2019 study that questioned the 10,000-step goal"
+  },
+  "setSum": {
+   "pt": "Quase todo relógio inteligente sugere 10 mil passos por dia. Mas de onde vem esse número? Em 2019, uma pesquisadora de Harvard descobriu que ele nasceu de uma campanha de marketing japonesa dos anos 1960. Seu estudo com quase 17 mil mulheres mostrou benefícios já a partir de cerca de 4.400 passos, com ganhos que se estabilizavam por volta de 7.500. O texto explica o estudo, seus limites e o que ele significa para quem quer se mexer mais.",
+   "en": "Almost every smartwatch suggests 10,000 steps a day. But where does that number come from? In 2019, a Harvard researcher found that it was born in a Japanese marketing campaign in the 1960s. Her study of almost 17,000 women showed benefits from about 4,400 steps, with gains levelling off at around 7,500. The text explains the study, its limits and what it means for anyone who wants to move more."
+  },
+  "year": 2019,
+  "v": "0cddf034",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "steps-study-c1",
+  "title": "Do You Really Need 10,000 Steps?",
+  "area": "saude",
+  "icon": "👟",
+  "color": "#fbe8ea",
+  "level": "C1",
+  "part": 1,
+  "order": 974,
+  "tags": [
+   "health",
+   "saúde",
+   "walking",
+   "caminhada",
+   "steps",
+   "passos",
+   "physical activity",
+   "atividade física",
+   "research",
+   "pesquisa",
+   "wearables",
+   "fitness",
+   "exercise",
+   "exercício",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "steps-study",
+  "setTitle": "Do You Really Need 10,000 Steps?",
+  "setSub": {
+   "pt": "O estudo de 2019 que questionou a meta dos 10 mil passos",
+   "en": "The 2019 study that questioned the 10,000-step goal"
+  },
+  "setSum": {
+   "pt": "Quase todo relógio inteligente sugere 10 mil passos por dia. Mas de onde vem esse número? Em 2019, uma pesquisadora de Harvard descobriu que ele nasceu de uma campanha de marketing japonesa dos anos 1960. Seu estudo com quase 17 mil mulheres mostrou benefícios já a partir de cerca de 4.400 passos, com ganhos que se estabilizavam por volta de 7.500. O texto explica o estudo, seus limites e o que ele significa para quem quer se mexer mais.",
+   "en": "Almost every smartwatch suggests 10,000 steps a day. But where does that number come from? In 2019, a Harvard researcher found that it was born in a Japanese marketing campaign in the 1960s. Her study of almost 17,000 women showed benefits from about 4,400 steps, with gains levelling off at around 7,500. The text explains the study, its limits and what it means for anyone who wants to move more."
+  },
+  "year": 2019,
+  "v": "429cb688",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brazil-food-guide-a2",
+  "title": "Real Food First",
+  "area": "saude",
+  "icon": "🥗",
+  "color": "#fbe8ea",
+  "level": "A2",
+  "part": 1,
+  "order": 981,
+  "tags": [
+   "health",
+   "saúde",
+   "food",
+   "alimentação",
+   "nutrition",
+   "nutrição",
+   "ultra-processed foods",
+   "ultraprocessados",
+   "Brazil",
+   "Brasil",
+   "dietary guidelines",
+   "guia alimentar",
+   "NOVA",
+   "cooking",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brazil-food-guide",
+  "setTitle": "Real Food First",
+  "setSub": {
+   "pt": "O Guia Alimentar para a População Brasileira (2014) e os ultraprocessados",
+   "en": "The Dietary Guidelines for the Brazilian Population (2014) and ultra-processed foods"
+  },
+  "setSum": {
+   "pt": "Em 2014, o Ministério da Saúde publicou um guia alimentar diferente da maioria: em vez de falar de calorias e nutrientes, ele classifica os alimentos pelo grau de processamento e dá uma regra de ouro — preferir sempre alimentos in natura ou minimamente processados e preparações culinárias a alimentos ultraprocessados. O guia também fala de comer com atenção e em companhia. Ele foi elogiado no mundo todo e influenciou pesquisas e políticas públicas. O texto explica suas ideias principais.",
+   "en": "In 2014, Brazil's Ministry of Health published a dietary guide unlike most others: instead of talking about calories and nutrients, it classifies foods by their degree of processing and gives a golden rule — always prefer natural or minimally processed foods and home-made meals to ultra-processed products. The guide also talks about eating with attention and in company. It was praised around the world and influenced research and public policy. The text explains its main ideas."
+  },
+  "year": 2014,
+  "v": "555c031c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "countable-food",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brazil-food-guide-b1",
+  "title": "Real Food First",
+  "area": "saude",
+  "icon": "🥗",
+  "color": "#fbe8ea",
+  "level": "B1",
+  "part": 1,
+  "order": 982,
+  "tags": [
+   "health",
+   "saúde",
+   "food",
+   "alimentação",
+   "nutrition",
+   "nutrição",
+   "ultra-processed foods",
+   "ultraprocessados",
+   "Brazil",
+   "Brasil",
+   "dietary guidelines",
+   "guia alimentar",
+   "NOVA",
+   "cooking",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brazil-food-guide",
+  "setTitle": "Real Food First",
+  "setSub": {
+   "pt": "O Guia Alimentar para a População Brasileira (2014) e os ultraprocessados",
+   "en": "The Dietary Guidelines for the Brazilian Population (2014) and ultra-processed foods"
+  },
+  "setSum": {
+   "pt": "Em 2014, o Ministério da Saúde publicou um guia alimentar diferente da maioria: em vez de falar de calorias e nutrientes, ele classifica os alimentos pelo grau de processamento e dá uma regra de ouro — preferir sempre alimentos in natura ou minimamente processados e preparações culinárias a alimentos ultraprocessados. O guia também fala de comer com atenção e em companhia. Ele foi elogiado no mundo todo e influenciou pesquisas e políticas públicas. O texto explica suas ideias principais.",
+   "en": "In 2014, Brazil's Ministry of Health published a dietary guide unlike most others: instead of talking about calories and nutrients, it classifies foods by their degree of processing and gives a golden rule — always prefer natural or minimally processed foods and home-made meals to ultra-processed products. The guide also talks about eating with attention and in company. It was praised around the world and influenced research and public policy. The text explains its main ideas."
+  },
+  "year": 2014,
+  "v": "9c5ddce7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "brazil-food-guide-b2",
+  "title": "Real Food First",
+  "area": "saude",
+  "icon": "🥗",
+  "color": "#fbe8ea",
+  "level": "B2",
+  "part": 1,
+  "order": 983,
+  "tags": [
+   "health",
+   "saúde",
+   "food",
+   "alimentação",
+   "nutrition",
+   "nutrição",
+   "ultra-processed foods",
+   "ultraprocessados",
+   "Brazil",
+   "Brasil",
+   "dietary guidelines",
+   "guia alimentar",
+   "NOVA",
+   "cooking",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brazil-food-guide",
+  "setTitle": "Real Food First",
+  "setSub": {
+   "pt": "O Guia Alimentar para a População Brasileira (2014) e os ultraprocessados",
+   "en": "The Dietary Guidelines for the Brazilian Population (2014) and ultra-processed foods"
+  },
+  "setSum": {
+   "pt": "Em 2014, o Ministério da Saúde publicou um guia alimentar diferente da maioria: em vez de falar de calorias e nutrientes, ele classifica os alimentos pelo grau de processamento e dá uma regra de ouro — preferir sempre alimentos in natura ou minimamente processados e preparações culinárias a alimentos ultraprocessados. O guia também fala de comer com atenção e em companhia. Ele foi elogiado no mundo todo e influenciou pesquisas e políticas públicas. O texto explica suas ideias principais.",
+   "en": "In 2014, Brazil's Ministry of Health published a dietary guide unlike most others: instead of talking about calories and nutrients, it classifies foods by their degree of processing and gives a golden rule — always prefer natural or minimally processed foods and home-made meals to ultra-processed products. The guide also talks about eating with attention and in company. It was praised around the world and influenced research and public policy. The text explains its main ideas."
+  },
+  "year": 2014,
+  "v": "f9b4417a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brazil-food-guide-c1",
+  "title": "Real Food First",
+  "area": "saude",
+  "icon": "🥗",
+  "color": "#fbe8ea",
+  "level": "C1",
+  "part": 1,
+  "order": 984,
+  "tags": [
+   "health",
+   "saúde",
+   "food",
+   "alimentação",
+   "nutrition",
+   "nutrição",
+   "ultra-processed foods",
+   "ultraprocessados",
+   "Brazil",
+   "Brasil",
+   "dietary guidelines",
+   "guia alimentar",
+   "NOVA",
+   "cooking",
+   "public health"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brazil-food-guide",
+  "setTitle": "Real Food First",
+  "setSub": {
+   "pt": "O Guia Alimentar para a População Brasileira (2014) e os ultraprocessados",
+   "en": "The Dietary Guidelines for the Brazilian Population (2014) and ultra-processed foods"
+  },
+  "setSum": {
+   "pt": "Em 2014, o Ministério da Saúde publicou um guia alimentar diferente da maioria: em vez de falar de calorias e nutrientes, ele classifica os alimentos pelo grau de processamento e dá uma regra de ouro — preferir sempre alimentos in natura ou minimamente processados e preparações culinárias a alimentos ultraprocessados. O guia também fala de comer com atenção e em companhia. Ele foi elogiado no mundo todo e influenciou pesquisas e políticas públicas. O texto explica suas ideias principais.",
+   "en": "In 2014, Brazil's Ministry of Health published a dietary guide unlike most others: instead of talking about calories and nutrients, it classifies foods by their degree of processing and gives a golden rule — always prefer natural or minimally processed foods and home-made meals to ultra-processed products. The guide also talks about eating with attention and in company. It was praised around the world and influenced research and public policy. The text explains its main ideas."
+  },
+  "year": 2014,
+  "v": "1cb46bd0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "who-activity-a2",
+  "title": "Every Move Counts",
+  "area": "saude",
+  "icon": "🏃",
+  "color": "#fbe8ea",
+  "level": "A2",
+  "part": 1,
+  "order": 991,
+  "tags": [
+   "health",
+   "saúde",
+   "physical activity",
+   "atividade física",
+   "exercise",
+   "exercício",
+   "WHO",
+   "OMS",
+   "sedentary behaviour",
+   "sedentarismo",
+   "guidelines",
+   "diretrizes",
+   "public health",
+   "saúde pública",
+   "wellbeing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "who-activity",
+  "setTitle": "Every Move Counts",
+  "setSub": {
+   "pt": "As diretrizes da OMS sobre atividade física e comportamento sedentário (2020)",
+   "en": "The WHO guidelines on physical activity and sedentary behaviour (2020)"
+  },
+  "setSum": {
+   "pt": "Em novembro de 2020, em plena pandemia, a Organização Mundial da Saúde publicou novas diretrizes sobre atividade física. A mensagem principal era \"cada movimento conta\": subir escadas, limpar a casa ou caminhar até o mercado também ajudam. A OMS recomendou de 150 a 300 minutos de atividade moderada por semana para adultos e, pela primeira vez, falou diretamente do tempo que passamos sentados. O texto explica as recomendações e por que elas mudaram.",
+   "en": "In November 2020, in the middle of the pandemic, the World Health Organization published new guidelines on physical activity. The main message was \"every move counts\": climbing stairs, cleaning the house or walking to the shop also help. The WHO recommended 150 to 300 minutes of moderate activity a week for adults and, for the first time, spoke directly about the time we spend sitting. The text explains the recommendations and why they changed."
+  },
+  "year": 2020,
+  "v": "4ad66a64",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "should-imperative",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "who-activity-b1",
+  "title": "Every Move Counts",
+  "area": "saude",
+  "icon": "🏃",
+  "color": "#fbe8ea",
+  "level": "B1",
+  "part": 1,
+  "order": 992,
+  "tags": [
+   "health",
+   "saúde",
+   "physical activity",
+   "atividade física",
+   "exercise",
+   "exercício",
+   "WHO",
+   "OMS",
+   "sedentary behaviour",
+   "sedentarismo",
+   "guidelines",
+   "diretrizes",
+   "public health",
+   "saúde pública",
+   "wellbeing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "who-activity",
+  "setTitle": "Every Move Counts",
+  "setSub": {
+   "pt": "As diretrizes da OMS sobre atividade física e comportamento sedentário (2020)",
+   "en": "The WHO guidelines on physical activity and sedentary behaviour (2020)"
+  },
+  "setSum": {
+   "pt": "Em novembro de 2020, em plena pandemia, a Organização Mundial da Saúde publicou novas diretrizes sobre atividade física. A mensagem principal era \"cada movimento conta\": subir escadas, limpar a casa ou caminhar até o mercado também ajudam. A OMS recomendou de 150 a 300 minutos de atividade moderada por semana para adultos e, pela primeira vez, falou diretamente do tempo que passamos sentados. O texto explica as recomendações e por que elas mudaram.",
+   "en": "In November 2020, in the middle of the pandemic, the World Health Organization published new guidelines on physical activity. The main message was \"every move counts\": climbing stairs, cleaning the house or walking to the shop also help. The WHO recommended 150 to 300 minutes of moderate activity a week for adults and, for the first time, spoke directly about the time we spend sitting. The text explains the recommendations and why they changed."
+  },
+  "year": 2020,
+  "v": "b842ad4b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "who-activity-b2",
+  "title": "Every Move Counts",
+  "area": "saude",
+  "icon": "🏃",
+  "color": "#fbe8ea",
+  "level": "B2",
+  "part": 1,
+  "order": 993,
+  "tags": [
+   "health",
+   "saúde",
+   "physical activity",
+   "atividade física",
+   "exercise",
+   "exercício",
+   "WHO",
+   "OMS",
+   "sedentary behaviour",
+   "sedentarismo",
+   "guidelines",
+   "diretrizes",
+   "public health",
+   "saúde pública",
+   "wellbeing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "who-activity",
+  "setTitle": "Every Move Counts",
+  "setSub": {
+   "pt": "As diretrizes da OMS sobre atividade física e comportamento sedentário (2020)",
+   "en": "The WHO guidelines on physical activity and sedentary behaviour (2020)"
+  },
+  "setSum": {
+   "pt": "Em novembro de 2020, em plena pandemia, a Organização Mundial da Saúde publicou novas diretrizes sobre atividade física. A mensagem principal era \"cada movimento conta\": subir escadas, limpar a casa ou caminhar até o mercado também ajudam. A OMS recomendou de 150 a 300 minutos de atividade moderada por semana para adultos e, pela primeira vez, falou diretamente do tempo que passamos sentados. O texto explica as recomendações e por que elas mudaram.",
+   "en": "In November 2020, in the middle of the pandemic, the World Health Organization published new guidelines on physical activity. The main message was \"every move counts\": climbing stairs, cleaning the house or walking to the shop also help. The WHO recommended 150 to 300 minutes of moderate activity a week for adults and, for the first time, spoke directly about the time we spend sitting. The text explains the recommendations and why they changed."
+  },
+  "year": 2020,
+  "v": "d59bcbc3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "who-activity-c1",
+  "title": "Every Move Counts",
+  "area": "saude",
+  "icon": "🏃",
+  "color": "#fbe8ea",
+  "level": "C1",
+  "part": 1,
+  "order": 994,
+  "tags": [
+   "health",
+   "saúde",
+   "physical activity",
+   "atividade física",
+   "exercise",
+   "exercício",
+   "WHO",
+   "OMS",
+   "sedentary behaviour",
+   "sedentarismo",
+   "guidelines",
+   "diretrizes",
+   "public health",
+   "saúde pública",
+   "wellbeing"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "who-activity",
+  "setTitle": "Every Move Counts",
+  "setSub": {
+   "pt": "As diretrizes da OMS sobre atividade física e comportamento sedentário (2020)",
+   "en": "The WHO guidelines on physical activity and sedentary behaviour (2020)"
+  },
+  "setSum": {
+   "pt": "Em novembro de 2020, em plena pandemia, a Organização Mundial da Saúde publicou novas diretrizes sobre atividade física. A mensagem principal era \"cada movimento conta\": subir escadas, limpar a casa ou caminhar até o mercado também ajudam. A OMS recomendou de 150 a 300 minutos de atividade moderada por semana para adultos e, pela primeira vez, falou diretamente do tempo que passamos sentados. O texto explica as recomendações e por que elas mudaram.",
+   "en": "In November 2020, in the middle of the pandemic, the World Health Organization published new guidelines on physical activity. The main message was \"every move counts\": climbing stairs, cleaning the house or walking to the shop also help. The WHO recommended 150 to 300 minutes of moderate activity a week for adults and, for the first time, spoke directly about the time we spend sitting. The text explains the recommendations and why they changed."
+  },
+  "year": 2020,
+  "v": "9d8eab32",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
