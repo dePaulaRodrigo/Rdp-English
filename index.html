@@ -381,6 +381,7 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 .resbar+.grid,.resbar+.llist{margin-top:12px}
 h1+.resbar{margin-top:8px}
 .gatetitle .hl{color:var(--brand);display:block}
+.gatetitle.inl .hl{display:inline;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -422,7 +423,7 @@ const UI = { pt:{
   offlineSaved:"Sem conexão. O progresso foi salvo neste aparelho e será enviado quando a internet voltar.",
   saveRejected:"O servidor recusou o envio do progresso. Ele continua salvo neste aparelho.",
   logoutPending:"Sem conexão: o progresso ainda não enviado fica neste aparelho e será enviado na próxima vez que você entrar com este código aqui.",
-  newCodeTitle:"Este é o seu código", newCodeSub:"Anote em algum lugar seguro. É com ele que você volta ao seu progresso. Quem tiver o código vê a sua sessão.",
+  newCodeTitle:"Guarde estas <span class=\"hl\">quatro palavras.</span>", newCodeSub:"Anote em algum lugar seguro. É com ele que você volta ao seu progresso. Quem tiver o código vê a sua sessão.",
   copyCode:"Copiar código", copy:"Copiar", noted:"Anotei, continuar", copied:"Código copiado.", copyFail:"Não foi possível copiar. Anote o código.",
   yourCode:"Seu código", showCode:"Mostrar código", hideCode:"Ocultar código", logout:"Sair", logoutNote:"Ao sair, o progresso continua guardado com este código.",
   lessons:"Lições", lessonsSub:"Gramática praticada com o vocabulário da sua área.",
@@ -509,8 +510,8 @@ en:{
   offlineSaved:"No connection. Your progress was saved on this device and will be sent when the internet is back.",
   saveRejected:"The server refused your progress. It is still saved on this device.",
   logoutPending:"No connection: the progress not yet sent stays on this device and will be sent the next time you enter this code here.",
-  newCodeTitle:"This is your code",
-  newCodeSub:"Write it down somewhere safe. It is how you get back to your progress. Anyone with the code can see your session.",
+  newCodeTitle:"Keep these <span class=\"hl\">four words.</span>",
+  newCodeSub:"Write them down somewhere safe. They are how you get back to your progress. Anyone with the code can see your session.",
   copyCode:"Copy code", copy:"Copy", noted:"I wrote it down, continue", copied:"Code copied.", copyFail:"Could not copy. Write the code down.",
   yourCode:"Your code", showCode:"Show code", hideCode:"Hide code", logout:"Log out", logoutNote:"After you log out, your progress stays saved with this code.",
   lessons:"Lessons", lessonsSub:"Grammar practice with the vocabulary of your field.",
@@ -1270,7 +1271,7 @@ function renderNewCode(){
   setHeader();
   app.innerHTML = `
   <div class="card" style="max-width:520px;margin:24px auto">
-    <h1>${t("newCodeTitle")}</h1>
+    <h1 class="gatetitle inl">${t("newCodeTitle")}</h1>
     <p class="muted">${t("newCodeSub")}</p>
     ${codeBox()}
     <div class="row" style="margin-top:16px">
