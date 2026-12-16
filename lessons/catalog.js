@@ -23030,5 +23030,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "pebble-kickstarter-a2",
+  "title": "The Watch the Crowd Paid For",
+  "area": "empreendedorismo",
+  "icon": "⌚",
+  "color": "#fdf3d8",
+  "level": "A2",
+  "part": 1,
+  "order": 821,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "crowdfunding",
+   "financiamento coletivo",
+   "Kickstarter",
+   "Pebble",
+   "smartwatch",
+   "hardware",
+   "pre-order",
+   "pré-venda",
+   "competition",
+   "concorrência",
+   "funding",
+   "investimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pebble-kickstarter",
+  "setTitle": "The Watch the Crowd Paid For",
+  "setSub": {
+   "pt": "Pebble: o recorde do Kickstarter (2012), a queda e a volta",
+   "en": "Pebble: the Kickstarter record (2012), the fall and the comeback"
+  },
+  "setSum": {
+   "pt": "Em 2012, depois de ouvir \"não\" de investidores, o engenheiro Eric Migicovsky pediu 100 mil dólares no Kickstarter para fabricar um relógio inteligente. Recebeu mais de 10 milhões de quase 69 mil pessoas, um recorde na época. O Pebble provou que havia demanda por smartwatches, mas a empresa não resistiu à concorrência e foi vendida em 2016. O texto mostra o que o financiamento coletivo resolve e o que ele não resolve.",
+   "en": "In 2012, after hearing \"no\" from investors, engineer Eric Migicovsky asked for 100,000 dollars on Kickstarter to make a smartwatch. He received more than 10 million from almost 69,000 people, a record at the time. Pebble proved there was demand for smartwatches, but the company could not survive the competition and was sold in 2016. The text shows what crowdfunding solves and what it does not."
+  },
+  "year": 2012,
+  "v": "8ebfe555",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pebble-kickstarter-b1",
+  "title": "The Watch the Crowd Paid For",
+  "area": "empreendedorismo",
+  "icon": "⌚",
+  "color": "#fdf3d8",
+  "level": "B1",
+  "part": 1,
+  "order": 822,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "crowdfunding",
+   "financiamento coletivo",
+   "Kickstarter",
+   "Pebble",
+   "smartwatch",
+   "hardware",
+   "pre-order",
+   "pré-venda",
+   "competition",
+   "concorrência",
+   "funding",
+   "investimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pebble-kickstarter",
+  "setTitle": "The Watch the Crowd Paid For",
+  "setSub": {
+   "pt": "Pebble: o recorde do Kickstarter (2012), a queda e a volta",
+   "en": "Pebble: the Kickstarter record (2012), the fall and the comeback"
+  },
+  "setSum": {
+   "pt": "Em 2012, depois de ouvir \"não\" de investidores, o engenheiro Eric Migicovsky pediu 100 mil dólares no Kickstarter para fabricar um relógio inteligente. Recebeu mais de 10 milhões de quase 69 mil pessoas, um recorde na época. O Pebble provou que havia demanda por smartwatches, mas a empresa não resistiu à concorrência e foi vendida em 2016. O texto mostra o que o financiamento coletivo resolve e o que ele não resolve.",
+   "en": "In 2012, after hearing \"no\" from investors, engineer Eric Migicovsky asked for 100,000 dollars on Kickstarter to make a smartwatch. He received more than 10 million from almost 69,000 people, a record at the time. Pebble proved there was demand for smartwatches, but the company could not survive the competition and was sold in 2016. The text shows what crowdfunding solves and what it does not."
+  },
+  "year": 2012,
+  "v": "ac71616f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "pebble-kickstarter-b2",
+  "title": "The Watch the Crowd Paid For",
+  "area": "empreendedorismo",
+  "icon": "⌚",
+  "color": "#fdf3d8",
+  "level": "B2",
+  "part": 1,
+  "order": 823,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "crowdfunding",
+   "financiamento coletivo",
+   "Kickstarter",
+   "Pebble",
+   "smartwatch",
+   "hardware",
+   "pre-order",
+   "pré-venda",
+   "competition",
+   "concorrência",
+   "funding",
+   "investimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pebble-kickstarter",
+  "setTitle": "The Watch the Crowd Paid For",
+  "setSub": {
+   "pt": "Pebble: o recorde do Kickstarter (2012), a queda e a volta",
+   "en": "Pebble: the Kickstarter record (2012), the fall and the comeback"
+  },
+  "setSum": {
+   "pt": "Em 2012, depois de ouvir \"não\" de investidores, o engenheiro Eric Migicovsky pediu 100 mil dólares no Kickstarter para fabricar um relógio inteligente. Recebeu mais de 10 milhões de quase 69 mil pessoas, um recorde na época. O Pebble provou que havia demanda por smartwatches, mas a empresa não resistiu à concorrência e foi vendida em 2016. O texto mostra o que o financiamento coletivo resolve e o que ele não resolve.",
+   "en": "In 2012, after hearing \"no\" from investors, engineer Eric Migicovsky asked for 100,000 dollars on Kickstarter to make a smartwatch. He received more than 10 million from almost 69,000 people, a record at the time. Pebble proved there was demand for smartwatches, but the company could not survive the competition and was sold in 2016. The text shows what crowdfunding solves and what it does not."
+  },
+  "year": 2012,
+  "v": "a0019a41",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pebble-kickstarter-c1",
+  "title": "The Watch the Crowd Paid For",
+  "area": "empreendedorismo",
+  "icon": "⌚",
+  "color": "#fdf3d8",
+  "level": "C1",
+  "part": 1,
+  "order": 824,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "crowdfunding",
+   "financiamento coletivo",
+   "Kickstarter",
+   "Pebble",
+   "smartwatch",
+   "hardware",
+   "pre-order",
+   "pré-venda",
+   "competition",
+   "concorrência",
+   "funding",
+   "investimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pebble-kickstarter",
+  "setTitle": "The Watch the Crowd Paid For",
+  "setSub": {
+   "pt": "Pebble: o recorde do Kickstarter (2012), a queda e a volta",
+   "en": "Pebble: the Kickstarter record (2012), the fall and the comeback"
+  },
+  "setSum": {
+   "pt": "Em 2012, depois de ouvir \"não\" de investidores, o engenheiro Eric Migicovsky pediu 100 mil dólares no Kickstarter para fabricar um relógio inteligente. Recebeu mais de 10 milhões de quase 69 mil pessoas, um recorde na época. O Pebble provou que havia demanda por smartwatches, mas a empresa não resistiu à concorrência e foi vendida em 2016. O texto mostra o que o financiamento coletivo resolve e o que ele não resolve.",
+   "en": "In 2012, after hearing \"no\" from investors, engineer Eric Migicovsky asked for 100,000 dollars on Kickstarter to make a smartwatch. He received more than 10 million from almost 69,000 people, a record at the time. Pebble proved there was demand for smartwatches, but the company could not survive the competition and was sold in 2016. The text shows what crowdfunding solves and what it does not."
+  },
+  "year": 2012,
+  "v": "da775706",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "slack-pivot-a2",
+  "title": "The Game That Became Slack",
+  "area": "empreendedorismo",
+  "icon": "💬",
+  "color": "#fdf3d8",
+  "level": "A2",
+  "part": 1,
+  "order": 831,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "pivot",
+   "pivô",
+   "Slack",
+   "Stewart Butterfield",
+   "failure",
+   "fracasso",
+   "software",
+   "product",
+   "produto",
+   "acquisition",
+   "aquisição",
+   "workplace communication"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "slack-pivot",
+  "setTitle": "The Game That Became Slack",
+  "setSub": {
+   "pt": "Slack: um jogo fracassado, uma ferramenta interna e o pivô de 2013",
+   "en": "Slack: a failed game, an internal tool and the 2013 pivot"
+  },
+  "setSum": {
+   "pt": "A empresa Tiny Speck gastou anos criando um jogo on-line, o Glitch, que fracassou em 2012. Mas, para trabalhar, a equipe tinha criado um sistema de chat interno. Em vez de fechar, a empresa transformou essa ferramenta em produto: o Slack, lançado em 2013. Em 2021, a Salesforce comprou o Slack por 27,7 bilhões de dólares. O texto explica o que é um pivô e por que esse deu certo.",
+   "en": "The company Tiny Speck spent years building an online game, Glitch, which failed in 2012. But, to do its work, the team had created an internal chat system. Instead of closing, the company turned that tool into a product: Slack, launched in 2013. In 2021, Salesforce bought Slack for 27.7 billion dollars. The text explains what a pivot is and why this one worked."
+  },
+  "year": 2013,
+  "v": "66ad3fb7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-simple-neg",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "slack-pivot-b1",
+  "title": "The Game That Became Slack",
+  "area": "empreendedorismo",
+  "icon": "💬",
+  "color": "#fdf3d8",
+  "level": "B1",
+  "part": 1,
+  "order": 832,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "pivot",
+   "pivô",
+   "Slack",
+   "Stewart Butterfield",
+   "failure",
+   "fracasso",
+   "software",
+   "product",
+   "produto",
+   "acquisition",
+   "aquisição",
+   "workplace communication"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "slack-pivot",
+  "setTitle": "The Game That Became Slack",
+  "setSub": {
+   "pt": "Slack: um jogo fracassado, uma ferramenta interna e o pivô de 2013",
+   "en": "Slack: a failed game, an internal tool and the 2013 pivot"
+  },
+  "setSum": {
+   "pt": "A empresa Tiny Speck gastou anos criando um jogo on-line, o Glitch, que fracassou em 2012. Mas, para trabalhar, a equipe tinha criado um sistema de chat interno. Em vez de fechar, a empresa transformou essa ferramenta em produto: o Slack, lançado em 2013. Em 2021, a Salesforce comprou o Slack por 27,7 bilhões de dólares. O texto explica o que é um pivô e por que esse deu certo.",
+   "en": "The company Tiny Speck spent years building an online game, Glitch, which failed in 2012. But, to do its work, the team had created an internal chat system. Instead of closing, the company turned that tool into a product: Slack, launched in 2013. In 2021, Salesforce bought Slack for 27.7 billion dollars. The text explains what a pivot is and why this one worked."
+  },
+  "year": 2013,
+  "v": "ba9df8dd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "slack-pivot-b2",
+  "title": "The Game That Became Slack",
+  "area": "empreendedorismo",
+  "icon": "💬",
+  "color": "#fdf3d8",
+  "level": "B2",
+  "part": 1,
+  "order": 833,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "pivot",
+   "pivô",
+   "Slack",
+   "Stewart Butterfield",
+   "failure",
+   "fracasso",
+   "software",
+   "product",
+   "produto",
+   "acquisition",
+   "aquisição",
+   "workplace communication"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "slack-pivot",
+  "setTitle": "The Game That Became Slack",
+  "setSub": {
+   "pt": "Slack: um jogo fracassado, uma ferramenta interna e o pivô de 2013",
+   "en": "Slack: a failed game, an internal tool and the 2013 pivot"
+  },
+  "setSum": {
+   "pt": "A empresa Tiny Speck gastou anos criando um jogo on-line, o Glitch, que fracassou em 2012. Mas, para trabalhar, a equipe tinha criado um sistema de chat interno. Em vez de fechar, a empresa transformou essa ferramenta em produto: o Slack, lançado em 2013. Em 2021, a Salesforce comprou o Slack por 27,7 bilhões de dólares. O texto explica o que é um pivô e por que esse deu certo.",
+   "en": "The company Tiny Speck spent years building an online game, Glitch, which failed in 2012. But, to do its work, the team had created an internal chat system. Instead of closing, the company turned that tool into a product: Slack, launched in 2013. In 2021, Salesforce bought Slack for 27.7 billion dollars. The text explains what a pivot is and why this one worked."
+  },
+  "year": 2013,
+  "v": "c8956e15",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "slack-pivot-c1",
+  "title": "The Game That Became Slack",
+  "area": "empreendedorismo",
+  "icon": "💬",
+  "color": "#fdf3d8",
+  "level": "C1",
+  "part": 1,
+  "order": 834,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "pivot",
+   "pivô",
+   "Slack",
+   "Stewart Butterfield",
+   "failure",
+   "fracasso",
+   "software",
+   "product",
+   "produto",
+   "acquisition",
+   "aquisição",
+   "workplace communication"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "slack-pivot",
+  "setTitle": "The Game That Became Slack",
+  "setSub": {
+   "pt": "Slack: um jogo fracassado, uma ferramenta interna e o pivô de 2013",
+   "en": "Slack: a failed game, an internal tool and the 2013 pivot"
+  },
+  "setSum": {
+   "pt": "A empresa Tiny Speck gastou anos criando um jogo on-line, o Glitch, que fracassou em 2012. Mas, para trabalhar, a equipe tinha criado um sistema de chat interno. Em vez de fechar, a empresa transformou essa ferramenta em produto: o Slack, lançado em 2013. Em 2021, a Salesforce comprou o Slack por 27,7 bilhões de dólares. O texto explica o que é um pivô e por que esse deu certo.",
+   "en": "The company Tiny Speck spent years building an online game, Glitch, which failed in 2012. But, to do its work, the team had created an internal chat system. Instead of closing, the company turned that tool into a product: Slack, launched in 2013. In 2021, Salesforce bought Slack for 27.7 billion dollars. The text explains what a pivot is and why this one worked."
+  },
+  "year": 2013,
+  "v": "ea67734c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "canva-a2",
+  "title": "Design for Everyone",
+  "area": "empreendedorismo",
+  "icon": "🎨",
+  "color": "#fdf3d8",
+  "level": "A2",
+  "part": 1,
+  "order": 841,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "Canva",
+   "Melanie Perkins",
+   "design",
+   "freemium",
+   "funding",
+   "investimento",
+   "rejection",
+   "recusa",
+   "persistence",
+   "persistência",
+   "female founder",
+   "Australia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "canva",
+  "setTitle": "Design for Everyone",
+  "setSub": {
+   "pt": "Canva: mais de 100 recusas de investidores e um modelo freemium (2013)",
+   "en": "Canva: over 100 investor rejections and a freemium model (2013)"
+  },
+  "setSum": {
+   "pt": "Melanie Perkins teve a ideia do Canva quando dava aulas de programas de design na universidade, em Perth, na Austrália, e via como eles eram difíceis. Antes, ela testou a ideia com uma empresa de anuários escolares. Mais de 100 investidores recusaram o projeto, mas o Canva foi lançado em 2013 e passou de 200 milhões de usuários por mês. O texto mostra como persistência, foco no usuário comum e o modelo freemium construíram a empresa.",
+   "en": "Melanie Perkins had the idea for Canva while teaching design software at university in Perth, Australia, and seeing how hard it was. First, she tested the idea with a school yearbook company. More than 100 investors turned the project down, but Canva launched in 2013 and passed 200 million users a month. The text shows how persistence, a focus on ordinary users and the freemium model built the company."
+  },
+  "year": 2013,
+  "v": "fb9f96b8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "can-could",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "canva-b1",
+  "title": "Design for Everyone",
+  "area": "empreendedorismo",
+  "icon": "🎨",
+  "color": "#fdf3d8",
+  "level": "B1",
+  "part": 1,
+  "order": 842,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "Canva",
+   "Melanie Perkins",
+   "design",
+   "freemium",
+   "funding",
+   "investimento",
+   "rejection",
+   "recusa",
+   "persistence",
+   "persistência",
+   "female founder",
+   "Australia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "canva",
+  "setTitle": "Design for Everyone",
+  "setSub": {
+   "pt": "Canva: mais de 100 recusas de investidores e um modelo freemium (2013)",
+   "en": "Canva: over 100 investor rejections and a freemium model (2013)"
+  },
+  "setSum": {
+   "pt": "Melanie Perkins teve a ideia do Canva quando dava aulas de programas de design na universidade, em Perth, na Austrália, e via como eles eram difíceis. Antes, ela testou a ideia com uma empresa de anuários escolares. Mais de 100 investidores recusaram o projeto, mas o Canva foi lançado em 2013 e passou de 200 milhões de usuários por mês. O texto mostra como persistência, foco no usuário comum e o modelo freemium construíram a empresa.",
+   "en": "Melanie Perkins had the idea for Canva while teaching design software at university in Perth, Australia, and seeing how hard it was. First, she tested the idea with a school yearbook company. More than 100 investors turned the project down, but Canva launched in 2013 and passed 200 million users a month. The text shows how persistence, a focus on ordinary users and the freemium model built the company."
+  },
+  "year": 2013,
+  "v": "b4c7b03a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "canva-b2",
+  "title": "Design for Everyone",
+  "area": "empreendedorismo",
+  "icon": "🎨",
+  "color": "#fdf3d8",
+  "level": "B2",
+  "part": 1,
+  "order": 843,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "Canva",
+   "Melanie Perkins",
+   "design",
+   "freemium",
+   "funding",
+   "investimento",
+   "rejection",
+   "recusa",
+   "persistence",
+   "persistência",
+   "female founder",
+   "Australia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "canva",
+  "setTitle": "Design for Everyone",
+  "setSub": {
+   "pt": "Canva: mais de 100 recusas de investidores e um modelo freemium (2013)",
+   "en": "Canva: over 100 investor rejections and a freemium model (2013)"
+  },
+  "setSum": {
+   "pt": "Melanie Perkins teve a ideia do Canva quando dava aulas de programas de design na universidade, em Perth, na Austrália, e via como eles eram difíceis. Antes, ela testou a ideia com uma empresa de anuários escolares. Mais de 100 investidores recusaram o projeto, mas o Canva foi lançado em 2013 e passou de 200 milhões de usuários por mês. O texto mostra como persistência, foco no usuário comum e o modelo freemium construíram a empresa.",
+   "en": "Melanie Perkins had the idea for Canva while teaching design software at university in Perth, Australia, and seeing how hard it was. First, she tested the idea with a school yearbook company. More than 100 investors turned the project down, but Canva launched in 2013 and passed 200 million users a month. The text shows how persistence, a focus on ordinary users and the freemium model built the company."
+  },
+  "year": 2013,
+  "v": "4f2fcac8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "canva-c1",
+  "title": "Design for Everyone",
+  "area": "empreendedorismo",
+  "icon": "🎨",
+  "color": "#fdf3d8",
+  "level": "C1",
+  "part": 1,
+  "order": 844,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "Canva",
+   "Melanie Perkins",
+   "design",
+   "freemium",
+   "funding",
+   "investimento",
+   "rejection",
+   "recusa",
+   "persistence",
+   "persistência",
+   "female founder",
+   "Australia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "canva",
+  "setTitle": "Design for Everyone",
+  "setSub": {
+   "pt": "Canva: mais de 100 recusas de investidores e um modelo freemium (2013)",
+   "en": "Canva: over 100 investor rejections and a freemium model (2013)"
+  },
+  "setSum": {
+   "pt": "Melanie Perkins teve a ideia do Canva quando dava aulas de programas de design na universidade, em Perth, na Austrália, e via como eles eram difíceis. Antes, ela testou a ideia com uma empresa de anuários escolares. Mais de 100 investidores recusaram o projeto, mas o Canva foi lançado em 2013 e passou de 200 milhões de usuários por mês. O texto mostra como persistência, foco no usuário comum e o modelo freemium construíram a empresa.",
+   "en": "Melanie Perkins had the idea for Canva while teaching design software at university in Perth, Australia, and seeing how hard it was. First, she tested the idea with a school yearbook company. More than 100 investors turned the project down, but Canva launched in 2013 and passed 200 million users a month. The text shows how persistence, a focus on ordinary users and the freemium model built the company."
+  },
+  "year": 2013,
+  "v": "5a30f249",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
