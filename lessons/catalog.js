@@ -15978,5 +15978,749 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "lumiere-1895-a2",
+  "title": "One Franc for the Moving Pictures",
+  "area": "entretenimento",
+  "icon": "🎞️",
+  "color": "#ece6f5",
+  "level": "A2",
+  "part": 1,
+  "order": 551,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "movies",
+   "filmes",
+   "Lumière",
+   "Cinématographe",
+   "cinematógrafo",
+   "Paris",
+   "1895",
+   "film history",
+   "história do cinema",
+   "Méliès",
+   "Edison"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lumiere-1895",
+  "setTitle": "One Franc for the Moving Pictures",
+  "setSub": {
+   "pt": "Os irmãos Lumière e a primeira sessão de cinema paga (Paris, 1895)",
+   "en": "The Lumière brothers and the first paid film screening (Paris, 1895)"
+  },
+  "setSum": {
+   "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
+   "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
+  },
+  "v": "73659cae",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "only-few",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lumiere-1895-b1",
+  "title": "One Franc for the Moving Pictures",
+  "area": "entretenimento",
+  "icon": "🎞️",
+  "color": "#ece6f5",
+  "level": "B1",
+  "part": 1,
+  "order": 552,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "movies",
+   "filmes",
+   "Lumière",
+   "Cinématographe",
+   "cinematógrafo",
+   "Paris",
+   "1895",
+   "film history",
+   "história do cinema",
+   "Méliès",
+   "Edison"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lumiere-1895",
+  "setTitle": "One Franc for the Moving Pictures",
+  "setSub": {
+   "pt": "Os irmãos Lumière e a primeira sessão de cinema paga (Paris, 1895)",
+   "en": "The Lumière brothers and the first paid film screening (Paris, 1895)"
+  },
+  "setSum": {
+   "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
+   "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
+  },
+  "v": "0c179269",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "lumiere-1895-b2",
+  "title": "One Franc for the Moving Pictures",
+  "area": "entretenimento",
+  "icon": "🎞️",
+  "color": "#ece6f5",
+  "level": "B2",
+  "part": 1,
+  "order": 553,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "movies",
+   "filmes",
+   "Lumière",
+   "Cinématographe",
+   "cinematógrafo",
+   "Paris",
+   "1895",
+   "film history",
+   "história do cinema",
+   "Méliès",
+   "Edison"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lumiere-1895",
+  "setTitle": "One Franc for the Moving Pictures",
+  "setSub": {
+   "pt": "Os irmãos Lumière e a primeira sessão de cinema paga (Paris, 1895)",
+   "en": "The Lumière brothers and the first paid film screening (Paris, 1895)"
+  },
+  "setSum": {
+   "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
+   "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
+  },
+  "v": "20792aba",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lumiere-1895-c1",
+  "title": "One Franc for the Moving Pictures",
+  "area": "entretenimento",
+  "icon": "🎞️",
+  "color": "#ece6f5",
+  "level": "C1",
+  "part": 1,
+  "order": 554,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "movies",
+   "filmes",
+   "Lumière",
+   "Cinématographe",
+   "cinematógrafo",
+   "Paris",
+   "1895",
+   "film history",
+   "história do cinema",
+   "Méliès",
+   "Edison"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lumiere-1895",
+  "setTitle": "One Franc for the Moving Pictures",
+  "setSub": {
+   "pt": "Os irmãos Lumière e a primeira sessão de cinema paga (Paris, 1895)",
+   "en": "The Lumière brothers and the first paid film screening (Paris, 1895)"
+  },
+  "setSum": {
+   "pt": "Em 28 de dezembro de 1895, no subsolo de um café em Paris, cerca de 35 pessoas pagaram um franco para ver dez filmes curtos projetados numa tela. Os irmãos Louis e Auguste Lumière tinham criado o cinematógrafo, uma câmera que também era projetor. A sessão é tradicionalmente considerada o nascimento do cinema — embora a história seja um pouco mais complicada.",
+   "en": "On December 28, 1895, in the basement of a café in Paris, about 35 people paid one franc to watch ten short films projected onto a screen. The brothers Louis and Auguste Lumière had created the Cinématographe, a camera that was also a projector. The screening is traditionally considered the birth of cinema — although the story is a little more complicated."
+  },
+  "v": "8bb1dd60",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pong-1972-a2",
+  "title": "The Machine Is Broken",
+  "area": "entretenimento",
+  "icon": "🕹️",
+  "color": "#ece6f5",
+  "level": "A2",
+  "part": 1,
+  "order": 561,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "video games",
+   "videogames",
+   "games",
+   "jogos",
+   "Pong",
+   "Atari",
+   "arcade",
+   "fliperama",
+   "Nolan Bushnell",
+   "Allan Alcorn",
+   "Magnavox Odyssey",
+   "game design",
+   "design de jogos"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pong-1972",
+  "setTitle": "The Machine Is Broken",
+  "setSub": {
+   "pt": "Pong (1972) e o nascimento da indústria de videogames",
+   "en": "Pong (1972) and the birth of the video game industry"
+  },
+  "setSum": {
+   "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
+   "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
+  },
+  "v": "97659133",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "so-that",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pong-1972-b1",
+  "title": "The Machine Is Broken",
+  "area": "entretenimento",
+  "icon": "🕹️",
+  "color": "#ece6f5",
+  "level": "B1",
+  "part": 1,
+  "order": 562,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "video games",
+   "videogames",
+   "games",
+   "jogos",
+   "Pong",
+   "Atari",
+   "arcade",
+   "fliperama",
+   "Nolan Bushnell",
+   "Allan Alcorn",
+   "Magnavox Odyssey",
+   "game design",
+   "design de jogos"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pong-1972",
+  "setTitle": "The Machine Is Broken",
+  "setSub": {
+   "pt": "Pong (1972) e o nascimento da indústria de videogames",
+   "en": "Pong (1972) and the birth of the video game industry"
+  },
+  "setSum": {
+   "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
+   "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
+  },
+  "v": "ab0a81c1",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "pong-1972-b2",
+  "title": "The Machine Is Broken",
+  "area": "entretenimento",
+  "icon": "🕹️",
+  "color": "#ece6f5",
+  "level": "B2",
+  "part": 1,
+  "order": 563,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "video games",
+   "videogames",
+   "games",
+   "jogos",
+   "Pong",
+   "Atari",
+   "arcade",
+   "fliperama",
+   "Nolan Bushnell",
+   "Allan Alcorn",
+   "Magnavox Odyssey",
+   "game design",
+   "design de jogos"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pong-1972",
+  "setTitle": "The Machine Is Broken",
+  "setSub": {
+   "pt": "Pong (1972) e o nascimento da indústria de videogames",
+   "en": "Pong (1972) and the birth of the video game industry"
+  },
+  "setSum": {
+   "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
+   "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
+  },
+  "v": "bd3c4895",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pong-1972-c1",
+  "title": "The Machine Is Broken",
+  "area": "entretenimento",
+  "icon": "🕹️",
+  "color": "#ece6f5",
+  "level": "C1",
+  "part": 1,
+  "order": 564,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "video games",
+   "videogames",
+   "games",
+   "jogos",
+   "Pong",
+   "Atari",
+   "arcade",
+   "fliperama",
+   "Nolan Bushnell",
+   "Allan Alcorn",
+   "Magnavox Odyssey",
+   "game design",
+   "design de jogos"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pong-1972",
+  "setTitle": "The Machine Is Broken",
+  "setSub": {
+   "pt": "Pong (1972) e o nascimento da indústria de videogames",
+   "en": "Pong (1972) and the birth of the video game industry"
+  },
+  "setSum": {
+   "pt": "Em 1972, a pequena empresa Atari colocou uma máquina de teste num bar da Califórnia: um jogo simples de tênis de mesa em preto e branco chamado Pong. Pouco depois, o dono do bar ligou dizendo que a máquina tinha quebrado. O problema? A caixa de moedas estava tão cheia que travou. O texto conta como um projeto de treinamento virou o primeiro grande sucesso comercial dos videogames.",
+   "en": "In 1972, the small company Atari placed a test machine in a California bar: a simple black-and-white table tennis game called Pong. Soon after, the bar manager called to say the machine was broken. The problem? The coin box was so full that it had jammed. The text tells how a training project became video games' first big commercial hit."
+  },
+  "v": "88fe541c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "binge-watching-a2",
+  "title": "All Thirteen Episodes at Once",
+  "area": "entretenimento",
+  "icon": "📺",
+  "color": "#ece6f5",
+  "level": "A2",
+  "part": 1,
+  "order": 571,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "TV series",
+   "séries",
+   "streaming",
+   "Netflix",
+   "House of Cards",
+   "binge-watching",
+   "maratona de séries",
+   "big data",
+   "media industry",
+   "indústria de mídia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "binge-watching",
+  "setTitle": "All Thirteen Episodes at Once",
+  "setSub": {
+   "pt": "A Netflix, \"House of Cards\" (2013) e a era da maratona de séries",
+   "en": "Netflix, \"House of Cards\" (2013) and the age of binge-watching"
+  },
+  "setSum": {
+   "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
+   "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
+  },
+  "v": "18f60caa",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "used-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "binge-watching-b1",
+  "title": "All Thirteen Episodes at Once",
+  "area": "entretenimento",
+  "icon": "📺",
+  "color": "#ece6f5",
+  "level": "B1",
+  "part": 1,
+  "order": 572,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "TV series",
+   "séries",
+   "streaming",
+   "Netflix",
+   "House of Cards",
+   "binge-watching",
+   "maratona de séries",
+   "big data",
+   "media industry",
+   "indústria de mídia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "binge-watching",
+  "setTitle": "All Thirteen Episodes at Once",
+  "setSub": {
+   "pt": "A Netflix, \"House of Cards\" (2013) e a era da maratona de séries",
+   "en": "Netflix, \"House of Cards\" (2013) and the age of binge-watching"
+  },
+  "setSum": {
+   "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
+   "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
+  },
+  "v": "7923918e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "binge-watching-b2",
+  "title": "All Thirteen Episodes at Once",
+  "area": "entretenimento",
+  "icon": "📺",
+  "color": "#ece6f5",
+  "level": "B2",
+  "part": 1,
+  "order": 573,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "TV series",
+   "séries",
+   "streaming",
+   "Netflix",
+   "House of Cards",
+   "binge-watching",
+   "maratona de séries",
+   "big data",
+   "media industry",
+   "indústria de mídia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "binge-watching",
+  "setTitle": "All Thirteen Episodes at Once",
+  "setSub": {
+   "pt": "A Netflix, \"House of Cards\" (2013) e a era da maratona de séries",
+   "en": "Netflix, \"House of Cards\" (2013) and the age of binge-watching"
+  },
+  "setSum": {
+   "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
+   "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
+  },
+  "v": "d8fbf7c0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "binge-watching-c1",
+  "title": "All Thirteen Episodes at Once",
+  "area": "entretenimento",
+  "icon": "📺",
+  "color": "#ece6f5",
+  "level": "C1",
+  "part": 1,
+  "order": 574,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "TV series",
+   "séries",
+   "streaming",
+   "Netflix",
+   "House of Cards",
+   "binge-watching",
+   "maratona de séries",
+   "big data",
+   "media industry",
+   "indústria de mídia"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "binge-watching",
+  "setTitle": "All Thirteen Episodes at Once",
+  "setSub": {
+   "pt": "A Netflix, \"House of Cards\" (2013) e a era da maratona de séries",
+   "en": "Netflix, \"House of Cards\" (2013) and the age of binge-watching"
+  },
+  "setSum": {
+   "pt": "Em 1º de fevereiro de 2013, a Netflix lançou sua primeira grande série original, \"House of Cards\", com todos os 13 episódios da temporada disponíveis de uma vez. A decisão, apoiada em dados sobre o comportamento dos assinantes, popularizou a \"maratona\" de séries e mudou a forma como a TV é produzida, lançada e assistida. Uma década depois, porém, muitos serviços voltaram a lançar episódios semanais.",
+   "en": "On February 1, 2013, Netflix released its first major original series, \"House of Cards\", with all 13 episodes of the season available at once. The decision, supported by data on subscribers' behavior, popularized binge-watching and changed how TV is produced, released and watched. A decade later, however, many services had returned to weekly episodes."
+  },
+  "v": "e1ea18fd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
