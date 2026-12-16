@@ -31482,5 +31482,781 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "leicester-title-a2",
+  "title": "The 5,000-to-1 Champions",
+  "area": "esportes",
+  "icon": "🦊",
+  "color": "#e9f3e2",
+  "level": "A2",
+  "part": 1,
+  "order": 1151,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "Premier League",
+   "Leicester City",
+   "underdog",
+   "zebra",
+   "teamwork",
+   "trabalho em equipe",
+   "England",
+   "Inglaterra",
+   "odds",
+   "apostas",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "leicester-title",
+  "setTitle": "The 5,000-to-1 Champions",
+  "setSub": {
+   "pt": "O título improvável do Leicester City na Premier League (2016)",
+   "en": "Leicester City's unlikely Premier League title (2016)"
+  },
+  "setSum": {
+   "pt": "No início da temporada 2015-16, as casas de apostas davam 5.000 para 1 contra o título do Leicester City, um clube que quase tinha sido rebaixado no ano anterior. Em maio de 2016, o Leicester foi campeão inglês pela primeira vez em 132 anos de história, à frente dos gigantes ricos da liga. O texto conta como o time de Claudio Ranieri, Jamie Vardy, Riyad Mahrez e N'Golo Kanté conseguiu uma das maiores zebras da história do esporte.",
+   "en": "At the start of the 2015-16 season, bookmakers offered 5,000 to 1 against Leicester City winning the title — a club that had nearly been relegated the year before. In May 2016, Leicester became English champions for the first time in their 132-year history, ahead of the league's wealthy giants. The text tells how Claudio Ranieri's team, with Jamie Vardy, Riyad Mahrez and N'Golo Kanté, pulled off one of the biggest upsets in sporting history."
+  },
+  "year": 2016,
+  "v": "d6d299ab",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-simple-irregular",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "leicester-title-b1",
+  "title": "The 5,000-to-1 Champions",
+  "area": "esportes",
+  "icon": "🦊",
+  "color": "#e9f3e2",
+  "level": "B1",
+  "part": 1,
+  "order": 1152,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "Premier League",
+   "Leicester City",
+   "underdog",
+   "zebra",
+   "teamwork",
+   "trabalho em equipe",
+   "England",
+   "Inglaterra",
+   "odds",
+   "apostas",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "leicester-title",
+  "setTitle": "The 5,000-to-1 Champions",
+  "setSub": {
+   "pt": "O título improvável do Leicester City na Premier League (2016)",
+   "en": "Leicester City's unlikely Premier League title (2016)"
+  },
+  "setSum": {
+   "pt": "No início da temporada 2015-16, as casas de apostas davam 5.000 para 1 contra o título do Leicester City, um clube que quase tinha sido rebaixado no ano anterior. Em maio de 2016, o Leicester foi campeão inglês pela primeira vez em 132 anos de história, à frente dos gigantes ricos da liga. O texto conta como o time de Claudio Ranieri, Jamie Vardy, Riyad Mahrez e N'Golo Kanté conseguiu uma das maiores zebras da história do esporte.",
+   "en": "At the start of the 2015-16 season, bookmakers offered 5,000 to 1 against Leicester City winning the title — a club that had nearly been relegated the year before. In May 2016, Leicester became English champions for the first time in their 132-year history, ahead of the league's wealthy giants. The text tells how Claudio Ranieri's team, with Jamie Vardy, Riyad Mahrez and N'Golo Kanté, pulled off one of the biggest upsets in sporting history."
+  },
+  "year": 2016,
+  "v": "f1814a12",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "leicester-title-b2",
+  "title": "The 5,000-to-1 Champions",
+  "area": "esportes",
+  "icon": "🦊",
+  "color": "#e9f3e2",
+  "level": "B2",
+  "part": 1,
+  "order": 1153,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "Premier League",
+   "Leicester City",
+   "underdog",
+   "zebra",
+   "teamwork",
+   "trabalho em equipe",
+   "England",
+   "Inglaterra",
+   "odds",
+   "apostas",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "leicester-title",
+  "setTitle": "The 5,000-to-1 Champions",
+  "setSub": {
+   "pt": "O título improvável do Leicester City na Premier League (2016)",
+   "en": "Leicester City's unlikely Premier League title (2016)"
+  },
+  "setSum": {
+   "pt": "No início da temporada 2015-16, as casas de apostas davam 5.000 para 1 contra o título do Leicester City, um clube que quase tinha sido rebaixado no ano anterior. Em maio de 2016, o Leicester foi campeão inglês pela primeira vez em 132 anos de história, à frente dos gigantes ricos da liga. O texto conta como o time de Claudio Ranieri, Jamie Vardy, Riyad Mahrez e N'Golo Kanté conseguiu uma das maiores zebras da história do esporte.",
+   "en": "At the start of the 2015-16 season, bookmakers offered 5,000 to 1 against Leicester City winning the title — a club that had nearly been relegated the year before. In May 2016, Leicester became English champions for the first time in their 132-year history, ahead of the league's wealthy giants. The text tells how Claudio Ranieri's team, with Jamie Vardy, Riyad Mahrez and N'Golo Kanté, pulled off one of the biggest upsets in sporting history."
+  },
+  "year": 2016,
+  "v": "da99af2c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "leicester-title-c1",
+  "title": "The 5,000-to-1 Champions",
+  "area": "esportes",
+  "icon": "🦊",
+  "color": "#e9f3e2",
+  "level": "C1",
+  "part": 1,
+  "order": 1154,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "Premier League",
+   "Leicester City",
+   "underdog",
+   "zebra",
+   "teamwork",
+   "trabalho em equipe",
+   "England",
+   "Inglaterra",
+   "odds",
+   "apostas",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "leicester-title",
+  "setTitle": "The 5,000-to-1 Champions",
+  "setSub": {
+   "pt": "O título improvável do Leicester City na Premier League (2016)",
+   "en": "Leicester City's unlikely Premier League title (2016)"
+  },
+  "setSum": {
+   "pt": "No início da temporada 2015-16, as casas de apostas davam 5.000 para 1 contra o título do Leicester City, um clube que quase tinha sido rebaixado no ano anterior. Em maio de 2016, o Leicester foi campeão inglês pela primeira vez em 132 anos de história, à frente dos gigantes ricos da liga. O texto conta como o time de Claudio Ranieri, Jamie Vardy, Riyad Mahrez e N'Golo Kanté conseguiu uma das maiores zebras da história do esporte.",
+   "en": "At the start of the 2015-16 season, bookmakers offered 5,000 to 1 against Leicester City winning the title — a club that had nearly been relegated the year before. In May 2016, Leicester became English champions for the first time in their 132-year history, ahead of the league's wealthy giants. The text tells how Claudio Ranieri's team, with Jamie Vardy, Riyad Mahrez and N'Golo Kanté, pulled off one of the biggest upsets in sporting history."
+  },
+  "year": 2016,
+  "v": "291bec32",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "var-football-a2",
+  "title": "The Referee Behind the Screen",
+  "area": "esportes",
+  "icon": "📺",
+  "color": "#e9f3e2",
+  "level": "A2",
+  "part": 1,
+  "order": 1161,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "VAR",
+   "referee",
+   "arbitragem",
+   "World Cup",
+   "Copa do Mundo",
+   "technology",
+   "tecnologia",
+   "rules",
+   "regras",
+   "decision-making",
+   "tomada de decisão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "var-football",
+  "setTitle": "The Referee Behind the Screen",
+  "setSub": {
+   "pt": "O VAR estreia na Copa do Mundo (2018)",
+   "en": "VAR makes its World Cup debut (2018)"
+  },
+  "setSum": {
+   "pt": "Em março de 2018, a IFAB, entidade que define as regras do futebol, aprovou o uso do árbitro de vídeo (VAR). Poucos meses depois, na Copa do Mundo da Rússia, a tecnologia foi usada pela primeira vez no maior torneio do esporte. O número de pênaltis mais que dobrou em relação a 2014. O texto explica como o VAR funciona, em que situações ele pode intervir e por que ele ainda gera debate entre torcedores.",
+   "en": "In March 2018, the IFAB, the body that sets the laws of football, approved the use of video assistant referees (VAR). A few months later, at the World Cup in Russia, the technology was used for the first time at the sport's biggest tournament. The number of penalties more than doubled compared with 2014. The text explains how VAR works, when it can intervene and why it still divides fans."
+  },
+  "year": 2018,
+  "v": "05720ac6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "can-could",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "var-football-b1",
+  "title": "The Referee Behind the Screen",
+  "area": "esportes",
+  "icon": "📺",
+  "color": "#e9f3e2",
+  "level": "B1",
+  "part": 1,
+  "order": 1162,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "VAR",
+   "referee",
+   "arbitragem",
+   "World Cup",
+   "Copa do Mundo",
+   "technology",
+   "tecnologia",
+   "rules",
+   "regras",
+   "decision-making",
+   "tomada de decisão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "var-football",
+  "setTitle": "The Referee Behind the Screen",
+  "setSub": {
+   "pt": "O VAR estreia na Copa do Mundo (2018)",
+   "en": "VAR makes its World Cup debut (2018)"
+  },
+  "setSum": {
+   "pt": "Em março de 2018, a IFAB, entidade que define as regras do futebol, aprovou o uso do árbitro de vídeo (VAR). Poucos meses depois, na Copa do Mundo da Rússia, a tecnologia foi usada pela primeira vez no maior torneio do esporte. O número de pênaltis mais que dobrou em relação a 2014. O texto explica como o VAR funciona, em que situações ele pode intervir e por que ele ainda gera debate entre torcedores.",
+   "en": "In March 2018, the IFAB, the body that sets the laws of football, approved the use of video assistant referees (VAR). A few months later, at the World Cup in Russia, the technology was used for the first time at the sport's biggest tournament. The number of penalties more than doubled compared with 2014. The text explains how VAR works, when it can intervene and why it still divides fans."
+  },
+  "year": 2018,
+  "v": "dcdb985a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "var-football-b2",
+  "title": "The Referee Behind the Screen",
+  "area": "esportes",
+  "icon": "📺",
+  "color": "#e9f3e2",
+  "level": "B2",
+  "part": 1,
+  "order": 1163,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "VAR",
+   "referee",
+   "arbitragem",
+   "World Cup",
+   "Copa do Mundo",
+   "technology",
+   "tecnologia",
+   "rules",
+   "regras",
+   "decision-making",
+   "tomada de decisão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "var-football",
+  "setTitle": "The Referee Behind the Screen",
+  "setSub": {
+   "pt": "O VAR estreia na Copa do Mundo (2018)",
+   "en": "VAR makes its World Cup debut (2018)"
+  },
+  "setSum": {
+   "pt": "Em março de 2018, a IFAB, entidade que define as regras do futebol, aprovou o uso do árbitro de vídeo (VAR). Poucos meses depois, na Copa do Mundo da Rússia, a tecnologia foi usada pela primeira vez no maior torneio do esporte. O número de pênaltis mais que dobrou em relação a 2014. O texto explica como o VAR funciona, em que situações ele pode intervir e por que ele ainda gera debate entre torcedores.",
+   "en": "In March 2018, the IFAB, the body that sets the laws of football, approved the use of video assistant referees (VAR). A few months later, at the World Cup in Russia, the technology was used for the first time at the sport's biggest tournament. The number of penalties more than doubled compared with 2014. The text explains how VAR works, when it can intervene and why it still divides fans."
+  },
+  "year": 2018,
+  "v": "f18563a3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "var-football-c1",
+  "title": "The Referee Behind the Screen",
+  "area": "esportes",
+  "icon": "📺",
+  "color": "#e9f3e2",
+  "level": "C1",
+  "part": 1,
+  "order": 1164,
+  "tags": [
+   "sports",
+   "esportes",
+   "football",
+   "futebol",
+   "VAR",
+   "referee",
+   "arbitragem",
+   "World Cup",
+   "Copa do Mundo",
+   "technology",
+   "tecnologia",
+   "rules",
+   "regras",
+   "decision-making",
+   "tomada de decisão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "var-football",
+  "setTitle": "The Referee Behind the Screen",
+  "setSub": {
+   "pt": "O VAR estreia na Copa do Mundo (2018)",
+   "en": "VAR makes its World Cup debut (2018)"
+  },
+  "setSum": {
+   "pt": "Em março de 2018, a IFAB, entidade que define as regras do futebol, aprovou o uso do árbitro de vídeo (VAR). Poucos meses depois, na Copa do Mundo da Rússia, a tecnologia foi usada pela primeira vez no maior torneio do esporte. O número de pênaltis mais que dobrou em relação a 2014. O texto explica como o VAR funciona, em que situações ele pode intervir e por que ele ainda gera debate entre torcedores.",
+   "en": "In March 2018, the IFAB, the body that sets the laws of football, approved the use of video assistant referees (VAR). A few months later, at the World Cup in Russia, the technology was used for the first time at the sport's biggest tournament. The number of penalties more than doubled compared with 2014. The text explains how VAR works, when it can intervene and why it still divides fans."
+  },
+  "year": 2018,
+  "v": "13d9de7e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "kipchoge-sub2-a2",
+  "title": "Under Two Hours",
+  "area": "esportes",
+  "icon": "🏃",
+  "color": "#e9f3e2",
+  "level": "A2",
+  "part": 1,
+  "order": 1171,
+  "tags": [
+   "sports",
+   "esportes",
+   "running",
+   "corrida",
+   "marathon",
+   "maratona",
+   "athletics",
+   "atletismo",
+   "Kenya",
+   "Quênia",
+   "limits",
+   "limites humanos",
+   "performance",
+   "desempenho",
+   "sports science",
+   "ciência do esporte"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kipchoge-sub2",
+  "setTitle": "Under Two Hours",
+  "setSub": {
+   "pt": "Eliud Kipchoge e a maratona abaixo de duas horas (2019)",
+   "en": "Eliud Kipchoge and the sub-two-hour marathon (2019)"
+  },
+  "setSum": {
+   "pt": "Em 12 de outubro de 2019, em Viena, o queniano Eliud Kipchoge correu os 42,195 km da maratona em 1h59min40s, tornando-se o primeiro ser humano a completar a distância em menos de duas horas. O feito não foi reconhecido como recorde mundial oficial, porque o evento foi planejado para a tentativa, com dezenas de coelhos (pacers) se revezando e outros apoios. O texto explica como a prova foi organizada, por que ela não vale como recorde e o que ela mudou no esporte.",
+   "en": "On 12 October 2019, in Vienna, Kenya's Eliud Kipchoge ran the 42.195 km of a marathon in 1:59:40, becoming the first human to cover the distance in under two hours. The feat was not ratified as an official world record because the event was designed for the attempt, with dozens of rotating pacemakers and other support. The text explains how the run was organised, why it does not count as a record and what it changed in the sport."
+  },
+  "year": 2019,
+  "v": "eac21a37",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "ordinals-superlatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "kipchoge-sub2-b1",
+  "title": "Under Two Hours",
+  "area": "esportes",
+  "icon": "🏃",
+  "color": "#e9f3e2",
+  "level": "B1",
+  "part": 1,
+  "order": 1172,
+  "tags": [
+   "sports",
+   "esportes",
+   "running",
+   "corrida",
+   "marathon",
+   "maratona",
+   "athletics",
+   "atletismo",
+   "Kenya",
+   "Quênia",
+   "limits",
+   "limites humanos",
+   "performance",
+   "desempenho",
+   "sports science",
+   "ciência do esporte"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kipchoge-sub2",
+  "setTitle": "Under Two Hours",
+  "setSub": {
+   "pt": "Eliud Kipchoge e a maratona abaixo de duas horas (2019)",
+   "en": "Eliud Kipchoge and the sub-two-hour marathon (2019)"
+  },
+  "setSum": {
+   "pt": "Em 12 de outubro de 2019, em Viena, o queniano Eliud Kipchoge correu os 42,195 km da maratona em 1h59min40s, tornando-se o primeiro ser humano a completar a distância em menos de duas horas. O feito não foi reconhecido como recorde mundial oficial, porque o evento foi planejado para a tentativa, com dezenas de coelhos (pacers) se revezando e outros apoios. O texto explica como a prova foi organizada, por que ela não vale como recorde e o que ela mudou no esporte.",
+   "en": "On 12 October 2019, in Vienna, Kenya's Eliud Kipchoge ran the 42.195 km of a marathon in 1:59:40, becoming the first human to cover the distance in under two hours. The feat was not ratified as an official world record because the event was designed for the attempt, with dozens of rotating pacemakers and other support. The text explains how the run was organised, why it does not count as a record and what it changed in the sport."
+  },
+  "year": 2019,
+  "v": "d5f76b6e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "kipchoge-sub2-b2",
+  "title": "Under Two Hours",
+  "area": "esportes",
+  "icon": "🏃",
+  "color": "#e9f3e2",
+  "level": "B2",
+  "part": 1,
+  "order": 1173,
+  "tags": [
+   "sports",
+   "esportes",
+   "running",
+   "corrida",
+   "marathon",
+   "maratona",
+   "athletics",
+   "atletismo",
+   "Kenya",
+   "Quênia",
+   "limits",
+   "limites humanos",
+   "performance",
+   "desempenho",
+   "sports science",
+   "ciência do esporte"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kipchoge-sub2",
+  "setTitle": "Under Two Hours",
+  "setSub": {
+   "pt": "Eliud Kipchoge e a maratona abaixo de duas horas (2019)",
+   "en": "Eliud Kipchoge and the sub-two-hour marathon (2019)"
+  },
+  "setSum": {
+   "pt": "Em 12 de outubro de 2019, em Viena, o queniano Eliud Kipchoge correu os 42,195 km da maratona em 1h59min40s, tornando-se o primeiro ser humano a completar a distância em menos de duas horas. O feito não foi reconhecido como recorde mundial oficial, porque o evento foi planejado para a tentativa, com dezenas de coelhos (pacers) se revezando e outros apoios. O texto explica como a prova foi organizada, por que ela não vale como recorde e o que ela mudou no esporte.",
+   "en": "On 12 October 2019, in Vienna, Kenya's Eliud Kipchoge ran the 42.195 km of a marathon in 1:59:40, becoming the first human to cover the distance in under two hours. The feat was not ratified as an official world record because the event was designed for the attempt, with dozens of rotating pacemakers and other support. The text explains how the run was organised, why it does not count as a record and what it changed in the sport."
+  },
+  "year": 2019,
+  "v": "8be94c8d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "kipchoge-sub2-c1",
+  "title": "Under Two Hours",
+  "area": "esportes",
+  "icon": "🏃",
+  "color": "#e9f3e2",
+  "level": "C1",
+  "part": 1,
+  "order": 1174,
+  "tags": [
+   "sports",
+   "esportes",
+   "running",
+   "corrida",
+   "marathon",
+   "maratona",
+   "athletics",
+   "atletismo",
+   "Kenya",
+   "Quênia",
+   "limits",
+   "limites humanos",
+   "performance",
+   "desempenho",
+   "sports science",
+   "ciência do esporte"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "kipchoge-sub2",
+  "setTitle": "Under Two Hours",
+  "setSub": {
+   "pt": "Eliud Kipchoge e a maratona abaixo de duas horas (2019)",
+   "en": "Eliud Kipchoge and the sub-two-hour marathon (2019)"
+  },
+  "setSum": {
+   "pt": "Em 12 de outubro de 2019, em Viena, o queniano Eliud Kipchoge correu os 42,195 km da maratona em 1h59min40s, tornando-se o primeiro ser humano a completar a distância em menos de duas horas. O feito não foi reconhecido como recorde mundial oficial, porque o evento foi planejado para a tentativa, com dezenas de coelhos (pacers) se revezando e outros apoios. O texto explica como a prova foi organizada, por que ela não vale como recorde e o que ela mudou no esporte.",
+   "en": "On 12 October 2019, in Vienna, Kenya's Eliud Kipchoge ran the 42.195 km of a marathon in 1:59:40, becoming the first human to cover the distance in under two hours. The feat was not ratified as an official world record because the event was designed for the attempt, with dozens of rotating pacemakers and other support. The text explains how the run was organised, why it does not count as a record and what it changed in the sport."
+  },
+  "year": 2019,
+  "v": "a6efe0a4",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
