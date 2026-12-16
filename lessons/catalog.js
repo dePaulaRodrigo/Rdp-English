@@ -23798,5 +23798,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "project-aristotle-a2",
+  "title": "What Makes a Team Work",
+  "area": "vida-corporativa",
+  "icon": "🤝",
+  "color": "#efeae6",
+  "level": "A2",
+  "part": 1,
+  "order": 851,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "teamwork",
+   "trabalho em equipe",
+   "Google",
+   "psychological safety",
+   "segurança psicológica",
+   "management",
+   "gestão",
+   "leadership",
+   "liderança",
+   "people analytics",
+   "HR",
+   "RH",
+   "team effectiveness"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "project-aristotle",
+  "setTitle": "What Makes a Team Work",
+  "setSub": {
+   "pt": "Projeto Aristóteles: o estudo do Google sobre equipes eficazes (2015)",
+   "en": "Project Aristotle: Google's study of effective teams (2015)"
+  },
+  "setSum": {
+   "pt": "Em 2012, o Google começou a estudar mais de 180 de suas equipes para descobrir por que algumas funcionam melhor que outras. A empresa esperava encontrar a combinação ideal de pessoas, mas descobriu que o mais importante era a forma como a equipe trabalha junto. O fator principal recebeu um nome: segurança psicológica. O texto explica o estudo, publicado em 2015, e por que ele mudou a gestão de equipes em muitas empresas.",
+   "en": "In 2012, Google started studying more than 180 of its teams to find out why some work better than others. The company expected to find the ideal mix of people, but discovered that what mattered most was how the team works together. The main factor got a name: psychological safety. The text explains the study, published in 2015, and why it changed team management in many companies."
+  },
+  "year": 2015,
+  "v": "128cc497",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "should",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "project-aristotle-b1",
+  "title": "What Makes a Team Work",
+  "area": "vida-corporativa",
+  "icon": "🤝",
+  "color": "#efeae6",
+  "level": "B1",
+  "part": 1,
+  "order": 852,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "teamwork",
+   "trabalho em equipe",
+   "Google",
+   "psychological safety",
+   "segurança psicológica",
+   "management",
+   "gestão",
+   "leadership",
+   "liderança",
+   "people analytics",
+   "HR",
+   "RH",
+   "team effectiveness"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "project-aristotle",
+  "setTitle": "What Makes a Team Work",
+  "setSub": {
+   "pt": "Projeto Aristóteles: o estudo do Google sobre equipes eficazes (2015)",
+   "en": "Project Aristotle: Google's study of effective teams (2015)"
+  },
+  "setSum": {
+   "pt": "Em 2012, o Google começou a estudar mais de 180 de suas equipes para descobrir por que algumas funcionam melhor que outras. A empresa esperava encontrar a combinação ideal de pessoas, mas descobriu que o mais importante era a forma como a equipe trabalha junto. O fator principal recebeu um nome: segurança psicológica. O texto explica o estudo, publicado em 2015, e por que ele mudou a gestão de equipes em muitas empresas.",
+   "en": "In 2012, Google started studying more than 180 of its teams to find out why some work better than others. The company expected to find the ideal mix of people, but discovered that what mattered most was how the team works together. The main factor got a name: psychological safety. The text explains the study, published in 2015, and why it changed team management in many companies."
+  },
+  "year": 2015,
+  "v": "f11c0d63",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "project-aristotle-b2",
+  "title": "What Makes a Team Work",
+  "area": "vida-corporativa",
+  "icon": "🤝",
+  "color": "#efeae6",
+  "level": "B2",
+  "part": 1,
+  "order": 853,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "teamwork",
+   "trabalho em equipe",
+   "Google",
+   "psychological safety",
+   "segurança psicológica",
+   "management",
+   "gestão",
+   "leadership",
+   "liderança",
+   "people analytics",
+   "HR",
+   "RH",
+   "team effectiveness"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "project-aristotle",
+  "setTitle": "What Makes a Team Work",
+  "setSub": {
+   "pt": "Projeto Aristóteles: o estudo do Google sobre equipes eficazes (2015)",
+   "en": "Project Aristotle: Google's study of effective teams (2015)"
+  },
+  "setSum": {
+   "pt": "Em 2012, o Google começou a estudar mais de 180 de suas equipes para descobrir por que algumas funcionam melhor que outras. A empresa esperava encontrar a combinação ideal de pessoas, mas descobriu que o mais importante era a forma como a equipe trabalha junto. O fator principal recebeu um nome: segurança psicológica. O texto explica o estudo, publicado em 2015, e por que ele mudou a gestão de equipes em muitas empresas.",
+   "en": "In 2012, Google started studying more than 180 of its teams to find out why some work better than others. The company expected to find the ideal mix of people, but discovered that what mattered most was how the team works together. The main factor got a name: psychological safety. The text explains the study, published in 2015, and why it changed team management in many companies."
+  },
+  "year": 2015,
+  "v": "698bf51a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "project-aristotle-c1",
+  "title": "What Makes a Team Work",
+  "area": "vida-corporativa",
+  "icon": "🤝",
+  "color": "#efeae6",
+  "level": "C1",
+  "part": 1,
+  "order": 854,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "teamwork",
+   "trabalho em equipe",
+   "Google",
+   "psychological safety",
+   "segurança psicológica",
+   "management",
+   "gestão",
+   "leadership",
+   "liderança",
+   "people analytics",
+   "HR",
+   "RH",
+   "team effectiveness"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "project-aristotle",
+  "setTitle": "What Makes a Team Work",
+  "setSub": {
+   "pt": "Projeto Aristóteles: o estudo do Google sobre equipes eficazes (2015)",
+   "en": "Project Aristotle: Google's study of effective teams (2015)"
+  },
+  "setSum": {
+   "pt": "Em 2012, o Google começou a estudar mais de 180 de suas equipes para descobrir por que algumas funcionam melhor que outras. A empresa esperava encontrar a combinação ideal de pessoas, mas descobriu que o mais importante era a forma como a equipe trabalha junto. O fator principal recebeu um nome: segurança psicológica. O texto explica o estudo, publicado em 2015, e por que ele mudou a gestão de equipes em muitas empresas.",
+   "en": "In 2012, Google started studying more than 180 of its teams to find out why some work better than others. The company expected to find the ideal mix of people, but discovered that what mattered most was how the team works together. The main factor got a name: psychological safety. The text explains the study, published in 2015, and why it changed team management in many companies."
+  },
+  "year": 2015,
+  "v": "2d110da5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "stack-ranking-a2",
+  "title": "No More Curve",
+  "area": "vida-corporativa",
+  "icon": "📉",
+  "color": "#efeae6",
+  "level": "A2",
+  "part": 1,
+  "order": 861,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "performance review",
+   "avaliação de desempenho",
+   "Microsoft",
+   "stack ranking",
+   "ranqueamento forçado",
+   "HR",
+   "RH",
+   "management",
+   "gestão",
+   "teamwork",
+   "trabalho em equipe",
+   "feedback",
+   "corporate culture"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "stack-ranking",
+  "setTitle": "No More Curve",
+  "setSub": {
+   "pt": "Microsoft abandona o ranqueamento forçado de funcionários (2013)",
+   "en": "Microsoft drops the forced ranking of employees (2013)"
+  },
+  "setSum": {
+   "pt": "Durante anos, os gestores da Microsoft eram obrigados a classificar os funcionários numa curva: uma parte tinha de receber nota alta, e outra parte, nota baixa, mesmo que a equipe inteira fosse boa. O sistema, chamado stack ranking, foi acusado de criar competição entre colegas e atrapalhar a inovação. Em novembro de 2013, a empresa acabou com ele. O texto explica como o sistema funcionava e o que veio no lugar.",
+   "en": "For years, Microsoft managers had to rank employees on a curve: some had to receive a high rating and some a low one, even if the whole team was good. The system, called stack ranking, was blamed for creating competition between colleagues and hurting innovation. In November 2013, the company ended it. The text explains how the system worked and what replaced it."
+  },
+  "year": 2013,
+  "v": "4e4b455c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "each-other",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "stack-ranking-b1",
+  "title": "No More Curve",
+  "area": "vida-corporativa",
+  "icon": "📉",
+  "color": "#efeae6",
+  "level": "B1",
+  "part": 1,
+  "order": 862,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "performance review",
+   "avaliação de desempenho",
+   "Microsoft",
+   "stack ranking",
+   "ranqueamento forçado",
+   "HR",
+   "RH",
+   "management",
+   "gestão",
+   "teamwork",
+   "trabalho em equipe",
+   "feedback",
+   "corporate culture"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "stack-ranking",
+  "setTitle": "No More Curve",
+  "setSub": {
+   "pt": "Microsoft abandona o ranqueamento forçado de funcionários (2013)",
+   "en": "Microsoft drops the forced ranking of employees (2013)"
+  },
+  "setSum": {
+   "pt": "Durante anos, os gestores da Microsoft eram obrigados a classificar os funcionários numa curva: uma parte tinha de receber nota alta, e outra parte, nota baixa, mesmo que a equipe inteira fosse boa. O sistema, chamado stack ranking, foi acusado de criar competição entre colegas e atrapalhar a inovação. Em novembro de 2013, a empresa acabou com ele. O texto explica como o sistema funcionava e o que veio no lugar.",
+   "en": "For years, Microsoft managers had to rank employees on a curve: some had to receive a high rating and some a low one, even if the whole team was good. The system, called stack ranking, was blamed for creating competition between colleagues and hurting innovation. In November 2013, the company ended it. The text explains how the system worked and what replaced it."
+  },
+  "year": 2013,
+  "v": "ea169f3d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "stack-ranking-b2",
+  "title": "No More Curve",
+  "area": "vida-corporativa",
+  "icon": "📉",
+  "color": "#efeae6",
+  "level": "B2",
+  "part": 1,
+  "order": 863,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "performance review",
+   "avaliação de desempenho",
+   "Microsoft",
+   "stack ranking",
+   "ranqueamento forçado",
+   "HR",
+   "RH",
+   "management",
+   "gestão",
+   "teamwork",
+   "trabalho em equipe",
+   "feedback",
+   "corporate culture"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "stack-ranking",
+  "setTitle": "No More Curve",
+  "setSub": {
+   "pt": "Microsoft abandona o ranqueamento forçado de funcionários (2013)",
+   "en": "Microsoft drops the forced ranking of employees (2013)"
+  },
+  "setSum": {
+   "pt": "Durante anos, os gestores da Microsoft eram obrigados a classificar os funcionários numa curva: uma parte tinha de receber nota alta, e outra parte, nota baixa, mesmo que a equipe inteira fosse boa. O sistema, chamado stack ranking, foi acusado de criar competição entre colegas e atrapalhar a inovação. Em novembro de 2013, a empresa acabou com ele. O texto explica como o sistema funcionava e o que veio no lugar.",
+   "en": "For years, Microsoft managers had to rank employees on a curve: some had to receive a high rating and some a low one, even if the whole team was good. The system, called stack ranking, was blamed for creating competition between colleagues and hurting innovation. In November 2013, the company ended it. The text explains how the system worked and what replaced it."
+  },
+  "year": 2013,
+  "v": "a1770421",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "stack-ranking-c1",
+  "title": "No More Curve",
+  "area": "vida-corporativa",
+  "icon": "📉",
+  "color": "#efeae6",
+  "level": "C1",
+  "part": 1,
+  "order": 864,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "performance review",
+   "avaliação de desempenho",
+   "Microsoft",
+   "stack ranking",
+   "ranqueamento forçado",
+   "HR",
+   "RH",
+   "management",
+   "gestão",
+   "teamwork",
+   "trabalho em equipe",
+   "feedback",
+   "corporate culture"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "stack-ranking",
+  "setTitle": "No More Curve",
+  "setSub": {
+   "pt": "Microsoft abandona o ranqueamento forçado de funcionários (2013)",
+   "en": "Microsoft drops the forced ranking of employees (2013)"
+  },
+  "setSum": {
+   "pt": "Durante anos, os gestores da Microsoft eram obrigados a classificar os funcionários numa curva: uma parte tinha de receber nota alta, e outra parte, nota baixa, mesmo que a equipe inteira fosse boa. O sistema, chamado stack ranking, foi acusado de criar competição entre colegas e atrapalhar a inovação. Em novembro de 2013, a empresa acabou com ele. O texto explica como o sistema funcionava e o que veio no lugar.",
+   "en": "For years, Microsoft managers had to rank employees on a curve: some had to receive a high rating and some a low one, even if the whole team was good. The system, called stack ranking, was blamed for creating competition between colleagues and hurting innovation. In November 2013, the company ended it. The text explains how the system worked and what replaced it."
+  },
+  "year": 2013,
+  "v": "54db22ac",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spotify-squads-a2",
+  "title": "Squads, Tribes and Guilds",
+  "area": "vida-corporativa",
+  "icon": "🎧",
+  "color": "#efeae6",
+  "level": "A2",
+  "part": 1,
+  "order": 871,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "Spotify",
+   "agile",
+   "ágil",
+   "squads",
+   "tribes",
+   "organizational structure",
+   "estrutura organizacional",
+   "autonomy",
+   "autonomia",
+   "teams",
+   "equipes",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-squads",
+  "setTitle": "Squads, Tribes and Guilds",
+  "setSub": {
+   "pt": "O \"modelo Spotify\" de organizar equipes (2012) e por que copiá-lo é difícil",
+   "en": "The \"Spotify model\" for organizing teams (2012) and why copying it is hard"
+  },
+  "setSum": {
+   "pt": "Em 2012, dois coaches do Spotify publicaram um texto curto explicando como a empresa organizava suas equipes de tecnologia: pequenos \"squads\" autônomos, agrupados em \"tribes\", ligados por \"chapters\" e \"guilds\". O texto ficou famoso, e muitas empresas, inclusive bancos e varejistas, copiaram os nomes. Mas os próprios autores avisaram que era uma foto de um momento, não uma receita. O texto mostra o que o modelo propunha e por que copiá-lo dá errado com frequência.",
+   "en": "In 2012, two Spotify coaches published a short paper explaining how the company organized its technology teams: small autonomous \"squads\", grouped into \"tribes\", connected by \"chapters\" and \"guilds\". The paper became famous, and many companies, including banks and retailers, copied the names. But the authors themselves warned that it was a snapshot of a moment, not a recipe. The text shows what the model proposed and why copying it often goes wrong."
+  },
+  "year": 2012,
+  "v": "441f723c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "there-is-are",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spotify-squads-b1",
+  "title": "Squads, Tribes and Guilds",
+  "area": "vida-corporativa",
+  "icon": "🎧",
+  "color": "#efeae6",
+  "level": "B1",
+  "part": 1,
+  "order": 872,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "Spotify",
+   "agile",
+   "ágil",
+   "squads",
+   "tribes",
+   "organizational structure",
+   "estrutura organizacional",
+   "autonomy",
+   "autonomia",
+   "teams",
+   "equipes",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-squads",
+  "setTitle": "Squads, Tribes and Guilds",
+  "setSub": {
+   "pt": "O \"modelo Spotify\" de organizar equipes (2012) e por que copiá-lo é difícil",
+   "en": "The \"Spotify model\" for organizing teams (2012) and why copying it is hard"
+  },
+  "setSum": {
+   "pt": "Em 2012, dois coaches do Spotify publicaram um texto curto explicando como a empresa organizava suas equipes de tecnologia: pequenos \"squads\" autônomos, agrupados em \"tribes\", ligados por \"chapters\" e \"guilds\". O texto ficou famoso, e muitas empresas, inclusive bancos e varejistas, copiaram os nomes. Mas os próprios autores avisaram que era uma foto de um momento, não uma receita. O texto mostra o que o modelo propunha e por que copiá-lo dá errado com frequência.",
+   "en": "In 2012, two Spotify coaches published a short paper explaining how the company organized its technology teams: small autonomous \"squads\", grouped into \"tribes\", connected by \"chapters\" and \"guilds\". The paper became famous, and many companies, including banks and retailers, copied the names. But the authors themselves warned that it was a snapshot of a moment, not a recipe. The text shows what the model proposed and why copying it often goes wrong."
+  },
+  "year": 2012,
+  "v": "9cdf6126",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "spotify-squads-b2",
+  "title": "Squads, Tribes and Guilds",
+  "area": "vida-corporativa",
+  "icon": "🎧",
+  "color": "#efeae6",
+  "level": "B2",
+  "part": 1,
+  "order": 873,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "Spotify",
+   "agile",
+   "ágil",
+   "squads",
+   "tribes",
+   "organizational structure",
+   "estrutura organizacional",
+   "autonomy",
+   "autonomia",
+   "teams",
+   "equipes",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-squads",
+  "setTitle": "Squads, Tribes and Guilds",
+  "setSub": {
+   "pt": "O \"modelo Spotify\" de organizar equipes (2012) e por que copiá-lo é difícil",
+   "en": "The \"Spotify model\" for organizing teams (2012) and why copying it is hard"
+  },
+  "setSum": {
+   "pt": "Em 2012, dois coaches do Spotify publicaram um texto curto explicando como a empresa organizava suas equipes de tecnologia: pequenos \"squads\" autônomos, agrupados em \"tribes\", ligados por \"chapters\" e \"guilds\". O texto ficou famoso, e muitas empresas, inclusive bancos e varejistas, copiaram os nomes. Mas os próprios autores avisaram que era uma foto de um momento, não uma receita. O texto mostra o que o modelo propunha e por que copiá-lo dá errado com frequência.",
+   "en": "In 2012, two Spotify coaches published a short paper explaining how the company organized its technology teams: small autonomous \"squads\", grouped into \"tribes\", connected by \"chapters\" and \"guilds\". The paper became famous, and many companies, including banks and retailers, copied the names. But the authors themselves warned that it was a snapshot of a moment, not a recipe. The text shows what the model proposed and why copying it often goes wrong."
+  },
+  "year": 2012,
+  "v": "f1b21a71",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spotify-squads-c1",
+  "title": "Squads, Tribes and Guilds",
+  "area": "vida-corporativa",
+  "icon": "🎧",
+  "color": "#efeae6",
+  "level": "C1",
+  "part": 1,
+  "order": 874,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "Spotify",
+   "agile",
+   "ágil",
+   "squads",
+   "tribes",
+   "organizational structure",
+   "estrutura organizacional",
+   "autonomy",
+   "autonomia",
+   "teams",
+   "equipes",
+   "management",
+   "gestão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-squads",
+  "setTitle": "Squads, Tribes and Guilds",
+  "setSub": {
+   "pt": "O \"modelo Spotify\" de organizar equipes (2012) e por que copiá-lo é difícil",
+   "en": "The \"Spotify model\" for organizing teams (2012) and why copying it is hard"
+  },
+  "setSum": {
+   "pt": "Em 2012, dois coaches do Spotify publicaram um texto curto explicando como a empresa organizava suas equipes de tecnologia: pequenos \"squads\" autônomos, agrupados em \"tribes\", ligados por \"chapters\" e \"guilds\". O texto ficou famoso, e muitas empresas, inclusive bancos e varejistas, copiaram os nomes. Mas os próprios autores avisaram que era uma foto de um momento, não uma receita. O texto mostra o que o modelo propunha e por que copiá-lo dá errado com frequência.",
+   "en": "In 2012, two Spotify coaches published a short paper explaining how the company organized its technology teams: small autonomous \"squads\", grouped into \"tribes\", connected by \"chapters\" and \"guilds\". The paper became famous, and many companies, including banks and retailers, copied the names. But the authors themselves warned that it was a snapshot of a moment, not a recipe. The text shows what the model proposed and why copying it often goes wrong."
+  },
+  "year": 2012,
+  "v": "1675fe0e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
