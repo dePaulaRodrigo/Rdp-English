@@ -9914,5 +9914,749 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "hawthorne-a2",
+  "title": "The Lights at Hawthorne",
+  "area": "vida-corporativa",
+  "icon": "💡",
+  "color": "#efeae6",
+  "level": "A2",
+  "part": 1,
+  "order": 311,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "human resources",
+   "recursos humanos",
+   "Hawthorne effect",
+   "efeito Hawthorne",
+   "management",
+   "gestão",
+   "motivation",
+   "motivação",
+   "productivity",
+   "produtividade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hawthorne",
+  "setTitle": "The Lights at Hawthorne",
+  "setSub": {
+   "pt": "Os estudos de Hawthorne (1924–1932) e o nascimento das relações humanas no trabalho",
+   "en": "The Hawthorne studies (1924–1932) and the birth of human relations at work"
+  },
+  "setSum": {
+   "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
+   "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
+  },
+  "v": "c5eeed2d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives-adverbs",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hawthorne-b1",
+  "title": "The Lights at Hawthorne",
+  "area": "vida-corporativa",
+  "icon": "💡",
+  "color": "#efeae6",
+  "level": "B1",
+  "part": 1,
+  "order": 312,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "human resources",
+   "recursos humanos",
+   "Hawthorne effect",
+   "efeito Hawthorne",
+   "management",
+   "gestão",
+   "motivation",
+   "motivação",
+   "productivity",
+   "produtividade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hawthorne",
+  "setTitle": "The Lights at Hawthorne",
+  "setSub": {
+   "pt": "Os estudos de Hawthorne (1924–1932) e o nascimento das relações humanas no trabalho",
+   "en": "The Hawthorne studies (1924–1932) and the birth of human relations at work"
+  },
+  "setSum": {
+   "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
+   "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
+  },
+  "v": "6e0ee41a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "hawthorne-b2",
+  "title": "The Lights at Hawthorne",
+  "area": "vida-corporativa",
+  "icon": "💡",
+  "color": "#efeae6",
+  "level": "B2",
+  "part": 1,
+  "order": 313,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "human resources",
+   "recursos humanos",
+   "Hawthorne effect",
+   "efeito Hawthorne",
+   "management",
+   "gestão",
+   "motivation",
+   "motivação",
+   "productivity",
+   "produtividade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hawthorne",
+  "setTitle": "The Lights at Hawthorne",
+  "setSub": {
+   "pt": "Os estudos de Hawthorne (1924–1932) e o nascimento das relações humanas no trabalho",
+   "en": "The Hawthorne studies (1924–1932) and the birth of human relations at work"
+  },
+  "setSum": {
+   "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
+   "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
+  },
+  "v": "440b47c0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hawthorne-c1",
+  "title": "The Lights at Hawthorne",
+  "area": "vida-corporativa",
+  "icon": "💡",
+  "color": "#efeae6",
+  "level": "C1",
+  "part": 1,
+  "order": 314,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "human resources",
+   "recursos humanos",
+   "Hawthorne effect",
+   "efeito Hawthorne",
+   "management",
+   "gestão",
+   "motivation",
+   "motivação",
+   "productivity",
+   "produtividade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hawthorne",
+  "setTitle": "The Lights at Hawthorne",
+  "setSub": {
+   "pt": "Os estudos de Hawthorne (1924–1932) e o nascimento das relações humanas no trabalho",
+   "en": "The Hawthorne studies (1924–1932) and the birth of human relations at work"
+  },
+  "setSum": {
+   "pt": "Numa fábrica perto de Chicago, pesquisadores mudaram a iluminação para ver se os operários produziam mais. A produção subiu até quando a luz piorou. Os estudos de Hawthorne mudaram a gestão de pessoas e deram nome a um efeito famoso — que, segundo reanálises recentes, talvez nem tenha sido tão forte. O texto conta os experimentos e o que eles ensinam ao RH de hoje.",
+   "en": "At a factory near Chicago, researchers changed the lighting to see whether workers would produce more. Output rose even when the light got worse. The Hawthorne studies changed people management and gave their name to a famous effect — one that, according to recent reanalyses, may not have been so strong. The text tells the story of the experiments and what they teach HR today."
+  },
+  "v": "a0d9837b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hybrid-work-a2",
+  "title": "Two Days at Home",
+  "area": "vida-corporativa",
+  "icon": "🏠",
+  "color": "#efeae6",
+  "level": "A2",
+  "part": 1,
+  "order": 321,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "hybrid work",
+   "trabalho híbrido",
+   "remote work",
+   "home office",
+   "trabalho remoto",
+   "retention",
+   "retenção",
+   "productivity",
+   "produtividade",
+   "Nicholas Bloom",
+   "randomized controlled trial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hybrid-work",
+  "setTitle": "Two Days at Home",
+  "setSub": {
+   "pt": "O experimento da Trip.com sobre trabalho híbrido (Nature, 2024)",
+   "en": "The Trip.com experiment on hybrid work (Nature, 2024)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
+   "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
+  },
+  "v": "b5f16fd9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "frequency",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hybrid-work-b1",
+  "title": "Two Days at Home",
+  "area": "vida-corporativa",
+  "icon": "🏠",
+  "color": "#efeae6",
+  "level": "B1",
+  "part": 1,
+  "order": 322,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "hybrid work",
+   "trabalho híbrido",
+   "remote work",
+   "home office",
+   "trabalho remoto",
+   "retention",
+   "retenção",
+   "productivity",
+   "produtividade",
+   "Nicholas Bloom",
+   "randomized controlled trial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hybrid-work",
+  "setTitle": "Two Days at Home",
+  "setSub": {
+   "pt": "O experimento da Trip.com sobre trabalho híbrido (Nature, 2024)",
+   "en": "The Trip.com experiment on hybrid work (Nature, 2024)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
+   "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
+  },
+  "v": "42c75c2c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "hybrid-work-b2",
+  "title": "Two Days at Home",
+  "area": "vida-corporativa",
+  "icon": "🏠",
+  "color": "#efeae6",
+  "level": "B2",
+  "part": 1,
+  "order": 323,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "hybrid work",
+   "trabalho híbrido",
+   "remote work",
+   "home office",
+   "trabalho remoto",
+   "retention",
+   "retenção",
+   "productivity",
+   "produtividade",
+   "Nicholas Bloom",
+   "randomized controlled trial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hybrid-work",
+  "setTitle": "Two Days at Home",
+  "setSub": {
+   "pt": "O experimento da Trip.com sobre trabalho híbrido (Nature, 2024)",
+   "en": "The Trip.com experiment on hybrid work (Nature, 2024)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
+   "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
+  },
+  "v": "b7a858c4",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hybrid-work-c1",
+  "title": "Two Days at Home",
+  "area": "vida-corporativa",
+  "icon": "🏠",
+  "color": "#efeae6",
+  "level": "C1",
+  "part": 1,
+  "order": 324,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "HR",
+   "RH",
+   "hybrid work",
+   "trabalho híbrido",
+   "remote work",
+   "home office",
+   "trabalho remoto",
+   "retention",
+   "retenção",
+   "productivity",
+   "produtividade",
+   "Nicholas Bloom",
+   "randomized controlled trial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hybrid-work",
+  "setTitle": "Two Days at Home",
+  "setSub": {
+   "pt": "O experimento da Trip.com sobre trabalho híbrido (Nature, 2024)",
+   "en": "The Trip.com experiment on hybrid work (Nature, 2024)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, empresas e funcionários discutem: o trabalho híbrido prejudica a produtividade? Um experimento com mais de 1.600 funcionários da empresa chinesa Trip.com, publicado na Nature em 2024, comparou quem trabalhava dois dias por semana em casa com quem ia ao escritório todos os dias. O texto apresenta os resultados, o método e os limites do estudo.",
+   "en": "Since the pandemic, companies and employees have been debating whether hybrid work hurts productivity. An experiment with more than 1,600 employees of the Chinese company Trip.com, published in Nature in 2024, compared people who worked from home two days a week with people who came to the office every day. The text presents the results, the method and the limits of the study."
+  },
+  "v": "79c82109",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "agile-manifesto-a2",
+  "title": "Seventeen People at a Ski Resort",
+  "area": "vida-corporativa",
+  "icon": "🗂️",
+  "color": "#efeae6",
+  "level": "A2",
+  "part": 1,
+  "order": 331,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "project management",
+   "gestão de projetos",
+   "agile",
+   "ágil",
+   "Scrum",
+   "waterfall",
+   "cascata",
+   "Agile Manifesto",
+   "sprint",
+   "stakeholders",
+   "analyst"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "agile-manifesto",
+  "setTitle": "Seventeen People at a Ski Resort",
+  "setSub": {
+   "pt": "O Manifesto Ágil (2001) e a gestão de projetos",
+   "en": "The Agile Manifesto (2001) and project management"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
+   "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
+  },
+  "v": "b0b383ec",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "more-than",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "agile-manifesto-b1",
+  "title": "Seventeen People at a Ski Resort",
+  "area": "vida-corporativa",
+  "icon": "🗂️",
+  "color": "#efeae6",
+  "level": "B1",
+  "part": 1,
+  "order": 332,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "project management",
+   "gestão de projetos",
+   "agile",
+   "ágil",
+   "Scrum",
+   "waterfall",
+   "cascata",
+   "Agile Manifesto",
+   "sprint",
+   "stakeholders",
+   "analyst"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "agile-manifesto",
+  "setTitle": "Seventeen People at a Ski Resort",
+  "setSub": {
+   "pt": "O Manifesto Ágil (2001) e a gestão de projetos",
+   "en": "The Agile Manifesto (2001) and project management"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
+   "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
+  },
+  "v": "518f7e4b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "agile-manifesto-b2",
+  "title": "Seventeen People at a Ski Resort",
+  "area": "vida-corporativa",
+  "icon": "🗂️",
+  "color": "#efeae6",
+  "level": "B2",
+  "part": 1,
+  "order": 333,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "project management",
+   "gestão de projetos",
+   "agile",
+   "ágil",
+   "Scrum",
+   "waterfall",
+   "cascata",
+   "Agile Manifesto",
+   "sprint",
+   "stakeholders",
+   "analyst"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "agile-manifesto",
+  "setTitle": "Seventeen People at a Ski Resort",
+  "setSub": {
+   "pt": "O Manifesto Ágil (2001) e a gestão de projetos",
+   "en": "The Agile Manifesto (2001) and project management"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
+   "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
+  },
+  "v": "1e3ebb4f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "agile-manifesto-c1",
+  "title": "Seventeen People at a Ski Resort",
+  "area": "vida-corporativa",
+  "icon": "🗂️",
+  "color": "#efeae6",
+  "level": "C1",
+  "part": 1,
+  "order": 334,
+  "tags": [
+   "corporate life",
+   "vida corporativa",
+   "project management",
+   "gestão de projetos",
+   "agile",
+   "ágil",
+   "Scrum",
+   "waterfall",
+   "cascata",
+   "Agile Manifesto",
+   "sprint",
+   "stakeholders",
+   "analyst"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "agile-manifesto",
+  "setTitle": "Seventeen People at a Ski Resort",
+  "setSub": {
+   "pt": "O Manifesto Ágil (2001) e a gestão de projetos",
+   "en": "The Agile Manifesto (2001) and project management"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2001, dezessete desenvolvedores de software se reuniram numa estação de esqui em Utah e escreveram um texto curto com quatro valores. O Manifesto Ágil desafiou o planejamento rígido em cascata e mudou a forma como empresas do mundo todo gerenciam projetos — dentro e fora da tecnologia. O texto explica os valores, as práticas que vieram depois e as críticas ao \"agile\" de fachada.",
+   "en": "In February 2001, seventeen software developers met at a ski resort in Utah and wrote a short text with four values. The Agile Manifesto challenged rigid waterfall planning and changed how companies around the world manage projects — inside and outside technology. The text explains the values, the practices that followed and the criticisms of \"agile\" in name only."
+  },
+  "v": "2889dfe3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
