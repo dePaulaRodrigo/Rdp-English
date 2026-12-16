@@ -16,7 +16,7 @@
 :root{
   --bg:#eae5e2; --card:#ffffff; --ink:#000000; --muted:#5b5852; --line:#d9d2cc;
   --soft:#f4f1ef; --chip:#ece7e3; --field:#fbfaf9; --optline:#c9c1bb;
-  --primary:#000000; --on-primary:#ffffff; --brand:#985734; --focus:#2b6a94;
+  --primary:#000000; --on-primary:#ffffff; --brand:#985734; --on-brand:#ffffff; --focus:#2b6a94;
   --sel:#70b3de; --sel-soft:#d4e8f5;
   --ok:#2f6f45; --ok-soft:#e4efe6; --bad:#b42318; --bad-soft:#f7e3e0; --on-bad:#ffffff; --warn-soft:#f6ecd2;
   --top:#000000; --on-top:#ffffff; --shadow:rgba(0,0,0,.10); --art-dim:transparent;
@@ -25,7 +25,7 @@
 :root[data-theme="dark"]{
   --bg:#141312; --card:#1f1f1f; --ink:#eae5e2; --muted:#a8a29d; --line:#33302d;
   --soft:#272523; --chip:#2e2b29; --field:#191817; --optline:#4a4643;
-  --primary:#eae5e2; --on-primary:#000000; --brand:#c98a5e; --focus:#70b3de;
+  --primary:#eae5e2; --on-primary:#000000; --brand:#c98a5e; --on-brand:#000000; --focus:#70b3de;
   --sel:#70b3de; --sel-soft:#1e3442;
   --ok:#7bc795; --ok-soft:#1c3324; --bad:#f0938a; --bad-soft:#3b1d1a; --on-bad:#000000; --warn-soft:#3a3120;
   --top:#1f1f1f; --on-top:#eae5e2; --shadow:rgba(0,0,0,.5); --art-dim:rgba(20,19,18,.72);
@@ -84,7 +84,7 @@ input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 .lcard .t{font-weight:600;font-size:17px;line-height:1.3}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .tag{font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--chip);color:var(--ink)}
-.tag.lv{background:var(--primary);color:var(--on-primary)}
+.tag.lv{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--optline)}
 .bar{height:6px;border-radius:9px;background:var(--chip);margin-top:12px;overflow:hidden}
 .bar>i{display:block;height:100%;background:var(--sel)}
 /* lesson */
@@ -106,13 +106,13 @@ input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 @media (max-width:520px){.lnav .ln span{display:none}.lnav .ln{padding:8px 10px}.lnav .full{display:none}.lnav .short{display:inline}}
 .pager{display:flex;gap:6px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
 .pg{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;position:relative}
-.pg.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.pg.on{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .pg.done::after{content:"";position:absolute;right:-3px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--ok);border:2px solid var(--card)}
 .instr{background:var(--soft);border-radius:10px;padding:12px 14px;margin:12px 0 18px;font-size:15px;white-space:pre-line}
 /* MC */
 .q{padding:16px 0;border-top:1px solid var(--line)}
 .q:first-of-type{border-top:0}
-.qn{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--primary);color:var(--on-primary);font-size:13px;font-weight:600;margin-right:8px;vertical-align:1px}
+.qn{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--chip);color:var(--ink);font-size:13px;font-weight:600;margin-right:8px;vertical-align:1px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 @media (max-width:520px){.opts{grid-template-columns:1fr}}
 .opt{border:1.5px solid var(--optline);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px;text-align:left;font-size:16px;font-weight:500}
@@ -177,7 +177,7 @@ input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 .chips{display:flex;flex-wrap:wrap;gap:8px;max-height:38vh;overflow:auto}
 .chip{border:1.5px solid var(--optline);background:var(--field);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:15.5px;font-weight:600}
 .chip:hover{border-color:var(--sel)}
-.chip.sel{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.chip.sel{background:var(--sel-soft);color:var(--ink);border-color:var(--sel)}
 .x{border:0;background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 10px;font-weight:600}
 /* explanation */
 .expl{overflow-x:auto}
@@ -220,7 +220,7 @@ h2.area{margin:28px 0 12px}
 .homesub{margin:14px 0 4px}
 .sortbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:10px 0 6px}
 .sortbar button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
-.sortbar button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.sortbar button.on{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .lvhead{margin:22px 0 10px;font-size:20px}
 .lvhead .small{font-weight:400;margin-left:6px}
 .plbars{margin-top:16px}
@@ -232,7 +232,7 @@ h2.area{margin:28px 0 12px}
 .lvsw{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 14px}
 .lvsw .small{margin-right:2px}
 .lvsw button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;cursor:pointer}
-.lvsw button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.lvsw button.on{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .rtext p{margin:0 0 14px;line-height:1.7}
 .rtext h2{margin-top:0}
 .rtext blockquote{margin:10px 0 14px;padding:6px 14px;border-left:3px solid var(--brand);background:var(--soft);border-radius:0}
@@ -275,10 +275,7 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 .metarow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .langsw{display:flex;margin-left:auto;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .langsw button{border:0;background:transparent;padding:6px 12px;font-weight:600;font-size:13px;color:var(--muted);cursor:pointer}
-.langsw button.on{background:var(--primary);color:var(--on-primary)}
-.hdrlang{margin-left:0;border-color:rgba(255,255,255,.25)}
-.hdrlang button{color:rgba(255,255,255,.7);padding:5px 9px;font-size:12px}
-.hdrlang button.on{background:#f3eee9;color:#1d1b19}
+.langsw button.on{background:var(--brand);color:var(--on-brand)}
 /* trilha */
 .tag.okt{background:var(--ok-soft);color:var(--ok)}
 .trailcard{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 18px;margin:0 0 14px}
@@ -320,6 +317,55 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 @media (max-width:520px){.expl table{font-size:14px}.expl th,.expl td{padding:6px 7px}}
 @media (max-width:380px){.expl table{font-size:13px}.expl th,.expl td{padding:5px 5px}}
 @media (max-width:520px){.tabs{gap:4px}.tab{padding:9px 11px;font-size:15px}}
+/* Revisão visual (16/12/2026): preto = ação; marrom = onde você está ou o que está selecionado; azul = sua resposta.
+   Controles pouco usados (ordem, exibição, idioma, tema) ficam recolhidos ou ao lado dos resultados. */
+.top{position:sticky}
+.codepill{display:inline-flex;align-items:center;gap:6px}
+.codepill[hidden]{display:none}
+.codepill svg{width:15px;height:15px;flex:none;color:#c98a5e}
+.codepill span{overflow:hidden;text-overflow:ellipsis}
+.codepill .mshort{display:none}
+@media (max-width:520px){ .codepill .mfull{display:none} .codepill .mshort{display:inline} }
+.setmenu{position:absolute;right:max(12px, calc((100vw - 820px)/2 + 16px));top:calc(100% + 6px);z-index:25;width:min(300px, calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px var(--shadow);padding:8px 14px}
+.setrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.setrow:first-child{border-top:0}
+.setrow>span{font-size:15px;font-weight:500}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.seg button{border:0;background:transparent;color:var(--muted);padding:7px 12px;font-size:14px;font-weight:600;min-height:36px}
+.seg button.on{background:var(--brand);color:var(--on-brand)}
+.seg button:not(.on):hover{color:var(--ink)}
+.seg.icons button{display:grid;place-items:center;padding:0;width:40px}
+.seg.icons svg{width:18px;height:18px}
+/* abas da página inicial: rótulo curto no celular */
+.hometabs .short{display:none}
+@media (max-width:520px){ .hometabs{gap:0} .hometabs button{flex:1;padding:10px 6px;font-size:15px} .hometabs .full{display:none} .hometabs .short{display:inline} }
+/* filtros e barra de resultados */
+.lvchips{display:flex;gap:6px;align-items:center;margin:14px 0 4px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.lvchips::-webkit-scrollbar{display:none}
+.lvchips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;min-height:36px}
+.lvchips button:hover:not(.on){border-color:var(--ink)}
+.lvchips button.on{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+@media (max-width:420px){ .lvchips{gap:5px} .lvchips button{padding:7px 11px} }
+.resbar{display:flex;align-items:center;gap:10px;margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}
+.resbar .cnt{font-size:14px;color:var(--muted);flex:1;min-width:0}
+.sortsel{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--muted)}
+.sortsel select{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 30px 7px 12px;min-height:36px;appearance:none;-webkit-appearance:none;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:14px}
+.resbar+.lvhead{margin-top:14px}
+/* cabeçalho da lição: trilha e setas na mesma linha */
+.crumbrow{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.crumbrow .crumb{margin:0;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.arrows{display:flex;gap:6px;flex:none}
+.arw{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;padding:0}
+.arw:hover:not(:disabled){border-color:var(--ink)}
+.arw:disabled{opacity:.35;cursor:default}
+.arw svg{width:18px;height:18px}
+/* escolha do nível do texto (Inglês por Tema) */
+.lvpicks{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:8px;margin-top:8px}
+.lvpick2{display:flex;flex-direction:column;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 6px;font:inherit;font-weight:600;font-size:17px}
+.lvpick2:hover{border-color:var(--ink)}
+.lvpick2 .okm{color:var(--ok);font-size:14px}
+.lvpick2.done{border-color:var(--ok)}
 </style>
 </head>
 <body>
@@ -327,10 +373,9 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
   <div class="brand" id="brand"><svg class="logo" viewBox="0 0 30 42" aria-hidden="true"><text x="15" y="9" text-anchor="middle" fill="currentColor">word</text><text x="15" y="19.5" text-anchor="middle" fill="currentColor">word</text><text x="15" y="30" text-anchor="middle" fill="#c98a5e">word</text><text x="15" y="40.5" text-anchor="middle" fill="#c98a5e">word</text></svg><span class="bname">Four Words</span></div>
   <div class="spacer"></div>
   <button class="codepill" id="codepill" hidden></button>
-  <button class="themebtn eyebtn" id="eyeBtn" type="button" hidden></button>
-  <div class="langsw hdrlang" id="hdrLang" role="group"></div>
-  <button class="themebtn" id="themeBtn" type="button"></button>
-</div></header>
+  <button class="themebtn" id="setBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="setMenu"></button>
+</div>
+<div class="setmenu" id="setMenu" hidden></div></header>
 <main id="app"></main>
 <footer class="foot" id="foot"><a href="#conteudo">Conteúdo em inglês</a><a href="#privacidade">Privacidade e termos de uso</a></footer>
 <div class="sheet" id="sheet"><div class="in">
@@ -375,7 +420,7 @@ const UI = { pt:{
   welcome3:"Para melhorar os exercícios, o site registra estatísticas anônimas de uso, como as lições abertas, os acertos e erros e o país de acesso. Essas estatísticas não guardam o seu código nem o seu endereço de internet. Detalhes em Privacidade e termos de uso, no fim da página.",
   aboutShow:"Sobre o site", aboutHide:"Ocultar",
   daily:"Inglês Cotidiano", dailySub:"A gramática aplicada a situações do dia a dia: família, compras, viagens, restaurantes e planos.",
-  sortBy:"Ordenar:", sortBook:"Por tópico", sortLevel:"Por nível", otherLevels:"Outros",
+  sortBy:"Ordenar", sortBook:"Por tópico", sortLevel:"Por nível", otherLevels:"Outros",
   viewBy:"Exibir:", viewList:"Lista", viewCards:"Cartões", levelF:"Nível:", allLevels:"Todos", groupDone:"{d} de {n} concluídas",
   searchPh:"Buscar lição ou tópico (ex.: passado, did, would)", searchLabel:"Buscar lições", searchClear:"Limpar a busca",
   searchFound1:"1 lição encontrada.", searchFoundN:"{n} lições encontradas.", searchNone:"Nenhuma lição encontrada para “{q}”.",
@@ -429,7 +474,9 @@ const UI = { pt:{
   toReview:"Para revisar", toReviewSub:"Lições começadas e ainda não concluídas.", exPassed:"{n} de {total} exercícios com 70% ou mais",
   behind:"Lições de níveis anteriores ainda não concluídas ({n})", reviewNone:"Nenhuma lição para revisar.",
   howToUse:"Como usar:", contentNote:"Os níveis vão de A1 (básico) a C1 (avançado). Os links abrem os sites em outra aba; eles têm regras de privacidade próprias. Lista revisada em {d}.",
-  footContent:"Conteúdo em inglês", footPrivacy:"Privacidade e termos de uso", privacyPtOnly:"", siteLang:"Idioma do site"
+  footContent:"Conteúdo em inglês", footPrivacy:"Privacidade e termos de uso", privacyPtOnly:"", siteLang:"Idioma do site",
+  settings:"Configurações", themeLbl:"Tema", themeL:"Claro", themeD:"Escuro", codeOnScreen:"Código", codeHid:"Oculto", codeVis:"Visível",
+  dailyShort:"Cotidiano", proShort:"Por Tema", contentShort:"Conteúdo", nShown1:"1 lição", nShownN:"{n} lições"
 },
 en:{
   loading:"Loading…", loadingLesson:"Loading the lesson…",
@@ -461,7 +508,7 @@ en:{
   welcome3:"To improve the exercises, the site records anonymous usage statistics, such as the lessons opened, right and wrong answers and the country of access. These statistics do not store your code or your internet address. Details in Privacy and terms of use, at the bottom of the page.",
   aboutShow:"About the site", aboutHide:"Hide",
   daily:"Everyday English", dailySub:"Grammar applied to everyday situations: family, shopping, travel, restaurants and plans.",
-  sortBy:"Sort:", sortBook:"By topic", sortLevel:"By level", otherLevels:"Other",
+  sortBy:"Sort", sortBook:"By topic", sortLevel:"By level", otherLevels:"Other",
   viewBy:"Show:", viewList:"List", viewCards:"Cards", levelF:"Level:", allLevels:"All", groupDone:"{d} of {n} completed",
   searchPh:"Search for a lesson or topic (e.g. past, did, would)", searchLabel:"Search lessons", searchClear:"Clear the search",
   searchFound1:"1 lesson found.", searchFoundN:"{n} lessons found.", searchNone:"No lessons found for “{q}”.",
@@ -510,7 +557,9 @@ en:{
   toReview:"To review", toReviewSub:"Lessons started and not yet completed.", exPassed:"{n} of {total} exercises at 70% or more",
   behind:"Lessons from earlier levels not yet completed ({n})", reviewNone:"No lessons to review.",
   howToUse:"How to use:", contentNote:"Levels go from A1 (basic) to C1 (advanced). The links open the websites in another tab; they have their own privacy rules. List reviewed on {d}.",
-  footContent:"English content", footPrivacy:"Privacy and terms of use", privacyPtOnly:"This page is available in Portuguese only.", siteLang:"Site language"
+  footContent:"English content", footPrivacy:"Privacy and terms of use", privacyPtOnly:"This page is available in Portuguese only.", siteLang:"Site language",
+  settings:"Settings", themeLbl:"Theme", themeL:"Light", themeD:"Dark", codeOnScreen:"Code", codeHid:"Hidden", codeVis:"Visible",
+  dailyShort:"Everyday", proShort:"By Topic", contentShort:"Content", nShown1:"1 lesson", nShownN:"{n} lessons"
 }
 };
 /* Idioma do site (08/12/2026): um só para a interface e para as lições, escolhido no cabeçalho ou na lição.
@@ -529,10 +578,25 @@ function setLang(l){
   track("lang",{l:(S.lesson && location.hash.replace("#","")===S.lesson.id) ? S.lesson.id : "site", g:l});
   const y = window.scrollY; route(); window.scrollTo(0, y);
 }
+const ICON_GEAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>';
+const ICON_KEY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg>';
+/* Menu de configurações no cabeçalho (16/12/2026): idioma, tema e código na tela, num só botão. */
+function segBtns(key, opts, cur){ return `<div class="seg" role="group">${opts.map(([v,txt])=>`<button type="button" data-${key}="${v}" class="${cur===v?"on":""}" aria-pressed="${cur===v}">${txt}</button>`).join("")}</div>`; }
+function renderMenu(){
+  const m = $("#setMenu"), b = $("#setBtn"); if(!m || !b) return;
+  b.innerHTML = ICON_GEAR; b.setAttribute("aria-label", t("settings")); b.title = t("settings");
+  if(m.hidden) return;
+  const th = document.documentElement.dataset.theme==="dark" ? "dark" : "light";
+  m.innerHTML = `<div class="setrow"><span>${t("siteLang")}</span>${segBtns("l", UI_LANGS.map(k=>[k,k.toUpperCase()]), uiLang())}</div>
+    <div class="setrow"><span>${t("themeLbl")}</span>${segBtns("th", [["light",t("themeL")],["dark",t("themeD")]], th)}</div>
+    ${S.code ? `<div class="setrow"><span>${t("codeOnScreen")}</span>${segBtns("cs", [["0",t("codeHid")],["1",t("codeVis")]], codeShown?"1":"0")}</div>` : ""}`;
+  m.querySelectorAll("[data-l]").forEach(x=> x.onclick = () => setLang(x.dataset.l));
+  m.querySelectorAll("[data-th]").forEach(x=> x.onclick = () => { if(x.dataset.th!==th) toggleTheme(); });
+  m.querySelectorAll("[data-cs]").forEach(x=> x.onclick = () => { if((x.dataset.cs==="1")!==codeShown) toggleCode(); });
+}
+function openMenu(on){ const m = $("#setMenu"); m.hidden = !on; $("#setBtn").setAttribute("aria-expanded", String(on)); renderMenu(); }
 function renderChrome(){
-  const cur = uiLang(), box = $("#hdrLang");
-  if(box){ box.setAttribute("aria-label", t("siteLang")); box.innerHTML = UI_LANGS.map(k=>`<button type="button" data-l="${k}" class="${cur===k?"on":""}" aria-pressed="${cur===k}">${k.toUpperCase()}</button>`).join("");
-    box.querySelectorAll("button").forEach(b=> b.onclick = () => setLang(b.dataset.l)); }
+  renderMenu();
   const f = $("#foot"); if(f) f.innerHTML = `<a href="#conteudo">${t("footContent")}</a><a href="#privacidade">${t("footPrivacy")}</a>`;
 }
 function t(key, vars){
@@ -651,17 +715,14 @@ const S = { lang:"en", code:null, hash:null, data:null, lesson:null, ex:0, tab:"
    Começa oculto; volta a ficar oculto ao recarregar a página ou mudar de página. Não fica salvo em lugar nenhum. */
 let codeShown = false;
 const CODE_MASK = "•••• •••• •••• ••••";
-const ICON_EYE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
-const ICON_EYE_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.9 5.2A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-2.6 3.5M6.6 6.6C3.7 8.4 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/><path d="M3 3l18 18"/></svg>';
 const codeText = () => codeShown ? S.code : CODE_MASK;
 function codeBox(){ return `<div class="bigcode${codeShown?"":" masked"}" data-code>${esc(codeText())}</div>`; }
 function codeToggleBtn(){ return `<button class="btn plain" data-codetoggle type="button">${t(codeShown?"hideCode":"showCode")}</button>`; }
 /* Atualiza tudo o que mostra o código: cabeçalho, caixas grandes e botões de mostrar/ocultar. */
 function refreshCode(){
-  const p = $("#codepill"), e = $("#eyeBtn");
-  if(p){ if(S.code){ p.hidden=false; p.textContent = "🔑 " + codeText(); } else p.hidden=true; }
-  if(e){ e.hidden = !S.code; const lbl = t(codeShown?"hideCode":"showCode");
-    e.innerHTML = codeShown ? ICON_EYE_OFF : ICON_EYE; e.setAttribute("aria-label", lbl); e.title = lbl; e.setAttribute("aria-pressed", String(codeShown)); }
+  const p = $("#codepill");
+  if(p){ if(S.code){ p.hidden=false; p.innerHTML = ICON_KEY + (codeShown ? `<span>${esc(S.code)}</span>` : `<span class="mfull">${CODE_MASK}</span><span class="mshort">••••</span>`); p.title = t("yourCode"); p.setAttribute("aria-label", t("yourCode")); } else p.hidden=true; }
+  renderMenu();
   document.querySelectorAll("[data-code]").forEach(b => { b.textContent = codeText(); b.classList.toggle("masked", !codeShown); });
   document.querySelectorAll("[data-codetoggle]").forEach(b => { b.textContent = t(codeShown?"hideCode":"showCode"); b.onclick = toggleCode; });
 }
@@ -1215,7 +1276,7 @@ function renderNewCode(){
 const fieldOf = id => FIELDS.find(f=>f.id===id);
 const nameOf = o => o ? (o[uiLang()] || o.pt) : "";
 function areaLabel(l){
-  const f = fieldOf(l.area); if(!f) return l.area;
+  const f = fieldOf(l.area); if(!f) return l.area==="Inglês Cotidiano" ? t("daily") : l.area;
   const sb = l.sub && f.subs.find(x=>x.id===l.sub);
   return sb ? nameOf(sb) : nameOf(f);
 }
@@ -1230,7 +1291,7 @@ function lessonCard(l){
       <div class="small muted" style="margin-top:6px">${t("exDone",{done, total:l.exercises.length})}</div>
     </div></button>`;
 }
-function wireCards(){ app.querySelectorAll(".lcard[data-id], .lrow[data-id]").forEach(b=> b.onclick = () => { location.hash = b.dataset.id; }); }
+function wireCards(){ app.querySelectorAll(".lcard[data-id], .lrow[data-id], .lvpick2[data-id]").forEach(b=> b.onclick = () => { location.hash = b.dataset.id; }); }
 
 /* ---------- Lista compacta e busca (08/12/2026) ----------
    Lista: uma linha por lição, com uma bolinha por exercício (cheia: 70% ou mais; meia: começado; vazia: não começado).
@@ -1314,7 +1375,7 @@ function renderLibrary(){
             : `<div style="text-align:right"><button class="linkbtn about" id="aboutBtn">${t("aboutShow")}</button></div>`}
     ${trailCard()}
     ${searchBox()}
-    <div class="hometabs"><button data-h="daily" class="${tab==="daily"?"on":""}">${t("daily")}</button><button data-h="pro" class="${tab==="pro"?"on":""}">${t("pro")}</button><button data-h="content">${t("content")}</button></div>
+    <div class="hometabs">${[["daily","daily"],["pro","pro"],["content","content"]].map(([h,k])=>`<button data-h="${h}" class="${tab===h?"on":""}"><span class="full">${t(k)}</span><span class="short">${t(k+"Short")}</span></button>`).join("")}</div>
     <div id="libBody"></div>`;
   const ab = $("#aboutBtn"); if(ab) ab.onclick = () => { S.about = !S.about; renderLibrary(); };
   app.querySelectorAll(".hometabs button").forEach(b=> b.onclick = () => {
@@ -1347,33 +1408,32 @@ function renderLibBody(){
     const pr = S.data.prefs || {}, byLevel = pr.sort==="level", cards = pr.view==="cards";
     const lvs = LV_ALL.filter(lv => daily.some(l=>l.level===lv));
     const lvf = lvs.includes(S.lvf) ? S.lvf : "";
-    const bar = (label, key, opts, cur) => `<div class="sortbar" role="group" aria-label="${label}"><span class="small muted">${label}</span>${opts.map(([v,txt]) => `<button data-${key}="${v}" class="${cur===v?"on":""}" aria-pressed="${cur===v}">${txt}</button>`).join("")}</div>`;
-    const controls = `<div class="libctl">
-      ${bar(t("viewBy"), "view", [["list",t("viewList")],["cards",t("viewCards")]], cards?"cards":"list")}
-      ${bar(t("sortBy"), "sort", [["book",t("sortBook")],["level",t("sortLevel")]], byLevel?"level":"book")}
-      ${bar(t("levelF"), "lvf", [["",t("allLevels")]].concat(lvs.map(lv=>[lv,lv])), lvf)}</div>`;
+    const ICON_LIST = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>';
+    const ICON_GRID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>';
     const shown = daily.filter(l => !lvf || l.level===lvf);
+    /* Filtro de nível em chips; ordem e exibição ficam discretas, ao lado da contagem de resultados.
+       Com um nível filtrado, ordenar por nível não muda nada: a ordem some e vale a do ebook. */
+    const chips = `<div class="lvchips" role="group" aria-label="${t("levelF").replace(/:$/,"")}">${[["",t("allLevels")]].concat(lvs.map(lv=>[lv,lv])).map(([v,txt])=>`<button data-lvf="${v}" class="${lvf===v?"on":""}" aria-pressed="${lvf===v}">${txt}</button>`).join("")}</div>`;
+    const sortSel = lvf ? "" : `<label class="sortsel"><span>${t("sortBy")}</span><select id="sortSel"><option value="book" ${byLevel?"":"selected"}>${t("sortBook")}</option><option value="level" ${byLevel?"selected":""}>${t("sortLevel")}</option></select></label>`;
+    const viewSw = `<div class="seg icons" role="group" aria-label="${t("viewBy").replace(/:$/,"")}">${[["list",ICON_LIST,t("viewList")],["cards",ICON_GRID,t("viewCards")]].map(([v,ic,lb])=>`<button data-view="${v}" class="${(cards?"cards":"list")===v?"on":""}" aria-pressed="${(cards?"cards":"list")===v}" aria-label="${lb}" title="${lb}">${ic}</button>`).join("")}</div>`;
+    const controls = `${chips}<div class="resbar"><span class="cnt">${t(shown.length===1?"nShown1":"nShownN",{n:shown.length})}</span>${sortSel}${viewSw}</div>`;
     let groups;
-    if(byLevel){
+    if(byLevel && !lvf){
       const rank = l => { const i = LV_ALL.indexOf(l.level); return i<0 ? 99 : i; };
       groups = LV_ALL.concat([""]).map(lv => [lv || t("otherLevels"), shown.filter(l => lv ? l.level===lv : rank(l)===99).sort(byBook)]);
     } else groups = PARTS.map(p => [nameOf(p), shown.filter(l=>l.part===p.n).sort(byBook)]);
     groups = groups.filter(g => g[1].length);
     const inner = ls => cards ? `<div class="grid">${ls.map(lessonCard).join("")}</div>`
-      : `<div class="llist">${ls.map(l => lessonRow(l, byLevel ? esc(partName(l.part)) : "")).join("")}</div>`;
+      : `<div class="llist">${ls.map(l => lessonRow(l, byLevel && !lvf ? esc(partName(l.part)) : "")).join("")}</div>`;
     const list = groups.map(([h, ls]) => {
       const d = ls.filter(l=>lessonState(l).done).length;
       return `<h2 class="lvhead">${esc(h)} <span class="small muted">${t("groupDone",{d, n:ls.length})}</span></h2>${inner(ls)}`;
     }).join("");
-    box.innerHTML = `<p class="muted homesub">${t("dailySub")}</p>${controls}${list || `<p class="muted">${t("searchNoneLv")}</p>`}`;
-    box.querySelectorAll(".sortbar button").forEach(b => b.onclick = () => {
-      const d = b.dataset;
-      if("lvf" in d){ S.lvf = d.lvf; track("home",{d:"filter-"+(d.lvf||"all")}); renderLibBody(); return; }
-      S.data.prefs = Object.assign({}, S.data.prefs);
-      if("view" in d){ if(d.view==="cards") S.data.prefs.view = "cards"; else delete S.data.prefs.view; track("home",{d:"view-"+d.view}); }
-      else { if(d.sort==="level") S.data.prefs.sort = "level"; else delete S.data.prefs.sort; track("home",{d:"sort-"+d.sort}); }
-      persist(S.data.prefs); renderLibBody();
-    });
+    box.innerHTML = `${controls}${list || `<p class="muted">${t("searchNoneLv")}</p>`}`;
+    box.querySelectorAll("[data-lvf]").forEach(b => b.onclick = () => { S.lvf = b.dataset.lvf; track("home",{d:"filter-"+(S.lvf||"all")}); renderLibBody(); });
+    const setPref = (k, v, on) => { S.data.prefs = Object.assign({}, S.data.prefs); if(on) S.data.prefs[k] = v; else delete S.data.prefs[k]; persist(S.data.prefs); renderLibBody(); };
+    box.querySelectorAll("[data-view]").forEach(b => b.onclick = () => { track("home",{d:"view-"+b.dataset.view}); setPref("view", "cards", b.dataset.view==="cards"); });
+    const ss = $("#sortSel"); if(ss) ss.onchange = () => { track("home",{d:"sort-"+ss.value}); setPref("sort", "level", ss.value==="level"); };
   } else {
     box.innerHTML = `<p class="muted homesub">${t("proSub")}</p><div class="grid">${FIELDS.map(f=>{
       const n = CATALOG.filter(l=>l.area===f.id).length;
@@ -1429,7 +1489,7 @@ function renderProgress(){
     <h1>${t("progress")}</h1>
     <p class="muted">${t("progSub")}</p>
     ${placementCard()}
-    <div class="card">
+    <div class="card" style="margin-top:14px">
       <div class="lvtop"><div><span class="small muted">${t("yourLevel")}</span><div class="biglv">${cur}</div></div>
         <label class="lvpick small"><span>${t("chooseLevel")}</span><select id="lvSel">${CEFR.map(lv=>`<option value="${lv}" ${lv===cur?"selected":""}>${lv}</option>`).join("")}</select></label></div>
       ${!(S.data.levels && S.data.levels.cur) ? `<p class="small muted">${t("levelNoteDefault")}</p>` : ""}
@@ -1612,7 +1672,8 @@ function renderField(f){
       + sets.map(id => { const ls = setOf(arr.find(l=>l.set===id)); const h = ls[0];
           return `<div class="card setcard"><div class="sethead"><span class="pi">${h.icon}</span><div><h3>${esc(h.setTitle||h.title)}</h3>${h.setSub?`<p class="small muted">${esc(txUI(h.setSub))}</p>`:""}</div></div>
             ${h.setSum?`<p class="setsum">${esc(txUI(h.setSum))}</p>`:""}
-            <p class="setpick">${t("chooseTextLevel")}</p><div class="llist">${ls.map(x=>lessonRow(x, "")).join("")}</div></div>`; }).join("");
+            <p class="setpick">${t("chooseTextLevel")}</p><div class="lvpicks">${ls.map(x=>{ const st = lessonState(x);
+              return `<button class="lvpick2 ${st.done?"done":""}" data-id="${x.id}" aria-label="${esc(x.title)} — ${x.level}">${x.level}${st.done?` <span class="okm">✓</span>`:""}${exDots(x)}</button>`; }).join("")}</div></div>`; }).join("");
   };
   let body;
   if(!ls.length) body = `<p class="muted">${t("fieldEmpty")}</p>`;
@@ -1643,6 +1704,14 @@ function lessonNav(l, cls){
   const {prev, next} = lessonSeq(l);
   const btn = (m, k, c) => m ? `<button class="ln ${c}" data-go="${m.id}"><b><i class="full" style="font-style:normal">${lt(k)}</i><i class="short" style="font-style:normal">${lt(k+"Short")}</i></b><span>${esc(m.title)}</span></button>` : `<span class="ln gap"></span>`;
   return `<nav class="lnav ${cls}">${btn(prev,"prevLesson","prev")}<button class="ln prog" data-go="progressao"><b>${lt("progress")}</b></button>${btn(next,"nextLesson","next")}</nav>`;
+}
+/* Setas compactas no topo da lição (16/12/2026); a navegação completa, com Progressão, fica no fim da página. */
+function lessonArrows(l){
+  const {prev, next} = lessonSeq(l);
+  const P = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
+  const N = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+  const b = (m, k, ic) => { const lb = m ? `${lt(k)}: ${m.title}` : lt(k); return `<button class="arw" ${m?`data-go="${m.id}"`:"disabled"} aria-label="${esc(lb)}" title="${esc(lb)}">${ic}</button>`; };
+  return `<nav class="arrows">${b(prev,"prevLesson",P)}${b(next,"nextLesson",N)}</nav>`;
 }
 /* ---------- Leituras do Inglês Profissional (08/12/2026) ----------
    Um texto em quatro versões (A2–C1), cada versão numa lição própria com o mesmo "set".
@@ -1692,8 +1761,7 @@ function renderLesson(){
       ${exs.length>1 ? `<div style="margin-top:24px">${pager}</div>`:""}`;
   }
   app.innerHTML = `
-    <div class="crumb"><a id="back">${t("lessons")}</a> › ${fieldOf(l.area)?`<a id="backField">${esc(nameOf(fieldOf(l.area)))}</a> › `:""}${esc(l.title)}</div>
-    ${lessonNav(l,"lnav-top")}
+    <div class="crumbrow"><div class="crumb"><a id="back">${t("lessons")}</a> › ${fieldOf(l.area)?`<a id="backField">${esc(nameOf(fieldOf(l.area)))}</a> › `:""}${esc(l.title)}</div>${lessonArrows(l)}</div>
     <h1>${l.icon} ${esc(l.title)}</h1>
     ${rd ? levelSwitch(l) : ""}
     <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
@@ -1707,7 +1775,7 @@ function renderLesson(){
     })()}</div>
     <div class="card panel">${body}</div>
     ${lessonNav(l,"lnav-bottom")}`;
-  app.querySelectorAll(".lnav [data-go]").forEach(b=> b.onclick = () => { closeSheet(); location.hash = b.dataset.go; });
+  app.querySelectorAll(".lnav [data-go], .arrows [data-go]").forEach(b=> b.onclick = () => { closeSheet(); location.hash = b.dataset.go; });
   $("#back").onclick = () => { S.home = fieldOf(l.area) ? "pro" : "daily"; location.hash=""; };
   const bf = $("#backField"); if(bf) bf.onclick = () => { location.hash = "area/"+l.area; };
   app.querySelectorAll(".tab").forEach(b=> b.onclick=()=>{ if(S.tab!==b.dataset.t) track("tab",{l:l.id, d:b.dataset.t}); S.tab=b.dataset.t; closeSheet(); renderLesson(); });
@@ -2003,9 +2071,11 @@ $("#sheetClear").onclick=()=>{ if(!sheetCtx) return; const p=prog(sheetCtx.l.id,
 
 /* ---------- Cabeçalho ---------- */
 $("#brand").onclick=()=>{ if(S.code){ codeShown=false; if(location.hash.length>1) location.hash=""; else route(); } };
-$("#eyeBtn").onclick = toggleCode;
+$("#setBtn").onclick = e => { e.stopPropagation(); openMenu($("#setMenu").hidden); };
+document.addEventListener("click", e => { const m = $("#setMenu"); if(!m.hidden && !m.contains(e.target) && !$("#setBtn").contains(e.target)) openMenu(false); }, true);
+document.addEventListener("keydown", e => { if(e.key==="Escape" && !$("#setMenu").hidden){ openMenu(false); $("#setBtn").focus(); } });
 $("#codepill").onclick=()=>{
-  closeSheet();
+  closeSheet(); openMenu(false);
   app.innerHTML = `<div class="card" style="max-width:520px;margin:24px auto">
     <h2>${t("yourCode")}</h2>${codeBox()}
     <div class="row" style="margin-top:16px">${codeToggleBtn()}<button class="btn plain" id="cp">${t("copy")}</button><button class="btn ghost" id="out">${t("logout")}</button><span class="spacer"></span><button class="btn" id="bk">${t("back")}</button></div>
@@ -2024,8 +2094,6 @@ $("#codepill").onclick=()=>{
 /* ---------- Modo claro / escuro ----------
    Sem escolha: segue o aparelho. A escolha do aluno fica neste aparelho e nos dados do código (prefs.theme). */
 const THEME_KEY = "ep-theme";
-const ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
-const ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 const okTheme = v => v==="light" || v==="dark";
 const darkMQ = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
 function storedTheme(){ try{ const v = localStorage.getItem(THEME_KEY); return okTheme(v) ? v : null; }catch(e){ return null; } }
@@ -2035,10 +2103,9 @@ function applyTheme(fromCode){
   const pick = (okTheme(c) ? c : null) || storedTheme();
   const th = pick || (darkMQ && darkMQ.matches ? "dark" : "light");
   document.documentElement.dataset.theme = th;
-  const b = $("#themeBtn"), lbl = t(th==="dark" ? "themeLight" : "themeDark");
-  b.innerHTML = th==="dark" ? ICON_SUN : ICON_MOON; b.setAttribute("aria-label", lbl); b.title = lbl;
+  renderMenu();
 }
-$("#themeBtn").onclick = () => {
+function toggleTheme(){
   const next = document.documentElement.dataset.theme==="dark" ? "light" : "dark";
   try{ localStorage.setItem(THEME_KEY, next); }catch(e){}
   if(S.data){ S.data.prefs = Object.assign({}, S.data.prefs, {theme:next}); persist(S.data.prefs); }
