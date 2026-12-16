@@ -9182,5 +9182,737 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "mei-brazil-a2",
+  "title": "Going Formal: Brazil's MEI",
+  "area": "empreendedorismo",
+  "icon": "🧾",
+  "color": "#fdf3d8",
+  "level": "A2",
+  "part": 1,
+  "order": 281,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "MEI",
+   "microempreendedor individual",
+   "small business",
+   "pequenos negócios",
+   "formalization",
+   "formalização",
+   "CNPJ",
+   "Simples Nacional",
+   "taxes",
+   "impostos",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mei-brazil",
+  "setTitle": "Going Formal: Brazil's MEI",
+  "setSub": {
+   "pt": "O Microempreendedor Individual e a formalização dos pequenos negócios",
+   "en": "The Individual Microentrepreneur and the formalization of small businesses"
+  },
+  "setSum": {
+   "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
+   "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
+  },
+  "v": "4d3ea5f9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "have-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "mei-brazil-b1",
+  "title": "Going Formal: Brazil's MEI",
+  "area": "empreendedorismo",
+  "icon": "🧾",
+  "color": "#fdf3d8",
+  "level": "B1",
+  "part": 1,
+  "order": 282,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "MEI",
+   "microempreendedor individual",
+   "small business",
+   "pequenos negócios",
+   "formalization",
+   "formalização",
+   "CNPJ",
+   "Simples Nacional",
+   "taxes",
+   "impostos",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mei-brazil",
+  "setTitle": "Going Formal: Brazil's MEI",
+  "setSub": {
+   "pt": "O Microempreendedor Individual e a formalização dos pequenos negócios",
+   "en": "The Individual Microentrepreneur and the formalization of small businesses"
+  },
+  "setSum": {
+   "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
+   "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
+  },
+  "v": "449305c9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "mei-brazil-b2",
+  "title": "Going Formal: Brazil's MEI",
+  "area": "empreendedorismo",
+  "icon": "🧾",
+  "color": "#fdf3d8",
+  "level": "B2",
+  "part": 1,
+  "order": 283,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "MEI",
+   "microempreendedor individual",
+   "small business",
+   "pequenos negócios",
+   "formalization",
+   "formalização",
+   "CNPJ",
+   "Simples Nacional",
+   "taxes",
+   "impostos",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mei-brazil",
+  "setTitle": "Going Formal: Brazil's MEI",
+  "setSub": {
+   "pt": "O Microempreendedor Individual e a formalização dos pequenos negócios",
+   "en": "The Individual Microentrepreneur and the formalization of small businesses"
+  },
+  "setSum": {
+   "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
+   "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
+  },
+  "v": "96cf5fa5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "mei-brazil-c1",
+  "title": "Going Formal: Brazil's MEI",
+  "area": "empreendedorismo",
+  "icon": "🧾",
+  "color": "#fdf3d8",
+  "level": "C1",
+  "part": 1,
+  "order": 284,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "MEI",
+   "microempreendedor individual",
+   "small business",
+   "pequenos negócios",
+   "formalization",
+   "formalização",
+   "CNPJ",
+   "Simples Nacional",
+   "taxes",
+   "impostos",
+   "Brazil"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mei-brazil",
+  "setTitle": "Going Formal: Brazil's MEI",
+  "setSub": {
+   "pt": "O Microempreendedor Individual e a formalização dos pequenos negócios",
+   "en": "The Individual Microentrepreneur and the formalization of small businesses"
+  },
+  "setSum": {
+   "pt": "Criado em 2008, o MEI permite que pequenos empreendedores tenham CNPJ, emitam nota fiscal e contribuam para a Previdência pagando um valor fixo por mês. Hoje são milhões de MEIs no Brasil, e o limite de faturamento de R$ 81 mil, sem reajuste desde 2018, está em discussão. O texto explica como o regime funciona, por que ele foi um sucesso e quais são as suas limitações.",
+   "en": "Created in 2008, the MEI lets small entrepreneurs get a company registration number (CNPJ), issue invoices and contribute to social security by paying a fixed monthly amount. Today there are millions of MEIs in Brazil, and the annual revenue limit of R$81,000, unchanged since 2018, is under discussion. The text explains how the system works, why it succeeded and what its limitations are."
+  },
+  "v": "55ac6d8f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lean-startup-a2",
+  "title": "Test Before You Build",
+  "area": "empreendedorismo",
+  "icon": "🧪",
+  "color": "#fdf3d8",
+  "level": "A2",
+  "part": 1,
+  "order": 291,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "lean startup",
+   "MVP",
+   "minimum viable product",
+   "produto mínimo viável",
+   "Dropbox",
+   "validation",
+   "validação",
+   "customer feedback",
+   "pivot"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lean-startup",
+  "setTitle": "Test Before You Build",
+  "setSub": {
+   "pt": "O produto mínimo viável e o vídeo que lançou o Dropbox",
+   "en": "The minimum viable product and the video that launched Dropbox"
+  },
+  "setSum": {
+   "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
+   "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
+  },
+  "v": "c26ccd33",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "first-conditional",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lean-startup-b1",
+  "title": "Test Before You Build",
+  "area": "empreendedorismo",
+  "icon": "🧪",
+  "color": "#fdf3d8",
+  "level": "B1",
+  "part": 1,
+  "order": 292,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "lean startup",
+   "MVP",
+   "minimum viable product",
+   "produto mínimo viável",
+   "Dropbox",
+   "validation",
+   "validação",
+   "customer feedback",
+   "pivot"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lean-startup",
+  "setTitle": "Test Before You Build",
+  "setSub": {
+   "pt": "O produto mínimo viável e o vídeo que lançou o Dropbox",
+   "en": "The minimum viable product and the video that launched Dropbox"
+  },
+  "setSum": {
+   "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
+   "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
+  },
+  "v": "dcf8325f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "lean-startup-b2",
+  "title": "Test Before You Build",
+  "area": "empreendedorismo",
+  "icon": "🧪",
+  "color": "#fdf3d8",
+  "level": "B2",
+  "part": 1,
+  "order": 293,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "lean startup",
+   "MVP",
+   "minimum viable product",
+   "produto mínimo viável",
+   "Dropbox",
+   "validation",
+   "validação",
+   "customer feedback",
+   "pivot"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lean-startup",
+  "setTitle": "Test Before You Build",
+  "setSub": {
+   "pt": "O produto mínimo viável e o vídeo que lançou o Dropbox",
+   "en": "The minimum viable product and the video that launched Dropbox"
+  },
+  "setSum": {
+   "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
+   "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
+  },
+  "v": "861e6836",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "lean-startup-c1",
+  "title": "Test Before You Build",
+  "area": "empreendedorismo",
+  "icon": "🧪",
+  "color": "#fdf3d8",
+  "level": "C1",
+  "part": 1,
+  "order": 294,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "startup",
+   "lean startup",
+   "MVP",
+   "minimum viable product",
+   "produto mínimo viável",
+   "Dropbox",
+   "validation",
+   "validação",
+   "customer feedback",
+   "pivot"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "lean-startup",
+  "setTitle": "Test Before You Build",
+  "setSub": {
+   "pt": "O produto mínimo viável e o vídeo que lançou o Dropbox",
+   "en": "The minimum viable product and the video that launched Dropbox"
+  },
+  "setSum": {
+   "pt": "Antes de terminar o produto, Drew Houston gravou um vídeo de três minutos mostrando como o Dropbox funcionaria. Em 2008, outro vídeo fez a lista de espera saltar de 5 mil para 75 mil pessoas em uma noite. O caso virou exemplo clássico do \"produto mínimo viável\" (MVP), ideia central do método Lean Startup. O texto explica o método, o caso Dropbox e as críticas à ideia.",
+   "en": "Before finishing his product, Drew Houston recorded a three-minute video showing how Dropbox would work. In 2008, another video made the waiting list jump from 5,000 to 75,000 people overnight. The case became a classic example of the \"minimum viable product\" (MVP), the core idea of the Lean Startup method. The text explains the method, the Dropbox case and the criticisms of the idea."
+  },
+  "v": "b1b2cba2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "microcredit-a2",
+  "title": "Small Loans, Big Questions",
+  "area": "empreendedorismo",
+  "icon": "🤝",
+  "color": "#fdf3d8",
+  "level": "A2",
+  "part": 1,
+  "order": 301,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "microcredit",
+   "microcrédito",
+   "microfinance",
+   "microfinanças",
+   "Grameen Bank",
+   "Muhammad Yunus",
+   "Crediamigo",
+   "Banco do Nordeste",
+   "solidarity group",
+   "grupo solidário",
+   "poverty",
+   "pobreza"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microcredit",
+  "setTitle": "Small Loans, Big Questions",
+  "setSub": {
+   "pt": "O microcrédito, de Muhammad Yunus ao Crediamigo",
+   "en": "Microcredit, from Muhammad Yunus to Crediamigo"
+  },
+  "setSum": {
+   "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
+   "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
+  },
+  "v": "e06148f5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "lend-borrow",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "microcredit-b1",
+  "title": "Small Loans, Big Questions",
+  "area": "empreendedorismo",
+  "icon": "🤝",
+  "color": "#fdf3d8",
+  "level": "B1",
+  "part": 1,
+  "order": 302,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "microcredit",
+   "microcrédito",
+   "microfinance",
+   "microfinanças",
+   "Grameen Bank",
+   "Muhammad Yunus",
+   "Crediamigo",
+   "Banco do Nordeste",
+   "solidarity group",
+   "grupo solidário",
+   "poverty",
+   "pobreza"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microcredit",
+  "setTitle": "Small Loans, Big Questions",
+  "setSub": {
+   "pt": "O microcrédito, de Muhammad Yunus ao Crediamigo",
+   "en": "Microcredit, from Muhammad Yunus to Crediamigo"
+  },
+  "setSum": {
+   "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
+   "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
+  },
+  "v": "87e098d1",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "microcredit-b2",
+  "title": "Small Loans, Big Questions",
+  "area": "empreendedorismo",
+  "icon": "🤝",
+  "color": "#fdf3d8",
+  "level": "B2",
+  "part": 1,
+  "order": 303,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "microcredit",
+   "microcrédito",
+   "microfinance",
+   "microfinanças",
+   "Grameen Bank",
+   "Muhammad Yunus",
+   "Crediamigo",
+   "Banco do Nordeste",
+   "solidarity group",
+   "grupo solidário",
+   "poverty",
+   "pobreza"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microcredit",
+  "setTitle": "Small Loans, Big Questions",
+  "setSub": {
+   "pt": "O microcrédito, de Muhammad Yunus ao Crediamigo",
+   "en": "Microcredit, from Muhammad Yunus to Crediamigo"
+  },
+  "setSum": {
+   "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
+   "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
+  },
+  "v": "90e66459",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "microcredit-c1",
+  "title": "Small Loans, Big Questions",
+  "area": "empreendedorismo",
+  "icon": "🤝",
+  "color": "#fdf3d8",
+  "level": "C1",
+  "part": 1,
+  "order": 304,
+  "tags": [
+   "entrepreneurship",
+   "empreendedorismo",
+   "microcredit",
+   "microcrédito",
+   "microfinance",
+   "microfinanças",
+   "Grameen Bank",
+   "Muhammad Yunus",
+   "Crediamigo",
+   "Banco do Nordeste",
+   "solidarity group",
+   "grupo solidário",
+   "poverty",
+   "pobreza"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microcredit",
+  "setTitle": "Small Loans, Big Questions",
+  "setSub": {
+   "pt": "O microcrédito, de Muhammad Yunus ao Crediamigo",
+   "en": "Microcredit, from Muhammad Yunus to Crediamigo"
+  },
+  "setSum": {
+   "pt": "Em 1976, o economista Muhammad Yunus emprestou 27 dólares a 42 mulheres de uma aldeia em Bangladesh. A ideia virou o Grameen Bank e rendeu a ele o Nobel da Paz de 2006. No Brasil, o Crediamigo, do Banco do Nordeste, segue o mesmo modelo de grupos solidários. O texto conta a história e discute o que as pesquisas mostram sobre o impacto real do microcrédito.",
+   "en": "In 1976, the economist Muhammad Yunus lent 27 dollars to 42 women in a village in Bangladesh. The idea became the Grameen Bank and earned him the 2006 Nobel Peace Prize. In Brazil, Banco do Nordeste's Crediamigo follows the same model of solidarity groups. The text tells the story and discusses what research shows about the real impact of microcredit."
+  },
+  "v": "a8055013",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
