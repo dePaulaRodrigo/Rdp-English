@@ -27638,5 +27638,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "higgs-boson-a2",
+  "title": "The Missing Piece",
+  "area": "ciencia",
+  "icon": "⚛️",
+  "color": "#e3f1f0",
+  "level": "A2",
+  "part": 1,
+  "order": 1001,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "Higgs boson",
+   "bóson de Higgs",
+   "CERN",
+   "LHC",
+   "particle physics",
+   "física de partículas",
+   "Standard Model",
+   "Modelo Padrão",
+   "Nobel Prize",
+   "experiment",
+   "experimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "higgs-boson",
+  "setTitle": "The Missing Piece",
+  "setSub": {
+   "pt": "A descoberta do bóson de Higgs no CERN (2012)",
+   "en": "The discovery of the Higgs boson at CERN (2012)"
+  },
+  "setSum": {
+   "pt": "Em 4 de julho de 2012, cientistas do CERN, perto de Genebra, anunciaram a descoberta de uma partícula procurada havia quase 50 anos: o bóson de Higgs. Prevista em 1964, ela ajuda a explicar por que as partículas fundamentais têm massa. A descoberta exigiu o maior acelerador de partículas do mundo e milhares de pesquisadores, e rendeu o Prêmio Nobel de Física de 2013. O texto explica o que foi encontrado e por que isso importa.",
+   "en": "On 4 July 2012, scientists at CERN, near Geneva, announced the discovery of a particle that had been sought for almost 50 years: the Higgs boson. Predicted in 1964, it helps explain why fundamental particles have mass. The discovery required the world's largest particle accelerator and thousands of researchers, and it led to the 2013 Nobel Prize in Physics. The text explains what was found and why it matters."
+  },
+  "year": 2012,
+  "v": "be66d7d7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-perfect-simple",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "higgs-boson-b1",
+  "title": "The Missing Piece",
+  "area": "ciencia",
+  "icon": "⚛️",
+  "color": "#e3f1f0",
+  "level": "B1",
+  "part": 1,
+  "order": 1002,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "Higgs boson",
+   "bóson de Higgs",
+   "CERN",
+   "LHC",
+   "particle physics",
+   "física de partículas",
+   "Standard Model",
+   "Modelo Padrão",
+   "Nobel Prize",
+   "experiment",
+   "experimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "higgs-boson",
+  "setTitle": "The Missing Piece",
+  "setSub": {
+   "pt": "A descoberta do bóson de Higgs no CERN (2012)",
+   "en": "The discovery of the Higgs boson at CERN (2012)"
+  },
+  "setSum": {
+   "pt": "Em 4 de julho de 2012, cientistas do CERN, perto de Genebra, anunciaram a descoberta de uma partícula procurada havia quase 50 anos: o bóson de Higgs. Prevista em 1964, ela ajuda a explicar por que as partículas fundamentais têm massa. A descoberta exigiu o maior acelerador de partículas do mundo e milhares de pesquisadores, e rendeu o Prêmio Nobel de Física de 2013. O texto explica o que foi encontrado e por que isso importa.",
+   "en": "On 4 July 2012, scientists at CERN, near Geneva, announced the discovery of a particle that had been sought for almost 50 years: the Higgs boson. Predicted in 1964, it helps explain why fundamental particles have mass. The discovery required the world's largest particle accelerator and thousands of researchers, and it led to the 2013 Nobel Prize in Physics. The text explains what was found and why it matters."
+  },
+  "year": 2012,
+  "v": "a164bcea",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "higgs-boson-b2",
+  "title": "The Missing Piece",
+  "area": "ciencia",
+  "icon": "⚛️",
+  "color": "#e3f1f0",
+  "level": "B2",
+  "part": 1,
+  "order": 1003,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "Higgs boson",
+   "bóson de Higgs",
+   "CERN",
+   "LHC",
+   "particle physics",
+   "física de partículas",
+   "Standard Model",
+   "Modelo Padrão",
+   "Nobel Prize",
+   "experiment",
+   "experimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "higgs-boson",
+  "setTitle": "The Missing Piece",
+  "setSub": {
+   "pt": "A descoberta do bóson de Higgs no CERN (2012)",
+   "en": "The discovery of the Higgs boson at CERN (2012)"
+  },
+  "setSum": {
+   "pt": "Em 4 de julho de 2012, cientistas do CERN, perto de Genebra, anunciaram a descoberta de uma partícula procurada havia quase 50 anos: o bóson de Higgs. Prevista em 1964, ela ajuda a explicar por que as partículas fundamentais têm massa. A descoberta exigiu o maior acelerador de partículas do mundo e milhares de pesquisadores, e rendeu o Prêmio Nobel de Física de 2013. O texto explica o que foi encontrado e por que isso importa.",
+   "en": "On 4 July 2012, scientists at CERN, near Geneva, announced the discovery of a particle that had been sought for almost 50 years: the Higgs boson. Predicted in 1964, it helps explain why fundamental particles have mass. The discovery required the world's largest particle accelerator and thousands of researchers, and it led to the 2013 Nobel Prize in Physics. The text explains what was found and why it matters."
+  },
+  "year": 2012,
+  "v": "b7d766c0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "higgs-boson-c1",
+  "title": "The Missing Piece",
+  "area": "ciencia",
+  "icon": "⚛️",
+  "color": "#e3f1f0",
+  "level": "C1",
+  "part": 1,
+  "order": 1004,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "Higgs boson",
+   "bóson de Higgs",
+   "CERN",
+   "LHC",
+   "particle physics",
+   "física de partículas",
+   "Standard Model",
+   "Modelo Padrão",
+   "Nobel Prize",
+   "experiment",
+   "experimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "higgs-boson",
+  "setTitle": "The Missing Piece",
+  "setSub": {
+   "pt": "A descoberta do bóson de Higgs no CERN (2012)",
+   "en": "The discovery of the Higgs boson at CERN (2012)"
+  },
+  "setSum": {
+   "pt": "Em 4 de julho de 2012, cientistas do CERN, perto de Genebra, anunciaram a descoberta de uma partícula procurada havia quase 50 anos: o bóson de Higgs. Prevista em 1964, ela ajuda a explicar por que as partículas fundamentais têm massa. A descoberta exigiu o maior acelerador de partículas do mundo e milhares de pesquisadores, e rendeu o Prêmio Nobel de Física de 2013. O texto explica o que foi encontrado e por que isso importa.",
+   "en": "On 4 July 2012, scientists at CERN, near Geneva, announced the discovery of a particle that had been sought for almost 50 years: the Higgs boson. Predicted in 1964, it helps explain why fundamental particles have mass. The discovery required the world's largest particle accelerator and thousands of researchers, and it led to the 2013 Nobel Prize in Physics. The text explains what was found and why it matters."
+  },
+  "year": 2012,
+  "v": "461ed944",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ligo-waves-a2",
+  "title": "Ripples in Space-Time",
+  "area": "ciencia",
+  "icon": "🌊",
+  "color": "#e3f1f0",
+  "level": "A2",
+  "part": 1,
+  "order": 1011,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "gravitational waves",
+   "ondas gravitacionais",
+   "LIGO",
+   "black holes",
+   "buracos negros",
+   "Einstein",
+   "astronomy",
+   "astronomia",
+   "Nobel Prize",
+   "general relativity",
+   "relatividade geral"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ligo-waves",
+  "setTitle": "Ripples in Space-Time",
+  "setSub": {
+   "pt": "A primeira detecção de ondas gravitacionais pelo LIGO (2015)",
+   "en": "LIGO's first detection of gravitational waves (2015)"
+  },
+  "setSum": {
+   "pt": "Em 14 de setembro de 2015, dois detectores nos Estados Unidos registraram, com sete milésimos de segundo de diferença, um sinal minúsculo: ondas gravitacionais produzidas pela fusão de dois buracos negros a mais de um bilhão de anos-luz. Einstein havia previsto essas ondas cem anos antes, mas achava que nunca seriam medidas. O anúncio, em fevereiro de 2016, abriu uma nova forma de observar o universo e rendeu o Nobel de Física de 2017. O texto explica como a medição foi possível.",
+   "en": "On 14 September 2015, two detectors in the United States recorded, seven thousandths of a second apart, a tiny signal: gravitational waves produced by the merger of two black holes more than a billion light-years away. Einstein had predicted these waves a hundred years earlier, but thought they would never be measured. The announcement, in February 2016, opened a new way of observing the universe and led to the 2017 Nobel Prize in Physics. The text explains how the measurement was possible."
+  },
+  "year": 2015,
+  "v": "638c0432",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "passive-past",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ligo-waves-b1",
+  "title": "Ripples in Space-Time",
+  "area": "ciencia",
+  "icon": "🌊",
+  "color": "#e3f1f0",
+  "level": "B1",
+  "part": 1,
+  "order": 1012,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "gravitational waves",
+   "ondas gravitacionais",
+   "LIGO",
+   "black holes",
+   "buracos negros",
+   "Einstein",
+   "astronomy",
+   "astronomia",
+   "Nobel Prize",
+   "general relativity",
+   "relatividade geral"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ligo-waves",
+  "setTitle": "Ripples in Space-Time",
+  "setSub": {
+   "pt": "A primeira detecção de ondas gravitacionais pelo LIGO (2015)",
+   "en": "LIGO's first detection of gravitational waves (2015)"
+  },
+  "setSum": {
+   "pt": "Em 14 de setembro de 2015, dois detectores nos Estados Unidos registraram, com sete milésimos de segundo de diferença, um sinal minúsculo: ondas gravitacionais produzidas pela fusão de dois buracos negros a mais de um bilhão de anos-luz. Einstein havia previsto essas ondas cem anos antes, mas achava que nunca seriam medidas. O anúncio, em fevereiro de 2016, abriu uma nova forma de observar o universo e rendeu o Nobel de Física de 2017. O texto explica como a medição foi possível.",
+   "en": "On 14 September 2015, two detectors in the United States recorded, seven thousandths of a second apart, a tiny signal: gravitational waves produced by the merger of two black holes more than a billion light-years away. Einstein had predicted these waves a hundred years earlier, but thought they would never be measured. The announcement, in February 2016, opened a new way of observing the universe and led to the 2017 Nobel Prize in Physics. The text explains how the measurement was possible."
+  },
+  "year": 2015,
+  "v": "8aa4dff0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "ligo-waves-b2",
+  "title": "Ripples in Space-Time",
+  "area": "ciencia",
+  "icon": "🌊",
+  "color": "#e3f1f0",
+  "level": "B2",
+  "part": 1,
+  "order": 1013,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "gravitational waves",
+   "ondas gravitacionais",
+   "LIGO",
+   "black holes",
+   "buracos negros",
+   "Einstein",
+   "astronomy",
+   "astronomia",
+   "Nobel Prize",
+   "general relativity",
+   "relatividade geral"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ligo-waves",
+  "setTitle": "Ripples in Space-Time",
+  "setSub": {
+   "pt": "A primeira detecção de ondas gravitacionais pelo LIGO (2015)",
+   "en": "LIGO's first detection of gravitational waves (2015)"
+  },
+  "setSum": {
+   "pt": "Em 14 de setembro de 2015, dois detectores nos Estados Unidos registraram, com sete milésimos de segundo de diferença, um sinal minúsculo: ondas gravitacionais produzidas pela fusão de dois buracos negros a mais de um bilhão de anos-luz. Einstein havia previsto essas ondas cem anos antes, mas achava que nunca seriam medidas. O anúncio, em fevereiro de 2016, abriu uma nova forma de observar o universo e rendeu o Nobel de Física de 2017. O texto explica como a medição foi possível.",
+   "en": "On 14 September 2015, two detectors in the United States recorded, seven thousandths of a second apart, a tiny signal: gravitational waves produced by the merger of two black holes more than a billion light-years away. Einstein had predicted these waves a hundred years earlier, but thought they would never be measured. The announcement, in February 2016, opened a new way of observing the universe and led to the 2017 Nobel Prize in Physics. The text explains how the measurement was possible."
+  },
+  "year": 2015,
+  "v": "01095484",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ligo-waves-c1",
+  "title": "Ripples in Space-Time",
+  "area": "ciencia",
+  "icon": "🌊",
+  "color": "#e3f1f0",
+  "level": "C1",
+  "part": 1,
+  "order": 1014,
+  "tags": [
+   "science",
+   "ciência",
+   "physics",
+   "física",
+   "gravitational waves",
+   "ondas gravitacionais",
+   "LIGO",
+   "black holes",
+   "buracos negros",
+   "Einstein",
+   "astronomy",
+   "astronomia",
+   "Nobel Prize",
+   "general relativity",
+   "relatividade geral"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ligo-waves",
+  "setTitle": "Ripples in Space-Time",
+  "setSub": {
+   "pt": "A primeira detecção de ondas gravitacionais pelo LIGO (2015)",
+   "en": "LIGO's first detection of gravitational waves (2015)"
+  },
+  "setSum": {
+   "pt": "Em 14 de setembro de 2015, dois detectores nos Estados Unidos registraram, com sete milésimos de segundo de diferença, um sinal minúsculo: ondas gravitacionais produzidas pela fusão de dois buracos negros a mais de um bilhão de anos-luz. Einstein havia previsto essas ondas cem anos antes, mas achava que nunca seriam medidas. O anúncio, em fevereiro de 2016, abriu uma nova forma de observar o universo e rendeu o Nobel de Física de 2017. O texto explica como a medição foi possível.",
+   "en": "On 14 September 2015, two detectors in the United States recorded, seven thousandths of a second apart, a tiny signal: gravitational waves produced by the merger of two black holes more than a billion light-years away. Einstein had predicted these waves a hundred years earlier, but thought they would never be measured. The announcement, in February 2016, opened a new way of observing the universe and led to the 2017 Nobel Prize in Physics. The text explains how the measurement was possible."
+  },
+  "year": 2015,
+  "v": "514111c1",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "jwst-images-a2",
+  "title": "Looking Back in Time",
+  "area": "ciencia",
+  "icon": "🔭",
+  "color": "#e3f1f0",
+  "level": "A2",
+  "part": 1,
+  "order": 1021,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "James Webb",
+   "JWST",
+   "telescope",
+   "telescópio",
+   "NASA",
+   "ESA",
+   "space",
+   "espaço",
+   "galaxies",
+   "galáxias",
+   "infrared"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "jwst-images",
+  "setTitle": "Looking Back in Time",
+  "setSub": {
+   "pt": "As primeiras imagens do Telescópio Espacial James Webb (2022)",
+   "en": "The first images from the James Webb Space Telescope (2022)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2022, o Telescópio Espacial James Webb, uma parceria da NASA com as agências espaciais europeia e canadense, divulgou suas primeiras imagens coloridas. Uma delas mostrava milhares de galáxias numa área do céu do tamanho de um grão de areia segurado com o braço esticado. Lançado no Natal de 2021, o Webb observa em infravermelho a 1,5 milhão de quilômetros da Terra. O texto explica como ele funciona e por que permite \"olhar para o passado\".",
+   "en": "In July 2022, the James Webb Space Telescope, a partnership between NASA and the European and Canadian space agencies, released its first full-colour images. One of them showed thousands of galaxies in a patch of sky the size of a grain of sand held at arm's length. Launched on Christmas Day 2021, Webb observes in infrared from 1.5 million kilometres from Earth. The text explains how it works and why it lets us \"look back in time\"."
+  },
+  "year": 2022,
+  "v": "d6be9722",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "superlatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "jwst-images-b1",
+  "title": "Looking Back in Time",
+  "area": "ciencia",
+  "icon": "🔭",
+  "color": "#e3f1f0",
+  "level": "B1",
+  "part": 1,
+  "order": 1022,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "James Webb",
+   "JWST",
+   "telescope",
+   "telescópio",
+   "NASA",
+   "ESA",
+   "space",
+   "espaço",
+   "galaxies",
+   "galáxias",
+   "infrared"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "jwst-images",
+  "setTitle": "Looking Back in Time",
+  "setSub": {
+   "pt": "As primeiras imagens do Telescópio Espacial James Webb (2022)",
+   "en": "The first images from the James Webb Space Telescope (2022)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2022, o Telescópio Espacial James Webb, uma parceria da NASA com as agências espaciais europeia e canadense, divulgou suas primeiras imagens coloridas. Uma delas mostrava milhares de galáxias numa área do céu do tamanho de um grão de areia segurado com o braço esticado. Lançado no Natal de 2021, o Webb observa em infravermelho a 1,5 milhão de quilômetros da Terra. O texto explica como ele funciona e por que permite \"olhar para o passado\".",
+   "en": "In July 2022, the James Webb Space Telescope, a partnership between NASA and the European and Canadian space agencies, released its first full-colour images. One of them showed thousands of galaxies in a patch of sky the size of a grain of sand held at arm's length. Launched on Christmas Day 2021, Webb observes in infrared from 1.5 million kilometres from Earth. The text explains how it works and why it lets us \"look back in time\"."
+  },
+  "year": 2022,
+  "v": "9794f9a0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "jwst-images-b2",
+  "title": "Looking Back in Time",
+  "area": "ciencia",
+  "icon": "🔭",
+  "color": "#e3f1f0",
+  "level": "B2",
+  "part": 1,
+  "order": 1023,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "James Webb",
+   "JWST",
+   "telescope",
+   "telescópio",
+   "NASA",
+   "ESA",
+   "space",
+   "espaço",
+   "galaxies",
+   "galáxias",
+   "infrared"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "jwst-images",
+  "setTitle": "Looking Back in Time",
+  "setSub": {
+   "pt": "As primeiras imagens do Telescópio Espacial James Webb (2022)",
+   "en": "The first images from the James Webb Space Telescope (2022)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2022, o Telescópio Espacial James Webb, uma parceria da NASA com as agências espaciais europeia e canadense, divulgou suas primeiras imagens coloridas. Uma delas mostrava milhares de galáxias numa área do céu do tamanho de um grão de areia segurado com o braço esticado. Lançado no Natal de 2021, o Webb observa em infravermelho a 1,5 milhão de quilômetros da Terra. O texto explica como ele funciona e por que permite \"olhar para o passado\".",
+   "en": "In July 2022, the James Webb Space Telescope, a partnership between NASA and the European and Canadian space agencies, released its first full-colour images. One of them showed thousands of galaxies in a patch of sky the size of a grain of sand held at arm's length. Launched on Christmas Day 2021, Webb observes in infrared from 1.5 million kilometres from Earth. The text explains how it works and why it lets us \"look back in time\"."
+  },
+  "year": 2022,
+  "v": "399f5e5f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "jwst-images-c1",
+  "title": "Looking Back in Time",
+  "area": "ciencia",
+  "icon": "🔭",
+  "color": "#e3f1f0",
+  "level": "C1",
+  "part": 1,
+  "order": 1024,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "James Webb",
+   "JWST",
+   "telescope",
+   "telescópio",
+   "NASA",
+   "ESA",
+   "space",
+   "espaço",
+   "galaxies",
+   "galáxias",
+   "infrared"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "jwst-images",
+  "setTitle": "Looking Back in Time",
+  "setSub": {
+   "pt": "As primeiras imagens do Telescópio Espacial James Webb (2022)",
+   "en": "The first images from the James Webb Space Telescope (2022)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2022, o Telescópio Espacial James Webb, uma parceria da NASA com as agências espaciais europeia e canadense, divulgou suas primeiras imagens coloridas. Uma delas mostrava milhares de galáxias numa área do céu do tamanho de um grão de areia segurado com o braço esticado. Lançado no Natal de 2021, o Webb observa em infravermelho a 1,5 milhão de quilômetros da Terra. O texto explica como ele funciona e por que permite \"olhar para o passado\".",
+   "en": "In July 2022, the James Webb Space Telescope, a partnership between NASA and the European and Canadian space agencies, released its first full-colour images. One of them showed thousands of galaxies in a patch of sky the size of a grain of sand held at arm's length. Launched on Christmas Day 2021, Webb observes in infrared from 1.5 million kilometres from Earth. The text explains how it works and why it lets us \"look back in time\"."
+  },
+  "year": 2022,
+  "v": "16110cba",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
