@@ -16722,5 +16722,769 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "grand-tour-a2",
+  "title": "The Original Gap Year",
+  "area": "viagem",
+  "icon": "🧳",
+  "color": "#e2eff8",
+  "level": "A2",
+  "part": 1,
+  "order": 581,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Grand Tour",
+   "Italy",
+   "Itália",
+   "Rome",
+   "Roma",
+   "Venice",
+   "Veneza",
+   "souvenirs",
+   "history of tourism",
+   "história do turismo",
+   "18th century",
+   "século XVIII"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grand-tour",
+  "setTitle": "The Original Gap Year",
+  "setSub": {
+   "pt": "O Grand Tour: a grande viagem educativa pela Europa (séculos XVII–XIX)",
+   "en": "The Grand Tour: Europe's great educational journey (17th–19th centuries)"
+  },
+  "setSum": {
+   "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
+   "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
+  },
+  "v": "199db5f8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "would-imaginary",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "grand-tour-b1",
+  "title": "The Original Gap Year",
+  "area": "viagem",
+  "icon": "🧳",
+  "color": "#e2eff8",
+  "level": "B1",
+  "part": 1,
+  "order": 582,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Grand Tour",
+   "Italy",
+   "Itália",
+   "Rome",
+   "Roma",
+   "Venice",
+   "Veneza",
+   "souvenirs",
+   "history of tourism",
+   "história do turismo",
+   "18th century",
+   "século XVIII"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grand-tour",
+  "setTitle": "The Original Gap Year",
+  "setSub": {
+   "pt": "O Grand Tour: a grande viagem educativa pela Europa (séculos XVII–XIX)",
+   "en": "The Grand Tour: Europe's great educational journey (17th–19th centuries)"
+  },
+  "setSum": {
+   "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
+   "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
+  },
+  "v": "18bf93e0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "grand-tour-b2",
+  "title": "The Original Gap Year",
+  "area": "viagem",
+  "icon": "🧳",
+  "color": "#e2eff8",
+  "level": "B2",
+  "part": 1,
+  "order": 583,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Grand Tour",
+   "Italy",
+   "Itália",
+   "Rome",
+   "Roma",
+   "Venice",
+   "Veneza",
+   "souvenirs",
+   "history of tourism",
+   "história do turismo",
+   "18th century",
+   "século XVIII"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grand-tour",
+  "setTitle": "The Original Gap Year",
+  "setSub": {
+   "pt": "O Grand Tour: a grande viagem educativa pela Europa (séculos XVII–XIX)",
+   "en": "The Grand Tour: Europe's great educational journey (17th–19th centuries)"
+  },
+  "setSum": {
+   "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
+   "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
+  },
+  "v": "01be6a99",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "grand-tour-c1",
+  "title": "The Original Gap Year",
+  "area": "viagem",
+  "icon": "🧳",
+  "color": "#e2eff8",
+  "level": "C1",
+  "part": 1,
+  "order": 584,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Grand Tour",
+   "Italy",
+   "Itália",
+   "Rome",
+   "Roma",
+   "Venice",
+   "Veneza",
+   "souvenirs",
+   "history of tourism",
+   "história do turismo",
+   "18th century",
+   "século XVIII"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grand-tour",
+  "setTitle": "The Original Gap Year",
+  "setSub": {
+   "pt": "O Grand Tour: a grande viagem educativa pela Europa (séculos XVII–XIX)",
+   "en": "The Grand Tour: Europe's great educational journey (17th–19th centuries)"
+  },
+  "setSum": {
+   "pt": "Entre os séculos XVII e XIX, jovens ricos — sobretudo britânicos — passavam meses ou anos viajando pela Europa, com um tutor, para completar a educação. Paris, os Alpes, Veneza, Florença, Roma e Nápoles eram paradas obrigatórias. O Grand Tour criou rotas, souvenirs, guias e até a palavra \"turista\".",
+   "en": "Between the seventeenth and nineteenth centuries, wealthy young men — mostly British — spent months or years traveling around Europe with a tutor to complete their education. Paris, the Alps, Venice, Florence, Rome and Naples were essential stops. The Grand Tour created routes, souvenirs, guidebooks and even the word \"tourist\"."
+  },
+  "v": "ebd14999",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "thomas-cook-1841-a2",
+  "title": "One Shilling to Loughborough",
+  "area": "viagem",
+  "icon": "🚂",
+  "color": "#e2eff8",
+  "level": "A2",
+  "part": 1,
+  "order": 591,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Thomas Cook",
+   "package tour",
+   "pacote turístico",
+   "excursion",
+   "excursão",
+   "railway",
+   "ferrovia",
+   "travel agency",
+   "agência de viagens",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "thomas-cook-1841",
+  "setTitle": "One Shilling to Loughborough",
+  "setSub": {
+   "pt": "Thomas Cook e a primeira excursão organizada (1841)",
+   "en": "Thomas Cook and the first organized excursion (1841)"
+  },
+  "setSum": {
+   "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
+   "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
+  },
+  "v": "e65e9999",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "travel-words",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "thomas-cook-1841-b1",
+  "title": "One Shilling to Loughborough",
+  "area": "viagem",
+  "icon": "🚂",
+  "color": "#e2eff8",
+  "level": "B1",
+  "part": 1,
+  "order": 592,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Thomas Cook",
+   "package tour",
+   "pacote turístico",
+   "excursion",
+   "excursão",
+   "railway",
+   "ferrovia",
+   "travel agency",
+   "agência de viagens",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "thomas-cook-1841",
+  "setTitle": "One Shilling to Loughborough",
+  "setSub": {
+   "pt": "Thomas Cook e a primeira excursão organizada (1841)",
+   "en": "Thomas Cook and the first organized excursion (1841)"
+  },
+  "setSum": {
+   "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
+   "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
+  },
+  "v": "2d534022",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "thomas-cook-1841-b2",
+  "title": "One Shilling to Loughborough",
+  "area": "viagem",
+  "icon": "🚂",
+  "color": "#e2eff8",
+  "level": "B2",
+  "part": 1,
+  "order": 593,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Thomas Cook",
+   "package tour",
+   "pacote turístico",
+   "excursion",
+   "excursão",
+   "railway",
+   "ferrovia",
+   "travel agency",
+   "agência de viagens",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "thomas-cook-1841",
+  "setTitle": "One Shilling to Loughborough",
+  "setSub": {
+   "pt": "Thomas Cook e a primeira excursão organizada (1841)",
+   "en": "Thomas Cook and the first organized excursion (1841)"
+  },
+  "setSum": {
+   "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
+   "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
+  },
+  "v": "0e201135",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "thomas-cook-1841-c1",
+  "title": "One Shilling to Loughborough",
+  "area": "viagem",
+  "icon": "🚂",
+  "color": "#e2eff8",
+  "level": "C1",
+  "part": 1,
+  "order": 594,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Thomas Cook",
+   "package tour",
+   "pacote turístico",
+   "excursion",
+   "excursão",
+   "railway",
+   "ferrovia",
+   "travel agency",
+   "agência de viagens",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "thomas-cook-1841",
+  "setTitle": "One Shilling to Loughborough",
+  "setSub": {
+   "pt": "Thomas Cook e a primeira excursão organizada (1841)",
+   "en": "Thomas Cook and the first organized excursion (1841)"
+  },
+  "setSum": {
+   "pt": "Em 5 de julho de 1841, o marceneiro e pregador Thomas Cook levou cerca de 500 pessoas de trem de Leicester a Loughborough, na Inglaterra, por um xelim cada, com comida incluída. Era uma excursão para um encontro do movimento pela abstinência de álcool. A ideia — cuidar de tudo para o viajante — deu origem ao pacote turístico e a uma das empresas de viagem mais famosas do mundo.",
+   "en": "On July 5, 1841, the cabinet-maker and preacher Thomas Cook took about 500 people by train from Leicester to Loughborough, in England, for one shilling each, with food included. It was an excursion to a meeting of the temperance movement. The idea — taking care of everything for the traveler — gave rise to the package tour and to one of the most famous travel companies in the world."
+  },
+  "v": "a0ace9ae",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "baedeker-a2",
+  "title": "Worth a Star",
+  "area": "viagem",
+  "icon": "📕",
+  "color": "#e2eff8",
+  "level": "A2",
+  "part": 1,
+  "order": 601,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "guidebook",
+   "guia de viagem",
+   "Baedeker",
+   "John Murray",
+   "star rating",
+   "avaliação por estrelas",
+   "reviews",
+   "avaliações",
+   "publishing",
+   "editoração",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "baedeker",
+  "setTitle": "Worth a Star",
+  "setSub": {
+   "pt": "Karl Baedeker, os guias de capa vermelha e as estrelas de avaliação (século XIX)",
+   "en": "Karl Baedeker, the red guidebooks and star ratings (19th century)"
+  },
+  "setSum": {
+   "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
+   "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
+  },
+  "v": "8b416adc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "so-such",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "baedeker-b1",
+  "title": "Worth a Star",
+  "area": "viagem",
+  "icon": "📕",
+  "color": "#e2eff8",
+  "level": "B1",
+  "part": 1,
+  "order": 602,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "guidebook",
+   "guia de viagem",
+   "Baedeker",
+   "John Murray",
+   "star rating",
+   "avaliação por estrelas",
+   "reviews",
+   "avaliações",
+   "publishing",
+   "editoração",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "baedeker",
+  "setTitle": "Worth a Star",
+  "setSub": {
+   "pt": "Karl Baedeker, os guias de capa vermelha e as estrelas de avaliação (século XIX)",
+   "en": "Karl Baedeker, the red guidebooks and star ratings (19th century)"
+  },
+  "setSum": {
+   "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
+   "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
+  },
+  "v": "76824061",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "baedeker-b2",
+  "title": "Worth a Star",
+  "area": "viagem",
+  "icon": "📕",
+  "color": "#e2eff8",
+  "level": "B2",
+  "part": 1,
+  "order": 603,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "guidebook",
+   "guia de viagem",
+   "Baedeker",
+   "John Murray",
+   "star rating",
+   "avaliação por estrelas",
+   "reviews",
+   "avaliações",
+   "publishing",
+   "editoração",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "baedeker",
+  "setTitle": "Worth a Star",
+  "setSub": {
+   "pt": "Karl Baedeker, os guias de capa vermelha e as estrelas de avaliação (século XIX)",
+   "en": "Karl Baedeker, the red guidebooks and star ratings (19th century)"
+  },
+  "setSum": {
+   "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
+   "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
+  },
+  "v": "bd438811",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "baedeker-c1",
+  "title": "Worth a Star",
+  "area": "viagem",
+  "icon": "📕",
+  "color": "#e2eff8",
+  "level": "C1",
+  "part": 1,
+  "order": 604,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "guidebook",
+   "guia de viagem",
+   "Baedeker",
+   "John Murray",
+   "star rating",
+   "avaliação por estrelas",
+   "reviews",
+   "avaliações",
+   "publishing",
+   "editoração",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "baedeker",
+  "setTitle": "Worth a Star",
+  "setSub": {
+   "pt": "Karl Baedeker, os guias de capa vermelha e as estrelas de avaliação (século XIX)",
+   "en": "Karl Baedeker, the red guidebooks and star ratings (19th century)"
+  },
+  "setSum": {
+   "pt": "No século XIX, o editor alemão Karl Baedeker criou guias de viagem tão confiáveis que seu nome virou sinônimo de \"guia\". Com capas vermelhas, mapas detalhados e estrelas para indicar o que valia a pena ver, os \"Baedekers\" — inspirados nos guias do britânico John Murray — ensinaram turistas a viajar sozinhos e criaram um sistema de avaliação que usamos até hoje.",
+   "en": "In the nineteenth century, the German publisher Karl Baedeker created guidebooks so reliable that his name became a synonym for \"guidebook\". With red covers, detailed maps and stars to show what was worth seeing, the \"Baedekers\" — inspired by the guides of Britain's John Murray — taught tourists to travel independently and created a rating system we still use today."
+  },
+  "v": "0b7137e6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
