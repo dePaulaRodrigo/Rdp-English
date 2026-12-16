@@ -30706,5 +30706,781 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "venice-fee-a2",
+  "title": "A Ticket to Enter a City",
+  "area": "viagem",
+  "icon": "🛶",
+  "color": "#e2eff8",
+  "level": "A2",
+  "part": 1,
+  "order": 1121,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Venice",
+   "Veneza",
+   "overtourism",
+   "sobreturismo",
+   "Italy",
+   "Itália",
+   "day-trippers",
+   "city management",
+   "gestão urbana",
+   "heritage",
+   "patrimônio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "venice-fee",
+  "setTitle": "A Ticket to Enter a City",
+  "setSub": {
+   "pt": "Veneza e a taxa de acesso para visitantes de um dia (2024)",
+   "en": "Venice and the access fee for day-trippers (2024)"
+  },
+  "setSum": {
+   "pt": "Em abril de 2024, Veneza se tornou a primeira cidade do mundo a cobrar uma taxa de entrada de quem a visita por um só dia: 5 euros em dias de muito movimento. A ideia era controlar o excesso de turistas numa cidade onde os moradores são cada vez menos. Em 2025, a taxa passou a ser cobrada em mais dias e subiu para 10 euros para quem reservasse em cima da hora. O texto explica a medida, seus resultados e o debate sobre o \"sobreturismo\".",
+   "en": "In April 2024, Venice became the first city in the world to charge an entry fee to people visiting for just one day: 5 euros on busy days. The idea was to control the excess of tourists in a city where residents are increasingly few. In 2025, the fee was charged on more days and rose to 10 euros for last-minute bookings. The text explains the measure, its results and the debate about \"overtourism\"."
+  },
+  "year": 2024,
+  "v": "dbecec0b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "more-fewer-than",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "venice-fee-b1",
+  "title": "A Ticket to Enter a City",
+  "area": "viagem",
+  "icon": "🛶",
+  "color": "#e2eff8",
+  "level": "B1",
+  "part": 1,
+  "order": 1122,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Venice",
+   "Veneza",
+   "overtourism",
+   "sobreturismo",
+   "Italy",
+   "Itália",
+   "day-trippers",
+   "city management",
+   "gestão urbana",
+   "heritage",
+   "patrimônio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "venice-fee",
+  "setTitle": "A Ticket to Enter a City",
+  "setSub": {
+   "pt": "Veneza e a taxa de acesso para visitantes de um dia (2024)",
+   "en": "Venice and the access fee for day-trippers (2024)"
+  },
+  "setSum": {
+   "pt": "Em abril de 2024, Veneza se tornou a primeira cidade do mundo a cobrar uma taxa de entrada de quem a visita por um só dia: 5 euros em dias de muito movimento. A ideia era controlar o excesso de turistas numa cidade onde os moradores são cada vez menos. Em 2025, a taxa passou a ser cobrada em mais dias e subiu para 10 euros para quem reservasse em cima da hora. O texto explica a medida, seus resultados e o debate sobre o \"sobreturismo\".",
+   "en": "In April 2024, Venice became the first city in the world to charge an entry fee to people visiting for just one day: 5 euros on busy days. The idea was to control the excess of tourists in a city where residents are increasingly few. In 2025, the fee was charged on more days and rose to 10 euros for last-minute bookings. The text explains the measure, its results and the debate about \"overtourism\"."
+  },
+  "year": 2024,
+  "v": "8e05ec64",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "venice-fee-b2",
+  "title": "A Ticket to Enter a City",
+  "area": "viagem",
+  "icon": "🛶",
+  "color": "#e2eff8",
+  "level": "B2",
+  "part": 1,
+  "order": 1123,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Venice",
+   "Veneza",
+   "overtourism",
+   "sobreturismo",
+   "Italy",
+   "Itália",
+   "day-trippers",
+   "city management",
+   "gestão urbana",
+   "heritage",
+   "patrimônio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "venice-fee",
+  "setTitle": "A Ticket to Enter a City",
+  "setSub": {
+   "pt": "Veneza e a taxa de acesso para visitantes de um dia (2024)",
+   "en": "Venice and the access fee for day-trippers (2024)"
+  },
+  "setSum": {
+   "pt": "Em abril de 2024, Veneza se tornou a primeira cidade do mundo a cobrar uma taxa de entrada de quem a visita por um só dia: 5 euros em dias de muito movimento. A ideia era controlar o excesso de turistas numa cidade onde os moradores são cada vez menos. Em 2025, a taxa passou a ser cobrada em mais dias e subiu para 10 euros para quem reservasse em cima da hora. O texto explica a medida, seus resultados e o debate sobre o \"sobreturismo\".",
+   "en": "In April 2024, Venice became the first city in the world to charge an entry fee to people visiting for just one day: 5 euros on busy days. The idea was to control the excess of tourists in a city where residents are increasingly few. In 2025, the fee was charged on more days and rose to 10 euros for last-minute bookings. The text explains the measure, its results and the debate about \"overtourism\"."
+  },
+  "year": 2024,
+  "v": "0a44f811",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "venice-fee-c1",
+  "title": "A Ticket to Enter a City",
+  "area": "viagem",
+  "icon": "🛶",
+  "color": "#e2eff8",
+  "level": "C1",
+  "part": 1,
+  "order": 1124,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Venice",
+   "Veneza",
+   "overtourism",
+   "sobreturismo",
+   "Italy",
+   "Itália",
+   "day-trippers",
+   "city management",
+   "gestão urbana",
+   "heritage",
+   "patrimônio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "venice-fee",
+  "setTitle": "A Ticket to Enter a City",
+  "setSub": {
+   "pt": "Veneza e a taxa de acesso para visitantes de um dia (2024)",
+   "en": "Venice and the access fee for day-trippers (2024)"
+  },
+  "setSum": {
+   "pt": "Em abril de 2024, Veneza se tornou a primeira cidade do mundo a cobrar uma taxa de entrada de quem a visita por um só dia: 5 euros em dias de muito movimento. A ideia era controlar o excesso de turistas numa cidade onde os moradores são cada vez menos. Em 2025, a taxa passou a ser cobrada em mais dias e subiu para 10 euros para quem reservasse em cima da hora. O texto explica a medida, seus resultados e o debate sobre o \"sobreturismo\".",
+   "en": "In April 2024, Venice became the first city in the world to charge an entry fee to people visiting for just one day: 5 euros on busy days. The idea was to control the excess of tourists in a city where residents are increasingly few. In 2025, the fee was charged on more days and rose to 10 euros for last-minute bookings. The text explains the measure, its results and the debate about \"overtourism\"."
+  },
+  "year": 2024,
+  "v": "dbdd9a2f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "digital-nomad-visas-a2",
+  "title": "Working from Anywhere",
+  "area": "viagem",
+  "icon": "💻",
+  "color": "#e2eff8",
+  "level": "A2",
+  "part": 1,
+  "order": 1131,
+  "tags": [
+   "travel",
+   "viagem",
+   "digital nomads",
+   "nômades digitais",
+   "visa",
+   "visto",
+   "remote work",
+   "trabalho remoto",
+   "Estonia",
+   "Estônia",
+   "Brazil",
+   "Brasil",
+   "immigration",
+   "imigração",
+   "relocation",
+   "mudança de país"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "digital-nomad-visas",
+  "setTitle": "Working from Anywhere",
+  "setSub": {
+   "pt": "A onda dos vistos para nômades digitais (2020–2025)",
+   "en": "The wave of digital nomad visas (2020–2025)"
+  },
+  "setSum": {
+   "pt": "Em 2020, com o trabalho remoto em alta, a Estônia lançou um dos primeiros vistos para nômades digitais: uma permissão para morar no país enquanto se trabalha para empresas ou clientes do exterior. Barbados fez algo parecido na mesma época. Em poucos anos, dezenas de países criaram vistos semelhantes, inclusive o Brasil, em 2022. O texto explica como esses vistos funcionam, por que os países os oferecem e que desafios eles trazem.",
+   "en": "In 2020, with remote work booming, Estonia launched one of the first digital nomad visas: permission to live in the country while working for employers or clients abroad. Barbados did something similar at the same time. Within a few years, dozens of countries created similar visas, including Brazil in 2022. The text explains how these visas work, why countries offer them and what challenges they bring."
+  },
+  "year": 2020,
+  "v": "22e2d057",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "can-allowed",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "digital-nomad-visas-b1",
+  "title": "Working from Anywhere",
+  "area": "viagem",
+  "icon": "💻",
+  "color": "#e2eff8",
+  "level": "B1",
+  "part": 1,
+  "order": 1132,
+  "tags": [
+   "travel",
+   "viagem",
+   "digital nomads",
+   "nômades digitais",
+   "visa",
+   "visto",
+   "remote work",
+   "trabalho remoto",
+   "Estonia",
+   "Estônia",
+   "Brazil",
+   "Brasil",
+   "immigration",
+   "imigração",
+   "relocation",
+   "mudança de país"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "digital-nomad-visas",
+  "setTitle": "Working from Anywhere",
+  "setSub": {
+   "pt": "A onda dos vistos para nômades digitais (2020–2025)",
+   "en": "The wave of digital nomad visas (2020–2025)"
+  },
+  "setSum": {
+   "pt": "Em 2020, com o trabalho remoto em alta, a Estônia lançou um dos primeiros vistos para nômades digitais: uma permissão para morar no país enquanto se trabalha para empresas ou clientes do exterior. Barbados fez algo parecido na mesma época. Em poucos anos, dezenas de países criaram vistos semelhantes, inclusive o Brasil, em 2022. O texto explica como esses vistos funcionam, por que os países os oferecem e que desafios eles trazem.",
+   "en": "In 2020, with remote work booming, Estonia launched one of the first digital nomad visas: permission to live in the country while working for employers or clients abroad. Barbados did something similar at the same time. Within a few years, dozens of countries created similar visas, including Brazil in 2022. The text explains how these visas work, why countries offer them and what challenges they bring."
+  },
+  "year": 2020,
+  "v": "4bbae719",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "digital-nomad-visas-b2",
+  "title": "Working from Anywhere",
+  "area": "viagem",
+  "icon": "💻",
+  "color": "#e2eff8",
+  "level": "B2",
+  "part": 1,
+  "order": 1133,
+  "tags": [
+   "travel",
+   "viagem",
+   "digital nomads",
+   "nômades digitais",
+   "visa",
+   "visto",
+   "remote work",
+   "trabalho remoto",
+   "Estonia",
+   "Estônia",
+   "Brazil",
+   "Brasil",
+   "immigration",
+   "imigração",
+   "relocation",
+   "mudança de país"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "digital-nomad-visas",
+  "setTitle": "Working from Anywhere",
+  "setSub": {
+   "pt": "A onda dos vistos para nômades digitais (2020–2025)",
+   "en": "The wave of digital nomad visas (2020–2025)"
+  },
+  "setSum": {
+   "pt": "Em 2020, com o trabalho remoto em alta, a Estônia lançou um dos primeiros vistos para nômades digitais: uma permissão para morar no país enquanto se trabalha para empresas ou clientes do exterior. Barbados fez algo parecido na mesma época. Em poucos anos, dezenas de países criaram vistos semelhantes, inclusive o Brasil, em 2022. O texto explica como esses vistos funcionam, por que os países os oferecem e que desafios eles trazem.",
+   "en": "In 2020, with remote work booming, Estonia launched one of the first digital nomad visas: permission to live in the country while working for employers or clients abroad. Barbados did something similar at the same time. Within a few years, dozens of countries created similar visas, including Brazil in 2022. The text explains how these visas work, why countries offer them and what challenges they bring."
+  },
+  "year": 2020,
+  "v": "30012968",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "digital-nomad-visas-c1",
+  "title": "Working from Anywhere",
+  "area": "viagem",
+  "icon": "💻",
+  "color": "#e2eff8",
+  "level": "C1",
+  "part": 1,
+  "order": 1134,
+  "tags": [
+   "travel",
+   "viagem",
+   "digital nomads",
+   "nômades digitais",
+   "visa",
+   "visto",
+   "remote work",
+   "trabalho remoto",
+   "Estonia",
+   "Estônia",
+   "Brazil",
+   "Brasil",
+   "immigration",
+   "imigração",
+   "relocation",
+   "mudança de país"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "digital-nomad-visas",
+  "setTitle": "Working from Anywhere",
+  "setSub": {
+   "pt": "A onda dos vistos para nômades digitais (2020–2025)",
+   "en": "The wave of digital nomad visas (2020–2025)"
+  },
+  "setSum": {
+   "pt": "Em 2020, com o trabalho remoto em alta, a Estônia lançou um dos primeiros vistos para nômades digitais: uma permissão para morar no país enquanto se trabalha para empresas ou clientes do exterior. Barbados fez algo parecido na mesma época. Em poucos anos, dezenas de países criaram vistos semelhantes, inclusive o Brasil, em 2022. O texto explica como esses vistos funcionam, por que os países os oferecem e que desafios eles trazem.",
+   "en": "In 2020, with remote work booming, Estonia launched one of the first digital nomad visas: permission to live in the country while working for employers or clients abroad. Barbados did something similar at the same time. Within a few years, dozens of countries created similar visas, including Brazil in 2022. The text explains how these visas work, why countries offer them and what challenges they bring."
+  },
+  "year": 2020,
+  "v": "98aafc51",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "japan-tourism-a2",
+  "title": "Japan's Tourism Boom",
+  "area": "viagem",
+  "icon": "🗻",
+  "color": "#e2eff8",
+  "level": "A2",
+  "part": 1,
+  "order": 1141,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Japan",
+   "Japão",
+   "Mount Fuji",
+   "Monte Fuji",
+   "Kyoto",
+   "Quioto",
+   "exchange rate",
+   "câmbio",
+   "yen",
+   "iene",
+   "overtourism",
+   "sobreturismo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "japan-tourism",
+  "setTitle": "Japan's Tourism Boom",
+  "setSub": {
+   "pt": "Recordes de visitantes, iene fraco e a gestão das multidões (2024–2025)",
+   "en": "Record visitors, a weak yen and managing the crowds (2024–2025)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, o Japão viveu um boom turístico sem precedentes: 36,9 milhões de visitantes estrangeiros em 2024 e 42,7 milhões em 2025, muito acima do recorde anterior. O iene fraco tornou o país mais barato para estrangeiros. O sucesso trouxe também multidões em lugares como Quioto e o Monte Fuji, onde passou a ser cobrada uma taxa de escalada com limite diário de pessoas. O texto explica as causas do boom e as medidas adotadas.",
+   "en": "After the pandemic, Japan experienced an unprecedented tourism boom: 36.9 million foreign visitors in 2024 and 42.7 million in 2025, well above the previous record. The weak yen made the country cheaper for foreigners. Success also brought crowds to places such as Kyoto and Mount Fuji, where a climbing fee and a daily cap were introduced. The text explains the causes of the boom and the measures adopted."
+  },
+  "year": 2024,
+  "v": "d8f3792e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives-numbers",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "japan-tourism-b1",
+  "title": "Japan's Tourism Boom",
+  "area": "viagem",
+  "icon": "🗻",
+  "color": "#e2eff8",
+  "level": "B1",
+  "part": 1,
+  "order": 1142,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Japan",
+   "Japão",
+   "Mount Fuji",
+   "Monte Fuji",
+   "Kyoto",
+   "Quioto",
+   "exchange rate",
+   "câmbio",
+   "yen",
+   "iene",
+   "overtourism",
+   "sobreturismo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "japan-tourism",
+  "setTitle": "Japan's Tourism Boom",
+  "setSub": {
+   "pt": "Recordes de visitantes, iene fraco e a gestão das multidões (2024–2025)",
+   "en": "Record visitors, a weak yen and managing the crowds (2024–2025)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, o Japão viveu um boom turístico sem precedentes: 36,9 milhões de visitantes estrangeiros em 2024 e 42,7 milhões em 2025, muito acima do recorde anterior. O iene fraco tornou o país mais barato para estrangeiros. O sucesso trouxe também multidões em lugares como Quioto e o Monte Fuji, onde passou a ser cobrada uma taxa de escalada com limite diário de pessoas. O texto explica as causas do boom e as medidas adotadas.",
+   "en": "After the pandemic, Japan experienced an unprecedented tourism boom: 36.9 million foreign visitors in 2024 and 42.7 million in 2025, well above the previous record. The weak yen made the country cheaper for foreigners. Success also brought crowds to places such as Kyoto and Mount Fuji, where a climbing fee and a daily cap were introduced. The text explains the causes of the boom and the measures adopted."
+  },
+  "year": 2024,
+  "v": "c87ebd3b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "japan-tourism-b2",
+  "title": "Japan's Tourism Boom",
+  "area": "viagem",
+  "icon": "🗻",
+  "color": "#e2eff8",
+  "level": "B2",
+  "part": 1,
+  "order": 1143,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Japan",
+   "Japão",
+   "Mount Fuji",
+   "Monte Fuji",
+   "Kyoto",
+   "Quioto",
+   "exchange rate",
+   "câmbio",
+   "yen",
+   "iene",
+   "overtourism",
+   "sobreturismo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "japan-tourism",
+  "setTitle": "Japan's Tourism Boom",
+  "setSub": {
+   "pt": "Recordes de visitantes, iene fraco e a gestão das multidões (2024–2025)",
+   "en": "Record visitors, a weak yen and managing the crowds (2024–2025)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, o Japão viveu um boom turístico sem precedentes: 36,9 milhões de visitantes estrangeiros em 2024 e 42,7 milhões em 2025, muito acima do recorde anterior. O iene fraco tornou o país mais barato para estrangeiros. O sucesso trouxe também multidões em lugares como Quioto e o Monte Fuji, onde passou a ser cobrada uma taxa de escalada com limite diário de pessoas. O texto explica as causas do boom e as medidas adotadas.",
+   "en": "After the pandemic, Japan experienced an unprecedented tourism boom: 36.9 million foreign visitors in 2024 and 42.7 million in 2025, well above the previous record. The weak yen made the country cheaper for foreigners. Success also brought crowds to places such as Kyoto and Mount Fuji, where a climbing fee and a daily cap were introduced. The text explains the causes of the boom and the measures adopted."
+  },
+  "year": 2024,
+  "v": "0c6e807f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "japan-tourism-c1",
+  "title": "Japan's Tourism Boom",
+  "area": "viagem",
+  "icon": "🗻",
+  "color": "#e2eff8",
+  "level": "C1",
+  "part": 1,
+  "order": 1144,
+  "tags": [
+   "travel",
+   "viagem",
+   "tourism",
+   "turismo",
+   "Japan",
+   "Japão",
+   "Mount Fuji",
+   "Monte Fuji",
+   "Kyoto",
+   "Quioto",
+   "exchange rate",
+   "câmbio",
+   "yen",
+   "iene",
+   "overtourism",
+   "sobreturismo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "japan-tourism",
+  "setTitle": "Japan's Tourism Boom",
+  "setSub": {
+   "pt": "Recordes de visitantes, iene fraco e a gestão das multidões (2024–2025)",
+   "en": "Record visitors, a weak yen and managing the crowds (2024–2025)"
+  },
+  "setSum": {
+   "pt": "Depois da pandemia, o Japão viveu um boom turístico sem precedentes: 36,9 milhões de visitantes estrangeiros em 2024 e 42,7 milhões em 2025, muito acima do recorde anterior. O iene fraco tornou o país mais barato para estrangeiros. O sucesso trouxe também multidões em lugares como Quioto e o Monte Fuji, onde passou a ser cobrada uma taxa de escalada com limite diário de pessoas. O texto explica as causas do boom e as medidas adotadas.",
+   "en": "After the pandemic, Japan experienced an unprecedented tourism boom: 36.9 million foreign visitors in 2024 and 42.7 million in 2025, well above the previous record. The weak yen made the country cheaper for foreigners. Success also brought crowds to places such as Kyoto and Mount Fuji, where a climbing fee and a daily cap were introduced. The text explains the causes of the boom and the measures adopted."
+  },
+  "year": 2024,
+  "v": "83872edc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
