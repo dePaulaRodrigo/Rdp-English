@@ -28406,5 +28406,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "richard-iii-a2",
+  "title": "The King in the Car Park",
+  "area": "historia",
+  "icon": "👑",
+  "color": "#f2ebe0",
+  "level": "A2",
+  "part": 1,
+  "order": 1031,
+  "tags": [
+   "history",
+   "história",
+   "archaeology",
+   "arqueologia",
+   "Richard III",
+   "Ricardo III",
+   "England",
+   "Inglaterra",
+   "DNA",
+   "Leicester",
+   "medieval",
+   "Middle Ages",
+   "Idade Média",
+   "Shakespeare",
+   "monarchy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "richard-iii",
+  "setTitle": "The King in the Car Park",
+  "setSub": {
+   "pt": "A descoberta dos restos de Ricardo III sob um estacionamento (2012)",
+   "en": "The discovery of Richard III's remains under a car park (2012)"
+  },
+  "setSum": {
+   "pt": "Ricardo III, rei da Inglaterra, morreu na Batalha de Bosworth em 1485 e foi enterrado às pressas numa igreja que depois desapareceu. Em 2012, arqueólogos da Universidade de Leicester escavaram um estacionamento da cidade e encontraram um esqueleto com a coluna curvada e ferimentos de batalha. Testes de DNA com descendentes da família confirmaram: era o rei. O texto conta como a busca foi feita e o que ela revelou.",
+   "en": "Richard III, King of England, died at the Battle of Bosworth in 1485 and was hastily buried in a church that later disappeared. In 2012, archaeologists from the University of Leicester dug up a city car park and found a skeleton with a curved spine and battle wounds. DNA tests with descendants of his family confirmed it: it was the king. The text tells how the search was done and what it revealed."
+  },
+  "year": 2012,
+  "v": "f2f05aa5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "was-were-passive",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "richard-iii-b1",
+  "title": "The King in the Car Park",
+  "area": "historia",
+  "icon": "👑",
+  "color": "#f2ebe0",
+  "level": "B1",
+  "part": 1,
+  "order": 1032,
+  "tags": [
+   "history",
+   "história",
+   "archaeology",
+   "arqueologia",
+   "Richard III",
+   "Ricardo III",
+   "England",
+   "Inglaterra",
+   "DNA",
+   "Leicester",
+   "medieval",
+   "Middle Ages",
+   "Idade Média",
+   "Shakespeare",
+   "monarchy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "richard-iii",
+  "setTitle": "The King in the Car Park",
+  "setSub": {
+   "pt": "A descoberta dos restos de Ricardo III sob um estacionamento (2012)",
+   "en": "The discovery of Richard III's remains under a car park (2012)"
+  },
+  "setSum": {
+   "pt": "Ricardo III, rei da Inglaterra, morreu na Batalha de Bosworth em 1485 e foi enterrado às pressas numa igreja que depois desapareceu. Em 2012, arqueólogos da Universidade de Leicester escavaram um estacionamento da cidade e encontraram um esqueleto com a coluna curvada e ferimentos de batalha. Testes de DNA com descendentes da família confirmaram: era o rei. O texto conta como a busca foi feita e o que ela revelou.",
+   "en": "Richard III, King of England, died at the Battle of Bosworth in 1485 and was hastily buried in a church that later disappeared. In 2012, archaeologists from the University of Leicester dug up a city car park and found a skeleton with a curved spine and battle wounds. DNA tests with descendants of his family confirmed it: it was the king. The text tells how the search was done and what it revealed."
+  },
+  "year": 2012,
+  "v": "c5a639a9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "richard-iii-b2",
+  "title": "The King in the Car Park",
+  "area": "historia",
+  "icon": "👑",
+  "color": "#f2ebe0",
+  "level": "B2",
+  "part": 1,
+  "order": 1033,
+  "tags": [
+   "history",
+   "história",
+   "archaeology",
+   "arqueologia",
+   "Richard III",
+   "Ricardo III",
+   "England",
+   "Inglaterra",
+   "DNA",
+   "Leicester",
+   "medieval",
+   "Middle Ages",
+   "Idade Média",
+   "Shakespeare",
+   "monarchy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "richard-iii",
+  "setTitle": "The King in the Car Park",
+  "setSub": {
+   "pt": "A descoberta dos restos de Ricardo III sob um estacionamento (2012)",
+   "en": "The discovery of Richard III's remains under a car park (2012)"
+  },
+  "setSum": {
+   "pt": "Ricardo III, rei da Inglaterra, morreu na Batalha de Bosworth em 1485 e foi enterrado às pressas numa igreja que depois desapareceu. Em 2012, arqueólogos da Universidade de Leicester escavaram um estacionamento da cidade e encontraram um esqueleto com a coluna curvada e ferimentos de batalha. Testes de DNA com descendentes da família confirmaram: era o rei. O texto conta como a busca foi feita e o que ela revelou.",
+   "en": "Richard III, King of England, died at the Battle of Bosworth in 1485 and was hastily buried in a church that later disappeared. In 2012, archaeologists from the University of Leicester dug up a city car park and found a skeleton with a curved spine and battle wounds. DNA tests with descendants of his family confirmed it: it was the king. The text tells how the search was done and what it revealed."
+  },
+  "year": 2012,
+  "v": "54680728",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "richard-iii-c1",
+  "title": "The King in the Car Park",
+  "area": "historia",
+  "icon": "👑",
+  "color": "#f2ebe0",
+  "level": "C1",
+  "part": 1,
+  "order": 1034,
+  "tags": [
+   "history",
+   "história",
+   "archaeology",
+   "arqueologia",
+   "Richard III",
+   "Ricardo III",
+   "England",
+   "Inglaterra",
+   "DNA",
+   "Leicester",
+   "medieval",
+   "Middle Ages",
+   "Idade Média",
+   "Shakespeare",
+   "monarchy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "richard-iii",
+  "setTitle": "The King in the Car Park",
+  "setSub": {
+   "pt": "A descoberta dos restos de Ricardo III sob um estacionamento (2012)",
+   "en": "The discovery of Richard III's remains under a car park (2012)"
+  },
+  "setSum": {
+   "pt": "Ricardo III, rei da Inglaterra, morreu na Batalha de Bosworth em 1485 e foi enterrado às pressas numa igreja que depois desapareceu. Em 2012, arqueólogos da Universidade de Leicester escavaram um estacionamento da cidade e encontraram um esqueleto com a coluna curvada e ferimentos de batalha. Testes de DNA com descendentes da família confirmaram: era o rei. O texto conta como a busca foi feita e o que ela revelou.",
+   "en": "Richard III, King of England, died at the Battle of Bosworth in 1485 and was hastily buried in a church that later disappeared. In 2012, archaeologists from the University of Leicester dug up a city car park and found a skeleton with a curved spine and battle wounds. DNA tests with descendants of his family confirmed it: it was the king. The text tells how the search was done and what it revealed."
+  },
+  "year": 2012,
+  "v": "54a22823",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "endurance-found-a2",
+  "title": "Found Beneath the Ice",
+  "area": "historia",
+  "icon": "🚢",
+  "color": "#f2ebe0",
+  "level": "A2",
+  "part": 1,
+  "order": 1041,
+  "tags": [
+   "history",
+   "história",
+   "exploration",
+   "exploração",
+   "Antarctica",
+   "Antártida",
+   "Shackleton",
+   "Endurance",
+   "shipwreck",
+   "naufrágio",
+   "archaeology",
+   "arqueologia",
+   "leadership",
+   "liderança",
+   "survival"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "endurance-found",
+  "setTitle": "Found Beneath the Ice",
+  "setSub": {
+   "pt": "A descoberta do Endurance, navio de Shackleton, na Antártida (2022)",
+   "en": "The discovery of Shackleton's ship Endurance in Antarctica (2022)"
+  },
+  "setSum": {
+   "pt": "Em 1915, o navio Endurance, do explorador Ernest Shackleton, ficou preso no gelo do Mar de Weddell, na Antártida, e afundou. Toda a tripulação sobreviveu, numa das maiores histórias de resistência já contadas. Em março de 2022, cem anos depois do funeral de Shackleton, uma expedição encontrou o navio a mais de 3.000 metros de profundidade, impressionantemente bem conservado. O texto conta a história do naufrágio e da busca.",
+   "en": "In 1915, explorer Ernest Shackleton's ship Endurance became trapped in the ice of the Weddell Sea, in Antarctica, and sank. The whole crew survived, in one of the greatest survival stories ever told. In March 2022, a hundred years after Shackleton's funeral, an expedition found the ship more than 3,000 metres deep, remarkably well preserved. The text tells the story of the shipwreck and the search."
+  },
+  "year": 2022,
+  "v": "26b1745f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-continuous-2",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "endurance-found-b1",
+  "title": "Found Beneath the Ice",
+  "area": "historia",
+  "icon": "🚢",
+  "color": "#f2ebe0",
+  "level": "B1",
+  "part": 1,
+  "order": 1042,
+  "tags": [
+   "history",
+   "história",
+   "exploration",
+   "exploração",
+   "Antarctica",
+   "Antártida",
+   "Shackleton",
+   "Endurance",
+   "shipwreck",
+   "naufrágio",
+   "archaeology",
+   "arqueologia",
+   "leadership",
+   "liderança",
+   "survival"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "endurance-found",
+  "setTitle": "Found Beneath the Ice",
+  "setSub": {
+   "pt": "A descoberta do Endurance, navio de Shackleton, na Antártida (2022)",
+   "en": "The discovery of Shackleton's ship Endurance in Antarctica (2022)"
+  },
+  "setSum": {
+   "pt": "Em 1915, o navio Endurance, do explorador Ernest Shackleton, ficou preso no gelo do Mar de Weddell, na Antártida, e afundou. Toda a tripulação sobreviveu, numa das maiores histórias de resistência já contadas. Em março de 2022, cem anos depois do funeral de Shackleton, uma expedição encontrou o navio a mais de 3.000 metros de profundidade, impressionantemente bem conservado. O texto conta a história do naufrágio e da busca.",
+   "en": "In 1915, explorer Ernest Shackleton's ship Endurance became trapped in the ice of the Weddell Sea, in Antarctica, and sank. The whole crew survived, in one of the greatest survival stories ever told. In March 2022, a hundred years after Shackleton's funeral, an expedition found the ship more than 3,000 metres deep, remarkably well preserved. The text tells the story of the shipwreck and the search."
+  },
+  "year": 2022,
+  "v": "8c53ca93",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "endurance-found-b2",
+  "title": "Found Beneath the Ice",
+  "area": "historia",
+  "icon": "🚢",
+  "color": "#f2ebe0",
+  "level": "B2",
+  "part": 1,
+  "order": 1043,
+  "tags": [
+   "history",
+   "história",
+   "exploration",
+   "exploração",
+   "Antarctica",
+   "Antártida",
+   "Shackleton",
+   "Endurance",
+   "shipwreck",
+   "naufrágio",
+   "archaeology",
+   "arqueologia",
+   "leadership",
+   "liderança",
+   "survival"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "endurance-found",
+  "setTitle": "Found Beneath the Ice",
+  "setSub": {
+   "pt": "A descoberta do Endurance, navio de Shackleton, na Antártida (2022)",
+   "en": "The discovery of Shackleton's ship Endurance in Antarctica (2022)"
+  },
+  "setSum": {
+   "pt": "Em 1915, o navio Endurance, do explorador Ernest Shackleton, ficou preso no gelo do Mar de Weddell, na Antártida, e afundou. Toda a tripulação sobreviveu, numa das maiores histórias de resistência já contadas. Em março de 2022, cem anos depois do funeral de Shackleton, uma expedição encontrou o navio a mais de 3.000 metros de profundidade, impressionantemente bem conservado. O texto conta a história do naufrágio e da busca.",
+   "en": "In 1915, explorer Ernest Shackleton's ship Endurance became trapped in the ice of the Weddell Sea, in Antarctica, and sank. The whole crew survived, in one of the greatest survival stories ever told. In March 2022, a hundred years after Shackleton's funeral, an expedition found the ship more than 3,000 metres deep, remarkably well preserved. The text tells the story of the shipwreck and the search."
+  },
+  "year": 2022,
+  "v": "696e329b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "endurance-found-c1",
+  "title": "Found Beneath the Ice",
+  "area": "historia",
+  "icon": "🚢",
+  "color": "#f2ebe0",
+  "level": "C1",
+  "part": 1,
+  "order": 1044,
+  "tags": [
+   "history",
+   "história",
+   "exploration",
+   "exploração",
+   "Antarctica",
+   "Antártida",
+   "Shackleton",
+   "Endurance",
+   "shipwreck",
+   "naufrágio",
+   "archaeology",
+   "arqueologia",
+   "leadership",
+   "liderança",
+   "survival"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "endurance-found",
+  "setTitle": "Found Beneath the Ice",
+  "setSub": {
+   "pt": "A descoberta do Endurance, navio de Shackleton, na Antártida (2022)",
+   "en": "The discovery of Shackleton's ship Endurance in Antarctica (2022)"
+  },
+  "setSum": {
+   "pt": "Em 1915, o navio Endurance, do explorador Ernest Shackleton, ficou preso no gelo do Mar de Weddell, na Antártida, e afundou. Toda a tripulação sobreviveu, numa das maiores histórias de resistência já contadas. Em março de 2022, cem anos depois do funeral de Shackleton, uma expedição encontrou o navio a mais de 3.000 metros de profundidade, impressionantemente bem conservado. O texto conta a história do naufrágio e da busca.",
+   "en": "In 1915, explorer Ernest Shackleton's ship Endurance became trapped in the ice of the Weddell Sea, in Antarctica, and sank. The whole crew survived, in one of the greatest survival stories ever told. In March 2022, a hundred years after Shackleton's funeral, an expedition found the ship more than 3,000 metres deep, remarkably well preserved. The text tells the story of the shipwreck and the search."
+  },
+  "year": 2022,
+  "v": "780d99c0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "notre-dame-a2",
+  "title": "Notre-Dame Rises Again",
+  "area": "historia",
+  "icon": "⛪",
+  "color": "#f2ebe0",
+  "level": "A2",
+  "part": 1,
+  "order": 1051,
+  "tags": [
+   "history",
+   "história",
+   "Notre-Dame",
+   "Paris",
+   "cathedral",
+   "catedral",
+   "heritage",
+   "patrimônio",
+   "restoration",
+   "restauração",
+   "Gothic",
+   "gótico",
+   "craftsmanship",
+   "artesanato",
+   "France"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "notre-dame",
+  "setTitle": "Notre-Dame Rises Again",
+  "setSub": {
+   "pt": "O incêndio da Catedral de Notre-Dame (2019) e a sua reabertura (2024)",
+   "en": "The Notre-Dame Cathedral fire (2019) and its reopening (2024)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 2019, um incêndio destruiu o telhado e a flecha da Catedral de Notre-Dame de Paris, construída a partir do século XII. O mundo assistiu ao vivo. Em poucas horas começaram as doações: 846 milhões de euros de 340 mil doadores em 150 países. Cerca de 2.000 profissionais — carpinteiros, pedreiros, restauradores — reconstruíram a catedral, em grande parte com técnicas medievais, e ela reabriu em dezembro de 2024. O texto conta essa história.",
+   "en": "On 15 April 2019, a fire destroyed the roof and spire of Notre-Dame Cathedral in Paris, built from the twelfth century onwards. The world watched live. Within hours, donations began: 846 million euros from 340,000 donors in 150 countries. Around 2,000 professionals — carpenters, stonemasons, restorers — rebuilt the cathedral, largely with medieval techniques, and it reopened in December 2024. The text tells this story."
+  },
+  "year": 2019,
+  "v": "85b3c179",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "ago-for-since",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "notre-dame-b1",
+  "title": "Notre-Dame Rises Again",
+  "area": "historia",
+  "icon": "⛪",
+  "color": "#f2ebe0",
+  "level": "B1",
+  "part": 1,
+  "order": 1052,
+  "tags": [
+   "history",
+   "história",
+   "Notre-Dame",
+   "Paris",
+   "cathedral",
+   "catedral",
+   "heritage",
+   "patrimônio",
+   "restoration",
+   "restauração",
+   "Gothic",
+   "gótico",
+   "craftsmanship",
+   "artesanato",
+   "France"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "notre-dame",
+  "setTitle": "Notre-Dame Rises Again",
+  "setSub": {
+   "pt": "O incêndio da Catedral de Notre-Dame (2019) e a sua reabertura (2024)",
+   "en": "The Notre-Dame Cathedral fire (2019) and its reopening (2024)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 2019, um incêndio destruiu o telhado e a flecha da Catedral de Notre-Dame de Paris, construída a partir do século XII. O mundo assistiu ao vivo. Em poucas horas começaram as doações: 846 milhões de euros de 340 mil doadores em 150 países. Cerca de 2.000 profissionais — carpinteiros, pedreiros, restauradores — reconstruíram a catedral, em grande parte com técnicas medievais, e ela reabriu em dezembro de 2024. O texto conta essa história.",
+   "en": "On 15 April 2019, a fire destroyed the roof and spire of Notre-Dame Cathedral in Paris, built from the twelfth century onwards. The world watched live. Within hours, donations began: 846 million euros from 340,000 donors in 150 countries. Around 2,000 professionals — carpenters, stonemasons, restorers — rebuilt the cathedral, largely with medieval techniques, and it reopened in December 2024. The text tells this story."
+  },
+  "year": 2019,
+  "v": "fde8be98",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "notre-dame-b2",
+  "title": "Notre-Dame Rises Again",
+  "area": "historia",
+  "icon": "⛪",
+  "color": "#f2ebe0",
+  "level": "B2",
+  "part": 1,
+  "order": 1053,
+  "tags": [
+   "history",
+   "história",
+   "Notre-Dame",
+   "Paris",
+   "cathedral",
+   "catedral",
+   "heritage",
+   "patrimônio",
+   "restoration",
+   "restauração",
+   "Gothic",
+   "gótico",
+   "craftsmanship",
+   "artesanato",
+   "France"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "notre-dame",
+  "setTitle": "Notre-Dame Rises Again",
+  "setSub": {
+   "pt": "O incêndio da Catedral de Notre-Dame (2019) e a sua reabertura (2024)",
+   "en": "The Notre-Dame Cathedral fire (2019) and its reopening (2024)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 2019, um incêndio destruiu o telhado e a flecha da Catedral de Notre-Dame de Paris, construída a partir do século XII. O mundo assistiu ao vivo. Em poucas horas começaram as doações: 846 milhões de euros de 340 mil doadores em 150 países. Cerca de 2.000 profissionais — carpinteiros, pedreiros, restauradores — reconstruíram a catedral, em grande parte com técnicas medievais, e ela reabriu em dezembro de 2024. O texto conta essa história.",
+   "en": "On 15 April 2019, a fire destroyed the roof and spire of Notre-Dame Cathedral in Paris, built from the twelfth century onwards. The world watched live. Within hours, donations began: 846 million euros from 340,000 donors in 150 countries. Around 2,000 professionals — carpenters, stonemasons, restorers — rebuilt the cathedral, largely with medieval techniques, and it reopened in December 2024. The text tells this story."
+  },
+  "year": 2019,
+  "v": "eeeacdd7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "notre-dame-c1",
+  "title": "Notre-Dame Rises Again",
+  "area": "historia",
+  "icon": "⛪",
+  "color": "#f2ebe0",
+  "level": "C1",
+  "part": 1,
+  "order": 1054,
+  "tags": [
+   "history",
+   "história",
+   "Notre-Dame",
+   "Paris",
+   "cathedral",
+   "catedral",
+   "heritage",
+   "patrimônio",
+   "restoration",
+   "restauração",
+   "Gothic",
+   "gótico",
+   "craftsmanship",
+   "artesanato",
+   "France"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "notre-dame",
+  "setTitle": "Notre-Dame Rises Again",
+  "setSub": {
+   "pt": "O incêndio da Catedral de Notre-Dame (2019) e a sua reabertura (2024)",
+   "en": "The Notre-Dame Cathedral fire (2019) and its reopening (2024)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 2019, um incêndio destruiu o telhado e a flecha da Catedral de Notre-Dame de Paris, construída a partir do século XII. O mundo assistiu ao vivo. Em poucas horas começaram as doações: 846 milhões de euros de 340 mil doadores em 150 países. Cerca de 2.000 profissionais — carpinteiros, pedreiros, restauradores — reconstruíram a catedral, em grande parte com técnicas medievais, e ela reabriu em dezembro de 2024. O texto conta essa história.",
+   "en": "On 15 April 2019, a fire destroyed the roof and spire of Notre-Dame Cathedral in Paris, built from the twelfth century onwards. The world watched live. Within hours, donations began: 846 million euros from 340,000 donors in 150 countries. Around 2,000 professionals — carpenters, stonemasons, restorers — rebuilt the cathedral, largely with medieval techniques, and it reopened in December 2024. The text tells this story."
+  },
+  "year": 2019,
+  "v": "e20657e3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
