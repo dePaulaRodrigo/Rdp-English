@@ -15190,5 +15190,793 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "impressionism-1874-a2",
+  "title": "An Impression of Sunrise",
+  "area": "cultura",
+  "icon": "🎨",
+  "color": "#f5e8f1",
+  "level": "A2",
+  "part": 1,
+  "order": 521,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "painting",
+   "pintura",
+   "Impressionism",
+   "Impressionismo",
+   "Monet",
+   "Renoir",
+   "Degas",
+   "Morisot",
+   "Paris",
+   "exhibition",
+   "exposição",
+   "Salon",
+   "Salão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "impressionism-1874",
+  "setTitle": "An Impression of Sunrise",
+  "setSub": {
+   "pt": "A primeira exposição impressionista (Paris, 1874)",
+   "en": "The first Impressionist exhibition (Paris, 1874)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
+   "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
+  },
+  "v": "64ebe908",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "adjective-order",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "impressionism-1874-b1",
+  "title": "An Impression of Sunrise",
+  "area": "cultura",
+  "icon": "🎨",
+  "color": "#f5e8f1",
+  "level": "B1",
+  "part": 1,
+  "order": 522,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "painting",
+   "pintura",
+   "Impressionism",
+   "Impressionismo",
+   "Monet",
+   "Renoir",
+   "Degas",
+   "Morisot",
+   "Paris",
+   "exhibition",
+   "exposição",
+   "Salon",
+   "Salão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "impressionism-1874",
+  "setTitle": "An Impression of Sunrise",
+  "setSub": {
+   "pt": "A primeira exposição impressionista (Paris, 1874)",
+   "en": "The first Impressionist exhibition (Paris, 1874)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
+   "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
+  },
+  "v": "b95d7b0d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "impressionism-1874-b2",
+  "title": "An Impression of Sunrise",
+  "area": "cultura",
+  "icon": "🎨",
+  "color": "#f5e8f1",
+  "level": "B2",
+  "part": 1,
+  "order": 523,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "painting",
+   "pintura",
+   "Impressionism",
+   "Impressionismo",
+   "Monet",
+   "Renoir",
+   "Degas",
+   "Morisot",
+   "Paris",
+   "exhibition",
+   "exposição",
+   "Salon",
+   "Salão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "impressionism-1874",
+  "setTitle": "An Impression of Sunrise",
+  "setSub": {
+   "pt": "A primeira exposição impressionista (Paris, 1874)",
+   "en": "The first Impressionist exhibition (Paris, 1874)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
+   "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
+  },
+  "v": "c5c7af62",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "impressionism-1874-c1",
+  "title": "An Impression of Sunrise",
+  "area": "cultura",
+  "icon": "🎨",
+  "color": "#f5e8f1",
+  "level": "C1",
+  "part": 1,
+  "order": 524,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "painting",
+   "pintura",
+   "Impressionism",
+   "Impressionismo",
+   "Monet",
+   "Renoir",
+   "Degas",
+   "Morisot",
+   "Paris",
+   "exhibition",
+   "exposição",
+   "Salon",
+   "Salão"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "impressionism-1874",
+  "setTitle": "An Impression of Sunrise",
+  "setSub": {
+   "pt": "A primeira exposição impressionista (Paris, 1874)",
+   "en": "The first Impressionist exhibition (Paris, 1874)"
+  },
+  "setSum": {
+   "pt": "Em 15 de abril de 1874, um grupo de artistas recusados ou cansados do Salão oficial abriu sua própria exposição no antigo estúdio do fotógrafo Nadar, em Paris. Um crítico zombou de um quadro de Monet chamado \"Impressão, nascer do sol\" e chamou os artistas de \"impressionistas\". O apelido pegou — e o movimento mudou a pintura e a forma como os artistas expõem e vendem o seu trabalho.",
+   "en": "On April 15, 1874, a group of artists who had been rejected by, or were tired of, the official Salon opened their own exhibition in the former studio of the photographer Nadar in Paris. A critic mocked a painting by Monet called \"Impression, Sunrise\" and called the artists \"Impressionists\". The nickname stuck — and the movement changed painting and the way artists exhibit and sell their work."
+  },
+  "v": "3c7d1459",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "beethoven-ninth-a2",
+  "title": "The Applause He Couldn't Hear",
+  "area": "cultura",
+  "icon": "🎼",
+  "color": "#f5e8f1",
+  "level": "A2",
+  "part": 1,
+  "order": 531,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "classical music",
+   "música clássica",
+   "Beethoven",
+   "Ninth Symphony",
+   "Nona Sinfonia",
+   "Ode to Joy",
+   "Ode à Alegria",
+   "Vienna",
+   "Viena",
+   "symphony",
+   "sinfonia",
+   "deafness",
+   "surdez"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "beethoven-ninth",
+  "setTitle": "The Applause He Couldn't Hear",
+  "setSub": {
+   "pt": "A estreia da Nona Sinfonia de Beethoven (Viena, 1824)",
+   "en": "The premiere of Beethoven's Ninth Symphony (Vienna, 1824)"
+  },
+  "setSum": {
+   "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
+   "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
+  },
+  "v": "c1f5681f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-continuous",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "beethoven-ninth-b1",
+  "title": "The Applause He Couldn't Hear",
+  "area": "cultura",
+  "icon": "🎼",
+  "color": "#f5e8f1",
+  "level": "B1",
+  "part": 1,
+  "order": 532,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "classical music",
+   "música clássica",
+   "Beethoven",
+   "Ninth Symphony",
+   "Nona Sinfonia",
+   "Ode to Joy",
+   "Ode à Alegria",
+   "Vienna",
+   "Viena",
+   "symphony",
+   "sinfonia",
+   "deafness",
+   "surdez"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "beethoven-ninth",
+  "setTitle": "The Applause He Couldn't Hear",
+  "setSub": {
+   "pt": "A estreia da Nona Sinfonia de Beethoven (Viena, 1824)",
+   "en": "The premiere of Beethoven's Ninth Symphony (Vienna, 1824)"
+  },
+  "setSum": {
+   "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
+   "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
+  },
+  "v": "85a84c35",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "beethoven-ninth-b2",
+  "title": "The Applause He Couldn't Hear",
+  "area": "cultura",
+  "icon": "🎼",
+  "color": "#f5e8f1",
+  "level": "B2",
+  "part": 1,
+  "order": 533,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "classical music",
+   "música clássica",
+   "Beethoven",
+   "Ninth Symphony",
+   "Nona Sinfonia",
+   "Ode to Joy",
+   "Ode à Alegria",
+   "Vienna",
+   "Viena",
+   "symphony",
+   "sinfonia",
+   "deafness",
+   "surdez"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "beethoven-ninth",
+  "setTitle": "The Applause He Couldn't Hear",
+  "setSub": {
+   "pt": "A estreia da Nona Sinfonia de Beethoven (Viena, 1824)",
+   "en": "The premiere of Beethoven's Ninth Symphony (Vienna, 1824)"
+  },
+  "setSum": {
+   "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
+   "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
+  },
+  "v": "f4f3ed86",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "beethoven-ninth-c1",
+  "title": "The Applause He Couldn't Hear",
+  "area": "cultura",
+  "icon": "🎼",
+  "color": "#f5e8f1",
+  "level": "C1",
+  "part": 1,
+  "order": 534,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "classical music",
+   "música clássica",
+   "Beethoven",
+   "Ninth Symphony",
+   "Nona Sinfonia",
+   "Ode to Joy",
+   "Ode à Alegria",
+   "Vienna",
+   "Viena",
+   "symphony",
+   "sinfonia",
+   "deafness",
+   "surdez"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "beethoven-ninth",
+  "setTitle": "The Applause He Couldn't Hear",
+  "setSub": {
+   "pt": "A estreia da Nona Sinfonia de Beethoven (Viena, 1824)",
+   "en": "The premiere of Beethoven's Ninth Symphony (Vienna, 1824)"
+  },
+  "setSum": {
+   "pt": "Em 7 de maio de 1824, uma sinfonia com coro e solistas — algo quase inédito — estreou em Viena. O compositor, já praticamente surdo, ficou no palco marcando o andamento. No fim, segundo um relato famoso, uma cantora o virou para que ele visse o público aplaudindo. O texto conta a história da estreia e por que a \"Ode à Alegria\" se tornou uma das músicas mais conhecidas do mundo.",
+   "en": "On May 7, 1824, a symphony with a choir and soloists — something almost unheard of — premiered in Vienna. The composer, by then almost completely deaf, stood on stage marking the tempo. At the end, according to a famous account, a singer turned him around so he could see the audience applauding. The text tells the story of the premiere and why the \"Ode to Joy\" became one of the best-known pieces of music in the world."
+  },
+  "v": "d2053454",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "sistine-ceiling-a2",
+  "title": "Four Years Under the Vault",
+  "area": "cultura",
+  "icon": "🖌️",
+  "color": "#f5e8f1",
+  "level": "A2",
+  "part": 1,
+  "order": 541,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Renaissance",
+   "Renascimento",
+   "Michelangelo",
+   "Sistine Chapel",
+   "Capela Sistina",
+   "fresco",
+   "afresco",
+   "Vatican",
+   "Vaticano",
+   "Julius II",
+   "Júlio II",
+   "restoration",
+   "restauração",
+   "sacred art",
+   "arte sacra"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sistine-ceiling",
+  "setTitle": "Four Years Under the Vault",
+  "setSub": {
+   "pt": "Michelangelo e o teto da Capela Sistina (1508–1512)",
+   "en": "Michelangelo and the Sistine Chapel ceiling (1508–1512)"
+  },
+  "setSum": {
+   "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
+   "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
+  },
+  "v": "25f63716",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "had-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "sistine-ceiling-b1",
+  "title": "Four Years Under the Vault",
+  "area": "cultura",
+  "icon": "🖌️",
+  "color": "#f5e8f1",
+  "level": "B1",
+  "part": 1,
+  "order": 542,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Renaissance",
+   "Renascimento",
+   "Michelangelo",
+   "Sistine Chapel",
+   "Capela Sistina",
+   "fresco",
+   "afresco",
+   "Vatican",
+   "Vaticano",
+   "Julius II",
+   "Júlio II",
+   "restoration",
+   "restauração",
+   "sacred art",
+   "arte sacra"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sistine-ceiling",
+  "setTitle": "Four Years Under the Vault",
+  "setSub": {
+   "pt": "Michelangelo e o teto da Capela Sistina (1508–1512)",
+   "en": "Michelangelo and the Sistine Chapel ceiling (1508–1512)"
+  },
+  "setSum": {
+   "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
+   "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
+  },
+  "v": "311d6cd9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "sistine-ceiling-b2",
+  "title": "Four Years Under the Vault",
+  "area": "cultura",
+  "icon": "🖌️",
+  "color": "#f5e8f1",
+  "level": "B2",
+  "part": 1,
+  "order": 543,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Renaissance",
+   "Renascimento",
+   "Michelangelo",
+   "Sistine Chapel",
+   "Capela Sistina",
+   "fresco",
+   "afresco",
+   "Vatican",
+   "Vaticano",
+   "Julius II",
+   "Júlio II",
+   "restoration",
+   "restauração",
+   "sacred art",
+   "arte sacra"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sistine-ceiling",
+  "setTitle": "Four Years Under the Vault",
+  "setSub": {
+   "pt": "Michelangelo e o teto da Capela Sistina (1508–1512)",
+   "en": "Michelangelo and the Sistine Chapel ceiling (1508–1512)"
+  },
+  "setSum": {
+   "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
+   "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
+  },
+  "v": "b2eedaf7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "sistine-ceiling-c1",
+  "title": "Four Years Under the Vault",
+  "area": "cultura",
+  "icon": "🖌️",
+  "color": "#f5e8f1",
+  "level": "C1",
+  "part": 1,
+  "order": 544,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Renaissance",
+   "Renascimento",
+   "Michelangelo",
+   "Sistine Chapel",
+   "Capela Sistina",
+   "fresco",
+   "afresco",
+   "Vatican",
+   "Vaticano",
+   "Julius II",
+   "Júlio II",
+   "restoration",
+   "restauração",
+   "sacred art",
+   "arte sacra"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sistine-ceiling",
+  "setTitle": "Four Years Under the Vault",
+  "setSub": {
+   "pt": "Michelangelo e o teto da Capela Sistina (1508–1512)",
+   "en": "Michelangelo and the Sistine Chapel ceiling (1508–1512)"
+  },
+  "setSum": {
+   "pt": "Em 1508, o papa Júlio II pediu a Michelangelo — que se considerava escultor, não pintor — que pintasse o teto da Capela Sistina. Em cerca de quatro anos, trabalhando em pé sobre andaimes, ele criou mais de trezentas figuras, com cenas do Gênesis, profetas e sibilas. O texto conta como a obra foi feita, desfaz alguns mitos e mostra o debate em torno da grande restauração de 1980–1994.",
+   "en": "In 1508, Pope Julius II asked Michelangelo — who saw himself as a sculptor, not a painter — to paint the ceiling of the Sistine Chapel. In about four years, working standing up on scaffolding, he created more than three hundred figures, with scenes from Genesis, prophets and sibyls. The text tells how the work was made, corrects some myths and describes the debate around the great restoration of 1980–1994."
+  },
+  "v": "c269009e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
