@@ -19226,5 +19226,761 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "spine-bridge-a2",
+  "title": "A Bridge Made of Thoughts",
+  "area": "medicina",
+  "icon": "🚶",
+  "color": "#e4f1ee",
+  "level": "A2",
+  "part": 1,
+  "order": 671,
+  "tags": [
+   "medicine",
+   "medicina",
+   "spinal cord injury",
+   "lesão medular",
+   "paralysis",
+   "paralisia",
+   "brain-computer interface",
+   "interface cérebro-computador",
+   "neurology",
+   "neurologia",
+   "rehabilitation",
+   "reabilitação",
+   "implant",
+   "implante"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spine-bridge",
+  "setTitle": "A Bridge Made of Thoughts",
+  "setSub": {
+   "pt": "A ponte digital entre cérebro e medula que fez um homem paralisado voltar a andar (2023)",
+   "en": "The digital bridge between brain and spine that let a paralyzed man walk again (2023)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2023, uma equipe da Suíça e da França publicou na Nature o caso de Gert-Jan Oskam, paralisado desde um acidente de bicicleta em 2011. Dois implantes, um no crânio e outro sobre a medula espinhal, ligados por algoritmos de inteligência artificial, permitiram que ele voltasse a ficar de pé, andar e subir escadas apenas pensando no movimento. O texto explica a técnica, os resultados e os limites dessa \"ponte digital\".",
+   "en": "In May 2023, a team from Switzerland and France published in Nature the case of Gert-Jan Oskam, paralyzed since a cycling accident in 2011. Two implants, one in the skull and one over the spinal cord, connected by artificial intelligence algorithms, allowed him to stand, walk and climb stairs again just by thinking about the movement. The text explains the technique, the results and the limits of this \"digital bridge\"."
+  },
+  "year": 2023,
+  "v": "83de4faf",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "could-can",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spine-bridge-b1",
+  "title": "A Bridge Made of Thoughts",
+  "area": "medicina",
+  "icon": "🚶",
+  "color": "#e4f1ee",
+  "level": "B1",
+  "part": 1,
+  "order": 672,
+  "tags": [
+   "medicine",
+   "medicina",
+   "spinal cord injury",
+   "lesão medular",
+   "paralysis",
+   "paralisia",
+   "brain-computer interface",
+   "interface cérebro-computador",
+   "neurology",
+   "neurologia",
+   "rehabilitation",
+   "reabilitação",
+   "implant",
+   "implante"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spine-bridge",
+  "setTitle": "A Bridge Made of Thoughts",
+  "setSub": {
+   "pt": "A ponte digital entre cérebro e medula que fez um homem paralisado voltar a andar (2023)",
+   "en": "The digital bridge between brain and spine that let a paralyzed man walk again (2023)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2023, uma equipe da Suíça e da França publicou na Nature o caso de Gert-Jan Oskam, paralisado desde um acidente de bicicleta em 2011. Dois implantes, um no crânio e outro sobre a medula espinhal, ligados por algoritmos de inteligência artificial, permitiram que ele voltasse a ficar de pé, andar e subir escadas apenas pensando no movimento. O texto explica a técnica, os resultados e os limites dessa \"ponte digital\".",
+   "en": "In May 2023, a team from Switzerland and France published in Nature the case of Gert-Jan Oskam, paralyzed since a cycling accident in 2011. Two implants, one in the skull and one over the spinal cord, connected by artificial intelligence algorithms, allowed him to stand, walk and climb stairs again just by thinking about the movement. The text explains the technique, the results and the limits of this \"digital bridge\"."
+  },
+  "year": 2023,
+  "v": "881b7a58",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "spine-bridge-b2",
+  "title": "A Bridge Made of Thoughts",
+  "area": "medicina",
+  "icon": "🚶",
+  "color": "#e4f1ee",
+  "level": "B2",
+  "part": 1,
+  "order": 673,
+  "tags": [
+   "medicine",
+   "medicina",
+   "spinal cord injury",
+   "lesão medular",
+   "paralysis",
+   "paralisia",
+   "brain-computer interface",
+   "interface cérebro-computador",
+   "neurology",
+   "neurologia",
+   "rehabilitation",
+   "reabilitação",
+   "implant",
+   "implante"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spine-bridge",
+  "setTitle": "A Bridge Made of Thoughts",
+  "setSub": {
+   "pt": "A ponte digital entre cérebro e medula que fez um homem paralisado voltar a andar (2023)",
+   "en": "The digital bridge between brain and spine that let a paralyzed man walk again (2023)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2023, uma equipe da Suíça e da França publicou na Nature o caso de Gert-Jan Oskam, paralisado desde um acidente de bicicleta em 2011. Dois implantes, um no crânio e outro sobre a medula espinhal, ligados por algoritmos de inteligência artificial, permitiram que ele voltasse a ficar de pé, andar e subir escadas apenas pensando no movimento. O texto explica a técnica, os resultados e os limites dessa \"ponte digital\".",
+   "en": "In May 2023, a team from Switzerland and France published in Nature the case of Gert-Jan Oskam, paralyzed since a cycling accident in 2011. Two implants, one in the skull and one over the spinal cord, connected by artificial intelligence algorithms, allowed him to stand, walk and climb stairs again just by thinking about the movement. The text explains the technique, the results and the limits of this \"digital bridge\"."
+  },
+  "year": 2023,
+  "v": "0224ca15",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spine-bridge-c1",
+  "title": "A Bridge Made of Thoughts",
+  "area": "medicina",
+  "icon": "🚶",
+  "color": "#e4f1ee",
+  "level": "C1",
+  "part": 1,
+  "order": 674,
+  "tags": [
+   "medicine",
+   "medicina",
+   "spinal cord injury",
+   "lesão medular",
+   "paralysis",
+   "paralisia",
+   "brain-computer interface",
+   "interface cérebro-computador",
+   "neurology",
+   "neurologia",
+   "rehabilitation",
+   "reabilitação",
+   "implant",
+   "implante"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spine-bridge",
+  "setTitle": "A Bridge Made of Thoughts",
+  "setSub": {
+   "pt": "A ponte digital entre cérebro e medula que fez um homem paralisado voltar a andar (2023)",
+   "en": "The digital bridge between brain and spine that let a paralyzed man walk again (2023)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2023, uma equipe da Suíça e da França publicou na Nature o caso de Gert-Jan Oskam, paralisado desde um acidente de bicicleta em 2011. Dois implantes, um no crânio e outro sobre a medula espinhal, ligados por algoritmos de inteligência artificial, permitiram que ele voltasse a ficar de pé, andar e subir escadas apenas pensando no movimento. O texto explica a técnica, os resultados e os limites dessa \"ponte digital\".",
+   "en": "In May 2023, a team from Switzerland and France published in Nature the case of Gert-Jan Oskam, paralyzed since a cycling accident in 2011. Two implants, one in the skull and one over the spinal cord, connected by artificial intelligence algorithms, allowed him to stand, walk and climb stairs again just by thinking about the movement. The text explains the technique, the results and the limits of this \"digital bridge\"."
+  },
+  "year": 2023,
+  "v": "0586840b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ai-mammography-a2",
+  "title": "A Second Pair of Eyes",
+  "area": "medicina",
+  "icon": "🩻",
+  "color": "#e4f1ee",
+  "level": "A2",
+  "part": 1,
+  "order": 681,
+  "tags": [
+   "medicine",
+   "medicina",
+   "radiology",
+   "radiologia",
+   "mammography",
+   "mamografia",
+   "breast cancer",
+   "câncer de mama",
+   "screening",
+   "rastreamento",
+   "artificial intelligence",
+   "inteligência artificial",
+   "clinical trial",
+   "estudo clínico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ai-mammography",
+  "setTitle": "A Second Pair of Eyes",
+  "setSub": {
+   "pt": "O estudo sueco MASAI e a inteligência artificial no rastreamento do câncer de mama (2023–2026)",
+   "en": "Sweden's MASAI trial and artificial intelligence in breast cancer screening (2023–2026)"
+  },
+  "setSum": {
+   "pt": "Na Europa, cada mamografia de rastreamento costuma ser lida por dois radiologistas. O estudo MASAI, com mais de 100 mil mulheres na Suécia, testou se a inteligência artificial poderia assumir parte desse trabalho. Os resultados, publicados entre 2023 e 2026, mostraram menos carga de leitura, mais cânceres detectados e menos casos que escapam entre um exame e outro. O texto explica o desenho do estudo, os números e as perguntas que ainda ficam.",
+   "en": "In Europe, each screening mammogram is usually read by two radiologists. The MASAI trial, with more than 100,000 women in Sweden, tested whether artificial intelligence could take on part of that work. The results, published between 2023 and 2026, showed a lighter reading workload, more cancers detected and fewer cases missed between one exam and the next. The text explains the trial design, the numbers and the questions that remain."
+  },
+  "year": 2023,
+  "v": "8dab4e08",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ai-mammography-b1",
+  "title": "A Second Pair of Eyes",
+  "area": "medicina",
+  "icon": "🩻",
+  "color": "#e4f1ee",
+  "level": "B1",
+  "part": 1,
+  "order": 682,
+  "tags": [
+   "medicine",
+   "medicina",
+   "radiology",
+   "radiologia",
+   "mammography",
+   "mamografia",
+   "breast cancer",
+   "câncer de mama",
+   "screening",
+   "rastreamento",
+   "artificial intelligence",
+   "inteligência artificial",
+   "clinical trial",
+   "estudo clínico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ai-mammography",
+  "setTitle": "A Second Pair of Eyes",
+  "setSub": {
+   "pt": "O estudo sueco MASAI e a inteligência artificial no rastreamento do câncer de mama (2023–2026)",
+   "en": "Sweden's MASAI trial and artificial intelligence in breast cancer screening (2023–2026)"
+  },
+  "setSum": {
+   "pt": "Na Europa, cada mamografia de rastreamento costuma ser lida por dois radiologistas. O estudo MASAI, com mais de 100 mil mulheres na Suécia, testou se a inteligência artificial poderia assumir parte desse trabalho. Os resultados, publicados entre 2023 e 2026, mostraram menos carga de leitura, mais cânceres detectados e menos casos que escapam entre um exame e outro. O texto explica o desenho do estudo, os números e as perguntas que ainda ficam.",
+   "en": "In Europe, each screening mammogram is usually read by two radiologists. The MASAI trial, with more than 100,000 women in Sweden, tested whether artificial intelligence could take on part of that work. The results, published between 2023 and 2026, showed a lighter reading workload, more cancers detected and fewer cases missed between one exam and the next. The text explains the trial design, the numbers and the questions that remain."
+  },
+  "year": 2023,
+  "v": "be3fb6ce",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "ai-mammography-b2",
+  "title": "A Second Pair of Eyes",
+  "area": "medicina",
+  "icon": "🩻",
+  "color": "#e4f1ee",
+  "level": "B2",
+  "part": 1,
+  "order": 683,
+  "tags": [
+   "medicine",
+   "medicina",
+   "radiology",
+   "radiologia",
+   "mammography",
+   "mamografia",
+   "breast cancer",
+   "câncer de mama",
+   "screening",
+   "rastreamento",
+   "artificial intelligence",
+   "inteligência artificial",
+   "clinical trial",
+   "estudo clínico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ai-mammography",
+  "setTitle": "A Second Pair of Eyes",
+  "setSub": {
+   "pt": "O estudo sueco MASAI e a inteligência artificial no rastreamento do câncer de mama (2023–2026)",
+   "en": "Sweden's MASAI trial and artificial intelligence in breast cancer screening (2023–2026)"
+  },
+  "setSum": {
+   "pt": "Na Europa, cada mamografia de rastreamento costuma ser lida por dois radiologistas. O estudo MASAI, com mais de 100 mil mulheres na Suécia, testou se a inteligência artificial poderia assumir parte desse trabalho. Os resultados, publicados entre 2023 e 2026, mostraram menos carga de leitura, mais cânceres detectados e menos casos que escapam entre um exame e outro. O texto explica o desenho do estudo, os números e as perguntas que ainda ficam.",
+   "en": "In Europe, each screening mammogram is usually read by two radiologists. The MASAI trial, with more than 100,000 women in Sweden, tested whether artificial intelligence could take on part of that work. The results, published between 2023 and 2026, showed a lighter reading workload, more cancers detected and fewer cases missed between one exam and the next. The text explains the trial design, the numbers and the questions that remain."
+  },
+  "year": 2023,
+  "v": "20d5712f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ai-mammography-c1",
+  "title": "A Second Pair of Eyes",
+  "area": "medicina",
+  "icon": "🩻",
+  "color": "#e4f1ee",
+  "level": "C1",
+  "part": 1,
+  "order": 684,
+  "tags": [
+   "medicine",
+   "medicina",
+   "radiology",
+   "radiologia",
+   "mammography",
+   "mamografia",
+   "breast cancer",
+   "câncer de mama",
+   "screening",
+   "rastreamento",
+   "artificial intelligence",
+   "inteligência artificial",
+   "clinical trial",
+   "estudo clínico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ai-mammography",
+  "setTitle": "A Second Pair of Eyes",
+  "setSub": {
+   "pt": "O estudo sueco MASAI e a inteligência artificial no rastreamento do câncer de mama (2023–2026)",
+   "en": "Sweden's MASAI trial and artificial intelligence in breast cancer screening (2023–2026)"
+  },
+  "setSum": {
+   "pt": "Na Europa, cada mamografia de rastreamento costuma ser lida por dois radiologistas. O estudo MASAI, com mais de 100 mil mulheres na Suécia, testou se a inteligência artificial poderia assumir parte desse trabalho. Os resultados, publicados entre 2023 e 2026, mostraram menos carga de leitura, mais cânceres detectados e menos casos que escapam entre um exame e outro. O texto explica o desenho do estudo, os números e as perguntas que ainda ficam.",
+   "en": "In Europe, each screening mammogram is usually read by two radiologists. The MASAI trial, with more than 100,000 women in Sweden, tested whether artificial intelligence could take on part of that work. The results, published between 2023 and 2026, showed a lighter reading workload, more cancers detected and fewer cases missed between one exam and the next. The text explains the trial design, the numbers and the questions that remain."
+  },
+  "year": 2023,
+  "v": "2f66848b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "telehealth-brazil-a2",
+  "title": "The Doctor Will See You Online",
+  "area": "medicina",
+  "icon": "📱",
+  "color": "#e4f1ee",
+  "level": "A2",
+  "part": 1,
+  "order": 691,
+  "tags": [
+   "medicine",
+   "medicina",
+   "telehealth",
+   "telessaúde",
+   "telemedicine",
+   "telemedicina",
+   "Brazil",
+   "Brasil",
+   "SUS",
+   "law",
+   "lei",
+   "prescription",
+   "receita",
+   "CFM"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "telehealth-brazil",
+  "setTitle": "The Doctor Will See You Online",
+  "setSub": {
+   "pt": "A lei brasileira da telessaúde (Lei 14.510/2022)",
+   "en": "Brazil's telehealth law (Law 14,510/2022)"
+  },
+  "setSum": {
+   "pt": "A pandemia de covid-19 obrigou o Brasil a liberar a telemedicina às pressas, por uma lei de emergência de 2020. Em dezembro de 2022, a Lei 14.510 tornou a telessaúde permanente, para todas as profissões da saúde, no SUS e na rede privada. O texto explica o que a lei permite, os princípios que ela fixa, como ficam receitas e atestados, e os desafios de uma consulta feita pela tela.",
+   "en": "The COVID-19 pandemic forced Brazil to allow telemedicine in a hurry, through an emergency law in 2020. In December 2022, Law 14,510 made telehealth permanent for all health professions, in the public health system (SUS) and in private care. The text explains what the law allows, the principles it sets, what happens to prescriptions and medical certificates, and the challenges of a consultation through a screen."
+  },
+  "year": 2022,
+  "v": "0c0c42fa",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "prepositions",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "telehealth-brazil-b1",
+  "title": "The Doctor Will See You Online",
+  "area": "medicina",
+  "icon": "📱",
+  "color": "#e4f1ee",
+  "level": "B1",
+  "part": 1,
+  "order": 692,
+  "tags": [
+   "medicine",
+   "medicina",
+   "telehealth",
+   "telessaúde",
+   "telemedicine",
+   "telemedicina",
+   "Brazil",
+   "Brasil",
+   "SUS",
+   "law",
+   "lei",
+   "prescription",
+   "receita",
+   "CFM"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "telehealth-brazil",
+  "setTitle": "The Doctor Will See You Online",
+  "setSub": {
+   "pt": "A lei brasileira da telessaúde (Lei 14.510/2022)",
+   "en": "Brazil's telehealth law (Law 14,510/2022)"
+  },
+  "setSum": {
+   "pt": "A pandemia de covid-19 obrigou o Brasil a liberar a telemedicina às pressas, por uma lei de emergência de 2020. Em dezembro de 2022, a Lei 14.510 tornou a telessaúde permanente, para todas as profissões da saúde, no SUS e na rede privada. O texto explica o que a lei permite, os princípios que ela fixa, como ficam receitas e atestados, e os desafios de uma consulta feita pela tela.",
+   "en": "The COVID-19 pandemic forced Brazil to allow telemedicine in a hurry, through an emergency law in 2020. In December 2022, Law 14,510 made telehealth permanent for all health professions, in the public health system (SUS) and in private care. The text explains what the law allows, the principles it sets, what happens to prescriptions and medical certificates, and the challenges of a consultation through a screen."
+  },
+  "year": 2022,
+  "v": "2d013b31",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "telehealth-brazil-b2",
+  "title": "The Doctor Will See You Online",
+  "area": "medicina",
+  "icon": "📱",
+  "color": "#e4f1ee",
+  "level": "B2",
+  "part": 1,
+  "order": 693,
+  "tags": [
+   "medicine",
+   "medicina",
+   "telehealth",
+   "telessaúde",
+   "telemedicine",
+   "telemedicina",
+   "Brazil",
+   "Brasil",
+   "SUS",
+   "law",
+   "lei",
+   "prescription",
+   "receita",
+   "CFM"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "telehealth-brazil",
+  "setTitle": "The Doctor Will See You Online",
+  "setSub": {
+   "pt": "A lei brasileira da telessaúde (Lei 14.510/2022)",
+   "en": "Brazil's telehealth law (Law 14,510/2022)"
+  },
+  "setSum": {
+   "pt": "A pandemia de covid-19 obrigou o Brasil a liberar a telemedicina às pressas, por uma lei de emergência de 2020. Em dezembro de 2022, a Lei 14.510 tornou a telessaúde permanente, para todas as profissões da saúde, no SUS e na rede privada. O texto explica o que a lei permite, os princípios que ela fixa, como ficam receitas e atestados, e os desafios de uma consulta feita pela tela.",
+   "en": "The COVID-19 pandemic forced Brazil to allow telemedicine in a hurry, through an emergency law in 2020. In December 2022, Law 14,510 made telehealth permanent for all health professions, in the public health system (SUS) and in private care. The text explains what the law allows, the principles it sets, what happens to prescriptions and medical certificates, and the challenges of a consultation through a screen."
+  },
+  "year": 2022,
+  "v": "f3b3c3c8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "telehealth-brazil-c1",
+  "title": "The Doctor Will See You Online",
+  "area": "medicina",
+  "icon": "📱",
+  "color": "#e4f1ee",
+  "level": "C1",
+  "part": 1,
+  "order": 694,
+  "tags": [
+   "medicine",
+   "medicina",
+   "telehealth",
+   "telessaúde",
+   "telemedicine",
+   "telemedicina",
+   "Brazil",
+   "Brasil",
+   "SUS",
+   "law",
+   "lei",
+   "prescription",
+   "receita",
+   "CFM"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "telehealth-brazil",
+  "setTitle": "The Doctor Will See You Online",
+  "setSub": {
+   "pt": "A lei brasileira da telessaúde (Lei 14.510/2022)",
+   "en": "Brazil's telehealth law (Law 14,510/2022)"
+  },
+  "setSum": {
+   "pt": "A pandemia de covid-19 obrigou o Brasil a liberar a telemedicina às pressas, por uma lei de emergência de 2020. Em dezembro de 2022, a Lei 14.510 tornou a telessaúde permanente, para todas as profissões da saúde, no SUS e na rede privada. O texto explica o que a lei permite, os princípios que ela fixa, como ficam receitas e atestados, e os desafios de uma consulta feita pela tela.",
+   "en": "The COVID-19 pandemic forced Brazil to allow telemedicine in a hurry, through an emergency law in 2020. In December 2022, Law 14,510 made telehealth permanent for all health professions, in the public health system (SUS) and in private care. The text explains what the law allows, the principles it sets, what happens to prescriptions and medical certificates, and the challenges of a consultation through a screen."
+  },
+  "year": 2022,
+  "v": "7a1820fa",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
