@@ -29942,5 +29942,769 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "pokemon-go-a2",
+  "title": "Gotta Walk Them All",
+  "area": "entretenimento",
+  "icon": "📱",
+  "color": "#ece6f5",
+  "level": "A2",
+  "part": 1,
+  "order": 1091,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Pokémon Go",
+   "Niantic",
+   "augmented reality",
+   "realidade aumentada",
+   "mobile games",
+   "GPS",
+   "apps",
+   "aplicativos",
+   "walking",
+   "social",
+   "technology"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pokemon-go",
+  "setTitle": "Gotta Walk Them All",
+  "setSub": {
+   "pt": "Pokémon Go e o verão em que o mundo saiu à rua para jogar (2016)",
+   "en": "Pokémon Go and the summer the world went outside to play (2016)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2016, um jogo de celular fez milhões de pessoas saírem de casa para caçar criaturas virtuais em praças, parques e calçadas. O Pokémon Go, da empresa Niantic, usava GPS e realidade aumentada e bateu recordes: foi o aplicativo mais baixado numa semana de lançamento e arrecadou mais de 200 milhões de dólares no primeiro mês. O texto explica como ele foi criado, por que fez tanto sucesso e o que ensinou ao mercado.",
+   "en": "In July 2016, a mobile game sent millions of people out of their homes to hunt virtual creatures in squares, parks and on pavements. Pokémon Go, from the company Niantic, used GPS and augmented reality and broke records: it was the most downloaded app in a launch week and earned more than 200 million dollars in its first month. The text explains how it was created, why it was so successful and what it taught the industry."
+  },
+  "year": 2016,
+  "v": "f4976dbb",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "as-if-when",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pokemon-go-b1",
+  "title": "Gotta Walk Them All",
+  "area": "entretenimento",
+  "icon": "📱",
+  "color": "#ece6f5",
+  "level": "B1",
+  "part": 1,
+  "order": 1092,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Pokémon Go",
+   "Niantic",
+   "augmented reality",
+   "realidade aumentada",
+   "mobile games",
+   "GPS",
+   "apps",
+   "aplicativos",
+   "walking",
+   "social",
+   "technology"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pokemon-go",
+  "setTitle": "Gotta Walk Them All",
+  "setSub": {
+   "pt": "Pokémon Go e o verão em que o mundo saiu à rua para jogar (2016)",
+   "en": "Pokémon Go and the summer the world went outside to play (2016)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2016, um jogo de celular fez milhões de pessoas saírem de casa para caçar criaturas virtuais em praças, parques e calçadas. O Pokémon Go, da empresa Niantic, usava GPS e realidade aumentada e bateu recordes: foi o aplicativo mais baixado numa semana de lançamento e arrecadou mais de 200 milhões de dólares no primeiro mês. O texto explica como ele foi criado, por que fez tanto sucesso e o que ensinou ao mercado.",
+   "en": "In July 2016, a mobile game sent millions of people out of their homes to hunt virtual creatures in squares, parks and on pavements. Pokémon Go, from the company Niantic, used GPS and augmented reality and broke records: it was the most downloaded app in a launch week and earned more than 200 million dollars in its first month. The text explains how it was created, why it was so successful and what it taught the industry."
+  },
+  "year": 2016,
+  "v": "a444ba2a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "pokemon-go-b2",
+  "title": "Gotta Walk Them All",
+  "area": "entretenimento",
+  "icon": "📱",
+  "color": "#ece6f5",
+  "level": "B2",
+  "part": 1,
+  "order": 1093,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Pokémon Go",
+   "Niantic",
+   "augmented reality",
+   "realidade aumentada",
+   "mobile games",
+   "GPS",
+   "apps",
+   "aplicativos",
+   "walking",
+   "social",
+   "technology"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pokemon-go",
+  "setTitle": "Gotta Walk Them All",
+  "setSub": {
+   "pt": "Pokémon Go e o verão em que o mundo saiu à rua para jogar (2016)",
+   "en": "Pokémon Go and the summer the world went outside to play (2016)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2016, um jogo de celular fez milhões de pessoas saírem de casa para caçar criaturas virtuais em praças, parques e calçadas. O Pokémon Go, da empresa Niantic, usava GPS e realidade aumentada e bateu recordes: foi o aplicativo mais baixado numa semana de lançamento e arrecadou mais de 200 milhões de dólares no primeiro mês. O texto explica como ele foi criado, por que fez tanto sucesso e o que ensinou ao mercado.",
+   "en": "In July 2016, a mobile game sent millions of people out of their homes to hunt virtual creatures in squares, parks and on pavements. Pokémon Go, from the company Niantic, used GPS and augmented reality and broke records: it was the most downloaded app in a launch week and earned more than 200 million dollars in its first month. The text explains how it was created, why it was so successful and what it taught the industry."
+  },
+  "year": 2016,
+  "v": "3f4f78bf",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pokemon-go-c1",
+  "title": "Gotta Walk Them All",
+  "area": "entretenimento",
+  "icon": "📱",
+  "color": "#ece6f5",
+  "level": "C1",
+  "part": 1,
+  "order": 1094,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Pokémon Go",
+   "Niantic",
+   "augmented reality",
+   "realidade aumentada",
+   "mobile games",
+   "GPS",
+   "apps",
+   "aplicativos",
+   "walking",
+   "social",
+   "technology"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pokemon-go",
+  "setTitle": "Gotta Walk Them All",
+  "setSub": {
+   "pt": "Pokémon Go e o verão em que o mundo saiu à rua para jogar (2016)",
+   "en": "Pokémon Go and the summer the world went outside to play (2016)"
+  },
+  "setSum": {
+   "pt": "Em julho de 2016, um jogo de celular fez milhões de pessoas saírem de casa para caçar criaturas virtuais em praças, parques e calçadas. O Pokémon Go, da empresa Niantic, usava GPS e realidade aumentada e bateu recordes: foi o aplicativo mais baixado numa semana de lançamento e arrecadou mais de 200 milhões de dólares no primeiro mês. O texto explica como ele foi criado, por que fez tanto sucesso e o que ensinou ao mercado.",
+   "en": "In July 2016, a mobile game sent millions of people out of their homes to hunt virtual creatures in squares, parks and on pavements. Pokémon Go, from the company Niantic, used GPS and augmented reality and broke records: it was the most downloaded app in a launch week and earned more than 200 million dollars in its first month. The text explains how it was created, why it was so successful and what it taught the industry."
+  },
+  "year": 2016,
+  "v": "61d16d66",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "wordle-a2",
+  "title": "Five Letters, Six Tries",
+  "area": "entretenimento",
+  "icon": "🟩",
+  "color": "#ece6f5",
+  "level": "A2",
+  "part": 1,
+  "order": 1101,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Wordle",
+   "word games",
+   "jogos de palavras",
+   "The New York Times",
+   "viral",
+   "social media",
+   "redes sociais",
+   "puzzles",
+   "quebra-cabeças",
+   "simplicity",
+   "simplicidade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "wordle",
+  "setTitle": "Five Letters, Six Tries",
+  "setSub": {
+   "pt": "Wordle: o jogo de palavras criado como presente que conquistou o mundo (2021–2022)",
+   "en": "Wordle: the word game made as a gift that conquered the world (2021–2022)"
+  },
+  "setSum": {
+   "pt": "Josh Wardle, um engenheiro de software, criou um jogo simples para a companheira, que adorava jogos de palavras: adivinhar uma palavra de cinco letras em seis tentativas, uma vez por dia. Lançado na internet em outubro de 2021, o Wordle tinha 90 jogadores em novembro e milhões em janeiro. Em 2022, o jornal The New York Times o comprou por um valor de sete dígitos. O texto explica por que um jogo sem anúncios nem truques viciou tanta gente.",
+   "en": "Josh Wardle, a software engineer, created a simple game for his partner, who loved word games: guess a five-letter word in six tries, once a day. Released online in October 2021, Wordle had 90 players in November and millions in January. In 2022, The New York Times bought it for a seven-figure sum. The text explains why a game with no ads or tricks hooked so many people."
+  },
+  "year": 2022,
+  "v": "df32c2a9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "means-that",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "wordle-b1",
+  "title": "Five Letters, Six Tries",
+  "area": "entretenimento",
+  "icon": "🟩",
+  "color": "#ece6f5",
+  "level": "B1",
+  "part": 1,
+  "order": 1102,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Wordle",
+   "word games",
+   "jogos de palavras",
+   "The New York Times",
+   "viral",
+   "social media",
+   "redes sociais",
+   "puzzles",
+   "quebra-cabeças",
+   "simplicity",
+   "simplicidade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "wordle",
+  "setTitle": "Five Letters, Six Tries",
+  "setSub": {
+   "pt": "Wordle: o jogo de palavras criado como presente que conquistou o mundo (2021–2022)",
+   "en": "Wordle: the word game made as a gift that conquered the world (2021–2022)"
+  },
+  "setSum": {
+   "pt": "Josh Wardle, um engenheiro de software, criou um jogo simples para a companheira, que adorava jogos de palavras: adivinhar uma palavra de cinco letras em seis tentativas, uma vez por dia. Lançado na internet em outubro de 2021, o Wordle tinha 90 jogadores em novembro e milhões em janeiro. Em 2022, o jornal The New York Times o comprou por um valor de sete dígitos. O texto explica por que um jogo sem anúncios nem truques viciou tanta gente.",
+   "en": "Josh Wardle, a software engineer, created a simple game for his partner, who loved word games: guess a five-letter word in six tries, once a day. Released online in October 2021, Wordle had 90 players in November and millions in January. In 2022, The New York Times bought it for a seven-figure sum. The text explains why a game with no ads or tricks hooked so many people."
+  },
+  "year": 2022,
+  "v": "e059bdde",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "wordle-b2",
+  "title": "Five Letters, Six Tries",
+  "area": "entretenimento",
+  "icon": "🟩",
+  "color": "#ece6f5",
+  "level": "B2",
+  "part": 1,
+  "order": 1103,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Wordle",
+   "word games",
+   "jogos de palavras",
+   "The New York Times",
+   "viral",
+   "social media",
+   "redes sociais",
+   "puzzles",
+   "quebra-cabeças",
+   "simplicity",
+   "simplicidade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "wordle",
+  "setTitle": "Five Letters, Six Tries",
+  "setSub": {
+   "pt": "Wordle: o jogo de palavras criado como presente que conquistou o mundo (2021–2022)",
+   "en": "Wordle: the word game made as a gift that conquered the world (2021–2022)"
+  },
+  "setSum": {
+   "pt": "Josh Wardle, um engenheiro de software, criou um jogo simples para a companheira, que adorava jogos de palavras: adivinhar uma palavra de cinco letras em seis tentativas, uma vez por dia. Lançado na internet em outubro de 2021, o Wordle tinha 90 jogadores em novembro e milhões em janeiro. Em 2022, o jornal The New York Times o comprou por um valor de sete dígitos. O texto explica por que um jogo sem anúncios nem truques viciou tanta gente.",
+   "en": "Josh Wardle, a software engineer, created a simple game for his partner, who loved word games: guess a five-letter word in six tries, once a day. Released online in October 2021, Wordle had 90 players in November and millions in January. In 2022, The New York Times bought it for a seven-figure sum. The text explains why a game with no ads or tricks hooked so many people."
+  },
+  "year": 2022,
+  "v": "f622effa",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "wordle-c1",
+  "title": "Five Letters, Six Tries",
+  "area": "entretenimento",
+  "icon": "🟩",
+  "color": "#ece6f5",
+  "level": "C1",
+  "part": 1,
+  "order": 1104,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "games",
+   "jogos",
+   "Wordle",
+   "word games",
+   "jogos de palavras",
+   "The New York Times",
+   "viral",
+   "social media",
+   "redes sociais",
+   "puzzles",
+   "quebra-cabeças",
+   "simplicity",
+   "simplicidade"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "wordle",
+  "setTitle": "Five Letters, Six Tries",
+  "setSub": {
+   "pt": "Wordle: o jogo de palavras criado como presente que conquistou o mundo (2021–2022)",
+   "en": "Wordle: the word game made as a gift that conquered the world (2021–2022)"
+  },
+  "setSum": {
+   "pt": "Josh Wardle, um engenheiro de software, criou um jogo simples para a companheira, que adorava jogos de palavras: adivinhar uma palavra de cinco letras em seis tentativas, uma vez por dia. Lançado na internet em outubro de 2021, o Wordle tinha 90 jogadores em novembro e milhões em janeiro. Em 2022, o jornal The New York Times o comprou por um valor de sete dígitos. O texto explica por que um jogo sem anúncios nem truques viciou tanta gente.",
+   "en": "Josh Wardle, a software engineer, created a simple game for his partner, who loved word games: guess a five-letter word in six tries, once a day. Released online in October 2021, Wordle had 90 players in November and millions in January. In 2022, The New York Times bought it for a seven-figure sum. The text explains why a game with no ads or tricks hooked so many people."
+  },
+  "year": 2022,
+  "v": "d6bf8de3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "parasite-oscars-a2",
+  "title": "Beyond the Subtitle Barrier",
+  "area": "entretenimento",
+  "icon": "🎬",
+  "color": "#ece6f5",
+  "level": "A2",
+  "part": 1,
+  "order": 1111,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "filme",
+   "Parasite",
+   "Parasita",
+   "Oscars",
+   "Oscar",
+   "South Korea",
+   "Coreia do Sul",
+   "subtitles",
+   "legendas",
+   "Bong Joon-ho"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "parasite-oscars",
+  "setTitle": "Beyond the Subtitle Barrier",
+  "setSub": {
+   "pt": "Parasita, o primeiro filme não falado em inglês a ganhar o Oscar de Melhor Filme (2020)",
+   "en": "Parasite, the first non-English-language film to win the Oscar for Best Picture (2020)"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2020, o filme sul-coreano Parasita, de Bong Joon-ho, fez história: tornou-se o primeiro filme em língua não inglesa a ganhar o Oscar de Melhor Filme, além de outros três prêmios. Meses antes, já tinha conquistado a Palma de Ouro em Cannes. O texto conta essa trajetória e explica o que ela mostrou sobre o público, as legendas e o crescimento da cultura sul-coreana no mundo.",
+   "en": "In February 2020, the South Korean film Parasite, by Bong Joon-ho, made history: it became the first non-English-language film to win the Oscar for Best Picture, as well as three other awards. Months earlier, it had won the Palme d'Or at Cannes. The text tells this story and explains what it showed about audiences, subtitles and the global rise of South Korean culture."
+  },
+  "year": 2020,
+  "v": "35ecc5d5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "first-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "parasite-oscars-b1",
+  "title": "Beyond the Subtitle Barrier",
+  "area": "entretenimento",
+  "icon": "🎬",
+  "color": "#ece6f5",
+  "level": "B1",
+  "part": 1,
+  "order": 1112,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "filme",
+   "Parasite",
+   "Parasita",
+   "Oscars",
+   "Oscar",
+   "South Korea",
+   "Coreia do Sul",
+   "subtitles",
+   "legendas",
+   "Bong Joon-ho"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "parasite-oscars",
+  "setTitle": "Beyond the Subtitle Barrier",
+  "setSub": {
+   "pt": "Parasita, o primeiro filme não falado em inglês a ganhar o Oscar de Melhor Filme (2020)",
+   "en": "Parasite, the first non-English-language film to win the Oscar for Best Picture (2020)"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2020, o filme sul-coreano Parasita, de Bong Joon-ho, fez história: tornou-se o primeiro filme em língua não inglesa a ganhar o Oscar de Melhor Filme, além de outros três prêmios. Meses antes, já tinha conquistado a Palma de Ouro em Cannes. O texto conta essa trajetória e explica o que ela mostrou sobre o público, as legendas e o crescimento da cultura sul-coreana no mundo.",
+   "en": "In February 2020, the South Korean film Parasite, by Bong Joon-ho, made history: it became the first non-English-language film to win the Oscar for Best Picture, as well as three other awards. Months earlier, it had won the Palme d'Or at Cannes. The text tells this story and explains what it showed about audiences, subtitles and the global rise of South Korean culture."
+  },
+  "year": 2020,
+  "v": "7ae426ab",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "parasite-oscars-b2",
+  "title": "Beyond the Subtitle Barrier",
+  "area": "entretenimento",
+  "icon": "🎬",
+  "color": "#ece6f5",
+  "level": "B2",
+  "part": 1,
+  "order": 1113,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "filme",
+   "Parasite",
+   "Parasita",
+   "Oscars",
+   "Oscar",
+   "South Korea",
+   "Coreia do Sul",
+   "subtitles",
+   "legendas",
+   "Bong Joon-ho"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "parasite-oscars",
+  "setTitle": "Beyond the Subtitle Barrier",
+  "setSub": {
+   "pt": "Parasita, o primeiro filme não falado em inglês a ganhar o Oscar de Melhor Filme (2020)",
+   "en": "Parasite, the first non-English-language film to win the Oscar for Best Picture (2020)"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2020, o filme sul-coreano Parasita, de Bong Joon-ho, fez história: tornou-se o primeiro filme em língua não inglesa a ganhar o Oscar de Melhor Filme, além de outros três prêmios. Meses antes, já tinha conquistado a Palma de Ouro em Cannes. O texto conta essa trajetória e explica o que ela mostrou sobre o público, as legendas e o crescimento da cultura sul-coreana no mundo.",
+   "en": "In February 2020, the South Korean film Parasite, by Bong Joon-ho, made history: it became the first non-English-language film to win the Oscar for Best Picture, as well as three other awards. Months earlier, it had won the Palme d'Or at Cannes. The text tells this story and explains what it showed about audiences, subtitles and the global rise of South Korean culture."
+  },
+  "year": 2020,
+  "v": "a9c417df",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "parasite-oscars-c1",
+  "title": "Beyond the Subtitle Barrier",
+  "area": "entretenimento",
+  "icon": "🎬",
+  "color": "#ece6f5",
+  "level": "C1",
+  "part": 1,
+  "order": 1114,
+  "tags": [
+   "entertainment",
+   "entretenimento",
+   "cinema",
+   "film",
+   "filme",
+   "Parasite",
+   "Parasita",
+   "Oscars",
+   "Oscar",
+   "South Korea",
+   "Coreia do Sul",
+   "subtitles",
+   "legendas",
+   "Bong Joon-ho"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "parasite-oscars",
+  "setTitle": "Beyond the Subtitle Barrier",
+  "setSub": {
+   "pt": "Parasita, o primeiro filme não falado em inglês a ganhar o Oscar de Melhor Filme (2020)",
+   "en": "Parasite, the first non-English-language film to win the Oscar for Best Picture (2020)"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2020, o filme sul-coreano Parasita, de Bong Joon-ho, fez história: tornou-se o primeiro filme em língua não inglesa a ganhar o Oscar de Melhor Filme, além de outros três prêmios. Meses antes, já tinha conquistado a Palma de Ouro em Cannes. O texto conta essa trajetória e explica o que ela mostrou sobre o público, as legendas e o crescimento da cultura sul-coreana no mundo.",
+   "en": "In February 2020, the South Korean film Parasite, by Bong Joon-ho, made history: it became the first non-English-language film to win the Oscar for Best Picture, as well as three other awards. Months earlier, it had won the Palme d'Or at Cannes. The text tells this story and explains what it showed about audiences, subtitles and the global rise of South Korean culture."
+  },
+  "year": 2020,
+  "v": "02cca671",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
