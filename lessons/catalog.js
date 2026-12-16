@@ -11386,5 +11386,769 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "tulip-mania-a2",
+  "title": "The Winter of the Tulips",
+  "area": "financas",
+  "icon": "🌷",
+  "color": "#e7f2e4",
+  "level": "A2",
+  "part": 1,
+  "order": 371,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "bubble",
+   "bolha",
+   "speculation",
+   "especulação",
+   "tulip mania",
+   "tulipomania",
+   "futures",
+   "contrato futuro",
+   "Dutch Golden Age",
+   "Século de Ouro holandês"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tulip-mania",
+  "setTitle": "The Winter of the Tulips",
+  "setSub": {
+   "pt": "A tulipomania holandesa (1636–1637): mito e realidade de uma bolha",
+   "en": "The Dutch tulip mania (1636–1637): myth and reality of a bubble"
+  },
+  "setSum": {
+   "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
+   "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
+  },
+  "v": "2b275503",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "tulip-mania-b1",
+  "title": "The Winter of the Tulips",
+  "area": "financas",
+  "icon": "🌷",
+  "color": "#e7f2e4",
+  "level": "B1",
+  "part": 1,
+  "order": 372,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "bubble",
+   "bolha",
+   "speculation",
+   "especulação",
+   "tulip mania",
+   "tulipomania",
+   "futures",
+   "contrato futuro",
+   "Dutch Golden Age",
+   "Século de Ouro holandês"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tulip-mania",
+  "setTitle": "The Winter of the Tulips",
+  "setSub": {
+   "pt": "A tulipomania holandesa (1636–1637): mito e realidade de uma bolha",
+   "en": "The Dutch tulip mania (1636–1637): myth and reality of a bubble"
+  },
+  "setSum": {
+   "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
+   "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
+  },
+  "v": "681491ce",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "tulip-mania-b2",
+  "title": "The Winter of the Tulips",
+  "area": "financas",
+  "icon": "🌷",
+  "color": "#e7f2e4",
+  "level": "B2",
+  "part": 1,
+  "order": 373,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "bubble",
+   "bolha",
+   "speculation",
+   "especulação",
+   "tulip mania",
+   "tulipomania",
+   "futures",
+   "contrato futuro",
+   "Dutch Golden Age",
+   "Século de Ouro holandês"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tulip-mania",
+  "setTitle": "The Winter of the Tulips",
+  "setSub": {
+   "pt": "A tulipomania holandesa (1636–1637): mito e realidade de uma bolha",
+   "en": "The Dutch tulip mania (1636–1637): myth and reality of a bubble"
+  },
+  "setSum": {
+   "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
+   "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
+  },
+  "v": "f12d86ad",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "tulip-mania-c1",
+  "title": "The Winter of the Tulips",
+  "area": "financas",
+  "icon": "🌷",
+  "color": "#e7f2e4",
+  "level": "C1",
+  "part": 1,
+  "order": 374,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "bubble",
+   "bolha",
+   "speculation",
+   "especulação",
+   "tulip mania",
+   "tulipomania",
+   "futures",
+   "contrato futuro",
+   "Dutch Golden Age",
+   "Século de Ouro holandês"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "tulip-mania",
+  "setTitle": "The Winter of the Tulips",
+  "setSub": {
+   "pt": "A tulipomania holandesa (1636–1637): mito e realidade de uma bolha",
+   "en": "The Dutch tulip mania (1636–1637): myth and reality of a bubble"
+  },
+  "setSum": {
+   "pt": "No inverno de 1636–1637, contratos de bulbos de tulipa mudavam de mãos várias vezes por dia em tavernas holandesas, a preços altíssimos — até que, em fevereiro de 1637, os compradores sumiram. O episódio virou o exemplo clássico de bolha especulativa, mas pesquisas recentes mostram que a história famosa é, em boa parte, exagerada.",
+   "en": "In the winter of 1636–1637, contracts for tulip bulbs changed hands several times a day in Dutch taverns, at extraordinary prices — until, in February 1637, the buyers disappeared. The episode became the classic example of a speculative bubble, but recent research shows that the famous story is largely exaggerated."
+  },
+  "v": "6b873fcd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "double-entry-a2",
+  "title": "Every Debit Has a Credit",
+  "area": "financas",
+  "icon": "📒",
+  "color": "#e7f2e4",
+  "level": "A2",
+  "part": 1,
+  "order": 381,
+  "tags": [
+   "finance",
+   "finanças",
+   "accounting",
+   "contabilidade",
+   "bookkeeping",
+   "escrituração",
+   "double-entry",
+   "partidas dobradas",
+   "debit",
+   "débito",
+   "credit",
+   "crédito",
+   "ledger",
+   "razão",
+   "Pacioli",
+   "Renaissance",
+   "Renascimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "double-entry",
+  "setTitle": "Every Debit Has a Credit",
+  "setSub": {
+   "pt": "Luca Pacioli (1494) e o método das partidas dobradas",
+   "en": "Luca Pacioli (1494) and double-entry bookkeeping"
+  },
+  "setSum": {
+   "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
+   "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
+  },
+  "v": "d6b858c4",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "must-have-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "double-entry-b1",
+  "title": "Every Debit Has a Credit",
+  "area": "financas",
+  "icon": "📒",
+  "color": "#e7f2e4",
+  "level": "B1",
+  "part": 1,
+  "order": 382,
+  "tags": [
+   "finance",
+   "finanças",
+   "accounting",
+   "contabilidade",
+   "bookkeeping",
+   "escrituração",
+   "double-entry",
+   "partidas dobradas",
+   "debit",
+   "débito",
+   "credit",
+   "crédito",
+   "ledger",
+   "razão",
+   "Pacioli",
+   "Renaissance",
+   "Renascimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "double-entry",
+  "setTitle": "Every Debit Has a Credit",
+  "setSub": {
+   "pt": "Luca Pacioli (1494) e o método das partidas dobradas",
+   "en": "Luca Pacioli (1494) and double-entry bookkeeping"
+  },
+  "setSum": {
+   "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
+   "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
+  },
+  "v": "24535a05",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "double-entry-b2",
+  "title": "Every Debit Has a Credit",
+  "area": "financas",
+  "icon": "📒",
+  "color": "#e7f2e4",
+  "level": "B2",
+  "part": 1,
+  "order": 383,
+  "tags": [
+   "finance",
+   "finanças",
+   "accounting",
+   "contabilidade",
+   "bookkeeping",
+   "escrituração",
+   "double-entry",
+   "partidas dobradas",
+   "debit",
+   "débito",
+   "credit",
+   "crédito",
+   "ledger",
+   "razão",
+   "Pacioli",
+   "Renaissance",
+   "Renascimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "double-entry",
+  "setTitle": "Every Debit Has a Credit",
+  "setSub": {
+   "pt": "Luca Pacioli (1494) e o método das partidas dobradas",
+   "en": "Luca Pacioli (1494) and double-entry bookkeeping"
+  },
+  "setSum": {
+   "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
+   "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
+  },
+  "v": "e78107e8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "double-entry-c1",
+  "title": "Every Debit Has a Credit",
+  "area": "financas",
+  "icon": "📒",
+  "color": "#e7f2e4",
+  "level": "C1",
+  "part": 1,
+  "order": 384,
+  "tags": [
+   "finance",
+   "finanças",
+   "accounting",
+   "contabilidade",
+   "bookkeeping",
+   "escrituração",
+   "double-entry",
+   "partidas dobradas",
+   "debit",
+   "débito",
+   "credit",
+   "crédito",
+   "ledger",
+   "razão",
+   "Pacioli",
+   "Renaissance",
+   "Renascimento"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "double-entry",
+  "setTitle": "Every Debit Has a Credit",
+  "setSub": {
+   "pt": "Luca Pacioli (1494) e o método das partidas dobradas",
+   "en": "Luca Pacioli (1494) and double-entry bookkeeping"
+  },
+  "setSum": {
+   "pt": "Em 1494, o frade e professor de matemática Luca Pacioli publicou em Veneza um grande livro de aritmética com um capítulo sobre o \"método de Veneza\" de registrar contas: cada valor aparece duas vezes, como débito e como crédito. Pacioli não inventou o sistema, mas foi o primeiro a explicá-lo num livro impresso — e o método continua no centro da contabilidade até hoje.",
+   "en": "In 1494, the friar and mathematics teacher Luca Pacioli published in Venice a large arithmetic book with a chapter on the \"method of Venice\" for keeping accounts: every amount appears twice, as a debit and as a credit. Pacioli did not invent the system, but he was the first to explain it in a printed book — and the method is still at the heart of accounting today."
+  },
+  "v": "7ff4327f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "index-fund-a2",
+  "title": "Bogle's Folly",
+  "area": "financas",
+  "icon": "📈",
+  "color": "#e7f2e4",
+  "level": "A2",
+  "part": 1,
+  "order": 391,
+  "tags": [
+   "finance",
+   "finanças",
+   "investing",
+   "investimentos",
+   "index fund",
+   "fundo de índice",
+   "passive investing",
+   "investimento passivo",
+   "S&P 500",
+   "Vanguard",
+   "Bogle",
+   "mutual fund",
+   "fundo mútuo",
+   "fees",
+   "taxas",
+   "ETF"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "index-fund",
+  "setTitle": "Bogle's Folly",
+  "setSub": {
+   "pt": "O primeiro fundo de índice para o público (1976) e a ascensão do investimento passivo",
+   "en": "The first index fund for the public (1976) and the rise of passive investing"
+  },
+  "setSum": {
+   "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
+   "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
+  },
+  "v": "f239e22e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "numbers-money",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "index-fund-b1",
+  "title": "Bogle's Folly",
+  "area": "financas",
+  "icon": "📈",
+  "color": "#e7f2e4",
+  "level": "B1",
+  "part": 1,
+  "order": 392,
+  "tags": [
+   "finance",
+   "finanças",
+   "investing",
+   "investimentos",
+   "index fund",
+   "fundo de índice",
+   "passive investing",
+   "investimento passivo",
+   "S&P 500",
+   "Vanguard",
+   "Bogle",
+   "mutual fund",
+   "fundo mútuo",
+   "fees",
+   "taxas",
+   "ETF"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "index-fund",
+  "setTitle": "Bogle's Folly",
+  "setSub": {
+   "pt": "O primeiro fundo de índice para o público (1976) e a ascensão do investimento passivo",
+   "en": "The first index fund for the public (1976) and the rise of passive investing"
+  },
+  "setSum": {
+   "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
+   "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
+  },
+  "v": "4e0529aa",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "index-fund-b2",
+  "title": "Bogle's Folly",
+  "area": "financas",
+  "icon": "📈",
+  "color": "#e7f2e4",
+  "level": "B2",
+  "part": 1,
+  "order": 393,
+  "tags": [
+   "finance",
+   "finanças",
+   "investing",
+   "investimentos",
+   "index fund",
+   "fundo de índice",
+   "passive investing",
+   "investimento passivo",
+   "S&P 500",
+   "Vanguard",
+   "Bogle",
+   "mutual fund",
+   "fundo mútuo",
+   "fees",
+   "taxas",
+   "ETF"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "index-fund",
+  "setTitle": "Bogle's Folly",
+  "setSub": {
+   "pt": "O primeiro fundo de índice para o público (1976) e a ascensão do investimento passivo",
+   "en": "The first index fund for the public (1976) and the rise of passive investing"
+  },
+  "setSum": {
+   "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
+   "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
+  },
+  "v": "087965c9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "index-fund-c1",
+  "title": "Bogle's Folly",
+  "area": "financas",
+  "icon": "📈",
+  "color": "#e7f2e4",
+  "level": "C1",
+  "part": 1,
+  "order": 394,
+  "tags": [
+   "finance",
+   "finanças",
+   "investing",
+   "investimentos",
+   "index fund",
+   "fundo de índice",
+   "passive investing",
+   "investimento passivo",
+   "S&P 500",
+   "Vanguard",
+   "Bogle",
+   "mutual fund",
+   "fundo mútuo",
+   "fees",
+   "taxas",
+   "ETF"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "index-fund",
+  "setTitle": "Bogle's Folly",
+  "setSub": {
+   "pt": "O primeiro fundo de índice para o público (1976) e a ascensão do investimento passivo",
+   "en": "The first index fund for the public (1976) and the rise of passive investing"
+  },
+  "setSum": {
+   "pt": "Em 1976, John Bogle lançou um fundo que não tentava escolher as melhores ações: apenas comprava as empresas do índice S&P 500, com custo baixo. A estreia foi um fracasso — arrecadou menos de um décimo da meta — e o mercado chamou a ideia de \"loucura do Bogle\". Meio século depois, os fundos passivos já têm mais dinheiro nos EUA do que os ativos.",
+   "en": "In 1976, John Bogle launched a fund that did not try to pick the best stocks: it simply bought the companies in the S&P 500 index, at low cost. The launch was a failure — it raised less than a tenth of its target — and Wall Street called the idea \"Bogle's folly\". Half a century later, passive funds hold more money in the US than active ones."
+  },
+  "v": "760e94fc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
