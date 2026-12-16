@@ -12902,5 +12902,757 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "progressive-overload-a2",
+  "title": "From a Calf to a Bull",
+  "area": "saude",
+  "icon": "🏋️",
+  "color": "#fbe8ea",
+  "level": "A2",
+  "part": 1,
+  "order": 431,
+  "tags": [
+   "health",
+   "saúde",
+   "fitness",
+   "personal trainer",
+   "strength training",
+   "musculação",
+   "treino de força",
+   "progressive overload",
+   "sobrecarga progressiva",
+   "DeLorme",
+   "sets and reps",
+   "séries e repetições",
+   "rehabilitation",
+   "reabilitação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "progressive-overload",
+  "setTitle": "From a Calf to a Bull",
+  "setSub": {
+   "pt": "Thomas DeLorme (1945) e o princípio da sobrecarga progressiva",
+   "en": "Thomas DeLorme (1945) and the principle of progressive overload"
+  },
+  "setSum": {
+   "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
+   "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
+  },
+  "v": "0ddb4300",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "get-comparative",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "progressive-overload-b1",
+  "title": "From a Calf to a Bull",
+  "area": "saude",
+  "icon": "🏋️",
+  "color": "#fbe8ea",
+  "level": "B1",
+  "part": 1,
+  "order": 432,
+  "tags": [
+   "health",
+   "saúde",
+   "fitness",
+   "personal trainer",
+   "strength training",
+   "musculação",
+   "treino de força",
+   "progressive overload",
+   "sobrecarga progressiva",
+   "DeLorme",
+   "sets and reps",
+   "séries e repetições",
+   "rehabilitation",
+   "reabilitação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "progressive-overload",
+  "setTitle": "From a Calf to a Bull",
+  "setSub": {
+   "pt": "Thomas DeLorme (1945) e o princípio da sobrecarga progressiva",
+   "en": "Thomas DeLorme (1945) and the principle of progressive overload"
+  },
+  "setSum": {
+   "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
+   "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
+  },
+  "v": "493ac23a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "progressive-overload-b2",
+  "title": "From a Calf to a Bull",
+  "area": "saude",
+  "icon": "🏋️",
+  "color": "#fbe8ea",
+  "level": "B2",
+  "part": 1,
+  "order": 433,
+  "tags": [
+   "health",
+   "saúde",
+   "fitness",
+   "personal trainer",
+   "strength training",
+   "musculação",
+   "treino de força",
+   "progressive overload",
+   "sobrecarga progressiva",
+   "DeLorme",
+   "sets and reps",
+   "séries e repetições",
+   "rehabilitation",
+   "reabilitação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "progressive-overload",
+  "setTitle": "From a Calf to a Bull",
+  "setSub": {
+   "pt": "Thomas DeLorme (1945) e o princípio da sobrecarga progressiva",
+   "en": "Thomas DeLorme (1945) and the principle of progressive overload"
+  },
+  "setSum": {
+   "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
+   "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
+  },
+  "v": "3b0c03d7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "progressive-overload-c1",
+  "title": "From a Calf to a Bull",
+  "area": "saude",
+  "icon": "🏋️",
+  "color": "#fbe8ea",
+  "level": "C1",
+  "part": 1,
+  "order": 434,
+  "tags": [
+   "health",
+   "saúde",
+   "fitness",
+   "personal trainer",
+   "strength training",
+   "musculação",
+   "treino de força",
+   "progressive overload",
+   "sobrecarga progressiva",
+   "DeLorme",
+   "sets and reps",
+   "séries e repetições",
+   "rehabilitation",
+   "reabilitação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "progressive-overload",
+  "setTitle": "From a Calf to a Bull",
+  "setSub": {
+   "pt": "Thomas DeLorme (1945) e o princípio da sobrecarga progressiva",
+   "en": "Thomas DeLorme (1945) and the principle of progressive overload"
+  },
+  "setSum": {
+   "pt": "Uma lenda grega conta que Milo de Crotona carregava um bezerro todos os dias até o animal virar um touro. Em 1945, o médico do exército americano Thomas DeLorme transformou essa intuição em método: séries de exercícios com pesos que aumentam conforme o corpo se adapta. A ideia mudou a fisioterapia, a musculação e o trabalho dos personal trainers.",
+   "en": "A Greek legend says that Milo of Croton carried a calf every day until the animal became a bull. In 1945, the US Army doctor Thomas DeLorme turned that intuition into a method: sets of exercises with weights that increase as the body adapts. The idea changed physical therapy, weight training and the work of personal trainers."
+  },
+  "v": "47e87355",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eight-glasses-a2",
+  "title": "Eight Glasses a Day?",
+  "area": "saude",
+  "icon": "💧",
+  "color": "#fbe8ea",
+  "level": "A2",
+  "part": 1,
+  "order": 441,
+  "tags": [
+   "health",
+   "saúde",
+   "hydration",
+   "hidratação",
+   "water",
+   "água",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "health myths",
+   "mitos de saúde",
+   "8x8",
+   "personal trainer"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eight-glasses",
+  "setTitle": "Eight Glasses a Day?",
+  "setSub": {
+   "pt": "De onde veio a regra dos oito copos de água — e o que a ciência diz",
+   "en": "Where the eight-glasses-of-water rule came from — and what science says"
+  },
+  "setSum": {
+   "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
+   "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
+  },
+  "v": "c510457d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "countable-uncountable",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eight-glasses-b1",
+  "title": "Eight Glasses a Day?",
+  "area": "saude",
+  "icon": "💧",
+  "color": "#fbe8ea",
+  "level": "B1",
+  "part": 1,
+  "order": 442,
+  "tags": [
+   "health",
+   "saúde",
+   "hydration",
+   "hidratação",
+   "water",
+   "água",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "health myths",
+   "mitos de saúde",
+   "8x8",
+   "personal trainer"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eight-glasses",
+  "setTitle": "Eight Glasses a Day?",
+  "setSub": {
+   "pt": "De onde veio a regra dos oito copos de água — e o que a ciência diz",
+   "en": "Where the eight-glasses-of-water rule came from — and what science says"
+  },
+  "setSum": {
+   "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
+   "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
+  },
+  "v": "fa63738a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "eight-glasses-b2",
+  "title": "Eight Glasses a Day?",
+  "area": "saude",
+  "icon": "💧",
+  "color": "#fbe8ea",
+  "level": "B2",
+  "part": 1,
+  "order": 443,
+  "tags": [
+   "health",
+   "saúde",
+   "hydration",
+   "hidratação",
+   "water",
+   "água",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "health myths",
+   "mitos de saúde",
+   "8x8",
+   "personal trainer"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eight-glasses",
+  "setTitle": "Eight Glasses a Day?",
+  "setSub": {
+   "pt": "De onde veio a regra dos oito copos de água — e o que a ciência diz",
+   "en": "Where the eight-glasses-of-water rule came from — and what science says"
+  },
+  "setSum": {
+   "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
+   "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
+  },
+  "v": "b271c8a5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eight-glasses-c1",
+  "title": "Eight Glasses a Day?",
+  "area": "saude",
+  "icon": "💧",
+  "color": "#fbe8ea",
+  "level": "C1",
+  "part": 1,
+  "order": 444,
+  "tags": [
+   "health",
+   "saúde",
+   "hydration",
+   "hidratação",
+   "water",
+   "água",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "health myths",
+   "mitos de saúde",
+   "8x8",
+   "personal trainer"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eight-glasses",
+  "setTitle": "Eight Glasses a Day?",
+  "setSub": {
+   "pt": "De onde veio a regra dos oito copos de água — e o que a ciência diz",
+   "en": "Where the eight-glasses-of-water rule came from — and what science says"
+  },
+  "setSum": {
+   "pt": "\"Beba pelo menos oito copos de água por dia\" é um dos conselhos de saúde mais repetidos do mundo. Em 2002, um especialista em rins procurou a origem da regra e encontrou uma recomendação de 1945 lida pela metade: a frase seguinte dizia que a maior parte dessa água já vem dos alimentos. O texto mostra o que se sabe hoje sobre hidratação — e em que situações é preciso beber mais.",
+   "en": "\"Drink at least eight glasses of water a day\" is one of the most repeated health tips in the world. In 2002, a kidney specialist looked for the origin of the rule and found a 1945 recommendation that had been read only halfway: the next sentence said most of that water already comes from food. The text shows what is known today about hydration — and when people do need to drink more."
+  },
+  "v": "231ea4f1",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "mediterranean-diet-a2",
+  "title": "Olive Oil, Nuts and a Retraction",
+  "area": "saude",
+  "icon": "🫒",
+  "color": "#fbe8ea",
+  "level": "A2",
+  "part": 1,
+  "order": 451,
+  "tags": [
+   "health",
+   "saúde",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "Mediterranean diet",
+   "dieta mediterrânea",
+   "olive oil",
+   "azeite",
+   "PREDIMED",
+   "Ancel Keys",
+   "research methods",
+   "métodos de pesquisa",
+   "retraction",
+   "retratação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mediterranean-diet",
+  "setTitle": "Olive Oil, Nuts and a Retraction",
+  "setSub": {
+   "pt": "A dieta mediterrânea: de Ancel Keys ao estudo PREDIMED",
+   "en": "The Mediterranean diet: from Ancel Keys to the PREDIMED trial"
+  },
+  "setSum": {
+   "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
+   "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
+  },
+  "v": "5ba95dda",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "quantifiers",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "mediterranean-diet-b1",
+  "title": "Olive Oil, Nuts and a Retraction",
+  "area": "saude",
+  "icon": "🫒",
+  "color": "#fbe8ea",
+  "level": "B1",
+  "part": 1,
+  "order": 452,
+  "tags": [
+   "health",
+   "saúde",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "Mediterranean diet",
+   "dieta mediterrânea",
+   "olive oil",
+   "azeite",
+   "PREDIMED",
+   "Ancel Keys",
+   "research methods",
+   "métodos de pesquisa",
+   "retraction",
+   "retratação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mediterranean-diet",
+  "setTitle": "Olive Oil, Nuts and a Retraction",
+  "setSub": {
+   "pt": "A dieta mediterrânea: de Ancel Keys ao estudo PREDIMED",
+   "en": "The Mediterranean diet: from Ancel Keys to the PREDIMED trial"
+  },
+  "setSum": {
+   "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
+   "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
+  },
+  "v": "bf2d53fa",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "mediterranean-diet-b2",
+  "title": "Olive Oil, Nuts and a Retraction",
+  "area": "saude",
+  "icon": "🫒",
+  "color": "#fbe8ea",
+  "level": "B2",
+  "part": 1,
+  "order": 453,
+  "tags": [
+   "health",
+   "saúde",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "Mediterranean diet",
+   "dieta mediterrânea",
+   "olive oil",
+   "azeite",
+   "PREDIMED",
+   "Ancel Keys",
+   "research methods",
+   "métodos de pesquisa",
+   "retraction",
+   "retratação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mediterranean-diet",
+  "setTitle": "Olive Oil, Nuts and a Retraction",
+  "setSub": {
+   "pt": "A dieta mediterrânea: de Ancel Keys ao estudo PREDIMED",
+   "en": "The Mediterranean diet: from Ancel Keys to the PREDIMED trial"
+  },
+  "setSum": {
+   "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
+   "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
+  },
+  "v": "5f00d708",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "mediterranean-diet-c1",
+  "title": "Olive Oil, Nuts and a Retraction",
+  "area": "saude",
+  "icon": "🫒",
+  "color": "#fbe8ea",
+  "level": "C1",
+  "part": 1,
+  "order": 454,
+  "tags": [
+   "health",
+   "saúde",
+   "nutrition",
+   "nutrição",
+   "eating habits",
+   "hábitos alimentares",
+   "Mediterranean diet",
+   "dieta mediterrânea",
+   "olive oil",
+   "azeite",
+   "PREDIMED",
+   "Ancel Keys",
+   "research methods",
+   "métodos de pesquisa",
+   "retraction",
+   "retratação"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "mediterranean-diet",
+  "setTitle": "Olive Oil, Nuts and a Retraction",
+  "setSub": {
+   "pt": "A dieta mediterrânea: de Ancel Keys ao estudo PREDIMED",
+   "en": "The Mediterranean diet: from Ancel Keys to the PREDIMED trial"
+  },
+  "setSum": {
+   "pt": "Nos anos 1950, o fisiologista americano Ancel Keys ficou intrigado com a saúde de pessoas no sul da Itália e em Creta e ajudou a popularizar a \"dieta mediterrânea\". Em 2013, um grande estudo espanhol, o PREDIMED, pareceu confirmar seus benefícios — até ser retirado da revista em 2018 por falhas no sorteio dos participantes e republicado com nova análise. O texto mostra o padrão alimentar e o que esse episódio ensina sobre ler pesquisas.",
+   "en": "In the 1950s, the American physiologist Ancel Keys became intrigued by the health of people in southern Italy and Crete and helped popularize the \"Mediterranean diet\". In 2013, a large Spanish trial, PREDIMED, seemed to confirm its benefits — until it was retracted in 2018 because of problems in how participants were randomized, and republished with a new analysis. The text describes the eating pattern and what the episode teaches about reading research."
+  },
+  "v": "065cffd2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
