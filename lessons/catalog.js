@@ -26102,5 +26102,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "sobral-literacy-a2",
+  "title": "From 1,366th to First",
+  "area": "educacao",
+  "icon": "📖",
+  "color": "#f4eedf",
+  "level": "A2",
+  "part": 1,
+  "order": 941,
+  "tags": [
+   "education",
+   "educação",
+   "literacy",
+   "alfabetização",
+   "Sobral",
+   "Ceará",
+   "Brazil",
+   "Brasil",
+   "public schools",
+   "escola pública",
+   "IDEB",
+   "assessment",
+   "avaliação",
+   "teacher training",
+   "formação de professores"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sobral-literacy",
+  "setTitle": "From 1,366th to First",
+  "setSub": {
+   "pt": "Sobral: como uma cidade do Ceará chegou ao topo do IDEB (2017)",
+   "en": "Sobral: how a city in Ceará reached the top of Brazil's school rankings (2017)"
+  },
+  "setSum": {
+   "pt": "Em 2000, quase metade das crianças do segundo ano em Sobral, no Ceará, não sabia ler. A prefeitura decidiu fazer da alfabetização na idade certa a sua prioridade número um: avaliações frequentes, formação de professores, material estruturado e escolha técnica de diretores. Em 2017, Sobral ficou em primeiro lugar entre os mais de 5.500 municípios do Brasil no IDEB. O texto explica as medidas e o que outras redes aprenderam com elas.",
+   "en": "In 2000, almost half of second-graders in Sobral, Ceará, could not read. The city government decided to make literacy at the right age its number one priority: frequent assessments, teacher training, structured materials and the technical selection of principals. In 2017, Sobral ranked first among Brazil's more than 5,500 municipalities on the IDEB index. The text explains the measures and what other school systems learned from them."
+  },
+  "year": 2017,
+  "v": "7f242602",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "must-have-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "sobral-literacy-b1",
+  "title": "From 1,366th to First",
+  "area": "educacao",
+  "icon": "📖",
+  "color": "#f4eedf",
+  "level": "B1",
+  "part": 1,
+  "order": 942,
+  "tags": [
+   "education",
+   "educação",
+   "literacy",
+   "alfabetização",
+   "Sobral",
+   "Ceará",
+   "Brazil",
+   "Brasil",
+   "public schools",
+   "escola pública",
+   "IDEB",
+   "assessment",
+   "avaliação",
+   "teacher training",
+   "formação de professores"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sobral-literacy",
+  "setTitle": "From 1,366th to First",
+  "setSub": {
+   "pt": "Sobral: como uma cidade do Ceará chegou ao topo do IDEB (2017)",
+   "en": "Sobral: how a city in Ceará reached the top of Brazil's school rankings (2017)"
+  },
+  "setSum": {
+   "pt": "Em 2000, quase metade das crianças do segundo ano em Sobral, no Ceará, não sabia ler. A prefeitura decidiu fazer da alfabetização na idade certa a sua prioridade número um: avaliações frequentes, formação de professores, material estruturado e escolha técnica de diretores. Em 2017, Sobral ficou em primeiro lugar entre os mais de 5.500 municípios do Brasil no IDEB. O texto explica as medidas e o que outras redes aprenderam com elas.",
+   "en": "In 2000, almost half of second-graders in Sobral, Ceará, could not read. The city government decided to make literacy at the right age its number one priority: frequent assessments, teacher training, structured materials and the technical selection of principals. In 2017, Sobral ranked first among Brazil's more than 5,500 municipalities on the IDEB index. The text explains the measures and what other school systems learned from them."
+  },
+  "year": 2017,
+  "v": "4fef213b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "sobral-literacy-b2",
+  "title": "From 1,366th to First",
+  "area": "educacao",
+  "icon": "📖",
+  "color": "#f4eedf",
+  "level": "B2",
+  "part": 1,
+  "order": 943,
+  "tags": [
+   "education",
+   "educação",
+   "literacy",
+   "alfabetização",
+   "Sobral",
+   "Ceará",
+   "Brazil",
+   "Brasil",
+   "public schools",
+   "escola pública",
+   "IDEB",
+   "assessment",
+   "avaliação",
+   "teacher training",
+   "formação de professores"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sobral-literacy",
+  "setTitle": "From 1,366th to First",
+  "setSub": {
+   "pt": "Sobral: como uma cidade do Ceará chegou ao topo do IDEB (2017)",
+   "en": "Sobral: how a city in Ceará reached the top of Brazil's school rankings (2017)"
+  },
+  "setSum": {
+   "pt": "Em 2000, quase metade das crianças do segundo ano em Sobral, no Ceará, não sabia ler. A prefeitura decidiu fazer da alfabetização na idade certa a sua prioridade número um: avaliações frequentes, formação de professores, material estruturado e escolha técnica de diretores. Em 2017, Sobral ficou em primeiro lugar entre os mais de 5.500 municípios do Brasil no IDEB. O texto explica as medidas e o que outras redes aprenderam com elas.",
+   "en": "In 2000, almost half of second-graders in Sobral, Ceará, could not read. The city government decided to make literacy at the right age its number one priority: frequent assessments, teacher training, structured materials and the technical selection of principals. In 2017, Sobral ranked first among Brazil's more than 5,500 municipalities on the IDEB index. The text explains the measures and what other school systems learned from them."
+  },
+  "year": 2017,
+  "v": "81b49360",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "sobral-literacy-c1",
+  "title": "From 1,366th to First",
+  "area": "educacao",
+  "icon": "📖",
+  "color": "#f4eedf",
+  "level": "C1",
+  "part": 1,
+  "order": 944,
+  "tags": [
+   "education",
+   "educação",
+   "literacy",
+   "alfabetização",
+   "Sobral",
+   "Ceará",
+   "Brazil",
+   "Brasil",
+   "public schools",
+   "escola pública",
+   "IDEB",
+   "assessment",
+   "avaliação",
+   "teacher training",
+   "formação de professores"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "sobral-literacy",
+  "setTitle": "From 1,366th to First",
+  "setSub": {
+   "pt": "Sobral: como uma cidade do Ceará chegou ao topo do IDEB (2017)",
+   "en": "Sobral: how a city in Ceará reached the top of Brazil's school rankings (2017)"
+  },
+  "setSum": {
+   "pt": "Em 2000, quase metade das crianças do segundo ano em Sobral, no Ceará, não sabia ler. A prefeitura decidiu fazer da alfabetização na idade certa a sua prioridade número um: avaliações frequentes, formação de professores, material estruturado e escolha técnica de diretores. Em 2017, Sobral ficou em primeiro lugar entre os mais de 5.500 municípios do Brasil no IDEB. O texto explica as medidas e o que outras redes aprenderam com elas.",
+   "en": "In 2000, almost half of second-graders in Sobral, Ceará, could not read. The city government decided to make literacy at the right age its number one priority: frequent assessments, teacher training, structured materials and the technical selection of principals. In 2017, Sobral ranked first among Brazil's more than 5,500 municipalities on the IDEB index. The text explains the measures and what other school systems learned from them."
+  },
+  "year": 2017,
+  "v": "bce2e93c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "duolingo-a2",
+  "title": "The Owl That Wants You Back",
+  "area": "educacao",
+  "icon": "🦉",
+  "color": "#f4eedf",
+  "level": "A2",
+  "part": 1,
+  "order": 951,
+  "tags": [
+   "education",
+   "educação",
+   "Duolingo",
+   "language learning",
+   "aprendizado de idiomas",
+   "gamification",
+   "gamificação",
+   "app",
+   "aplicativo",
+   "edtech",
+   "motivation",
+   "motivação",
+   "habits",
+   "hábitos",
+   "freemium"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "duolingo",
+  "setTitle": "The Owl That Wants You Back",
+  "setSub": {
+   "pt": "Duolingo: aprender idiomas como um jogo (lançado em 2012)",
+   "en": "Duolingo: learning languages like a game (launched in 2012)"
+  },
+  "setSum": {
+   "pt": "Criado por um professor guatemalteco e seu aluno nos Estados Unidos, o Duolingo foi lançado ao público em 2012 com uma promessa: ensinar idiomas de graça. Com lições curtas, pontos, ligas e as famosas \"sequências\" de dias seguidos, virou o aplicativo de educação mais baixado do mundo. O texto explica como a gamificação mantém milhões de pessoas estudando todos os dias e o que ela pode e não pode fazer pelo aprendizado.",
+   "en": "Created by a Guatemalan professor and his student in the United States, Duolingo was released to the public in 2012 with a promise: to teach languages for free. With short lessons, points, leagues and its famous \"streaks\" of consecutive days, it became the most downloaded education app in the world. The text explains how gamification keeps millions of people studying every day and what it can and cannot do for learning."
+  },
+  "year": 2012,
+  "v": "e0c2756a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "adverbs-frequency",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "duolingo-b1",
+  "title": "The Owl That Wants You Back",
+  "area": "educacao",
+  "icon": "🦉",
+  "color": "#f4eedf",
+  "level": "B1",
+  "part": 1,
+  "order": 952,
+  "tags": [
+   "education",
+   "educação",
+   "Duolingo",
+   "language learning",
+   "aprendizado de idiomas",
+   "gamification",
+   "gamificação",
+   "app",
+   "aplicativo",
+   "edtech",
+   "motivation",
+   "motivação",
+   "habits",
+   "hábitos",
+   "freemium"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "duolingo",
+  "setTitle": "The Owl That Wants You Back",
+  "setSub": {
+   "pt": "Duolingo: aprender idiomas como um jogo (lançado em 2012)",
+   "en": "Duolingo: learning languages like a game (launched in 2012)"
+  },
+  "setSum": {
+   "pt": "Criado por um professor guatemalteco e seu aluno nos Estados Unidos, o Duolingo foi lançado ao público em 2012 com uma promessa: ensinar idiomas de graça. Com lições curtas, pontos, ligas e as famosas \"sequências\" de dias seguidos, virou o aplicativo de educação mais baixado do mundo. O texto explica como a gamificação mantém milhões de pessoas estudando todos os dias e o que ela pode e não pode fazer pelo aprendizado.",
+   "en": "Created by a Guatemalan professor and his student in the United States, Duolingo was released to the public in 2012 with a promise: to teach languages for free. With short lessons, points, leagues and its famous \"streaks\" of consecutive days, it became the most downloaded education app in the world. The text explains how gamification keeps millions of people studying every day and what it can and cannot do for learning."
+  },
+  "year": 2012,
+  "v": "8e130b88",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "duolingo-b2",
+  "title": "The Owl That Wants You Back",
+  "area": "educacao",
+  "icon": "🦉",
+  "color": "#f4eedf",
+  "level": "B2",
+  "part": 1,
+  "order": 953,
+  "tags": [
+   "education",
+   "educação",
+   "Duolingo",
+   "language learning",
+   "aprendizado de idiomas",
+   "gamification",
+   "gamificação",
+   "app",
+   "aplicativo",
+   "edtech",
+   "motivation",
+   "motivação",
+   "habits",
+   "hábitos",
+   "freemium"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "duolingo",
+  "setTitle": "The Owl That Wants You Back",
+  "setSub": {
+   "pt": "Duolingo: aprender idiomas como um jogo (lançado em 2012)",
+   "en": "Duolingo: learning languages like a game (launched in 2012)"
+  },
+  "setSum": {
+   "pt": "Criado por um professor guatemalteco e seu aluno nos Estados Unidos, o Duolingo foi lançado ao público em 2012 com uma promessa: ensinar idiomas de graça. Com lições curtas, pontos, ligas e as famosas \"sequências\" de dias seguidos, virou o aplicativo de educação mais baixado do mundo. O texto explica como a gamificação mantém milhões de pessoas estudando todos os dias e o que ela pode e não pode fazer pelo aprendizado.",
+   "en": "Created by a Guatemalan professor and his student in the United States, Duolingo was released to the public in 2012 with a promise: to teach languages for free. With short lessons, points, leagues and its famous \"streaks\" of consecutive days, it became the most downloaded education app in the world. The text explains how gamification keeps millions of people studying every day and what it can and cannot do for learning."
+  },
+  "year": 2012,
+  "v": "77fceb30",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "duolingo-c1",
+  "title": "The Owl That Wants You Back",
+  "area": "educacao",
+  "icon": "🦉",
+  "color": "#f4eedf",
+  "level": "C1",
+  "part": 1,
+  "order": 954,
+  "tags": [
+   "education",
+   "educação",
+   "Duolingo",
+   "language learning",
+   "aprendizado de idiomas",
+   "gamification",
+   "gamificação",
+   "app",
+   "aplicativo",
+   "edtech",
+   "motivation",
+   "motivação",
+   "habits",
+   "hábitos",
+   "freemium"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "duolingo",
+  "setTitle": "The Owl That Wants You Back",
+  "setSub": {
+   "pt": "Duolingo: aprender idiomas como um jogo (lançado em 2012)",
+   "en": "Duolingo: learning languages like a game (launched in 2012)"
+  },
+  "setSum": {
+   "pt": "Criado por um professor guatemalteco e seu aluno nos Estados Unidos, o Duolingo foi lançado ao público em 2012 com uma promessa: ensinar idiomas de graça. Com lições curtas, pontos, ligas e as famosas \"sequências\" de dias seguidos, virou o aplicativo de educação mais baixado do mundo. O texto explica como a gamificação mantém milhões de pessoas estudando todos os dias e o que ela pode e não pode fazer pelo aprendizado.",
+   "en": "Created by a Guatemalan professor and his student in the United States, Duolingo was released to the public in 2012 with a promise: to teach languages for free. With short lessons, points, leagues and its famous \"streaks\" of consecutive days, it became the most downloaded education app in the world. The text explains how gamification keeps millions of people studying every day and what it can and cannot do for learning."
+  },
+  "year": 2012,
+  "v": "d1f45dcb",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "moocs-a2",
+  "title": "The Year of the MOOC",
+  "area": "educacao",
+  "icon": "🎓",
+  "color": "#f4eedf",
+  "level": "A2",
+  "part": 1,
+  "order": 961,
+  "tags": [
+   "education",
+   "educação",
+   "MOOC",
+   "online learning",
+   "ensino a distância",
+   "Coursera",
+   "edX",
+   "Udacity",
+   "university",
+   "universidade",
+   "completion rates",
+   "evasão",
+   "edtech",
+   "lifelong learning",
+   "credentials"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "moocs",
+  "setTitle": "The Year of the MOOC",
+  "setSub": {
+   "pt": "Cursos on-line abertos e massivos: a promessa de 2012 e o que veio depois",
+   "en": "Massive open online courses: the promise of 2012 and what came next"
+  },
+  "setSum": {
+   "pt": "Em 2012, Coursera, edX e Udacity prometiam levar aulas das melhores universidades do mundo a qualquer pessoa, de graça. O jornal The New York Times chamou aquele ano de \"o ano do MOOC\". Milhões se inscreveram, mas poucos terminaram os cursos, e a maioria dos alunos já tinha diploma universitário. O texto explica a promessa, os números que a desafiaram e como os MOOCs mudaram de rumo.",
+   "en": "In 2012, Coursera, edX and Udacity promised to bring classes from the world's best universities to anyone, for free. The New York Times called that year \"the year of the MOOC\". Millions signed up, but few finished the courses, and most learners already had a university degree. The text explains the promise, the numbers that challenged it and how MOOCs changed direction."
+  },
+  "year": 2012,
+  "v": "635ce2fc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "few-little",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "moocs-b1",
+  "title": "The Year of the MOOC",
+  "area": "educacao",
+  "icon": "🎓",
+  "color": "#f4eedf",
+  "level": "B1",
+  "part": 1,
+  "order": 962,
+  "tags": [
+   "education",
+   "educação",
+   "MOOC",
+   "online learning",
+   "ensino a distância",
+   "Coursera",
+   "edX",
+   "Udacity",
+   "university",
+   "universidade",
+   "completion rates",
+   "evasão",
+   "edtech",
+   "lifelong learning",
+   "credentials"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "moocs",
+  "setTitle": "The Year of the MOOC",
+  "setSub": {
+   "pt": "Cursos on-line abertos e massivos: a promessa de 2012 e o que veio depois",
+   "en": "Massive open online courses: the promise of 2012 and what came next"
+  },
+  "setSum": {
+   "pt": "Em 2012, Coursera, edX e Udacity prometiam levar aulas das melhores universidades do mundo a qualquer pessoa, de graça. O jornal The New York Times chamou aquele ano de \"o ano do MOOC\". Milhões se inscreveram, mas poucos terminaram os cursos, e a maioria dos alunos já tinha diploma universitário. O texto explica a promessa, os números que a desafiaram e como os MOOCs mudaram de rumo.",
+   "en": "In 2012, Coursera, edX and Udacity promised to bring classes from the world's best universities to anyone, for free. The New York Times called that year \"the year of the MOOC\". Millions signed up, but few finished the courses, and most learners already had a university degree. The text explains the promise, the numbers that challenged it and how MOOCs changed direction."
+  },
+  "year": 2012,
+  "v": "d05f0059",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "moocs-b2",
+  "title": "The Year of the MOOC",
+  "area": "educacao",
+  "icon": "🎓",
+  "color": "#f4eedf",
+  "level": "B2",
+  "part": 1,
+  "order": 963,
+  "tags": [
+   "education",
+   "educação",
+   "MOOC",
+   "online learning",
+   "ensino a distância",
+   "Coursera",
+   "edX",
+   "Udacity",
+   "university",
+   "universidade",
+   "completion rates",
+   "evasão",
+   "edtech",
+   "lifelong learning",
+   "credentials"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "moocs",
+  "setTitle": "The Year of the MOOC",
+  "setSub": {
+   "pt": "Cursos on-line abertos e massivos: a promessa de 2012 e o que veio depois",
+   "en": "Massive open online courses: the promise of 2012 and what came next"
+  },
+  "setSum": {
+   "pt": "Em 2012, Coursera, edX e Udacity prometiam levar aulas das melhores universidades do mundo a qualquer pessoa, de graça. O jornal The New York Times chamou aquele ano de \"o ano do MOOC\". Milhões se inscreveram, mas poucos terminaram os cursos, e a maioria dos alunos já tinha diploma universitário. O texto explica a promessa, os números que a desafiaram e como os MOOCs mudaram de rumo.",
+   "en": "In 2012, Coursera, edX and Udacity promised to bring classes from the world's best universities to anyone, for free. The New York Times called that year \"the year of the MOOC\". Millions signed up, but few finished the courses, and most learners already had a university degree. The text explains the promise, the numbers that challenged it and how MOOCs changed direction."
+  },
+  "year": 2012,
+  "v": "020d0c23",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "moocs-c1",
+  "title": "The Year of the MOOC",
+  "area": "educacao",
+  "icon": "🎓",
+  "color": "#f4eedf",
+  "level": "C1",
+  "part": 1,
+  "order": 964,
+  "tags": [
+   "education",
+   "educação",
+   "MOOC",
+   "online learning",
+   "ensino a distância",
+   "Coursera",
+   "edX",
+   "Udacity",
+   "university",
+   "universidade",
+   "completion rates",
+   "evasão",
+   "edtech",
+   "lifelong learning",
+   "credentials"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "moocs",
+  "setTitle": "The Year of the MOOC",
+  "setSub": {
+   "pt": "Cursos on-line abertos e massivos: a promessa de 2012 e o que veio depois",
+   "en": "Massive open online courses: the promise of 2012 and what came next"
+  },
+  "setSum": {
+   "pt": "Em 2012, Coursera, edX e Udacity prometiam levar aulas das melhores universidades do mundo a qualquer pessoa, de graça. O jornal The New York Times chamou aquele ano de \"o ano do MOOC\". Milhões se inscreveram, mas poucos terminaram os cursos, e a maioria dos alunos já tinha diploma universitário. O texto explica a promessa, os números que a desafiaram e como os MOOCs mudaram de rumo.",
+   "en": "In 2012, Coursera, edX and Udacity promised to bring classes from the world's best universities to anyone, for free. The New York Times called that year \"the year of the MOOC\". Millions signed up, but few finished the courses, and most learners already had a university degree. The text explains the promise, the numbers that challenged it and how MOOCs changed direction."
+  },
+  "year": 2012,
+  "v": "954bc43d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
