@@ -19982,5 +19982,753 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "chatgpt-launch-a2",
+  "title": "One Hundred Million in Two Months",
+  "area": "ti",
+  "icon": "💬",
+  "color": "#e3edf9",
+  "level": "A2",
+  "part": 1,
+  "order": 701,
+  "tags": [
+   "IT",
+   "TI",
+   "ChatGPT",
+   "OpenAI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "large language model",
+   "LLM",
+   "chatbot",
+   "RLHF",
+   "generative AI",
+   "IA generativa",
+   "product launch"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "chatgpt-launch",
+  "setTitle": "One Hundred Million in Two Months",
+  "setSub": {
+   "pt": "O lançamento do ChatGPT (30 de novembro de 2022)",
+   "en": "The launch of ChatGPT (30 November 2022)"
+  },
+  "setSum": {
+   "pt": "Em 30 de novembro de 2022, a OpenAI publicou o ChatGPT como uma \"prévia de pesquisa\" gratuita. Em cinco dias, ele tinha um milhão de usuários; em cerca de dois meses, cem milhões. O texto explica a tecnologia por trás do chatbot, por que o lançamento surpreendeu até a própria empresa e como ele mudou a corrida da inteligência artificial nas grandes empresas de tecnologia.",
+   "en": "On 30 November 2022, OpenAI released ChatGPT as a free \"research preview.\" In five days it had one million users; in about two months, one hundred million. The text explains the technology behind the chatbot, why the launch surprised even the company itself and how it changed the artificial intelligence race among big tech companies."
+  },
+  "year": 2022,
+  "v": "55f449ce",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "superlatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "chatgpt-launch-b1",
+  "title": "One Hundred Million in Two Months",
+  "area": "ti",
+  "icon": "💬",
+  "color": "#e3edf9",
+  "level": "B1",
+  "part": 1,
+  "order": 702,
+  "tags": [
+   "IT",
+   "TI",
+   "ChatGPT",
+   "OpenAI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "large language model",
+   "LLM",
+   "chatbot",
+   "RLHF",
+   "generative AI",
+   "IA generativa",
+   "product launch"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "chatgpt-launch",
+  "setTitle": "One Hundred Million in Two Months",
+  "setSub": {
+   "pt": "O lançamento do ChatGPT (30 de novembro de 2022)",
+   "en": "The launch of ChatGPT (30 November 2022)"
+  },
+  "setSum": {
+   "pt": "Em 30 de novembro de 2022, a OpenAI publicou o ChatGPT como uma \"prévia de pesquisa\" gratuita. Em cinco dias, ele tinha um milhão de usuários; em cerca de dois meses, cem milhões. O texto explica a tecnologia por trás do chatbot, por que o lançamento surpreendeu até a própria empresa e como ele mudou a corrida da inteligência artificial nas grandes empresas de tecnologia.",
+   "en": "On 30 November 2022, OpenAI released ChatGPT as a free \"research preview.\" In five days it had one million users; in about two months, one hundred million. The text explains the technology behind the chatbot, why the launch surprised even the company itself and how it changed the artificial intelligence race among big tech companies."
+  },
+  "year": 2022,
+  "v": "611824d6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "chatgpt-launch-b2",
+  "title": "One Hundred Million in Two Months",
+  "area": "ti",
+  "icon": "💬",
+  "color": "#e3edf9",
+  "level": "B2",
+  "part": 1,
+  "order": 703,
+  "tags": [
+   "IT",
+   "TI",
+   "ChatGPT",
+   "OpenAI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "large language model",
+   "LLM",
+   "chatbot",
+   "RLHF",
+   "generative AI",
+   "IA generativa",
+   "product launch"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "chatgpt-launch",
+  "setTitle": "One Hundred Million in Two Months",
+  "setSub": {
+   "pt": "O lançamento do ChatGPT (30 de novembro de 2022)",
+   "en": "The launch of ChatGPT (30 November 2022)"
+  },
+  "setSum": {
+   "pt": "Em 30 de novembro de 2022, a OpenAI publicou o ChatGPT como uma \"prévia de pesquisa\" gratuita. Em cinco dias, ele tinha um milhão de usuários; em cerca de dois meses, cem milhões. O texto explica a tecnologia por trás do chatbot, por que o lançamento surpreendeu até a própria empresa e como ele mudou a corrida da inteligência artificial nas grandes empresas de tecnologia.",
+   "en": "On 30 November 2022, OpenAI released ChatGPT as a free \"research preview.\" In five days it had one million users; in about two months, one hundred million. The text explains the technology behind the chatbot, why the launch surprised even the company itself and how it changed the artificial intelligence race among big tech companies."
+  },
+  "year": 2022,
+  "v": "05de5349",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "chatgpt-launch-c1",
+  "title": "One Hundred Million in Two Months",
+  "area": "ti",
+  "icon": "💬",
+  "color": "#e3edf9",
+  "level": "C1",
+  "part": 1,
+  "order": 704,
+  "tags": [
+   "IT",
+   "TI",
+   "ChatGPT",
+   "OpenAI",
+   "artificial intelligence",
+   "inteligência artificial",
+   "large language model",
+   "LLM",
+   "chatbot",
+   "RLHF",
+   "generative AI",
+   "IA generativa",
+   "product launch"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "chatgpt-launch",
+  "setTitle": "One Hundred Million in Two Months",
+  "setSub": {
+   "pt": "O lançamento do ChatGPT (30 de novembro de 2022)",
+   "en": "The launch of ChatGPT (30 November 2022)"
+  },
+  "setSum": {
+   "pt": "Em 30 de novembro de 2022, a OpenAI publicou o ChatGPT como uma \"prévia de pesquisa\" gratuita. Em cinco dias, ele tinha um milhão de usuários; em cerca de dois meses, cem milhões. O texto explica a tecnologia por trás do chatbot, por que o lançamento surpreendeu até a própria empresa e como ele mudou a corrida da inteligência artificial nas grandes empresas de tecnologia.",
+   "en": "On 30 November 2022, OpenAI released ChatGPT as a free \"research preview.\" In five days it had one million users; in about two months, one hundred million. The text explains the technology behind the chatbot, why the launch surprised even the company itself and how it changed the artificial intelligence race among big tech companies."
+  },
+  "year": 2022,
+  "v": "9782dd42",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "alphago-a2",
+  "title": "Move 37",
+  "area": "ti",
+  "icon": "⚫",
+  "color": "#e3edf9",
+  "level": "A2",
+  "part": 1,
+  "order": 711,
+  "tags": [
+   "IT",
+   "TI",
+   "AlphaGo",
+   "DeepMind",
+   "Go",
+   "artificial intelligence",
+   "inteligência artificial",
+   "machine learning",
+   "aprendizado de máquina",
+   "neural network",
+   "rede neural",
+   "reinforcement learning",
+   "Lee Sedol"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "alphago",
+  "setTitle": "Move 37",
+  "setSub": {
+   "pt": "AlphaGo contra Lee Sedol, Seul, março de 2016",
+   "en": "AlphaGo vs. Lee Sedol, Seoul, March 2016"
+  },
+  "setSum": {
+   "pt": "Em março de 2016, o programa AlphaGo, da DeepMind, venceu o sul-coreano Lee Sedol, um dos maiores jogadores de go do mundo, por 4 a 1. Especialistas achavam que isso levaria mais uma década. O texto explica por que o go era um desafio tão difícil para computadores, como o AlphaGo aprendeu a jogar e o que o famoso \"lance 37\" revelou sobre criatividade humana e de máquina.",
+   "en": "In March 2016, DeepMind's AlphaGo program beat South Korea's Lee Sedol, one of the greatest Go players in the world, 4–1. Experts had thought this would take another decade. The text explains why Go was such a hard challenge for computers, how AlphaGo learned to play and what the famous \"move 37\" revealed about human and machine creativity."
+  },
+  "year": 2016,
+  "v": "fb752aff",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-irregular",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "alphago-b1",
+  "title": "Move 37",
+  "area": "ti",
+  "icon": "⚫",
+  "color": "#e3edf9",
+  "level": "B1",
+  "part": 1,
+  "order": 712,
+  "tags": [
+   "IT",
+   "TI",
+   "AlphaGo",
+   "DeepMind",
+   "Go",
+   "artificial intelligence",
+   "inteligência artificial",
+   "machine learning",
+   "aprendizado de máquina",
+   "neural network",
+   "rede neural",
+   "reinforcement learning",
+   "Lee Sedol"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "alphago",
+  "setTitle": "Move 37",
+  "setSub": {
+   "pt": "AlphaGo contra Lee Sedol, Seul, março de 2016",
+   "en": "AlphaGo vs. Lee Sedol, Seoul, March 2016"
+  },
+  "setSum": {
+   "pt": "Em março de 2016, o programa AlphaGo, da DeepMind, venceu o sul-coreano Lee Sedol, um dos maiores jogadores de go do mundo, por 4 a 1. Especialistas achavam que isso levaria mais uma década. O texto explica por que o go era um desafio tão difícil para computadores, como o AlphaGo aprendeu a jogar e o que o famoso \"lance 37\" revelou sobre criatividade humana e de máquina.",
+   "en": "In March 2016, DeepMind's AlphaGo program beat South Korea's Lee Sedol, one of the greatest Go players in the world, 4–1. Experts had thought this would take another decade. The text explains why Go was such a hard challenge for computers, how AlphaGo learned to play and what the famous \"move 37\" revealed about human and machine creativity."
+  },
+  "year": 2016,
+  "v": "68292540",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "alphago-b2",
+  "title": "Move 37",
+  "area": "ti",
+  "icon": "⚫",
+  "color": "#e3edf9",
+  "level": "B2",
+  "part": 1,
+  "order": 713,
+  "tags": [
+   "IT",
+   "TI",
+   "AlphaGo",
+   "DeepMind",
+   "Go",
+   "artificial intelligence",
+   "inteligência artificial",
+   "machine learning",
+   "aprendizado de máquina",
+   "neural network",
+   "rede neural",
+   "reinforcement learning",
+   "Lee Sedol"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "alphago",
+  "setTitle": "Move 37",
+  "setSub": {
+   "pt": "AlphaGo contra Lee Sedol, Seul, março de 2016",
+   "en": "AlphaGo vs. Lee Sedol, Seoul, March 2016"
+  },
+  "setSum": {
+   "pt": "Em março de 2016, o programa AlphaGo, da DeepMind, venceu o sul-coreano Lee Sedol, um dos maiores jogadores de go do mundo, por 4 a 1. Especialistas achavam que isso levaria mais uma década. O texto explica por que o go era um desafio tão difícil para computadores, como o AlphaGo aprendeu a jogar e o que o famoso \"lance 37\" revelou sobre criatividade humana e de máquina.",
+   "en": "In March 2016, DeepMind's AlphaGo program beat South Korea's Lee Sedol, one of the greatest Go players in the world, 4–1. Experts had thought this would take another decade. The text explains why Go was such a hard challenge for computers, how AlphaGo learned to play and what the famous \"move 37\" revealed about human and machine creativity."
+  },
+  "year": 2016,
+  "v": "d44f302b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "alphago-c1",
+  "title": "Move 37",
+  "area": "ti",
+  "icon": "⚫",
+  "color": "#e3edf9",
+  "level": "C1",
+  "part": 1,
+  "order": 714,
+  "tags": [
+   "IT",
+   "TI",
+   "AlphaGo",
+   "DeepMind",
+   "Go",
+   "artificial intelligence",
+   "inteligência artificial",
+   "machine learning",
+   "aprendizado de máquina",
+   "neural network",
+   "rede neural",
+   "reinforcement learning",
+   "Lee Sedol"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "alphago",
+  "setTitle": "Move 37",
+  "setSub": {
+   "pt": "AlphaGo contra Lee Sedol, Seul, março de 2016",
+   "en": "AlphaGo vs. Lee Sedol, Seoul, March 2016"
+  },
+  "setSum": {
+   "pt": "Em março de 2016, o programa AlphaGo, da DeepMind, venceu o sul-coreano Lee Sedol, um dos maiores jogadores de go do mundo, por 4 a 1. Especialistas achavam que isso levaria mais uma década. O texto explica por que o go era um desafio tão difícil para computadores, como o AlphaGo aprendeu a jogar e o que o famoso \"lance 37\" revelou sobre criatividade humana e de máquina.",
+   "en": "In March 2016, DeepMind's AlphaGo program beat South Korea's Lee Sedol, one of the greatest Go players in the world, 4–1. Experts had thought this would take another decade. The text explains why Go was such a hard challenge for computers, how AlphaGo learned to play and what the famous \"move 37\" revealed about human and machine creativity."
+  },
+  "year": 2016,
+  "v": "31bbdeb2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "log4shell-a2",
+  "title": "The Bug in Everything",
+  "area": "ti",
+  "icon": "🪵",
+  "color": "#e3edf9",
+  "level": "A2",
+  "part": 1,
+  "order": 721,
+  "tags": [
+   "IT",
+   "TI",
+   "Log4j",
+   "Log4Shell",
+   "vulnerability",
+   "vulnerabilidade",
+   "cybersecurity",
+   "segurança da informação",
+   "open source",
+   "software livre",
+   "Java",
+   "Apache",
+   "patch",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "log4shell",
+  "setTitle": "The Bug in Everything",
+  "setSub": {
+   "pt": "Log4Shell, a falha na biblioteca Log4j (dezembro de 2021)",
+   "en": "Log4Shell, the flaw in the Log4j library (December 2021)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 2021, o mundo descobriu uma falha grave no Log4j, uma pequena biblioteca gratuita de registro de eventos usada em milhões de sistemas Java, de servidores de Minecraft a serviços de nuvem. A vulnerabilidade recebeu nota máxima de gravidade e obrigou empresas do mundo todo a correr para atualizar seus sistemas. O texto explica o que aconteceu e o que o caso revelou sobre o software livre mantido por voluntários.",
+   "en": "In December 2021, the world discovered a serious flaw in Log4j, a small, free logging library used in millions of Java systems, from Minecraft servers to cloud services. The vulnerability received the maximum severity score and forced companies all over the world to rush to update their systems. The text explains what happened and what the case revealed about open-source software maintained by volunteers."
+  },
+  "year": 2021,
+  "v": "b12bbe91",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "first-conditional",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "log4shell-b1",
+  "title": "The Bug in Everything",
+  "area": "ti",
+  "icon": "🪵",
+  "color": "#e3edf9",
+  "level": "B1",
+  "part": 1,
+  "order": 722,
+  "tags": [
+   "IT",
+   "TI",
+   "Log4j",
+   "Log4Shell",
+   "vulnerability",
+   "vulnerabilidade",
+   "cybersecurity",
+   "segurança da informação",
+   "open source",
+   "software livre",
+   "Java",
+   "Apache",
+   "patch",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "log4shell",
+  "setTitle": "The Bug in Everything",
+  "setSub": {
+   "pt": "Log4Shell, a falha na biblioteca Log4j (dezembro de 2021)",
+   "en": "Log4Shell, the flaw in the Log4j library (December 2021)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 2021, o mundo descobriu uma falha grave no Log4j, uma pequena biblioteca gratuita de registro de eventos usada em milhões de sistemas Java, de servidores de Minecraft a serviços de nuvem. A vulnerabilidade recebeu nota máxima de gravidade e obrigou empresas do mundo todo a correr para atualizar seus sistemas. O texto explica o que aconteceu e o que o caso revelou sobre o software livre mantido por voluntários.",
+   "en": "In December 2021, the world discovered a serious flaw in Log4j, a small, free logging library used in millions of Java systems, from Minecraft servers to cloud services. The vulnerability received the maximum severity score and forced companies all over the world to rush to update their systems. The text explains what happened and what the case revealed about open-source software maintained by volunteers."
+  },
+  "year": 2021,
+  "v": "4f4ca7bc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "log4shell-b2",
+  "title": "The Bug in Everything",
+  "area": "ti",
+  "icon": "🪵",
+  "color": "#e3edf9",
+  "level": "B2",
+  "part": 1,
+  "order": 723,
+  "tags": [
+   "IT",
+   "TI",
+   "Log4j",
+   "Log4Shell",
+   "vulnerability",
+   "vulnerabilidade",
+   "cybersecurity",
+   "segurança da informação",
+   "open source",
+   "software livre",
+   "Java",
+   "Apache",
+   "patch",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "log4shell",
+  "setTitle": "The Bug in Everything",
+  "setSub": {
+   "pt": "Log4Shell, a falha na biblioteca Log4j (dezembro de 2021)",
+   "en": "Log4Shell, the flaw in the Log4j library (December 2021)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 2021, o mundo descobriu uma falha grave no Log4j, uma pequena biblioteca gratuita de registro de eventos usada em milhões de sistemas Java, de servidores de Minecraft a serviços de nuvem. A vulnerabilidade recebeu nota máxima de gravidade e obrigou empresas do mundo todo a correr para atualizar seus sistemas. O texto explica o que aconteceu e o que o caso revelou sobre o software livre mantido por voluntários.",
+   "en": "In December 2021, the world discovered a serious flaw in Log4j, a small, free logging library used in millions of Java systems, from Minecraft servers to cloud services. The vulnerability received the maximum severity score and forced companies all over the world to rush to update their systems. The text explains what happened and what the case revealed about open-source software maintained by volunteers."
+  },
+  "year": 2021,
+  "v": "7a547276",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "log4shell-c1",
+  "title": "The Bug in Everything",
+  "area": "ti",
+  "icon": "🪵",
+  "color": "#e3edf9",
+  "level": "C1",
+  "part": 1,
+  "order": 724,
+  "tags": [
+   "IT",
+   "TI",
+   "Log4j",
+   "Log4Shell",
+   "vulnerability",
+   "vulnerabilidade",
+   "cybersecurity",
+   "segurança da informação",
+   "open source",
+   "software livre",
+   "Java",
+   "Apache",
+   "patch",
+   "supply chain"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "log4shell",
+  "setTitle": "The Bug in Everything",
+  "setSub": {
+   "pt": "Log4Shell, a falha na biblioteca Log4j (dezembro de 2021)",
+   "en": "Log4Shell, the flaw in the Log4j library (December 2021)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 2021, o mundo descobriu uma falha grave no Log4j, uma pequena biblioteca gratuita de registro de eventos usada em milhões de sistemas Java, de servidores de Minecraft a serviços de nuvem. A vulnerabilidade recebeu nota máxima de gravidade e obrigou empresas do mundo todo a correr para atualizar seus sistemas. O texto explica o que aconteceu e o que o caso revelou sobre o software livre mantido por voluntários.",
+   "en": "In December 2021, the world discovered a serious flaw in Log4j, a small, free logging library used in millions of Java systems, from Minecraft servers to cloud services. The vulnerability received the maximum severity score and forced companies all over the world to rush to update their systems. The text explains what happened and what the case revealed about open-source software maintained by volunteers."
+  },
+  "year": 2021,
+  "v": "d712be20",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
