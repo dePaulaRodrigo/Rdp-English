@@ -18470,5 +18470,761 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "gdpr-lgpd-a2",
+  "title": "Your Data, Your Rules",
+  "area": "advocacia",
+  "icon": "🔒",
+  "color": "#efe9f7",
+  "level": "A2",
+  "part": 1,
+  "order": 641,
+  "tags": [
+   "law",
+   "direito",
+   "GDPR",
+   "LGPD",
+   "data protection",
+   "proteção de dados",
+   "privacy",
+   "privacidade",
+   "personal data",
+   "dados pessoais",
+   "ANPD",
+   "consent",
+   "consentimento",
+   "compliance"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gdpr-lgpd",
+  "setTitle": "Your Data, Your Rules",
+  "setSub": {
+   "pt": "O GDPR europeu (2018) e a LGPD brasileira (2020)",
+   "en": "Europe's GDPR (2018) and Brazil's LGPD (2020)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2018, o Regulamento Geral sobre a Proteção de Dados (GDPR) passou a valer na União Europeia e mudou a forma como empresas do mundo todo tratam dados pessoais. O Brasil seguiu o modelo com a LGPD, em vigor desde 2020. O texto explica os princípios das duas leis, os direitos dos titulares, as multas e o que mudou na prática para empresas e advogados.",
+   "en": "In May 2018, the General Data Protection Regulation (GDPR) came into force in the European Union and changed the way companies all over the world handle personal data. Brazil followed the model with the LGPD, in force since 2020. The text explains the principles of both laws, the rights of data subjects, the fines and what changed in practice for companies and lawyers."
+  },
+  "year": 2018,
+  "v": "e970e654",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "must-can",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "gdpr-lgpd-b1",
+  "title": "Your Data, Your Rules",
+  "area": "advocacia",
+  "icon": "🔒",
+  "color": "#efe9f7",
+  "level": "B1",
+  "part": 1,
+  "order": 642,
+  "tags": [
+   "law",
+   "direito",
+   "GDPR",
+   "LGPD",
+   "data protection",
+   "proteção de dados",
+   "privacy",
+   "privacidade",
+   "personal data",
+   "dados pessoais",
+   "ANPD",
+   "consent",
+   "consentimento",
+   "compliance"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gdpr-lgpd",
+  "setTitle": "Your Data, Your Rules",
+  "setSub": {
+   "pt": "O GDPR europeu (2018) e a LGPD brasileira (2020)",
+   "en": "Europe's GDPR (2018) and Brazil's LGPD (2020)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2018, o Regulamento Geral sobre a Proteção de Dados (GDPR) passou a valer na União Europeia e mudou a forma como empresas do mundo todo tratam dados pessoais. O Brasil seguiu o modelo com a LGPD, em vigor desde 2020. O texto explica os princípios das duas leis, os direitos dos titulares, as multas e o que mudou na prática para empresas e advogados.",
+   "en": "In May 2018, the General Data Protection Regulation (GDPR) came into force in the European Union and changed the way companies all over the world handle personal data. Brazil followed the model with the LGPD, in force since 2020. The text explains the principles of both laws, the rights of data subjects, the fines and what changed in practice for companies and lawyers."
+  },
+  "year": 2018,
+  "v": "80bae0ed",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "gdpr-lgpd-b2",
+  "title": "Your Data, Your Rules",
+  "area": "advocacia",
+  "icon": "🔒",
+  "color": "#efe9f7",
+  "level": "B2",
+  "part": 1,
+  "order": 643,
+  "tags": [
+   "law",
+   "direito",
+   "GDPR",
+   "LGPD",
+   "data protection",
+   "proteção de dados",
+   "privacy",
+   "privacidade",
+   "personal data",
+   "dados pessoais",
+   "ANPD",
+   "consent",
+   "consentimento",
+   "compliance"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gdpr-lgpd",
+  "setTitle": "Your Data, Your Rules",
+  "setSub": {
+   "pt": "O GDPR europeu (2018) e a LGPD brasileira (2020)",
+   "en": "Europe's GDPR (2018) and Brazil's LGPD (2020)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2018, o Regulamento Geral sobre a Proteção de Dados (GDPR) passou a valer na União Europeia e mudou a forma como empresas do mundo todo tratam dados pessoais. O Brasil seguiu o modelo com a LGPD, em vigor desde 2020. O texto explica os princípios das duas leis, os direitos dos titulares, as multas e o que mudou na prática para empresas e advogados.",
+   "en": "In May 2018, the General Data Protection Regulation (GDPR) came into force in the European Union and changed the way companies all over the world handle personal data. Brazil followed the model with the LGPD, in force since 2020. The text explains the principles of both laws, the rights of data subjects, the fines and what changed in practice for companies and lawyers."
+  },
+  "year": 2018,
+  "v": "1f24bad8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "gdpr-lgpd-c1",
+  "title": "Your Data, Your Rules",
+  "area": "advocacia",
+  "icon": "🔒",
+  "color": "#efe9f7",
+  "level": "C1",
+  "part": 1,
+  "order": 644,
+  "tags": [
+   "law",
+   "direito",
+   "GDPR",
+   "LGPD",
+   "data protection",
+   "proteção de dados",
+   "privacy",
+   "privacidade",
+   "personal data",
+   "dados pessoais",
+   "ANPD",
+   "consent",
+   "consentimento",
+   "compliance"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gdpr-lgpd",
+  "setTitle": "Your Data, Your Rules",
+  "setSub": {
+   "pt": "O GDPR europeu (2018) e a LGPD brasileira (2020)",
+   "en": "Europe's GDPR (2018) and Brazil's LGPD (2020)"
+  },
+  "setSum": {
+   "pt": "Em maio de 2018, o Regulamento Geral sobre a Proteção de Dados (GDPR) passou a valer na União Europeia e mudou a forma como empresas do mundo todo tratam dados pessoais. O Brasil seguiu o modelo com a LGPD, em vigor desde 2020. O texto explica os princípios das duas leis, os direitos dos titulares, as multas e o que mudou na prática para empresas e advogados.",
+   "en": "In May 2018, the General Data Protection Regulation (GDPR) came into force in the European Union and changed the way companies all over the world handle personal data. Brazil followed the model with the LGPD, in force since 2020. The text explains the principles of both laws, the rights of data subjects, the fines and what changed in practice for companies and lawyers."
+  },
+  "year": 2018,
+  "v": "cd137fae",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "google-oracle-a2",
+  "title": "Eleven Thousand Lines",
+  "area": "advocacia",
+  "icon": "☕",
+  "color": "#efe9f7",
+  "level": "A2",
+  "part": 1,
+  "order": 651,
+  "tags": [
+   "law",
+   "direito",
+   "copyright",
+   "direitos autorais",
+   "fair use",
+   "uso justo",
+   "Supreme Court",
+   "Suprema Corte",
+   "Google",
+   "Oracle",
+   "Java",
+   "Android",
+   "API",
+   "software"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "google-oracle",
+  "setTitle": "Eleven Thousand Lines",
+  "setSub": {
+   "pt": "Google v. Oracle (2021): código, direitos autorais e uso justo",
+   "en": "Google v. Oracle (2021): code, copyright and fair use"
+  },
+  "setSum": {
+   "pt": "Para criar o Android, o Google copiou cerca de 11.500 linhas de código da plataforma Java, então pertencente à Oracle. Depois de mais de dez anos de disputa e de um pedido de bilhões de dólares, a Suprema Corte dos EUA decidiu em 2021 que a cópia foi uso justo (fair use). O texto explica o que é uma API, como o caso foi julgado e por que a decisão importa para todo o setor de software.",
+   "en": "To build Android, Google copied about 11,500 lines of code from the Java platform, then owned by Oracle. After more than ten years of litigation and a claim worth billions of dollars, the US Supreme Court ruled in 2021 that the copying was fair use. The text explains what an API is, how the case was decided and why the decision matters to the whole software industry."
+  },
+  "year": 2021,
+  "v": "f6052e0a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-simple",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "google-oracle-b1",
+  "title": "Eleven Thousand Lines",
+  "area": "advocacia",
+  "icon": "☕",
+  "color": "#efe9f7",
+  "level": "B1",
+  "part": 1,
+  "order": 652,
+  "tags": [
+   "law",
+   "direito",
+   "copyright",
+   "direitos autorais",
+   "fair use",
+   "uso justo",
+   "Supreme Court",
+   "Suprema Corte",
+   "Google",
+   "Oracle",
+   "Java",
+   "Android",
+   "API",
+   "software"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "google-oracle",
+  "setTitle": "Eleven Thousand Lines",
+  "setSub": {
+   "pt": "Google v. Oracle (2021): código, direitos autorais e uso justo",
+   "en": "Google v. Oracle (2021): code, copyright and fair use"
+  },
+  "setSum": {
+   "pt": "Para criar o Android, o Google copiou cerca de 11.500 linhas de código da plataforma Java, então pertencente à Oracle. Depois de mais de dez anos de disputa e de um pedido de bilhões de dólares, a Suprema Corte dos EUA decidiu em 2021 que a cópia foi uso justo (fair use). O texto explica o que é uma API, como o caso foi julgado e por que a decisão importa para todo o setor de software.",
+   "en": "To build Android, Google copied about 11,500 lines of code from the Java platform, then owned by Oracle. After more than ten years of litigation and a claim worth billions of dollars, the US Supreme Court ruled in 2021 that the copying was fair use. The text explains what an API is, how the case was decided and why the decision matters to the whole software industry."
+  },
+  "year": 2021,
+  "v": "5f6adb4d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "google-oracle-b2",
+  "title": "Eleven Thousand Lines",
+  "area": "advocacia",
+  "icon": "☕",
+  "color": "#efe9f7",
+  "level": "B2",
+  "part": 1,
+  "order": 653,
+  "tags": [
+   "law",
+   "direito",
+   "copyright",
+   "direitos autorais",
+   "fair use",
+   "uso justo",
+   "Supreme Court",
+   "Suprema Corte",
+   "Google",
+   "Oracle",
+   "Java",
+   "Android",
+   "API",
+   "software"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "google-oracle",
+  "setTitle": "Eleven Thousand Lines",
+  "setSub": {
+   "pt": "Google v. Oracle (2021): código, direitos autorais e uso justo",
+   "en": "Google v. Oracle (2021): code, copyright and fair use"
+  },
+  "setSum": {
+   "pt": "Para criar o Android, o Google copiou cerca de 11.500 linhas de código da plataforma Java, então pertencente à Oracle. Depois de mais de dez anos de disputa e de um pedido de bilhões de dólares, a Suprema Corte dos EUA decidiu em 2021 que a cópia foi uso justo (fair use). O texto explica o que é uma API, como o caso foi julgado e por que a decisão importa para todo o setor de software.",
+   "en": "To build Android, Google copied about 11,500 lines of code from the Java platform, then owned by Oracle. After more than ten years of litigation and a claim worth billions of dollars, the US Supreme Court ruled in 2021 that the copying was fair use. The text explains what an API is, how the case was decided and why the decision matters to the whole software industry."
+  },
+  "year": 2021,
+  "v": "dc655a48",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "google-oracle-c1",
+  "title": "Eleven Thousand Lines",
+  "area": "advocacia",
+  "icon": "☕",
+  "color": "#efe9f7",
+  "level": "C1",
+  "part": 1,
+  "order": 654,
+  "tags": [
+   "law",
+   "direito",
+   "copyright",
+   "direitos autorais",
+   "fair use",
+   "uso justo",
+   "Supreme Court",
+   "Suprema Corte",
+   "Google",
+   "Oracle",
+   "Java",
+   "Android",
+   "API",
+   "software"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "google-oracle",
+  "setTitle": "Eleven Thousand Lines",
+  "setSub": {
+   "pt": "Google v. Oracle (2021): código, direitos autorais e uso justo",
+   "en": "Google v. Oracle (2021): code, copyright and fair use"
+  },
+  "setSum": {
+   "pt": "Para criar o Android, o Google copiou cerca de 11.500 linhas de código da plataforma Java, então pertencente à Oracle. Depois de mais de dez anos de disputa e de um pedido de bilhões de dólares, a Suprema Corte dos EUA decidiu em 2021 que a cópia foi uso justo (fair use). O texto explica o que é uma API, como o caso foi julgado e por que a decisão importa para todo o setor de software.",
+   "en": "To build Android, Google copied about 11,500 lines of code from the Java platform, then owned by Oracle. After more than ten years of litigation and a claim worth billions of dollars, the US Supreme Court ruled in 2021 that the copying was fair use. The text explains what an API is, how the case was decided and why the decision matters to the whole software industry."
+  },
+  "year": 2021,
+  "v": "7f9b6c83",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eu-ai-act-a2",
+  "title": "Rules for Machines",
+  "area": "advocacia",
+  "icon": "🤖",
+  "color": "#efe9f7",
+  "level": "A2",
+  "part": 1,
+  "order": 661,
+  "tags": [
+   "law",
+   "direito",
+   "AI Act",
+   "artificial intelligence",
+   "inteligência artificial",
+   "regulation",
+   "regulação",
+   "European Union",
+   "União Europeia",
+   "risk",
+   "risco",
+   "compliance",
+   "chatbot",
+   "deepfake"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eu-ai-act",
+  "setTitle": "Rules for Machines",
+  "setSub": {
+   "pt": "A Lei de IA da União Europeia (2024) e a regulação por nível de risco",
+   "en": "The EU Artificial Intelligence Act (2024) and risk-based regulation"
+  },
+  "setSum": {
+   "pt": "Em agosto de 2024 entrou em vigor a primeira lei ampla sobre inteligência artificial do mundo: o AI Act da União Europeia. Em vez de tratar toda IA do mesmo jeito, a lei classifica os sistemas por nível de risco, proíbe alguns usos e impõe obrigações pesadas a outros. O texto explica essa lógica, o cronograma de aplicação, já adiado em parte, e o debate entre proteger direitos e não frear a inovação.",
+   "en": "In August 2024, the world's first broad law on artificial intelligence came into force: the European Union's AI Act. Instead of treating all AI the same way, the law classifies systems by level of risk, bans some uses and imposes heavy obligations on others. The text explains this logic, the timetable for applying the law, already partly postponed, and the debate between protecting rights and not slowing down innovation."
+  },
+  "year": 2024,
+  "v": "fce37c35",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "passive",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eu-ai-act-b1",
+  "title": "Rules for Machines",
+  "area": "advocacia",
+  "icon": "🤖",
+  "color": "#efe9f7",
+  "level": "B1",
+  "part": 1,
+  "order": 662,
+  "tags": [
+   "law",
+   "direito",
+   "AI Act",
+   "artificial intelligence",
+   "inteligência artificial",
+   "regulation",
+   "regulação",
+   "European Union",
+   "União Europeia",
+   "risk",
+   "risco",
+   "compliance",
+   "chatbot",
+   "deepfake"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eu-ai-act",
+  "setTitle": "Rules for Machines",
+  "setSub": {
+   "pt": "A Lei de IA da União Europeia (2024) e a regulação por nível de risco",
+   "en": "The EU Artificial Intelligence Act (2024) and risk-based regulation"
+  },
+  "setSum": {
+   "pt": "Em agosto de 2024 entrou em vigor a primeira lei ampla sobre inteligência artificial do mundo: o AI Act da União Europeia. Em vez de tratar toda IA do mesmo jeito, a lei classifica os sistemas por nível de risco, proíbe alguns usos e impõe obrigações pesadas a outros. O texto explica essa lógica, o cronograma de aplicação, já adiado em parte, e o debate entre proteger direitos e não frear a inovação.",
+   "en": "In August 2024, the world's first broad law on artificial intelligence came into force: the European Union's AI Act. Instead of treating all AI the same way, the law classifies systems by level of risk, bans some uses and imposes heavy obligations on others. The text explains this logic, the timetable for applying the law, already partly postponed, and the debate between protecting rights and not slowing down innovation."
+  },
+  "year": 2024,
+  "v": "f0fe3a24",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "eu-ai-act-b2",
+  "title": "Rules for Machines",
+  "area": "advocacia",
+  "icon": "🤖",
+  "color": "#efe9f7",
+  "level": "B2",
+  "part": 1,
+  "order": 663,
+  "tags": [
+   "law",
+   "direito",
+   "AI Act",
+   "artificial intelligence",
+   "inteligência artificial",
+   "regulation",
+   "regulação",
+   "European Union",
+   "União Europeia",
+   "risk",
+   "risco",
+   "compliance",
+   "chatbot",
+   "deepfake"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eu-ai-act",
+  "setTitle": "Rules for Machines",
+  "setSub": {
+   "pt": "A Lei de IA da União Europeia (2024) e a regulação por nível de risco",
+   "en": "The EU Artificial Intelligence Act (2024) and risk-based regulation"
+  },
+  "setSum": {
+   "pt": "Em agosto de 2024 entrou em vigor a primeira lei ampla sobre inteligência artificial do mundo: o AI Act da União Europeia. Em vez de tratar toda IA do mesmo jeito, a lei classifica os sistemas por nível de risco, proíbe alguns usos e impõe obrigações pesadas a outros. O texto explica essa lógica, o cronograma de aplicação, já adiado em parte, e o debate entre proteger direitos e não frear a inovação.",
+   "en": "In August 2024, the world's first broad law on artificial intelligence came into force: the European Union's AI Act. Instead of treating all AI the same way, the law classifies systems by level of risk, bans some uses and imposes heavy obligations on others. The text explains this logic, the timetable for applying the law, already partly postponed, and the debate between protecting rights and not slowing down innovation."
+  },
+  "year": 2024,
+  "v": "f655bd22",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eu-ai-act-c1",
+  "title": "Rules for Machines",
+  "area": "advocacia",
+  "icon": "🤖",
+  "color": "#efe9f7",
+  "level": "C1",
+  "part": 1,
+  "order": 664,
+  "tags": [
+   "law",
+   "direito",
+   "AI Act",
+   "artificial intelligence",
+   "inteligência artificial",
+   "regulation",
+   "regulação",
+   "European Union",
+   "União Europeia",
+   "risk",
+   "risco",
+   "compliance",
+   "chatbot",
+   "deepfake"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eu-ai-act",
+  "setTitle": "Rules for Machines",
+  "setSub": {
+   "pt": "A Lei de IA da União Europeia (2024) e a regulação por nível de risco",
+   "en": "The EU Artificial Intelligence Act (2024) and risk-based regulation"
+  },
+  "setSum": {
+   "pt": "Em agosto de 2024 entrou em vigor a primeira lei ampla sobre inteligência artificial do mundo: o AI Act da União Europeia. Em vez de tratar toda IA do mesmo jeito, a lei classifica os sistemas por nível de risco, proíbe alguns usos e impõe obrigações pesadas a outros. O texto explica essa lógica, o cronograma de aplicação, já adiado em parte, e o debate entre proteger direitos e não frear a inovação.",
+   "en": "In August 2024, the world's first broad law on artificial intelligence came into force: the European Union's AI Act. Instead of treating all AI the same way, the law classifies systems by level of risk, bans some uses and imposes heavy obligations on others. The text explains this logic, the timetable for applying the law, already partly postponed, and the debate between protecting rights and not slowing down innovation."
+  },
+  "year": 2024,
+  "v": "3c92b634",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
