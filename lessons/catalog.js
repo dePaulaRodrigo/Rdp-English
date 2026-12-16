@@ -24566,5 +24566,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "ice-bucket-a2",
+  "title": "A Bucket of Ice Water",
+  "area": "marketing",
+  "icon": "🧊",
+  "color": "#fbe9e4",
+  "level": "A2",
+  "part": 1,
+  "order": 881,
+  "tags": [
+   "marketing",
+   "viral marketing",
+   "marketing viral",
+   "social media",
+   "redes sociais",
+   "Ice Bucket Challenge",
+   "fundraising",
+   "arrecadação",
+   "nonprofit",
+   "ONG",
+   "awareness",
+   "conscientização",
+   "user-generated content",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ice-bucket",
+  "setTitle": "A Bucket of Ice Water",
+  "setSub": {
+   "pt": "O Desafio do Balde de Gelo (2014): como uma brincadeira virou campanha global",
+   "en": "The Ice Bucket Challenge (2014): how a dare became a global campaign"
+  },
+  "setSum": {
+   "pt": "No verão de 2014, mais de 17 milhões de pessoas jogaram um balde de água gelada na cabeça, gravaram um vídeo e desafiaram amigos a fazer o mesmo ou doar para a pesquisa sobre a ELA, uma doença grave e pouco conhecida. Em oito semanas, a principal associação americana da doença recebeu 115 milhões de dólares. O texto explica por que a campanha se espalhou tão rápido e o que o marketing aprendeu com ela.",
+   "en": "In the summer of 2014, more than 17 million people poured a bucket of ice water over their heads, recorded a video and challenged friends to do the same or donate to research on ALS, a serious and little-known disease. In eight weeks, the main American association for the disease received 115 million dollars. The text explains why the campaign spread so fast and what marketing learned from it."
+  },
+  "year": 2014,
+  "v": "01cbc85c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "or-and-but",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ice-bucket-b1",
+  "title": "A Bucket of Ice Water",
+  "area": "marketing",
+  "icon": "🧊",
+  "color": "#fbe9e4",
+  "level": "B1",
+  "part": 1,
+  "order": 882,
+  "tags": [
+   "marketing",
+   "viral marketing",
+   "marketing viral",
+   "social media",
+   "redes sociais",
+   "Ice Bucket Challenge",
+   "fundraising",
+   "arrecadação",
+   "nonprofit",
+   "ONG",
+   "awareness",
+   "conscientização",
+   "user-generated content",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ice-bucket",
+  "setTitle": "A Bucket of Ice Water",
+  "setSub": {
+   "pt": "O Desafio do Balde de Gelo (2014): como uma brincadeira virou campanha global",
+   "en": "The Ice Bucket Challenge (2014): how a dare became a global campaign"
+  },
+  "setSum": {
+   "pt": "No verão de 2014, mais de 17 milhões de pessoas jogaram um balde de água gelada na cabeça, gravaram um vídeo e desafiaram amigos a fazer o mesmo ou doar para a pesquisa sobre a ELA, uma doença grave e pouco conhecida. Em oito semanas, a principal associação americana da doença recebeu 115 milhões de dólares. O texto explica por que a campanha se espalhou tão rápido e o que o marketing aprendeu com ela.",
+   "en": "In the summer of 2014, more than 17 million people poured a bucket of ice water over their heads, recorded a video and challenged friends to do the same or donate to research on ALS, a serious and little-known disease. In eight weeks, the main American association for the disease received 115 million dollars. The text explains why the campaign spread so fast and what marketing learned from it."
+  },
+  "year": 2014,
+  "v": "e10e2490",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "ice-bucket-b2",
+  "title": "A Bucket of Ice Water",
+  "area": "marketing",
+  "icon": "🧊",
+  "color": "#fbe9e4",
+  "level": "B2",
+  "part": 1,
+  "order": 883,
+  "tags": [
+   "marketing",
+   "viral marketing",
+   "marketing viral",
+   "social media",
+   "redes sociais",
+   "Ice Bucket Challenge",
+   "fundraising",
+   "arrecadação",
+   "nonprofit",
+   "ONG",
+   "awareness",
+   "conscientização",
+   "user-generated content",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ice-bucket",
+  "setTitle": "A Bucket of Ice Water",
+  "setSub": {
+   "pt": "O Desafio do Balde de Gelo (2014): como uma brincadeira virou campanha global",
+   "en": "The Ice Bucket Challenge (2014): how a dare became a global campaign"
+  },
+  "setSum": {
+   "pt": "No verão de 2014, mais de 17 milhões de pessoas jogaram um balde de água gelada na cabeça, gravaram um vídeo e desafiaram amigos a fazer o mesmo ou doar para a pesquisa sobre a ELA, uma doença grave e pouco conhecida. Em oito semanas, a principal associação americana da doença recebeu 115 milhões de dólares. O texto explica por que a campanha se espalhou tão rápido e o que o marketing aprendeu com ela.",
+   "en": "In the summer of 2014, more than 17 million people poured a bucket of ice water over their heads, recorded a video and challenged friends to do the same or donate to research on ALS, a serious and little-known disease. In eight weeks, the main American association for the disease received 115 million dollars. The text explains why the campaign spread so fast and what marketing learned from it."
+  },
+  "year": 2014,
+  "v": "44639b6b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ice-bucket-c1",
+  "title": "A Bucket of Ice Water",
+  "area": "marketing",
+  "icon": "🧊",
+  "color": "#fbe9e4",
+  "level": "C1",
+  "part": 1,
+  "order": 884,
+  "tags": [
+   "marketing",
+   "viral marketing",
+   "marketing viral",
+   "social media",
+   "redes sociais",
+   "Ice Bucket Challenge",
+   "fundraising",
+   "arrecadação",
+   "nonprofit",
+   "ONG",
+   "awareness",
+   "conscientização",
+   "user-generated content",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ice-bucket",
+  "setTitle": "A Bucket of Ice Water",
+  "setSub": {
+   "pt": "O Desafio do Balde de Gelo (2014): como uma brincadeira virou campanha global",
+   "en": "The Ice Bucket Challenge (2014): how a dare became a global campaign"
+  },
+  "setSum": {
+   "pt": "No verão de 2014, mais de 17 milhões de pessoas jogaram um balde de água gelada na cabeça, gravaram um vídeo e desafiaram amigos a fazer o mesmo ou doar para a pesquisa sobre a ELA, uma doença grave e pouco conhecida. Em oito semanas, a principal associação americana da doença recebeu 115 milhões de dólares. O texto explica por que a campanha se espalhou tão rápido e o que o marketing aprendeu com ela.",
+   "en": "In the summer of 2014, more than 17 million people poured a bucket of ice water over their heads, recorded a video and challenged friends to do the same or donate to research on ALS, a serious and little-known disease. In eight weeks, the main American association for the disease received 115 million dollars. The text explains why the campaign spread so fast and what marketing learned from it."
+  },
+  "year": 2014,
+  "v": "50561993",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spotify-wrapped-a2",
+  "title": "Your Year, Wrapped",
+  "area": "marketing",
+  "icon": "🎁",
+  "color": "#fbe9e4",
+  "level": "A2",
+  "part": 1,
+  "order": 891,
+  "tags": [
+   "marketing",
+   "Spotify",
+   "Wrapped",
+   "data",
+   "dados",
+   "personalization",
+   "personalização",
+   "social media",
+   "redes sociais",
+   "brand",
+   "marca",
+   "user-generated content",
+   "streaming",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-wrapped",
+  "setTitle": "Your Year, Wrapped",
+  "setSub": {
+   "pt": "Spotify Wrapped: dados pessoais transformados em campanha anual (desde 2016)",
+   "en": "Spotify Wrapped: personal data turned into a yearly campaign (since 2016)"
+  },
+  "setSum": {
+   "pt": "Todo início de dezembro, milhões de pessoas compartilham nas redes as músicas e os artistas que mais ouviram no ano. É o Spotify Wrapped, lançado com esse nome em 2016. A campanha transforma os dados de cada usuário numa história pessoal e faz dos próprios clientes a principal propaganda da marca. O texto explica como a ideia evoluiu, por que funciona e por que concorrentes passaram a copiá-la.",
+   "en": "Every early December, millions of people share on social media the songs and artists they listened to most during the year. This is Spotify Wrapped, launched under that name in 2016. The campaign turns each user's data into a personal story and makes customers themselves the brand's main advertising. The text explains how the idea evolved, why it works and why competitors started copying it."
+  },
+  "year": 2016,
+  "v": "d909d81d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "present-simple-3rd",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spotify-wrapped-b1",
+  "title": "Your Year, Wrapped",
+  "area": "marketing",
+  "icon": "🎁",
+  "color": "#fbe9e4",
+  "level": "B1",
+  "part": 1,
+  "order": 892,
+  "tags": [
+   "marketing",
+   "Spotify",
+   "Wrapped",
+   "data",
+   "dados",
+   "personalization",
+   "personalização",
+   "social media",
+   "redes sociais",
+   "brand",
+   "marca",
+   "user-generated content",
+   "streaming",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-wrapped",
+  "setTitle": "Your Year, Wrapped",
+  "setSub": {
+   "pt": "Spotify Wrapped: dados pessoais transformados em campanha anual (desde 2016)",
+   "en": "Spotify Wrapped: personal data turned into a yearly campaign (since 2016)"
+  },
+  "setSum": {
+   "pt": "Todo início de dezembro, milhões de pessoas compartilham nas redes as músicas e os artistas que mais ouviram no ano. É o Spotify Wrapped, lançado com esse nome em 2016. A campanha transforma os dados de cada usuário numa história pessoal e faz dos próprios clientes a principal propaganda da marca. O texto explica como a ideia evoluiu, por que funciona e por que concorrentes passaram a copiá-la.",
+   "en": "Every early December, millions of people share on social media the songs and artists they listened to most during the year. This is Spotify Wrapped, launched under that name in 2016. The campaign turns each user's data into a personal story and makes customers themselves the brand's main advertising. The text explains how the idea evolved, why it works and why competitors started copying it."
+  },
+  "year": 2016,
+  "v": "9b0a5e52",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "spotify-wrapped-b2",
+  "title": "Your Year, Wrapped",
+  "area": "marketing",
+  "icon": "🎁",
+  "color": "#fbe9e4",
+  "level": "B2",
+  "part": 1,
+  "order": 893,
+  "tags": [
+   "marketing",
+   "Spotify",
+   "Wrapped",
+   "data",
+   "dados",
+   "personalization",
+   "personalização",
+   "social media",
+   "redes sociais",
+   "brand",
+   "marca",
+   "user-generated content",
+   "streaming",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-wrapped",
+  "setTitle": "Your Year, Wrapped",
+  "setSub": {
+   "pt": "Spotify Wrapped: dados pessoais transformados em campanha anual (desde 2016)",
+   "en": "Spotify Wrapped: personal data turned into a yearly campaign (since 2016)"
+  },
+  "setSum": {
+   "pt": "Todo início de dezembro, milhões de pessoas compartilham nas redes as músicas e os artistas que mais ouviram no ano. É o Spotify Wrapped, lançado com esse nome em 2016. A campanha transforma os dados de cada usuário numa história pessoal e faz dos próprios clientes a principal propaganda da marca. O texto explica como a ideia evoluiu, por que funciona e por que concorrentes passaram a copiá-la.",
+   "en": "Every early December, millions of people share on social media the songs and artists they listened to most during the year. This is Spotify Wrapped, launched under that name in 2016. The campaign turns each user's data into a personal story and makes customers themselves the brand's main advertising. The text explains how the idea evolved, why it works and why competitors started copying it."
+  },
+  "year": 2016,
+  "v": "047de6a5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "spotify-wrapped-c1",
+  "title": "Your Year, Wrapped",
+  "area": "marketing",
+  "icon": "🎁",
+  "color": "#fbe9e4",
+  "level": "C1",
+  "part": 1,
+  "order": 894,
+  "tags": [
+   "marketing",
+   "Spotify",
+   "Wrapped",
+   "data",
+   "dados",
+   "personalization",
+   "personalização",
+   "social media",
+   "redes sociais",
+   "brand",
+   "marca",
+   "user-generated content",
+   "streaming",
+   "campaign",
+   "campanha"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "spotify-wrapped",
+  "setTitle": "Your Year, Wrapped",
+  "setSub": {
+   "pt": "Spotify Wrapped: dados pessoais transformados em campanha anual (desde 2016)",
+   "en": "Spotify Wrapped: personal data turned into a yearly campaign (since 2016)"
+  },
+  "setSum": {
+   "pt": "Todo início de dezembro, milhões de pessoas compartilham nas redes as músicas e os artistas que mais ouviram no ano. É o Spotify Wrapped, lançado com esse nome em 2016. A campanha transforma os dados de cada usuário numa história pessoal e faz dos próprios clientes a principal propaganda da marca. O texto explica como a ideia evoluiu, por que funciona e por que concorrentes passaram a copiá-la.",
+   "en": "Every early December, millions of people share on social media the songs and artists they listened to most during the year. This is Spotify Wrapped, launched under that name in 2016. The campaign turns each user's data into a personal story and makes customers themselves the brand's main advertising. The text explains how the idea evolved, why it works and why competitors started copying it."
+  },
+  "year": 2016,
+  "v": "99e3f830",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "oreo-blackout-a2",
+  "title": "Dunk in the Dark",
+  "area": "marketing",
+  "icon": "🍪",
+  "color": "#fbe9e4",
+  "level": "A2",
+  "part": 1,
+  "order": 901,
+  "tags": [
+   "marketing",
+   "real-time marketing",
+   "marketing em tempo real",
+   "Oreo",
+   "Super Bowl",
+   "social media",
+   "redes sociais",
+   "Twitter",
+   "advertising",
+   "publicidade",
+   "brand",
+   "marca",
+   "agency",
+   "agência",
+   "creativity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "oreo-blackout",
+  "setTitle": "Dunk in the Dark",
+  "setSub": {
+   "pt": "O tuíte da Oreo no apagão do Super Bowl (2013) e o marketing em tempo real",
+   "en": "Oreo's Super Bowl blackout tweet (2013) and real-time marketing"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2013, as luzes do estádio se apagaram no meio do Super Bowl, a final do futebol americano. Em cerca de dez minutos, a Oreo publicou uma imagem simples com a frase \"You can still dunk in the dark\" (ainda dá para molhar no escuro). O tuíte foi compartilhado milhares de vezes e virou símbolo do \"marketing em tempo real\". O texto explica como a equipe conseguiu reagir tão rápido e por que copiar a fórmula se mostrou difícil.",
+   "en": "In February 2013, the stadium lights went out in the middle of the Super Bowl, the American football final. In about ten minutes, Oreo posted a simple image with the line \"You can still dunk in the dark\". The tweet was shared thousands of times and became a symbol of \"real-time marketing\". The text explains how the team was able to react so quickly and why copying the formula proved difficult."
+  },
+  "year": 2013,
+  "v": "46fe8327",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-continuous",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "oreo-blackout-b1",
+  "title": "Dunk in the Dark",
+  "area": "marketing",
+  "icon": "🍪",
+  "color": "#fbe9e4",
+  "level": "B1",
+  "part": 1,
+  "order": 902,
+  "tags": [
+   "marketing",
+   "real-time marketing",
+   "marketing em tempo real",
+   "Oreo",
+   "Super Bowl",
+   "social media",
+   "redes sociais",
+   "Twitter",
+   "advertising",
+   "publicidade",
+   "brand",
+   "marca",
+   "agency",
+   "agência",
+   "creativity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "oreo-blackout",
+  "setTitle": "Dunk in the Dark",
+  "setSub": {
+   "pt": "O tuíte da Oreo no apagão do Super Bowl (2013) e o marketing em tempo real",
+   "en": "Oreo's Super Bowl blackout tweet (2013) and real-time marketing"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2013, as luzes do estádio se apagaram no meio do Super Bowl, a final do futebol americano. Em cerca de dez minutos, a Oreo publicou uma imagem simples com a frase \"You can still dunk in the dark\" (ainda dá para molhar no escuro). O tuíte foi compartilhado milhares de vezes e virou símbolo do \"marketing em tempo real\". O texto explica como a equipe conseguiu reagir tão rápido e por que copiar a fórmula se mostrou difícil.",
+   "en": "In February 2013, the stadium lights went out in the middle of the Super Bowl, the American football final. In about ten minutes, Oreo posted a simple image with the line \"You can still dunk in the dark\". The tweet was shared thousands of times and became a symbol of \"real-time marketing\". The text explains how the team was able to react so quickly and why copying the formula proved difficult."
+  },
+  "year": 2013,
+  "v": "865f684c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "oreo-blackout-b2",
+  "title": "Dunk in the Dark",
+  "area": "marketing",
+  "icon": "🍪",
+  "color": "#fbe9e4",
+  "level": "B2",
+  "part": 1,
+  "order": 903,
+  "tags": [
+   "marketing",
+   "real-time marketing",
+   "marketing em tempo real",
+   "Oreo",
+   "Super Bowl",
+   "social media",
+   "redes sociais",
+   "Twitter",
+   "advertising",
+   "publicidade",
+   "brand",
+   "marca",
+   "agency",
+   "agência",
+   "creativity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "oreo-blackout",
+  "setTitle": "Dunk in the Dark",
+  "setSub": {
+   "pt": "O tuíte da Oreo no apagão do Super Bowl (2013) e o marketing em tempo real",
+   "en": "Oreo's Super Bowl blackout tweet (2013) and real-time marketing"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2013, as luzes do estádio se apagaram no meio do Super Bowl, a final do futebol americano. Em cerca de dez minutos, a Oreo publicou uma imagem simples com a frase \"You can still dunk in the dark\" (ainda dá para molhar no escuro). O tuíte foi compartilhado milhares de vezes e virou símbolo do \"marketing em tempo real\". O texto explica como a equipe conseguiu reagir tão rápido e por que copiar a fórmula se mostrou difícil.",
+   "en": "In February 2013, the stadium lights went out in the middle of the Super Bowl, the American football final. In about ten minutes, Oreo posted a simple image with the line \"You can still dunk in the dark\". The tweet was shared thousands of times and became a symbol of \"real-time marketing\". The text explains how the team was able to react so quickly and why copying the formula proved difficult."
+  },
+  "year": 2013,
+  "v": "9162c125",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "oreo-blackout-c1",
+  "title": "Dunk in the Dark",
+  "area": "marketing",
+  "icon": "🍪",
+  "color": "#fbe9e4",
+  "level": "C1",
+  "part": 1,
+  "order": 904,
+  "tags": [
+   "marketing",
+   "real-time marketing",
+   "marketing em tempo real",
+   "Oreo",
+   "Super Bowl",
+   "social media",
+   "redes sociais",
+   "Twitter",
+   "advertising",
+   "publicidade",
+   "brand",
+   "marca",
+   "agency",
+   "agência",
+   "creativity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "oreo-blackout",
+  "setTitle": "Dunk in the Dark",
+  "setSub": {
+   "pt": "O tuíte da Oreo no apagão do Super Bowl (2013) e o marketing em tempo real",
+   "en": "Oreo's Super Bowl blackout tweet (2013) and real-time marketing"
+  },
+  "setSum": {
+   "pt": "Em fevereiro de 2013, as luzes do estádio se apagaram no meio do Super Bowl, a final do futebol americano. Em cerca de dez minutos, a Oreo publicou uma imagem simples com a frase \"You can still dunk in the dark\" (ainda dá para molhar no escuro). O tuíte foi compartilhado milhares de vezes e virou símbolo do \"marketing em tempo real\". O texto explica como a equipe conseguiu reagir tão rápido e por que copiar a fórmula se mostrou difícil.",
+   "en": "In February 2013, the stadium lights went out in the middle of the Super Bowl, the American football final. In about ten minutes, Oreo posted a simple image with the line \"You can still dunk in the dark\". The tweet was shared thousands of times and became a symbol of \"real-time marketing\". The text explains how the team was able to react so quickly and why copying the formula proved difficult."
+  },
+  "year": 2013,
+  "v": "994c6e67",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
