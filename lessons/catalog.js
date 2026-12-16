@@ -17486,5 +17486,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "naismith-basketball-a2",
+  "title": "Two Peach Baskets",
+  "area": "esportes",
+  "icon": "🏀",
+  "color": "#e9f3e2",
+  "level": "A2",
+  "part": 1,
+  "order": 611,
+  "tags": [
+   "sports",
+   "esportes",
+   "basketball",
+   "basquete",
+   "James Naismith",
+   "YMCA",
+   "ACM",
+   "rules",
+   "regras",
+   "game design",
+   "design de jogos",
+   "physical education",
+   "educação física",
+   "invention",
+   "invenção",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "naismith-basketball",
+  "setTitle": "Two Peach Baskets",
+  "setSub": {
+   "pt": "James Naismith e a invenção do basquete (1891)",
+   "en": "James Naismith and the invention of basketball (1891)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
+   "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
+  },
+  "v": "8045521c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "could-had-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "naismith-basketball-b1",
+  "title": "Two Peach Baskets",
+  "area": "esportes",
+  "icon": "🏀",
+  "color": "#e9f3e2",
+  "level": "B1",
+  "part": 1,
+  "order": 612,
+  "tags": [
+   "sports",
+   "esportes",
+   "basketball",
+   "basquete",
+   "James Naismith",
+   "YMCA",
+   "ACM",
+   "rules",
+   "regras",
+   "game design",
+   "design de jogos",
+   "physical education",
+   "educação física",
+   "invention",
+   "invenção",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "naismith-basketball",
+  "setTitle": "Two Peach Baskets",
+  "setSub": {
+   "pt": "James Naismith e a invenção do basquete (1891)",
+   "en": "James Naismith and the invention of basketball (1891)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
+   "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
+  },
+  "v": "804714d3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "naismith-basketball-b2",
+  "title": "Two Peach Baskets",
+  "area": "esportes",
+  "icon": "🏀",
+  "color": "#e9f3e2",
+  "level": "B2",
+  "part": 1,
+  "order": 613,
+  "tags": [
+   "sports",
+   "esportes",
+   "basketball",
+   "basquete",
+   "James Naismith",
+   "YMCA",
+   "ACM",
+   "rules",
+   "regras",
+   "game design",
+   "design de jogos",
+   "physical education",
+   "educação física",
+   "invention",
+   "invenção",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "naismith-basketball",
+  "setTitle": "Two Peach Baskets",
+  "setSub": {
+   "pt": "James Naismith e a invenção do basquete (1891)",
+   "en": "James Naismith and the invention of basketball (1891)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
+   "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
+  },
+  "v": "1c3ffee5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "naismith-basketball-c1",
+  "title": "Two Peach Baskets",
+  "area": "esportes",
+  "icon": "🏀",
+  "color": "#e9f3e2",
+  "level": "C1",
+  "part": 1,
+  "order": 614,
+  "tags": [
+   "sports",
+   "esportes",
+   "basketball",
+   "basquete",
+   "James Naismith",
+   "YMCA",
+   "ACM",
+   "rules",
+   "regras",
+   "game design",
+   "design de jogos",
+   "physical education",
+   "educação física",
+   "invention",
+   "invenção",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "naismith-basketball",
+  "setTitle": "Two Peach Baskets",
+  "setSub": {
+   "pt": "James Naismith e a invenção do basquete (1891)",
+   "en": "James Naismith and the invention of basketball (1891)"
+  },
+  "setSum": {
+   "pt": "Em dezembro de 1891, numa escola da ACM em Springfield, nos Estados Unidos, o professor canadense James Naismith recebeu duas semanas para inventar um jogo coletivo que pudesse ser praticado dentro de um ginásio no inverno. Com dois cestos de pêssego, uma bola de futebol e 13 regras, ele criou o basquete — um esporte desenhado de propósito para reduzir o contato físico e valorizar a habilidade.",
+   "en": "In December 1891, at a YMCA school in Springfield, Massachusetts, the Canadian instructor James Naismith was given two weeks to invent a team game that could be played indoors during the winter. With two peach baskets, a soccer ball and 13 rules, he created basketball — a sport deliberately designed to reduce physical contact and reward skill."
+  },
+  "v": "4fdcfb4e",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "athens-1896-a2",
+  "title": "The Games Reborn",
+  "area": "esportes",
+  "icon": "🏅",
+  "color": "#e9f3e2",
+  "level": "A2",
+  "part": 1,
+  "order": 621,
+  "tags": [
+   "sports",
+   "esportes",
+   "Olympic Games",
+   "Jogos Olímpicos",
+   "Olympics",
+   "Olimpíadas",
+   "Athens 1896",
+   "Atenas 1896",
+   "Pierre de Coubertin",
+   "marathon",
+   "maratona",
+   "Spyridon Louis",
+   "event management",
+   "gestão de eventos",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "athens-1896",
+  "setTitle": "The Games Reborn",
+  "setSub": {
+   "pt": "Atenas 1896: os primeiros Jogos Olímpicos da era moderna",
+   "en": "Athens 1896: the first Olympic Games of the modern era"
+  },
+  "setSum": {
+   "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
+   "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
+  },
+  "v": "f82cea99",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "passive-past",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "athens-1896-b1",
+  "title": "The Games Reborn",
+  "area": "esportes",
+  "icon": "🏅",
+  "color": "#e9f3e2",
+  "level": "B1",
+  "part": 1,
+  "order": 622,
+  "tags": [
+   "sports",
+   "esportes",
+   "Olympic Games",
+   "Jogos Olímpicos",
+   "Olympics",
+   "Olimpíadas",
+   "Athens 1896",
+   "Atenas 1896",
+   "Pierre de Coubertin",
+   "marathon",
+   "maratona",
+   "Spyridon Louis",
+   "event management",
+   "gestão de eventos",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "athens-1896",
+  "setTitle": "The Games Reborn",
+  "setSub": {
+   "pt": "Atenas 1896: os primeiros Jogos Olímpicos da era moderna",
+   "en": "Athens 1896: the first Olympic Games of the modern era"
+  },
+  "setSum": {
+   "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
+   "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
+  },
+  "v": "5bb5ece7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "athens-1896-b2",
+  "title": "The Games Reborn",
+  "area": "esportes",
+  "icon": "🏅",
+  "color": "#e9f3e2",
+  "level": "B2",
+  "part": 1,
+  "order": 623,
+  "tags": [
+   "sports",
+   "esportes",
+   "Olympic Games",
+   "Jogos Olímpicos",
+   "Olympics",
+   "Olimpíadas",
+   "Athens 1896",
+   "Atenas 1896",
+   "Pierre de Coubertin",
+   "marathon",
+   "maratona",
+   "Spyridon Louis",
+   "event management",
+   "gestão de eventos",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "athens-1896",
+  "setTitle": "The Games Reborn",
+  "setSub": {
+   "pt": "Atenas 1896: os primeiros Jogos Olímpicos da era moderna",
+   "en": "Athens 1896: the first Olympic Games of the modern era"
+  },
+  "setSum": {
+   "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
+   "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
+  },
+  "v": "9a813666",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "athens-1896-c1",
+  "title": "The Games Reborn",
+  "area": "esportes",
+  "icon": "🏅",
+  "color": "#e9f3e2",
+  "level": "C1",
+  "part": 1,
+  "order": 624,
+  "tags": [
+   "sports",
+   "esportes",
+   "Olympic Games",
+   "Jogos Olímpicos",
+   "Olympics",
+   "Olimpíadas",
+   "Athens 1896",
+   "Atenas 1896",
+   "Pierre de Coubertin",
+   "marathon",
+   "maratona",
+   "Spyridon Louis",
+   "event management",
+   "gestão de eventos",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "athens-1896",
+  "setTitle": "The Games Reborn",
+  "setSub": {
+   "pt": "Atenas 1896: os primeiros Jogos Olímpicos da era moderna",
+   "en": "Athens 1896: the first Olympic Games of the modern era"
+  },
+  "setSum": {
+   "pt": "Em abril de 1896, mais de 1.500 anos depois dos últimos Jogos da Antiguidade, Atenas sediou a primeira Olimpíada moderna. Idealizados pelo francês Pierre de Coubertin, os Jogos reuniram 241 atletas de 14 países num estádio de mármore restaurado — e terminaram com a vitória inesperada de um grego na primeira maratona da história.",
+   "en": "In April 1896, more than 1,500 years after the last Games of antiquity, Athens hosted the first modern Olympics. Conceived by the Frenchman Pierre de Coubertin, the Games brought together 241 athletes from 14 nations in a restored marble stadium — and ended with an unexpected Greek victory in the first marathon in history."
+  },
+  "v": "22be121b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "charles-miller-a2",
+  "title": "Two Balls in a Suitcase",
+  "area": "esportes",
+  "icon": "⚽",
+  "color": "#e9f3e2",
+  "level": "A2",
+  "part": 1,
+  "order": 631,
+  "tags": [
+   "sports",
+   "esportes",
+   "soccer",
+   "futebol",
+   "football",
+   "Charles Miller",
+   "Brazil",
+   "Brasil",
+   "São Paulo",
+   "Várzea do Carmo",
+   "Thomas Donohoe",
+   "sports history",
+   "história do esporte",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "charles-miller",
+  "setTitle": "Two Balls in a Suitcase",
+  "setSub": {
+   "pt": "Charles Miller e o início do futebol em São Paulo (1894–1895)",
+   "en": "Charles Miller and the beginnings of soccer in São Paulo (1894–1895)"
+  },
+  "setSum": {
+   "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
+   "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
+  },
+  "v": "cd527873",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "when-ago",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "charles-miller-b1",
+  "title": "Two Balls in a Suitcase",
+  "area": "esportes",
+  "icon": "⚽",
+  "color": "#e9f3e2",
+  "level": "B1",
+  "part": 1,
+  "order": 632,
+  "tags": [
+   "sports",
+   "esportes",
+   "soccer",
+   "futebol",
+   "football",
+   "Charles Miller",
+   "Brazil",
+   "Brasil",
+   "São Paulo",
+   "Várzea do Carmo",
+   "Thomas Donohoe",
+   "sports history",
+   "história do esporte",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "charles-miller",
+  "setTitle": "Two Balls in a Suitcase",
+  "setSub": {
+   "pt": "Charles Miller e o início do futebol em São Paulo (1894–1895)",
+   "en": "Charles Miller and the beginnings of soccer in São Paulo (1894–1895)"
+  },
+  "setSum": {
+   "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
+   "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
+  },
+  "v": "9699d49b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "charles-miller-b2",
+  "title": "Two Balls in a Suitcase",
+  "area": "esportes",
+  "icon": "⚽",
+  "color": "#e9f3e2",
+  "level": "B2",
+  "part": 1,
+  "order": 633,
+  "tags": [
+   "sports",
+   "esportes",
+   "soccer",
+   "futebol",
+   "football",
+   "Charles Miller",
+   "Brazil",
+   "Brasil",
+   "São Paulo",
+   "Várzea do Carmo",
+   "Thomas Donohoe",
+   "sports history",
+   "história do esporte",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "charles-miller",
+  "setTitle": "Two Balls in a Suitcase",
+  "setSub": {
+   "pt": "Charles Miller e o início do futebol em São Paulo (1894–1895)",
+   "en": "Charles Miller and the beginnings of soccer in São Paulo (1894–1895)"
+  },
+  "setSum": {
+   "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
+   "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
+  },
+  "v": "26df438b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "charles-miller-c1",
+  "title": "Two Balls in a Suitcase",
+  "area": "esportes",
+  "icon": "⚽",
+  "color": "#e9f3e2",
+  "level": "C1",
+  "part": 1,
+  "order": 634,
+  "tags": [
+   "sports",
+   "esportes",
+   "soccer",
+   "futebol",
+   "football",
+   "Charles Miller",
+   "Brazil",
+   "Brasil",
+   "São Paulo",
+   "Várzea do Carmo",
+   "Thomas Donohoe",
+   "sports history",
+   "história do esporte",
+   "19th century",
+   "século XIX"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "charles-miller",
+  "setTitle": "Two Balls in a Suitcase",
+  "setSub": {
+   "pt": "Charles Miller e o início do futebol em São Paulo (1894–1895)",
+   "en": "Charles Miller and the beginnings of soccer in São Paulo (1894–1895)"
+  },
+  "setSum": {
+   "pt": "Em 1894, o paulistano Charles Miller voltou de seus estudos na Inglaterra trazendo duas bolas e um livro de regras. Em abril de 1895, organizou na Várzea do Carmo a partida considerada por muitos o primeiro jogo de futebol do Brasil. Mas a história tem outros pioneiros — e a pergunta \"quem trouxe o futebol?\" revela como o esporte passou dos clubes da elite britânica para as várzeas e fábricas.",
+   "en": "In 1894, São Paulo-born Charles Miller returned from his studies in England with two balls and a rulebook. In April 1895, at Várzea do Carmo, he organized the match many consider the first soccer game in Brazil. But the story has other pioneers — and the question \"who brought soccer?\" shows how the sport moved from British elite clubs to open fields and factories."
+  },
+  "v": "e05ebf75",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
