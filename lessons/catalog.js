@@ -10658,5 +10658,733 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "new-coke-a2",
+  "title": "The 79 Days of New Coke",
+  "area": "marketing",
+  "icon": "🥤",
+  "color": "#fbe9e4",
+  "level": "A2",
+  "part": 1,
+  "order": 341,
+  "tags": [
+   "marketing",
+   "brand",
+   "marca",
+   "New Coke",
+   "Coca-Cola",
+   "market research",
+   "pesquisa de mercado",
+   "taste test",
+   "brand equity",
+   "consumer behavior",
+   "comportamento do consumidor"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "new-coke",
+  "setTitle": "The 79 Days of New Coke",
+  "setSub": {
+   "pt": "A troca de fórmula da Coca-Cola em 1985 e o valor da marca",
+   "en": "Coca-Cola's 1985 formula change and brand equity"
+  },
+  "setSum": {
+   "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
+   "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
+  },
+  "v": "bd4aa449",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-simple",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "new-coke-b1",
+  "title": "The 79 Days of New Coke",
+  "area": "marketing",
+  "icon": "🥤",
+  "color": "#fbe9e4",
+  "level": "B1",
+  "part": 1,
+  "order": 342,
+  "tags": [
+   "marketing",
+   "brand",
+   "marca",
+   "New Coke",
+   "Coca-Cola",
+   "market research",
+   "pesquisa de mercado",
+   "taste test",
+   "brand equity",
+   "consumer behavior",
+   "comportamento do consumidor"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "new-coke",
+  "setTitle": "The 79 Days of New Coke",
+  "setSub": {
+   "pt": "A troca de fórmula da Coca-Cola em 1985 e o valor da marca",
+   "en": "Coca-Cola's 1985 formula change and brand equity"
+  },
+  "setSum": {
+   "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
+   "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
+  },
+  "v": "621441a7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "new-coke-b2",
+  "title": "The 79 Days of New Coke",
+  "area": "marketing",
+  "icon": "🥤",
+  "color": "#fbe9e4",
+  "level": "B2",
+  "part": 1,
+  "order": 343,
+  "tags": [
+   "marketing",
+   "brand",
+   "marca",
+   "New Coke",
+   "Coca-Cola",
+   "market research",
+   "pesquisa de mercado",
+   "taste test",
+   "brand equity",
+   "consumer behavior",
+   "comportamento do consumidor"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "new-coke",
+  "setTitle": "The 79 Days of New Coke",
+  "setSub": {
+   "pt": "A troca de fórmula da Coca-Cola em 1985 e o valor da marca",
+   "en": "Coca-Cola's 1985 formula change and brand equity"
+  },
+  "setSum": {
+   "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
+   "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
+  },
+  "v": "50c281c3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "new-coke-c1",
+  "title": "The 79 Days of New Coke",
+  "area": "marketing",
+  "icon": "🥤",
+  "color": "#fbe9e4",
+  "level": "C1",
+  "part": 1,
+  "order": 344,
+  "tags": [
+   "marketing",
+   "brand",
+   "marca",
+   "New Coke",
+   "Coca-Cola",
+   "market research",
+   "pesquisa de mercado",
+   "taste test",
+   "brand equity",
+   "consumer behavior",
+   "comportamento do consumidor"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "new-coke",
+  "setTitle": "The 79 Days of New Coke",
+  "setSub": {
+   "pt": "A troca de fórmula da Coca-Cola em 1985 e o valor da marca",
+   "en": "Coca-Cola's 1985 formula change and brand equity"
+  },
+  "setSum": {
+   "pt": "Em abril de 1985, a Coca-Cola trocou sua fórmula pela primeira vez em 99 anos, apoiada em testes de sabor com quase 200 mil consumidores. A reação do público foi tão forte que a fórmula original voltou 79 dias depois. O texto mostra o que as pesquisas mediram — e o que deixaram de medir.",
+   "en": "In April 1985, Coca-Cola changed its formula for the first time in 99 years, backed by taste tests with nearly 200,000 consumers. The public reaction was so strong that the original formula returned 79 days later. The text shows what the research measured — and what it missed."
+  },
+  "v": "24ed9d48",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brand-men-a2",
+  "title": "Three Pages About Soap",
+  "area": "marketing",
+  "icon": "🧼",
+  "color": "#fbe9e4",
+  "level": "A2",
+  "part": 1,
+  "order": 351,
+  "tags": [
+   "marketing",
+   "brand management",
+   "gestão de marcas",
+   "brand manager",
+   "gerente de marca",
+   "Procter & Gamble",
+   "P&G",
+   "Camay",
+   "Ivory",
+   "McElroy",
+   "memo",
+   "memorando",
+   "product manager"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brand-men",
+  "setTitle": "Three Pages About Soap",
+  "setSub": {
+   "pt": "O memorando de Neil McElroy (1931) e o nascimento da gestão de marcas",
+   "en": "Neil McElroy's 1931 memo and the birth of brand management"
+  },
+  "setSum": {
+   "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
+   "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
+  },
+  "v": "74ce9320",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "every-each-all",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brand-men-b1",
+  "title": "Three Pages About Soap",
+  "area": "marketing",
+  "icon": "🧼",
+  "color": "#fbe9e4",
+  "level": "B1",
+  "part": 1,
+  "order": 352,
+  "tags": [
+   "marketing",
+   "brand management",
+   "gestão de marcas",
+   "brand manager",
+   "gerente de marca",
+   "Procter & Gamble",
+   "P&G",
+   "Camay",
+   "Ivory",
+   "McElroy",
+   "memo",
+   "memorando",
+   "product manager"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brand-men",
+  "setTitle": "Three Pages About Soap",
+  "setSub": {
+   "pt": "O memorando de Neil McElroy (1931) e o nascimento da gestão de marcas",
+   "en": "Neil McElroy's 1931 memo and the birth of brand management"
+  },
+  "setSum": {
+   "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
+   "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
+  },
+  "v": "4bcd63a9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "brand-men-b2",
+  "title": "Three Pages About Soap",
+  "area": "marketing",
+  "icon": "🧼",
+  "color": "#fbe9e4",
+  "level": "B2",
+  "part": 1,
+  "order": 353,
+  "tags": [
+   "marketing",
+   "brand management",
+   "gestão de marcas",
+   "brand manager",
+   "gerente de marca",
+   "Procter & Gamble",
+   "P&G",
+   "Camay",
+   "Ivory",
+   "McElroy",
+   "memo",
+   "memorando",
+   "product manager"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brand-men",
+  "setTitle": "Three Pages About Soap",
+  "setSub": {
+   "pt": "O memorando de Neil McElroy (1931) e o nascimento da gestão de marcas",
+   "en": "Neil McElroy's 1931 memo and the birth of brand management"
+  },
+  "setSum": {
+   "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
+   "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
+  },
+  "v": "aab754db",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "brand-men-c1",
+  "title": "Three Pages About Soap",
+  "area": "marketing",
+  "icon": "🧼",
+  "color": "#fbe9e4",
+  "level": "C1",
+  "part": 1,
+  "order": 354,
+  "tags": [
+   "marketing",
+   "brand management",
+   "gestão de marcas",
+   "brand manager",
+   "gerente de marca",
+   "Procter & Gamble",
+   "P&G",
+   "Camay",
+   "Ivory",
+   "McElroy",
+   "memo",
+   "memorando",
+   "product manager"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "brand-men",
+  "setTitle": "Three Pages About Soap",
+  "setSub": {
+   "pt": "O memorando de Neil McElroy (1931) e o nascimento da gestão de marcas",
+   "en": "Neil McElroy's 1931 memo and the birth of brand management"
+  },
+  "setSum": {
+   "pt": "Em 1931, um jovem funcionário da Procter & Gamble, responsável pela propaganda do sabonete Camay, escreveu um memorando de três páginas propondo que cada marca tivesse uma equipe dedicada — os \"brand men\". A ideia criou a profissão de gerente de marca e, mais tarde, inspirou o cargo de gerente de produto.",
+   "en": "In 1931, a young Procter & Gamble employee in charge of advertising Camay soap wrote a three-page memo proposing that each brand have a dedicated team — the \"brand men\". The idea created the profession of brand manager and later inspired the role of product manager."
+  },
+  "v": "4a6cb536",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "first-banner-ad-a2",
+  "title": "Have You Ever Clicked Here?",
+  "area": "marketing",
+  "icon": "🖱️",
+  "color": "#fbe9e4",
+  "level": "A2",
+  "part": 1,
+  "order": 361,
+  "tags": [
+   "marketing",
+   "digital marketing",
+   "marketing digital",
+   "advertising",
+   "publicidade",
+   "banner ad",
+   "banner",
+   "click-through rate",
+   "CTR",
+   "taxa de cliques",
+   "banner blindness",
+   "HotWired",
+   "AT&T",
+   "online advertising"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "first-banner-ad",
+  "setTitle": "Have You Ever Clicked Here?",
+  "setSub": {
+   "pt": "O primeiro banner da web (1994) e a \"cegueira de banner\"",
+   "en": "The web's first banner ad (1994) and banner blindness"
+  },
+  "setSum": {
+   "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
+   "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
+  },
+  "v": "756a9030",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "have-you-ever",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "first-banner-ad-b1",
+  "title": "Have You Ever Clicked Here?",
+  "area": "marketing",
+  "icon": "🖱️",
+  "color": "#fbe9e4",
+  "level": "B1",
+  "part": 1,
+  "order": 362,
+  "tags": [
+   "marketing",
+   "digital marketing",
+   "marketing digital",
+   "advertising",
+   "publicidade",
+   "banner ad",
+   "banner",
+   "click-through rate",
+   "CTR",
+   "taxa de cliques",
+   "banner blindness",
+   "HotWired",
+   "AT&T",
+   "online advertising"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "first-banner-ad",
+  "setTitle": "Have You Ever Clicked Here?",
+  "setSub": {
+   "pt": "O primeiro banner da web (1994) e a \"cegueira de banner\"",
+   "en": "The web's first banner ad (1994) and banner blindness"
+  },
+  "setSum": {
+   "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
+   "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
+  },
+  "v": "22ef32c3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "first-banner-ad-b2",
+  "title": "Have You Ever Clicked Here?",
+  "area": "marketing",
+  "icon": "🖱️",
+  "color": "#fbe9e4",
+  "level": "B2",
+  "part": 1,
+  "order": 363,
+  "tags": [
+   "marketing",
+   "digital marketing",
+   "marketing digital",
+   "advertising",
+   "publicidade",
+   "banner ad",
+   "banner",
+   "click-through rate",
+   "CTR",
+   "taxa de cliques",
+   "banner blindness",
+   "HotWired",
+   "AT&T",
+   "online advertising"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "first-banner-ad",
+  "setTitle": "Have You Ever Clicked Here?",
+  "setSub": {
+   "pt": "O primeiro banner da web (1994) e a \"cegueira de banner\"",
+   "en": "The web's first banner ad (1994) and banner blindness"
+  },
+  "setSum": {
+   "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
+   "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
+  },
+  "v": "7ef98176",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "first-banner-ad-c1",
+  "title": "Have You Ever Clicked Here?",
+  "area": "marketing",
+  "icon": "🖱️",
+  "color": "#fbe9e4",
+  "level": "C1",
+  "part": 1,
+  "order": 364,
+  "tags": [
+   "marketing",
+   "digital marketing",
+   "marketing digital",
+   "advertising",
+   "publicidade",
+   "banner ad",
+   "banner",
+   "click-through rate",
+   "CTR",
+   "taxa de cliques",
+   "banner blindness",
+   "HotWired",
+   "AT&T",
+   "online advertising"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "first-banner-ad",
+  "setTitle": "Have You Ever Clicked Here?",
+  "setSub": {
+   "pt": "O primeiro banner da web (1994) e a \"cegueira de banner\"",
+   "en": "The web's first banner ad (1994) and banner blindness"
+  },
+  "setSum": {
+   "pt": "Em outubro de 1994, o site HotWired estreou os primeiros banners pagos da web — entre eles, um da AT&T que dizia: \"Você já clicou aqui? Vai clicar.\" Segundo quem participou, quase metade de quem viu clicou. Pouco depois, pesquisadores deram nome ao fenômeno oposto: a cegueira de banner. O texto conta como a publicidade digital passou do encanto à saturação.",
+   "en": "In October 1994, the HotWired site launched the web's first paid banner ads — among them an AT&T ad that asked: \"Have you ever clicked your mouse right here? You will.\" According to those involved, almost half of those who saw it clicked. Soon after, researchers named the opposite phenomenon: banner blindness. The text tells how digital advertising went from novelty to saturation."
+  },
+  "v": "0da428c9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
