@@ -25334,5 +25334,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "pix-a2",
+  "title": "Money in Seconds",
+  "area": "financas",
+  "icon": "⚡",
+  "color": "#e7f2e4",
+  "level": "A2",
+  "part": 1,
+  "order": 911,
+  "tags": [
+   "finance",
+   "finanças",
+   "Pix",
+   "payments",
+   "pagamentos",
+   "instant payments",
+   "pagamentos instantâneos",
+   "Banco Central",
+   "central bank",
+   "Brazil",
+   "Brasil",
+   "fintech",
+   "banking",
+   "financial inclusion",
+   "inclusão financeira"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pix",
+  "setTitle": "Money in Seconds",
+  "setSub": {
+   "pt": "Pix: o sistema de pagamentos instantâneos do Banco Central (2020)",
+   "en": "Pix: the Central Bank's instant payment system (2020)"
+  },
+  "setSum": {
+   "pt": "Lançado pelo Banco Central do Brasil em novembro de 2020, o Pix permite enviar dinheiro em segundos, a qualquer hora, usando uma chave simples como o número de telefone. Gratuito para pessoas físicas, ele se espalhou rapidamente e, em 2025, já respondia por mais da metade das transações de pagamento do país. O texto explica como o Pix funciona, por que cresceu tão rápido e que desafios ele trouxe.",
+   "en": "Launched by the Central Bank of Brazil in November 2020, Pix lets people send money in seconds, at any time, using a simple key such as a phone number. Free for individuals, it spread quickly and, by 2025, accounted for more than half of the country's payment transactions. The text explains how Pix works, why it grew so fast and what challenges it brought."
+  },
+  "year": 2020,
+  "v": "140c47f2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "prepositions-time",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pix-b1",
+  "title": "Money in Seconds",
+  "area": "financas",
+  "icon": "⚡",
+  "color": "#e7f2e4",
+  "level": "B1",
+  "part": 1,
+  "order": 912,
+  "tags": [
+   "finance",
+   "finanças",
+   "Pix",
+   "payments",
+   "pagamentos",
+   "instant payments",
+   "pagamentos instantâneos",
+   "Banco Central",
+   "central bank",
+   "Brazil",
+   "Brasil",
+   "fintech",
+   "banking",
+   "financial inclusion",
+   "inclusão financeira"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pix",
+  "setTitle": "Money in Seconds",
+  "setSub": {
+   "pt": "Pix: o sistema de pagamentos instantâneos do Banco Central (2020)",
+   "en": "Pix: the Central Bank's instant payment system (2020)"
+  },
+  "setSum": {
+   "pt": "Lançado pelo Banco Central do Brasil em novembro de 2020, o Pix permite enviar dinheiro em segundos, a qualquer hora, usando uma chave simples como o número de telefone. Gratuito para pessoas físicas, ele se espalhou rapidamente e, em 2025, já respondia por mais da metade das transações de pagamento do país. O texto explica como o Pix funciona, por que cresceu tão rápido e que desafios ele trouxe.",
+   "en": "Launched by the Central Bank of Brazil in November 2020, Pix lets people send money in seconds, at any time, using a simple key such as a phone number. Free for individuals, it spread quickly and, by 2025, accounted for more than half of the country's payment transactions. The text explains how Pix works, why it grew so fast and what challenges it brought."
+  },
+  "year": 2020,
+  "v": "25833875",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "pix-b2",
+  "title": "Money in Seconds",
+  "area": "financas",
+  "icon": "⚡",
+  "color": "#e7f2e4",
+  "level": "B2",
+  "part": 1,
+  "order": 913,
+  "tags": [
+   "finance",
+   "finanças",
+   "Pix",
+   "payments",
+   "pagamentos",
+   "instant payments",
+   "pagamentos instantâneos",
+   "Banco Central",
+   "central bank",
+   "Brazil",
+   "Brasil",
+   "fintech",
+   "banking",
+   "financial inclusion",
+   "inclusão financeira"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pix",
+  "setTitle": "Money in Seconds",
+  "setSub": {
+   "pt": "Pix: o sistema de pagamentos instantâneos do Banco Central (2020)",
+   "en": "Pix: the Central Bank's instant payment system (2020)"
+  },
+  "setSum": {
+   "pt": "Lançado pelo Banco Central do Brasil em novembro de 2020, o Pix permite enviar dinheiro em segundos, a qualquer hora, usando uma chave simples como o número de telefone. Gratuito para pessoas físicas, ele se espalhou rapidamente e, em 2025, já respondia por mais da metade das transações de pagamento do país. O texto explica como o Pix funciona, por que cresceu tão rápido e que desafios ele trouxe.",
+   "en": "Launched by the Central Bank of Brazil in November 2020, Pix lets people send money in seconds, at any time, using a simple key such as a phone number. Free for individuals, it spread quickly and, by 2025, accounted for more than half of the country's payment transactions. The text explains how Pix works, why it grew so fast and what challenges it brought."
+  },
+  "year": 2020,
+  "v": "e6aa2367",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pix-c1",
+  "title": "Money in Seconds",
+  "area": "financas",
+  "icon": "⚡",
+  "color": "#e7f2e4",
+  "level": "C1",
+  "part": 1,
+  "order": 914,
+  "tags": [
+   "finance",
+   "finanças",
+   "Pix",
+   "payments",
+   "pagamentos",
+   "instant payments",
+   "pagamentos instantâneos",
+   "Banco Central",
+   "central bank",
+   "Brazil",
+   "Brasil",
+   "fintech",
+   "banking",
+   "financial inclusion",
+   "inclusão financeira"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pix",
+  "setTitle": "Money in Seconds",
+  "setSub": {
+   "pt": "Pix: o sistema de pagamentos instantâneos do Banco Central (2020)",
+   "en": "Pix: the Central Bank's instant payment system (2020)"
+  },
+  "setSum": {
+   "pt": "Lançado pelo Banco Central do Brasil em novembro de 2020, o Pix permite enviar dinheiro em segundos, a qualquer hora, usando uma chave simples como o número de telefone. Gratuito para pessoas físicas, ele se espalhou rapidamente e, em 2025, já respondia por mais da metade das transações de pagamento do país. O texto explica como o Pix funciona, por que cresceu tão rápido e que desafios ele trouxe.",
+   "en": "Launched by the Central Bank of Brazil in November 2020, Pix lets people send money in seconds, at any time, using a simple key such as a phone number. Free for individuals, it spread quickly and, by 2025, accounted for more than half of the country's payment transactions. The text explains how Pix works, why it grew so fast and what challenges it brought."
+  },
+  "year": 2020,
+  "v": "09489fa3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ecb-negative-rates-a2",
+  "title": "Below Zero",
+  "area": "financas",
+  "icon": "🇪🇺",
+  "color": "#e7f2e4",
+  "level": "A2",
+  "part": 1,
+  "order": 921,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "interest rates",
+   "juros",
+   "negative rates",
+   "juros negativos",
+   "ECB",
+   "BCE",
+   "central bank",
+   "banco central",
+   "inflation",
+   "inflação",
+   "monetary policy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ecb-negative-rates",
+  "setTitle": "Below Zero",
+  "setSub": {
+   "pt": "Juros negativos: o experimento do Banco Central Europeu (2014–2022)",
+   "en": "Negative interest rates: the European Central Bank's experiment (2014–2022)"
+  },
+  "setSum": {
+   "pt": "Em junho de 2014, o Banco Central Europeu fez algo que parecia impossível: colocou abaixo de zero a taxa que paga aos bancos pelo dinheiro depositado com ele. Na prática, os bancos passaram a pagar para guardar dinheiro. O objetivo era estimular empréstimos e evitar uma inflação baixa demais. A política durou oito anos e terminou em julho de 2022. O texto explica como funcionavam os juros negativos e o que se aprendeu com eles.",
+   "en": "In June 2014, the European Central Bank did something that seemed impossible: it set the rate it pays banks for money deposited with it below zero. In practice, banks had to pay to keep money there. The goal was to encourage lending and avoid inflation that was too low. The policy lasted eight years and ended in July 2022. The text explains how negative rates worked and what was learned from them."
+  },
+  "year": 2014,
+  "v": "e6291f60",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "first-conditional",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ecb-negative-rates-b1",
+  "title": "Below Zero",
+  "area": "financas",
+  "icon": "🇪🇺",
+  "color": "#e7f2e4",
+  "level": "B1",
+  "part": 1,
+  "order": 922,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "interest rates",
+   "juros",
+   "negative rates",
+   "juros negativos",
+   "ECB",
+   "BCE",
+   "central bank",
+   "banco central",
+   "inflation",
+   "inflação",
+   "monetary policy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ecb-negative-rates",
+  "setTitle": "Below Zero",
+  "setSub": {
+   "pt": "Juros negativos: o experimento do Banco Central Europeu (2014–2022)",
+   "en": "Negative interest rates: the European Central Bank's experiment (2014–2022)"
+  },
+  "setSum": {
+   "pt": "Em junho de 2014, o Banco Central Europeu fez algo que parecia impossível: colocou abaixo de zero a taxa que paga aos bancos pelo dinheiro depositado com ele. Na prática, os bancos passaram a pagar para guardar dinheiro. O objetivo era estimular empréstimos e evitar uma inflação baixa demais. A política durou oito anos e terminou em julho de 2022. O texto explica como funcionavam os juros negativos e o que se aprendeu com eles.",
+   "en": "In June 2014, the European Central Bank did something that seemed impossible: it set the rate it pays banks for money deposited with it below zero. In practice, banks had to pay to keep money there. The goal was to encourage lending and avoid inflation that was too low. The policy lasted eight years and ended in July 2022. The text explains how negative rates worked and what was learned from them."
+  },
+  "year": 2014,
+  "v": "5c522f03",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "ecb-negative-rates-b2",
+  "title": "Below Zero",
+  "area": "financas",
+  "icon": "🇪🇺",
+  "color": "#e7f2e4",
+  "level": "B2",
+  "part": 1,
+  "order": 923,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "interest rates",
+   "juros",
+   "negative rates",
+   "juros negativos",
+   "ECB",
+   "BCE",
+   "central bank",
+   "banco central",
+   "inflation",
+   "inflação",
+   "monetary policy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ecb-negative-rates",
+  "setTitle": "Below Zero",
+  "setSub": {
+   "pt": "Juros negativos: o experimento do Banco Central Europeu (2014–2022)",
+   "en": "Negative interest rates: the European Central Bank's experiment (2014–2022)"
+  },
+  "setSum": {
+   "pt": "Em junho de 2014, o Banco Central Europeu fez algo que parecia impossível: colocou abaixo de zero a taxa que paga aos bancos pelo dinheiro depositado com ele. Na prática, os bancos passaram a pagar para guardar dinheiro. O objetivo era estimular empréstimos e evitar uma inflação baixa demais. A política durou oito anos e terminou em julho de 2022. O texto explica como funcionavam os juros negativos e o que se aprendeu com eles.",
+   "en": "In June 2014, the European Central Bank did something that seemed impossible: it set the rate it pays banks for money deposited with it below zero. In practice, banks had to pay to keep money there. The goal was to encourage lending and avoid inflation that was too low. The policy lasted eight years and ended in July 2022. The text explains how negative rates worked and what was learned from them."
+  },
+  "year": 2014,
+  "v": "9ef98093",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ecb-negative-rates-c1",
+  "title": "Below Zero",
+  "area": "financas",
+  "icon": "🇪🇺",
+  "color": "#e7f2e4",
+  "level": "C1",
+  "part": 1,
+  "order": 924,
+  "tags": [
+   "finance",
+   "finanças",
+   "economics",
+   "economia",
+   "interest rates",
+   "juros",
+   "negative rates",
+   "juros negativos",
+   "ECB",
+   "BCE",
+   "central bank",
+   "banco central",
+   "inflation",
+   "inflação",
+   "monetary policy"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ecb-negative-rates",
+  "setTitle": "Below Zero",
+  "setSub": {
+   "pt": "Juros negativos: o experimento do Banco Central Europeu (2014–2022)",
+   "en": "Negative interest rates: the European Central Bank's experiment (2014–2022)"
+  },
+  "setSum": {
+   "pt": "Em junho de 2014, o Banco Central Europeu fez algo que parecia impossível: colocou abaixo de zero a taxa que paga aos bancos pelo dinheiro depositado com ele. Na prática, os bancos passaram a pagar para guardar dinheiro. O objetivo era estimular empréstimos e evitar uma inflação baixa demais. A política durou oito anos e terminou em julho de 2022. O texto explica como funcionavam os juros negativos e o que se aprendeu com eles.",
+   "en": "In June 2014, the European Central Bank did something that seemed impossible: it set the rate it pays banks for money deposited with it below zero. In practice, banks had to pay to keep money there. The goal was to encourage lending and avoid inflation that was too low. The policy lasted eight years and ended in July 2022. The text explains how negative rates worked and what was learned from them."
+  },
+  "year": 2014,
+  "v": "8b07627a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "svb-run-a2",
+  "title": "A Bank Run in the Smartphone Age",
+  "area": "financas",
+  "icon": "🏦",
+  "color": "#e7f2e4",
+  "level": "A2",
+  "part": 1,
+  "order": 931,
+  "tags": [
+   "finance",
+   "finanças",
+   "banking",
+   "bancos",
+   "bank run",
+   "corrida bancária",
+   "Silicon Valley Bank",
+   "SVB",
+   "interest rates",
+   "juros",
+   "risk management",
+   "gestão de risco",
+   "regulation",
+   "regulação",
+   "liquidity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "svb-run",
+  "setTitle": "A Bank Run in the Smartphone Age",
+  "setSub": {
+   "pt": "A quebra do Silicon Valley Bank em 48 horas (2023)",
+   "en": "The collapse of Silicon Valley Bank in 48 hours (2023)"
+  },
+  "setSum": {
+   "pt": "Em março de 2023, o Silicon Valley Bank, um dos maiores bancos dos Estados Unidos e muito ligado às startups de tecnologia, quebrou em menos de dois dias. Os clientes tentaram sacar 42 bilhões de dólares em um único dia, muitos deles pelo celular, depois que a notícia de um prejuízo se espalhou nas redes sociais. O texto explica como o banco ficou vulnerável, por que a corrida foi tão rápida e o que os reguladores fizeram depois.",
+   "en": "In March 2023, Silicon Valley Bank, one of the largest banks in the United States and closely linked to tech start-ups, collapsed in less than two days. Customers tried to withdraw 42 billion dollars in a single day, many of them by phone, after news of a loss spread on social media. The text explains how the bank became vulnerable, why the run was so fast and what regulators did next."
+  },
+  "year": 2023,
+  "v": "c2e3c957",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "too-enough",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "svb-run-b1",
+  "title": "A Bank Run in the Smartphone Age",
+  "area": "financas",
+  "icon": "🏦",
+  "color": "#e7f2e4",
+  "level": "B1",
+  "part": 1,
+  "order": 932,
+  "tags": [
+   "finance",
+   "finanças",
+   "banking",
+   "bancos",
+   "bank run",
+   "corrida bancária",
+   "Silicon Valley Bank",
+   "SVB",
+   "interest rates",
+   "juros",
+   "risk management",
+   "gestão de risco",
+   "regulation",
+   "regulação",
+   "liquidity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "svb-run",
+  "setTitle": "A Bank Run in the Smartphone Age",
+  "setSub": {
+   "pt": "A quebra do Silicon Valley Bank em 48 horas (2023)",
+   "en": "The collapse of Silicon Valley Bank in 48 hours (2023)"
+  },
+  "setSum": {
+   "pt": "Em março de 2023, o Silicon Valley Bank, um dos maiores bancos dos Estados Unidos e muito ligado às startups de tecnologia, quebrou em menos de dois dias. Os clientes tentaram sacar 42 bilhões de dólares em um único dia, muitos deles pelo celular, depois que a notícia de um prejuízo se espalhou nas redes sociais. O texto explica como o banco ficou vulnerável, por que a corrida foi tão rápida e o que os reguladores fizeram depois.",
+   "en": "In March 2023, Silicon Valley Bank, one of the largest banks in the United States and closely linked to tech start-ups, collapsed in less than two days. Customers tried to withdraw 42 billion dollars in a single day, many of them by phone, after news of a loss spread on social media. The text explains how the bank became vulnerable, why the run was so fast and what regulators did next."
+  },
+  "year": 2023,
+  "v": "e324ebd1",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "svb-run-b2",
+  "title": "A Bank Run in the Smartphone Age",
+  "area": "financas",
+  "icon": "🏦",
+  "color": "#e7f2e4",
+  "level": "B2",
+  "part": 1,
+  "order": 933,
+  "tags": [
+   "finance",
+   "finanças",
+   "banking",
+   "bancos",
+   "bank run",
+   "corrida bancária",
+   "Silicon Valley Bank",
+   "SVB",
+   "interest rates",
+   "juros",
+   "risk management",
+   "gestão de risco",
+   "regulation",
+   "regulação",
+   "liquidity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "svb-run",
+  "setTitle": "A Bank Run in the Smartphone Age",
+  "setSub": {
+   "pt": "A quebra do Silicon Valley Bank em 48 horas (2023)",
+   "en": "The collapse of Silicon Valley Bank in 48 hours (2023)"
+  },
+  "setSum": {
+   "pt": "Em março de 2023, o Silicon Valley Bank, um dos maiores bancos dos Estados Unidos e muito ligado às startups de tecnologia, quebrou em menos de dois dias. Os clientes tentaram sacar 42 bilhões de dólares em um único dia, muitos deles pelo celular, depois que a notícia de um prejuízo se espalhou nas redes sociais. O texto explica como o banco ficou vulnerável, por que a corrida foi tão rápida e o que os reguladores fizeram depois.",
+   "en": "In March 2023, Silicon Valley Bank, one of the largest banks in the United States and closely linked to tech start-ups, collapsed in less than two days. Customers tried to withdraw 42 billion dollars in a single day, many of them by phone, after news of a loss spread on social media. The text explains how the bank became vulnerable, why the run was so fast and what regulators did next."
+  },
+  "year": 2023,
+  "v": "42f959db",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "svb-run-c1",
+  "title": "A Bank Run in the Smartphone Age",
+  "area": "financas",
+  "icon": "🏦",
+  "color": "#e7f2e4",
+  "level": "C1",
+  "part": 1,
+  "order": 934,
+  "tags": [
+   "finance",
+   "finanças",
+   "banking",
+   "bancos",
+   "bank run",
+   "corrida bancária",
+   "Silicon Valley Bank",
+   "SVB",
+   "interest rates",
+   "juros",
+   "risk management",
+   "gestão de risco",
+   "regulation",
+   "regulação",
+   "liquidity"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "svb-run",
+  "setTitle": "A Bank Run in the Smartphone Age",
+  "setSub": {
+   "pt": "A quebra do Silicon Valley Bank em 48 horas (2023)",
+   "en": "The collapse of Silicon Valley Bank in 48 hours (2023)"
+  },
+  "setSum": {
+   "pt": "Em março de 2023, o Silicon Valley Bank, um dos maiores bancos dos Estados Unidos e muito ligado às startups de tecnologia, quebrou em menos de dois dias. Os clientes tentaram sacar 42 bilhões de dólares em um único dia, muitos deles pelo celular, depois que a notícia de um prejuízo se espalhou nas redes sociais. O texto explica como o banco ficou vulnerável, por que a corrida foi tão rápida e o que os reguladores fizeram depois.",
+   "en": "In March 2023, Silicon Valley Bank, one of the largest banks in the United States and closely linked to tech start-ups, collapsed in less than two days. Customers tried to withdraw 42 billion dollars in a single day, many of them by phone, after news of a loss spread on social media. The text explains how the bank became vulnerable, why the run was so fast and what regulators did next."
+  },
+  "year": 2023,
+  "v": "cbe4bb59",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
