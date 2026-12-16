@@ -14430,5 +14430,765 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "rosetta-stone-a2",
+  "title": "One Decree, Three Scripts",
+  "area": "historia",
+  "icon": "🪨",
+  "color": "#f2ebe0",
+  "level": "A2",
+  "part": 1,
+  "order": 491,
+  "tags": [
+   "history",
+   "história",
+   "Egypt",
+   "Egito",
+   "Rosetta Stone",
+   "Pedra de Roseta",
+   "hieroglyphs",
+   "hieróglifos",
+   "Champollion",
+   "decipherment",
+   "decifração",
+   "archaeology",
+   "arqueologia",
+   "writing",
+   "escrita",
+   "British Museum"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "rosetta-stone",
+  "setTitle": "One Decree, Three Scripts",
+  "setSub": {
+   "pt": "A Pedra de Roseta (1799) e a decifração dos hieróglifos (1822)",
+   "en": "The Rosetta Stone (1799) and the decipherment of hieroglyphs (1822)"
+  },
+  "setSum": {
+   "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
+   "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
+  },
+  "v": "43057a17",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "could-couldnt",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "rosetta-stone-b1",
+  "title": "One Decree, Three Scripts",
+  "area": "historia",
+  "icon": "🪨",
+  "color": "#f2ebe0",
+  "level": "B1",
+  "part": 1,
+  "order": 492,
+  "tags": [
+   "history",
+   "história",
+   "Egypt",
+   "Egito",
+   "Rosetta Stone",
+   "Pedra de Roseta",
+   "hieroglyphs",
+   "hieróglifos",
+   "Champollion",
+   "decipherment",
+   "decifração",
+   "archaeology",
+   "arqueologia",
+   "writing",
+   "escrita",
+   "British Museum"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "rosetta-stone",
+  "setTitle": "One Decree, Three Scripts",
+  "setSub": {
+   "pt": "A Pedra de Roseta (1799) e a decifração dos hieróglifos (1822)",
+   "en": "The Rosetta Stone (1799) and the decipherment of hieroglyphs (1822)"
+  },
+  "setSum": {
+   "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
+   "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
+  },
+  "v": "487482bc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "rosetta-stone-b2",
+  "title": "One Decree, Three Scripts",
+  "area": "historia",
+  "icon": "🪨",
+  "color": "#f2ebe0",
+  "level": "B2",
+  "part": 1,
+  "order": 493,
+  "tags": [
+   "history",
+   "história",
+   "Egypt",
+   "Egito",
+   "Rosetta Stone",
+   "Pedra de Roseta",
+   "hieroglyphs",
+   "hieróglifos",
+   "Champollion",
+   "decipherment",
+   "decifração",
+   "archaeology",
+   "arqueologia",
+   "writing",
+   "escrita",
+   "British Museum"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "rosetta-stone",
+  "setTitle": "One Decree, Three Scripts",
+  "setSub": {
+   "pt": "A Pedra de Roseta (1799) e a decifração dos hieróglifos (1822)",
+   "en": "The Rosetta Stone (1799) and the decipherment of hieroglyphs (1822)"
+  },
+  "setSum": {
+   "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
+   "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
+  },
+  "v": "f8e197be",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "rosetta-stone-c1",
+  "title": "One Decree, Three Scripts",
+  "area": "historia",
+  "icon": "🪨",
+  "color": "#f2ebe0",
+  "level": "C1",
+  "part": 1,
+  "order": 494,
+  "tags": [
+   "history",
+   "história",
+   "Egypt",
+   "Egito",
+   "Rosetta Stone",
+   "Pedra de Roseta",
+   "hieroglyphs",
+   "hieróglifos",
+   "Champollion",
+   "decipherment",
+   "decifração",
+   "archaeology",
+   "arqueologia",
+   "writing",
+   "escrita",
+   "British Museum"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "rosetta-stone",
+  "setTitle": "One Decree, Three Scripts",
+  "setSub": {
+   "pt": "A Pedra de Roseta (1799) e a decifração dos hieróglifos (1822)",
+   "en": "The Rosetta Stone (1799) and the decipherment of hieroglyphs (1822)"
+  },
+  "setSum": {
+   "pt": "Em 1799, soldados franceses encontraram no Egito um bloco de pedra com o mesmo texto escrito em três sistemas: hieróglifos, demótico e grego antigo. Como os estudiosos sabiam ler grego, a pedra virou a chave para entender uma escrita esquecida havia quase 1.500 anos. Em 1822, Jean-François Champollion mostrou como os hieróglifos funcionavam.",
+   "en": "In 1799, French soldiers found in Egypt a block of stone with the same text written in three scripts: hieroglyphs, Demotic and ancient Greek. Because scholars could read Greek, the stone became the key to a writing system forgotten for nearly 1,500 years. In 1822, Jean-François Champollion showed how hieroglyphs worked."
+  },
+  "v": "229f7660",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "great-fire-london-a2",
+  "title": "Four Days in September",
+  "area": "historia",
+  "icon": "🔥",
+  "color": "#f2ebe0",
+  "level": "A2",
+  "part": 1,
+  "order": 501,
+  "tags": [
+   "history",
+   "história",
+   "London",
+   "Londres",
+   "Great Fire",
+   "Grande Incêndio",
+   "1666",
+   "Pepys",
+   "Christopher Wren",
+   "St Paul's",
+   "urban planning",
+   "urbanismo",
+   "fire safety",
+   "segurança contra incêndio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "great-fire-london",
+  "setTitle": "Four Days in September",
+  "setSub": {
+   "pt": "O Grande Incêndio de Londres (1666) e a cidade que nasceu depois",
+   "en": "The Great Fire of London (1666) and the city that came after"
+  },
+  "setSum": {
+   "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
+   "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
+  },
+  "v": "2fe88c3c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-passive",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "great-fire-london-b1",
+  "title": "Four Days in September",
+  "area": "historia",
+  "icon": "🔥",
+  "color": "#f2ebe0",
+  "level": "B1",
+  "part": 1,
+  "order": 502,
+  "tags": [
+   "history",
+   "história",
+   "London",
+   "Londres",
+   "Great Fire",
+   "Grande Incêndio",
+   "1666",
+   "Pepys",
+   "Christopher Wren",
+   "St Paul's",
+   "urban planning",
+   "urbanismo",
+   "fire safety",
+   "segurança contra incêndio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "great-fire-london",
+  "setTitle": "Four Days in September",
+  "setSub": {
+   "pt": "O Grande Incêndio de Londres (1666) e a cidade que nasceu depois",
+   "en": "The Great Fire of London (1666) and the city that came after"
+  },
+  "setSum": {
+   "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
+   "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
+  },
+  "v": "3873a0f9",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "great-fire-london-b2",
+  "title": "Four Days in September",
+  "area": "historia",
+  "icon": "🔥",
+  "color": "#f2ebe0",
+  "level": "B2",
+  "part": 1,
+  "order": 503,
+  "tags": [
+   "history",
+   "história",
+   "London",
+   "Londres",
+   "Great Fire",
+   "Grande Incêndio",
+   "1666",
+   "Pepys",
+   "Christopher Wren",
+   "St Paul's",
+   "urban planning",
+   "urbanismo",
+   "fire safety",
+   "segurança contra incêndio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "great-fire-london",
+  "setTitle": "Four Days in September",
+  "setSub": {
+   "pt": "O Grande Incêndio de Londres (1666) e a cidade que nasceu depois",
+   "en": "The Great Fire of London (1666) and the city that came after"
+  },
+  "setSum": {
+   "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
+   "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
+  },
+  "v": "3d7bdb43",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "great-fire-london-c1",
+  "title": "Four Days in September",
+  "area": "historia",
+  "icon": "🔥",
+  "color": "#f2ebe0",
+  "level": "C1",
+  "part": 1,
+  "order": 504,
+  "tags": [
+   "history",
+   "história",
+   "London",
+   "Londres",
+   "Great Fire",
+   "Grande Incêndio",
+   "1666",
+   "Pepys",
+   "Christopher Wren",
+   "St Paul's",
+   "urban planning",
+   "urbanismo",
+   "fire safety",
+   "segurança contra incêndio"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "great-fire-london",
+  "setTitle": "Four Days in September",
+  "setSub": {
+   "pt": "O Grande Incêndio de Londres (1666) e a cidade que nasceu depois",
+   "en": "The Great Fire of London (1666) and the city that came after"
+  },
+  "setSum": {
+   "pt": "Na madrugada de 2 de setembro de 1666, um fogo começou na padaria de Thomas Farriner, perto de Pudding Lane. Em quatro dias, destruiu cerca de 13.200 casas, 87 igrejas paroquiais e a antiga Catedral de São Paulo, deixando perto de 100 mil pessoas sem casa. O texto conta como o incêndio se espalhou, por que foi tão difícil apagá-lo e como Londres foi reconstruída.",
+   "en": "In the early hours of September 2, 1666, a fire started in Thomas Farriner's bakery near Pudding Lane. In four days, it destroyed about 13,200 houses, 87 parish churches and the old St Paul's Cathedral, leaving around 100,000 people homeless. The text tells how the fire spread, why it was so hard to put out and how London was rebuilt."
+  },
+  "v": "585fa8e7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pompeii-a2",
+  "title": "The City Under the Ash",
+  "area": "historia",
+  "icon": "🌋",
+  "color": "#f2ebe0",
+  "level": "A2",
+  "part": 1,
+  "order": 511,
+  "tags": [
+   "history",
+   "história",
+   "Pompeii",
+   "Pompeia",
+   "Vesuvius",
+   "Vesúvio",
+   "Roman Empire",
+   "Império Romano",
+   "archaeology",
+   "arqueologia",
+   "Pliny the Younger",
+   "Plínio, o Jovem",
+   "Fiorelli",
+   "volcano",
+   "vulcão",
+   "AD 79"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pompeii",
+  "setTitle": "The City Under the Ash",
+  "setSub": {
+   "pt": "Pompeia: a erupção do Vesúvio (79 d.C.) e a redescoberta (1748)",
+   "en": "Pompeii: the eruption of Vesuvius (AD 79) and its rediscovery (1748)"
+  },
+  "setSum": {
+   "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
+   "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
+  },
+  "v": "c1920844",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "prepositions-time",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pompeii-b1",
+  "title": "The City Under the Ash",
+  "area": "historia",
+  "icon": "🌋",
+  "color": "#f2ebe0",
+  "level": "B1",
+  "part": 1,
+  "order": 512,
+  "tags": [
+   "history",
+   "história",
+   "Pompeii",
+   "Pompeia",
+   "Vesuvius",
+   "Vesúvio",
+   "Roman Empire",
+   "Império Romano",
+   "archaeology",
+   "arqueologia",
+   "Pliny the Younger",
+   "Plínio, o Jovem",
+   "Fiorelli",
+   "volcano",
+   "vulcão",
+   "AD 79"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pompeii",
+  "setTitle": "The City Under the Ash",
+  "setSub": {
+   "pt": "Pompeia: a erupção do Vesúvio (79 d.C.) e a redescoberta (1748)",
+   "en": "Pompeii: the eruption of Vesuvius (AD 79) and its rediscovery (1748)"
+  },
+  "setSum": {
+   "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
+   "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
+  },
+  "v": "cd3cf29c",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "pompeii-b2",
+  "title": "The City Under the Ash",
+  "area": "historia",
+  "icon": "🌋",
+  "color": "#f2ebe0",
+  "level": "B2",
+  "part": 1,
+  "order": 513,
+  "tags": [
+   "history",
+   "história",
+   "Pompeii",
+   "Pompeia",
+   "Vesuvius",
+   "Vesúvio",
+   "Roman Empire",
+   "Império Romano",
+   "archaeology",
+   "arqueologia",
+   "Pliny the Younger",
+   "Plínio, o Jovem",
+   "Fiorelli",
+   "volcano",
+   "vulcão",
+   "AD 79"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pompeii",
+  "setTitle": "The City Under the Ash",
+  "setSub": {
+   "pt": "Pompeia: a erupção do Vesúvio (79 d.C.) e a redescoberta (1748)",
+   "en": "Pompeii: the eruption of Vesuvius (AD 79) and its rediscovery (1748)"
+  },
+  "setSum": {
+   "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
+   "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
+  },
+  "v": "10a240e3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pompeii-c1",
+  "title": "The City Under the Ash",
+  "area": "historia",
+  "icon": "🌋",
+  "color": "#f2ebe0",
+  "level": "C1",
+  "part": 1,
+  "order": 514,
+  "tags": [
+   "history",
+   "história",
+   "Pompeii",
+   "Pompeia",
+   "Vesuvius",
+   "Vesúvio",
+   "Roman Empire",
+   "Império Romano",
+   "archaeology",
+   "arqueologia",
+   "Pliny the Younger",
+   "Plínio, o Jovem",
+   "Fiorelli",
+   "volcano",
+   "vulcão",
+   "AD 79"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pompeii",
+  "setTitle": "The City Under the Ash",
+  "setSub": {
+   "pt": "Pompeia: a erupção do Vesúvio (79 d.C.) e a redescoberta (1748)",
+   "en": "Pompeii: the eruption of Vesuvius (AD 79) and its rediscovery (1748)"
+  },
+  "setSum": {
+   "pt": "Em 79 d.C., o Vesúvio entrou em erupção e enterrou Pompeia sob metros de cinzas e pedra-pomes. A cidade ficou esquecida por quase 1.700 anos, até que escavações começaram em 1748. O que se encontrou — casas, pinturas, pães, inscrições nas paredes e, depois, os moldes de gesso das vítimas — transformou o que sabemos sobre o cotidiano romano e ajudou a criar a arqueologia moderna.",
+   "en": "In AD 79, Vesuvius erupted and buried Pompeii under meters of ash and pumice. The city was forgotten for almost 1,700 years, until excavations began in 1748. What was found — houses, paintings, loaves of bread, writing on the walls and, later, plaster casts of the victims — transformed what we know about everyday Roman life and helped create modern archaeology."
+  },
+  "v": "5d7f51fd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
