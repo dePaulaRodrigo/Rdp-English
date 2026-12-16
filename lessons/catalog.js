@@ -20730,5 +20730,765 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "falcon9-landing-a2",
+  "title": "The Rocket That Came Back",
+  "area": "tecnologia",
+  "icon": "🚀",
+  "color": "#e6eef5",
+  "level": "A2",
+  "part": 1,
+  "order": 731,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "space",
+   "espaço",
+   "rocket",
+   "foguete",
+   "SpaceX",
+   "Falcon 9",
+   "reusable rockets",
+   "foguetes reutilizáveis",
+   "satellite",
+   "satélite",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "falcon9-landing",
+  "setTitle": "The Rocket That Came Back",
+  "setSub": {
+   "pt": "O primeiro pouso de um estágio do Falcon 9 (21 de dezembro de 2015) e os foguetes reutilizáveis",
+   "en": "The first landing of a Falcon 9 stage (21 December 2015) and reusable rockets"
+  },
+  "setSum": {
+   "pt": "Durante mais de 50 anos, quase todo foguete orbital era usado uma única vez e depois descartado. Em 21 de dezembro de 2015, o primeiro estágio de um Falcon 9, da SpaceX, voltou e pousou de pé na Flórida depois de colocar satélites em órbita. O texto explica por que isso era tão difícil, como a reutilização mudou o custo de chegar ao espaço e o que ainda é debatido sobre esse modelo.",
+   "en": "For more than 50 years, almost every orbital rocket was used only once and then thrown away. On 21 December 2015, the first stage of a SpaceX Falcon 9 came back and landed upright in Florida after putting satellites into orbit. The text explains why this was so hard, how reuse changed the cost of reaching space and what is still debated about this model."
+  },
+  "year": 2015,
+  "v": "9d3c01f2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "sequence",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "falcon9-landing-b1",
+  "title": "The Rocket That Came Back",
+  "area": "tecnologia",
+  "icon": "🚀",
+  "color": "#e6eef5",
+  "level": "B1",
+  "part": 1,
+  "order": 732,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "space",
+   "espaço",
+   "rocket",
+   "foguete",
+   "SpaceX",
+   "Falcon 9",
+   "reusable rockets",
+   "foguetes reutilizáveis",
+   "satellite",
+   "satélite",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "falcon9-landing",
+  "setTitle": "The Rocket That Came Back",
+  "setSub": {
+   "pt": "O primeiro pouso de um estágio do Falcon 9 (21 de dezembro de 2015) e os foguetes reutilizáveis",
+   "en": "The first landing of a Falcon 9 stage (21 December 2015) and reusable rockets"
+  },
+  "setSum": {
+   "pt": "Durante mais de 50 anos, quase todo foguete orbital era usado uma única vez e depois descartado. Em 21 de dezembro de 2015, o primeiro estágio de um Falcon 9, da SpaceX, voltou e pousou de pé na Flórida depois de colocar satélites em órbita. O texto explica por que isso era tão difícil, como a reutilização mudou o custo de chegar ao espaço e o que ainda é debatido sobre esse modelo.",
+   "en": "For more than 50 years, almost every orbital rocket was used only once and then thrown away. On 21 December 2015, the first stage of a SpaceX Falcon 9 came back and landed upright in Florida after putting satellites into orbit. The text explains why this was so hard, how reuse changed the cost of reaching space and what is still debated about this model."
+  },
+  "year": 2015,
+  "v": "92c6e900",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "falcon9-landing-b2",
+  "title": "The Rocket That Came Back",
+  "area": "tecnologia",
+  "icon": "🚀",
+  "color": "#e6eef5",
+  "level": "B2",
+  "part": 1,
+  "order": 733,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "space",
+   "espaço",
+   "rocket",
+   "foguete",
+   "SpaceX",
+   "Falcon 9",
+   "reusable rockets",
+   "foguetes reutilizáveis",
+   "satellite",
+   "satélite",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "falcon9-landing",
+  "setTitle": "The Rocket That Came Back",
+  "setSub": {
+   "pt": "O primeiro pouso de um estágio do Falcon 9 (21 de dezembro de 2015) e os foguetes reutilizáveis",
+   "en": "The first landing of a Falcon 9 stage (21 December 2015) and reusable rockets"
+  },
+  "setSum": {
+   "pt": "Durante mais de 50 anos, quase todo foguete orbital era usado uma única vez e depois descartado. Em 21 de dezembro de 2015, o primeiro estágio de um Falcon 9, da SpaceX, voltou e pousou de pé na Flórida depois de colocar satélites em órbita. O texto explica por que isso era tão difícil, como a reutilização mudou o custo de chegar ao espaço e o que ainda é debatido sobre esse modelo.",
+   "en": "For more than 50 years, almost every orbital rocket was used only once and then thrown away. On 21 December 2015, the first stage of a SpaceX Falcon 9 came back and landed upright in Florida after putting satellites into orbit. The text explains why this was so hard, how reuse changed the cost of reaching space and what is still debated about this model."
+  },
+  "year": 2015,
+  "v": "d4dce3b2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "falcon9-landing-c1",
+  "title": "The Rocket That Came Back",
+  "area": "tecnologia",
+  "icon": "🚀",
+  "color": "#e6eef5",
+  "level": "C1",
+  "part": 1,
+  "order": 734,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "space",
+   "espaço",
+   "rocket",
+   "foguete",
+   "SpaceX",
+   "Falcon 9",
+   "reusable rockets",
+   "foguetes reutilizáveis",
+   "satellite",
+   "satélite",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "falcon9-landing",
+  "setTitle": "The Rocket That Came Back",
+  "setSub": {
+   "pt": "O primeiro pouso de um estágio do Falcon 9 (21 de dezembro de 2015) e os foguetes reutilizáveis",
+   "en": "The first landing of a Falcon 9 stage (21 December 2015) and reusable rockets"
+  },
+  "setSum": {
+   "pt": "Durante mais de 50 anos, quase todo foguete orbital era usado uma única vez e depois descartado. Em 21 de dezembro de 2015, o primeiro estágio de um Falcon 9, da SpaceX, voltou e pousou de pé na Flórida depois de colocar satélites em órbita. O texto explica por que isso era tão difícil, como a reutilização mudou o custo de chegar ao espaço e o que ainda é debatido sobre esse modelo.",
+   "en": "For more than 50 years, almost every orbital rocket was used only once and then thrown away. On 21 December 2015, the first stage of a SpaceX Falcon 9 came back and landed upright in Florida after putting satellites into orbit. The text explains why this was so hard, how reuse changed the cost of reaching space and what is still debated about this model."
+  },
+  "year": 2015,
+  "v": "caa9f290",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "norway-ev-a2",
+  "title": "The Country That Went Electric",
+  "area": "tecnologia",
+  "icon": "🔌",
+  "color": "#e6eef5",
+  "level": "A2",
+  "part": 1,
+  "order": 741,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "electric cars",
+   "carros elétricos",
+   "EV",
+   "Norway",
+   "Noruega",
+   "batteries",
+   "baterias",
+   "charging",
+   "recarga",
+   "incentives",
+   "incentivos",
+   "energy transition",
+   "transição energética"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "norway-ev",
+  "setTitle": "The Country That Went Electric",
+  "setSub": {
+   "pt": "A Noruega e os carros elétricos: 95,9% das vendas de carros novos em 2025",
+   "en": "Norway and electric cars: 95.9% of new car sales in 2025"
+  },
+  "setSum": {
+   "pt": "Em 2017, a Noruega definiu a meta de que todos os carros novos vendidos no país fossem de emissão zero a partir de 2025. Em 2025, 95,9% dos carros novos registrados eram totalmente elétricos, e os elétricos passaram os carros a diesel na frota. O texto explica como o país chegou lá, com décadas de incentivos, energia hidrelétrica e muitos carregadores, e o que outros países podem ou não copiar.",
+   "en": "In 2017, Norway set the goal that all new cars sold in the country should be zero-emission from 2025. In 2025, 95.9% of new cars registered were fully electric, and electric cars overtook diesel cars in the national fleet. The text explains how the country got there, with decades of incentives, hydroelectric power and plenty of chargers, and what other countries can and cannot copy."
+  },
+  "year": 2025,
+  "v": "eeb9fdde",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "there-be",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "norway-ev-b1",
+  "title": "The Country That Went Electric",
+  "area": "tecnologia",
+  "icon": "🔌",
+  "color": "#e6eef5",
+  "level": "B1",
+  "part": 1,
+  "order": 742,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "electric cars",
+   "carros elétricos",
+   "EV",
+   "Norway",
+   "Noruega",
+   "batteries",
+   "baterias",
+   "charging",
+   "recarga",
+   "incentives",
+   "incentivos",
+   "energy transition",
+   "transição energética"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "norway-ev",
+  "setTitle": "The Country That Went Electric",
+  "setSub": {
+   "pt": "A Noruega e os carros elétricos: 95,9% das vendas de carros novos em 2025",
+   "en": "Norway and electric cars: 95.9% of new car sales in 2025"
+  },
+  "setSum": {
+   "pt": "Em 2017, a Noruega definiu a meta de que todos os carros novos vendidos no país fossem de emissão zero a partir de 2025. Em 2025, 95,9% dos carros novos registrados eram totalmente elétricos, e os elétricos passaram os carros a diesel na frota. O texto explica como o país chegou lá, com décadas de incentivos, energia hidrelétrica e muitos carregadores, e o que outros países podem ou não copiar.",
+   "en": "In 2017, Norway set the goal that all new cars sold in the country should be zero-emission from 2025. In 2025, 95.9% of new cars registered were fully electric, and electric cars overtook diesel cars in the national fleet. The text explains how the country got there, with decades of incentives, hydroelectric power and plenty of chargers, and what other countries can and cannot copy."
+  },
+  "year": 2025,
+  "v": "665e6564",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "norway-ev-b2",
+  "title": "The Country That Went Electric",
+  "area": "tecnologia",
+  "icon": "🔌",
+  "color": "#e6eef5",
+  "level": "B2",
+  "part": 1,
+  "order": 743,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "electric cars",
+   "carros elétricos",
+   "EV",
+   "Norway",
+   "Noruega",
+   "batteries",
+   "baterias",
+   "charging",
+   "recarga",
+   "incentives",
+   "incentivos",
+   "energy transition",
+   "transição energética"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "norway-ev",
+  "setTitle": "The Country That Went Electric",
+  "setSub": {
+   "pt": "A Noruega e os carros elétricos: 95,9% das vendas de carros novos em 2025",
+   "en": "Norway and electric cars: 95.9% of new car sales in 2025"
+  },
+  "setSum": {
+   "pt": "Em 2017, a Noruega definiu a meta de que todos os carros novos vendidos no país fossem de emissão zero a partir de 2025. Em 2025, 95,9% dos carros novos registrados eram totalmente elétricos, e os elétricos passaram os carros a diesel na frota. O texto explica como o país chegou lá, com décadas de incentivos, energia hidrelétrica e muitos carregadores, e o que outros países podem ou não copiar.",
+   "en": "In 2017, Norway set the goal that all new cars sold in the country should be zero-emission from 2025. In 2025, 95.9% of new cars registered were fully electric, and electric cars overtook diesel cars in the national fleet. The text explains how the country got there, with decades of incentives, hydroelectric power and plenty of chargers, and what other countries can and cannot copy."
+  },
+  "year": 2025,
+  "v": "440514fc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "norway-ev-c1",
+  "title": "The Country That Went Electric",
+  "area": "tecnologia",
+  "icon": "🔌",
+  "color": "#e6eef5",
+  "level": "C1",
+  "part": 1,
+  "order": 744,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "electric cars",
+   "carros elétricos",
+   "EV",
+   "Norway",
+   "Noruega",
+   "batteries",
+   "baterias",
+   "charging",
+   "recarga",
+   "incentives",
+   "incentivos",
+   "energy transition",
+   "transição energética"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "norway-ev",
+  "setTitle": "The Country That Went Electric",
+  "setSub": {
+   "pt": "A Noruega e os carros elétricos: 95,9% das vendas de carros novos em 2025",
+   "en": "Norway and electric cars: 95.9% of new car sales in 2025"
+  },
+  "setSum": {
+   "pt": "Em 2017, a Noruega definiu a meta de que todos os carros novos vendidos no país fossem de emissão zero a partir de 2025. Em 2025, 95,9% dos carros novos registrados eram totalmente elétricos, e os elétricos passaram os carros a diesel na frota. O texto explica como o país chegou lá, com décadas de incentivos, energia hidrelétrica e muitos carregadores, e o que outros países podem ou não copiar.",
+   "en": "In 2017, Norway set the goal that all new cars sold in the country should be zero-emission from 2025. In 2025, 95.9% of new cars registered were fully electric, and electric cars overtook diesel cars in the national fleet. The text explains how the country got there, with decades of incentives, hydroelectric power and plenty of chargers, and what other countries can and cannot copy."
+  },
+  "year": 2025,
+  "v": "777b10cd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ingenuity-mars-a2",
+  "title": "A Helicopter on Another Planet",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "A2",
+  "part": 1,
+  "order": 751,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "Mars",
+   "Marte",
+   "NASA",
+   "helicopter",
+   "helicóptero",
+   "Ingenuity",
+   "Perseverance",
+   "space exploration",
+   "exploração espacial",
+   "drone",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ingenuity-mars",
+  "setTitle": "A Helicopter on Another Planet",
+  "setSub": {
+   "pt": "Ingenuity, o primeiro voo motorizado em outro planeta (Marte, 2021–2024)",
+   "en": "Ingenuity, the first powered flight on another planet (Mars, 2021–2024)"
+  },
+  "setSum": {
+   "pt": "Em 19 de abril de 2021, o pequeno helicóptero Ingenuity, da NASA, subiu três metros no ar de Marte e ficou 39 segundos voando: foi o primeiro voo motorizado e controlado em outro planeta. Planejado para cinco voos de teste, ele fez 72 em quase três anos. O texto explica por que voar em Marte é tão difícil, como os engenheiros resolveram o problema e o que a missão deixou para a exploração espacial.",
+   "en": "On 19 April 2021, NASA's small Ingenuity helicopter rose three meters into the Martian air and flew for 39 seconds: it was the first powered, controlled flight on another planet. Planned for five test flights, it made 72 in almost three years. The text explains why flying on Mars is so hard, how engineers solved the problem and what the mission left for space exploration."
+  },
+  "year": 2021,
+  "v": "f206c043",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "comparatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ingenuity-mars-b1",
+  "title": "A Helicopter on Another Planet",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "B1",
+  "part": 1,
+  "order": 752,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "Mars",
+   "Marte",
+   "NASA",
+   "helicopter",
+   "helicóptero",
+   "Ingenuity",
+   "Perseverance",
+   "space exploration",
+   "exploração espacial",
+   "drone",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ingenuity-mars",
+  "setTitle": "A Helicopter on Another Planet",
+  "setSub": {
+   "pt": "Ingenuity, o primeiro voo motorizado em outro planeta (Marte, 2021–2024)",
+   "en": "Ingenuity, the first powered flight on another planet (Mars, 2021–2024)"
+  },
+  "setSum": {
+   "pt": "Em 19 de abril de 2021, o pequeno helicóptero Ingenuity, da NASA, subiu três metros no ar de Marte e ficou 39 segundos voando: foi o primeiro voo motorizado e controlado em outro planeta. Planejado para cinco voos de teste, ele fez 72 em quase três anos. O texto explica por que voar em Marte é tão difícil, como os engenheiros resolveram o problema e o que a missão deixou para a exploração espacial.",
+   "en": "On 19 April 2021, NASA's small Ingenuity helicopter rose three meters into the Martian air and flew for 39 seconds: it was the first powered, controlled flight on another planet. Planned for five test flights, it made 72 in almost three years. The text explains why flying on Mars is so hard, how engineers solved the problem and what the mission left for space exploration."
+  },
+  "year": 2021,
+  "v": "f0dc9696",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "ingenuity-mars-b2",
+  "title": "A Helicopter on Another Planet",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "B2",
+  "part": 1,
+  "order": 753,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "Mars",
+   "Marte",
+   "NASA",
+   "helicopter",
+   "helicóptero",
+   "Ingenuity",
+   "Perseverance",
+   "space exploration",
+   "exploração espacial",
+   "drone",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ingenuity-mars",
+  "setTitle": "A Helicopter on Another Planet",
+  "setSub": {
+   "pt": "Ingenuity, o primeiro voo motorizado em outro planeta (Marte, 2021–2024)",
+   "en": "Ingenuity, the first powered flight on another planet (Mars, 2021–2024)"
+  },
+  "setSum": {
+   "pt": "Em 19 de abril de 2021, o pequeno helicóptero Ingenuity, da NASA, subiu três metros no ar de Marte e ficou 39 segundos voando: foi o primeiro voo motorizado e controlado em outro planeta. Planejado para cinco voos de teste, ele fez 72 em quase três anos. O texto explica por que voar em Marte é tão difícil, como os engenheiros resolveram o problema e o que a missão deixou para a exploração espacial.",
+   "en": "On 19 April 2021, NASA's small Ingenuity helicopter rose three meters into the Martian air and flew for 39 seconds: it was the first powered, controlled flight on another planet. Planned for five test flights, it made 72 in almost three years. The text explains why flying on Mars is so hard, how engineers solved the problem and what the mission left for space exploration."
+  },
+  "year": 2021,
+  "v": "9e7c494a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "ingenuity-mars-c1",
+  "title": "A Helicopter on Another Planet",
+  "area": "tecnologia",
+  "icon": "🚁",
+  "color": "#e6eef5",
+  "level": "C1",
+  "part": 1,
+  "order": 754,
+  "tags": [
+   "technology",
+   "tecnologia",
+   "Mars",
+   "Marte",
+   "NASA",
+   "helicopter",
+   "helicóptero",
+   "Ingenuity",
+   "Perseverance",
+   "space exploration",
+   "exploração espacial",
+   "drone",
+   "aerospace",
+   "aeroespacial"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "ingenuity-mars",
+  "setTitle": "A Helicopter on Another Planet",
+  "setSub": {
+   "pt": "Ingenuity, o primeiro voo motorizado em outro planeta (Marte, 2021–2024)",
+   "en": "Ingenuity, the first powered flight on another planet (Mars, 2021–2024)"
+  },
+  "setSum": {
+   "pt": "Em 19 de abril de 2021, o pequeno helicóptero Ingenuity, da NASA, subiu três metros no ar de Marte e ficou 39 segundos voando: foi o primeiro voo motorizado e controlado em outro planeta. Planejado para cinco voos de teste, ele fez 72 em quase três anos. O texto explica por que voar em Marte é tão difícil, como os engenheiros resolveram o problema e o que a missão deixou para a exploração espacial.",
+   "en": "On 19 April 2021, NASA's small Ingenuity helicopter rose three meters into the Martian air and flew for 39 seconds: it was the first powered, controlled flight on another planet. Planned for five test flights, it made 72 in almost three years. The text explains why flying on Mars is so hard, how engineers solved the problem and what the mission left for space exploration."
+  },
+  "year": 2021,
+  "v": "c66806ac",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
