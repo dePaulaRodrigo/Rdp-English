@@ -22262,5 +22262,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "nvidia-cuda-a2",
+  "title": "The Long Bet",
+  "area": "negocios",
+  "icon": "🟩",
+  "color": "#e8ecf2",
+  "level": "A2",
+  "part": 1,
+  "order": 791,
+  "tags": [
+   "business",
+   "negócios",
+   "Nvidia",
+   "CUDA",
+   "GPU",
+   "chips",
+   "semiconductors",
+   "semicondutores",
+   "artificial intelligence",
+   "inteligência artificial",
+   "strategy",
+   "estratégia",
+   "ecosystem",
+   "ecossistema",
+   "market value"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nvidia-cuda",
+  "setTitle": "The Long Bet",
+  "setSub": {
+   "pt": "Como a aposta da Nvidia no CUDA, em 2006, a transformou na empresa da era da IA",
+   "en": "How Nvidia's 2006 bet on CUDA turned it into the company of the AI era"
+  },
+  "setSum": {
+   "pt": "Em 2006, a Nvidia, conhecida pelas placas de vídeo para games, lançou o CUDA, uma plataforma para usar seus chips em qualquer tipo de cálculo. Durante anos, investidores não viram retorno. Quando a inteligência artificial explodiu, a aposta se pagou: em 2023 a empresa passou de 1 trilhão de dólares em valor de mercado e, em julho de 2025, foi a primeira a chegar a 4 trilhões. O texto explica a estratégia e o que ela ensina sobre ecossistemas e paciência.",
+   "en": "In 2006, Nvidia, known for gaming graphics cards, launched CUDA, a platform for using its chips for any kind of calculation. For years, investors saw no return. When artificial intelligence exploded, the bet paid off: in 2023 the company passed one trillion dollars in market value and, in July 2025, became the first to reach four trillion. The text explains the strategy and what it teaches about ecosystems and patience."
+  },
+  "year": 2023,
+  "v": "3875919f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-continuous",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "nvidia-cuda-b1",
+  "title": "The Long Bet",
+  "area": "negocios",
+  "icon": "🟩",
+  "color": "#e8ecf2",
+  "level": "B1",
+  "part": 1,
+  "order": 792,
+  "tags": [
+   "business",
+   "negócios",
+   "Nvidia",
+   "CUDA",
+   "GPU",
+   "chips",
+   "semiconductors",
+   "semicondutores",
+   "artificial intelligence",
+   "inteligência artificial",
+   "strategy",
+   "estratégia",
+   "ecosystem",
+   "ecossistema",
+   "market value"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nvidia-cuda",
+  "setTitle": "The Long Bet",
+  "setSub": {
+   "pt": "Como a aposta da Nvidia no CUDA, em 2006, a transformou na empresa da era da IA",
+   "en": "How Nvidia's 2006 bet on CUDA turned it into the company of the AI era"
+  },
+  "setSum": {
+   "pt": "Em 2006, a Nvidia, conhecida pelas placas de vídeo para games, lançou o CUDA, uma plataforma para usar seus chips em qualquer tipo de cálculo. Durante anos, investidores não viram retorno. Quando a inteligência artificial explodiu, a aposta se pagou: em 2023 a empresa passou de 1 trilhão de dólares em valor de mercado e, em julho de 2025, foi a primeira a chegar a 4 trilhões. O texto explica a estratégia e o que ela ensina sobre ecossistemas e paciência.",
+   "en": "In 2006, Nvidia, known for gaming graphics cards, launched CUDA, a platform for using its chips for any kind of calculation. For years, investors saw no return. When artificial intelligence exploded, the bet paid off: in 2023 the company passed one trillion dollars in market value and, in July 2025, became the first to reach four trillion. The text explains the strategy and what it teaches about ecosystems and patience."
+  },
+  "year": 2023,
+  "v": "0ee30393",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "nvidia-cuda-b2",
+  "title": "The Long Bet",
+  "area": "negocios",
+  "icon": "🟩",
+  "color": "#e8ecf2",
+  "level": "B2",
+  "part": 1,
+  "order": 793,
+  "tags": [
+   "business",
+   "negócios",
+   "Nvidia",
+   "CUDA",
+   "GPU",
+   "chips",
+   "semiconductors",
+   "semicondutores",
+   "artificial intelligence",
+   "inteligência artificial",
+   "strategy",
+   "estratégia",
+   "ecosystem",
+   "ecossistema",
+   "market value"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nvidia-cuda",
+  "setTitle": "The Long Bet",
+  "setSub": {
+   "pt": "Como a aposta da Nvidia no CUDA, em 2006, a transformou na empresa da era da IA",
+   "en": "How Nvidia's 2006 bet on CUDA turned it into the company of the AI era"
+  },
+  "setSum": {
+   "pt": "Em 2006, a Nvidia, conhecida pelas placas de vídeo para games, lançou o CUDA, uma plataforma para usar seus chips em qualquer tipo de cálculo. Durante anos, investidores não viram retorno. Quando a inteligência artificial explodiu, a aposta se pagou: em 2023 a empresa passou de 1 trilhão de dólares em valor de mercado e, em julho de 2025, foi a primeira a chegar a 4 trilhões. O texto explica a estratégia e o que ela ensina sobre ecossistemas e paciência.",
+   "en": "In 2006, Nvidia, known for gaming graphics cards, launched CUDA, a platform for using its chips for any kind of calculation. For years, investors saw no return. When artificial intelligence exploded, the bet paid off: in 2023 the company passed one trillion dollars in market value and, in July 2025, became the first to reach four trillion. The text explains the strategy and what it teaches about ecosystems and patience."
+  },
+  "year": 2023,
+  "v": "591e07e2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "nvidia-cuda-c1",
+  "title": "The Long Bet",
+  "area": "negocios",
+  "icon": "🟩",
+  "color": "#e8ecf2",
+  "level": "C1",
+  "part": 1,
+  "order": 794,
+  "tags": [
+   "business",
+   "negócios",
+   "Nvidia",
+   "CUDA",
+   "GPU",
+   "chips",
+   "semiconductors",
+   "semicondutores",
+   "artificial intelligence",
+   "inteligência artificial",
+   "strategy",
+   "estratégia",
+   "ecosystem",
+   "ecossistema",
+   "market value"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nvidia-cuda",
+  "setTitle": "The Long Bet",
+  "setSub": {
+   "pt": "Como a aposta da Nvidia no CUDA, em 2006, a transformou na empresa da era da IA",
+   "en": "How Nvidia's 2006 bet on CUDA turned it into the company of the AI era"
+  },
+  "setSum": {
+   "pt": "Em 2006, a Nvidia, conhecida pelas placas de vídeo para games, lançou o CUDA, uma plataforma para usar seus chips em qualquer tipo de cálculo. Durante anos, investidores não viram retorno. Quando a inteligência artificial explodiu, a aposta se pagou: em 2023 a empresa passou de 1 trilhão de dólares em valor de mercado e, em julho de 2025, foi a primeira a chegar a 4 trilhões. O texto explica a estratégia e o que ela ensina sobre ecossistemas e paciência.",
+   "en": "In 2006, Nvidia, known for gaming graphics cards, launched CUDA, a platform for using its chips for any kind of calculation. For years, investors saw no return. When artificial intelligence exploded, the bet paid off: in 2023 the company passed one trillion dollars in market value and, in July 2025, became the first to reach four trillion. The text explains the strategy and what it teaches about ecosystems and patience."
+  },
+  "year": 2023,
+  "v": "18a17915",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "microsoft-cloud-a2",
+  "title": "Mobile First, Cloud First",
+  "area": "negocios",
+  "icon": "☁️",
+  "color": "#e8ecf2",
+  "level": "A2",
+  "part": 1,
+  "order": 801,
+  "tags": [
+   "business",
+   "negócios",
+   "Microsoft",
+   "cloud computing",
+   "computação em nuvem",
+   "Azure",
+   "Office 365",
+   "strategy",
+   "estratégia",
+   "turnaround",
+   "virada",
+   "corporate culture",
+   "cultura corporativa",
+   "Satya Nadella",
+   "subscription"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microsoft-cloud",
+  "setTitle": "Mobile First, Cloud First",
+  "setSub": {
+   "pt": "A virada da Microsoft para a nuvem a partir de 2014",
+   "en": "Microsoft's turn to the cloud from 2014"
+  },
+  "setSum": {
+   "pt": "Em 2014, a Microsoft parecia presa ao passado: perdera os smartphones, dependia do Windows e suas ações estavam paradas havia anos. Sob um novo CEO, Satya Nadella, a empresa apostou na nuvem, levou o Office para iPhone e Android, abraçou o software livre e mudou a cultura interna. Uma década depois, valia cerca de dez vezes mais. O texto explica as decisões dessa virada e o que ela ensina sobre estratégia e cultura.",
+   "en": "In 2014, Microsoft seemed stuck in the past: it had missed smartphones, depended on Windows and its shares had barely moved for years. Under a new CEO, Satya Nadella, the company bet on the cloud, brought Office to iPhone and Android, embraced open-source software and changed its internal culture. A decade later, it was worth about ten times more. The text explains the decisions behind this turnaround and what it teaches about strategy and culture."
+  },
+  "year": 2014,
+  "v": "afcc31c3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "instead-of",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "microsoft-cloud-b1",
+  "title": "Mobile First, Cloud First",
+  "area": "negocios",
+  "icon": "☁️",
+  "color": "#e8ecf2",
+  "level": "B1",
+  "part": 1,
+  "order": 802,
+  "tags": [
+   "business",
+   "negócios",
+   "Microsoft",
+   "cloud computing",
+   "computação em nuvem",
+   "Azure",
+   "Office 365",
+   "strategy",
+   "estratégia",
+   "turnaround",
+   "virada",
+   "corporate culture",
+   "cultura corporativa",
+   "Satya Nadella",
+   "subscription"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microsoft-cloud",
+  "setTitle": "Mobile First, Cloud First",
+  "setSub": {
+   "pt": "A virada da Microsoft para a nuvem a partir de 2014",
+   "en": "Microsoft's turn to the cloud from 2014"
+  },
+  "setSum": {
+   "pt": "Em 2014, a Microsoft parecia presa ao passado: perdera os smartphones, dependia do Windows e suas ações estavam paradas havia anos. Sob um novo CEO, Satya Nadella, a empresa apostou na nuvem, levou o Office para iPhone e Android, abraçou o software livre e mudou a cultura interna. Uma década depois, valia cerca de dez vezes mais. O texto explica as decisões dessa virada e o que ela ensina sobre estratégia e cultura.",
+   "en": "In 2014, Microsoft seemed stuck in the past: it had missed smartphones, depended on Windows and its shares had barely moved for years. Under a new CEO, Satya Nadella, the company bet on the cloud, brought Office to iPhone and Android, embraced open-source software and changed its internal culture. A decade later, it was worth about ten times more. The text explains the decisions behind this turnaround and what it teaches about strategy and culture."
+  },
+  "year": 2014,
+  "v": "aa31dec0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "microsoft-cloud-b2",
+  "title": "Mobile First, Cloud First",
+  "area": "negocios",
+  "icon": "☁️",
+  "color": "#e8ecf2",
+  "level": "B2",
+  "part": 1,
+  "order": 803,
+  "tags": [
+   "business",
+   "negócios",
+   "Microsoft",
+   "cloud computing",
+   "computação em nuvem",
+   "Azure",
+   "Office 365",
+   "strategy",
+   "estratégia",
+   "turnaround",
+   "virada",
+   "corporate culture",
+   "cultura corporativa",
+   "Satya Nadella",
+   "subscription"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microsoft-cloud",
+  "setTitle": "Mobile First, Cloud First",
+  "setSub": {
+   "pt": "A virada da Microsoft para a nuvem a partir de 2014",
+   "en": "Microsoft's turn to the cloud from 2014"
+  },
+  "setSum": {
+   "pt": "Em 2014, a Microsoft parecia presa ao passado: perdera os smartphones, dependia do Windows e suas ações estavam paradas havia anos. Sob um novo CEO, Satya Nadella, a empresa apostou na nuvem, levou o Office para iPhone e Android, abraçou o software livre e mudou a cultura interna. Uma década depois, valia cerca de dez vezes mais. O texto explica as decisões dessa virada e o que ela ensina sobre estratégia e cultura.",
+   "en": "In 2014, Microsoft seemed stuck in the past: it had missed smartphones, depended on Windows and its shares had barely moved for years. Under a new CEO, Satya Nadella, the company bet on the cloud, brought Office to iPhone and Android, embraced open-source software and changed its internal culture. A decade later, it was worth about ten times more. The text explains the decisions behind this turnaround and what it teaches about strategy and culture."
+  },
+  "year": 2014,
+  "v": "35b9a2c6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "microsoft-cloud-c1",
+  "title": "Mobile First, Cloud First",
+  "area": "negocios",
+  "icon": "☁️",
+  "color": "#e8ecf2",
+  "level": "C1",
+  "part": 1,
+  "order": 804,
+  "tags": [
+   "business",
+   "negócios",
+   "Microsoft",
+   "cloud computing",
+   "computação em nuvem",
+   "Azure",
+   "Office 365",
+   "strategy",
+   "estratégia",
+   "turnaround",
+   "virada",
+   "corporate culture",
+   "cultura corporativa",
+   "Satya Nadella",
+   "subscription"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "microsoft-cloud",
+  "setTitle": "Mobile First, Cloud First",
+  "setSub": {
+   "pt": "A virada da Microsoft para a nuvem a partir de 2014",
+   "en": "Microsoft's turn to the cloud from 2014"
+  },
+  "setSum": {
+   "pt": "Em 2014, a Microsoft parecia presa ao passado: perdera os smartphones, dependia do Windows e suas ações estavam paradas havia anos. Sob um novo CEO, Satya Nadella, a empresa apostou na nuvem, levou o Office para iPhone e Android, abraçou o software livre e mudou a cultura interna. Uma década depois, valia cerca de dez vezes mais. O texto explica as decisões dessa virada e o que ela ensina sobre estratégia e cultura.",
+   "en": "In 2014, Microsoft seemed stuck in the past: it had missed smartphones, depended on Windows and its shares had barely moved for years. Under a new CEO, Satya Nadella, the company bet on the cloud, brought Office to iPhone and Android, embraced open-source software and changed its internal culture. A decade later, it was worth about ten times more. The text explains the decisions behind this turnaround and what it teaches about strategy and culture."
+  },
+  "year": 2014,
+  "v": "2ae328b5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "nubank-a2",
+  "title": "The Purple Card",
+  "area": "negocios",
+  "icon": "💜",
+  "color": "#e8ecf2",
+  "level": "A2",
+  "part": 1,
+  "order": 811,
+  "tags": [
+   "business",
+   "negócios",
+   "Nubank",
+   "fintech",
+   "digital bank",
+   "banco digital",
+   "Brazil",
+   "Brasil",
+   "credit card",
+   "cartão de crédito",
+   "banking",
+   "IPO",
+   "competition",
+   "concorrência",
+   "customer experience"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nubank",
+  "setTitle": "The Purple Card",
+  "setSub": {
+   "pt": "Nubank: do cartão sem anuidade (2013) a um dos maiores bancos digitais do mundo",
+   "en": "Nubank: from a no-fee card (2013) to one of the world's largest digital banks"
+  },
+  "setSum": {
+   "pt": "Fundado em São Paulo em 2013, o Nubank começou com um único produto: um cartão de crédito roxo, sem anuidade, controlado por um aplicativo. Num mercado dominado por poucos bancos grandes e cheio de tarifas, a proposta atraiu milhões de clientes. Em 2021, a empresa abriu capital em Nova York e, em 2026, já passava de 130 milhões de clientes no Brasil, no México e na Colômbia. O texto explica a estratégia e os riscos desse crescimento.",
+   "en": "Founded in São Paulo in 2013, Nubank started with a single product: a purple credit card with no annual fee, managed through an app. In a market dominated by a few large banks and full of fees, the offer attracted millions of customers. In 2021, the company went public in New York and, by 2026, it had more than 130 million customers in Brazil, Mexico and Colombia. The text explains the strategy and the risks of this growth."
+  },
+  "year": 2013,
+  "v": "98f926da",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "have-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "nubank-b1",
+  "title": "The Purple Card",
+  "area": "negocios",
+  "icon": "💜",
+  "color": "#e8ecf2",
+  "level": "B1",
+  "part": 1,
+  "order": 812,
+  "tags": [
+   "business",
+   "negócios",
+   "Nubank",
+   "fintech",
+   "digital bank",
+   "banco digital",
+   "Brazil",
+   "Brasil",
+   "credit card",
+   "cartão de crédito",
+   "banking",
+   "IPO",
+   "competition",
+   "concorrência",
+   "customer experience"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nubank",
+  "setTitle": "The Purple Card",
+  "setSub": {
+   "pt": "Nubank: do cartão sem anuidade (2013) a um dos maiores bancos digitais do mundo",
+   "en": "Nubank: from a no-fee card (2013) to one of the world's largest digital banks"
+  },
+  "setSum": {
+   "pt": "Fundado em São Paulo em 2013, o Nubank começou com um único produto: um cartão de crédito roxo, sem anuidade, controlado por um aplicativo. Num mercado dominado por poucos bancos grandes e cheio de tarifas, a proposta atraiu milhões de clientes. Em 2021, a empresa abriu capital em Nova York e, em 2026, já passava de 130 milhões de clientes no Brasil, no México e na Colômbia. O texto explica a estratégia e os riscos desse crescimento.",
+   "en": "Founded in São Paulo in 2013, Nubank started with a single product: a purple credit card with no annual fee, managed through an app. In a market dominated by a few large banks and full of fees, the offer attracted millions of customers. In 2021, the company went public in New York and, by 2026, it had more than 130 million customers in Brazil, Mexico and Colombia. The text explains the strategy and the risks of this growth."
+  },
+  "year": 2013,
+  "v": "dec74099",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "nubank-b2",
+  "title": "The Purple Card",
+  "area": "negocios",
+  "icon": "💜",
+  "color": "#e8ecf2",
+  "level": "B2",
+  "part": 1,
+  "order": 813,
+  "tags": [
+   "business",
+   "negócios",
+   "Nubank",
+   "fintech",
+   "digital bank",
+   "banco digital",
+   "Brazil",
+   "Brasil",
+   "credit card",
+   "cartão de crédito",
+   "banking",
+   "IPO",
+   "competition",
+   "concorrência",
+   "customer experience"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nubank",
+  "setTitle": "The Purple Card",
+  "setSub": {
+   "pt": "Nubank: do cartão sem anuidade (2013) a um dos maiores bancos digitais do mundo",
+   "en": "Nubank: from a no-fee card (2013) to one of the world's largest digital banks"
+  },
+  "setSum": {
+   "pt": "Fundado em São Paulo em 2013, o Nubank começou com um único produto: um cartão de crédito roxo, sem anuidade, controlado por um aplicativo. Num mercado dominado por poucos bancos grandes e cheio de tarifas, a proposta atraiu milhões de clientes. Em 2021, a empresa abriu capital em Nova York e, em 2026, já passava de 130 milhões de clientes no Brasil, no México e na Colômbia. O texto explica a estratégia e os riscos desse crescimento.",
+   "en": "Founded in São Paulo in 2013, Nubank started with a single product: a purple credit card with no annual fee, managed through an app. In a market dominated by a few large banks and full of fees, the offer attracted millions of customers. In 2021, the company went public in New York and, by 2026, it had more than 130 million customers in Brazil, Mexico and Colombia. The text explains the strategy and the risks of this growth."
+  },
+  "year": 2013,
+  "v": "be735cbc",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "nubank-c1",
+  "title": "The Purple Card",
+  "area": "negocios",
+  "icon": "💜",
+  "color": "#e8ecf2",
+  "level": "C1",
+  "part": 1,
+  "order": 814,
+  "tags": [
+   "business",
+   "negócios",
+   "Nubank",
+   "fintech",
+   "digital bank",
+   "banco digital",
+   "Brazil",
+   "Brasil",
+   "credit card",
+   "cartão de crédito",
+   "banking",
+   "IPO",
+   "competition",
+   "concorrência",
+   "customer experience"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "nubank",
+  "setTitle": "The Purple Card",
+  "setSub": {
+   "pt": "Nubank: do cartão sem anuidade (2013) a um dos maiores bancos digitais do mundo",
+   "en": "Nubank: from a no-fee card (2013) to one of the world's largest digital banks"
+  },
+  "setSum": {
+   "pt": "Fundado em São Paulo em 2013, o Nubank começou com um único produto: um cartão de crédito roxo, sem anuidade, controlado por um aplicativo. Num mercado dominado por poucos bancos grandes e cheio de tarifas, a proposta atraiu milhões de clientes. Em 2021, a empresa abriu capital em Nova York e, em 2026, já passava de 130 milhões de clientes no Brasil, no México e na Colômbia. O texto explica a estratégia e os riscos desse crescimento.",
+   "en": "Founded in São Paulo in 2013, Nubank started with a single product: a purple credit card with no annual fee, managed through an app. In a market dominated by a few large banks and full of fees, the offer attracted millions of customers. In 2021, the company went public in New York and, by 2026, it had more than 130 million customers in Brazil, Mexico and Colombia. The text explains the strategy and the risks of this growth."
+  },
+  "year": 2013,
+  "v": "727e1b86",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
