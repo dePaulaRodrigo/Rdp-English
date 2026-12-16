@@ -21490,5 +21490,777 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "gotthard-tunnel-a2",
+  "title": "Under Two Kilometers of Rock",
+  "area": "engenharia",
+  "icon": "🚆",
+  "color": "#f1ece3",
+  "level": "A2",
+  "part": 1,
+  "order": 761,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "tunnel",
+   "túnel",
+   "Gotthard",
+   "São Gotardo",
+   "Switzerland",
+   "Suíça",
+   "railway",
+   "ferrovia",
+   "Alps",
+   "Alpes",
+   "tunnel boring machine",
+   "tuneladora",
+   "freight",
+   "carga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gotthard-tunnel",
+  "setTitle": "Under Two Kilometers of Rock",
+  "setSub": {
+   "pt": "O Túnel de Base do São Gotardo, o mais longo túnel ferroviário do mundo (Suíça, 2016)",
+   "en": "The Gotthard Base Tunnel, the world's longest railway tunnel (Switzerland, 2016)"
+  },
+  "setSum": {
+   "pt": "Em 1º de junho de 2016, depois de 17 anos de obras, a Suíça inaugurou o Túnel de Base do São Gotardo: 57 quilômetros sob os Alpes, com até 2.300 metros de rocha por cima. O texto explica por que o país decidiu construir um túnel plano e profundo, como as máquinas tuneladoras enfrentaram rochas quentes e instáveis, e o que a obra mudou no transporte de cargas entre o norte e o sul da Europa.",
+   "en": "On 1 June 2016, after 17 years of work, Switzerland opened the Gotthard Base Tunnel: 57 kilometers under the Alps, with up to 2,300 meters of rock above it. The text explains why the country decided to build a flat, deep tunnel, how tunnel boring machines dealt with hot and unstable rock, and what the project changed in freight transport between northern and southern Europe."
+  },
+  "year": 2016,
+  "v": "08454bf4",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "superlatives",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "gotthard-tunnel-b1",
+  "title": "Under Two Kilometers of Rock",
+  "area": "engenharia",
+  "icon": "🚆",
+  "color": "#f1ece3",
+  "level": "B1",
+  "part": 1,
+  "order": 762,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "tunnel",
+   "túnel",
+   "Gotthard",
+   "São Gotardo",
+   "Switzerland",
+   "Suíça",
+   "railway",
+   "ferrovia",
+   "Alps",
+   "Alpes",
+   "tunnel boring machine",
+   "tuneladora",
+   "freight",
+   "carga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gotthard-tunnel",
+  "setTitle": "Under Two Kilometers of Rock",
+  "setSub": {
+   "pt": "O Túnel de Base do São Gotardo, o mais longo túnel ferroviário do mundo (Suíça, 2016)",
+   "en": "The Gotthard Base Tunnel, the world's longest railway tunnel (Switzerland, 2016)"
+  },
+  "setSum": {
+   "pt": "Em 1º de junho de 2016, depois de 17 anos de obras, a Suíça inaugurou o Túnel de Base do São Gotardo: 57 quilômetros sob os Alpes, com até 2.300 metros de rocha por cima. O texto explica por que o país decidiu construir um túnel plano e profundo, como as máquinas tuneladoras enfrentaram rochas quentes e instáveis, e o que a obra mudou no transporte de cargas entre o norte e o sul da Europa.",
+   "en": "On 1 June 2016, after 17 years of work, Switzerland opened the Gotthard Base Tunnel: 57 kilometers under the Alps, with up to 2,300 meters of rock above it. The text explains why the country decided to build a flat, deep tunnel, how tunnel boring machines dealt with hot and unstable rock, and what the project changed in freight transport between northern and southern Europe."
+  },
+  "year": 2016,
+  "v": "c6342f2b",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "gotthard-tunnel-b2",
+  "title": "Under Two Kilometers of Rock",
+  "area": "engenharia",
+  "icon": "🚆",
+  "color": "#f1ece3",
+  "level": "B2",
+  "part": 1,
+  "order": 763,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "tunnel",
+   "túnel",
+   "Gotthard",
+   "São Gotardo",
+   "Switzerland",
+   "Suíça",
+   "railway",
+   "ferrovia",
+   "Alps",
+   "Alpes",
+   "tunnel boring machine",
+   "tuneladora",
+   "freight",
+   "carga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gotthard-tunnel",
+  "setTitle": "Under Two Kilometers of Rock",
+  "setSub": {
+   "pt": "O Túnel de Base do São Gotardo, o mais longo túnel ferroviário do mundo (Suíça, 2016)",
+   "en": "The Gotthard Base Tunnel, the world's longest railway tunnel (Switzerland, 2016)"
+  },
+  "setSum": {
+   "pt": "Em 1º de junho de 2016, depois de 17 anos de obras, a Suíça inaugurou o Túnel de Base do São Gotardo: 57 quilômetros sob os Alpes, com até 2.300 metros de rocha por cima. O texto explica por que o país decidiu construir um túnel plano e profundo, como as máquinas tuneladoras enfrentaram rochas quentes e instáveis, e o que a obra mudou no transporte de cargas entre o norte e o sul da Europa.",
+   "en": "On 1 June 2016, after 17 years of work, Switzerland opened the Gotthard Base Tunnel: 57 kilometers under the Alps, with up to 2,300 meters of rock above it. The text explains why the country decided to build a flat, deep tunnel, how tunnel boring machines dealt with hot and unstable rock, and what the project changed in freight transport between northern and southern Europe."
+  },
+  "year": 2016,
+  "v": "217abb62",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "gotthard-tunnel-c1",
+  "title": "Under Two Kilometers of Rock",
+  "area": "engenharia",
+  "icon": "🚆",
+  "color": "#f1ece3",
+  "level": "C1",
+  "part": 1,
+  "order": 764,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "tunnel",
+   "túnel",
+   "Gotthard",
+   "São Gotardo",
+   "Switzerland",
+   "Suíça",
+   "railway",
+   "ferrovia",
+   "Alps",
+   "Alpes",
+   "tunnel boring machine",
+   "tuneladora",
+   "freight",
+   "carga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "gotthard-tunnel",
+  "setTitle": "Under Two Kilometers of Rock",
+  "setSub": {
+   "pt": "O Túnel de Base do São Gotardo, o mais longo túnel ferroviário do mundo (Suíça, 2016)",
+   "en": "The Gotthard Base Tunnel, the world's longest railway tunnel (Switzerland, 2016)"
+  },
+  "setSum": {
+   "pt": "Em 1º de junho de 2016, depois de 17 anos de obras, a Suíça inaugurou o Túnel de Base do São Gotardo: 57 quilômetros sob os Alpes, com até 2.300 metros de rocha por cima. O texto explica por que o país decidiu construir um túnel plano e profundo, como as máquinas tuneladoras enfrentaram rochas quentes e instáveis, e o que a obra mudou no transporte de cargas entre o norte e o sul da Europa.",
+   "en": "On 1 June 2016, after 17 years of work, Switzerland opened the Gotthard Base Tunnel: 57 kilometers under the Alps, with up to 2,300 meters of rock above it. The text explains why the country decided to build a flat, deep tunnel, how tunnel boring machines dealt with hot and unstable rock, and what the project changed in freight transport between northern and southern Europe."
+  },
+  "year": 2016,
+  "v": "2bf21f6a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hzmb-bridge-a2",
+  "title": "Bridge, Island, Tunnel",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "A2",
+  "part": 1,
+  "order": 771,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "bridge",
+   "ponte",
+   "tunnel",
+   "túnel",
+   "Hong Kong",
+   "Macau",
+   "China",
+   "artificial island",
+   "ilha artificial",
+   "immersed tunnel",
+   "túnel submerso",
+   "infrastructure",
+   "infraestrutura"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hzmb-bridge",
+  "setTitle": "Bridge, Island, Tunnel",
+  "setSub": {
+   "pt": "A ligação Hong Kong–Zhuhai–Macau, a maior travessia marítima do mundo (2018)",
+   "en": "The Hong Kong–Zhuhai–Macau link, the world's longest sea crossing (2018)"
+  },
+  "setSum": {
+   "pt": "Inaugurada em outubro de 2018, a ligação Hong Kong–Zhuhai–Macau tem 55 quilômetros, com pontes estaiadas, duas ilhas artificiais e um túnel submerso de 6,7 quilômetros sob uma das rotas marítimas mais movimentadas da Ásia. O texto explica por que os engenheiros combinaram ponte e túnel, como construíram as ilhas e o túnel no mar e que desafios a obra enfrentou, de tufões a custos.",
+   "en": "Opened in October 2018, the Hong Kong–Zhuhai–Macau link is 55 kilometers long, with cable-stayed bridges, two artificial islands and a 6.7-kilometer immersed tunnel beneath one of Asia's busiest shipping routes. The text explains why engineers combined bridge and tunnel, how they built the islands and the tunnel at sea, and what challenges the project faced, from typhoons to costs."
+  },
+  "year": 2018,
+  "v": "9a52a1d8",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "prepositions-movement",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hzmb-bridge-b1",
+  "title": "Bridge, Island, Tunnel",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "B1",
+  "part": 1,
+  "order": 772,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "bridge",
+   "ponte",
+   "tunnel",
+   "túnel",
+   "Hong Kong",
+   "Macau",
+   "China",
+   "artificial island",
+   "ilha artificial",
+   "immersed tunnel",
+   "túnel submerso",
+   "infrastructure",
+   "infraestrutura"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hzmb-bridge",
+  "setTitle": "Bridge, Island, Tunnel",
+  "setSub": {
+   "pt": "A ligação Hong Kong–Zhuhai–Macau, a maior travessia marítima do mundo (2018)",
+   "en": "The Hong Kong–Zhuhai–Macau link, the world's longest sea crossing (2018)"
+  },
+  "setSum": {
+   "pt": "Inaugurada em outubro de 2018, a ligação Hong Kong–Zhuhai–Macau tem 55 quilômetros, com pontes estaiadas, duas ilhas artificiais e um túnel submerso de 6,7 quilômetros sob uma das rotas marítimas mais movimentadas da Ásia. O texto explica por que os engenheiros combinaram ponte e túnel, como construíram as ilhas e o túnel no mar e que desafios a obra enfrentou, de tufões a custos.",
+   "en": "Opened in October 2018, the Hong Kong–Zhuhai–Macau link is 55 kilometers long, with cable-stayed bridges, two artificial islands and a 6.7-kilometer immersed tunnel beneath one of Asia's busiest shipping routes. The text explains why engineers combined bridge and tunnel, how they built the islands and the tunnel at sea, and what challenges the project faced, from typhoons to costs."
+  },
+  "year": 2018,
+  "v": "b2d68c5f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "hzmb-bridge-b2",
+  "title": "Bridge, Island, Tunnel",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "B2",
+  "part": 1,
+  "order": 773,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "bridge",
+   "ponte",
+   "tunnel",
+   "túnel",
+   "Hong Kong",
+   "Macau",
+   "China",
+   "artificial island",
+   "ilha artificial",
+   "immersed tunnel",
+   "túnel submerso",
+   "infrastructure",
+   "infraestrutura"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hzmb-bridge",
+  "setTitle": "Bridge, Island, Tunnel",
+  "setSub": {
+   "pt": "A ligação Hong Kong–Zhuhai–Macau, a maior travessia marítima do mundo (2018)",
+   "en": "The Hong Kong–Zhuhai–Macau link, the world's longest sea crossing (2018)"
+  },
+  "setSum": {
+   "pt": "Inaugurada em outubro de 2018, a ligação Hong Kong–Zhuhai–Macau tem 55 quilômetros, com pontes estaiadas, duas ilhas artificiais e um túnel submerso de 6,7 quilômetros sob uma das rotas marítimas mais movimentadas da Ásia. O texto explica por que os engenheiros combinaram ponte e túnel, como construíram as ilhas e o túnel no mar e que desafios a obra enfrentou, de tufões a custos.",
+   "en": "Opened in October 2018, the Hong Kong–Zhuhai–Macau link is 55 kilometers long, with cable-stayed bridges, two artificial islands and a 6.7-kilometer immersed tunnel beneath one of Asia's busiest shipping routes. The text explains why engineers combined bridge and tunnel, how they built the islands and the tunnel at sea, and what challenges the project faced, from typhoons to costs."
+  },
+  "year": 2018,
+  "v": "000f6009",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "hzmb-bridge-c1",
+  "title": "Bridge, Island, Tunnel",
+  "area": "engenharia",
+  "icon": "🌉",
+  "color": "#f1ece3",
+  "level": "C1",
+  "part": 1,
+  "order": 774,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "bridge",
+   "ponte",
+   "tunnel",
+   "túnel",
+   "Hong Kong",
+   "Macau",
+   "China",
+   "artificial island",
+   "ilha artificial",
+   "immersed tunnel",
+   "túnel submerso",
+   "infrastructure",
+   "infraestrutura"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "hzmb-bridge",
+  "setTitle": "Bridge, Island, Tunnel",
+  "setSub": {
+   "pt": "A ligação Hong Kong–Zhuhai–Macau, a maior travessia marítima do mundo (2018)",
+   "en": "The Hong Kong–Zhuhai–Macau link, the world's longest sea crossing (2018)"
+  },
+  "setSum": {
+   "pt": "Inaugurada em outubro de 2018, a ligação Hong Kong–Zhuhai–Macau tem 55 quilômetros, com pontes estaiadas, duas ilhas artificiais e um túnel submerso de 6,7 quilômetros sob uma das rotas marítimas mais movimentadas da Ásia. O texto explica por que os engenheiros combinaram ponte e túnel, como construíram as ilhas e o túnel no mar e que desafios a obra enfrentou, de tufões a custos.",
+   "en": "Opened in October 2018, the Hong Kong–Zhuhai–Macau link is 55 kilometers long, with cable-stayed bridges, two artificial islands and a 6.7-kilometer immersed tunnel beneath one of Asia's busiest shipping routes. The text explains why engineers combined bridge and tunnel, how they built the islands and the tunnel at sea, and what challenges the project faced, from typhoons to costs."
+  },
+  "year": 2018,
+  "v": "21da91b2",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "panama-expansion-a2",
+  "title": "A Third Lane Between Two Oceans",
+  "area": "engenharia",
+  "icon": "🚢",
+  "color": "#f1ece3",
+  "level": "A2",
+  "part": 1,
+  "order": 781,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "Panama Canal",
+   "Canal do Panamá",
+   "locks",
+   "eclusas",
+   "shipping",
+   "navegação",
+   "Neopanamax",
+   "water",
+   "água",
+   "drought",
+   "seca",
+   "logistics",
+   "logística"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "panama-expansion",
+  "setTitle": "A Third Lane Between Two Oceans",
+  "setSub": {
+   "pt": "A ampliação do Canal do Panamá e as novas eclusas (2016)",
+   "en": "The Panama Canal expansion and its new locks (2016)"
+  },
+  "setSum": {
+   "pt": "Em 26 de junho de 2016, depois de nove anos de obras, o Canal do Panamá inaugurou um novo conjunto de eclusas, capaz de receber navios muito maiores do que os do canal original de 1914. O texto explica como funcionam as eclusas, como as bacias de economia de água reaproveitam 60% da água de cada passagem e por que a seca de 2023 mostrou que a maior limitação do canal pode ser a chuva.",
+   "en": "On 26 June 2016, after nine years of work, the Panama Canal opened a new set of locks able to take ships much larger than those of the original 1914 canal. The text explains how the locks work, how water-saving basins reuse 60% of the water from each transit and why the 2023 drought showed that the canal's biggest limit may be rain."
+  },
+  "year": 2016,
+  "v": "0e201062",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "too-enough",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "panama-expansion-b1",
+  "title": "A Third Lane Between Two Oceans",
+  "area": "engenharia",
+  "icon": "🚢",
+  "color": "#f1ece3",
+  "level": "B1",
+  "part": 1,
+  "order": 782,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "Panama Canal",
+   "Canal do Panamá",
+   "locks",
+   "eclusas",
+   "shipping",
+   "navegação",
+   "Neopanamax",
+   "water",
+   "água",
+   "drought",
+   "seca",
+   "logistics",
+   "logística"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "panama-expansion",
+  "setTitle": "A Third Lane Between Two Oceans",
+  "setSub": {
+   "pt": "A ampliação do Canal do Panamá e as novas eclusas (2016)",
+   "en": "The Panama Canal expansion and its new locks (2016)"
+  },
+  "setSum": {
+   "pt": "Em 26 de junho de 2016, depois de nove anos de obras, o Canal do Panamá inaugurou um novo conjunto de eclusas, capaz de receber navios muito maiores do que os do canal original de 1914. O texto explica como funcionam as eclusas, como as bacias de economia de água reaproveitam 60% da água de cada passagem e por que a seca de 2023 mostrou que a maior limitação do canal pode ser a chuva.",
+   "en": "On 26 June 2016, after nine years of work, the Panama Canal opened a new set of locks able to take ships much larger than those of the original 1914 canal. The text explains how the locks work, how water-saving basins reuse 60% of the water from each transit and why the 2023 drought showed that the canal's biggest limit may be rain."
+  },
+  "year": 2016,
+  "v": "6684bb8a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "panama-expansion-b2",
+  "title": "A Third Lane Between Two Oceans",
+  "area": "engenharia",
+  "icon": "🚢",
+  "color": "#f1ece3",
+  "level": "B2",
+  "part": 1,
+  "order": 783,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "Panama Canal",
+   "Canal do Panamá",
+   "locks",
+   "eclusas",
+   "shipping",
+   "navegação",
+   "Neopanamax",
+   "water",
+   "água",
+   "drought",
+   "seca",
+   "logistics",
+   "logística"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "panama-expansion",
+  "setTitle": "A Third Lane Between Two Oceans",
+  "setSub": {
+   "pt": "A ampliação do Canal do Panamá e as novas eclusas (2016)",
+   "en": "The Panama Canal expansion and its new locks (2016)"
+  },
+  "setSum": {
+   "pt": "Em 26 de junho de 2016, depois de nove anos de obras, o Canal do Panamá inaugurou um novo conjunto de eclusas, capaz de receber navios muito maiores do que os do canal original de 1914. O texto explica como funcionam as eclusas, como as bacias de economia de água reaproveitam 60% da água de cada passagem e por que a seca de 2023 mostrou que a maior limitação do canal pode ser a chuva.",
+   "en": "On 26 June 2016, after nine years of work, the Panama Canal opened a new set of locks able to take ships much larger than those of the original 1914 canal. The text explains how the locks work, how water-saving basins reuse 60% of the water from each transit and why the 2023 drought showed that the canal's biggest limit may be rain."
+  },
+  "year": 2016,
+  "v": "04f92f66",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "panama-expansion-c1",
+  "title": "A Third Lane Between Two Oceans",
+  "area": "engenharia",
+  "icon": "🚢",
+  "color": "#f1ece3",
+  "level": "C1",
+  "part": 1,
+  "order": 784,
+  "tags": [
+   "engineering",
+   "engenharia",
+   "Panama Canal",
+   "Canal do Panamá",
+   "locks",
+   "eclusas",
+   "shipping",
+   "navegação",
+   "Neopanamax",
+   "water",
+   "água",
+   "drought",
+   "seca",
+   "logistics",
+   "logística"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "panama-expansion",
+  "setTitle": "A Third Lane Between Two Oceans",
+  "setSub": {
+   "pt": "A ampliação do Canal do Panamá e as novas eclusas (2016)",
+   "en": "The Panama Canal expansion and its new locks (2016)"
+  },
+  "setSum": {
+   "pt": "Em 26 de junho de 2016, depois de nove anos de obras, o Canal do Panamá inaugurou um novo conjunto de eclusas, capaz de receber navios muito maiores do que os do canal original de 1914. O texto explica como funcionam as eclusas, como as bacias de economia de água reaproveitam 60% da água de cada passagem e por que a seca de 2023 mostrou que a maior limitação do canal pode ser a chuva.",
+   "en": "On 26 June 2016, after nine years of work, the Panama Canal opened a new set of locks able to take ships much larger than those of the original 1914 canal. The text explains how the locks work, how water-saving basins reuse 60% of the water from each transit and why the 2023 drought showed that the canal's biggest limit may be rain."
+  },
+  "year": 2016,
+  "v": "934bff1a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
