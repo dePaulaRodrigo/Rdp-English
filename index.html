@@ -1286,7 +1286,7 @@ function lessonCard(l){
     <div class="art" style="background:${l.color}">${l.icon}</div>
     <div class="body">
       <div class="t">${esc(l.title)}</div>
-      <div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${lessonState(l).done?`<span class="tag okt">✓ ${t("concluded")}</span>`:""}</div>
+      <div class="tags"><span class="tag lv">${l.level}</span>${lessonState(l).done?`<span class="tag okt">✓ ${t("concluded")}</span>`:""}</div>
       <div class="bar"><i style="width:${Math.round(100*done/l.exercises.length)}%"></i></div>
       <div class="small muted" style="margin-top:6px">${t("exDone",{done, total:l.exercises.length})}</div>
     </div></button>`;
