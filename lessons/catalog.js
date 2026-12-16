@@ -13654,5 +13654,781 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "eratosthenes-a2",
+  "title": "Measuring the World with a Shadow",
+  "area": "ciencia",
+  "icon": "🌍",
+  "color": "#e3f1f0",
+  "level": "A2",
+  "part": 1,
+  "order": 461,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "geography",
+   "geografia",
+   "Eratosthenes",
+   "Eratóstenes",
+   "Earth",
+   "Terra",
+   "circumference",
+   "circunferência",
+   "geometry",
+   "geometria",
+   "Alexandria",
+   "ancient Greece",
+   "Grécia antiga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eratosthenes",
+  "setTitle": "Measuring the World with a Shadow",
+  "setSub": {
+   "pt": "Eratóstenes e o tamanho da Terra (c. 240 a.C.)",
+   "en": "Eratosthenes and the size of the Earth (c. 240 BC)"
+  },
+  "setSum": {
+   "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
+   "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
+  },
+  "v": "09f81688",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "numbers-measurements",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eratosthenes-b1",
+  "title": "Measuring the World with a Shadow",
+  "area": "ciencia",
+  "icon": "🌍",
+  "color": "#e3f1f0",
+  "level": "B1",
+  "part": 1,
+  "order": 462,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "geography",
+   "geografia",
+   "Eratosthenes",
+   "Eratóstenes",
+   "Earth",
+   "Terra",
+   "circumference",
+   "circunferência",
+   "geometry",
+   "geometria",
+   "Alexandria",
+   "ancient Greece",
+   "Grécia antiga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eratosthenes",
+  "setTitle": "Measuring the World with a Shadow",
+  "setSub": {
+   "pt": "Eratóstenes e o tamanho da Terra (c. 240 a.C.)",
+   "en": "Eratosthenes and the size of the Earth (c. 240 BC)"
+  },
+  "setSum": {
+   "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
+   "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
+  },
+  "v": "64e501dd",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "eratosthenes-b2",
+  "title": "Measuring the World with a Shadow",
+  "area": "ciencia",
+  "icon": "🌍",
+  "color": "#e3f1f0",
+  "level": "B2",
+  "part": 1,
+  "order": 463,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "geography",
+   "geografia",
+   "Eratosthenes",
+   "Eratóstenes",
+   "Earth",
+   "Terra",
+   "circumference",
+   "circunferência",
+   "geometry",
+   "geometria",
+   "Alexandria",
+   "ancient Greece",
+   "Grécia antiga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eratosthenes",
+  "setTitle": "Measuring the World with a Shadow",
+  "setSub": {
+   "pt": "Eratóstenes e o tamanho da Terra (c. 240 a.C.)",
+   "en": "Eratosthenes and the size of the Earth (c. 240 BC)"
+  },
+  "setSum": {
+   "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
+   "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
+  },
+  "v": "7368eb50",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "eratosthenes-c1",
+  "title": "Measuring the World with a Shadow",
+  "area": "ciencia",
+  "icon": "🌍",
+  "color": "#e3f1f0",
+  "level": "C1",
+  "part": 1,
+  "order": 464,
+  "tags": [
+   "science",
+   "ciência",
+   "astronomy",
+   "astronomia",
+   "geography",
+   "geografia",
+   "Eratosthenes",
+   "Eratóstenes",
+   "Earth",
+   "Terra",
+   "circumference",
+   "circunferência",
+   "geometry",
+   "geometria",
+   "Alexandria",
+   "ancient Greece",
+   "Grécia antiga"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "eratosthenes",
+  "setTitle": "Measuring the World with a Shadow",
+  "setSub": {
+   "pt": "Eratóstenes e o tamanho da Terra (c. 240 a.C.)",
+   "en": "Eratosthenes and the size of the Earth (c. 240 BC)"
+  },
+  "setSum": {
+   "pt": "Por volta de 240 a.C., o bibliotecário de Alexandria, Eratóstenes, soube que em Siena, ao meio-dia do solstício de verão, o Sol iluminava o fundo de um poço. Comparando com a sombra de uma vara em Alexandria, ele calculou a circunferência da Terra com uma precisão impressionante — usando só geometria, uma distância e um ângulo.",
+   "en": "Around 240 BC, Eratosthenes, the librarian of Alexandria, learned that in Syene, at noon on the summer solstice, the Sun lit the bottom of a well. By comparing this with the shadow of a stick in Alexandria, he calculated the Earth's circumference with impressive accuracy — using only geometry, a distance and an angle."
+  },
+  "v": "e925a404",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pasteur-flasks-a2",
+  "title": "The Flask with a Swan's Neck",
+  "area": "ciencia",
+  "icon": "🧪",
+  "color": "#e3f1f0",
+  "level": "A2",
+  "part": 1,
+  "order": 471,
+  "tags": [
+   "science",
+   "ciência",
+   "biology",
+   "biologia",
+   "microbiology",
+   "microbiologia",
+   "Pasteur",
+   "spontaneous generation",
+   "geração espontânea",
+   "experiment",
+   "experimento",
+   "germ theory",
+   "teoria dos germes",
+   "scientific method",
+   "método científico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pasteur-flasks",
+  "setTitle": "The Flask with a Swan's Neck",
+  "setSub": {
+   "pt": "Pasteur e o fim da geração espontânea (1859–1864)",
+   "en": "Pasteur and the end of spontaneous generation (1859–1864)"
+  },
+  "setSum": {
+   "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
+   "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
+  },
+  "v": "f6fcbe77",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "so-because",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pasteur-flasks-b1",
+  "title": "The Flask with a Swan's Neck",
+  "area": "ciencia",
+  "icon": "🧪",
+  "color": "#e3f1f0",
+  "level": "B1",
+  "part": 1,
+  "order": 472,
+  "tags": [
+   "science",
+   "ciência",
+   "biology",
+   "biologia",
+   "microbiology",
+   "microbiologia",
+   "Pasteur",
+   "spontaneous generation",
+   "geração espontânea",
+   "experiment",
+   "experimento",
+   "germ theory",
+   "teoria dos germes",
+   "scientific method",
+   "método científico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pasteur-flasks",
+  "setTitle": "The Flask with a Swan's Neck",
+  "setSub": {
+   "pt": "Pasteur e o fim da geração espontânea (1859–1864)",
+   "en": "Pasteur and the end of spontaneous generation (1859–1864)"
+  },
+  "setSum": {
+   "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
+   "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
+  },
+  "v": "c0b1b351",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "pasteur-flasks-b2",
+  "title": "The Flask with a Swan's Neck",
+  "area": "ciencia",
+  "icon": "🧪",
+  "color": "#e3f1f0",
+  "level": "B2",
+  "part": 1,
+  "order": 473,
+  "tags": [
+   "science",
+   "ciência",
+   "biology",
+   "biologia",
+   "microbiology",
+   "microbiologia",
+   "Pasteur",
+   "spontaneous generation",
+   "geração espontânea",
+   "experiment",
+   "experimento",
+   "germ theory",
+   "teoria dos germes",
+   "scientific method",
+   "método científico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pasteur-flasks",
+  "setTitle": "The Flask with a Swan's Neck",
+  "setSub": {
+   "pt": "Pasteur e o fim da geração espontânea (1859–1864)",
+   "en": "Pasteur and the end of spontaneous generation (1859–1864)"
+  },
+  "setSum": {
+   "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
+   "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
+  },
+  "v": "ee3e5f22",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "pasteur-flasks-c1",
+  "title": "The Flask with a Swan's Neck",
+  "area": "ciencia",
+  "icon": "🧪",
+  "color": "#e3f1f0",
+  "level": "C1",
+  "part": 1,
+  "order": 474,
+  "tags": [
+   "science",
+   "ciência",
+   "biology",
+   "biologia",
+   "microbiology",
+   "microbiologia",
+   "Pasteur",
+   "spontaneous generation",
+   "geração espontânea",
+   "experiment",
+   "experimento",
+   "germ theory",
+   "teoria dos germes",
+   "scientific method",
+   "método científico"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "pasteur-flasks",
+  "setTitle": "The Flask with a Swan's Neck",
+  "setSub": {
+   "pt": "Pasteur e o fim da geração espontânea (1859–1864)",
+   "en": "Pasteur and the end of spontaneous generation (1859–1864)"
+  },
+  "setSum": {
+   "pt": "Durante séculos, muita gente acreditou que a vida microscópica surgia sozinha em caldos e alimentos estragados. Por volta de 1860, Louis Pasteur criou um frasco de gargalo curvo, como o pescoço de um cisne, que deixava o ar entrar mas prendia a poeira. O caldo dentro dele não estragava. O experimento, simples e elegante, mudou a biologia e preparou o caminho para a teoria dos germes.",
+   "en": "For centuries, many people believed that microscopic life appeared on its own in broths and spoiled food. Around 1860, Louis Pasteur created a flask with a curved neck, like a swan's, that let air in but trapped dust. The broth inside did not spoil. The simple, elegant experiment changed biology and prepared the way for germ theory."
+  },
+  "v": "e4b7fab6",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "grant-finches-a2",
+  "title": "Evolution in Real Time",
+  "area": "ciencia",
+  "icon": "🐦",
+  "color": "#e3f1f0",
+  "level": "A2",
+  "part": 1,
+  "order": 481,
+  "tags": [
+   "science",
+   "ciência",
+   "nature",
+   "natureza",
+   "biology",
+   "biologia",
+   "evolution",
+   "evolução",
+   "natural selection",
+   "seleção natural",
+   "Darwin's finches",
+   "tentilhões de Darwin",
+   "Galápagos",
+   "Grant",
+   "ecology",
+   "ecologia",
+   "fieldwork",
+   "trabalho de campo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grant-finches",
+  "setTitle": "Evolution in Real Time",
+  "setSub": {
+   "pt": "Peter e Rosemary Grant e os tentilhões de Daphne Major",
+   "en": "Peter and Rosemary Grant and the finches of Daphne Major"
+  },
+  "setSum": {
+   "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
+   "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
+  },
+  "v": "13ec68e1",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "irregular-past",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "grant-finches-b1",
+  "title": "Evolution in Real Time",
+  "area": "ciencia",
+  "icon": "🐦",
+  "color": "#e3f1f0",
+  "level": "B1",
+  "part": 1,
+  "order": 482,
+  "tags": [
+   "science",
+   "ciência",
+   "nature",
+   "natureza",
+   "biology",
+   "biologia",
+   "evolution",
+   "evolução",
+   "natural selection",
+   "seleção natural",
+   "Darwin's finches",
+   "tentilhões de Darwin",
+   "Galápagos",
+   "Grant",
+   "ecology",
+   "ecologia",
+   "fieldwork",
+   "trabalho de campo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grant-finches",
+  "setTitle": "Evolution in Real Time",
+  "setSub": {
+   "pt": "Peter e Rosemary Grant e os tentilhões de Daphne Major",
+   "en": "Peter and Rosemary Grant and the finches of Daphne Major"
+  },
+  "setSum": {
+   "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
+   "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
+  },
+  "v": "8d1888e1",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "grant-finches-b2",
+  "title": "Evolution in Real Time",
+  "area": "ciencia",
+  "icon": "🐦",
+  "color": "#e3f1f0",
+  "level": "B2",
+  "part": 1,
+  "order": 483,
+  "tags": [
+   "science",
+   "ciência",
+   "nature",
+   "natureza",
+   "biology",
+   "biologia",
+   "evolution",
+   "evolução",
+   "natural selection",
+   "seleção natural",
+   "Darwin's finches",
+   "tentilhões de Darwin",
+   "Galápagos",
+   "Grant",
+   "ecology",
+   "ecologia",
+   "fieldwork",
+   "trabalho de campo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grant-finches",
+  "setTitle": "Evolution in Real Time",
+  "setSub": {
+   "pt": "Peter e Rosemary Grant e os tentilhões de Daphne Major",
+   "en": "Peter and Rosemary Grant and the finches of Daphne Major"
+  },
+  "setSum": {
+   "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
+   "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
+  },
+  "v": "c28bc890",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "grant-finches-c1",
+  "title": "Evolution in Real Time",
+  "area": "ciencia",
+  "icon": "🐦",
+  "color": "#e3f1f0",
+  "level": "C1",
+  "part": 1,
+  "order": 484,
+  "tags": [
+   "science",
+   "ciência",
+   "nature",
+   "natureza",
+   "biology",
+   "biologia",
+   "evolution",
+   "evolução",
+   "natural selection",
+   "seleção natural",
+   "Darwin's finches",
+   "tentilhões de Darwin",
+   "Galápagos",
+   "Grant",
+   "ecology",
+   "ecologia",
+   "fieldwork",
+   "trabalho de campo"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "grant-finches",
+  "setTitle": "Evolution in Real Time",
+  "setSub": {
+   "pt": "Peter e Rosemary Grant e os tentilhões de Daphne Major",
+   "en": "Peter and Rosemary Grant and the finches of Daphne Major"
+  },
+  "setSum": {
+   "pt": "Darwin achava que a evolução era lenta demais para ser vista. A partir de 1973, o casal Peter e Rosemary Grant passou parte de cada ano numa pequena ilha vulcânica das Galápagos, medindo o bico de quase todos os tentilhões. Depois de uma seca em 1977, eles viram a seleção natural mudar o tamanho médio dos bicos em uma única geração — e, décadas depois, mudá-lo de novo na direção oposta.",
+   "en": "Darwin thought evolution was too slow to be seen. Starting in 1973, Peter and Rosemary Grant spent part of every year on a small volcanic island in the Galápagos, measuring the beaks of almost every finch. After a drought in 1977, they saw natural selection change the average beak size in a single generation — and, decades later, change it again in the opposite direction."
+  },
+  "v": "ab36d666",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
