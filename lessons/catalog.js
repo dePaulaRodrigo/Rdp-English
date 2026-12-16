@@ -12150,5 +12150,757 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "forgetting-curve-a2",
+  "title": "The Man Who Memorized Nonsense",
+  "area": "educacao",
+  "icon": "🧠",
+  "color": "#f4eedf",
+  "level": "A2",
+  "part": 1,
+  "order": 401,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "memory",
+   "memória",
+   "forgetting curve",
+   "curva do esquecimento",
+   "spaced repetition",
+   "revisão espaçada",
+   "Ebbinghaus",
+   "psychology",
+   "psicologia",
+   "learning",
+   "aprendizagem"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "forgetting-curve",
+  "setTitle": "The Man Who Memorized Nonsense",
+  "setSub": {
+   "pt": "Ebbinghaus (1885), a curva do esquecimento e a revisão espaçada",
+   "en": "Ebbinghaus (1885), the forgetting curve and spaced repetition"
+  },
+  "setSum": {
+   "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
+   "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
+  },
+  "v": "45b8838a",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "time-expressions",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "forgetting-curve-b1",
+  "title": "The Man Who Memorized Nonsense",
+  "area": "educacao",
+  "icon": "🧠",
+  "color": "#f4eedf",
+  "level": "B1",
+  "part": 1,
+  "order": 402,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "memory",
+   "memória",
+   "forgetting curve",
+   "curva do esquecimento",
+   "spaced repetition",
+   "revisão espaçada",
+   "Ebbinghaus",
+   "psychology",
+   "psicologia",
+   "learning",
+   "aprendizagem"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "forgetting-curve",
+  "setTitle": "The Man Who Memorized Nonsense",
+  "setSub": {
+   "pt": "Ebbinghaus (1885), a curva do esquecimento e a revisão espaçada",
+   "en": "Ebbinghaus (1885), the forgetting curve and spaced repetition"
+  },
+  "setSum": {
+   "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
+   "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
+  },
+  "v": "68405dd7",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "forgetting-curve-b2",
+  "title": "The Man Who Memorized Nonsense",
+  "area": "educacao",
+  "icon": "🧠",
+  "color": "#f4eedf",
+  "level": "B2",
+  "part": 1,
+  "order": 403,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "memory",
+   "memória",
+   "forgetting curve",
+   "curva do esquecimento",
+   "spaced repetition",
+   "revisão espaçada",
+   "Ebbinghaus",
+   "psychology",
+   "psicologia",
+   "learning",
+   "aprendizagem"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "forgetting-curve",
+  "setTitle": "The Man Who Memorized Nonsense",
+  "setSub": {
+   "pt": "Ebbinghaus (1885), a curva do esquecimento e a revisão espaçada",
+   "en": "Ebbinghaus (1885), the forgetting curve and spaced repetition"
+  },
+  "setSum": {
+   "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
+   "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
+  },
+  "v": "419fed2d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "forgetting-curve-c1",
+  "title": "The Man Who Memorized Nonsense",
+  "area": "educacao",
+  "icon": "🧠",
+  "color": "#f4eedf",
+  "level": "C1",
+  "part": 1,
+  "order": 404,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "memory",
+   "memória",
+   "forgetting curve",
+   "curva do esquecimento",
+   "spaced repetition",
+   "revisão espaçada",
+   "Ebbinghaus",
+   "psychology",
+   "psicologia",
+   "learning",
+   "aprendizagem"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "forgetting-curve",
+  "setTitle": "The Man Who Memorized Nonsense",
+  "setSub": {
+   "pt": "Ebbinghaus (1885), a curva do esquecimento e a revisão espaçada",
+   "en": "Ebbinghaus (1885), the forgetting curve and spaced repetition"
+  },
+  "setSum": {
+   "pt": "Entre 1880 e 1885, o psicólogo alemão Hermann Ebbinghaus decorou milhares de sílabas sem sentido e mediu quanto esquecia com o tempo. O resultado, a curva do esquecimento, mostra que perdemos muito logo depois de aprender — e que revisar em intervalos crescentes muda tudo. Um experimento de 1885, refeito com sucesso em 2015, que todo professor deveria conhecer.",
+   "en": "Between 1880 and 1885, the German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and measured how much he forgot over time. The result, the forgetting curve, shows that we lose a lot soon after learning — and that reviewing at increasing intervals changes everything. An 1885 experiment, successfully repeated in 2015, that every teacher should know."
+  },
+  "v": "9594330f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "montessori-a2",
+  "title": "A House for Children",
+  "area": "educacao",
+  "icon": "🧸",
+  "color": "#f4eedf",
+  "level": "A2",
+  "part": 1,
+  "order": 411,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "Montessori",
+   "early childhood",
+   "educação infantil",
+   "Casa dei Bambini",
+   "pedagogy",
+   "pedagogia",
+   "prepared environment",
+   "ambiente preparado",
+   "Rome",
+   "Roma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "montessori",
+  "setTitle": "A House for Children",
+  "setSub": {
+   "pt": "A primeira Casa dei Bambini de Maria Montessori (Roma, 1907)",
+   "en": "Maria Montessori's first Casa dei Bambini (Rome, 1907)"
+  },
+  "setSum": {
+   "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
+   "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
+  },
+  "v": "05adeb60",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "there-was-were",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "montessori-b1",
+  "title": "A House for Children",
+  "area": "educacao",
+  "icon": "🧸",
+  "color": "#f4eedf",
+  "level": "B1",
+  "part": 1,
+  "order": 412,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "Montessori",
+   "early childhood",
+   "educação infantil",
+   "Casa dei Bambini",
+   "pedagogy",
+   "pedagogia",
+   "prepared environment",
+   "ambiente preparado",
+   "Rome",
+   "Roma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "montessori",
+  "setTitle": "A House for Children",
+  "setSub": {
+   "pt": "A primeira Casa dei Bambini de Maria Montessori (Roma, 1907)",
+   "en": "Maria Montessori's first Casa dei Bambini (Rome, 1907)"
+  },
+  "setSum": {
+   "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
+   "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
+  },
+  "v": "eebc8d91",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "montessori-b2",
+  "title": "A House for Children",
+  "area": "educacao",
+  "icon": "🧸",
+  "color": "#f4eedf",
+  "level": "B2",
+  "part": 1,
+  "order": 413,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "Montessori",
+   "early childhood",
+   "educação infantil",
+   "Casa dei Bambini",
+   "pedagogy",
+   "pedagogia",
+   "prepared environment",
+   "ambiente preparado",
+   "Rome",
+   "Roma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "montessori",
+  "setTitle": "A House for Children",
+  "setSub": {
+   "pt": "A primeira Casa dei Bambini de Maria Montessori (Roma, 1907)",
+   "en": "Maria Montessori's first Casa dei Bambini (Rome, 1907)"
+  },
+  "setSum": {
+   "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
+   "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
+  },
+  "v": "b48bfe08",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "montessori-c1",
+  "title": "A House for Children",
+  "area": "educacao",
+  "icon": "🧸",
+  "color": "#f4eedf",
+  "level": "C1",
+  "part": 1,
+  "order": 414,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "Montessori",
+   "early childhood",
+   "educação infantil",
+   "Casa dei Bambini",
+   "pedagogy",
+   "pedagogia",
+   "prepared environment",
+   "ambiente preparado",
+   "Rome",
+   "Roma"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "montessori",
+  "setTitle": "A House for Children",
+  "setSub": {
+   "pt": "A primeira Casa dei Bambini de Maria Montessori (Roma, 1907)",
+   "en": "Maria Montessori's first Casa dei Bambini (Rome, 1907)"
+  },
+  "setSum": {
+   "pt": "Em 6 de janeiro de 1907, a médica Maria Montessori abriu, num bairro pobre de Roma, uma sala para cerca de cinquenta crianças pequenas cujos pais trabalhavam o dia todo. Com móveis do tamanho delas, materiais que corrigem o próprio erro e muita observação, ela criou um método hoje usado em milhares de escolas pelo mundo. O texto mostra as ideias centrais e o que a pesquisa diz sobre elas.",
+   "en": "On January 6, 1907, the physician Maria Montessori opened, in a poor district of Rome, a room for about fifty young children whose parents worked all day. With child-sized furniture, self-correcting materials and careful observation, she created a method now used in thousands of schools around the world. The text presents its central ideas and what research says about them."
+  },
+  "v": "85a86990",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "two-sigma-a2",
+  "title": "The Two Sigma Problem",
+  "area": "educacao",
+  "icon": "🎯",
+  "color": "#f4eedf",
+  "level": "A2",
+  "part": 1,
+  "order": 421,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "tutoring",
+   "aula particular",
+   "Bloom",
+   "two sigma",
+   "2 sigma",
+   "mastery learning",
+   "aprendizagem para o domínio",
+   "effect size",
+   "tamanho de efeito",
+   "AI tutor",
+   "tutor com IA"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "two-sigma",
+  "setTitle": "The Two Sigma Problem",
+  "setSub": {
+   "pt": "Benjamin Bloom (1984), aulas particulares e o sonho do tutor para todos",
+   "en": "Benjamin Bloom (1984), one-to-one tutoring and the dream of a tutor for everyone"
+  },
+  "setSum": {
+   "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
+   "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
+  },
+  "v": "bce06201",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "as-as",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "two-sigma-b1",
+  "title": "The Two Sigma Problem",
+  "area": "educacao",
+  "icon": "🎯",
+  "color": "#f4eedf",
+  "level": "B1",
+  "part": 1,
+  "order": 422,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "tutoring",
+   "aula particular",
+   "Bloom",
+   "two sigma",
+   "2 sigma",
+   "mastery learning",
+   "aprendizagem para o domínio",
+   "effect size",
+   "tamanho de efeito",
+   "AI tutor",
+   "tutor com IA"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "two-sigma",
+  "setTitle": "The Two Sigma Problem",
+  "setSub": {
+   "pt": "Benjamin Bloom (1984), aulas particulares e o sonho do tutor para todos",
+   "en": "Benjamin Bloom (1984), one-to-one tutoring and the dream of a tutor for everyone"
+  },
+  "setSum": {
+   "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
+   "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
+  },
+  "v": "8fd19531",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "two-sigma-b2",
+  "title": "The Two Sigma Problem",
+  "area": "educacao",
+  "icon": "🎯",
+  "color": "#f4eedf",
+  "level": "B2",
+  "part": 1,
+  "order": 423,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "tutoring",
+   "aula particular",
+   "Bloom",
+   "two sigma",
+   "2 sigma",
+   "mastery learning",
+   "aprendizagem para o domínio",
+   "effect size",
+   "tamanho de efeito",
+   "AI tutor",
+   "tutor com IA"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "two-sigma",
+  "setTitle": "The Two Sigma Problem",
+  "setSub": {
+   "pt": "Benjamin Bloom (1984), aulas particulares e o sonho do tutor para todos",
+   "en": "Benjamin Bloom (1984), one-to-one tutoring and the dream of a tutor for everyone"
+  },
+  "setSum": {
+   "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
+   "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
+  },
+  "v": "45ffe654",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "two-sigma-c1",
+  "title": "The Two Sigma Problem",
+  "area": "educacao",
+  "icon": "🎯",
+  "color": "#f4eedf",
+  "level": "C1",
+  "part": 1,
+  "order": 424,
+  "tags": [
+   "education",
+   "educação",
+   "teaching",
+   "ensino",
+   "tutoring",
+   "aula particular",
+   "Bloom",
+   "two sigma",
+   "2 sigma",
+   "mastery learning",
+   "aprendizagem para o domínio",
+   "effect size",
+   "tamanho de efeito",
+   "AI tutor",
+   "tutor com IA"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "two-sigma",
+  "setTitle": "The Two Sigma Problem",
+  "setSub": {
+   "pt": "Benjamin Bloom (1984), aulas particulares e o sonho do tutor para todos",
+   "en": "Benjamin Bloom (1984), one-to-one tutoring and the dream of a tutor for everyone"
+  },
+  "setSum": {
+   "pt": "Em 1984, o psicólogo Benjamin Bloom relatou que alunos com aulas individuais ficaram, em média, acima de 98% dos colegas de uma turma comum. O problema: não há professores para todos. O desafio de Bloom — encontrar formas de ensino em grupo tão eficazes quanto a aula particular — inspirou décadas de pesquisa e, hoje, a promessa dos tutores com inteligência artificial. O texto também mostra por que o número famoso merece cautela.",
+   "en": "In 1984, the psychologist Benjamin Bloom reported that students who received one-to-one tutoring performed, on average, better than 98% of their peers in a regular class. The problem: there are not enough teachers for everyone. Bloom's challenge — to find group methods as effective as tutoring — inspired decades of research and, today, the promise of AI tutors. The text also shows why the famous figure deserves caution."
+  },
+  "v": "668748a5",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
