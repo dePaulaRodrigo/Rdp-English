@@ -29174,5 +29174,773 @@ const CATALOG = [
     "n": 5
    }
   ]
+ },
+ {
+  "id": "banksy-shredder-a2",
+  "title": "The Painting That Shredded Itself",
+  "area": "cultura",
+  "icon": "🎈",
+  "color": "#f5e8f1",
+  "level": "A2",
+  "part": 1,
+  "order": 1061,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Banksy",
+   "street art",
+   "arte de rua",
+   "auction",
+   "leilão",
+   "Sotheby's",
+   "art market",
+   "mercado de arte",
+   "performance",
+   "contemporary art",
+   "arte contemporânea"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "banksy-shredder",
+  "setTitle": "The Painting That Shredded Itself",
+  "setSub": {
+   "pt": "Banksy e a obra que se autodestruiu num leilão (2018)",
+   "en": "Banksy and the artwork that destroyed itself at auction (2018)"
+  },
+  "setSum": {
+   "pt": "Em outubro de 2018, segundos depois de ser vendida por pouco mais de 1 milhão de libras na casa de leilões Sotheby's, em Londres, a obra \"Garota com Balão\", de Banksy, começou a se cortar em tiras: o artista tinha escondido uma trituradora na moldura. A obra, rebatizada \"Love is in the Bin\", foi revendida em 2021 por 18,6 milhões de libras. O texto conta o episódio e discute o que ele diz sobre arte e mercado.",
+   "en": "In October 2018, seconds after being sold for just over 1 million pounds at Sotheby's auction house in London, Banksy's \"Girl with Balloon\" began cutting itself into strips: the artist had hidden a shredder in the frame. The work, renamed \"Love is in the Bin\", was resold in 2021 for 18.6 million pounds. The text tells the story and discusses what it says about art and the market."
+  },
+  "year": 2018,
+  "v": "2fc6b386",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "past-perfect-had",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "banksy-shredder-b1",
+  "title": "The Painting That Shredded Itself",
+  "area": "cultura",
+  "icon": "🎈",
+  "color": "#f5e8f1",
+  "level": "B1",
+  "part": 1,
+  "order": 1062,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Banksy",
+   "street art",
+   "arte de rua",
+   "auction",
+   "leilão",
+   "Sotheby's",
+   "art market",
+   "mercado de arte",
+   "performance",
+   "contemporary art",
+   "arte contemporânea"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "banksy-shredder",
+  "setTitle": "The Painting That Shredded Itself",
+  "setSub": {
+   "pt": "Banksy e a obra que se autodestruiu num leilão (2018)",
+   "en": "Banksy and the artwork that destroyed itself at auction (2018)"
+  },
+  "setSum": {
+   "pt": "Em outubro de 2018, segundos depois de ser vendida por pouco mais de 1 milhão de libras na casa de leilões Sotheby's, em Londres, a obra \"Garota com Balão\", de Banksy, começou a se cortar em tiras: o artista tinha escondido uma trituradora na moldura. A obra, rebatizada \"Love is in the Bin\", foi revendida em 2021 por 18,6 milhões de libras. O texto conta o episódio e discute o que ele diz sobre arte e mercado.",
+   "en": "In October 2018, seconds after being sold for just over 1 million pounds at Sotheby's auction house in London, Banksy's \"Girl with Balloon\" began cutting itself into strips: the artist had hidden a shredder in the frame. The work, renamed \"Love is in the Bin\", was resold in 2021 for 18.6 million pounds. The text tells the story and discusses what it says about art and the market."
+  },
+  "year": 2018,
+  "v": "6f39b12d",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "banksy-shredder-b2",
+  "title": "The Painting That Shredded Itself",
+  "area": "cultura",
+  "icon": "🎈",
+  "color": "#f5e8f1",
+  "level": "B2",
+  "part": 1,
+  "order": 1063,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Banksy",
+   "street art",
+   "arte de rua",
+   "auction",
+   "leilão",
+   "Sotheby's",
+   "art market",
+   "mercado de arte",
+   "performance",
+   "contemporary art",
+   "arte contemporânea"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "banksy-shredder",
+  "setTitle": "The Painting That Shredded Itself",
+  "setSub": {
+   "pt": "Banksy e a obra que se autodestruiu num leilão (2018)",
+   "en": "Banksy and the artwork that destroyed itself at auction (2018)"
+  },
+  "setSum": {
+   "pt": "Em outubro de 2018, segundos depois de ser vendida por pouco mais de 1 milhão de libras na casa de leilões Sotheby's, em Londres, a obra \"Garota com Balão\", de Banksy, começou a se cortar em tiras: o artista tinha escondido uma trituradora na moldura. A obra, rebatizada \"Love is in the Bin\", foi revendida em 2021 por 18,6 milhões de libras. O texto conta o episódio e discute o que ele diz sobre arte e mercado.",
+   "en": "In October 2018, seconds after being sold for just over 1 million pounds at Sotheby's auction house in London, Banksy's \"Girl with Balloon\" began cutting itself into strips: the artist had hidden a shredder in the frame. The work, renamed \"Love is in the Bin\", was resold in 2021 for 18.6 million pounds. The text tells the story and discusses what it says about art and the market."
+  },
+  "year": 2018,
+  "v": "d8d02911",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "banksy-shredder-c1",
+  "title": "The Painting That Shredded Itself",
+  "area": "cultura",
+  "icon": "🎈",
+  "color": "#f5e8f1",
+  "level": "C1",
+  "part": 1,
+  "order": 1064,
+  "tags": [
+   "culture",
+   "cultura",
+   "art",
+   "arte",
+   "Banksy",
+   "street art",
+   "arte de rua",
+   "auction",
+   "leilão",
+   "Sotheby's",
+   "art market",
+   "mercado de arte",
+   "performance",
+   "contemporary art",
+   "arte contemporânea"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "banksy-shredder",
+  "setTitle": "The Painting That Shredded Itself",
+  "setSub": {
+   "pt": "Banksy e a obra que se autodestruiu num leilão (2018)",
+   "en": "Banksy and the artwork that destroyed itself at auction (2018)"
+  },
+  "setSum": {
+   "pt": "Em outubro de 2018, segundos depois de ser vendida por pouco mais de 1 milhão de libras na casa de leilões Sotheby's, em Londres, a obra \"Garota com Balão\", de Banksy, começou a se cortar em tiras: o artista tinha escondido uma trituradora na moldura. A obra, rebatizada \"Love is in the Bin\", foi revendida em 2021 por 18,6 milhões de libras. O texto conta o episódio e discute o que ele diz sobre arte e mercado.",
+   "en": "In October 2018, seconds after being sold for just over 1 million pounds at Sotheby's auction house in London, Banksy's \"Girl with Balloon\" began cutting itself into strips: the artist had hidden a shredder in the frame. The work, renamed \"Love is in the Bin\", was resold in 2021 for 18.6 million pounds. The text tells the story and discusses what it says about art and the market."
+  },
+  "year": 2018,
+  "v": "e1bb13f3",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "museu-nacional-a2",
+  "title": "Rising from the Ashes",
+  "area": "cultura",
+  "icon": "🏛️",
+  "color": "#f5e8f1",
+  "level": "A2",
+  "part": 1,
+  "order": 1071,
+  "tags": [
+   "culture",
+   "cultura",
+   "museum",
+   "museu",
+   "Museu Nacional",
+   "Rio de Janeiro",
+   "Brazil",
+   "Brasil",
+   "heritage",
+   "patrimônio",
+   "fire",
+   "incêndio",
+   "Luzia",
+   "reconstruction",
+   "science"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "museu-nacional",
+  "setTitle": "Rising from the Ashes",
+  "setSub": {
+   "pt": "O incêndio do Museu Nacional (2018) e a reconstrução",
+   "en": "The National Museum fire (2018) and its reconstruction"
+  },
+  "setSum": {
+   "pt": "Na noite de 2 de setembro de 2018, um incêndio destruiu o Museu Nacional, no Rio de Janeiro, o museu mais antigo do Brasil, fundado em 1818. Grande parte de um acervo de cerca de 20 milhões de itens foi perdida. Nos escombros, porém, pesquisadores encontraram o crânio de Luzia, um dos fósseis humanos mais antigos das Américas. Desde então, o museu recebe doações do mundo todo e começou a reabrir em 2025. O texto conta a tragédia e a reconstrução.",
+   "en": "On the night of 2 September 2018, a fire destroyed the National Museum in Rio de Janeiro, Brazil's oldest museum, founded in 1818. Much of a collection of around 20 million items was lost. In the ruins, however, researchers found the skull of Luzia, one of the oldest human fossils in the Americas. Since then, the museum has received donations from around the world and began to reopen in 2025. The text tells the story of the tragedy and the rebuilding."
+  },
+  "year": 2018,
+  "v": "fc459d66",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "present-perfect-since",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "museu-nacional-b1",
+  "title": "Rising from the Ashes",
+  "area": "cultura",
+  "icon": "🏛️",
+  "color": "#f5e8f1",
+  "level": "B1",
+  "part": 1,
+  "order": 1072,
+  "tags": [
+   "culture",
+   "cultura",
+   "museum",
+   "museu",
+   "Museu Nacional",
+   "Rio de Janeiro",
+   "Brazil",
+   "Brasil",
+   "heritage",
+   "patrimônio",
+   "fire",
+   "incêndio",
+   "Luzia",
+   "reconstruction",
+   "science"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "museu-nacional",
+  "setTitle": "Rising from the Ashes",
+  "setSub": {
+   "pt": "O incêndio do Museu Nacional (2018) e a reconstrução",
+   "en": "The National Museum fire (2018) and its reconstruction"
+  },
+  "setSum": {
+   "pt": "Na noite de 2 de setembro de 2018, um incêndio destruiu o Museu Nacional, no Rio de Janeiro, o museu mais antigo do Brasil, fundado em 1818. Grande parte de um acervo de cerca de 20 milhões de itens foi perdida. Nos escombros, porém, pesquisadores encontraram o crânio de Luzia, um dos fósseis humanos mais antigos das Américas. Desde então, o museu recebe doações do mundo todo e começou a reabrir em 2025. O texto conta a tragédia e a reconstrução.",
+   "en": "On the night of 2 September 2018, a fire destroyed the National Museum in Rio de Janeiro, Brazil's oldest museum, founded in 1818. Much of a collection of around 20 million items was lost. In the ruins, however, researchers found the skull of Luzia, one of the oldest human fossils in the Americas. Since then, the museum has received donations from around the world and began to reopen in 2025. The text tells the story of the tragedy and the rebuilding."
+  },
+  "year": 2018,
+  "v": "124367a0",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "museu-nacional-b2",
+  "title": "Rising from the Ashes",
+  "area": "cultura",
+  "icon": "🏛️",
+  "color": "#f5e8f1",
+  "level": "B2",
+  "part": 1,
+  "order": 1073,
+  "tags": [
+   "culture",
+   "cultura",
+   "museum",
+   "museu",
+   "Museu Nacional",
+   "Rio de Janeiro",
+   "Brazil",
+   "Brasil",
+   "heritage",
+   "patrimônio",
+   "fire",
+   "incêndio",
+   "Luzia",
+   "reconstruction",
+   "science"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "museu-nacional",
+  "setTitle": "Rising from the Ashes",
+  "setSub": {
+   "pt": "O incêndio do Museu Nacional (2018) e a reconstrução",
+   "en": "The National Museum fire (2018) and its reconstruction"
+  },
+  "setSum": {
+   "pt": "Na noite de 2 de setembro de 2018, um incêndio destruiu o Museu Nacional, no Rio de Janeiro, o museu mais antigo do Brasil, fundado em 1818. Grande parte de um acervo de cerca de 20 milhões de itens foi perdida. Nos escombros, porém, pesquisadores encontraram o crânio de Luzia, um dos fósseis humanos mais antigos das Américas. Desde então, o museu recebe doações do mundo todo e começou a reabrir em 2025. O texto conta a tragédia e a reconstrução.",
+   "en": "On the night of 2 September 2018, a fire destroyed the National Museum in Rio de Janeiro, Brazil's oldest museum, founded in 1818. Much of a collection of around 20 million items was lost. In the ruins, however, researchers found the skull of Luzia, one of the oldest human fossils in the Americas. Since then, the museum has received donations from around the world and began to reopen in 2025. The text tells the story of the tragedy and the rebuilding."
+  },
+  "year": 2018,
+  "v": "c70b5b9f",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "museu-nacional-c1",
+  "title": "Rising from the Ashes",
+  "area": "cultura",
+  "icon": "🏛️",
+  "color": "#f5e8f1",
+  "level": "C1",
+  "part": 1,
+  "order": 1074,
+  "tags": [
+   "culture",
+   "cultura",
+   "museum",
+   "museu",
+   "Museu Nacional",
+   "Rio de Janeiro",
+   "Brazil",
+   "Brasil",
+   "heritage",
+   "patrimônio",
+   "fire",
+   "incêndio",
+   "Luzia",
+   "reconstruction",
+   "science"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "museu-nacional",
+  "setTitle": "Rising from the Ashes",
+  "setSub": {
+   "pt": "O incêndio do Museu Nacional (2018) e a reconstrução",
+   "en": "The National Museum fire (2018) and its reconstruction"
+  },
+  "setSum": {
+   "pt": "Na noite de 2 de setembro de 2018, um incêndio destruiu o Museu Nacional, no Rio de Janeiro, o museu mais antigo do Brasil, fundado em 1818. Grande parte de um acervo de cerca de 20 milhões de itens foi perdida. Nos escombros, porém, pesquisadores encontraram o crânio de Luzia, um dos fósseis humanos mais antigos das Américas. Desde então, o museu recebe doações do mundo todo e começou a reabrir em 2025. O texto conta a tragédia e a reconstrução.",
+   "en": "On the night of 2 September 2018, a fire destroyed the National Museum in Rio de Janeiro, Brazil's oldest museum, founded in 1818. Much of a collection of around 20 million items was lost. In the ruins, however, researchers found the skull of Luzia, one of the oldest human fossils in the Americas. Since then, the museum has received donations from around the world and began to reopen in 2025. The text tells the story of the tragedy and the rebuilding."
+  },
+  "year": 2018,
+  "v": "fc66d284",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "vinyl-revival-a2",
+  "title": "The Return of the Record",
+  "area": "cultura",
+  "icon": "💿",
+  "color": "#f5e8f1",
+  "level": "A2",
+  "part": 1,
+  "order": 1081,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "vinyl",
+   "vinil",
+   "records",
+   "discos",
+   "streaming",
+   "nostalgia",
+   "collecting",
+   "colecionismo",
+   "music industry",
+   "indústria fonográfica",
+   "consumer trends"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "vinyl-revival",
+  "setTitle": "The Return of the Record",
+  "setSub": {
+   "pt": "O renascimento do disco de vinil na era do streaming",
+   "en": "The vinyl revival in the age of streaming"
+  },
+  "setSum": {
+   "pt": "Em 2006, o disco de vinil parecia morto: nos Estados Unidos, vendeu-se menos de 1 milhão de LPs. Mas, ano após ano, as vendas voltaram a crescer. Em 2022, os discos de vinil superaram os CDs em unidades pela primeira vez desde 1987, e em 2024 renderam 1,4 bilhão de dólares, o maior valor desde 1984. O texto explica por que um formato antigo voltou justamente quando quase toda a música passou a ser ouvida por streaming.",
+   "en": "In 2006, the vinyl record seemed dead: in the United States, fewer than 1 million LPs were sold. But year after year, sales grew again. In 2022, vinyl records outsold CDs in units for the first time since 1987, and in 2024 they earned 1.4 billion dollars, the highest figure since 1984. The text explains why an old format came back just when almost all music started being heard through streaming."
+  },
+  "year": 2022,
+  "v": "15a21c46",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "summary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "used-to",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "vinyl-revival-b1",
+  "title": "The Return of the Record",
+  "area": "cultura",
+  "icon": "💿",
+  "color": "#f5e8f1",
+  "level": "B1",
+  "part": 1,
+  "order": 1082,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "vinyl",
+   "vinil",
+   "records",
+   "discos",
+   "streaming",
+   "nostalgia",
+   "collecting",
+   "colecionismo",
+   "music industry",
+   "indústria fonográfica",
+   "consumer trends"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "vinyl-revival",
+  "setTitle": "The Return of the Record",
+  "setSub": {
+   "pt": "O renascimento do disco de vinil na era do streaming",
+   "en": "The vinyl revival in the age of streaming"
+  },
+  "setSum": {
+   "pt": "Em 2006, o disco de vinil parecia morto: nos Estados Unidos, vendeu-se menos de 1 milhão de LPs. Mas, ano após ano, as vendas voltaram a crescer. Em 2022, os discos de vinil superaram os CDs em unidades pela primeira vez desde 1987, e em 2024 renderam 1,4 bilhão de dólares, o maior valor desde 1984. O texto explica por que um formato antigo voltou justamente quando quase toda a música passou a ser ouvida por streaming.",
+   "en": "In 2006, the vinyl record seemed dead: in the United States, fewer than 1 million LPs were sold. But year after year, sales grew again. In 2022, vinyl records outsold CDs in units for the first time since 1987, and in 2024 they earned 1.4 billion dollars, the highest figure since 1984. The text explains why an old format came back just when almost all music started being heard through streaming."
+  },
+  "year": 2022,
+  "v": "7c970b37",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "n": 5
+   },
+   {
+    "id": "vocabulary",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "word-forms",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "inference",
+    "type": "mc",
+    "reveal": "end",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "vinyl-revival-b2",
+  "title": "The Return of the Record",
+  "area": "cultura",
+  "icon": "💿",
+  "color": "#f5e8f1",
+  "level": "B2",
+  "part": 1,
+  "order": 1083,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "vinyl",
+   "vinil",
+   "records",
+   "discos",
+   "streaming",
+   "nostalgia",
+   "collecting",
+   "colecionismo",
+   "music industry",
+   "indústria fonográfica",
+   "consumer trends"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "vinyl-revival",
+  "setTitle": "The Return of the Record",
+  "setSub": {
+   "pt": "O renascimento do disco de vinil na era do streaming",
+   "en": "The vinyl revival in the age of streaming"
+  },
+  "setSum": {
+   "pt": "Em 2006, o disco de vinil parecia morto: nos Estados Unidos, vendeu-se menos de 1 milhão de LPs. Mas, ano após ano, as vendas voltaram a crescer. Em 2022, os discos de vinil superaram os CDs em unidades pela primeira vez desde 1987, e em 2024 renderam 1,4 bilhão de dólares, o maior valor desde 1984. O texto explica por que um formato antigo voltou justamente quando quase toda a música passou a ser ouvida por streaming.",
+   "en": "In 2006, the vinyl record seemed dead: in the United States, fewer than 1 million LPs were sold. But year after year, sales grew again. In 2022, vinyl records outsold CDs in units for the first time since 1987, and in 2024 they earned 1.4 billion dollars, the highest figure since 1984. The text explains why an old format came back just when almost all music started being heard through streaming."
+  },
+  "year": 2022,
+  "v": "524e5131",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 5
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "vinyl-revival-c1",
+  "title": "The Return of the Record",
+  "area": "cultura",
+  "icon": "💿",
+  "color": "#f5e8f1",
+  "level": "C1",
+  "part": 1,
+  "order": 1084,
+  "tags": [
+   "culture",
+   "cultura",
+   "music",
+   "música",
+   "vinyl",
+   "vinil",
+   "records",
+   "discos",
+   "streaming",
+   "nostalgia",
+   "collecting",
+   "colecionismo",
+   "music industry",
+   "indústria fonográfica",
+   "consumer trends"
+  ],
+  "kw": [],
+  "kind": "reading",
+  "set": "vinyl-revival",
+  "setTitle": "The Return of the Record",
+  "setSub": {
+   "pt": "O renascimento do disco de vinil na era do streaming",
+   "en": "The vinyl revival in the age of streaming"
+  },
+  "setSum": {
+   "pt": "Em 2006, o disco de vinil parecia morto: nos Estados Unidos, vendeu-se menos de 1 milhão de LPs. Mas, ano após ano, as vendas voltaram a crescer. Em 2022, os discos de vinil superaram os CDs em unidades pela primeira vez desde 1987, e em 2024 renderam 1,4 bilhão de dólares, o maior valor desde 1984. O texto explica por que um formato antigo voltou justamente quando quase toda a música passou a ser ouvida por streaming.",
+   "en": "In 2006, the vinyl record seemed dead: in the United States, fewer than 1 million LPs were sold. But year after year, sales grew again. In 2022, vinyl records outsold CDs in units for the first time since 1987, and in 2024 they earned 1.4 billion dollars, the highest figure since 1984. The text explains why an old format came back just when almost all music started being heard through streaming."
+  },
+  "year": 2022,
+  "v": "50f8af16",
+  "exercises": [
+   {
+    "id": "comprehension",
+    "type": "mc",
+    "reveal": "end",
+    "n": 6
+   },
+   {
+    "id": "open-cloze",
+    "type": "gap",
+    "n": 8
+   },
+   {
+    "id": "word-formation",
+    "type": "gap",
+    "n": 6
+   },
+   {
+    "id": "transformation",
+    "type": "gap",
+    "n": 5
+   }
+  ]
  }
 ];
