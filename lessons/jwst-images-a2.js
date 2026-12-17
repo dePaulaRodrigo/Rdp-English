@@ -100,20 +100,20 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Webb was launched on ___.",
-          o:["25 December 2021","4 July 2012","1 January 2022"],
+          o:["25 December 2021","4 July 2012","the first day of January 2022"],
           a:0,
           why:{pt:"25 de dezembro de 2021.", en:"25 December 2021."}
         },
         {
           q:"Webb's main mirror is made of ___.",
-          o:["18 gold-covered pieces","one piece of glass","silver"],
+          o:["18 gold-covered pieces","one very large piece of glass","silver"],
           a:0,
           why:{pt:"18 peças cobertas de ouro.", en:"18 gold-covered pieces."}
         },
@@ -125,7 +125,7 @@ Do not change my ideas. My text:
         },
         {
           q:"Webb needs a sunshield because ___.",
-          o:["it must be very cold","it needs light","it is near the Sun"],
+          o:["it must be very cold","it needs a lot of light to work","it is near the Sun"],
           a:0,
           why:{pt:"Precisa estar muito frio.", en:"It must be very cold."}
         },

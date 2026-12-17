@@ -108,26 +108,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Research in the 1960s and 1970s showed that the average manager, after fees, ___.",
-          o:["did not beat the market","always beat the market","lost all the money"],
+          o:["did not beat the market","always beat the market by a large amount every year","lost all the money"],
           a:0,
           why:{pt:"Não superava o mercado.", en:"Did not beat the market."}
         },
         {
           q:"Paul Samuelson challenged the industry to ___.",
-          o:["create a fund that copied a market index","stop charging investors any fees at all","close the mutual funds that lost money"],
+          o:["create a fund that copied a market index","stop charging investors any fees at all for managing their savings","close funds"],
           a:0,
           why:{pt:"Criar um fundo que copiasse um índice.", en:"Create a fund copying an index."}
         },
         {
           q:"Vanguard had a reason to keep costs low because ___.",
-          o:["it was owned by its funds' investors","the government required it by law","it had very few employees to pay"],
+          o:["it was owned by its funds' investors","the government required all new funds to keep costs low by law","it had few employees"],
           a:0,
           why:{pt:"Era dos investidores dos fundos.", en:"It was owned by the funds' investors."}
         },
@@ -139,7 +139,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to Morningstar, by the start of 2024 ___.",
-          o:["passive funds held more assets than active ones in the US","index funds had almost disappeared from the market","active funds were growing faster than ever before"],
+          o:["passive funds held more assets than active ones in the US","index funds had almost disappeared from American and European markets","active funds grew"],
           a:0,
           why:{pt:"Passivos superaram ativos nos EUA.", en:"Passive overtook active in the US."}
         }
@@ -225,7 +225,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -236,7 +236,7 @@ Answer: unfair`
       items:[
         {
           q:"Samuelson's welcome suggests that ___.",
-          o:["some respected economists supported the idea","almost every economist disliked the fund","Samuelson was paid by Vanguard"],
+          o:["some respected economists supported the idea","almost every economist disliked the fund and said so in public","he was paid"],
           a:0,
           why:{pt:"Alguns economistas respeitados apoiavam a ideia.", en:"Some respected economists supported it."}
         },
@@ -248,7 +248,7 @@ Answer: unfair`
         },
         {
           q:"\"The numbers made the argument\" means that ___.",
-          o:["results over time proved Bogle right","Bogle wrote many popular books","stock prices went down for years"],
+          o:["results over time proved Bogle right","Bogle wrote many popular books about investing for ordinary families","prices fell"],
           a:0,
           why:{pt:"Os resultados provaram que ele tinha razão.", en:"Results proved Bogle right."}
         },

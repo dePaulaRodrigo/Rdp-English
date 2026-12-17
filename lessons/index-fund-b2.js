@@ -112,7 +112,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -123,25 +123,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Bogle's fund ran against the industry's business model because the industry sold ___.",
-          o:["expertise in picking stocks","cheap index products","insurance for savers"],
+          o:["expertise in picking stocks","cheap index products for ordinary families","insurance"],
           a:0,
           why:{pt:"Expertise na escolha de ações.", en:"Expertise in picking stocks."}
         },
         {
           q:"The efficient-market hypothesis says that prices ___.",
-          o:["already reflect available information","are usually wrong for long periods","are set by government regulators"],
+          o:["already reflect available information","are usually wrong for long periods of time","are set by regulators"],
           a:0,
           why:{pt:"Já refletem a informação disponível.", en:"Already reflect available information."}
         },
         {
           q:"Vanguard was well placed because ___.",
-          o:["it had no outside shareholders to satisfy","it was already the largest fund company","Paul Samuelson was one of its owners"],
+          o:["it had no outside shareholders to satisfy","it was already the largest fund company in the United States","Samuelson owned it"],
           a:0,
           why:{pt:"Não tinha acionistas externos.", en:"It had no outside shareholders."}
         },
         {
           q:"The \"arithmetic\" argument is that, after costs, ___.",
-          o:["the average active dollar must trail the market","active funds usually beat the market","index funds lose money in the long run"],
+          o:["the average active dollar must trail the market","active funds usually beat the market over long periods of time","index funds lose money"],
           a:0,
           why:{pt:"O dólar ativo médio fica atrás.", en:"The average active dollar trails."}
         },

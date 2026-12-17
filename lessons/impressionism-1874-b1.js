@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -232,13 +232,13 @@ Answer: unfair`
       items:[
         {
           q:"Opening two weeks before the Salon probably helped the group ___.",
-          o:["attract attention first","avoid all visitors","join the Salon"],
+          o:["attract attention first","avoid most of the visitors who went to the Salon","join the Salon"],
           a:0,
           why:{pt:"Atrair atenção primeiro.", en:"Attract attention first."}
         },
         {
           q:"Painting outdoors helped the artists ___.",
-          o:["capture changing light","work faster indoors","copy photographs"],
+          o:["capture changing light","work faster than painters who stayed indoors","copy photographs"],
           a:0,
           why:{pt:"Capturar a luz em mudança.", en:"Capture changing light."}
         },
@@ -250,7 +250,7 @@ Answer: unfair`
         },
         {
           q:"The text suggests the exhibition's long-term importance was ___.",
-          o:["its new model for artists' careers","its sales","its location"],
+          o:["its new model for artists' careers","the large number of paintings it sold that spring","its location"],
           a:0,
           why:{pt:"O novo modelo para carreiras.", en:"Its new career model."}
         }

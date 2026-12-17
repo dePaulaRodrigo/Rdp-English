@@ -113,7 +113,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -130,19 +130,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The empirical pillar states that past outperformance ___.",
-          o:["is a poor predictor of future results","guarantees future gains","is illegal to advertise"],
+          o:["is a poor predictor of future results","guarantees similar gains in the following years","is illegal to advertise"],
           a:0,
           why:{pt:"Prevê mal o futuro.", en:"Poorly predicts the future."}
         },
         {
           q:"The logical pillar does not require believing that ___.",
-          o:["markets are perfectly efficient","fees exist","investors own the market"],
+          o:["markets are perfectly efficient","fees exist and reduce what investors earn","investors own the market"],
           a:0,
           why:{pt:"Mercados são perfeitamente eficientes.", en:"Markets are perfectly efficient."}
         },
         {
           q:"Vanguard's mutual structure helped because it ___.",
-          o:["allowed the company to persist and cut costs","attracted rich shareholders","avoided all regulation"],
+          o:["allowed the company to persist and cut costs","attracted rich shareholders who wanted high profits","avoided regulation"],
           a:0,
           why:{pt:"Permitiu persistir e cortar custos.", en:"Let it persist and cut costs."}
         },

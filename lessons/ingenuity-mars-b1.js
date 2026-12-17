@@ -107,26 +107,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Ingenuity traveled to Mars ___.",
-          o:["attached to Perseverance","on its own rocket","inside a satellite"],
+          o:["attached to Perseverance","on its own small rocket launched a year earlier","inside a satellite"],
           a:0,
           why:{pt:"Preso à barriga do Perseverance.", en:"Attached to Perseverance."}
         },
         {
           q:"Flying on Mars is like flying at ___.",
-          o:["more than three times the height of Everest","sea level","the height of a building"],
+          o:["more than three times the height of Everest","sea level","the height of a tall building in a big city"],
           a:0,
           why:{pt:"Mais de três vezes a altura do Everest.", en:"More than three times Everest's height."}
         },
         {
           q:"Ingenuity's rotors spun in ___.",
-          o:["opposite directions","the same direction","no direction"],
+          o:["opposite directions","the same direction at different speeds","no direction"],
           a:0,
           why:{pt:"Em direções opostas.", en:"In opposite directions."}
         },

@@ -103,7 +103,7 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -116,19 +116,19 @@ Do not change my ideas. My text:
         },
         {
           q:"The first digital camera was as big as a ___.",
-          o:["toaster","phone","car"],
+          o:["toaster","phone","small car parked in the street"],
           a:0,
           why:{pt:"Do tamanho de uma torradeira.", en:"The size of a toaster."}
         },
         {
           q:"It needed 23 seconds to ___.",
-          o:["save one photo","turn on","print a photo"],
+          o:["save one photo","turn on and get ready to take pictures","print a photo"],
           a:0,
           why:{pt:"Para gravar uma foto na fita.", en:"To save one photo on the tape."}
         },
         {
           q:"The managers were worried because ___.",
-          o:["a camera without film was a danger to their business","the camera was too cheap","Sasson wanted to leave"],
+          o:["a camera without film was a danger to their business","the camera would cost far too much for ordinary families to buy","Sasson wanted to leave"],
           a:0,
           why:{pt:"Câmera sem filme ameaçava o negócio.", en:"A camera without film threatened their business."}
         },

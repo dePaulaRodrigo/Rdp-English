@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,25 +119,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph presents Itaipu as a combination of ___.",
-          o:["engineering ambition and diplomacy","nuclear and hydro power","public and private money"],
+          o:["engineering ambition and diplomacy","nuclear and hydroelectric power in one place","public and private money"],
           a:0,
           why:{pt:"Ambição técnica e acordo diplomático.", en:"Engineering ambition and diplomatic compromise."}
         },
         {
           q:"Cofferdams were used to ___.",
-          o:["seal off the construction area","produce electricity","connect the two countries"],
+          o:["seal off the construction area","produce electricity while the dam was being built","connect the countries"],
           a:0,
           why:{pt:"Isolar a área da obra.", en:"Seal off the construction area."}
         },
         {
           q:"Most of the 50-hertz output goes to Brazil because ___.",
-          o:["Paraguay uses only part of its share","Brazil owns those turbines","50 Hz is better for long distances"],
+          o:["Paraguay uses only part of its share","Brazil owns all of the turbines that produce at 50 hertz","50 Hz travels better"],
           a:0,
           why:{pt:"O Paraguai consome só uma fração.", en:"Paraguay consumes only a fraction."}
         },
         {
           q:"Converting to direct current has the additional advantage of ___.",
-          o:["avoiding the frequency problem","increasing the frequency","storing energy"],
+          o:["avoiding the frequency problem","increasing the frequency of the power sent to São Paulo","storing energy"],
           a:0,
           why:{pt:"Contorna a incompatibilidade de frequência.", en:"It sidesteps the frequency mismatch."}
         },

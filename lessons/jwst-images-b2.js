@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,25 +116,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Before launch, astronomers worried because ___.",
-          o:["hundreds of deployment steps could still fail","the rocket was old","the mirror was missing"],
+          o:["hundreds of deployment steps could still fail","the rocket was old","the main mirror had not been finished in time for the launch"],
           a:0,
           why:{pt:"Centenas de etapas de abertura podiam falhar.", en:"Hundreds of deployment steps could fail."}
         },
         {
           q:"Webb must be kept very cold because ___.",
-          o:["warm objects glow in the infrared","it would explode","the mirror would bend"],
+          o:["warm objects glow in the infrared","it would explode if it became too warm in space","the mirror would bend"],
           a:0,
           why:{pt:"Objetos quentes brilham no infravermelho.", en:"Warm objects glow in the infrared."}
         },
         {
           q:"The sunshield keeps the telescope ___.",
-          o:["permanently in shadow","always in sunlight","close to Earth"],
+          o:["permanently in shadow","always in direct sunlight so that it stays warm","close to Earth"],
           a:0,
           why:{pt:"Permanentemente na sombra.", en:"Permanently in shadow."}
         },
         {
           q:"Compared with Hubble's deepest views, Webb's First Deep Field ___.",
-          o:["took much less time","took much longer","was less detailed"],
+          o:["took much less time","took many days longer than Hubble's deepest images","was less detailed"],
           a:0,
           why:{pt:"Levou muito menos tempo.", en:"Took much less time."}
         },

@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -240,13 +240,13 @@ Answer: unfair`
         },
         {
           q:"Engineers needed the diversion channel because ___.",
-          o:["the dam had to be built on a dry riverbed","the river was too small","boats needed a new route"],
+          o:["the dam had to be built on a dry riverbed","the river was too small to produce enough energy","boats needed it"],
           a:0,
           why:{pt:"Para secar o leito e construir a barragem.", en:"To dry the riverbed and build the dam."}
         },
         {
           q:"Two frequencies were necessary because ___.",
-          o:["the two national grids are different","turbines work better at 50 Hz","Paraguay wanted more energy"],
+          o:["the two national grids are different","turbines work much better at 50 hertz than at 60 hertz","Paraguay wanted it"],
           a:0,
           why:{pt:"As redes elétricas dos países são diferentes.", en:"The national grids are different."}
         },

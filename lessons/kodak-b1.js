@@ -107,14 +107,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Kodak's business model was to sell cameras cheaply and ___.",
-          o:["make money from film and processing","make money from TVs","give film away"],
+          o:["make money from film and processing","make money from selling televisions and radios","give film away"],
           a:0,
           why:{pt:"O lucro vinha do filme e da revelação.", en:"The profit came from film and processing."}
         },
@@ -126,13 +126,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Sasson's camera recorded images on ___.",
-          o:["a cassette tape","film","a memory card"],
+          o:["a cassette tape","film","a small memory card like the ones in phones"],
           a:0,
           why:{pt:"Numa fita cassete.", en:"On a cassette tape."}
         },
         {
           q:"The executives' reaction was ___.",
-          o:["curious but cautious","very enthusiastic","angry"],
+          o:["curious but cautious","very enthusiastic","angry and openly hostile to the idea"],
           a:0,
           why:{pt:"Curiosos, mas cautelosos.", en:"Curious but cautious."}
         },
@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,11 +235,7 @@ Answer: unfair`
       items:[
         {
           q:"The slogan \"You press the button, we do the rest\" suggests that ___.",
-          o:[
-            "Kodak earned money after the photo was taken",
-            "cameras were very expensive",
-            "customers developed their own photos"
-          ],
+          o:["Kodak earned money after the photo was taken","cameras were very expensive for most American families","customers did it themselves"],
           a:0,
           why:{pt:"A Kodak ganhava com a revelação.", en:"Kodak earned money from processing."}
         },
@@ -257,7 +253,7 @@ Answer: unfair`
         },
         {
           q:"The text suggests that Kodak's main problem was ___.",
-          o:["acting too slowly, not lack of technology","not owning enough important patents","the poor quality of its engineers"],
+          o:["acting too slowly, not lack of technology","not owning enough of the most important patents for digital cameras","bad engineers"],
           a:0,
           why:{pt:"Tinha a tecnologia, mas agiu devagar.", en:"It had the technology but acted slowly."}
         }

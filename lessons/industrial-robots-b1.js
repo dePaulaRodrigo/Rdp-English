@@ -97,26 +97,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"In Čapek's play, the robots ___.",
-          o:["rebel against humans","build cars","help scientists"],
+          o:["rebel against humans","build cars for the people who made them","help scientists"],
           a:0,
           why:{pt:"Os trabalhadores artificiais se rebelam.", en:"The artificial workers rebel."}
         },
         {
           q:"George Devol's arm could ___.",
-          o:["repeat movements stored in its memory","see and hear","walk"],
+          o:["repeat movements stored in its memory","see, hear and react to the people around it","walk"],
           a:0,
           why:{pt:"Repetia movimentos guardados na memória.", en:"It repeated movements stored in memory."}
         },
         {
           q:"Traditional industrial robots worked inside cages because they were ___.",
-          o:["dangerous to people","very small","easily damaged"],
+          o:["dangerous to people","very small and easily lost in large factories","easily damaged"],
           a:0,
           why:{pt:"Eram grandes, fortes e perigosos.", en:"They were large, powerful and dangerous."}
         },
@@ -214,7 +214,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -231,13 +231,13 @@ Answer: unfair`
         },
         {
           q:"Cobots helped smaller companies because ___.",
-          o:["they need no cages and are easier to use","they are bigger and lift heavier loads","they can only be used to paint cars"],
+          o:["they need no cages and are easier to use","they are much bigger and can lift far heavier loads","they only paint cars"],
           a:0,
           why:{pt:"Menores, sem gaiola, trabalham com pessoas.", en:"Smaller, no cage, they work with people."}
         },
         {
           q:"The IFR figures suggest that ___.",
-          o:["automation is growing fast, especially in China","the number of robots in factories is falling","Brazil has become the biggest robot market"],
+          o:["automation is growing fast, especially in China","the number of robots in factories around the world is falling","Brazil leads"],
           a:0,
           why:{pt:"Recorde de robôs, com a China à frente.", en:"A record number, with China in front."}
         },

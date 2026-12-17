@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -125,7 +125,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"In the \"razor and blades\" model, profit comes mainly from ___.",
-          o:["recurring sales of consumables","selling the camera itself","advertising in magazines"],
+          o:["recurring sales of consumables","selling the camera itself at a high price to each customer","advertising"],
           a:0,
           why:{pt:"Vendas recorrentes de consumíveis.", en:"Recurring sales of consumables."}
         },
@@ -137,13 +137,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Managers lacked incentives to speed up digital because ___.",
-          o:["their bonuses depended on film results","digital cameras were not yet legal","Kodak had no digital patents"],
+          o:["their bonuses depended on film results","digital cameras were not yet legal to sell in the United States","no patents"],
           a:0,
           why:{pt:"Bônus atrelados ao filme.", en:"Bonuses tied to film."}
         },
         {
           q:"After bankruptcy, Kodak ___.",
-          o:["left the consumer camera market","became a smartphone maker","returned to film only"],
+          o:["left the consumer camera market","became a maker of smartphones and other mobile devices","returned to film"],
           a:0,
           why:{pt:"Saiu das câmeras de consumo.", en:"It exited consumer cameras."}
         }

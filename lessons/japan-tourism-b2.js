@@ -118,7 +118,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -129,19 +129,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Japan's tourism surge has ___.",
-          o:["outpaced almost every forecast","disappointed most experts","stopped growing in 2025"],
+          o:["outpaced almost every forecast","disappointed most experts and hotel owners","stopped growing"],
           a:0,
           why:{pt:"Superou quase todas as previsões.", en:"Outpaced almost every forecast."}
         },
         {
           q:"The 'single biggest driver' of the boom was ___.",
-          o:["the weak yen","new hotels","lower taxes"],
+          o:["the weak yen","new hotels in the big cities","lower taxes"],
           a:0,
           why:{pt:"O iene fraco.", en:"The weak yen."}
         },
         {
           q:"According to the text, visitors are ___.",
-          o:["concentrated in a few hotspots","spread evenly across Japan","avoiding the large cities"],
+          o:["concentrated in a few hotspots","spread evenly across Japan's regions and islands","avoiding cities"],
           a:0,
           why:{pt:"Concentrados em poucos pontos.", en:"Concentrated in a few hotspots."}
         },
@@ -153,7 +153,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The government's emphasis is increasingly on ___.",
-          o:["dispersing visitors beyond the usual circuit","reducing the total number of tourists","limiting the number of visitors to Kyoto"],
+          o:["dispersing visitors beyond the usual circuit","reducing the total number of tourists who visit Japan each year","limiting Kyoto"],
           a:0,
           why:{pt:"Dispersar visitantes.", en:"Dispersing visitors."}
         }

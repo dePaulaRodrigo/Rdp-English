@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,7 +116,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says flagship instruments sit between ___.",
-          o:["aspiration and accountability","science and art","Europe and America"],
+          o:["aspiration and accountability","science and art","the space agencies of Europe and America"],
           a:0,
           why:{pt:"Aspiração e prestação de contas.", en:"Aspiration and accountability."}
         },
@@ -128,13 +128,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Cryogenic temperatures are necessary because ___.",
-          o:["the telescope's own heat would swamp faint signals","the mirror is made of ice","the rocket was cold"],
+          o:["the telescope's own heat would swamp faint signals","the mirror is partly made of ice and would melt","the rocket was cold"],
           a:0,
           why:{pt:"O calor do próprio telescópio encobriria os sinais.", en:"Its own heat would swamp faint signals."}
         },
         {
           q:"\"Single points of failure\" refers to ___.",
-          o:["steps where one failure could end the mission","repairable parts","backup systems"],
+          o:["steps where one failure could end the mission","parts that astronauts could repair later in space","backup systems"],
           a:0,
           why:{pt:"Etapas em que uma falha encerraria a missão.", en:"Steps where one failure ends the mission."}
         },

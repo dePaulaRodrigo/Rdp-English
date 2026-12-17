@@ -104,26 +104,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Webb is a partnership between ___.",
-          o:["NASA, ESA and CSA","NASA and China","only NASA"],
+          o:["NASA, ESA and CSA","NASA and the Chinese space agency","only NASA"],
           a:0,
           why:{pt:"NASA, ESA e CSA.", en:"NASA, ESA and CSA."}
         },
         {
           q:"Light from very distant galaxies is in the infrared because ___.",
-          o:["it has been stretched by the expansion of the universe","galaxies are cold","it passed through Earth"],
+          o:["it has been stretched by the expansion of the universe","galaxies are very cold places with few stars in them","it passed through Earth"],
           a:0,
           why:{pt:"Foi esticada pela expansão do universo.", en:"It was stretched by the expansion of the universe."}
         },
         {
           q:"Infrared light is useful because it can ___.",
-          o:["pass through clouds of dust","travel faster than light","heat the telescope"],
+          o:["pass through clouds of dust","travel faster than visible light from the same galaxy","heat the telescope"],
           a:0,
           why:{pt:"Atravessar nuvens de poeira.", en:"Pass through clouds of dust."}
         },
@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,7 +238,7 @@ Answer: unfair`
         },
         {
           q:"Seeing SMACS 0723 \"as it appeared 4.6 billion years ago\" means ___.",
-          o:["its light took that long to reach us","it disappeared long ago","it was photographed back then"],
+          o:["its light took that long to reach us","it disappeared from the sky a very long time ago","it was photographed then"],
           a:0,
           why:{pt:"Sua luz levou esse tempo para chegar.", en:"Its light took that long to reach us."}
         },
@@ -250,7 +250,7 @@ Answer: unfair`
         },
         {
           q:"Finding very early galaxies helps scientists ___.",
-          o:["study the early universe","design better rockets","find water on Earth"],
+          o:["study the early universe","design better and cheaper rockets for future missions","find water"],
           a:0,
           why:{pt:"Estudar o universo primitivo.", en:"Study the early universe."}
         }

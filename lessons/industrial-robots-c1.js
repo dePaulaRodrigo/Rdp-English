@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,17 +111,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The contrast between Čapek's play and Unimate illustrates ___.",
-          o:[
-            "the gap between fears of replacement and gradual reality",
-            "the failure of early robots",
-            "the end of human labour"
-          ],
+          o:["the gap between fears of replacement and gradual reality","the failure of the first industrial robots to do any useful work","the end of human labour"],
           a:0,
           why:{pt:"Medo de substituição versus tarefas específicas.", en:"Fear of displacement versus specific tasks."}
         },
         {
           q:"Early industrial robots were confined to large-scale production because they ___.",
-          o:["needed cages, fixtures and specialist programming","were too slow","could not lift heavy parts"],
+          o:["needed cages, fixtures and specialist programming","were too slow for the small factories that wanted them most","were weak"],
           a:0,
           why:{pt:"Gaiolas, gabaritos e especialistas.", en:"Cages, fixtures and specialists."}
         },
@@ -133,7 +129,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Machine vision and learning allow robots to ___.",
-          o:["deal with irregular objects and changing layouts","work without electricity","replace engineers"],
+          o:["deal with irregular objects and changing layouts","work for days without any electricity or maintenance","replace engineers"],
           a:0,
           why:{pt:"Lidar com variabilidade.", en:"Handle variability."}
         },

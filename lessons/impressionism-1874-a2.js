@@ -101,26 +101,26 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The Salon jury liked paintings of ___.",
-          o:["history, religion and myths","streets and cafés","photographs"],
+          o:["history, religion and myths","streets, cafés and people at work","photographs"],
           a:0,
           why:{pt:"História, religião e mitos.", en:"History, religion and myths."}
         },
         {
           q:"The 1874 exhibition was in the old studio of ___.",
-          o:["a photographer","a king","a museum"],
+          o:["a photographer","the king of France","a museum"],
           a:0,
           why:{pt:"Um fotógrafo.", en:"A photographer."}
         },
         {
           q:"The Impressionists painted ___.",
-          o:["modern life with bright colors","only portraits of kings","in black and white"],
+          o:["modern life with bright colors","only portraits of kings and queens from history","in black and white"],
           a:0,
           why:{pt:"Vida moderna com cores vivas.", en:"Modern life with bright colors."}
         },

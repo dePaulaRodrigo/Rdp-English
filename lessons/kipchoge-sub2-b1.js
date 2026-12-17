@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,19 +238,19 @@ Answer: unfair`
       items:[
         {
           q:"The comparison with the four-minute mile suggests that the two-hour barrier was ___.",
-          o:["mostly psychological and symbolic","an official rule","very easy"],
+          o:["mostly psychological and symbolic","an official rule of the international athletics federation","very easy"],
           a:0,
           why:{pt:"Sobretudo psicológica e simbólica.", en:"Mostly psychological and symbolic."}
         },
         {
           q:"The details about weather, course and pacemakers show that the event was ___.",
-          o:["carefully engineered for success","organised at the last minute","a normal city race"],
+          o:["carefully engineered for success","organised at the last minute after the Berlin race","a normal race"],
           a:0,
           why:{pt:"Planejado com cuidado para o sucesso.", en:"Carefully engineered for success."}
         },
         {
           q:"The pacemakers stepping aside at the end allowed Kipchoge to ___.",
-          o:["finish the run alone","rest","drink water"],
+          o:["finish the run alone","rest for a few seconds before the last kilometer","drink water"],
           a:0,
           why:{pt:"Terminar sozinho.", en:"Finish alone."}
         },

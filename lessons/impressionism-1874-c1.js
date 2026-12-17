@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,7 +117,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the familiar story of Impressionism ___.",
-          o:["flattens a more interesting reality","is completely invented","is far too complicated"],
+          o:["flattens a more interesting reality","is completely invented by later art dealers and critics","is too complicated"],
           a:0,
           why:{pt:"Simplifica uma realidade mais interessante.", en:"Flattens a richer reality."}
         },
@@ -129,13 +129,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The cooperative's bland title signalled ___.",
-          o:["professional seriousness","open revolution","a sense of humor"],
+          o:["professional seriousness","open revolution against the Academy and the Salon","humor"],
           a:0,
           why:{pt:"Seriedade profissional.", en:"Professional seriousness."}
         },
         {
           q:"Degas wanted a broad membership so that ___.",
-          o:["the show couldn't be dismissed as a group of rejects","the cooperative would sell many more works","Monet would leave the group of painters"],
+          o:["the show couldn't be dismissed as a group of rejects","the cooperative would sell many more works to collectors and dealers that year","Monet would leave"],
           a:0,
           why:{pt:"A mostra não fosse vista como de recusados.", en:"So it couldn't be dismissed."}
         },

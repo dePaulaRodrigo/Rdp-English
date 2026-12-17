@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,25 +112,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, traditional planning fails startups because ___.",
-          o:["it assumes founders can predict what customers want","it is too cheap","investors dislike plans"],
+          o:["it assumes founders can predict what customers want","it is too cheap to convince serious investors to put money in","investors dislike plans"],
           a:0,
           why:{pt:"Pressupõe que os fundadores sabem o que o cliente quer.", en:"It assumes founders can predict customer wants."}
         },
         {
           q:"An MVP \"need not be a functioning product\", which means it ___.",
-          o:["can be something like a video or a landing page","must always work perfectly","has to be sold"],
+          o:["can be something like a video or a landing page","must always work perfectly before anyone sees it, even for a short test","has to be sold"],
           a:0,
           why:{pt:"Pode ser um vídeo ou uma página.", en:"It can be a video or a landing page."}
         },
         {
           q:"The main assumption Dropbox needed to test was ___.",
-          o:["whether people wanted the product","whether it could be built","whether investors would pay"],
+          o:["whether people wanted the product","whether the product could be built at all by a small team","whether investors would pay"],
           a:0,
           why:{pt:"Se alguém queria o produto.", en:"Whether anyone wanted it."}
         },
         {
           q:"The second video worked partly because it ___.",
-          o:["spoke directly to early adopters","was very long","was shown on television"],
+          o:["spoke directly to early adopters","was very long and explained every technical detail","was shown on television"],
           a:0,
           why:{pt:"Piadas internas para os adotantes iniciais.", en:"In-jokes aimed at early adopters."}
         },

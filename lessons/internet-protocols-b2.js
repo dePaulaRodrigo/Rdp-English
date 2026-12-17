@@ -98,7 +98,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,19 +115,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the text, ARPANET's real purpose was to ___.",
-          o:["share scarce computing resources","survive a nuclear war","replace the telephone network"],
+          o:["share scarce computing resources","survive a nuclear war between the superpowers","replace telephones"],
           a:0,
           why:{pt:"Compartilhar recursos escassos e caros.", en:"Share scarce and expensive computing resources."}
         },
         {
           q:"Donald Davies is credited with ___.",
-          o:["inventing the term \"packet\"","sending the first message","creating the Web"],
+          o:["inventing the term \"packet\"","sending the first message between UCLA and Stanford","creating the Web"],
           a:0,
           why:{pt:"Ele cunhou o termo packet.", en:"He coined the term packet."}
         },
         {
           q:"In the TCP/IP design, reliability is handled by ___.",
-          o:["the computers at the edges","the network itself","CERN"],
+          o:["the computers at the edges","the network itself, at every point along the way","CERN"],
           a:0,
           why:{pt:"A rede é simples; as pontas cuidam da confiabilidade.", en:"The network is simple; the edges handle reliability."}
         },
