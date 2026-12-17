@@ -214,7 +214,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -231,13 +231,13 @@ Answer: unfair`
         },
         {
           q:"The rule \"whichever is greater\" means that, for a giant company, the fine ___.",
-          o:["can be much more than 20 million euros","is always 20 million euros","is always small"],
+          o:["can be much more than 20 million euros","is always exactly 20 million euros, whatever the company","is always small"],
           a:0,
           why:{pt:"4% do faturamento pode superar 20 milhões.", en:"4% of turnover can exceed 20 million."}
         },
         {
           q:"The GDPR became famous outside Europe mainly because ___.",
-          o:["foreign companies also have to follow it","it is very short","it bans cookies"],
+          o:["foreign companies also have to follow it","it is very short and easy for anyone to read","it bans cookies"],
           a:0,
           why:{pt:"Empresas de fora também precisam cumprir.", en:"Foreign companies must also comply."}
         },

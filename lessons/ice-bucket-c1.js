@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,13 +118,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The challenge \"inverted that relationship\" because attention was ___.",
-          o:["obtained almost for free","bought at great expense","lost completely"],
+          o:["obtained almost for free","bought at great expense through television advertising","lost completely"],
           a:0,
           why:{pt:"Obtida quase de graça.", en:"Obtained almost for free."}
         },
         {
           q:"According to the text, the funding ___.",
-          o:["helped accelerate research programmes","was mostly wasted","went only to advertising"],
+          o:["helped accelerate research programmes","was mostly wasted on administration and publicity","went only to advertising"],
           a:0,
           why:{pt:"Ajudou a acelerar pesquisas.", en:"It helped accelerate research."}
         },
@@ -136,7 +136,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The nomination mechanism worked through ___.",
-          o:["existing ties of friendship","paid media","government programmes"],
+          o:["existing ties of friendship","paid media campaigns on television and radio","government programmes"],
           a:0,
           why:{pt:"Laços de amizade existentes.", en:"Existing ties of friendship."}
         },

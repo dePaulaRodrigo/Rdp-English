@@ -103,20 +103,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Before the 1880s, memory was mainly studied by ___.",
-          o:["philosophers","doctors","engineers"],
+          o:["philosophers","doctors","engineers and teachers"],
           a:0,
           why:{pt:"Filósofos.", en:"Philosophers."}
         },
         {
           q:"Ebbinghaus avoided real words because they would ___.",
-          o:["trigger different associations","take too long to memorize","be forgotten too easily"],
+          o:["trigger different associations","take much longer to memorize than syllables","be forgotten too easily"],
           a:0,
           why:{pt:"Provocariam associações diferentes.", en:"They would trigger associations."}
         },
@@ -128,7 +128,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Forgetting was fastest ___.",
-          o:["in the first hours after learning","between one week and one month","after he relearned each list"],
+          o:["in the first hours after learning","between one week and one month after learning","after relearning"],
           a:0,
           why:{pt:"Nas primeiras horas.", en:"In the first hours."}
         },
@@ -220,7 +220,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -231,7 +231,7 @@ Answer: unfair`
       items:[
         {
           q:"Ebbinghaus tested himself probably because ___.",
-          o:["he was always available and consistent","other people refused to take part","universities required it at the time"],
+          o:["he was always available and consistent","other people refused to take part in such boring tests","universities required it"],
           a:0,
           why:{pt:"Ele estava sempre disponível.", en:"He was always available."}
         },
@@ -243,13 +243,13 @@ Answer: unfair`
         },
         {
           q:"Cramming (studying a lot in one night) is less effective because ___.",
-          o:["spread-out sessions are more efficient","it uses nonsense syllables","the brain cannot learn at night"],
+          o:["spread-out sessions are more efficient","it depends on nonsense syllables instead of real words","the brain cannot learn at night"],
           a:0,
           why:{pt:"Sessões espaçadas são mais eficientes.", en:"Spaced sessions are more efficient."}
         },
         {
           q:"The 2015 replication is important because it shows that ___.",
-          o:["Ebbinghaus's results were not just luck","human memory has changed since 1885","learning apps work better than books"],
+          o:["Ebbinghaus's results were not just luck","human memory has changed a great deal since 1885","apps work better"],
           a:0,
           why:{pt:"Os resultados não foram sorte.", en:"The results were not luck."}
         }

@@ -93,20 +93,20 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Trip.com is a Chinese ___ company.",
-          o:["travel","car","food"],
+          o:["travel","car","food delivery"],
           a:0,
           why:{pt:"Uma empresa de viagens.", en:"A travel company."}
         },
         {
           q:"The hybrid group worked from home on ___.",
-          o:["Wednesdays and Fridays","Mondays and Tuesdays","every day"],
+          o:["Wednesdays and Fridays","Mondays, Tuesdays and Thursdays","every day"],
           a:0,
           why:{pt:"Quartas e sextas.", en:"Wednesdays and Fridays."}
         },
@@ -118,7 +118,7 @@ Do not change my ideas. My text:
         },
         {
           q:"The two groups had similar ___.",
-          o:["performance reviews","salaries","commutes"],
+          o:["performance reviews","salaries","journeys to work every morning"],
           a:0,
           why:{pt:"Avaliações de desempenho parecidas.", en:"Similar performance reviews."}
         },

@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,13 +226,13 @@ Answer: unfair`
       items:[
         {
           q:"The fact that AT&T paid a fixed fee suggests that in 1994 ___.",
-          o:["advertisers did not yet pay per click","each click cost advertisers a lot","websites showed ads for free"],
+          o:["advertisers did not yet pay per click","each click cost advertisers a great deal of money","websites showed ads for free"],
           a:0,
           why:{pt:"Ainda não se pagava por clique.", en:"Advertisers did not yet pay per click."}
         },
         {
           q:"The 44% figure should be read with some care because ___.",
-          o:["it comes from people involved in the campaign","Guinness World Records invented the number","only a few hundred people visited the site"],
+          o:["it comes from people involved in the campaign","Guinness World Records invented the number in a later book","few people visited the site"],
           a:0,
           why:{pt:"Vem de quem participou da campanha.", en:"It comes from people involved."}
         },
@@ -244,7 +244,7 @@ Answer: unfair`
         },
         {
           q:"Advertisers turned to targeting and video because ___.",
-          o:["simple banners no longer attract attention","banner ads were banned in many countries","video ads cost less to make than banners"],
+          o:["simple banners no longer attract attention","banner ads were banned in many countries for several years","video ads cost less"],
           a:0,
           why:{pt:"Banners simples não atraem mais atenção.", en:"Simple banners no longer attract attention."}
         }

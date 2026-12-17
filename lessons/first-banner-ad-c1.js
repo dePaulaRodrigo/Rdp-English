@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,19 +112,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author calls the 44% figure \"suspiciously round\" because ___.",
-          o:["it is a neat number based on memory and hand counts","later research showed it to be completely false","Guinness World Records refused to accept it"],
+          o:["it is a neat number based on memory and hand counts","later research showed it was completely false and had been invented by the agency","Guinness rejected it"],
           a:0,
           why:{pt:"Número redondo baseado em memória e contagem manual.", en:"A neat number from memory and hand counts."}
         },
         {
           q:"According to the author, HotWired's most consequential act was ___.",
-          o:["reporting click-throughs to clients","designing the famous AT&T banner","launching a print edition online"],
+          o:["reporting click-throughs to clients","designing the famous AT&T banner and its arrow","launching a print edition"],
           a:0,
           why:{pt:"Informar cliques aos clientes.", en:"Reporting click-throughs to clients."}
         },
         {
           q:"The early clicks measured ___.",
-          o:["curiosity about the medium as much as interest in the message","genuine interest in buying AT&T's products and services","automated clicks produced by early forms of fraud"],
+          o:["curiosity about the medium as much as interest in the message","genuine interest in buying the products and services that AT&T was selling at the time","automated fraud"],
           a:0,
           why:{pt:"Curiosidade pelo meio tanto quanto pela mensagem.", en:"Curiosity about the medium as much as the message."}
         },
@@ -136,13 +136,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Each escalation in ad formats ___.",
-          o:["brought short-term gains but deepened the problem","finally solved the problem of banner blindness","reduced advertisers' use of personal data"],
+          o:["brought short-term gains but deepened the problem","finally solved the problem of banner blindness for most advertisers","reduced the use of data"],
           a:0,
           why:{pt:"Trouxe ganhos curtos e agravou o problema.", en:"Short-term gains, deeper problem."}
         },
         {
           q:"The final lesson concerns ___.",
-          o:["optimizing a metric after its conditions have changed","why print advertising became more expensive","the role of AT&T in the history of the internet"],
+          o:["optimizing a metric after its conditions have changed","why print advertising became more expensive than online advertising after 1994","the history of AT&T"],
           a:0,
           why:{pt:"Otimizar uma métrica após as condições mudarem.", en:"Optimizing a metric after conditions change."}
         }

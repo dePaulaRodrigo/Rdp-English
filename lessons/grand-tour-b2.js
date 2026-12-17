@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,19 +116,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The custom reached its zenith in the 18th century partly because of ___.",
-          o:["relative stability in Europe","the new railway network","cheaper sea crossings"],
+          o:["relative stability in Europe","the new railway network across the Continent","cheaper sea crossings"],
           a:0,
           why:{pt:"Relativa estabilidade na Europa.", en:"Relative stability."}
         },
         {
           q:"The bear-leader's task included ___.",
-          o:["restraining the young man's gambling and romance","carrying the luggage across the Alps","painting portraits of the young man"],
+          o:["restraining the young man's gambling and romance","carrying all the luggage across the Alps on foot every day","painting portraits"],
           a:0,
           why:{pt:"Conter jogos e romances.", en:"Restraining gambling and romance."}
         },
         {
           q:"At the Mont Cenis pass, carriages were ___.",
-          o:["dismantled and carried by mules","left behind in Paris","pulled up by teams of men"],
+          o:["dismantled and carried by mules","left behind in Paris until the travelers returned","pulled by men"],
           a:0,
           why:{pt:"Desmontadas e levadas por mulas.", en:"Dismantled and carried by mules."}
         },

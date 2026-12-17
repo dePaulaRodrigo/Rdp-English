@@ -136,7 +136,7 @@ Do not change my ideas. My text:
       ]
     },
     {
-      id:"vocabulary",
+      id:"vocabulary", rev:1,
       title:"Words from the Text",
       type:"mc",
       reveal:"end",
@@ -153,25 +153,25 @@ Do not change my ideas. My text:
         },
         {
           q:"Not wide means ___.",
-          o:["narrow","dry","upper"],
+          o:["narrow","dry","dangerous"],
           a:0,
           why:{pt:"Narrow — estreito.", en:"Narrow."}
         },
         {
           q:"A big building for storing goods is a ___.",
-          o:["warehouse","bucket","brick"],
+          o:["warehouse","bucket","shopping center"],
           a:0,
           why:{pt:"Warehouse — armazém.", en:"Warehouse."}
         },
         {
           q:"A container for carrying water is a ___.",
-          o:["bucket","hook","wind"],
+          o:["bucket","hook","fire engine"],
           a:0,
           why:{pt:"Bucket — balde.", en:"Bucket."}
         },
         {
           q:"A black powder that explodes is ___.",
-          o:["gunpowder","wood","oil"],
+          o:["gunpowder","wood","petrol"],
           a:0,
           why:{pt:"Gunpowder — pólvora.", en:"Gunpowder."}
         }

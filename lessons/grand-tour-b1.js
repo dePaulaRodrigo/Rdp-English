@@ -102,32 +102,32 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The phrase \"Grand Tour\" was popularized by ___.",
-          o:["Richard Lassels, a Catholic priest","the Venetian painter Canaletto","a British king who loved Italy"],
+          o:["Richard Lassels, a Catholic priest","Canaletto, the painter of Venice and its canals","a British king"],
           a:0,
           why:{pt:"Richard Lassels, um padre católico.", en:"Richard Lassels, a Catholic priest."}
         },
         {
           q:"Grand Tourists were usually ___.",
-          o:["in their late teens or early twenties","boys of about twelve or thirteen","men who had already retired"],
+          o:["in their late teens or early twenties","boys of about twelve or thirteen, with their tutors","men who had retired"],
           a:0,
           why:{pt:"No fim da adolescência ou início dos vinte.", en:"Late teens or early twenties."}
         },
         {
           q:"In Paris, young men might take lessons in ___.",
-          o:["French, fencing and dancing","cooking and table manners","painting and architecture"],
+          o:["French, fencing and dancing","cooking, riding horses and table manners","painting"],
           a:0,
           why:{pt:"Francês, esgrima e dança.", en:"French, fencing and dancing."}
         },
         {
           q:"Satirists criticized travelers who returned with ___.",
-          o:["expensive habits and little knowledge","heavy trunks full of Latin books","a perfect command of Italian"],
+          o:["expensive habits and little knowledge","heavy trunks full of Latin and Greek books from Italy","perfect Italian"],
           a:0,
           why:{pt:"Hábitos caros e pouco conhecimento.", en:"Expensive habits, little knowledge."}
         },

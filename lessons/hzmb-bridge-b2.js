@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,13 +122,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph presents the design as ___.",
-          o:["a response to several constraints","a mainly aesthetic choice","a copy of an older bridge"],
+          o:["a response to several constraints","a mainly aesthetic choice by the architects","a copy of an older bridge"],
           a:0,
           why:{pt:"Uma resposta a várias restrições.", en:"A response to several constraints."}
         },
         {
           q:"Cable-stayed spans were used where ___.",
-          o:["navigation channels permitted","the water was deepest","the airport was nearest"],
+          o:["navigation channels permitted","the water was deepest and the currents strongest","the airport was nearest"],
           a:0,
           why:{pt:"Onde os canais de navegação permitiam.", en:"Where navigation channels permitted."}
         },
@@ -140,7 +140,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The tunnel elements were ___.",
-          o:["cast in a factory and lowered into a trench","bored through rock by tunnel machines","assembled on the two islands"],
+          o:["cast in a factory and lowered into a trench","bored through the rock under the seabed by large machines","assembled on the islands"],
           a:0,
           why:{pt:"Moldados em fábrica e afundados.", en:"Cast in a factory and lowered."}
         },

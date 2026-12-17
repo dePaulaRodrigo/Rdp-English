@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,19 +118,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The \"awkward gap\" in the Standard Model was that ___.",
-          o:["some particles were predicted to be massless","it described too many forces of nature","it could not explain any known particles"],
+          o:["some particles were predicted to be massless","it described far too many forces of nature to be tested","it explained no particles"],
           a:0,
           why:{pt:"Algumas partículas seriam sem massa.", en:"Some particles were predicted to be massless."}
         },
         {
           q:"In the Higgs mechanism, particles acquire mass ___.",
-          o:["in proportion to their interaction with the field","only through the force of gravity","by colliding with other particles"],
+          o:["in proportion to their interaction with the field","only through the force of gravity between them","by colliding"],
           a:0,
           why:{pt:"Em proporção à interação com o campo.", en:"In proportion to their interaction."}
         },
         {
           q:"ATLAS and CMS are ___.",
-          o:["detectors operated by large collaborations","new particles predicted by the theory","universities that fund CERN's work"],
+          o:["detectors operated by large collaborations","new particles that were predicted by the Standard Model","universities"],
           a:0,
           why:{pt:"Detectores operados por grandes colaborações.", en:"Detectors run by large collaborations."}
         },

@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,13 +233,13 @@ Answer: unfair`
       items:[
         {
           q:"Putting bands on the birds' legs allowed the Grants to ___.",
-          o:["identify individual birds over time","help the birds fly between islands","protect the birds from predators"],
+          o:["identify individual birds over time","help the birds fly safely between the islands","protect the birds from predators"],
           a:0,
           why:{pt:"Identificar cada ave ao longo do tempo.", en:"Identify individuals over time."}
         },
         {
           q:"The 1977 result shows that natural selection acts on ___.",
-          o:["differences between individuals","the size of the island itself","the weather, but not the birds"],
+          o:["differences between individuals","the size and shape of the island itself","the weather"],
           a:0,
           why:{pt:"Diferenças entre indivíduos.", en:"Differences between individuals."}
         },
@@ -251,7 +251,7 @@ Answer: unfair`
         },
         {
           q:"Long-term studies are valuable because ___.",
-          o:["rare events like droughts can be observed","they are cheaper than short studies","they need fewer people to carry out"],
+          o:["rare events like droughts can be observed","they are cheaper to run than short studies on many islands","they need fewer people"],
           a:0,
           why:{pt:"Permitem observar eventos raros.", en:"Rare events can be observed."}
         }

@@ -98,7 +98,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -109,25 +109,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the debate has been conducted mainly through ___.",
-          o:["anecdote and assertion","rigorous experiments","government data"],
+          o:["anecdote and assertion","rigorous experiments in many companies","government data"],
           a:0,
           why:{pt:"Relatos e afirmações.", en:"Anecdote and assertion."}
         },
         {
           q:"Observational data are unreliable here because ___.",
-          o:["firms with flexible policies differ in other ways","the data were collected before the pandemic","most employees refuse to answer surveys"],
+          o:["firms with flexible policies differ in other ways","the data were collected before the pandemic began in 2020","employees refuse surveys"],
           a:0,
           why:{pt:"As empresas diferem em outros aspectos.", en:"Firms differ in other ways."}
         },
         {
           q:"The findings \"challenge both camps\" because ___.",
-          o:["productivity did not fall, but benefits were in retention, not output","hybrid workers produced far more than their colleagues in the office","the office group turned out to be clearly more productive"],
+          o:["productivity did not fall, but benefits were in retention, not output","hybrid workers produced far more than their colleagues in the office in every department","office work won"],
           a:0,
           why:{pt:"Desempenho igual; ganho na retenção.", en:"Same performance; gains in retention."}
         },
         {
           q:"The managers' change of view suggests that beliefs about remote work ___.",
-          o:["may rely more on intuition than observation","are usually correct when tested","rarely change, whatever the data"],
+          o:["may rely more on intuition than observation","are usually correct when they are tested with careful data","rarely change"],
           a:0,
           why:{pt:"Mais intuição que observação.", en:"More intuition than observation."}
         },

@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,19 +116,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Nonsense syllables were chosen because they would be ___.",
-          o:["equally unfamiliar","easy to pronounce","fun to learn"],
+          o:["equally unfamiliar","easy to pronounce and remember","fun to learn"],
           a:0,
           why:{pt:"Igualmente desconhecidas.", en:"Equally unfamiliar."}
         },
         {
           q:"The savings method could detect memory even when Ebbinghaus ___.",
-          o:["could not consciously recall anything","remembered everything","used real words"],
+          o:["could not consciously recall anything","remembered every syllable of every list","used real words"],
           a:0,
           why:{pt:"Não lembrava nada conscientemente.", en:"Could not consciously recall."}
         },
         {
           q:"Distributing repetitions across days produced ___.",
-          o:["more durable retention","faster forgetting","no difference"],
+          o:["more durable retention","faster forgetting after the first day","no difference"],
           a:0,
           why:{pt:"Retenção mais duradoura.", en:"More durable retention."}
         },

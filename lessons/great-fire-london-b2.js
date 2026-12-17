@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,25 +115,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"By the end, the fire had destroyed roughly ___ of the walled City.",
-          o:["four-fifths","one-tenth","half"],
+          o:["four-fifths","one-tenth","about half"],
           a:0,
           why:{pt:"Quatro quintos.", en:"Four-fifths."}
         },
         {
           q:"\"Jettied\" upper floors made the fire worse because they ___.",
-          o:["overhung narrow lanes","were made of stone","had no windows"],
+          o:["overhung narrow lanes","were made of stone and did not burn easily","had no windows"],
           a:0,
           why:{pt:"Projetavam-se sobre as vielas.", en:"They overhung narrow lanes."}
         },
         {
           q:"Bloodworth's mistake was ___.",
-          o:["refusing to authorize demolitions early","starting the fire","using gunpowder too soon"],
+          o:["refusing to authorize demolitions early","starting the fire","using gunpowder much too soon in the wrong streets"],
           a:0,
           why:{pt:"Não autorizar demolições cedo.", en:"Not authorizing demolitions early."}
         },
         {
           q:"The turning point came when ___.",
-          o:["the wind eased and gunpowder opened wide gaps","it rained","engines arrived from Paris"],
+          o:["the wind eased and gunpowder opened wide gaps","heavy rain fell over the City for a whole day","engines arrived"],
           a:0,
           why:{pt:"O vento diminuiu e a pólvora abriu espaços.", en:"Wind eased; gunpowder opened gaps."}
         },

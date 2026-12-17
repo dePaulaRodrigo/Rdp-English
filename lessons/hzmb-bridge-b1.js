@@ -226,7 +226,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -237,13 +237,13 @@ Answer: unfair`
       items:[
         {
           q:"The text suggests that the location was the main reason for ___.",
-          o:["the bridge–tunnel design","the cost","the opening date"],
+          o:["the bridge–tunnel design","the very high cost of the whole project","the opening date"],
           a:0,
           why:{pt:"A localização explica o desenho.", en:"The location explains the design."}
         },
         {
           q:"Building the tunnel sections in a factory was probably chosen because ___.",
-          o:["it allowed better quality control","it was cheaper than bridges","factories are near the airport"],
+          o:["it allowed better quality control","it was cheaper than building bridges over the sea","factories are near the airport"],
           a:0,
           why:{pt:"Permitia melhor controle de qualidade.", en:"It allowed better quality control."}
         },

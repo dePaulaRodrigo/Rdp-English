@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,13 +118,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says recent scholarship tries to ___.",
-          o:["hold both admiring and critical views together","prove the tour was useless","ignore the critics"],
+          o:["hold both admiring and critical views together","prove that the tour taught the travelers almost nothing useful","ignore the critics"],
           a:0,
           why:{pt:"Conciliar as duas visões.", en:"Hold both views together."}
         },
         {
           q:"The tutor's authority is described as ___.",
-          o:["more aspirational than real","absolute","legal"],
+          o:["more aspirational than real","absolute and fully respected by the young men","legal"],
           a:0,
           why:{pt:"Mais aspiracional que real.", en:"More aspirational than real."}
         },
@@ -136,7 +136,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Some commentators feared that exposure to Catholic Europe would ___.",
-          o:["erode Protestant virtue","improve manners","increase trade"],
+          o:["erode Protestant virtue","improve the manners and taste of young British travelers","increase trade"],
           a:0,
           why:{pt:"Corroer a virtude protestante.", en:"Erode Protestant virtue."}
         },

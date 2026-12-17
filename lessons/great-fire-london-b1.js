@@ -102,14 +102,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Thomas Farriner was the baker of ___.",
-          o:["King Charles II","the Lord Mayor","Samuel Pepys"],
+          o:["King Charles II","the Lord Mayor of London","Samuel Pepys"],
           a:0,
           why:{pt:"O rei Carlos II.", en:"King Charles II."}
         },
@@ -121,13 +121,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The Lord Mayor ___.",
-          o:["hesitated to order demolitions","ordered gunpowder at once","was not told"],
+          o:["hesitated to order demolitions","ordered the use of gunpowder at once","was not told"],
           a:0,
           why:{pt:"Hesitou em ordenar demolições.", en:"Hesitated to order demolitions."}
         },
         {
           q:"Samuel Pepys watched the fire from ___.",
-          o:["a boat on the river","St Paul's","the countryside"],
+          o:["a boat on the river","the top of St Paul's Cathedral","the countryside"],
           a:0,
           why:{pt:"Um barco no rio.", en:"A boat on the river."}
         },

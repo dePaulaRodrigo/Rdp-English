@@ -100,20 +100,20 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The Grand Tour was a tradition of rich families in ___.",
-          o:["Britain","Italy","Brazil"],
+          o:["Britain","Italy","France and Germany"],
           a:0,
           why:{pt:"Grã-Bretanha.", en:"Britain."}
         },
         {
           q:"The tutor was sometimes called ___.",
-          o:["a bear-leader","a captain","a guide dog"],
+          o:["a bear-leader","a captain","a teacher of manners"],
           a:0,
           why:{pt:"Bear-leader.", en:"A bear-leader."}
         },
@@ -125,13 +125,13 @@ Do not change my ideas. My text:
         },
         {
           q:"In Naples, travelers visited ___.",
-          o:["Vesuvius and Pompeii","the Colosseum","the canals"],
+          o:["Vesuvius and Pompeii","the Colosseum and the Pantheon","the canals"],
           a:0,
           why:{pt:"O Vesúvio e Pompeia.", en:"Vesuvius and Pompeii."}
         },
         {
           q:"The Grand Tour created the habit of ___.",
-          o:["buying souvenirs","flying","camping"],
+          o:["buying souvenirs","flying","traveling with friends by bus"],
           a:0,
           why:{pt:"Comprar suvenires.", en:"Buying souvenirs."}
         }

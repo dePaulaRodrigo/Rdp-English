@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,13 +119,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The challenge became linked to ALS mainly through ___.",
-          o:["the friends of Pete Frates","a paid advertising agency","a TV network"],
+          o:["the friends of Pete Frates","a paid advertising agency in New York","a TV network"],
           a:0,
           why:{pt:"Os amigos de Pete Frates.", en:"The friends of Pete Frates."}
         },
         {
           q:"About 2.5 million people ___.",
-          o:["gave money to the ALS Association","uploaded videos","watched the videos"],
+          o:["gave money to the ALS Association","uploaded videos of themselves to YouTube and Facebook","watched the videos"],
           a:0,
           why:{pt:"Doaram à associação.", en:"Gave money to the association."}
         },
@@ -137,7 +137,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Celebrity participation seemed authentic because celebrities were ___.",
-          o:["nominated, not paid","paid very well","forced by law"],
+          o:["nominated, not paid","paid very well by the ALS Association","forced by law"],
           a:0,
           why:{pt:"Indicadas, não pagas.", en:"Nominated, not paid."}
         },

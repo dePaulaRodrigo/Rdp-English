@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,7 +119,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The main advantage of a base tunnel is that ___.",
-          o:["trains can run on very gentle gradients","it is shorter than a summit tunnel","it is cheaper to build"],
+          o:["trains can run on very gentle gradients","it is much shorter than a tunnel near the summit","it is cheaper to build"],
           a:0,
           why:{pt:"Rampas muito suaves.", en:"Very gentle gradients."}
         },
@@ -131,13 +131,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Drill-and-blast methods were used where ___.",
-          o:["the geology was too variable","the rock was too hot","the shafts were deep"],
+          o:["the geology was too variable","the rock was too hot for the tunnel boring machines","the shafts were deep"],
           a:0,
           why:{pt:"Onde a geologia variava demais.", en:"Where geology was too variable."}
         },
         {
           q:"Squeezing rock is dangerous because it ___.",
-          o:["can crush tunnel supports","contains explosives","is very hot"],
+          o:["can crush tunnel supports","contains natural gas that can explode underground","is very hot"],
           a:0,
           why:{pt:"Pode esmagar os suportes.", en:"It can crush supports."}
         },

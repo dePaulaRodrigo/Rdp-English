@@ -60,18 +60,18 @@ Do not change my reasoning or my conclusion, and do not add arguments of your ow
 `
   },
   exercises:[
-    { id:"comprehension", title:"Close Reading", type:"mc", reveal:"end",
+    { id:"comprehension", rev:1, title:"Close Reading", type:"mc", reveal:"end",
       instructions:{pt:"Escolha a opção certa de acordo com o texto. A correção aparece no final.", en:"Choose the correct option according to the text. You will see the answers at the end."},
       items:[
         {q:"According to the first paragraph, the different outcomes mainly reveal differences in ___.", o:["how merger control is designed","the video game market in each country","the companies' strategies"], a:0,
          why:{pt:"O autor diz que os resultados falam mais do desenho do controle de concentrações do que de videogames.", en:"The author says the outcomes say more about the design of merger control than about games."}},
-        {q:"In the U.S. system, after the waiting period expires, ___.", o:["the government must go to court to stop the deal","the companies must ask the FTC for permission","the deal is automatically blocked"], a:0,
+        {q:"In the U.S. system, after the waiting period expires, ___.", o:["the government must go to court to stop the deal","the companies must ask the FTC for permission again before closing","the deal is blocked"], a:0,
          why:{pt:"Nos EUA, o ônus de ir a juízo é do governo.", en:"In the U.S., the burden of going to court is on the government."}},
-        {q:"The FTC argued on appeal that it only had to ___.", o:["raise serious and substantial questions","prove that the merger was illegal","show that Sony would be harmed"], a:0,
+        {q:"The FTC argued on appeal that it only had to ___.", o:["raise serious and substantial questions","prove that the merger was illegal under every antitrust law","show harm to Sony"], a:0,
          why:{pt:"A FTC defendia um padrão mais baixo: questões sérias e substanciais.", en:"The FTC argued for a lower standard: serious and substantial questions."}},
-        {q:"The difference between the European and the U.S. treatment of behavioral commitments is that in Europe they were ___.", o:["imposed and monitored by the regulator","rejected as inadequate","offered as evidence in court"], a:0,
+        {q:"The difference between the European and the U.S. treatment of behavioral commitments is that in Europe they were ___.", o:["imposed and monitored by the regulator","rejected as inadequate by the European Commission","offered as evidence"], a:0,
          why:{pt:"Na Europa, o compromisso virou remédio imposto e fiscalizado pela Comissão.", en:"In Europe, the commitment became a remedy imposed and monitored by the Commission."}},
-        {q:"The author calls the Ubisoft sale \"in substance, a structural remedy\" because it ___.", o:["transferred rights to another company","lasted ten years","was decided by a court"], a:0,
+        {q:"The author calls the Ubisoft sale \"in substance, a structural remedy\" because it ___.", o:["transferred rights to another company","lasted ten years and covered every cloud service in the world","was decided by a court"], a:0,
          why:{pt:"Remédio estrutural altera a estrutura do negócio, como a transferência de direitos.", en:"A structural remedy changes the structure of the business, such as a transfer of rights."}},
         {q:"According to the text, the FTC's main procedural weakness was that ___.", o:["it ended up challenging a merger that had already closed","CADE disagreed with it","it had no economic theory"], a:0,
          why:{pt:"Sem a liminar, a FTC passou a contestar uma operação já consumada.", en:"Without the injunction, the FTC was challenging a consummated merger."}}

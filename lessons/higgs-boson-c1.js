@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -125,19 +125,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The theoretical tension was that W and Z bosons seemed ___.",
-          o:["required to be massless but were actually heavy","too light to be detected by any instrument","identical in every way to photons"],
+          o:["required to be massless but were actually heavy","too light to be detected by any instrument ever built","identical to photons"],
           a:0,
           why:{pt:"Teriam de ser sem massa, mas eram pesados.", en:"Required to be massless but heavy."}
         },
         {
           q:"Spontaneous symmetry breaking allowed particles to gain mass while ___.",
-          o:["preserving the symmetry of the equations","breaking every equation in the theory","removing the weak force from the model"],
+          o:["preserving the symmetry of the equations","breaking every single equation in the theory at once","removing the weak force"],
           a:0,
           why:{pt:"Preservando a simetria das equações.", en:"Preserving the symmetry of the equations."}
         },
         {
           q:"The LHC was conceived partly to ___.",
-          o:["close the remaining window for the particle's mass","measure the strength of gravity directly","produce and study dark matter"],
+          o:["close the remaining window for the particle's mass","measure the strength of gravity directly at very small distances","produce dark matter"],
           a:0,
           why:{pt:"Fechar a faixa restante para a massa da partícula.", en:"Close the remaining mass window."}
         },

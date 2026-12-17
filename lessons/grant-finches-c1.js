@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -125,19 +125,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the author, many 20th-century cases of rapid change were ___.",
-          o:["reconstructed after the fact","observed daily","invented"],
+          o:["reconstructed after the fact","observed every day as they happened in the field","invented"],
           a:0,
           why:{pt:"Reconstruídos depois.", en:"Reconstructed after the fact."}
         },
         {
           q:"The Grants could predict an evolutionary response because they estimated ___.",
-          o:["heritability and the intensity of selection","only beak length","the island's temperature"],
+          o:["heritability and the intensity of selection","only the length of the birds' beaks in each generation","the temperature"],
           a:0,
           why:{pt:"Herdabilidade e intensidade da seleção.", en:"Heritability and selection intensity."}
         },
         {
           q:"In 1977, mortality fell disproportionately on ___.",
-          o:["smaller-beaked birds","larger-beaked birds","young birds only"],
+          o:["smaller-beaked birds","larger-beaked birds","only the young birds born that year"],
           a:0,
           why:{pt:"Aves de bico menor.", en:"Smaller-beaked birds."}
         },
