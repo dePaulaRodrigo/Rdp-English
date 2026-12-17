@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,13 +234,13 @@ Answer: unfair`
       items:[
         {
           q:"Vélez's personal experience suggests that Nubank was born from ___.",
-          o:["a real customer problem","a government plan","a big bank's idea"],
+          o:["a real customer problem","a plan by the government","an idea from a large bank"],
           a:0,
           why:{pt:"Um problema real de cliente.", en:"A real customer problem."}
         },
         {
           q:"Starting with one simple product was probably a way to ___.",
-          o:["focus resources and earn trust","avoid customers","copy big banks"],
+          o:["focus resources and earn trust","avoid having too many customers","copy what the big banks did"],
           a:0,
           why:{pt:"Concentrar recursos e ganhar confiança.", en:"Focus resources and earn trust."}
         },
@@ -252,7 +252,7 @@ Answer: unfair`
         },
         {
           q:"The last sentence suggests that Nubank's advantage ___.",
-          o:["may shrink as old banks go digital","is permanent","depends only on its color"],
+          o:["may shrink as old banks go digital","will last for as long as it exists","depends mainly on its purple card"],
           a:0,
           why:{pt:"Pode diminuir com bancos tradicionais digitais.", en:"It may shrink as old banks go digital."}
         }

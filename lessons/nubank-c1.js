@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,37 +119,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"A \"contestable\" market is one in which ___.",
-          o:["the threat of entry disciplines incumbents","there are no regulations","only one company operates"],
+          o:["the threat of entry disciplines incumbents","there are almost no regulations at all","only one company is allowed to operate"],
           a:0,
           why:{pt:"A ameaça de entrada disciplina os incumbentes.", en:"The threat of entry disciplines incumbents."}
         },
         {
           q:"According to the author, Nubank's first product targeted a business that was ___.",
-          o:["profitable for banks and resented by consumers","unprofitable","unknown in Brazil"],
+          o:["profitable for banks and resented by consumers","unprofitable for the banks that offered it","almost unknown to Brazilian consumers"],
           a:0,
           why:{pt:"Lucrativo e detestado.", en:"Profitable and resented."}
         },
         {
           q:"Referrals \"substituted for expensive advertising\" means that ___.",
-          o:["satisfied customers did the marketing","Nubank paid customers","advertising was illegal"],
+          o:["satisfied customers did the marketing","Nubank paid customers to advertise","advertising banks was not allowed"],
           a:0,
           why:{pt:"Clientes satisfeitos faziam o marketing.", en:"Satisfied customers did the marketing."}
         },
         {
           q:"Pix is presented as a measure that ___.",
-          o:["weakened incumbents' payment networks","helped only big banks","replaced credit cards"],
+          o:["weakened incumbents' payment networks","helped mainly the largest banks","replaced credit cards completely"],
           a:0,
           why:{pt:"Corroeu o valor das redes dos incumbentes.", en:"It eroded incumbents' payment networks."}
         },
         {
           q:"Lending to customers with limited credit histories ___.",
-          o:["increases inclusion but also risk","has no risks","is forbidden"],
+          o:["increases inclusion but also risk","carries almost no extra risk","is forbidden by the Central Bank"],
           a:0,
           why:{pt:"Aumenta a inclusão e o risco.", en:"Increases inclusion and risk."}
         },
         {
           q:"The final sentence suggests Nubank's most lasting effect may be ___.",
-          o:["making the market more competitive","its market share","its purple color"],
+          o:["making the market more competitive","its large share of the market","the purple color of its card"],
           a:0,
           why:{pt:"Tornar o mercado mais contestável.", en:"Making the market more contestable."}
         }

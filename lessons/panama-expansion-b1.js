@@ -220,7 +220,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -231,23 +231,19 @@ Answer: unfair`
       items:[
         {
           q:"The risk of \"losing business to other routes\" suggests that ___.",
-          o:[
-            "the canal competes with other ways of transporting goods",
-            "Panama wanted to close the canal",
-            "ships were getting smaller"
-          ],
+          o:["the canal competes with other ways of transporting goods","the government was planning to close the old canal","ships were becoming smaller and cheaper to build"],
           a:0,
           why:{pt:"O canal compete com outras rotas.", en:"The canal competes with other routes."}
         },
         {
           q:"The large majority in the referendum shows that ___.",
-          o:["most Panamanians supported the project","the project was secret","voters were against it"],
+          o:["most Panamanians supported the project","the project had been kept secret","most voters were against the plan"],
           a:0,
           why:{pt:"A maioria apoiou.", en:"Most supported it."}
         },
         {
           q:"The water-saving basins were designed because ___.",
-          o:["fresh water is a limited resource for the canal","sea water is expensive","ships need clean water"],
+          o:["fresh water is a limited resource for the canal","sea water costs too much to pump into the locks","large ships need very clean water to operate"],
           a:0,
           why:{pt:"A água doce é um recurso limitado.", en:"Fresh water is limited."}
         },

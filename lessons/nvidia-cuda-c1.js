@@ -109,7 +109,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -120,31 +120,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the popular version of Nvidia's story ___.",
-          o:["gives too much credit to luck","ignores gaming","is entirely accurate"],
+          o:["gives too much credit to luck","pays too little attention to gaming","is accurate in almost every detail"],
           a:0,
           why:{pt:"Atribui demais à sorte.", en:"It credits luck too much."}
         },
         {
           q:"Guaranteeing that every chip ran CUDA ensured that developers' work ___.",
-          o:["would run only on Nvidia hardware","would be free forever","would work on any chip"],
+          o:["would run only on Nvidia hardware","would remain free of charge forever","would work on any company's chips"],
           a:0,
           why:{pt:"Rodaria só em hardware Nvidia.", en:"It would run only on Nvidia hardware."}
         },
         {
           q:"\"Each new library raised the cost of leaving\" describes ___.",
-          o:["growing switching costs","falling prices","open competition"],
+          o:["growing switching costs","falling chip prices","open competition"],
           a:0,
           why:{pt:"Custos de troca crescentes.", en:"Growing switching costs."}
         },
         {
           q:"AlexNet \"converted a latent option into a dominant position\" means that ___.",
-          o:["an investment with uncertain value suddenly became decisive","Nvidia bought AlexNet","CUDA was abandoned"],
+          o:["an investment with uncertain value suddenly became decisive","Nvidia bought the company that had developed AlexNet","the company decided to abandon the CUDA platform"],
           a:0,
           why:{pt:"Um investimento incerto virou decisivo.", en:"An uncertain investment became decisive."}
         },
         {
           q:"According to the author, patience paid off mainly because ___.",
-          o:["the investment created compounding switching costs","patience always works","competitors were weak"],
+          o:["the investment created compounding switching costs","patient companies are almost always rewarded","its competitors were weak and badly managed"],
           a:0,
           why:{pt:"O investimento criou custos de troca crescentes.", en:"It created compounding switching costs."}
         },

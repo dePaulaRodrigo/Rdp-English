@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,31 +122,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author calls the word \"improvised\" misleading because ___.",
-          o:["the tweet resulted from careful preparation","the tweet was planned months ahead","the image was old"],
+          o:["the tweet resulted from careful preparation","the tweet had been written months before the game","the image had been used in an older campaign"],
           a:0,
           why:{pt:"O tuíte resultou de preparação cuidadosa.", en:"The tweet resulted from careful preparation."}
         },
         {
           q:"According to the text, \"the organizational innovation preceded the creative one\" means ___.",
-          o:["the approval structure came first","the joke came first","the agency was hired later"],
+          o:["the approval structure came first","the joke was written before the game","the agency was hired after the game"],
           a:0,
           why:{pt:"A estrutura de aprovação veio primeiro.", en:"The approval structure came first."}
         },
         {
           q:"Corporate communication is usually slow because ___.",
-          o:["approval is diffuse and risk-averse","ideas are scarce","technology is old"],
+          o:["approval is diffuse and risk-averse","good ideas are hard to find","the technology is out of date"],
           a:0,
           why:{pt:"A aprovação é difusa e avessa ao risco.", en:"Approval is diffuse and risk-averse."}
         },
         {
           q:"Imitators often failed because they ___.",
-          o:["ignored the need for organic relevance","were too slow","spent too little"],
+          o:["ignored the need for organic relevance","posted their messages far too slowly","spent too little money on production"],
           a:0,
           why:{pt:"Ignoraram a necessidade de relevância orgânica.", en:"They ignored the need for organic relevance."}
         },
         {
           q:"The author is sceptical about the tweet's ___.",
-          o:["scale and commercial impact","creativity","speed"],
+          o:["scale and commercial impact","creativity and wit","speed of production"],
           a:0,
           why:{pt:"Escala e impacto comercial.", en:"Scale and commercial impact."}
         },

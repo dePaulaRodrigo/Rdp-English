@@ -92,7 +92,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -105,25 +105,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The \"Pepsi Challenge\" showed people choosing Pepsi in ___.",
-          o:["blind taste tests","supermarkets","TV debates"],
+          o:["blind taste tests","supermarket aisles","live TV debates"],
           a:0,
           why:{pt:"Testes cegos de sabor.", en:"Blind taste tests."}
         },
         {
           q:"The new formula was announced at ___.",
-          o:["a press conference in New York","a sports event","a shareholders' dinner"],
+          o:["a press conference in New York","a big sports event on TV","a dinner for the company's owners"],
           a:0,
           why:{pt:"Coletiva de imprensa em Nova York.", en:"A press conference in New York."}
         },
         {
           q:"The original formula returned as ___.",
-          o:["Coca-Cola Classic","Coke II","Pepsi Classic"],
+          o:["Coca-Cola Classic","Coke II","Original Coke"],
           a:0,
           why:{pt:"Coca-Cola Classic.", en:"Coca-Cola Classic."}
         },
         {
           q:"According to the text, the research did not measure ___.",
-          o:["emotional attachment to the brand","the taste of the drink","the price of Pepsi"],
+          o:["emotional attachment to the brand","how much people liked the new taste","what people thought of Pepsi's price"],
           a:0,
           why:{pt:"O apego emocional à marca.", en:"Emotional attachment to the brand."}
         }
@@ -209,7 +209,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -220,25 +220,25 @@ Answer: unfair`
       items:[
         {
           q:"Coca-Cola's executives probably thought the new formula was safe because ___.",
-          o:["the taste tests were very positive","Pepsi had agreed","it was cheaper"],
+          o:["the taste tests were very positive","Pepsi had agreed to the change","the new formula cost less to make"],
           a:0,
           why:{pt:"Os testes foram muito positivos.", en:"The taste tests were very positive."}
         },
         {
           q:"People stockpiled the old Coke because they were afraid ___.",
-          o:["it would disappear forever","the price would fall","it was dangerous"],
+          o:["it would disappear forever","the price would soon go down","it was bad for their health"],
           a:0,
           why:{pt:"Temiam que sumisse para sempre.", en:"They feared it would disappear forever."}
         },
         {
           q:"The fact that the news led national TV broadcasts shows that ___.",
-          o:["the issue was very important to the public","TV was paid by Coca-Cola","nobody cared"],
+          o:["the issue was very important to the public","Coca-Cola had paid the TV channels to report it","very few people were interested in the story"],
           a:0,
           why:{pt:"O tema era importante para o público.", en:"The issue mattered to the public."}
         },
         {
           q:"The main lesson of the text is that ___.",
-          o:["research must consider emotions, not just taste","taste tests are useless","companies should never change"],
+          o:["research must consider emotions, not just taste","blind taste tests never give useful results","companies should never change their products"],
           a:0,
           why:{pt:"A pesquisa precisa considerar emoções.", en:"Research must consider emotions."}
         }

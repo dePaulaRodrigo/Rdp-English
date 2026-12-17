@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,25 +226,25 @@ Answer: unfair`
       items:[
         {
           q:"Leaving the neck open was important because ___.",
-          o:["critics could not say air was excluded","it made the flask cheaper","it let dust in"],
+          o:["critics could not say air was excluded","it made each flask cheaper to produce","it allowed dust to reach the broth"],
           a:0,
           why:{pt:"Os críticos não podiam dizer que o ar foi excluído.", en:"Critics couldn't say air was excluded."}
         },
         {
           q:"Breaking the neck worked as ___.",
-          o:["a control showing the broth could still support life","a way to clean the flask","an accident"],
+          o:["a control showing the broth could still support life","a way of cleaning the flask before the next test","an accident that Pasteur had not planned"],
           a:0,
           why:{pt:"Um controle mostrando que o caldo ainda sustentava vida.", en:"A control."}
         },
         {
           q:"The story of Pouchet shows that ___.",
-          o:["unknown factors can produce misleading results","Pasteur was wrong","hay is sterile"],
+          o:["unknown factors can produce misleading results","Pasteur's experiment had been wrong all along","hay contains no microorganisms at all"],
           a:0,
           why:{pt:"Fatores desconhecidos podem enganar.", en:"Unknown factors can mislead."}
         },
         {
           q:"Pasteur's result supported practices like antiseptic surgery because it showed that ___.",
-          o:["microbes come from outside sources","microbes are harmless","air is dangerous"],
+          o:["microbes come from outside sources","most microbes are harmless to people","ordinary air is dangerous to breathe"],
           a:0,
           why:{pt:"Micróbios vêm de fontes externas.", en:"Microbes come from outside."}
         }

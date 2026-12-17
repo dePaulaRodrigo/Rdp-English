@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Defenders of spontaneous generation argued that excluding air might ___.",
-          o:["remove an essential ingredient for life","kill all microbes","make broth taste better"],
+          o:["remove an essential ingredient for life","kill every microbe in the broth","change the taste of the broth"],
           a:0,
           why:{pt:"Remover um ingrediente essencial.", en:"Remove an essential ingredient."}
         },
@@ -123,19 +123,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Dust was deposited ___.",
-          o:["on the moist walls of the lowest bend","in the broth","at the top of the flask"],
+          o:["on the moist walls of the lowest bend","directly in the broth itself","at the very top of the flask"],
           a:0,
           why:{pt:"Nas paredes úmidas da curva mais baixa.", en:"On the moist walls of the bend."}
         },
         {
           q:"The design neutralized the central objection because ___.",
-          o:["air had never been excluded","the broth was frozen","Pasteur used gauze"],
+          o:["air had never been excluded","the broth had been frozen first","Pasteur covered it with gauze"],
           a:0,
           why:{pt:"O ar nunca foi excluído.", en:"Air was never excluded."}
         },
         {
           q:"Tyndall and others later clarified the role of ___.",
-          o:["heat-resistant spores","swan necks","vital forces"],
+          o:["heat-resistant spores","the swan-neck shape","a vital force in air"],
           a:0,
           why:{pt:"Esporos resistentes ao calor.", en:"Heat-resistant spores."}
         }

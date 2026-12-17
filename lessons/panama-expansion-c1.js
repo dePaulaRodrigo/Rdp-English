@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,19 +116,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The \"hydrological bargain\" refers to the fact that ___.",
-          o:["each lockage uses fresh water from a rain-fed lake","ships pay for water","the canal sells electricity"],
+          o:["each lockage uses fresh water from a rain-fed lake","ships have to pay extra for the water they use","the canal sells electricity from its own dams"],
           a:0,
           why:{pt:"Cada eclusagem gasta água doce de um lago abastecido pela chuva.", en:"Each lockage uses rain-fed fresh water."}
         },
         {
           q:"Without expansion, the canal risked ___.",
-          o:["losing traffic to other routes","closing completely","flooding"],
+          o:["losing traffic to other routes","closing for many years","flooding the nearby towns"],
           a:0,
           why:{pt:"Perder tráfego para outras rotas.", en:"Losing traffic to other routes."}
         },
         {
           q:"The design philosophy emphasized ___.",
-          o:["operability and resource efficiency","low cost above all","speed of construction"],
+          o:["operability and resource efficiency","the lowest possible cost above all","finishing construction as fast as possible"],
           a:0,
           why:{pt:"Operabilidade e eficiência de recursos.", en:"Operability and resource efficiency."}
         },
@@ -140,13 +140,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The 2023 drought showed that ___.",
-          o:["larger locks cannot guarantee capacity without water","the locks were badly built","ships are too large"],
+          o:["larger locks cannot guarantee capacity without water","the new locks had been badly designed and built","today's ships are too large even for the new locks"],
           a:0,
           why:{pt:"Eclusas maiores não garantem capacidade sem água.", en:"Larger locks cannot guarantee capacity without water."}
         },
         {
           q:"The last sentence suggests that new reservoirs ___.",
-          o:["involve social and environmental costs","are free of problems","have already solved the issue"],
+          o:["involve social and environmental costs","can be built without any problems","have already solved the water issue"],
           a:0,
           why:{pt:"Têm custos sociais e ambientais.", en:"They involve social and environmental costs."}
         }

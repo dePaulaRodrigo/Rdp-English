@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,25 +235,25 @@ Answer: unfair`
       items:[
         {
           q:"Nvidia made CUDA free probably because it wanted ___.",
-          o:["as many developers as possible to use its chips","to lose money","to stop selling GPUs"],
+          o:["as many developers as possible to use its chips","to raise money by selling CUDA licenses later","to stop selling graphics cards to gamers"],
           a:0,
           why:{pt:"O máximo de desenvolvedores usando seus chips.", en:"As many developers as possible on its chips."}
         },
         {
           q:"The text suggests that the success of CUDA depended partly on ___.",
-          o:["an event Nvidia did not plan: the rise of AI","lower chip prices","government support"],
+          o:["an event Nvidia did not plan: the rise of AI","a sharp fall in the price of its chips","large contracts from the US government"],
           a:0,
           why:{pt:"Um evento não planejado: a IA.", en:"An unplanned event: the rise of AI."}
         },
         {
           q:"Training developers and funding courses suggests that Nvidia ___.",
-          o:["invested in people, not only in technology","had too many employees","wanted to become a university"],
+          o:["invested in people, not only in technology","had more employees than it really needed","planned to open its own university"],
           a:0,
           why:{pt:"Investiu em pessoas também.", en:"It invested in people too."}
         },
         {
           q:"The final sentence suggests Nvidia's position is strong because ___.",
-          o:["its software ecosystem is hard to replace","it has no competitors","its chips are the cheapest"],
+          o:["its software ecosystem is hard to replace","it has no real competitors in chips","its chips are the cheapest available"],
           a:0,
           why:{pt:"O ecossistema é difícil de substituir.", en:"Its ecosystem is hard to replace."}
         }

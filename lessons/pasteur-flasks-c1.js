@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,37 +111,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the author, the flasks' importance lies mainly in ___.",
-          o:["how precisely they disarmed the opponents' best argument","a completely new observation","their beauty"],
+          o:["how precisely they disarmed the opponents' best argument","an observation that no scientist had ever made before","the elegant shape and beauty of the glassware itself"],
           a:0,
           why:{pt:"Desarmar o melhor argumento oposto.", en:"Disarming the best counterargument."}
         },
         {
           q:"The impasse existed because negative results could be blamed on ___.",
-          o:["the experimental conditions","Pasteur's nationality","the Academy"],
+          o:["the experimental conditions","Pasteur's personal ambitions","the bias of the Academy"],
           a:0,
           why:{pt:"As condições experimentais.", en:"The experimental conditions."}
         },
         {
           q:"The system \"contained its own controls\" because ___.",
-          o:["breaking or tilting the flask produced growth","it had two necks","Pasteur repeated it daily"],
+          o:["breaking or tilting the flask produced growth","each flask had two separate necks","Pasteur repeated the test every day"],
           a:0,
           why:{pt:"Quebrar ou inclinar produzia crescimento.", en:"Breaking or tilting produced growth."}
         },
         {
           q:"Pouchet's hay infusions were problematic because ___.",
-          o:["they contained spores that survive boiling","they were never boiled","they had no nutrients"],
+          o:["they contained spores that survive boiling","they had never been boiled at all","they contained no nutrients for microbes"],
           a:0,
           why:{pt:"Tinham esporos resistentes à fervura.", en:"They had boil-resistant spores."}
         },
         {
           q:"The Academy's commission has been criticized for ___.",
-          o:["not pursuing discrepancies rigorously","rejecting Pasteur","being too slow"],
+          o:["not pursuing discrepancies rigorously","rejecting Pasteur's results outright","taking many years to reach a decision"],
           a:0,
           why:{pt:"Não investigar discrepâncias com rigor.", en:"Not pursuing discrepancies."}
         },
         {
           q:"A \"severe test\" is one whose outcome would be ___ if the hypothesis were false.",
-          o:["genuinely embarrassing","irrelevant","identical"],
+          o:["genuinely embarrassing","of no real interest","exactly the same"],
           a:0,
           why:{pt:"Realmente constrangedor.", en:"Genuinely embarrassing."}
         }

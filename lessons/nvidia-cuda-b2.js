@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -127,25 +127,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Nvidia \"sacrificed short-term margins for long-term reach\" by ___.",
-          o:["making CUDA free and widely available","raising chip prices","stopping gaming products"],
+          o:["making CUDA free and widely available","raising the price of its high-end chips","stopping production of gaming products"],
           a:0,
           why:{pt:"Tornando o CUDA gratuito e amplamente disponível.", en:"Making CUDA free and widely available."}
         },
         {
           q:"Some shareholders saw the CUDA spending as ___.",
-          o:["a distraction from the core business","the main source of revenue","illegal"],
+          o:["a distraction from the core business","the company's main source of revenue","a project that broke competition law"],
           a:0,
           why:{pt:"Distração do negócio principal.", en:"A distraction from the core business."}
         },
         {
           q:"After AlexNet, deep learning research ___.",
-          o:["standardized on Nvidia hardware and software","abandoned GPUs","moved to phones"],
+          o:["standardized on Nvidia hardware and software","moved away from GPUs to other chips","shifted mainly to smartphones"],
           a:0,
           why:{pt:"Padronizou-se em Nvidia.", en:"It standardized on Nvidia."}
         },
         {
           q:"The image of the moat and the castle suggests that Nvidia ___.",
-          o:["built its defense before the market's value was clear","built a real castle","copied its rivals"],
+          o:["built its defense before the market's value was clear","protected its offices with unusual physical security","copied the strategy its main rivals were using"],
           a:0,
           why:{pt:"Construiu a defesa antes de o valor ficar claro.", en:"It built its defense before the value was clear."}
         }

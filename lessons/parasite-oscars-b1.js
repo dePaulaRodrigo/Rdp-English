@@ -226,7 +226,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -237,19 +237,19 @@ Answer: unfair`
       items:[
         {
           q:"The separate foreign-film category suggests that non-English films were ___.",
-          o:["treated as a different group","the most popular","not allowed"],
+          o:["treated as a different group","the most popular with voters","not allowed in any category"],
           a:0,
           why:{pt:"Tratados como um grupo à parte.", en:"Treated as a separate group."}
         },
         {
           q:"The universal theme of inequality probably helped the film ___.",
-          o:["connect with audiences in many countries","win only in Korea","avoid subtitles"],
+          o:["connect with audiences in many countries","win prizes only inside South Korea","avoid the need for subtitles abroad"],
           a:0,
           why:{pt:"Conectar-se com públicos de vários países.", en:"Connect with audiences in many countries."}
         },
         {
           q:"Bong's comment about subtitles was meant to ___.",
-          o:["encourage audiences to try foreign films","criticize Korean films","ask for dubbing"],
+          o:["encourage audiences to try foreign films","criticize the quality of Korean films","ask cinemas to show dubbed versions"],
           a:0,
           why:{pt:"Incentivar o público a experimentar filmes estrangeiros.", en:"Encourage audiences to try foreign films."}
         },

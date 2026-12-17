@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,35 +124,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The tax exemptions \"inverted the usual price relationship\" because EVs became ___.",
-          o:["cheaper to buy than combustion cars","more expensive to run","free"],
+          o:["cheaper to buy than combustion cars","more expensive to run each year","free for some families"],
           a:0,
           why:{pt:"Mais baratos para comprar.", en:"Cheaper to buy."}
         },
         {
           q:"According to the author, local measures mattered mainly because they ___.",
-          o:["signaled that the policy would last","saved a lot of money","replaced taxes"],
+          o:["signaled that the policy would last","saved drivers large sums of money","replaced the national tax measures"],
           a:0,
           why:{pt:"Sinalizavam permanência.", en:"They signaled permanence."}
         },
         {
           q:"Hydropower made the policy environmentally coherent because ___.",
-          o:["each EV delivered close to its full emissions benefit","it was expensive","it reduced car sales"],
+          o:["each EV delivered close to its full emissions benefit","electricity from dams was more expensive than oil","it reduced the total number of cars on the road"],
           a:0,
           why:{pt:"Cada elétrico entregava quase todo o benefício de emissões.", en:"Each EV delivered nearly its full benefit."}
         },
         {
           q:"The challenge in the late phase is to ___.",
-          o:["manage the transition without eroding the tax base","stimulate demand","build more roads"],
+          o:["manage the transition without eroding the tax base","stimulate demand among drivers who still hesitate","build more roads and bridges for the new cars"],
           a:0,
           why:{pt:"Sem corroer a base tributária.", en:"Without eroding the tax base."}
         },
         {
           q:"The lesson is \"double-edged\" because ___.",
-          o:[
-            "the tools that worked are hard for most governments to use",
-            "EVs are dangerous",
-            "Norway regrets the policy"
-          ],
+          o:["the tools that worked are hard for most governments to use","electric cars turned out to be less safe than expected","Norway now regrets having spent so much on the policy"],
           a:0,
           why:{pt:"As alavancas que funcionaram são difíceis de puxar.", en:"The levers that worked are hard to pull."}
         }

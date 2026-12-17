@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -127,25 +127,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the text, the result came mainly from ___.",
-          o:["consistent policies over time","a single law in 2025","a ban on diesel"],
+          o:["consistent policies over time","a single law passed in 2025","a ban on diesel cars"],
           a:0,
           why:{pt:"Coerência das políticas ao longo do tempo.", en:"Policy consistency over time."}
         },
         {
           q:"The fiscal advantages were important because they ___.",
-          o:["closed the price gap with combustion cars","paid for chargers","lowered electricity prices"],
+          o:["closed the price gap with combustion cars","paid for public chargers across the country","made electricity cheaper for households"],
           a:0,
           why:{pt:"Fecharam a diferença de preço.", en:"They closed the price gap."}
         },
         {
           q:"Home charging is easy in Norway because many people ___.",
-          o:["live in detached houses","own two cars","work at home"],
+          o:["live in detached houses","own two cars","work from home"],
           a:0,
           why:{pt:"Moram em casas independentes.", en:"Many live in detached houses."}
         },
         {
           q:"Analysts warn that Norway's model ___.",
-          o:["cannot easily be copied elsewhere","has failed","is too cheap"],
+          o:["cannot easily be copied elsewhere","has largely failed in practice","costs the government too little"],
           a:0,
           why:{pt:"Não é facilmente transferível.", en:"It is not easily transferable."}
         }

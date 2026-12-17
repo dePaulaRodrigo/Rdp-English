@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,7 +119,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The firefighters' decisive stand took place ___.",
-          o:["inside the north bell tower","on the spire","in the crypt"],
+          o:["inside the north bell tower","at the foot of the spire","down in the crypt"],
           a:0,
           why:{pt:"Dentro da torre norte.", en:"Inside the north bell tower."}
         },
@@ -131,19 +131,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The first years of work focused on ___.",
-          o:["making the damaged structure safe","building the spire","opening to tourists"],
+          o:["making the damaged structure safe","building a copy of the old spire","reopening the nave to tourists"],
           a:0,
           why:{pt:"Tornar a estrutura segura.", en:"Making the structure safe."}
         },
         {
           q:"The debate over the spire was settled in favour of ___.",
-          o:["fidelity to its last known state","a contemporary design","no spire"],
+          o:["fidelity to its last known state","a new, contemporary design","leaving the roof without a spire"],
           a:0,
           why:{pt:"Fidelidade ao último estado conhecido.", en:"Fidelity to its last state."}
         },
         {
           q:"The author suggests the project showed that traditional crafts ___.",
-          o:["can still be mobilized at scale","are completely dead","are too expensive"],
+          o:["can still be mobilized at scale","have almost completely died out","cost too much to use today"],
           a:0,
           why:{pt:"Ainda podem ser mobilizados em grande escala.", en:"Can still be mobilized at scale."}
         }

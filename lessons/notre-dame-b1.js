@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -120,29 +120,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The spire had been added ___.",
-          o:["in the nineteenth century","in 1163","in 2019"],
+          o:["in the nineteenth century","in the year 1163","after the fire of 2019"],
           a:0,
           why:{pt:"No século XIX.", en:"In the nineteenth century."}
         },
         {
           q:"Firefighters focused on the bell towers because ___.",
-          o:[
-            "their collapse might have brought down the whole building",
-            "the bells were valuable",
-            "they were made of wood"
-          ],
+          o:["their collapse might have brought down the whole building","the bells were the most valuable objects in the cathedral","the towers were made entirely of old wood"],
           a:0,
           why:{pt:"A queda delas poderia derrubar o prédio todo.", en:"Their collapse could bring down the building."}
         },
         {
           q:"The final decision was to ___.",
-          o:["restore the cathedral to its last known appearance","build a glass roof","leave it in ruins"],
+          o:["restore the cathedral to its last known appearance","build a modern glass roof above the nave","leave the damaged roof as a memorial"],
           a:0,
           why:{pt:"Restaurar a catedral à última aparência conhecida.", en:"Restore its last known appearance."}
         },
         {
           q:"The extra donations were ___.",
-          o:["set aside for further work","returned","lost"],
+          o:["set aside for further work","returned to the donors","spent on other churches"],
           a:0,
           why:{pt:"Reservadas para mais obras.", en:"Set aside for further work."}
         }
