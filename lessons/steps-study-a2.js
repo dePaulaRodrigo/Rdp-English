@@ -103,32 +103,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The number 10,000 came from ___.",
-          o:["a Japanese step counter in 1965","a Harvard study","the World Health Organization"],
+          o:["a Japanese step counter in 1965","a big study at Harvard University in the 1990s","the WHO"],
           a:0,
           why:{pt:"Um contador de passos japonês de 1965.", en:"A Japanese step counter in 1965."}
         },
         {
           q:"\"Manpo-kei\" means ___.",
-          o:["10,000-steps meter","healthy walking","long life"],
+          o:["10,000-steps meter","walking every day for good health","long life"],
           a:0,
           why:{pt:"Medidor de 10 mil passos.", en:"10,000-steps meter."}
         },
         {
           q:"The women in the study were ___.",
-          o:["about 72 years old on average","about 27 years old","all athletes"],
+          o:["about 72 years old on average","about 27 years old on average, and all students","athletes"],
           a:0,
           why:{pt:"Cerca de 72 anos em média.", en:"About 72 on average."}
         },
         {
           q:"Women who walked about 4,400 steps ___.",
-          o:["lived longer than those who walked 2,700","had no benefit","walked too much"],
+          o:["lived longer than those who walked 2,700","had no benefit compared with women who walked less","walked too much"],
           a:0,
           why:{pt:"Viveram mais do que as que andavam 2.700.", en:"Lived longer than those who walked 2,700."}
         },

@@ -97,7 +97,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, the Transformer is now used ___.",
-          o:["for many kinds of data, not only text","only for machine translation tasks","mainly inside Google's own products"],
+          o:["for many kinds of data, not only text","only for translating texts between European languages","Google only"],
           a:0,
           why:{pt:"Imagens, áudio, proteínas e código.", en:"Images, audio, protein structure and code."}
         },
@@ -120,7 +120,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Positional encodings are needed because ___.",
-          o:["attention on its own ignores word order","GPUs cannot store words directly","each head needs its own position"],
+          o:["attention on its own ignores word order","GPUs cannot store words directly, only numbers and images","heads need it"],
           a:0,
           why:{pt:"Sem elas, o mecanismo ignoraria a ordem.", en:"Without them, the mechanism would ignore word order."}
         },

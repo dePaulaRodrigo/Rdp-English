@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -114,19 +114,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Deflection theory claimed that long suspension bridges ___.",
-          o:["could be lighter and more flexible","needed deep trusses","were unsafe"],
+          o:["could be lighter and more flexible","needed deep and heavy trusses to stay safe in the wind","were unsafe"],
           a:0,
           why:{pt:"Pontes longas e pesadas podiam ser mais leves e flexíveis.", en:"Long, heavy bridges could be lighter and more flexible."}
         },
         {
           q:"The theory's weakness was that it ___.",
-          o:["ignored dynamic effects","used too much steel","was never tested"],
+          o:["ignored dynamic effects","used too much steel and made bridges too expensive","was untested"],
           a:0,
           why:{pt:"Tratava bem as cargas estáticas, mas ignorava a dinâmica.", en:"It handled static loads but overlooked dynamics."}
         },
         {
           q:"On the day of the collapse, the deck began to ___.",
-          o:["twist about its centerline","move only vertically","sink slowly"],
+          o:["twist about its centerline","move only up and down, as it had done for months","sink slowly"],
           a:0,
           why:{pt:"Mudou para o modo de torção.", en:"It switched to a torsional mode."}
         },

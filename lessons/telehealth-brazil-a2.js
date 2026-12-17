@@ -102,32 +102,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The first law about online consultations, in 2020, was ___.",
-          o:["only for the pandemic","permanent","only for nurses"],
+          o:["only for the pandemic","permanent, for all doctors and all patients","for nurses"],
           a:0,
           why:{pt:"Era só para a pandemia.", en:"It was only for the pandemic."}
         },
         {
           q:"Law 14,510 was approved in ___.",
-          o:["December 2022","April 2020","January 2020"],
+          o:["December 2022","in April 2020, at the start of the pandemic","January 2020"],
           a:0,
           why:{pt:"Dezembro de 2022.", en:"December 2022."}
         },
         {
           q:"The new law is for ___.",
-          o:["many health professionals","doctors only","hospitals only"],
+          o:["many health professionals","doctors only, and not other professionals","hospitals"],
           a:0,
           why:{pt:"Vale para várias profissões da saúde.", en:"It covers many health professions."}
         },
         {
           q:"The patient can always ___.",
-          o:["ask for an in-person visit","choose the price","refuse to pay"],
+          o:["ask for an in-person visit","choose the price of the consultation","refuse to pay"],
           a:0,
           why:{pt:"Pode pedir atendimento presencial.", en:"They can ask for an in-person visit."}
         },
@@ -140,7 +140,7 @@ Do not change my ideas. My text:
       ]
     },
     {
-      id:"vocabulary",
+      id:"vocabulary", rev:1,
       title:"Words from the Text",
       type:"mc",
       reveal:"end",
@@ -151,25 +151,25 @@ Do not change my ideas. My text:
       items:[
         {
           q:"A paper from a doctor that says which medicine you need is a ___.",
-          o:["prescription","signature","pandemic"],
+          o:["prescription","signature from your employer","pandemic"],
           a:0,
           why:{pt:"Prescription — receita.", en:"Prescription."}
         },
         {
           q:"A doctor who knows a lot about one area is a ___.",
-          o:["specialist","nurse","patient"],
+          o:["specialist","nurse who works in a hospital","patient"],
           a:0,
           why:{pt:"Specialist — especialista.", en:"Specialist."}
         },
         {
           q:"When you meet someone face to face, you see them ___.",
-          o:["in person","online","by phone"],
+          o:["in person","online","on the phone with a nurse"],
           a:0,
           why:{pt:"In person — pessoalmente.", en:"In person."}
         },
         {
           q:"Something that does not end is ___.",
-          o:["permanent","busy","valid"],
+          o:["permanent","busy","valid only for a short time"],
           a:0,
           why:{pt:"Permanent — permanente.", en:"Permanent."}
         },

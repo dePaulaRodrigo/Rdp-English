@@ -96,20 +96,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The paper was ___.",
-          o:["short but very influential","long and unknown","written by one person"],
+          o:["short but very influential","long and almost unknown outside Google","by one person"],
           a:0,
           why:{pt:"Só quinze páginas, mas um dos mais citados.", en:"Only fifteen pages, but one of the most cited."}
         },
         {
           q:"Recurrent networks were slow to train because ___.",
-          o:["each step depended on the previous one","they used too many GPUs","they had no memory"],
+          o:["each step depended on the previous one","they needed far too many GPUs to run at all","no memory"],
           a:0,
           why:{
             pt:"Cada passo dependia do anterior; não dava para paralelizar.",
@@ -124,7 +124,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"In translation tests, the Transformer ___.",
-          o:["beat the best systems and trained faster","was slower but more accurate","only worked in German"],
+          o:["beat the best systems and trained faster","was slower to train but much more accurate","German only"],
           a:0,
           why:{pt:"Superou os melhores sistemas com uma fração do tempo.", en:"It beat the best systems with a fraction of the training time."}
         },
@@ -216,7 +216,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -227,17 +227,13 @@ Answer: unfair`
       items:[
         {
           q:"The title \"Attention Is All You Need\" suggests that the authors ___.",
-          o:["believed attention alone was enough","wanted readers to pay attention","did not use any attention"],
+          o:["believed attention alone was enough","wanted readers to pay close attention to every detail of the paper","used no attention"],
           a:0,
           why:{pt:"Atenção sozinha bastava, sem recorrência.", en:"Attention alone was enough, without recurrence."}
         },
         {
           q:"The connection between the Transformer and GPUs is that ___.",
-          o:[
-            "GPUs are good at doing many calculations at once",
-            "GPUs were invented for Transformers",
-            "Transformers do not need computers"
-          ],
+          o:["GPUs are good at doing many calculations at once","GPUs were invented specially for running Transformers","no computers"],
           a:0,
           why:{pt:"GPUs fazem muitos cálculos ao mesmo tempo.", en:"GPUs do many calculations at the same time."}
         },

@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,7 +117,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first sentence suggests that emergency measures often ___.",
-          o:["continue after the emergency is over","fail quickly","are never used"],
+          o:["continue after the emergency is over","fail quickly because nobody wants to use them","are never used"],
           a:0,
           why:{pt:"Costumam sobreviver às emergências.", en:"They tend to outlive emergencies."}
         },
@@ -129,13 +129,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Before 2020, direct video consultations were ___.",
-          o:["in a regulatory grey area","explicitly allowed","a crime"],
+          o:["in a regulatory grey area","explicitly allowed by the Federal Council of Medicine","a crime"],
           a:0,
           why:{pt:"Zona cinzenta regulatória.", en:"A regulatory grey area."}
         },
         {
           q:"Law 14,510 left the detailed ethical rules to ___.",
-          o:["each professional council","the Ministry of Health","private companies"],
+          o:["each professional council","the Ministry of Health in Brasília","private firms"],
           a:0,
           why:{pt:"Cada conselho profissional.", en:"Each professional council."}
         },

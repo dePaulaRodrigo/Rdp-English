@@ -96,7 +96,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -109,19 +109,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Kanban cards signal ___.",
-          o:["when more parts should be produced or delivered","when workers can rest","when a car is sold"],
+          o:["when more parts should be produced or delivered","when workers can take a short rest during their shift","when a car is sold"],
           a:0,
           why:{pt:"Quando produzir ou entregar mais peças.", en:"When to produce or deliver more parts."}
         },
         {
           q:"With jidoka, machines ___.",
-          o:["stop automatically when something goes wrong","never stop","work without people"],
+          o:["stop automatically when something goes wrong","never stop, even when there is a problem","work alone"],
           a:0,
           why:{pt:"Param sozinhas diante de um problema.", en:"They stop automatically when there is a problem."}
         },
         {
           q:"The term \"lean production\" was popularized by ___.",
-          o:["a book by MIT researchers","Taiichi Ohno's diary","the Japanese government"],
+          o:["a book by MIT researchers","Taiichi Ohno's personal diary, published after his death","the government"],
           a:0,
           why:{pt:"O livro do MIT de 1990.", en:"The 1990 MIT book."}
         },

@@ -93,7 +93,7 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -106,19 +106,19 @@ Do not change my ideas. My text:
         },
         {
           q:"Just-in-time means making only what the customer needs, ___.",
-          o:["only when it is needed","every day","in big quantities"],
+          o:["only when it is needed","every day, whether or not anyone wants it","in big quantities"],
           a:0,
           why:{pt:"Só o necessário, na hora certa.", en:"Only what is needed, when it is needed."}
         },
         {
           q:"Ohno got part of the idea from ___.",
-          o:["American supermarkets","Japanese restaurants","German factories"],
+          o:["American supermarkets","restaurants in Tokyo and other Japanese cities","German factories"],
           a:0,
           why:{pt:"Dos supermercados americanos.", en:"From American supermarkets."}
         },
         {
           q:"At Toyota, any worker can ___.",
-          o:["stop the production line","change the car model","close the factory"],
+          o:["stop the production line","change the car model that the factory is making","close the factory"],
           a:0,
           why:{pt:"Puxar a corda e parar a linha.", en:"Pull a cord and stop the line."}
         },

@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,27 +111,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The American model was unaffordable for Toyota mainly because ___.",
-          o:[
-            "Toyota had little capital and needed many models in small volumes",
-            "Americans refused to sell machines",
-            "Japan banned large factories"
-          ],
+          o:["Toyota had little capital and needed many models in small volumes","American companies refused to sell their machines and tools to Japanese firms","a Japanese ban"],
           a:0,
           why:{pt:"Pouco capital e demanda variada em baixo volume.", en:"Little capital and varied low-volume demand."}
         },
         {
           q:"In a \"pull\" system, ___.",
-          o:[
-            "each process takes what it needs from the previous one",
-            "output is pushed forward regardless of demand",
-            "customers build their own cars"
-          ],
+          o:["each process takes what it needs from the previous one","output is pushed forward to the next process regardless of demand","customers help"],
           a:0,
           why:{pt:"Cada etapa puxa da anterior.", en:"Each process pulls from the one before."}
         },
         {
           q:"The andon cord is valuable because ___.",
-          o:["it prevents defects from spreading","it speeds up the line","it calls the managers to lunch"],
+          o:["it prevents defects from spreading","it makes the whole production line run much faster","it calls managers"],
           a:0,
           why:{pt:"Evita defeitos em milhares de veículos.", en:"It prevents defects in thousands of vehicles."}
         },

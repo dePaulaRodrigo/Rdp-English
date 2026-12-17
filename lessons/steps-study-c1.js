@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,23 +124,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Using accelerometers allowed the study to avoid ___.",
-          o:["the unreliability of self-reported activity","following the women","measuring steps"],
+          o:["the unreliability of self-reported activity","following the women for several years after the measurement","counting steps"],
           a:0,
           why:{pt:"A falta de confiabilidade do autorrelato.", en:"Unreliable self-reports."}
         },
         {
           q:"Stepping intensity ___.",
-          o:["added no clear benefit once volume was controlled for","was the main factor","was not measured"],
+          o:["added no clear benefit once volume was controlled for","was the main factor in living longer for all the women in the study","not measured"],
           a:0,
           why:{pt:"Não acrescentou benefício claro.", en:"Added no clear benefit."}
         },
         {
           q:"Reverse causation is a concern because ___.",
-          o:[
-            "undiagnosed illness can reduce activity and raise mortality",
-            "walking causes illness",
-            "the sample was too large"
-          ],
+          o:["undiagnosed illness can reduce activity and raise mortality","walking a lot can cause illness in older women","the sample was big"],
           a:0,
           why:{pt:"Doenças não diagnosticadas podem reduzir atividade e aumentar mortalidade.", en:"Undiagnosed illness affects both."}
         },

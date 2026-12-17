@@ -102,7 +102,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -113,19 +113,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author's criticism of physics textbooks is that they ___.",
-          o:["misrepresent the cause of the collapse","leave the collapse out completely","use a different film of the bridge"],
+          o:["misrepresent the cause of the collapse","leave the collapse out of their chapters on vibration and waves","use the wrong film"],
           a:0,
           why:{pt:"Apresentam o caso como ressonância, de forma enganosa.", en:"They misleadingly present it as resonance."}
         },
         {
           q:"Tacoma Narrows \"pushed that logic to an extreme\" because ___.",
-          o:["it was far more slender than comparable bridges","its main span was the longest in the world","it was stiffened with unusually deep trusses"],
+          o:["it was far more slender than comparable bridges","its main span was the longest of any bridge in the world in 1940","deep trusses"],
           a:0,
           why:{pt:"Relação altura/vão de cerca de 1:350.", en:"A depth-to-span ratio of about 1:350."}
         },
         {
           q:"The resonance explanation is implausible because ___.",
-          o:["the gusts would have needed an unlikely regularity","the bridge did not have a natural frequency","the wind that day was far too weak to matter"],
+          o:["the gusts would have needed an unlikely regularity","the bridge did not have any natural frequency of vibration at all","weak wind"],
           a:0,
           why:{pt:"As rajadas precisariam de regularidade improvável.", en:"Gusts would have needed an improbable regularity."}
         },

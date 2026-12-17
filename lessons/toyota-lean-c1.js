@@ -99,7 +99,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -110,19 +110,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Toyota could not copy the Fordist model because ___.",
-          o:["its market wanted variety and capital was scarce","Ford refused to share its methods with Japan","Japan had far more workers than it needed"],
+          o:["its market wanted variety and capital was scarce","Ford refused to share its methods with any company in Japan after the war","too many workers"],
           a:0,
           why:{pt:"Mercado de variedade e capital escasso.", en:"A market for variety and scarce capital."}
         },
         {
           q:"The author calls the system's logic \"epistemological\" because ___.",
-          o:["low inventories made problems visible and forced learning","it was developed with the help of philosophers","it paid little attention to workers' knowledge"],
+          o:["low inventories made problems visible and forced learning","it was developed with the help of Japanese philosophers and university professors","it ignored workers"],
           a:0,
           why:{pt:"Estoques baixos revelam problemas.", en:"Low inventories reveal problems."}
         },
         {
           q:"According to the text, many imitators ___.",
-          o:["copied the tools but not the philosophy","improved greatly on Toyota's ideas","rejected lean methods completely"],
+          o:["copied the tools but not the philosophy","improved greatly on Toyota's ideas and methods","rejected lean"],
           a:0,
           why:{pt:"Adotaram as ferramentas e perderam a filosofia.", en:"They adopted the tools and missed the philosophy."}
         },
@@ -134,7 +134,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"After 2011, Toyota ___.",
-          o:["refined just-in-time rather than abandoning it","abandoned just-in-time for large inventories","stopped working with outside suppliers"],
+          o:["refined just-in-time rather than abandoning it","abandoned just-in-time completely in favor of large inventories","dropped suppliers"],
           a:0,
           why:{pt:"Refinou, não abandonou.", en:"It refined it rather than abandoning it."}
         },

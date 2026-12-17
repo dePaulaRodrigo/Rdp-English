@@ -218,7 +218,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -229,13 +229,13 @@ Answer: unfair`
       items:[
         {
           q:"The temperance movement probably liked excursions because they ___.",
-          o:["offered healthy free-time activities","sold cheap drinks to passengers","were too expensive for workers"],
+          o:["offered healthy free-time activities","sold cheap drinks to passengers on the trains","cost too much"],
           a:0,
           why:{pt:"Ofereciam lazer saudável.", en:"Offered healthy leisure."}
         },
         {
           q:"Crowds watching the train suggests that ___.",
-          o:["rail travel was still exciting and new","the train arrived very late","many people disliked Cook's ideas"],
+          o:["rail travel was still exciting and new","the train arrived very late at the station in Loughborough","people disliked Cook"],
           a:0,
           why:{pt:"Viajar de trem ainda era novidade.", en:"Rail travel was still new."}
         },

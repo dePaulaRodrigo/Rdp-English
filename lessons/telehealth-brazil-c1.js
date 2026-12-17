@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,19 +118,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph describes two risks: excessive caution and ___.",
-          o:["excessive permissiveness","excessive cost","excessive technology"],
+          o:["excessive permissiveness","excessive cost for the public health system","technology"],
           a:0,
           why:{pt:"Cautela e permissividade excessivas.", en:"Excessive caution and excessive permissiveness."}
         },
         {
           q:"The emergency law created a \"policy cliff\" because ___.",
-          o:["remote care would lose its legal basis when the emergency ended","the cost of remote care would suddenly rise for the SUS","doctors had refused to offer remote consultations"],
+          o:["remote care would lose its legal basis when the emergency ended","the cost of remote care would suddenly rise for the SUS and for private health plans","doctors refused"],
           a:0,
           why:{pt:"Perderia a base legal com o fim da emergência.", en:"It would lose its legal footing when the emergency ended."}
         },
         {
           q:"The CFM resolution was insufficient on its own because ___.",
-          o:["it could not cover all professions and the public system","it was later declared illegal by the courts","it banned direct remote consultations"],
+          o:["it could not cover all professions and the public system","it was later declared illegal by the courts after complaints from patients","it banned telemedicine"],
           a:0,
           why:{pt:"Uma resolução não resolve questões de várias profissões e do SUS.", en:"It could not settle multi-profession and SUS questions."}
         },
