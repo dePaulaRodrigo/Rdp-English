@@ -242,3 +242,19 @@ group by inicial, atual order by inicial, atual;
 
 revoke all on all tables in schema estatisticas from public, anon, authenticated;
 revoke all on all functions in schema estatisticas from public, anon, authenticated;
+
+-- Teste de nivelamento: acerto de cada item, por bloco (A1–C1). Só julga itens com 20 respostas ou mais. (17/12/2026)
+create or replace view estatisticas.nivelamento_itens as
+with r as (
+  select exercise as bloco, item, sum(n) as respostas, sum(n) filter (where ok = 1) as acertos
+  from public.stats_daily where kind = 'answer' and lesson = 'placement'
+  group by exercise, item)
+select bloco, item, respostas, coalesce(acertos, 0) as acertos,
+       round(100.0 * coalesce(acertos, 0) / nullif(respostas, 0)) as acerto_pct,
+       case when respostas < 20 then 'poucos dados'
+            when 100.0 * coalesce(acertos, 0) / respostas >= 90 then 'fácil demais para o bloco'
+            when 100.0 * coalesce(acertos, 0) / respostas < 25 then 'difícil demais (ou com erro)'
+            else 'ok' end as avaliacao
+from r
+order by array_position(array['A1','A2','B1','B2','C1'], bloco), item;
+revoke all on estatisticas.nivelamento_itens from public, anon, authenticated;

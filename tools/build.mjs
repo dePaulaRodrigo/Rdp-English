@@ -218,4 +218,16 @@ for (const g of script) {
 }
 fs.mkdirSync(AUDIO, { recursive: true });
 fs.writeFileSync(path.join(AUDIO, "_roteiro.md"), md);
+/* Versões dos arquivos do site em index.html (?v=hash): o navegador baixa de novo só o que mudou. */
+{
+  const ROOT = path.join(DIR, "..");
+  let html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+  for (const f of ["app.js", "app.css", "theme.js", "curated.js", "lessons/catalog.js"]) {
+    const h = crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
+    const re = new RegExp(`(["'])${f.replace(/[./]/g, m => "\\" + m)}\\?v=[0-9a-z]+\\1`, "g");
+    if (!html.match(re)) throw new Error(`index.html não referencia ${f}?v=`);
+    html = html.replace(re, `$1${f}?v=${h}$1`);
+  }
+  fs.writeFileSync(path.join(ROOT, "index.html"), html);
+}
 console.log(`OK: ${catalog.length} lições, ${catalog.reduce((s, l) => s + l.exercises.length, 0)} exercícios.`);
