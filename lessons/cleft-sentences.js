@@ -130,6 +130,49 @@ en:`
         5:{pt:"A única coisa: all … is (ou what … is).", en:"The only thing: all … is (or what … is)."},
         6:{pt:"The reason … is that.", en:"The reason … is that."},
         7:{pt:"Imperativo enfático: do + verbo.", en:"Emphatic imperative: do + verb."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "[[1]] I need is a vacation.",
+        "It [[2]] my sister who called, not my mom.",
+        "It was in Rome [[3]] they met.",
+        "What I don't understand [[4]] why she left.",
+        "All I want [[5]] to sleep.",
+        "It's not the money [[6]] matters.",
+        "The reason [[7]] I called is to apologize.",
+        "What happened [[8]] that the car broke down."
+      ],
+      answers:{1:["What","All"],2:["was"],3:["that","where"],4:["is"],5:["is"],6:["that","which"],7:["why","that"],8:["was"]},
+      sub:{"1":"cleft","2":"cleft","3":"cleft","4":"cleft","5":"cleft","6":"cleft","7":"cleft","8":"cleft"},
+      why:{
+        1:{pt:"What I need is…", en:"What I need is…"},
+        2:{pt:"It was … who.", en:"It was … who."},
+        3:{pt:"It was + lugar + that.", en:"It was + place + that."},
+        4:{pt:"What … is.", en:"What … is."},
+        5:{pt:"All I want is.", en:"All I want is."},
+        6:{pt:"It's … that.", en:"It's … that."},
+        7:{pt:"The reason why.", en:"The reason why."},
+        8:{pt:"What happened was.", en:"What happened was."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"I need a coffee.", key:{pt:"WHAT", en:"WHAT"}, text:"[[1]] a coffee."},
+        {src:"John broke the window.", key:{pt:"IT", en:"IT"}, text:"[[2]] broke the window."},
+        {src:"They met in Paris.", key:{pt:"IT", en:"IT"}, text:"[[3]] they met."},
+        {src:"I only want peace.", key:{pt:"ALL", en:"ALL"}, text:"[[4]] peace."},
+        {src:"His attitude bothers me.", key:{pt:"WHAT", en:"WHAT"}, text:"[[5]] his attitude."},
+        {src:"O que eu não entendo é por que ela saiu.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["What I need is"],2:["It was John who","It was John that"],3:["It was in Paris that","It was in Paris where"],4:["All I want is"],5:["What bothers me is"],6:["What I don't understand is why she left","What I do not understand is why she left"]},
+      why:{
+        1:{pt:"What I need is.", en:"What I need is."},
+        2:{pt:"It was John who.", en:"It was John who."},
+        3:{pt:"It was in Paris that.", en:"It was in Paris that."},
+        4:{pt:"All I want is.", en:"All I want is."},
+        5:{pt:"What bothers me is.", en:"What bothers me is."},
+        6:{pt:"What … is why.", en:"What … is why."}
       }}
   ]
 });

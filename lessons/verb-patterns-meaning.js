@@ -214,6 +214,49 @@ en:`
         8:{pt:"Want + pessoa + TO.", en:"Want + person + TO."},
         9:{pt:"Would like + pessoa + TO.", en:"Would like + person + TO."},
         10:{pt:"Esforço: try + TO.", en:"Effort: try + TO."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o verbo entre parênteses na forma certa: TO, -ING ou base.", en:"Type the verb in brackets in the right form: TO, -ING or base form."},
+      lines:[
+        "I remember [[1]] the door. I'm sure I did. (lock)",
+        "Remember [[2]] the door when you leave. (lock)",
+        "He stopped [[3]]. He quit for good. (smoke)",
+        "We stopped [[4]] some water. (buy)",
+        "I'll never forget [[5]] the Pope. (meet)",
+        "Try [[6]] the computer off and on again. (turn)",
+        "I saw him [[7]] the street. (cross, a ação inteira)",
+        "She told me [[8]] early. (come)"
+      ],
+      answers:{1:["locking"],2:["to lock"],3:["smoking"],4:["to buy"],5:["meeting"],6:["turning"],7:["cross"],8:["to come"]},
+      sub:{"1":"meaning","2":"meaning","3":"meaning","4":"meaning","5":"meaning","6":"meaning","7":"meaning","8":"meaning"},
+      why:{
+        1:{pt:"Lembrar de algo feito: remember + -ING.", en:"Remember a past action: remember + -ING."},
+        2:{pt:"Lembrar de fazer: remember + TO.", en:"Remember to do: remember + TO."},
+        3:{pt:"Parar uma atividade: stop + -ING.", en:"Stop an activity: stop + -ING."},
+        4:{pt:"Parar para fazer: stop + TO.", en:"Stop in order to: stop + TO."},
+        5:{pt:"Forget + -ING: lembrança do passado.", en:"Forget + -ING: memory of the past."},
+        6:{pt:"Experimentar: try + -ING.", en:"Experiment: try + -ING."},
+        7:{pt:"Sentidos + objeto + base: ação completa.", en:"Senses + object + base: complete action."},
+        8:{pt:"Verbo + pessoa + TO.", en:"Verb + person + TO."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Lembre-se de comprar pão.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eu me lembro de ter visto ele.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ele parou de beber.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Paramos para comer.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Tente reiniciar o computador.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eu ouvi ela cantar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Remember to buy bread","Don't forget to buy bread","Do not forget to buy bread"],2:["I remember seeing him","I remember having seen him"],3:["He stopped drinking","He quit drinking"],4:["We stopped to eat","We stopped to have something to eat"],5:["Try restarting the computer","Try rebooting the computer","Try to restart the computer"],6:["I heard her sing","I heard her singing"]},
+      why:{
+        1:{pt:"Remember + TO.", en:"Remember + TO."},
+        2:{pt:"Remember + -ING.", en:"Remember + -ING."},
+        3:{pt:"Stop + -ING.", en:"Stop + -ING."},
+        4:{pt:"Stop + TO.", en:"Stop + TO."},
+        5:{pt:"Experimentar: try + -ING.", en:"Try + -ING."},
+        6:{pt:"Hear + objeto + base/-ING.", en:"Hear + object + base/-ING."}
       }}
   ]
 });

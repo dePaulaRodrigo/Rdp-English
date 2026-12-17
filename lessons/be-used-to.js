@@ -232,6 +232,49 @@ en:`
         9:{pt:"Processo em andamento: getting used to.", en:"A process in progress: getting used to."},
         10:{pt:"Depois de will: be used to ou get used to.", en:"After will: be used to or get used to."},
         11:{pt:"Costumava: used to + forma base.", en:"Past habit: used to + base form."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I'm used to [[1]] up early. (get)",
+        "She isn't used [[2]] the cold yet.",
+        "You'll soon get used to [[3]] on the left. (drive)",
+        "I [[4]] to smoke, but I quit. (hábito antigo)",
+        "It took me months to [[5]] used to the noise.",
+        "Are you used to [[6]] alone? (live)",
+        "He's [[7]] used to working at night.",
+        "We were used to [[8]] simple food. (eat)"
+      ],
+      answers:{1:["getting"],2:["to"],3:["driving"],4:["used"],5:["get"],6:["living"],7:["getting"],8:["eating"]},
+      sub:{"1":"be used to","2":"be used to","3":"be used to","4":"be used to","5":"be used to","6":"be used to","7":"be used to","8":"be used to"},
+      why:{
+        1:{pt:"Be used to + -ING.", en:"Be used to + -ING."},
+        2:{pt:"Be used to + substantivo.", en:"Be used to + noun."},
+        3:{pt:"Get used to + -ING.", en:"Get used to + -ING."},
+        4:{pt:"Hábito passado: used to + verbo.", en:"Past habit: used to + verb."},
+        5:{pt:"Acostumar-se: get used to.", en:"Get used to."},
+        6:{pt:"Be used to + -ING.", en:"Be used to + -ING."},
+        7:{pt:"Processo: getting used to.", en:"Process: getting used to."},
+        8:{pt:"Were used to + -ING.", en:"Were used to + -ING."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"Working at night isn't strange for me anymore.", key:{pt:"USED", en:"USED"}, text:"I'm [[1]]."},
+        {src:"Living in a big city is still strange for her.", key:{pt:"USED", en:"USED"}, text:"She isn't [[2]]."},
+        {src:"I smoked when I was young, but I don't now.", key:{pt:"USED", en:"USED"}, text:"I [[3]]."},
+        {src:"Estou acostumado com o frio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela está se acostumando a acordar cedo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Você vai se acostumar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["used to working at night"],2:["used to living in a big city","used to living in a big city yet"],3:["used to smoke","used to smoke when I was young"],4:["I am used to the cold","I'm used to the cold"],5:["She is getting used to waking up early","She's getting used to waking up early","She is getting used to getting up early","She's getting used to getting up early"],6:["You'll get used to it","You will get used to it"]},
+      why:{
+        1:{pt:"Be used to + -ING.", en:"Be used to + -ING."},
+        2:{pt:"Isn't used to + -ING.", en:"Isn't used to + -ING."},
+        3:{pt:"Used to + verbo (hábito antigo).", en:"Used to + verb (old habit)."},
+        4:{pt:"Be used to + substantivo.", en:"Be used to + noun."},
+        5:{pt:"Getting used to + -ING.", en:"Getting used to + -ING."},
+        6:{pt:"Get used to it.", en:"Get used to it."}
       }}
   ]
 });

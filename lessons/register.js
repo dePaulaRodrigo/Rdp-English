@@ -255,6 +255,49 @@ en:`
         16:{pt:"Formal de dig (gostar muito) — appreciate.", en:"Formal for dig: appreciate."},
         17:{pt:"Formal de catching (alguém) — seeing.", en:"Formal for catching (someone): seeing."}
       }}
-
+,
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a expressão formal que substitui a informal entre parênteses.", en:"Type the formal phrase that replaces the informal one in brackets."},
+      lines:[
+        "Dear Ms. Costa, I am writing to [[1]] about your services. (ask)",
+        "Please find the report [[2]]. (here's the report)",
+        "I look forward to [[3]] from you. (hope you write back)",
+        "We would like to [[4]] the delay. (sorry for)",
+        "Could you [[5]] the meeting time? (tell me)",
+        "Do not [[6]] to contact me. (feel free)",
+        "Kind [[7]], Rodrigo (bye)",
+        "I would be [[8]] if you could help. (thanks)"
+      ],
+      answers:{1:["inquire","enquire"],2:["attached","enclosed"],3:["hearing"],4:["apologize for","apologise for"],5:["confirm"],6:["hesitate"],7:["regards"],8:["grateful"]},
+      sub:{"1":"register","2":"register","3":"register","4":"register","5":"register","6":"register","7":"register","8":"register"},
+      why:{
+        1:{pt:"Ask → inquire.", en:"Ask → inquire."},
+        2:{pt:"Please find attached.", en:"Please find attached."},
+        3:{pt:"I look forward to hearing from you.", en:"I look forward to hearing from you."},
+        4:{pt:"Sorry for → apologize for.", en:"Sorry for → apologize for."},
+        5:{pt:"Confirm.", en:"Confirm."},
+        6:{pt:"Do not hesitate to.", en:"Do not hesitate to."},
+        7:{pt:"Despedida: Kind regards.", en:"Sign-off: Kind regards."},
+        8:{pt:"I would be grateful if.", en:"I would be grateful if."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase informal em registro formal, usando a palavra em destaque.", en:"Rewrite the informal sentence in a formal register, using the word in bold."},
+      lines:[
+        {src:"Sorry I'm late with the report.", key:{pt:"APOLOGIZE", en:"APOLOGIZE"}, text:"I [[1]] the delay in sending the report."},
+        {src:"Can you send me the price list?", key:{pt:"GRATEFUL", en:"GRATEFUL"}, text:"I would [[2]] send me the price list."},
+        {src:"Here's the contract.", key:{pt:"ATTACHED", en:"ATTACHED"}, text:"Please [[3]]."},
+        {src:"Write back soon!", key:{pt:"FORWARD", en:"FORWARD"}, text:"I [[4]] from you."},
+        {src:"Just call me if you need anything.", key:{pt:"HESITATE", en:"HESITATE"}, text:"Please do not [[5]] if you need anything."},
+        {src:"I want to ask about the job.", key:{pt:"INQUIRE", en:"INQUIRE"}, text:"I am writing to [[6]]."}
+      ],
+      answers:{1:["apologize for","apologise for","would like to apologize for"],2:["be grateful if you could"],3:["find attached the contract","find the contract attached"],4:["look forward to hearing"],5:["hesitate to contact me","hesitate to call me"],6:["inquire about the job","inquire about the position","enquire about the job","enquire about the position"]},
+      why:{
+        1:{pt:"Apologize for.", en:"Apologize for."},
+        2:{pt:"I would be grateful if you could.", en:"I would be grateful if you could."},
+        3:{pt:"Please find attached.", en:"Please find attached."},
+        4:{pt:"Look forward to hearing.", en:"Look forward to hearing."},
+        5:{pt:"Do not hesitate to.", en:"Do not hesitate to."},
+        6:{pt:"Inquire about.", en:"Inquire about."}
+      }}
   ]
 });

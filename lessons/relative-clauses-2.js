@@ -229,6 +229,49 @@ en:`
         6:{pt:"Reduzida ativa: taking (= who is taking).", en:"Reduced active: taking (= who is taking)."},
         7:{pt:"Posse, para coisas: whose.", en:"Possession, for things: whose."},
         8:{pt:"The first + TO.", en:"The first + TO."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o pronome relativo (who, whom, which, whose, where, when).", en:"Type the relative pronoun (who, whom, which, whose, where, when)."},
+      lines:[
+        "My sister, [[1]] lives in Rome, is a chef.",
+        "He failed the test, [[2]] surprised everyone.",
+        "The man to [[3]] I spoke was very kind.",
+        "I have two brothers, both of [[4]] are doctors.",
+        "She bought three dresses, none of [[5]] fit her.",
+        "The company, [[6]] profits fell, closed two stores.",
+        "We visited Ouro Preto, [[7]] my grandparents met.",
+        "I remember 2010, [[8]] we moved to Brazil."
+      ],
+      answers:{1:["who"],2:["which"],3:["whom"],4:["whom"],5:["which"],6:["whose"],7:["where"],8:["when"]},
+      sub:{"1":"non-defining","2":"non-defining","3":"non-defining","4":"non-defining","5":"non-defining","6":"non-defining","7":"non-defining","8":"non-defining"},
+      why:{
+        1:{pt:"Pessoa, com vírgula: who (nunca that).", en:"Person, with commas: who (never that)."},
+        2:{pt:"Comentário sobre a frase inteira: which.", en:"Comment on the whole clause: which."},
+        3:{pt:"Depois de preposição: whom.", en:"After a preposition: whom."},
+        4:{pt:"Quantidade + of whom.", en:"Quantity + of whom."},
+        5:{pt:"Coisas: of which.", en:"Things: of which."},
+        6:{pt:"Whose também para coisas.", en:"Whose also for things."},
+        7:{pt:"Lugar com vírgula: where.", en:"Place with commas: where."},
+        8:{pt:"Tempo com vírgula: when.", en:"Time with commas: when."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Junte as frases com um pronome relativo entre vírgulas.", en:"Join the sentences with a relative pronoun between commas."},
+      lines:[
+        {src:"My boss is very strict. She works in London.", key:{pt:"WHO", en:"WHO"}, text:"My boss, [[1]], is very strict."},
+        {src:"He arrived late. This annoyed the teacher.", key:{pt:"WHICH", en:"WHICH"}, text:"He arrived late, [[2]]."},
+        {src:"I have many friends. Most of them live abroad.", key:{pt:"WHOM", en:"WHOM"}, text:"I have many friends, [[3]]."},
+        {src:"The novel was a success. Its author is Brazilian.", key:{pt:"WHOSE", en:"WHOSE"}, text:"The novel, [[4]], was a success."},
+        {src:"I spoke to a woman. She was the manager.", key:{pt:"WHOM", en:"WHOM"}, text:"The woman to [[5]] was the manager."},
+        {src:"We went to Paraty. We stayed there for a week.", key:{pt:"WHERE", en:"WHERE"}, text:"We went to Paraty, [[6]]."}
+      ],
+      answers:{1:["who works in London"],2:["which annoyed the teacher"],3:["most of whom live abroad"],4:["whose author is Brazilian"],5:["whom I spoke"],6:["where we stayed for a week"]},
+      why:{
+        1:{pt:"Who + frase.", en:"Who + clause."},
+        2:{pt:"Which para a frase inteira.", en:"Which for the whole clause."},
+        3:{pt:"Most of whom.", en:"Most of whom."},
+        4:{pt:"Whose para coisas.", en:"Whose for things."},
+        5:{pt:"Preposição + whom.", en:"Preposition + whom."},
+        6:{pt:"Where para lugar.", en:"Where for places."}
       }}
   ]
 });

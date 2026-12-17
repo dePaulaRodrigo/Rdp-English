@@ -129,6 +129,49 @@ en:`
         4:{pt:"Causa, ativo: -ING.", en:"Reason, active: -ING."},
         5:{pt:"Ação anterior: having + particípio.", en:"Earlier action: having + participle."},
         6:{pt:"Ativo (que queira): -ING.", en:"Active (who wants): -ING."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "[[1]] the report, she sent it to her boss. (finish)",
+        "[[2]] down the street, I saw an old friend. (walk)",
+        "[[3]] in 1890, the bridge is still in use. (build)",
+        "Not [[4]] what to say, he stayed quiet. (know)",
+        "The man [[5]] to the manager is my uncle. (talk)",
+        "The books [[6]] on the table are mine. (leave)",
+        "[[7]] by the noise, the baby started crying. (frighten)",
+        "Having [[8]] the movie before, I knew the ending. (see)"
+      ],
+      answers:{1:["Having finished"],2:["Walking"],3:["Built"],4:["knowing"],5:["talking"],6:["left"],7:["Frightened"],8:["seen"]},
+      sub:{"1":"participles","2":"participles","3":"participles","4":"participles","5":"participles","6":"participles","7":"participles","8":"participles"},
+      why:{
+        1:{pt:"Ação anterior: Having + particípio.", en:"Earlier action: Having + participle."},
+        2:{pt:"Ação simultânea: -ING.", en:"Simultaneous action: -ING."},
+        3:{pt:"Sentido passivo: particípio.", en:"Passive meaning: participle."},
+        4:{pt:"Negativa: Not + -ING.", en:"Negative: Not + -ING."},
+        5:{pt:"Oração reduzida: the man (who is) talking.", en:"Reduced clause: the man (who is) talking."},
+        6:{pt:"Sentido passivo: left.", en:"Passive meaning: left."},
+        7:{pt:"Particípio: sentido passivo.", en:"Participle: passive meaning."},
+        8:{pt:"Having + particípio.", en:"Having + participle."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"After she had finished dinner, she went to bed.", key:{pt:"HAVING", en:"HAVING"}, text:"[[1]], she went to bed."},
+        {src:"Because I didn't have money, I stayed home.", key:{pt:"NOT", en:"NOT"}, text:"[[2]], I stayed home."},
+        {src:"The house, which was built in 1900, is a museum.", key:{pt:"BUILT", en:"BUILT"}, text:"The house, [[3]], is a museum."},
+        {src:"The girl who is sitting there is my niece.", key:{pt:"SITTING", en:"SITTING"}, text:"The girl [[4]] is my niece."},
+        {src:"While I was walking home, I found a wallet.", key:{pt:"WALKING", en:"WALKING"}, text:"[[5]], I found a wallet."},
+        {src:"Because he was tired, he went to bed early.", key:{pt:"BEING", en:"BEING"}, text:"[[6]], he went to bed early."}
+      ],
+      answers:{1:["Having finished dinner","Having finished her dinner","Having had dinner"],2:["Not having money","Not having any money","Not having the money"],3:["built in 1900"],4:["sitting there"],5:["Walking home","While walking home"],6:["Being tired"]},
+      why:{
+        1:{pt:"Having + particípio.", en:"Having + participle."},
+        2:{pt:"Not + -ING.", en:"Not + -ING."},
+        3:{pt:"Oração reduzida passiva.", en:"Reduced passive clause."},
+        4:{pt:"Who is + -ING → -ING.", en:"Who is + -ING → -ING."},
+        5:{pt:"Simultânea: -ING.", en:"Simultaneous: -ING."},
+        6:{pt:"Being + adjetivo (causa).", en:"Being + adjective (cause)."}
       }}
   ]
 });

@@ -225,6 +225,49 @@ en:`
         5:{pt:"Have + pessoa + verbo sem TO.", en:"Have + person + verb without TO."},
         6:{pt:"Had to + have (forma base) + objeto + particípio.", en:"Had to + have (base form) + object + participle."},
         7:{pt:"Get + pessoa + TO.", en:"Get + person + TO."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I had my hair [[1]] yesterday. (cut)",
+        "We're getting the house [[2]] next week. (paint)",
+        "She had her phone [[3]] on the bus. (steal)",
+        "You should get your eyes [[4]]. (test)",
+        "I'll have the mechanic [[5]] the brakes. (check)",
+        "Where do you [[6]] your car repaired?",
+        "I need to get this report [[7]] by Friday. (finish)",
+        "We had a new kitchen [[8]] last year. (install)"
+      ],
+      answers:{1:["cut"],2:["painted"],3:["stolen"],4:["tested","checked"],5:["check"],6:["get","have"],7:["finished","done"],8:["installed","put in"]},
+      sub:{"1":"causative","2":"causative","3":"causative","4":"causative","5":"causative","6":"causative","7":"causative","8":"causative"},
+      why:{
+        1:{pt:"Have + objeto + particípio.", en:"Have + object + participle."},
+        2:{pt:"Get + objeto + particípio.", en:"Get + object + participle."},
+        3:{pt:"Algo ruim que aconteceu: had + objeto + particípio.", en:"Something bad that happened: had + object + participle."},
+        4:{pt:"Get + objeto + particípio.", en:"Get + object + participle."},
+        5:{pt:"Com a pessoa: have + pessoa + verbo.", en:"With the person: have + person + verb."},
+        6:{pt:"Pergunta: Where do you get/have … ?", en:"Where do you get/have … ?"},
+        7:{pt:"Get … done: terminar.", en:"Get … done: finish."},
+        8:{pt:"Have + objeto + particípio.", en:"Have + object + participle."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"A mechanic repaired my car.", key:{pt:"HAD", en:"HAD"}, text:"I [[1]]."},
+        {src:"Someone will clean our carpets tomorrow.", key:{pt:"GETTING", en:"GETTING"}, text:"We're [[2]] tomorrow."},
+        {src:"Someone broke into his house last night.", key:{pt:"HAD", en:"HAD"}, text:"He [[3]] last night."},
+        {src:"Vou cortar o cabelo amanhã. (no cabeleireiro)", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Mandei consertar o celular.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ela teve a bolsa roubada.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["had my car repaired","had my car fixed"],2:["getting our carpets cleaned"],3:["had his house broken into"],4:["I'm getting my hair cut tomorrow","I am getting my hair cut tomorrow","I'm having my hair cut tomorrow","I am having my hair cut tomorrow","I'll get my hair cut tomorrow","I will get my hair cut tomorrow","I'm going to get my hair cut tomorrow","I am going to get my hair cut tomorrow","I'm going to have my hair cut tomorrow","I am going to have my hair cut tomorrow"],5:["I had my phone fixed","I got my phone fixed","I had my phone repaired","I got my phone repaired","I had my cell phone fixed"],6:["She had her bag stolen","She had her purse stolen","Her bag was stolen","Her purse was stolen","She got her bag stolen"]},
+      why:{
+        1:{pt:"Have + objeto + particípio.", en:"Have + object + participle."},
+        2:{pt:"Get + objeto + particípio.", en:"Get + object + participle."},
+        3:{pt:"Coisa ruim: had + objeto + particípio.", en:"Bad event: had + object + participle."},
+        4:{pt:"Serviço feito por outro: get/have my hair cut.", en:"Service by someone else: get/have my hair cut."},
+        5:{pt:"Had/got + objeto + particípio.", en:"Had/got + object + participle."},
+        6:{pt:"Had + objeto + particípio.", en:"Had + object + participle."}
       }}
   ]
 });

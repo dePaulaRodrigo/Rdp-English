@@ -227,6 +227,49 @@ en:`
         5:{pt:"WH-word: what.", en:"WH-word: what."},
         6:{pt:"Will → would.", en:"Will → would."},
         7:{pt:"Sim/não: whether (também aceito: if).", en:"Yes/no: whether (also accepted: if)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "\"Are you tired?\" → She asked me [[1]] I was tired.",
+        "\"Where do you live?\" → He asked me where I [[2]].",
+        "\"What time is it?\" → Could you tell me what time [[3]]?",
+        "\"Who called?\" → She asked who [[4]].",
+        "\"Did you see it?\" → He asked if I [[5]] seen it.",
+        "Do you know where the station [[6]]?",
+        "I wonder [[7]] she will come or not.",
+        "She asked [[8]] help. (pediu ajuda)"
+      ],
+      answers:{1:["if","whether"],2:["lived"],3:["it is","it's"],4:["had called","called"],5:["had"],6:["is"],7:["whether","if"],8:["for"]},
+      sub:{"1":"reported questions","2":"reported questions","3":"reported questions","4":"reported questions","5":"reported questions","6":"reported questions","7":"reported questions","8":"reported questions"},
+      why:{
+        1:{pt:"Sim/não: if ou whether.", en:"Yes/no: if or whether."},
+        2:{pt:"Ordem de afirmação e tempo recuado: I lived.", en:"Statement order and backshift: I lived."},
+        3:{pt:"Pergunta indireta: ordem de afirmação (it is).", en:"Indirect question: statement order (it is)."},
+        4:{pt:"Who sujeito: sem inversão.", en:"Who as subject: no inversion."},
+        5:{pt:"Passado → had + particípio.", en:"Past → had + participle."},
+        6:{pt:"Pergunta indireta: is no fim.", en:"Indirect question: is at the end."},
+        7:{pt:"Or not: whether.", en:"Or not: whether."},
+        8:{pt:"Pedir algo: ask for.", en:"Ask for something."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Passe a pergunta para o discurso indireto ou indireto educado.", en:"Turn the question into reported or indirect speech."},
+      lines:[
+        {src:"\"Where are you going?\" she asked me.", key:{pt:"ASKED", en:"ASKED"}, text:"She asked me [[1]]."},
+        {src:"\"Do you like jazz?\" he asked.", key:{pt:"IF", en:"IF"}, text:"He asked [[2]]."},
+        {src:"\"Have you finished?\" the teacher asked us.", key:{pt:"WHETHER", en:"WHETHER"}, text:"The teacher asked us [[3]]."},
+        {src:"Where is the bathroom?", key:{pt:"COULD", en:"COULD"}, text:"Could you tell me [[4]]?"},
+        {src:"What time does the store open?", key:{pt:"KNOW", en:"KNOW"}, text:"Do you [[5]]?"},
+        {src:"Is she coming?", key:{pt:"WONDER", en:"WONDER"}, text:"I [[6]]."}
+      ],
+      answers:{1:["where I was going"],2:["if I liked jazz","whether I liked jazz","me if I liked jazz","me whether I liked jazz"],3:["whether we had finished"],4:["where the bathroom is"],5:["know what time the store opens"],6:["wonder if she is coming","wonder whether she is coming","wonder if she's coming","wonder whether she's coming"]},
+      why:{
+        1:{pt:"Ordem de afirmação; are → was.", en:"Statement order; are → was."},
+        2:{pt:"If + afirmação no passado.", en:"If + statement in the past."},
+        3:{pt:"Whether + had + particípio.", en:"Whether + had + participle."},
+        4:{pt:"Pergunta indireta: the bathroom is.", en:"Indirect: the bathroom is."},
+        5:{pt:"Sem does; opens.", en:"No does; opens."},
+        6:{pt:"Wonder if + afirmação.", en:"Wonder if + statement."}
       }}
   ]
 });

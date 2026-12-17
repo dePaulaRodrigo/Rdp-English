@@ -222,6 +222,49 @@ en:`
         6:{pt:"So + adjetivo + is + sujeito.", en:"So + adjective + is + subject."},
         7:{pt:"Under no circumstances + should (também aceito: must).", en:"Under no circumstances + should (also accepted: must)."},
         8:{pt:"Primeira sem if, no meio da frase: should anyone ask.", en:"First conditional without if, mid-sentence: should anyone ask."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "Never [[1]] I seen such a beautiful place. (have)",
+        "Rarely [[2]] he arrive on time. (do)",
+        "Not only [[3]] she sing, but she also dances.",
+        "[[4]] I known, I would have come. (inversão condicional)",
+        "[[5]] you need help, call me. (formal: if you should)",
+        "Only then [[6]] I realize my mistake.",
+        "Hardly [[7]] we sat down when the phone rang.",
+        "Under no circumstances [[8]] you open this door."
+      ],
+      answers:{1:["have"],2:["does"],3:["does"],4:["Had"],5:["Should"],6:["did"],7:["had"],8:["should","must","can","may"]},
+      sub:{"1":"inversion","2":"inversion","3":"inversion","4":"inversion","5":"inversion","6":"inversion","7":"inversion","8":"inversion"},
+      why:{
+        1:{pt:"Never no início: inversão (have I).", en:"Never at the start: inversion (have I)."},
+        2:{pt:"Rarely + does + sujeito.", en:"Rarely + does + subject."},
+        3:{pt:"Not only + auxiliar + sujeito.", en:"Not only + auxiliary + subject."},
+        4:{pt:"Had I known = If I had known.", en:"Had I known = If I had known."},
+        5:{pt:"Should you need = if you need.", en:"Should you need = if you need."},
+        6:{pt:"Only then + did.", en:"Only then + did."},
+        7:{pt:"Hardly had … when.", en:"Hardly had … when."},
+        8:{pt:"Under no circumstances + modal + sujeito.", en:"Under no circumstances + modal + subject."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"I have never eaten such good food.", key:{pt:"NEVER", en:"NEVER"}, text:"Never [[1]] such good food."},
+        {src:"She rarely complains.", key:{pt:"RARELY", en:"RARELY"}, text:"Rarely [[2]]."},
+        {src:"If I had known, I would have helped.", key:{pt:"HAD", en:"HAD"}, text:"[[3]], I would have helped."},
+        {src:"He is smart, and he is also kind.", key:{pt:"NOT ONLY", en:"NOT ONLY"}, text:"Not only [[4]], but he is also kind."},
+        {src:"If you need anything, call me.", key:{pt:"SHOULD", en:"SHOULD"}, text:"[[5]], call me."},
+        {src:"I only understood later.", key:{pt:"ONLY LATER", en:"ONLY LATER"}, text:"Only later [[6]]."}
+      ],
+      answers:{1:["have I eaten"],2:["does she complain"],3:["Had I known"],4:["is he smart"],5:["Should you need anything"],6:["did I understand"]},
+      why:{
+        1:{pt:"Never + have I.", en:"Never + have I."},
+        2:{pt:"Rarely + does she + verbo.", en:"Rarely + does she + verb."},
+        3:{pt:"Had I known.", en:"Had I known."},
+        4:{pt:"Not only + is he.", en:"Not only + is he."},
+        5:{pt:"Should you need.", en:"Should you need."},
+        6:{pt:"Only later + did I.", en:"Only later + did I."}
       }}
   ]
 });

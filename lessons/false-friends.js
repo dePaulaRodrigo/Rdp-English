@@ -183,6 +183,49 @@ en:`
         8:{pt:"Comparecer — attend. Assist = ajudar.", en:"Be present at: attend. Assist means help."},
         9:{pt:"Fingir — pretend.", en:"Act as if: pretend."},
         10:{pt:"Na verdade — actually. Currently = atualmente.", en:"In fact: actually. Currently means now."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra inglesa certa (cuidado com o falso cognato).", en:"Type the right English word (watch out for the false friend)."},
+      lines:[
+        "I [[1]] to travel in March. (pretendo)",
+        "[[2]], I didn't like the movie. (na verdade)",
+        "She [[3]] works in Lisbon. (atualmente)",
+        "I need to [[4]] the meeting. (prorrogar → adiar)",
+        "He's very [[5]]. He always helps people. (educado, gentil)",
+        "Let's [[6]] the problem at the meeting. (discutir, conversar)",
+        "Please [[7]] me when you arrive. (avise)",
+        "I'm [[8]] to dust. (alérgico)"
+      ],
+      answers:{1:["intend","plan","mean"],2:["Actually","In fact"],3:["currently","now"],4:["postpone","put off","delay"],5:["polite","kind","nice"],6:["discuss","talk about"],7:["let","tell","text","call"],8:["allergic"]},
+      sub:{"1":"false friends","2":"false friends","3":"false friends","4":"false friends","5":"false friends","6":"false friends","7":"false friends","8":"false friends"},
+      why:{
+        1:{pt:"Pretender = intend (pretend = fingir).", en:"Intend (pretend means fake)."},
+        2:{pt:"Na verdade = actually (atualmente = currently).", en:"Actually (currently = atualmente)."},
+        3:{pt:"Atualmente = currently.", en:"Currently."},
+        4:{pt:"Adiar = postpone.", en:"Postpone."},
+        5:{pt:"Educado = polite (educated = instruído).", en:"Polite (educated = schooled)."},
+        6:{pt:"Discutir um assunto = discuss.", en:"Discuss."},
+        7:{pt:"Avisar = let me know (advise = aconselhar).", en:"Let me know (advise = give advice)."},
+        8:{pt:"Allergic to.", en:"Allergic to."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu pretendo estudar fora.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Na verdade, eu sou de Minas.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Atualmente eu moro em Santos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Me avise quando chegar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ele é muito educado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"A reunião foi adiada.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I intend to study abroad","I plan to study abroad","I'm planning to study abroad","I am planning to study abroad"],2:["Actually I'm from Minas","Actually I am from Minas","In fact I'm from Minas","In fact I am from Minas"],3:["I currently live in Santos","Currently I live in Santos","Nowadays I live in Santos","These days I live in Santos","I live in Santos now"],4:["Let me know when you arrive","Let me know when you get there","Let me know when you get here","Tell me when you arrive","Text me when you arrive","Text me when you get there"],5:["He is very polite","He's very polite"],6:["The meeting was postponed","The meeting has been postponed","The meeting was put off","The meeting was pushed back"]},
+      why:{
+        1:{pt:"Pretender = intend / plan.", en:"Intend / plan."},
+        2:{pt:"Actually.", en:"Actually."},
+        3:{pt:"Currently.", en:"Currently."},
+        4:{pt:"Let me know.", en:"Let me know."},
+        5:{pt:"Polite.", en:"Polite."},
+        6:{pt:"Postpone.", en:"Postpone."}
       }}
   ]
 });

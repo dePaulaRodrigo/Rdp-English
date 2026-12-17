@@ -144,6 +144,49 @@ en:`
         3:{pt:"Duração até um momento do passado: had been + -ING.", en:"Duration up to a past moment: had been + -ING."},
         4:{pt:"Negativa: hadn't been + -ING.", en:"Negative: hadn't been + -ING."},
         5:{pt:"Número de vezes: Past Perfect simples.", en:"A number of times: simple Past Perfect."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I had [[1]] waiting for an hour when she arrived.",
+        "They were tired because they had been [[2]] all day. (work)",
+        "How long had you been [[3]] there before you moved? (live)",
+        "Her eyes were red. She had been [[4]]. (cry)",
+        "The ground was wet. It had [[5]] raining.",
+        "We had [[6]] each other for years before we married. (know)",
+        "He had been [[7]] for the company for ten years when he retired. (work)",
+        "She hadn't been [[8]] well, so she stayed home. (feel)"
+      ],
+      answers:{1:["been"],2:["working"],3:["living"],4:["crying"],5:["been"],6:["known"],7:["working"],8:["feeling"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Had been + -ING.", en:"Had been + -ING."},
+        2:{pt:"Causa no passado: had been + -ING.", en:"Past cause: had been + -ING."},
+        3:{pt:"How long had you been + -ING?", en:"How long had you been + -ING?"},
+        4:{pt:"Evidência de atividade anterior.", en:"Evidence of earlier activity."},
+        5:{pt:"Had been + -ING.", en:"Had been + -ING."},
+        6:{pt:"Know é verbo de estado: had known, sem been.", en:"Know is stative: had known, no been."},
+        7:{pt:"Duração até um ponto do passado.", en:"Duration up to a past point."},
+        8:{pt:"Hadn't been + -ING.", en:"Hadn't been + -ING."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"I started waiting at two. She arrived at four.", key:{pt:"BEEN", en:"BEEN"}, text:"When she arrived, I [[1]] for two hours."},
+        {src:"He ran, and then he was out of breath.", key:{pt:"RUNNING", en:"RUNNING"}, text:"He was out of breath because he [[2]]."},
+        {src:"They began dating in 2015 and married in 2020.", key:{pt:"DATING", en:"DATING"}, text:"When they married, they [[3]] for five years."},
+        {src:"Ela estava chorando (antes de eu chegar).", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Fazia horas que estávamos dirigindo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Há quanto tempo vocês estavam esperando?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["had been waiting"],2:["had been running"],3:["had been dating","had been dating each other"],4:["She had been crying"],5:["We had been driving for hours"],6:["How long had you been waiting?"]},
+      why:{
+        1:{pt:"Had been + -ING + for.", en:"Had been + -ING + for."},
+        2:{pt:"Causa: had been + -ING.", en:"Cause: had been + -ING."},
+        3:{pt:"Had been + -ING + for.", en:"Had been + -ING + for."},
+        4:{pt:"Had been + -ING.", en:"Had been + -ING."},
+        5:{pt:"Fazia … que: had been + -ING + for.", en:"Had been + -ING + for."},
+        6:{pt:"How long had you been + -ING?", en:"How long had you been + -ING?"}
       }}
   ]
 });

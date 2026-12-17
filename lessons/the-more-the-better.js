@@ -222,6 +222,49 @@ en:`
         5:{pt:"The more, the merrier.", en:"The more, the merrier."},
         6:{pt:"The + comparativo: the earlier.", en:"The + comparative: the earlier."},
         7:{pt:"The earlier, the better.", en:"The earlier, the better."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "The more you practice, the [[1]] you get. (good)",
+        "The [[2]] the better. (soon)",
+        "The older I get, the [[3]] I understand my parents.",
+        "The [[4]] you eat, the healthier you'll be. (little)",
+        "The more money he makes, the [[5]] he spends.",
+        "The [[6]] people come, the less food we need. (few)",
+        "The harder you work, the [[7]] you'll earn. (much)",
+        "The [[8]], the merrier. (many)"
+      ],
+      answers:{1:["better"],2:["sooner"],3:["more","better"],4:["less"],5:["more"],6:["fewer"],7:["more"],8:["more"]},
+      sub:{"1":"double comparative","2":"double comparative","3":"double comparative","4":"double comparative","5":"double comparative","6":"double comparative","7":"double comparative","8":"double comparative"},
+      why:{
+        1:{pt:"The + comparativo, the + comparativo.", en:"The + comparative, the + comparative."},
+        2:{pt:"Versão curta: the sooner, the better.", en:"Short version: the sooner, the better."},
+        3:{pt:"The more + verbo.", en:"The more + verb."},
+        4:{pt:"Little → less.", en:"Little → less."},
+        5:{pt:"The more … the more.", en:"The more … the more."},
+        6:{pt:"Contável: fewer.", en:"Countable: fewer."},
+        7:{pt:"Much → more.", en:"Much → more."},
+        8:{pt:"Expressão: the more, the merrier.", en:"Expression: the more, the merrier."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"If you study more, you will learn more.", key:{pt:"THE MORE", en:"THE MORE"}, text:"[[1]], the more you learn."},
+        {src:"As it gets darker, it gets colder.", key:{pt:"THE DARKER", en:"THE DARKER"}, text:"[[2]], the colder it gets."},
+        {src:"If we leave early, it will be better.", key:{pt:"SOONER", en:"SOONER"}, text:"The [[3]]."},
+        {src:"Quanto mais, melhor.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Quanto mais cedo, melhor.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Quanto menos você gasta, mais você economiza.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["The more you study"],2:["The darker it gets"],3:["sooner we leave the better","sooner the better"],4:["The more the better","The more the merrier"],5:["The sooner the better","The earlier the better"],6:["The less you spend the more you save"]},
+      why:{
+        1:{pt:"The more + sujeito + verbo.", en:"The more + subject + verb."},
+        2:{pt:"The + comparativo + sujeito + verbo.", en:"The + comparative + subject + verb."},
+        3:{pt:"The sooner, the better.", en:"The sooner, the better."},
+        4:{pt:"The more, the better.", en:"The more, the better."},
+        5:{pt:"The sooner, the better.", en:"The sooner, the better."},
+        6:{pt:"The less … the more.", en:"The less … the more."}
       }}
   ]
 });

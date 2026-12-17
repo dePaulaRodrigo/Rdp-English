@@ -228,6 +228,49 @@ en:`
         6:{pt:"Did + get + particípio.", en:"Did + get + past participle."},
         7:{pt:"Regra geral, tom formal: BE (are given).", en:"General rule, formal tone: BE (are given)."},
         8:{pt:"Fall asleep não é passiva.", en:"Fall asleep is not passive."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "He got [[1]] in the accident. (hurt)",
+        "Did you get [[2]] for the extra hours? (pay)",
+        "My car got [[3]] last night. (steal)",
+        "She didn't get [[4]] to the party. (invite)",
+        "They got [[5]] in Italy. (marry)",
+        "Hurry up and get [[6]]! (dress)",
+        "I'm getting [[7]] of waiting. (tire)",
+        "Be careful or you'll get [[8]]. (lose)"
+      ],
+      answers:{1:["hurt","injured"],2:["paid"],3:["stolen"],4:["invited"],5:["married"],6:["dressed"],7:["tired"],8:["lost"]},
+      sub:{"1":"get passive","2":"get passive","3":"get passive","4":"get passive","5":"get passive","6":"get passive","7":"get passive","8":"get passive"},
+      why:{
+        1:{pt:"Get + particípio: algo que acontece a alguém.", en:"Get + participle: something that happens to someone."},
+        2:{pt:"Pergunta com did: Did you get paid?", en:"Question with did: Did you get paid?"},
+        3:{pt:"Got + particípio.", en:"Got + participle."},
+        4:{pt:"Negativa com didn't.", en:"Negative with didn't."},
+        5:{pt:"Expressão fixa: get married.", en:"Fixed expression: get married."},
+        6:{pt:"Expressão fixa: get dressed.", en:"Fixed expression: get dressed."},
+        7:{pt:"Get tired of.", en:"Get tired of."},
+        8:{pt:"Get lost: perder-se.", en:"Get lost."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"Someone fired him last week.", key:{pt:"GOT", en:"GOT"}, text:"He [[1]] last week."},
+        {src:"Nobody paid us for the work.", key:{pt:"GET", en:"GET"}, text:"We didn't [[2]] for the work."},
+        {src:"Someone damaged the package during delivery.", key:{pt:"GOT", en:"GOT"}, text:"The package [[3]] during delivery."},
+        {src:"Ele foi demitido.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Nós nos perdemos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ela se machucou jogando futebol.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["got fired"],2:["get paid"],3:["got damaged"],4:["He got fired","He was fired"],5:["We got lost"],6:["She got hurt playing soccer","She got hurt playing football","She got injured playing soccer","She hurt herself playing soccer"]},
+      why:{
+        1:{pt:"Get + particípio.", en:"Get + participle."},
+        2:{pt:"Didn't get + particípio.", en:"Didn't get + participle."},
+        3:{pt:"Got + particípio.", en:"Got + participle."},
+        4:{pt:"Got/was fired.", en:"Got/was fired."},
+        5:{pt:"Get lost.", en:"Get lost."},
+        6:{pt:"Get hurt.", en:"Get hurt."}
       }}
   ]
 });

@@ -152,6 +152,49 @@ en:`
         5:{pt:"Por mais que + adjetivo: however.", en:"No matter how + adjective: however."},
         6:{pt:"No matter + WH-word.", en:"No matter + WH-word."},
         7:{pt:"Tanto faz: whatever.", en:"It doesn't matter: whatever."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "[[1]] you do, don't tell her. (seja o que for)",
+        "No matter [[2]] hard I try, I can't do it.",
+        "You can sit [[3]] you like. (onde quiser)",
+        "[[4]] calls, tell them I'm busy. (quem quer que)",
+        "Come [[5]] you want. (quando quiser)",
+        "No matter [[6]] you go, I'll find you.",
+        "Take [[7]] one you prefer. (qualquer um)",
+        "However tired you [[8]], finish your homework. (be)"
+      ],
+      answers:{1:["Whatever","No matter what"],2:["how"],3:["wherever"],4:["Whoever","No matter who"],5:["whenever"],6:["where"],7:["whichever"],8:["are"]},
+      sub:{"1":"ever","2":"ever","3":"ever","4":"ever","5":"ever","6":"ever","7":"ever","8":"ever"},
+      why:{
+        1:{pt:"Whatever = no matter what.", en:"Whatever = no matter what."},
+        2:{pt:"No matter how + adjetivo/advérbio.", en:"No matter how + adjective/adverb."},
+        3:{pt:"Onde quiser: wherever.", en:"Wherever."},
+        4:{pt:"Whoever.", en:"Whoever."},
+        5:{pt:"Whenever.", en:"Whenever."},
+        6:{pt:"No matter where.", en:"No matter where."},
+        7:{pt:"Escolha entre opções: whichever.", en:"Choice between options: whichever."},
+        8:{pt:"However + adjetivo + presente.", en:"However + adjective + present."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"It doesn't matter what you say; I won't change my mind.", key:{pt:"WHATEVER", en:"WHATEVER"}, text:"[[1]], I won't change my mind."},
+        {src:"It doesn't matter how much it costs; I'll buy it.", key:{pt:"MATTER", en:"MATTER"}, text:"No [[2]], I'll buy it."},
+        {src:"I think of you every time I hear this song.", key:{pt:"WHENEVER", en:"WHENEVER"}, text:"I think of you [[3]]."},
+        {src:"Aconteça o que acontecer, eu estarei lá.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Por mais que eu tente, não consigo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Sente onde quiser.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Whatever you say"],2:["matter how much it costs"],3:["whenever I hear this song"],4:["Whatever happens I will be there","No matter what happens I will be there","Whatever happens I'll be there","No matter what happens I'll be there"],5:["No matter how hard I try I can't","No matter how hard I try I cannot","However hard I try I can't","No matter how much I try I can't","However hard I try I cannot","No matter how hard I try I can't do it","No matter how much I try I cannot","No matter how hard I try I cannot do it"],6:["Sit wherever you want","Sit wherever you like","Sit anywhere you want","Sit anywhere you like"]},
+      why:{
+        1:{pt:"Whatever + frase.", en:"Whatever + clause."},
+        2:{pt:"No matter how much.", en:"No matter how much."},
+        3:{pt:"Whenever.", en:"Whenever."},
+        4:{pt:"Whatever happens.", en:"Whatever happens."},
+        5:{pt:"No matter how hard.", en:"No matter how hard."},
+        6:{pt:"Wherever.", en:"Wherever."}
       }}
   ]
 });

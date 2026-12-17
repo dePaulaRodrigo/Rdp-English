@@ -212,6 +212,49 @@ en:`
         4:{pt:"Seis meses depois (passado): would have been.", en:"Six months later (past): would have been."},
         5:{pt:"Característica permanente: weren't.", en:"Permanent trait: weren't."},
         6:{pt:"Condição no passado: had + particípio; resultado today.", en:"Past condition: had + past participle; result today."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "If I had taken that job, I [[1]] in London now. (live)",
+        "If she [[2]] so shy, she would have spoken up. (not / be)",
+        "If I hadn't missed the bus, I [[3]] be here already.",
+        "If he spoke English, he [[4]] have got the job.",
+        "If we had saved money, we [[5]] be so worried now. (not)",
+        "If I [[6]] you, I would have said yes. (be)",
+        "If you had listened, you [[7]] know the answer now.",
+        "If she weren't afraid of flying, she would [[8]] come with us."
+      ],
+      answers:{1:["would be living","would live"],2:["weren't","wasn't","were not","was not"],3:["would"],4:["would","could","might"],5:["wouldn't","would not"],6:["were","was"],7:["would"],8:["have"]},
+      sub:{"1":"mixed","2":"mixed","3":"mixed","4":"mixed","5":"mixed","6":"mixed","7":"mixed","8":"mixed"},
+      why:{
+        1:{pt:"Passado que afeta o presente: would + verbo (agora).", en:"Past affecting the present: would + verb (now)."},
+        2:{pt:"Presente que afeta o passado: if + passado simples.", en:"Present affecting the past: if + past simple."},
+        3:{pt:"Would be (agora).", en:"Would be (now)."},
+        4:{pt:"Would have + particípio (no passado).", en:"Would have + participle (past)."},
+        5:{pt:"Wouldn't be (agora).", en:"Wouldn't be (now)."},
+        6:{pt:"Estado permanente: if I were.", en:"Permanent state: if I were."},
+        7:{pt:"Would know (agora).", en:"Would know (now)."},
+        8:{pt:"Would have come (no passado).", en:"Would have come (past)."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"I didn't study medicine, so I'm not a doctor now.", key:{pt:"IF", en:"IF"}, text:"If I had studied medicine, I [[1]]."},
+        {src:"I'm not good at math, so I didn't become an engineer.", key:{pt:"IF", en:"IF"}, text:"If I [[2]] an engineer."},
+        {src:"He lost his passport, so he isn't on vacation now.", key:{pt:"IF", en:"IF"}, text:"If he hadn't lost his passport, he [[3]]."},
+        {src:"Se eu tivesse aceitado, estaria rico agora.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Se ela não fosse tímida, teria falado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Se eu não tivesse perdido o voo, estaria em casa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["would be a doctor now","would be a doctor"],2:["were good at math I would have become","was good at math I would have become"],3:["would be on vacation now","would be on vacation"],4:["If I had accepted I would be rich now","If I'd accepted I would be rich now","If I had accepted I'd be rich now","I would be rich now if I had accepted"],5:["If she weren't shy she would have spoken","If she wasn't shy she would have spoken","If she were not shy she would have spoken","If she weren't shy she would have said something","If she wasn't shy she would have said something","If she was not shy she would have spoken","If she were not shy she would have said something","If she was not shy she would have said something"],6:["If I hadn't missed the flight I would be home","If I had not missed the flight I would be home","If I hadn't missed the flight I would be at home","If I hadn't missed the flight I'd be home","I would be home if I hadn't missed the flight","If I had not missed the flight I would be at home","If I had not missed the flight I'd be home","I would be home if I had not missed the flight"]},
+      why:{
+        1:{pt:"Passado → presente: would be.", en:"Past → present: would be."},
+        2:{pt:"Presente → passado: were … would have become.", en:"Present → past: were … would have become."},
+        3:{pt:"Would be now.", en:"Would be now."},
+        4:{pt:"Had accepted … would be now.", en:"Had accepted … would be now."},
+        5:{pt:"Weren't … would have spoken.", en:"Weren't … would have spoken."},
+        6:{pt:"Hadn't missed … would be.", en:"Hadn't missed … would be."}
       }}
   ]
 });

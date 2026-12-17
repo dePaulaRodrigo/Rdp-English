@@ -151,6 +151,30 @@ en:`
         6:{pt:"Que poupa — economical.", en:"Saving money: economical."},
         7:{pt:"Firme e respeitoso — assertive.", en:"Firm and respectful: assertive."},
         8:{pt:"Verbo — affect.", en:"Verb: affect."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra certa do par entre parênteses.", en:"Type the right word from the pair in brackets."},
+      lines:[
+        "Can you [[1]] me some money? (lend / borrow)",
+        "Can I [[2]] your pen? (lend / borrow)",
+        "The news had a huge [[3]] on her. (affect / effect)",
+        "The weather can [[4]] your mood. (affect / effect)",
+        "There are [[5]] people here than yesterday. (less / fewer)",
+        "He's very [[6]] with money. Doesn't spend a cent. (thrifty / stingy, negativo)",
+        "She [[7]] me to see a doctor. (advice / advise)",
+        "The school [[8]] gave a speech. (principal / principle)"
+      ],
+      answers:{1:["lend"],2:["borrow"],3:["effect"],4:["affect"],5:["fewer"],6:["stingy","cheap","tight"],7:["advised"],8:["principal"]},
+      sub:{"1":"pairs","2":"pairs","3":"pairs","4":"pairs","5":"pairs","6":"pairs","7":"pairs","8":"pairs"},
+      why:{
+        1:{pt:"Lend = emprestar a alguém.", en:"Lend = give temporarily."},
+        2:{pt:"Borrow = pegar emprestado.", en:"Borrow = take temporarily."},
+        3:{pt:"Substantivo: effect.", en:"Noun: effect."},
+        4:{pt:"Verbo: affect.", en:"Verb: affect."},
+        5:{pt:"Contável: fewer.", en:"Countable: fewer."},
+        6:{pt:"Negativo: stingy.", en:"Negative: stingy."},
+        7:{pt:"Verbo: advise.", en:"Verb: advise."},
+        8:{pt:"Diretor de escola: principal.", en:"Head of a school: principal."}
       }}
   ]
 });

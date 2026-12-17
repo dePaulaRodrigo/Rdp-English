@@ -221,6 +221,49 @@ en:`
         6:{pt:"Finalidade com oração: so that.", en:"Purpose with a clause: so that."},
         7:{pt:"Causa + oração: As (também aceito: Because).", en:"Cause + clause: As (also accepted: Because)."},
         8:{pt:"Já que: since.", en:"Given that: since."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite so, so that, to, in order to, because, because of ou due to.", en:"Type so, so that, to, in order to, because, because of or due to."},
+      lines:[
+        "I left early [[1]] I could catch the train.",
+        "It was late, [[2]] we went home.",
+        "I'm saving money [[3]] buy a car.",
+        "The game was cancelled [[4]] the rain.",
+        "We stayed in [[5]] it was raining.",
+        "She whispered [[6]] not to wake the baby.",
+        "The delay was [[7]] a technical problem.",
+        "Write it down [[8]] you don't forget."
+      ],
+      answers:{1:["so that","so"],2:["so"],3:["to","in order to"],4:["because of","due to"],5:["because","since","as"],6:["so as","in order"],7:["due to","because of"],8:["so that","so"]},
+      sub:{"1":"purpose","2":"purpose","3":"purpose","4":"purpose","5":"purpose","6":"purpose","7":"purpose","8":"purpose"},
+      why:{
+        1:{pt:"Finalidade com sujeito + modal: so that.", en:"Purpose with subject + modal: so that."},
+        2:{pt:"Resultado: so (= então).", en:"Result: so."},
+        3:{pt:"Finalidade + verbo: to.", en:"Purpose + verb: to."},
+        4:{pt:"Causa + substantivo: because of.", en:"Cause + noun: because of."},
+        5:{pt:"Causa + frase: because.", en:"Cause + clause: because."},
+        6:{pt:"Finalidade negativa: so as not to / in order not to.", en:"Negative purpose: so as not to."},
+        7:{pt:"Depois de be: due to.", en:"After be: due to."},
+        8:{pt:"So (that) + frase.", en:"So (that) + clause."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"I took a taxi because I wanted to arrive on time.", key:{pt:"SO THAT", en:"SO THAT"}, text:"I took a taxi [[1]] on time."},
+        {src:"The flight was delayed because the weather was bad.", key:{pt:"BECAUSE OF", en:"BECAUSE OF"}, text:"The flight was delayed [[2]]."},
+        {src:"He studied hard because he wanted to pass.", key:{pt:"TO", en:"TO"}, text:"He studied hard [[3]]."},
+        {src:"Saí cedo para não pegar trânsito.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"O jogo foi cancelado por causa da chuva.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Estava tarde, então fomos para casa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["so that I would arrive","so that I could arrive","so that I'd arrive","so that I arrived"],2:["because of the bad weather","because of bad weather","because of the weather"],3:["to pass","in order to pass","so as to pass"],4:["I left early so as not to get stuck in traffic","I left early to avoid traffic","I left early to avoid the traffic","I left early so that I wouldn't get stuck in traffic","I left early so I wouldn't get stuck in traffic","I left early in order to avoid traffic","I left early in order to avoid the traffic","I left early so that I would not get stuck in traffic","I left early so I would not get stuck in traffic"],5:["The game was cancelled because of the rain","The game was canceled because of the rain","The game was cancelled due to the rain","The game was canceled due to the rain","The game was called off because of the rain"],6:["It was late so we went home"]},
+      why:{
+        1:{pt:"So that + sujeito + would/could.", en:"So that + subject + would/could."},
+        2:{pt:"Because of + substantivo.", en:"Because of + noun."},
+        3:{pt:"To + verbo.", en:"To + verb."},
+        4:{pt:"Para não: so as not to / to avoid.", en:"So as not to / to avoid."},
+        5:{pt:"Because of / due to.", en:"Because of / due to."},
+        6:{pt:"Resultado: so.", en:"Result: so."}
       }}
   ]
 });

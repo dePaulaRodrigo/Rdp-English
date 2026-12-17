@@ -236,6 +236,49 @@ en:`
         6:{pt:"Despite + -ING.", en:"Despite + -ING."},
         7:{pt:"Not only … but also, com inversão.", en:"Not only … but also, with inversion."},
         8:{pt:"Fato: Even though (também aceito: Although).", en:"Fact: Even though (also accepted: Although)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite although, despite, in spite of, even though, even if, however ou whereas.", en:"Type although, despite, in spite of, even though, even if, however or whereas."},
+      lines:[
+        "[[1]] the rain, we went out.",
+        "[[2]] it was raining, we went out.",
+        "I'll go [[3]] it rains. Nothing will stop me.",
+        "She went to work [[4]] she was sick.",
+        "The plan is good. [[5]], it's too expensive.",
+        "He loves the city, [[6]] his wife prefers the countryside.",
+        "[[7]] being tired, he finished the race.",
+        "In spite [[8]] the traffic, we arrived on time."
+      ],
+      answers:{1:["Despite","In spite of"],2:["Although","Even though","Though"],3:["even if"],4:["even though","although","though"],5:["However"],6:["whereas","while","but"],7:["Despite","In spite of"],8:["of"]},
+      sub:{"1":"contrast","2":"contrast","3":"contrast","4":"contrast","5":"contrast","6":"contrast","7":"contrast","8":"contrast"},
+      why:{
+        1:{pt:"Despite + substantivo.", en:"Despite + noun."},
+        2:{pt:"Although + frase.", en:"Although + clause."},
+        3:{pt:"Mesmo que (hipótese): even if.", en:"Even if (hypothetical)."},
+        4:{pt:"Mesmo (fato): even though.", en:"Even though (fact)."},
+        5:{pt:"Contraste entre frases: However, com vírgula.", en:"Contrast between sentences: However, with a comma."},
+        6:{pt:"Comparação contrastiva: whereas.", en:"Contrastive comparison: whereas."},
+        7:{pt:"Despite + -ING.", en:"Despite + -ING."},
+        8:{pt:"In spite of.", en:"In spite of."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"Although it was cold, we swam.", key:{pt:"DESPITE", en:"DESPITE"}, text:"[[1]], we swam."},
+        {src:"Despite his age, he runs marathons.", key:{pt:"ALTHOUGH", en:"ALTHOUGH"}, text:"[[2]], he runs marathons."},
+        {src:"She was tired, but she kept working.", key:{pt:"EVEN THOUGH", en:"EVEN THOUGH"}, text:"[[3]], she kept working."},
+        {src:"Apesar do trânsito, chegamos cedo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Mesmo que você peça, eu não vou.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Apesar de estar doente, ela veio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Despite the cold","Despite it being cold","Despite the fact that it was cold"],2:["Although he is old","Although he's old"],3:["Even though she was tired"],4:["Despite the traffic we arrived early","In spite of the traffic we arrived early","Despite the traffic we got there early","In spite of the traffic we got there early"],5:["Even if you ask I won't go","Even if you ask I will not go","I won't go even if you ask","Even if you ask I'll not go","I will not go even if you ask","I'll not go even if you ask"],6:["Despite being sick she came","In spite of being sick she came","Although she was sick she came","Even though she was sick she came","Despite being ill she came","Although she was ill she came"]},
+      why:{
+        1:{pt:"Despite + substantivo (ou the fact that).", en:"Despite + noun (or the fact that)."},
+        2:{pt:"Although + frase.", en:"Although + clause."},
+        3:{pt:"Even though + frase.", en:"Even though + clause."},
+        4:{pt:"Despite/in spite of + substantivo.", en:"Despite/in spite of + noun."},
+        5:{pt:"Hipótese: even if.", en:"Hypothesis: even if."},
+        6:{pt:"Despite + -ING ou although + frase.", en:"Despite + -ING or although + clause."}
       }}
   ]
 });

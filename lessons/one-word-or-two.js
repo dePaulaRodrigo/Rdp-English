@@ -225,6 +225,30 @@ en:`
         8:{pt:"Comparação: than.", en:"Comparison: than."},
         9:{pt:"Substantivo: login.", en:"Noun: login."},
         10:{pt:"De qualquer forma: Anyway.", en:"In any case: Anyway."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a forma certa: junto ou separado.", en:"Type the right form: one word or two."},
+      lines:[
+        "I'll call you [[1]]. (maybe / may be)",
+        "It [[2]] true. (maybe / may be)",
+        "I go to the gym [[3]]. (everyday / every day)",
+        "These are my [[4]] clothes. (everyday / every day)",
+        "I need to [[5]] early tomorrow. (setup / set up)",
+        "The [[6]] takes ten minutes. (setup / set up)",
+        "Thanks [[7]]! (alot / a lot)",
+        "Please [[8]] in at the front desk. (check)"
+      ],
+      answers:{1:["maybe"],2:["may be"],3:["every day"],4:["everyday"],5:["set up"],6:["setup"],7:["a lot"],8:["check"]},
+      sub:{"1":"one word","2":"one word","3":"one word","4":"one word","5":"one word","6":"one word","7":"one word","8":"one word"},
+      why:{
+        1:{pt:"Talvez (advérbio): maybe.", en:"Perhaps (adverb): maybe."},
+        2:{pt:"Verbo: may be.", en:"Verb: may be."},
+        3:{pt:"Todo dia (advérbio): every day.", en:"Each day (adverb): every day."},
+        4:{pt:"Adjetivo (do dia a dia): everyday.", en:"Adjective: everyday."},
+        5:{pt:"Verbo: separado.", en:"Verb: two words."},
+        6:{pt:"Substantivo: junto.", en:"Noun: one word."},
+        7:{pt:"A lot: sempre separado (alot não existe).", en:"A lot: always two words (alot doesn't exist)."},
+        8:{pt:"Verbo: check in, separado.", en:"Verb: check in, two words."}
       }}
   ]
 });

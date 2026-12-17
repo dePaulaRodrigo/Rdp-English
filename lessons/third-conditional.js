@@ -225,6 +225,49 @@ en:`
         6:{pt:"Without = se não fosse.", en:"Without = if it weren't for."},
         7:{pt:"Otherwise = senão.", en:"Otherwise = if not."},
         8:{pt:"Duas opções + to: whether.", en:"Two options + to: whether."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "If we had left earlier, we [[1]] missed the flight. (not)",
+        "If she [[2]] studied, she would have passed. (have)",
+        "I would have called you if I [[3]] known. (have)",
+        "If you had asked, I [[4]] have helped. (could)",
+        "[[5]] I known, I would have come. (inversão)",
+        "If it hadn't [[6]], we would have gone out. (rain)",
+        "She might have won if she [[7]] trained more. (have)",
+        "What would you have [[8]] if you had lost your job? (do)"
+      ],
+      answers:{1:["wouldn't have","would not have"],2:["had"],3:["had"],4:["could","would","might"],5:["Had"],6:["rained"],7:["had"],8:["done"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Resultado no passado irreal: would have + particípio.", en:"Unreal past result: would have + participle."},
+        2:{pt:"Parte do if: had + particípio.", en:"If clause: had + participle."},
+        3:{pt:"If + had known (nunca would have known).", en:"If + had known (never would have known)."},
+        4:{pt:"Outros modais: could have.", en:"Other modals: could have."},
+        5:{pt:"Inversão formal: Had I known.", en:"Formal inversion: Had I known."},
+        6:{pt:"Hadn't + particípio.", en:"Hadn't + participle."},
+        7:{pt:"If + had + particípio.", en:"If + had + participle."},
+        8:{pt:"Would have + particípio (done).", en:"Would have + participle (done)."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"I didn't know you were sick, so I didn't visit you.", key:{pt:"IF", en:"IF"}, text:"If I [[1]] you."},
+        {src:"We missed the train because we were late.", key:{pt:"IF", en:"IF"}, text:"If we hadn't [[2]] the train."},
+        {src:"If I had known, I would have told you.", key:{pt:"HAD", en:"HAD"}, text:"[[3]] I would have told you."},
+        {src:"Se eu tivesse estudado, teria passado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Se você tivesse me avisado, eu poderia ter ajudado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"O que você teria feito?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["had known you were sick I would have visited","had known that you were sick I would have visited"],2:["been late we wouldn't have missed","been late we would not have missed"],3:["Had I known"],4:["If I had studied I would have passed","If I'd studied I would have passed","If I'd studied I'd have passed","I would have passed if I had studied","If I had studied I'd have passed"],5:["If you had told me I could have helped","If you'd told me I could have helped","If you had warned me I could have helped","If you had let me know I could have helped","I could have helped if you had told me"],6:["What would you have done?","What would you've done"]},
+      why:{
+        1:{pt:"Had known … would have visited.", en:"Had known … would have visited."},
+        2:{pt:"Hadn't been … wouldn't have missed.", en:"Hadn't been … wouldn't have missed."},
+        3:{pt:"Inversão: Had I known.", en:"Inversion: Had I known."},
+        4:{pt:"Had + particípio; would have + particípio.", en:"Had + participle; would have + participle."},
+        5:{pt:"Could have helped.", en:"Could have helped."},
+        6:{pt:"Would you have done.", en:"Would you have done."}
       }}
   ]
 });

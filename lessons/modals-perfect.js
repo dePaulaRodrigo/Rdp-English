@@ -256,6 +256,49 @@ en:`
         7:{pt:"Arrependimento: shouldn't have.", en:"Regret: shouldn't have."},
         8:{pt:"Quase certeza de que não: can't have.", en:"Almost sure it didn't happen: can't have."},
         9:{pt:"Não era necessário estar ali: didn't need to.", en:"It wasn't necessary to be there: didn't need to."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "You should [[1]] told me earlier.",
+        "She must have [[2]] the bus. She's not here. (miss)",
+        "He [[3]] have stolen it. He was with me all day.",
+        "I might have [[4]] my keys at work. (leave)",
+        "You [[5]] have come. We had enough help. (need)",
+        "We could have [[6]] a taxi, but we walked. (take)",
+        "I shouldn't [[7]] eaten so much.",
+        "They [[8]] have arrived by now. It's late."
+      ],
+      answers:{1:["have"],2:["missed"],3:["can't","couldn't","cannot","could not"],4:["left"],5:["needn't","need not","didn't need to","did not need to"],6:["taken"],7:["have"],8:["should","must"]},
+      sub:{"1":"modal perfect","2":"modal perfect","3":"modal perfect","4":"modal perfect","5":"modal perfect","6":"modal perfect","7":"modal perfect","8":"modal perfect"},
+      why:{
+        1:{pt:"Crítica ao passado: should have + particípio.", en:"Criticism: should have + participle."},
+        2:{pt:"Dedução sobre o passado: must have + particípio.", en:"Deduction about the past: must have + participle."},
+        3:{pt:"Impossível no passado: can't have.", en:"Impossible in the past: can't have."},
+        4:{pt:"Possibilidade no passado: might have + particípio.", en:"Past possibility: might have + participle."},
+        5:{pt:"Fez sem precisar: needn't have.", en:"Did it unnecessarily: needn't have."},
+        6:{pt:"Possibilidade não usada: could have + particípio.", en:"Unused possibility: could have + participle."},
+        7:{pt:"Shouldn't have + particípio.", en:"Shouldn't have + participle."},
+        8:{pt:"Expectativa: should have.", en:"Expectation: should have."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"It was a mistake not to bring an umbrella.", key:{pt:"SHOULD", en:"SHOULD"}, text:"I [[1]] an umbrella."},
+        {src:"I'm sure she forgot.", key:{pt:"MUST", en:"MUST"}, text:"She [[2]]."},
+        {src:"It's impossible that he saw us.", key:{pt:"CAN'T", en:"CAN'T"}, text:"He [[3]] us."},
+        {src:"Eu devia ter estudado mais.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela pode ter esquecido.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Você não precisava ter vindo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["should have brought"],2:["must have forgotten"],3:["can't have seen","cannot have seen"],4:["I should have studied more","I should've studied more"],5:["She might have forgotten","She may have forgotten","She could have forgotten","Maybe she forgot"],6:["You needn't have come","You need not have come","You didn't need to come","You didn't have to come","You did not need to come","You did not have to come"]},
+      why:{
+        1:{pt:"Should have + particípio.", en:"Should have + participle."},
+        2:{pt:"Must have + particípio.", en:"Must have + participle."},
+        3:{pt:"Can't have + particípio.", en:"Can't have + participle."},
+        4:{pt:"Devia ter: should have.", en:"Should have."},
+        5:{pt:"Pode ter: might have.", en:"Might have."},
+        6:{pt:"Needn't have + particípio.", en:"Needn't have + participle."}
       }}
   ]
 });

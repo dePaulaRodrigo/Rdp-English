@@ -159,6 +159,49 @@ en:`
         5:{pt:"Dados iniciais pedem cautela — suggest.", en:"Early data calls for a careful claim: suggest."},
         6:{pt:"Tendência — tend to.", en:"Tendency: tend to."},
         7:{pt:"Avaliação geral — overall.", en:"General evaluation: overall."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o conectivo que dá o sentido indicado.", en:"Type the linking word that gives the meaning shown."},
+      lines:[
+        "The hotel was expensive. [[1]], the food was bad. (além disso)",
+        "It was raining. [[2]], the game was cancelled. (portanto)",
+        "The plan is cheap. [[3]], it's risky. (no entanto)",
+        "[[4]], I'd like to thank everyone. (primeiramente)",
+        "Some fruits, [[5]] bananas, are rich in potassium. (como)",
+        "[[6]], the project was a success. (em resumo)",
+        "It [[7]] that the policy failed. (parece, hedging)",
+        "[[8]] the cost, the plan was approved. (apesar de)"
+      ],
+      answers:{1:["Moreover","Furthermore","In addition","Besides","What's more","Also"],2:["Therefore","As a result","Consequently","So","Thus"],3:["However","Nevertheless","Nonetheless","Still"],4:["First","Firstly","First of all","To begin with"],5:["such as","like"],6:["In short","In summary","To sum up","Overall","All in all","In conclusion"],7:["seems","appears"],8:["Despite","In spite of","Notwithstanding"]},
+      sub:{"1":"markers","2":"markers","3":"markers","4":"markers","5":"markers","6":"markers","7":"markers","8":"markers"},
+      why:{
+        1:{pt:"Adição: Moreover / Furthermore.", en:"Addition: Moreover / Furthermore."},
+        2:{pt:"Consequência: Therefore.", en:"Consequence: Therefore."},
+        3:{pt:"Contraste: However.", en:"Contrast: However."},
+        4:{pt:"Ordem: First of all.", en:"Order: First of all."},
+        5:{pt:"Exemplo: such as.", en:"Example: such as."},
+        6:{pt:"Resumo: In short / To sum up.", en:"Summary: In short / To sum up."},
+        7:{pt:"Hedging: It seems that.", en:"Hedging: It seems that."},
+        8:{pt:"Despite + substantivo.", en:"Despite + noun."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"The hotel was cheap. It was also clean.", key:{pt:"MOREOVER", en:"MOREOVER"}, text:"The hotel was cheap. [[1]]."},
+        {src:"It was late, so we went home.", key:{pt:"THEREFORE", en:"THEREFORE"}, text:"It was late. [[2]]."},
+        {src:"Although it was cheap, it was bad.", key:{pt:"HOWEVER", en:"HOWEVER"}, text:"It was cheap. [[3]]."},
+        {src:"Although the weather was bad, we enjoyed it.", key:{pt:"DESPITE", en:"DESPITE"}, text:"[[4]], we enjoyed it."},
+        {src:"Em resumo, foi um sucesso.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Parece que o plano falhou.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Moreover it was clean","Moreover, it was clean"],2:["Therefore we went home"],3:["However it was bad","However it was bad quality"],4:["Despite the bad weather","Despite the weather"],5:["In short it was a success","In summary it was a success","To sum up it was a success","Overall it was a success","All in all it was a success","In conclusion it was a success"],6:["It seems that the plan failed","It seems the plan failed","It appears that the plan failed","It appears the plan failed","The plan seems to have failed"]},
+      why:{
+        1:{pt:"Moreover, + frase.", en:"Moreover, + clause."},
+        2:{pt:"Therefore, + frase.", en:"Therefore, + clause."},
+        3:{pt:"However, + frase.", en:"However, + clause."},
+        4:{pt:"Despite + substantivo.", en:"Despite + noun."},
+        5:{pt:"In short / To sum up.", en:"In short / To sum up."},
+        6:{pt:"It seems that.", en:"It seems that."}
       }}
   ]
 });

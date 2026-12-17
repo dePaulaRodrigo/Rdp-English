@@ -188,6 +188,49 @@ en:`
         6:{pt:"Tomar uma decisão — make a decision (ou reach a decision).", en:"Decision takes make (or reach)."},
         7:{pt:"Preços são altos — high.", en:"Prices are high."},
         8:{pt:"Prestar atenção — pay attention.", en:"Attention takes pay."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o verbo, adjetivo ou advérbio que forma a combinação natural.", en:"Type the verb, adjective or adverb that makes the natural combination."},
+      lines:[
+        "Can you [[1]] me a favor? (fazer)",
+        "We need to [[2]] a decision today. (tomar)",
+        "It was raining [[3]] all night. (forte)",
+        "She [[4]] a photo of the sunset. (tirou)",
+        "I'm [[5]] aware of the problem. (totalmente)",
+        "He [[6]] a mistake in the report. (cometeu)",
+        "There was [[7]] traffic on the way. (muito)",
+        "Let's [[8]] a break. (fazer)"
+      ],
+      answers:{1:["do"],2:["make","reach"],3:["heavily","hard"],4:["took"],5:["fully","well","perfectly","acutely"],6:["made"],7:["heavy"],8:["take","have"]},
+      sub:{"1":"collocations","2":"collocations","3":"collocations","4":"collocations","5":"collocations","6":"collocations","7":"collocations","8":"collocations"},
+      why:{
+        1:{pt:"Do someone a favor.", en:"Do someone a favor."},
+        2:{pt:"Make a decision.", en:"Make a decision."},
+        3:{pt:"Heavy rain / rain heavily.", en:"Heavy rain / rain heavily."},
+        4:{pt:"Take a photo.", en:"Take a photo."},
+        5:{pt:"Fully aware.", en:"Fully aware."},
+        6:{pt:"Make a mistake.", en:"Make a mistake."},
+        7:{pt:"Heavy traffic.", en:"Heavy traffic."},
+        8:{pt:"Take a break.", en:"Take a break."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Ela tomou uma decisão difícil.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Você pode me fazer um favor?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Choveu forte ontem.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Ele fez um grande esforço.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Vamos fazer uma pausa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ela prestou atenção.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["She made a difficult decision","She made a tough decision","She made a hard decision"],2:["Can you do me a favor?","Could you do me a favor?"],3:["It rained heavily yesterday","It rained hard yesterday","There was heavy rain yesterday"],4:["He made a great effort","He made a big effort","He made a huge effort"],5:["Let's take a break","Let's have a break"],6:["She paid attention"]},
+      why:{
+        1:{pt:"Make a decision.", en:"Make a decision."},
+        2:{pt:"Do a favor.", en:"Do a favor."},
+        3:{pt:"Rain heavily / heavy rain.", en:"Rain heavily / heavy rain."},
+        4:{pt:"Make an effort.", en:"Make an effort."},
+        5:{pt:"Take a break.", en:"Take a break."},
+        6:{pt:"Pay attention.", en:"Pay attention."}
       }}
   ]
 });

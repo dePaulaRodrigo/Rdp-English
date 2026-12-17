@@ -136,6 +136,49 @@ en:`
         4:{pt:"Negativa: not + forma base.", en:"Negative: not + base form."},
         5:{pt:"Expressão fixa: if need be.", en:"Fixed expression: if need be."},
         6:{pt:"Depois de it is essential that: forma base, sem S.", en:"After it is essential that: base form, no S."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "The doctor recommended that he [[1]] more. (rest)",
+        "It's essential that she [[2]] on time. (be)",
+        "They insisted that the report [[3]] finished by May. (be)",
+        "I suggest that he [[4]] a lawyer. (call)",
+        "It's important that you [[5]] be late. (not)",
+        "God [[6]] you! (bless)",
+        "If I [[7]] you, I'd accept. (be)",
+        "[[8]] it may, we have to try. (be)"
+      ],
+      answers:{1:["rest"],2:["be"],3:["be"],4:["call"],5:["not"],6:["bless"],7:["were"],8:["Be that as","Be that as it"]},
+      sub:{"1":"subjunctive","2":"subjunctive","3":"subjunctive","4":"subjunctive","5":"subjunctive","6":"subjunctive","7":"subjunctive","8":"subjunctive"},
+      why:{
+        1:{pt:"Recommend that + verbo na base.", en:"Recommend that + base verb."},
+        2:{pt:"Essential that + be.", en:"Essential that + be."},
+        3:{pt:"Insist that + be.", en:"Insist that + be."},
+        4:{pt:"Suggest that + base (sem S).", en:"Suggest that + base (no S)."},
+        5:{pt:"Negativa: that you not be.", en:"Negative: that you not be."},
+        6:{pt:"Expressão fixa: God bless you.", en:"Fixed expression: God bless you."},
+        7:{pt:"If I were you.", en:"If I were you."},
+        8:{pt:"Expressão: Be that as it may.", en:"Expression: Be that as it may."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"\"You should rest,\" the doctor told him.", key:{pt:"RECOMMENDED", en:"RECOMMENDED"}, text:"The doctor [[1]]."},
+        {src:"\"Arrive early,\" they told us. It was essential.", key:{pt:"ESSENTIAL", en:"ESSENTIAL"}, text:"It was [[2]] early."},
+        {src:"She said he must pay immediately.", key:{pt:"INSISTED", en:"INSISTED"}, text:"She [[3]] immediately."},
+        {src:"\"Why don't you call a lawyer?\" I said to her.", key:{pt:"SUGGESTED", en:"SUGGESTED"}, text:"I [[4]] a lawyer."},
+        {src:"É fundamental que ele esteja presente.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Deus te abençoe.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["recommended that he rest","recommended he rest"],2:["essential that we arrive","essential that we arrived","essential for us to arrive"],3:["insisted that he pay","insisted he pay"],4:["suggested that she call","suggested she call","suggested that she should call","suggested calling"],5:["It is essential that he be present","It is essential that he be there","It is crucial that he be present","It is vital that he be present","It's essential that he be present","It's essential that he be there","It's crucial that he be present","It's vital that he be present"],6:["God bless you","May God bless you"]},
+      why:{
+        1:{pt:"Recommended that + base.", en:"Recommended that + base."},
+        2:{pt:"Essential that + base.", en:"Essential that + base."},
+        3:{pt:"Insisted that + base.", en:"Insisted that + base."},
+        4:{pt:"Suggested that + base.", en:"Suggested that + base."},
+        5:{pt:"Essential that he be.", en:"Essential that he be."},
+        6:{pt:"God bless you.", en:"God bless you."}
       }}
   ]
 });

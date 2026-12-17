@@ -231,6 +231,49 @@ en:`
         6:{pt:"I'd rather + pessoa + passado.", en:"I'd rather + person + past."},
         7:{pt:"It's time + passado (set não muda).", en:"It's time + past (set doesn't change)."},
         8:{pt:"Presente irreal: were.", en:"Unreal present: were."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I wish I [[1]] how to drive. (know)",
+        "I wish I [[2]] taller. (be)",
+        "I wish I [[3]] said that. (not)",
+        "I wish you [[4]] stop interrupting me!",
+        "If [[5]] I had more time!",
+        "I hope you [[6]] a great trip. (have)",
+        "She wishes she [[7]] gone to the party. (have)",
+        "It's time we [[8]] home. (go)"
+      ],
+      answers:{1:["knew"],2:["were","was"],3:["hadn't","had not"],4:["would"],5:["only"],6:["have"],7:["had"],8:["went"]},
+      sub:{"1":"wish","2":"wish","3":"wish","4":"wish","5":"wish","6":"wish","7":"wish","8":"wish"},
+      why:{
+        1:{pt:"Desejo sobre o presente: wish + passado.", en:"Wish about the present: wish + past."},
+        2:{pt:"Wish + were.", en:"Wish + were."},
+        3:{pt:"Arrependimento: wish + had(n't) + particípio.", en:"Regret: wish + had(n't) + participle."},
+        4:{pt:"Irritação com o comportamento: wish + would.", en:"Annoyance at behavior: wish + would."},
+        5:{pt:"Quem me dera: if only.", en:"If only."},
+        6:{pt:"Desejo possível: hope + presente.", en:"Realistic wish: hope + present."},
+        7:{pt:"Wish + had + particípio.", en:"Wish + had + participle."},
+        8:{pt:"It's time + passado.", en:"It's time + past."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Complete a segunda frase para que tenha o mesmo sentido da primeira. Use a palavra em destaque.", en:"Complete the second sentence so that it means the same as the first. Use the word in bold."},
+      lines:[
+        {src:"I don't have a car. I'm sad about it.", key:{pt:"WISH", en:"WISH"}, text:"I [[1]]."},
+        {src:"I'm sorry I didn't call her.", key:{pt:"WISH", en:"WISH"}, text:"I [[2]]."},
+        {src:"It's a pity I can't speak French.", key:{pt:"ONLY", en:"ONLY"}, text:"If [[3]]."},
+        {src:"Quem me dera estar de férias!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Espero que você melhore.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Já está na hora de irmos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["wish I had a car"],2:["wish I had called her","wish I'd called her"],3:["only I could speak French"],4:["I wish I were on vacation","I wish I was on vacation","If only I were on vacation","If only I was on vacation","I wish I were on holiday","I wish I was on holiday"],5:["I hope you get better","I hope you feel better","I hope you get well soon","I hope you feel better soon","I hope you get better soon"],6:["It's time we went","It is time we went","It's time for us to go","It is time for us to go","It's time to go"]},
+      why:{
+        1:{pt:"Wish + passado.", en:"Wish + past."},
+        2:{pt:"Wish + had + particípio.", en:"Wish + had + participle."},
+        3:{pt:"If only + could.", en:"If only + could."},
+        4:{pt:"Wish/if only + were.", en:"Wish/if only + were."},
+        5:{pt:"Desejo possível: hope (não wish).", en:"Realistic: hope (not wish)."},
+        6:{pt:"It's time + passado.", en:"It's time + past."}
       }}
   ]
 });
