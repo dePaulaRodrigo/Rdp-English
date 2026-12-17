@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,31 +118,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the first sentence, incumbents usually fail because ___.",
-          o:["their profits blind them to market changes","they stop making money","they grow too fast"],
+          o:["their profits blind them to market changes","they suddenly stop making any money","they grow too fast to manage well"],
           a:0,
           why:{pt:"Os lucros os cegam para as mudanças.", en:"Profits blind them to change."}
         },
         {
           q:"Releasing Office on iOS and Android meant accepting that ___.",
-          o:["Microsoft no longer controlled customers' devices","Windows was dead","Office would be free"],
+          o:["Microsoft no longer controlled customers' devices","Windows would soon stop being sold to customers","Office would be given away free on phones"],
           a:0,
           why:{pt:"A Microsoft não escolhia mais os aparelhos.", en:"Microsoft no longer chose the devices."}
         },
         {
           q:"Renaming \"Windows Azure\" signaled that ___.",
-          o:["the cloud was no longer tied to Windows","Azure was closing","Linux was banned"],
+          o:["the cloud was no longer tied to Windows","the Azure service was about to close","Linux could not be used on Azure"],
           a:0,
           why:{pt:"A nuvem não dependia mais do Windows.", en:"The cloud was no longer tied to Windows."}
         },
         {
           q:"Recurring revenue rewards ___.",
-          o:["continuous improvement","periodic launches","one-off sales"],
+          o:["continuous improvement","big launches every few years","one-off sales to customers"],
           a:0,
           why:{pt:"Melhoria contínua.", en:"Continuous improvement."}
         },
         {
           q:"The last sentence questions whether ___.",
-          o:["other companies can copy the turnaround","Microsoft is really valuable","culture matters"],
+          o:["other companies can copy the turnaround","Microsoft is really worth so much","culture matters in large companies"],
           a:0,
           why:{pt:"Se outras empresas podem copiar a virada.", en:"Whether others can copy it."}
         }

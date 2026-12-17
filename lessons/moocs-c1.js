@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,13 +119,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author describes a recurring pattern in which innovations are ___.",
-          o:["first hailed as revolutions, then found more modest","immediately rejected","never studied"],
+          o:["first hailed as revolutions, then found more modest","rejected at first, then slowly accepted by everyone","adopted quietly, without much attention from the press"],
           a:0,
           why:{pt:"Primeiro aclamadas, depois vistas como modestas.", en:"First hailed, then found modest."}
         },
         {
           q:"The MOOC thesis held that instruction has ___.",
-          o:["near-zero marginal cost once recorded","very high fixed costs","no value online"],
+          o:["near-zero marginal cost once recorded","very high fixed costs for each new student","little real value when delivered online"],
           a:0,
           why:{pt:"Custo marginal quase zero depois de gravada.", en:"Near-zero marginal cost once recorded."}
         },
@@ -137,7 +137,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The format worked poorly for disadvantaged learners because it presupposes ___.",
-          o:["self-discipline, connectivity and preparation","high fees","physical attendance"],
+          o:["self-discipline, connectivity and preparation","the ability to pay high fees","regular attendance on campus"],
           a:0,
           why:{pt:"Autodisciplina, conectividade e preparo.", en:"Self-discipline, connectivity and preparation."}
         },
@@ -149,7 +149,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author's methodological lesson is to judge technologies by ___.",
-          o:["who learns, how much and at what cost","how many people they reach","how famous they become"],
+          o:["who learns, how much and at what cost","how many people register for them","how much attention they get in the press"],
           a:0,
           why:{pt:"Quem aprende, quanto e a que custo.", en:"Who learns, how much and at what cost."}
         }

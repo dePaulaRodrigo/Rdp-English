@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,13 +115,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The fire happened ___ after the museum's 200th anniversary.",
-          o:["about three months","ten years","one day"],
+          o:["about three months","nearly ten years","the very next day"],
           a:0,
           why:{pt:"Cerca de três meses depois.", en:"About three months after."}
         },
         {
           q:"The museum's holdings included ___.",
-          o:["recordings of languages no longer spoken","modern cars","only paintings"],
+          o:["recordings of languages no longer spoken","a large collection of modern cars","paintings and nothing else"],
           a:0,
           why:{pt:"Gravações de línguas extintas.", en:"Recordings of extinct languages."}
         },
@@ -133,13 +133,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The fire led to soul-searching about ___.",
-          o:["years of underfunding and poor maintenance","too many visitors","a lack of guards"],
+          o:["years of underfunding and poor maintenance","the very large number of daily visitors","a shortage of guards at night"],
           a:0,
           why:{pt:"Anos de falta de verbas e manutenção.", en:"Underfunding and poor maintenance."}
         },
         {
           q:"The author's final lesson is that a collection's survival depends on ___.",
-          o:["continuous maintenance","its market value","its fame"],
+          o:["continuous maintenance","its value on the market","how famous it is"],
           a:0,
           why:{pt:"Manutenção contínua.", en:"Continuous maintenance."}
         }

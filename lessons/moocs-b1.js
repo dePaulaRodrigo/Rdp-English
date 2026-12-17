@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,13 +235,13 @@ Answer: unfair`
       items:[
         {
           q:"The huge response to the 2011 course showed that ___.",
-          o:["there was strong interest in free online learning","Stanford needed money","AI was unpopular"],
+          o:["there was strong interest in free online learning","Stanford urgently needed to raise more money","very few people were interested in AI then"],
           a:0,
           why:{pt:"Havia grande interesse por ensino on-line gratuito.", en:"There was strong interest in free online learning."}
         },
         {
           q:"The fact that most learners already had degrees suggests that MOOCs ___.",
-          o:["did not reach the people who needed them most","were too easy","were only for children"],
+          o:["did not reach the people who needed them most","were much too easy for most learners","were designed mainly for children"],
           a:0,
           why:{pt:"Não alcançaram quem mais precisava.", en:"They did not reach those who needed them most."}
         },
@@ -253,7 +253,7 @@ Answer: unfair`
         },
         {
           q:"The text's final view of MOOCs is ___.",
-          o:["useful but not revolutionary","a complete failure","a total revolution"],
+          o:["useful but not revolutionary","a complete failure","a true revolution"],
           a:0,
           why:{pt:"Úteis, mas não revolucionários.", en:"Useful but not revolutionary."}
         }

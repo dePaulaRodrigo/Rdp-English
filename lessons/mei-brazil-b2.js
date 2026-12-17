@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,13 +116,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, many workers stayed informal mainly because ___.",
-          o:["formalization was costly and offered little","they wanted to evade taxes","it was illegal to register"],
+          o:["formalization was costly and offered little","most of them simply wanted to avoid paying taxes","the law did not allow them to register at all"],
           a:0,
           why:{pt:"Formalizar era caro e burocrático.", en:"Formalization was costly and bureaucratic."}
         },
         {
           q:"Informality was bad for the state because ___.",
-          o:["it lost revenue and statistical information","it paid too many pensions","it had too many companies"],
+          o:["it lost revenue and statistical information","it had to pay far too many pensions","there were too many small companies"],
           a:0,
           why:{pt:"Perdia receita e visibilidade estatística.", en:"It lost revenue and statistical visibility."}
         },
@@ -134,13 +134,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"A large overshoot of the ceiling can result in ___.",
-          o:["retroactive reclassification and higher taxes","a small fine only","a higher limit"],
+          o:["retroactive reclassification and higher taxes","a small fine, with no other consequence","an automatic increase in the ceiling"],
           a:0,
           why:{pt:"Desenquadramento retroativo.", en:"Retroactive reclassification."}
         },
         {
           q:"Economists criticize the frozen ceiling because ___.",
-          o:["inflation has reduced its real value","it is too generous","it was raised too often"],
+          o:["inflation has reduced its real value","it is far too generous to workers","it has been raised too many times"],
           a:0,
           why:{pt:"A inflação corroeu o teto.", en:"Inflation has eroded it."}
         }

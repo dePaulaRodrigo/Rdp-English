@@ -228,7 +228,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -239,11 +239,7 @@ Answer: unfair`
       items:[
         {
           q:"Nobody explained Miranda's rights, but the paper said he understood them, probably because ___.",
-          o:[
-            "it was a standard form prepared by the police",
-            "Miranda had studied law",
-            "the judge wrote it during the trial"
-          ],
+          o:["it was a standard form prepared by the police","Miranda had studied the law before his arrest","the judge added the sentence during the trial"],
           a:0,
           why:{
             pt:"O texto sugere uma frase pronta no formulário, já que ninguém explicou os direitos.",
@@ -252,11 +248,7 @@ Answer: unfair`
         },
         {
           q:"The Court sees questioning in police custody as a problem because ___.",
-          o:[
-            "the pressure can make people speak against their will",
-            "police officers are always dishonest",
-            "suspects usually lie"
-          ],
+          o:["the pressure can make people speak against their will","police officers in Arizona were known to be dishonest","most suspects lie when they are questioned"],
           a:0,
           why:{pt:"A Corte fala da pressão forte criada pela custódia.", en:"The Court talks about the strong pressure created by custody."}
         },
@@ -268,21 +260,13 @@ Answer: unfair`
         },
         {
           q:"Miranda's second trial shows that ___.",
-          o:[
-            "excluding a confession does not always free the defendant",
-            "the Supreme Court decision was ignored",
-            "Miranda confessed again"
-          ],
+          o:["excluding a confession does not always free the defendant","the Supreme Court's decision was ignored in Arizona","Miranda signed a new confession before his second trial"],
           a:0,
           why:{pt:"Sem a confissão, outras provas bastaram para condená-lo.", en:"Without the confession, other evidence was enough to convict him."}
         },
         {
           q:"According to the last paragraph, Brazil's protection is similar to the American one because ___.",
-          o:[
-            "both guarantee the right to remain silent and to have a lawyer",
-            "both started in 1966",
-            "both come from a court decision"
-          ],
+          o:["both guarantee the right to remain silent and to have a lawyer","both protections were created in the same year, 1966","both come from a decision of each country's supreme court"],
           a:0,
           why:{
             pt:"Os dois sistemas garantem silêncio e advogado; no Brasil, isso vem da Constituição e da lei.",

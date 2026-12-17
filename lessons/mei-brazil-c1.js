@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,33 +116,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The insight behind the MEI is that informality is often ___.",
-          o:["a rational response to high compliance costs","a moral problem","a result of low education"],
+          o:["a rational response to high compliance costs","a moral failing that requires punishment","the result of low levels of education"],
           a:0,
           why:{pt:"Resposta racional ao custo de cumprir as regras.", en:"A rational response to compliance costs."}
         },
         {
           q:"For many MEIs, the decisive benefit is ___.",
-          o:["access to social security","lower prices","free bank accounts"],
+          o:["access to social security","lower prices from suppliers","a free bank account"],
           a:0,
           why:{pt:"A cobertura previdenciária.", en:"Social security coverage."}
         },
         {
           q:"The \"threshold problem\" refers to ___.",
-          o:[
-            "the sudden jump in burden when a business crosses the limit",
-            "the cost of registration",
-            "the number of activities allowed"
-          ],
+          o:["the sudden jump in burden when a business crosses the limit","the time and money needed to register as an MEI","the small number of activities that MEIs may perform"],
           a:0,
           why:{pt:"O salto de carga ao ultrapassar o limite.", en:"The jump in burden when crossing the limit."}
         },
         {
           q:"According to the author, raising the ceiling ___.",
-          o:[
-            "would recreate the discontinuity at a higher level",
-            "would solve the problem completely",
-            "would increase pejotização"
-          ],
+          o:["would recreate the discontinuity at a higher level","would solve the threshold problem for good","would bring pejotização to an end"],
           a:0,
           why:{pt:"O degrau reaparece num nível mais alto.", en:"The discontinuity reappears at a higher level."}
         },
@@ -154,7 +146,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The final sentence suggests that legal categories ___.",
-          o:["can influence behaviour as much as tax rates","are less important than taxes","should be abolished"],
+          o:["can influence behaviour as much as tax rates","matter much less than the level of taxes","should be abolished to simplify the system"],
           a:0,
           why:{pt:"Moldam o comportamento tanto quanto a tributação.", en:"They shape behaviour as much as taxation."}
         }

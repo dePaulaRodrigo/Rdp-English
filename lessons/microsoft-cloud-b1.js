@@ -106,36 +106,32 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"In the early 2010s, Microsoft was ___.",
-          o:["profitable but losing the future","losing money","the leader in smartphones"],
+          o:["profitable but losing the future","losing money every year","the leader in smartphones"],
           a:0,
           why:{pt:"Lucrativa, mas perdendo o futuro.", en:"Profitable but losing the future."}
         },
         {
           q:"Before becoming CEO, Nadella had run ___.",
-          o:["the cloud and enterprise division","the phone division","Nokia"],
+          o:["the cloud and enterprise division","the division that made phones","Nokia's phone business"],
           a:0,
           why:{pt:"A divisão de nuvem e corporativa.", en:"The cloud and enterprise division."}
         },
         {
           q:"\"Mobile first, cloud first\" meant that ___.",
-          o:[
-            "Windows would no longer be the center of everything",
-            "Microsoft would only make phones",
-            "Office would disappear"
-          ],
+          o:["Windows would no longer be the center of everything","Microsoft would stop selling software for computers","Office would no longer be sold to companies"],
           a:0,
           why:{pt:"O Windows deixaria de ser o centro.", en:"Windows would no longer be central."}
         },
         {
           q:"Subscriptions are attractive because they ___.",
-          o:["produce steady, predictable revenue","are free for customers","need no servers"],
+          o:["produce steady, predictable revenue","are free for most customers","need no servers or data centers"],
           a:0,
           why:{pt:"Receita estável e previsível.", en:"Steady, predictable revenue."}
         },

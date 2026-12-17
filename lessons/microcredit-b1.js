@@ -102,26 +102,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Yunus started visiting Jobra because ___.",
-          o:["he felt his theories meant little to the hungry","he wanted to open a bank","the government asked him"],
+          o:["he felt his theories meant little to the hungry","he had already decided to open a bank there","the government had asked him to study it"],
           a:0,
           why:{pt:"Sentia que as teorias pouco significavam diante da fome.", en:"He felt his theories meant little to hungry people."}
         },
         {
           q:"The 42 villagers ___.",
-          o:["all repaid the money","never repaid","repaid half"],
+          o:["all repaid the money","never repaid the loans","repaid only about half"],
           a:0,
           why:{pt:"Todos pagaram.", en:"They all repaid."}
         },
         {
           q:"Instead of collateral, Grameen used ___.",
-          o:["social pressure in groups","houses as guarantees","government money"],
+          o:["social pressure in groups","houses as guarantees","money from the government"],
           a:0,
           why:{pt:"Pressão social nos grupos.", en:"Social pressure in groups."}
         },
@@ -133,7 +133,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The 2015 studies found that microcredit ___.",
-          o:["did not significantly raise average incomes","ended poverty","had no effect at all"],
+          o:["did not significantly raise average incomes","brought poverty to an end in most villages","had no effect of any kind on borrowers"],
           a:0,
           why:{pt:"Não aumentou significativamente a renda média.", en:"It did not significantly raise average incomes."}
         }
@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -230,19 +230,19 @@ Answer: unfair`
       items:[
         {
           q:"The famine in 1974 seems to have ___.",
-          o:["changed Yunus's view of economics","made him leave Bangladesh","closed his university"],
+          o:["changed Yunus's view of economics","made Yunus leave Bangladesh for good","forced his university to close for years"],
           a:0,
           why:{pt:"Ele passou a questionar as próprias teorias.", en:"He began to question his own theories."}
         },
         {
           q:"Group lending works because ___.",
-          o:["members have a reason to make sure others pay","the groups are very rich","banks pay the debts"],
+          o:["members have a reason to make sure others pay","the members of each group are quite wealthy","the bank pays the debts of members who fail"],
           a:0,
           why:{pt:"Os membros se incentivam a pagar.", en:"Members encourage each other to pay."}
         },
         {
           q:"Yunus focused on women because he believed ___.",
-          o:["they used the money for their families","they were better at business","men did not want loans"],
+          o:["they used the money for their families","they were naturally better at business","men did not want to borrow money"],
           a:0,
           why:{pt:"Elas usariam o dinheiro na família.", en:"They would use the money for their families."}
         },

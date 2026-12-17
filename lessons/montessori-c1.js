@@ -102,7 +102,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -113,35 +113,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the author, both canonization and dismissal of Montessori ___.",
-          o:["hide what was truly new in her work","are justified","come from her critics"],
+          o:["hide what was truly new in her work","are both fully justified by the evidence","come mainly from her early critics"],
           a:0,
           why:{pt:"Escondem o que era realmente novo.", en:"They hide what was truly new."}
         },
         {
           q:"Her psychiatric work convinced her that the children's incapacity was largely due to ___.",
-          o:["a lack of suitable stimuli","genetics","bad teachers"],
+          o:["a lack of suitable stimuli","genetic causes","poor teaching"],
           a:0,
           why:{pt:"Falta de estímulos adequados.", en:"A lack of suitable stimuli."}
         },
         {
           q:"What distinguished her approach was mainly ___.",
-          o:["a methodological stance based on observation","one famous material","strict discipline"],
+          o:["a methodological stance based on observation","one famous set of teaching materials","strict discipline in the classroom"],
           a:0,
           why:{pt:"Uma postura metodológica de observação.", en:"An observation-based stance."}
         },
         {
           q:"Kilpatrick criticized the method for ___.",
-          o:["leaving too little room for imaginative play","being too expensive","using too much technology"],
+          o:["leaving too little room for imaginative play","costing too much for ordinary families","relying too heavily on new technology"],
           a:0,
           why:{pt:"Pouco espaço para o brincar imaginativo.", en:"Too little room for imaginative play."}
         },
         {
           q:"Evaluation is difficult partly because ___.",
-          o:[
-            "the name is not legally protected in many countries",
-            "there are no Montessori schools",
-            "children refuse tests"
-          ],
+          o:["the name is not legally protected in many countries","very few Montessori schools exist outside Italy","most children refuse to take part in tests"],
           a:0,
           why:{pt:"O nome não é protegido em muitos países.", en:"The name is not protected in many countries."}
         },

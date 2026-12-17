@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,33 +235,25 @@ Answer: unfair`
       items:[
         {
           q:"People who follow a Mediterranean diet may also differ in other ways, such as ___.",
-          o:["exercise and income","eye color","height only"],
+          o:["exercise and income","the color of their eyes","their age and height only"],
           a:0,
           why:{pt:"Exercício e renda.", en:"Exercise and income."}
         },
         {
           q:"PREDIMED was important because it ___.",
-          o:[
-            "assigned people to diets instead of just observing them",
-            "studied only Keys's family",
-            "had no control group"
-          ],
+          o:["assigned people to diets instead of just observing them","followed Ancel Keys's own family for many decades","included no comparison group in its design"],
           a:0,
           why:{pt:"Alocou pessoas em vez de só observar.", en:"It assigned people instead of just observing."}
         },
         {
           q:"Placing members of the same household together without randomization is a problem because ___.",
-          o:["families share habits, so groups may not be comparable","families eat less","it is illegal"],
+          o:["families share habits, so groups may not be comparable","people who live together usually eat less food","the law did not allow families to take part"],
           a:0,
           why:{pt:"Famílias têm hábitos em comum.", en:"Families share habits."}
         },
         {
           q:"The text suggests that a retraction ___.",
-          o:[
-            "can strengthen trust in how science corrects itself",
-            "always means the research was invented",
-            "proves the diet is harmful"
-          ],
+          o:["can strengthen trust in how science corrects itself","always means that the data were invented","proves that the diet is harmful to health"],
           a:0,
           why:{pt:"Pode reforçar a confiança na autocorreção.", en:"Can show science correcting itself."}
         }

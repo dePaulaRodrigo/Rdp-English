@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,31 +111,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The housing managers' original problem was that children ___.",
-          o:["were damaging the refurbished buildings","could not read","were too many for local schools"],
+          o:["were damaging the refurbished buildings","could not read or write by age six","were too many for the local schools"],
           a:0,
           why:{pt:"Estragavam os prédios reformados.", en:"They were damaging the buildings."}
         },
         {
           q:"Montessori's starting point was ___.",
-          o:["observation rather than theory","government guidelines","traditional textbooks"],
+          o:["observation rather than theory","guidelines from the government","traditional school textbooks"],
           a:0,
           why:{pt:"Observação, não teoria.", en:"Observation, not theory."}
         },
         {
           q:"The cylinder block is an example of material that ___.",
-          o:["corrects the child without the teacher","requires constant explanation","is used only by adults"],
+          o:["corrects the child without the teacher","needs the teacher to explain each step","is meant to be used only by adults"],
           a:0,
           why:{pt:"Corrige sem o professor.", en:"It corrects without the teacher."}
         },
         {
           q:"Mixed-age groups allowed older children to ___.",
-          o:["consolidate knowledge by helping younger ones","skip lessons","teach adults"],
+          o:["consolidate knowledge by helping younger ones","skip the lessons they found too easy","teach the adults who visited the house"],
           a:0,
           why:{pt:"Consolidar conhecimento ajudando os menores.", en:"Consolidate by helping younger ones."}
         },
         {
           q:"The authors of the 2006 study ___.",
-          o:["stressed the need for larger studies","claimed final proof","rejected Montessori"],
+          o:["stressed the need for larger studies","claimed final proof that the method works","concluded that the method does not work"],
           a:0,
           why:{pt:"Ressaltaram a necessidade de estudos maiores.", en:"Stressed the need for larger studies."}
         }

@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,45 +117,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Yunus's \"radical conclusion\" was that the poor ___.",
-          o:[
-            "were excluded by banking practices, not uncreditworthy",
-            "did not need credit",
-            "should save instead of borrowing"
-          ],
+          o:["were excluded by banking practices, not uncreditworthy","did not really need credit to improve their lives","should be encouraged to save rather than borrow"],
           a:0,
           why:{pt:"Eram excluídos pelas práticas bancárias.", en:"They were excluded by banking practices."}
         },
         {
           q:"The phrase \"cause célèbre\" suggests that microfinance became ___.",
-          o:["widely celebrated and promoted","illegal","forgotten"],
+          o:["widely celebrated and promoted","banned in several countries","quickly forgotten by donors"],
           a:0,
           why:{pt:"Amplamente celebrada.", en:"Widely celebrated."}
         },
         {
           q:"Crediamigo adapted the model to ___.",
-          o:["the urban informal economy of the Northeast","rural Bangladesh","large companies"],
+          o:["the urban informal economy of the Northeast","farming communities in rural Bangladesh","the needs of large Brazilian companies"],
           a:0,
           why:{pt:"Economia informal urbana do Nordeste.", en:"The urban informal economy of the Northeast."}
         },
         {
           q:"According to the 2015 evaluations, the people who benefited most were ___.",
-          o:["those who already ran businesses","the poorest households","people without businesses"],
+          o:["those who already ran businesses","the very poorest households","people with no business at all"],
           a:0,
           why:{pt:"Quem já tinha negócio.", en:"Those who already ran businesses."}
         },
         {
           q:"The author's view is that the evidence ___.",
-          o:[
-            "undermines the grand claim, not the idea itself",
-            "proves microcredit is useless",
-            "confirms all the early claims"
-          ],
+          o:["undermines the grand claim, not the idea itself","proves that microcredit has no value at all","confirms nearly all of the early claims"],
           a:0,
           why:{pt:"Mina a grande promessa, não a ideia.", en:"It undermines the grand claim, not the idea."}
         },
         {
           q:"The final lesson is that inflated expectations ___.",
-          o:["can distort how resources are allocated","always help policies","are rare"],
+          o:["can distort how resources are allocated","usually help good policies to spread","are rare in development policy"],
           a:0,
           why:{pt:"Distorcem a alocação de recursos.", en:"They distort resource allocation."}
         }
