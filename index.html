@@ -39,7 +39,7 @@ button{font:inherit;cursor:pointer;color:inherit;-webkit-text-fill-color:current
 :focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 .top{position:sticky;top:0;z-index:20;background:var(--top);color:var(--on-top);border-bottom:1px solid var(--line)}
 .top .in{max-width:820px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
-.brand{white-space:nowrap;font-weight:600;letter-spacing:-.01em;font-size:18px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.brand{border:0;background:none;color:inherit;padding:0;font:inherit;white-space:nowrap;font-weight:600;letter-spacing:-.01em;font-size:18px;cursor:pointer;display:flex;align-items:center;gap:8px}
 .brand .logo{width:30px;height:42px;flex:none;display:block}
 .brand .logo text{font-family:Lexend,system-ui,sans-serif;font-weight:600;font-size:10px}
 .spacer{flex:1}
@@ -389,7 +389,7 @@ h1+.resbar{margin-top:8px}
 </head>
 <body>
 <header class="top"><div class="in">
-  <div class="brand" id="brand"><svg class="logo" viewBox="0 0 30 42" aria-hidden="true"><text x="15" y="9" text-anchor="middle" fill="currentColor">word</text><text x="15" y="19.5" text-anchor="middle" fill="currentColor">word</text><text x="15" y="30" text-anchor="middle" fill="#c98a5e">word</text><text x="15" y="40.5" text-anchor="middle" fill="#c98a5e">word</text></svg><span class="bname">Four Words</span></div>
+  <button class="brand" id="brand" type="button" aria-label="Four Words — início"><svg class="logo" viewBox="0 0 30 42" aria-hidden="true"><text x="15" y="9" text-anchor="middle" fill="currentColor">word</text><text x="15" y="19.5" text-anchor="middle" fill="currentColor">word</text><text x="15" y="30" text-anchor="middle" fill="#c98a5e">word</text><text x="15" y="40.5" text-anchor="middle" fill="#c98a5e">word</text></svg><span class="bname">Four Words</span></button>
   <div class="spacer"></div>
   <button class="codepill" id="codepill" hidden></button>
   <button class="themebtn" id="setBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="setMenu"></button>
@@ -441,7 +441,7 @@ const UI = { pt:{
   daily:"Gramática", dailySub:"A gramática aplicada a situações do dia a dia: família, compras, viagens, restaurantes e planos.",
   sortBy:"Ordenar", sortBook:"Por tópico", sortLevel:"Por nível", otherLevels:"Outros",
   viewBy:"Exibir:", viewList:"Lista", viewCards:"Cartões", levelF:"Nível:", allLevels:"Todos", groupDone:"{d} de {n} concluídas",
-  searchPh:"Buscar lição ou tópico (ex.: passado, did, would)", searchLabel:"Buscar lições", searchClear:"Limpar a busca",
+  searchPh:"Buscar lição ou tópico", searchLabel:"Buscar lições", searchClear:"Limpar a busca",
   searchFound1:"1 lição encontrada.", searchFoundN:"{n} lições encontradas.", searchNone:"Nenhuma lição encontrada para “{q}”.",
   searchTip:"Tente uma palavra só, o nome da estrutura (ex.: present perfect) ou um nível (ex.: B1).", searchNoneLv:"Nenhuma lição neste nível.",
   content:"Conteúdo em inglês", contentSub:"Indicações de conteúdo original em inglês para praticar fora dos exercícios: leitura, áudio e vídeo. Os links levam aos sites oficiais.",
@@ -529,7 +529,7 @@ en:{
   daily:"Grammar", dailySub:"Grammar applied to everyday situations: family, shopping, travel, restaurants and plans.",
   sortBy:"Sort", sortBook:"By topic", sortLevel:"By level", otherLevels:"Other",
   viewBy:"Show:", viewList:"List", viewCards:"Cards", levelF:"Level:", allLevels:"All", groupDone:"{d} of {n} completed",
-  searchPh:"Search for a lesson or topic (e.g. past, did, would)", searchLabel:"Search lessons", searchClear:"Clear the search",
+  searchPh:"Search lessons or topics", searchLabel:"Search lessons", searchClear:"Clear the search",
   searchFound1:"1 lesson found.", searchFoundN:"{n} lessons found.", searchNone:"No lessons found for “{q}”.",
   searchTip:"Try a single word, the name of the structure (e.g. present perfect) or a level (e.g. B1).", searchNoneLv:"No lessons at this level.",
   content:"English content", contentSub:"Original content in English to practice outside the exercises: reading, audio and video. The links go to the official websites.",
@@ -894,7 +894,8 @@ function pushRemote(leaving){
       if(S.hash===hash && S.rev===rev){ S.dirty = false; localPut(hash, S.data, false); }
       warned = false; return true;
     }catch(e){
-      if(!warned){ toast(e.limit ? t("saveRejected") : t("offlineSaved")); warned = true; }
+      const big = e.limit && /tamanho/.test(e.message);
+      if(!warned || big){ toast(e.limit ? t("saveRejected") : t("offlineSaved")); warned = true; }
       return false;
     }finally{ pushing = null; }
   })();
@@ -1760,7 +1761,7 @@ function lessonSeq(l){
 function lessonNav(l, cls){
   const {prev, next} = lessonSeq(l);
   const btn = (m, k, c) => m ? `<button class="ln ${c}" data-go="${m.id}"><b><i class="full" style="font-style:normal">${lt(k)}</i><i class="short" style="font-style:normal">${lt(k+"Short")}</i></b><span>${esc(m.title)}</span></button>` : `<span class="ln gap"></span>`;
-  return `<nav class="lnav ${cls}">${btn(prev,"prevLesson","prev")}<button class="ln prog" data-go="progressao"><b>${lt("progress")}</b></button>${btn(next,"nextLesson","next")}</nav>`;
+  return `<nav class="lnav ${cls}" aria-label="${esc(lt("progress"))}">${btn(prev,"prevLesson","prev")}<button class="ln prog" data-go="progressao"><b>${lt("progress")}</b></button>${btn(next,"nextLesson","next")}</nav>`;
 }
 /* Setas compactas no topo da lição (16/12/2026); a navegação completa, com Progressão, fica no fim da página. */
 function lessonArrows(l){
@@ -1768,7 +1769,7 @@ function lessonArrows(l){
   const P = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
   const N = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
   const b = (m, k, ic) => { const lb = m ? `${lt(k)}: ${m.title}` : lt(k); return `<button class="arw" ${m?`data-go="${m.id}"`:"disabled"} aria-label="${esc(lb)}" title="${esc(lb)}">${ic}</button>`; };
-  return `<nav class="arrows">${b(prev,"prevLesson",P)}${b(next,"nextLesson",N)}</nav>`;
+  return `<nav class="arrows" aria-label="${esc(lt("prevLessonShort").replace(/[←→]/g,"").trim()+" / "+lt("nextLessonShort").replace(/[←→]/g,"").trim())}">${b(prev,"prevLesson",P)}${b(next,"nextLesson",N)}</nav>`;
 }
 /* ---------- Leituras do Inglês Profissional (08/12/2026) ----------
    Um texto em quatro versões (A2–C1), cada versão numa lição própria com o mesmo "set".
@@ -1821,7 +1822,7 @@ function renderLesson(){
     <div class="crumbrow"><div class="crumb"><a id="back">${t("lessons")}</a> › ${fieldOf(l.area)?`<a id="backField">${esc(nameOf(fieldOf(l.area)))}</a> › `:""}${esc(l.title)}</div>${lessonArrows(l)}</div>
     <h1>${l.icon} ${esc(l.title)}</h1>
     ${rd ? levelSwitch(l) : ""}
-    <div class="metarow"><div class="tags"><span class="tag lv">${l.level}</span><span class="tag">${esc(areaLabel(l))}</span>${eraTag(metaOf(l)||l)}${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
+    <div class="metarow"><div class="tags">${rd && setOf(l).length>1 ? "" : `<span class="tag lv">${l.level}</span>`}<span class="tag">${esc(areaLabel(l))}</span>${eraTag(metaOf(l)||l)}${metaOf(l) && lessonState(metaOf(l)).done?`<span class="tag okt">✓ ${lt("concluded")}</span>`:""}</div>${bi?`<div class="langsw" title="${t("explLang")}">${langs.map(k=>`<button data-l="${k}" class="${S.lang===k?"on":""}">${k.toUpperCase()}</button>`).join("")}</div>`:""}</div>
     <div class="tabs">${(()=>{
       /* Leituras: Texto, Glossário, Prática, Escrita. Lições de gramática: Explicação, Prática, Vocabulário. */
       const tExpl = `<button class="tab ${S.tab==="expl"?"on":""}" data-t="expl">${lt(rd?"tabText":"tabExpl")}</button>`;
@@ -1898,11 +1899,17 @@ function renderMC(l, ex){
     if(atEnd){ if(p.checked) return; }
     else if(p.answers[i]!==undefined) return;
     p.answers[i]=+b.dataset.o; persist(p);
+    const kb = kbNav;
     if(!atEnd){
       track("answer", {l:l.id, x:ex.id, i:i+1, ok: p.answers[i]===ex.items[i].a ? 1 : 2, d: ex.items[i].o[p.answers[i]]});
       if(Object.keys(p.answers).length===ex.items.length) trackDone(l, ex, p);
     }
     const y = window.scrollY; renderLesson(); window.scrollTo(0,y);
+    if(kb){
+      const nx = [...document.querySelectorAll(".opt:not(:disabled)")].find(o => +o.dataset.q > i && (atEnd || p.answers[+o.dataset.q]===undefined))
+        || document.querySelector(`.opt[data-q="${i}"]:not(:disabled)`) || $("#check") || $("#redo");
+      if(nx) nx.focus({preventScroll:false});
+    }
   });
   const ck=$("#check"); if(ck) ck.onclick=()=>{
     const left = ex.items.length-Object.keys(p.answers).length;
@@ -1962,7 +1969,9 @@ function optionsFor(ex, p, n){
   p.optOrder = isObj(p.optOrder) ? p.optOrder : {};
   if(!isPerm(p.optOrder[key], base.length)){
     const prev = isObj(p.prevOptOrder) && isPerm(p.prevOptOrder[key], base.length) ? p.prevOptOrder[key] : null;
-    p.optOrder[key] = shuffledIdx(base.length, prev); persist();
+    p.optOrder[key] = shuffledIdx(base.length, prev);
+    if(isObj(p.prevOptOrder)){ delete p.prevOptOrder[key]; if(!Object.keys(p.prevOptOrder).length) delete p.prevOptOrder; }
+    persist();
   }
   return p.optOrder[key].map(j=>base[j]);
 }
@@ -2108,22 +2117,32 @@ function openSheet(l, ex, n){
   $("#chips").querySelectorAll(".chip").forEach(c=> c.onclick=()=> pick(c.dataset.v));
   $("#sheet").classList.add("open");
   refreshGap();
+  /* A lacuna escolhida fica visível acima do painel (antes, o painel cobria a primeira lacuna). */
+  requestAnimationFrame(() => scrollToBlank(n));
+  if(kbNav){ const c = $("#chips .chip.sel") || $("#chips .chip"); if(c) c.focus(); }
 }
 function pick(v){
   const {l,ex}=sheetCtx; const p=prog(l.id,ex.id);
   p.answers[S.activeBlank]=v; persist(p);
   const keys=Object.keys(ex.answers).map(Number);
   const next = keys.find(k=>k>S.activeBlank && !p.answers[k]) ?? keys.find(k=>!p.answers[k]);
-  if(next!==undefined){ openSheet(l,ex,next); scrollToBlank(next); } else { closeSheet(); refreshGap(); }
+  if(next!==undefined){ openSheet(l,ex,next); } else { closeSheet(); refreshGap(); focusBlank(S.lastBlank); }
 }
 function scrollToBlank(n){
   const b=document.querySelector(`.blank[data-n="${n}"]`); if(!b) return;
-  const r=b.getBoundingClientRect(), sh=$("#sheet").getBoundingClientRect().height;
-  if(r.bottom > window.innerHeight - sh - 20 || r.top < 70) window.scrollBy({top: r.top - 140, behavior:"smooth"});
+  const r=b.getBoundingClientRect(), sh=$("#sheet").classList.contains("open") ? $("#sheet").getBoundingClientRect().height : 0;
+  const room = window.innerHeight - sh;   /* área visível acima do painel */
+  if(r.bottom > room - 16 || r.top < 80) window.scrollBy({top: r.top - Math.max(90, (room - r.height)/2), behavior:"smooth"});
 }
+/* Teclado: depois de redesenhar a tela, o foco volta para onde o aluno estava (antes, ia para o topo da página). */
+let kbNav = false;
+document.addEventListener("keydown", e => { if(e.key==="Tab" || e.key==="Enter" || e.key===" ") kbNav = true; }, true);
+document.addEventListener("pointerdown", () => { kbNav = false; }, true);
+function focusBlank(n){ if(!kbNav || n==null) return; const b = document.querySelector(`button.blank[data-n="${n}"]`) || document.querySelector("#check") || document.querySelector("#redo"); if(b) b.focus(); }
 function refreshGap(){ const y=window.scrollY; if(S.lesson && S.tab==="ex"){ renderLesson(); window.scrollTo(0,y); } }
-function closeSheet(){ $("#sheet").classList.remove("open"); S.activeBlank=null; }
-$("#sheetClose").onclick=()=>{ closeSheet(); refreshGap(); };
+function closeSheet(){ $("#sheet").classList.remove("open"); if(S.activeBlank!=null) S.lastBlank=S.activeBlank; S.activeBlank=null; }
+$("#sheetClose").onclick=()=>{ closeSheet(); refreshGap(); focusBlank(S.lastBlank); };
+document.addEventListener("keydown", e => { if(e.key==="Escape" && $("#sheet").classList.contains("open")){ closeSheet(); refreshGap(); focusBlank(S.lastBlank); } });
 $("#sheetClear").onclick=()=>{ if(!sheetCtx) return; const p=prog(sheetCtx.l.id,sheetCtx.ex.id); delete p.answers[S.activeBlank]; persist(p); openSheet(sheetCtx.l,sheetCtx.ex,S.activeBlank); };
 
 /* ---------- Cabeçalho ---------- */

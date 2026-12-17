@@ -21,6 +21,7 @@ const FIELDS = JSON.parse(fs.readFileSync(path.join(DIR, "_fields.json"), "utf8"
 const errors = [];
 const err = (f, m) => errors.push(`${f}: ${m}`);
 const catalog = [];
+const LESSONS = {};   // lições carregadas, para os avisos depois das verificações
 // Texto simples ou bilíngue {pt, en}: o bilíngue precisa das duas versões.
 const textOk = v => typeof v === "string" ? v.trim() !== "" : !!(v && typeof v === "object" && v.pt && v.en);
 const ids = new Set();
@@ -43,6 +44,7 @@ for (const f of files) {
   try { vm.runInNewContext(src, { addLesson: o => { L = o; } }, { filename: f }); }
   catch (e) { err(f, "erro de sintaxe — " + e.message); continue; }
   if (!L) { err(f, "não chama addLesson(...)"); continue; }
+  LESSONS[L.id] = L;
   if (L.id + ".js" !== f) err(f, `id "${L.id}" diferente do nome do arquivo`);
   if (!/^[a-z0-9-]+$/.test(L.id || "")) err(f, "id só pode ter letras minúsculas, números e hífens");
   if (ids.has(L.id)) err(f, `id repetido "${L.id}"`); ids.add(L.id);
@@ -184,8 +186,29 @@ let PLACEMENT_V = "";
 }
 if (errors.length) { console.error("ERROS:\n- " + errors.join("\n- ")); process.exit(1); }
 catalog.sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
+// Resumo de cada texto (setSub, setSum) uma vez só, em SETS; o site copia de volta para cada versão ao carregar.
+// Antes ele se repetia nas quatro versões e ocupava cerca de 40% do catálogo (16/12/2026).
+const SETS = {};
+for (const c of catalog) if (c.set) {
+  const s = SETS[c.set] = SETS[c.set] || {};
+  for (const k of ["setSub", "setSum"]) if (c[k]) { if (!s[k]) s[k] = c[k]; delete c[k]; }
+}
 fs.writeFileSync(path.join(DIR, "catalog.js"),
-  "// Gerado por tools/build.mjs — não editar à mão.\nconst PARTS = " + JSON.stringify(PARTS) + ";\nconst FIELDS = " + JSON.stringify(FIELDS) + ";\nconst PLACEMENT_V = " + JSON.stringify(PLACEMENT_V) + ";\nconst CATALOG = " + JSON.stringify(catalog, null, 1) + ";\n");
+  "// Gerado por tools/build.mjs — não editar à mão.\nconst PARTS = " + JSON.stringify(PARTS) + ";\nconst FIELDS = " + JSON.stringify(FIELDS) + ";\nconst PLACEMENT_V = " + JSON.stringify(PLACEMENT_V) + ";\nconst SETS = " + JSON.stringify(SETS) + ";\nconst CATALOG = " + JSON.stringify(catalog).replace(/\},\{"id":/g, '},\n{"id":') + ";\nfor (const c of CATALOG) if (c.set && SETS[c.set]) Object.assign(c, SETS[c.set]);\n");
+// Aviso (não bloqueia): múltipla escolha em que escolher sempre a opção mais longa já daria 70% ou mais.
+// Pista involuntária: o aluno acerta sem ler. Lista para revisão dos distratores.
+{
+  const bias = [];
+  for (const id of Object.keys(LESSONS)) for (const ex of LESSONS[id].exercises) if (ex.type === "mc" && ex.items.length >= 4) {
+    const hit = ex.items.filter(it => { const n = it.o.map(o => o.length), mx = Math.max(...n); return n[it.a] === mx && n.filter(x => x === mx).length === 1; }).length;
+    if (hit / ex.items.length >= 0.7) bias.push(`${id} › ${ex.id} (${hit}/${ex.items.length})`);
+  }
+  if (bias.length) {
+    fs.writeFileSync(path.join(DIR, "..", "tools", "distratores-longos.txt"),
+      "Gerado por tools/build.mjs. Exercícios de múltipla escolha em que a opção mais longa é a certa em 70% ou mais dos itens.\n\n" + bias.join("\n") + "\n");
+    console.log(`Aviso: ${bias.length} exercícios de múltipla escolha deixam a resposta certa como a opção mais longa (lista em tools/distratores-longos.txt).`);
+  }
+}
 let md = "# Roteiro de áudios\n\nGerado por tools/build.mjs — não editar à mão.\n\nSalve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.mjs`. Os botões de áudio aparecem sozinhos.\n";
 for (const g of script) {
   md += `\n## ${g.lesson} › ${g.ex}  (${g.rows.filter(r => g.have.includes(r[0])).length}/${g.rows.length})\n\n| Arquivo | Voz | Texto | Feito |\n| --- | --- | --- | --- |\n`;
