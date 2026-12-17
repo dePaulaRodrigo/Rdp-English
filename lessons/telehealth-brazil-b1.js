@@ -104,42 +104,38 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Before 2020, telemedicine in Brazil was mainly used ___.",
-          o:[
-            "between professionals, such as sending exams to specialists",
-            "for all consultations",
-            "only by private clinics"
-          ],
+          o:["between professionals, such as sending exams to specialists","for most ordinary consultations between doctors and patients","only by expensive private clinics in São Paulo and Rio"],
           a:0,
           why:{pt:"Entre profissionais, como enviar exames.", en:"Between professionals, such as sending exams."}
         },
         {
           q:"Law 13,989 of 2020 authorized telemedicine ___.",
-          o:["only while the crisis lasted","forever","only for psychologists"],
+          o:["only while the crisis lasted","permanently, from that day on","only for psychologists"],
           a:0,
           why:{pt:"Enquanto durasse a crise.", en:"While the crisis lasted."}
         },
         {
           q:"Law 14,510 changed ___.",
-          o:["the law that created the SUS","the Constitution","the CFM's rules"],
+          o:["the law that created the SUS","the Federal Constitution","the CFM's ethical rules"],
           a:0,
           why:{pt:"Alterou a lei do SUS.", en:"It amended the SUS law."}
         },
         {
           q:"The term \"telehealth\" is used because the law ___.",
-          o:["covers all regulated health professions","is only for doctors","is only for hospitals"],
+          o:["covers all regulated health professions","applies only to medical doctors","applies only to large hospitals"],
           a:0,
           why:{pt:"Abrange todas as profissões de saúde.", en:"It covers all health professions."}
         },
         {
           q:"Companies that hire doctors for telemedicine must ___.",
-          o:["register with the regional medical council","pay a special tax","work only in the SUS"],
+          o:["register with the regional medical council","pay a special federal tax every year","work only for the public health system"],
           a:0,
           why:{pt:"Registrar-se no CRM do estado.", en:"Register with the state medical council."}
         }
@@ -225,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -242,19 +238,19 @@ Answer: unfair`
         },
         {
           q:"The right to refuse remote care protects patients who ___.",
-          o:["prefer or need face-to-face care","want cheaper care","live in big cities"],
+          o:["prefer or need face-to-face care","want the cheapest possible care","live in large cities with many clinics"],
           a:0,
           why:{pt:"Quem prefere ou precisa do presencial.", en:"Those who prefer or need in-person care."}
         },
         {
           q:"Requiring companies to register suggests concern about ___.",
-          o:["quality and supervision","taxes","advertising"],
+          o:["quality and supervision","collecting more taxes","controlling advertising"],
           a:0,
           why:{pt:"Fiscalização e qualidade.", en:"Supervision and quality."}
         },
         {
           q:"The last paragraph implies that telehealth ___.",
-          o:["cannot replace every in-person visit","is dangerous","is only for rich people"],
+          o:["cannot replace every in-person visit","is too dangerous for most patients","is mainly for people with money"],
           a:0,
           why:{pt:"Não substitui todo atendimento presencial.", en:"It cannot replace every in-person visit."}
         }

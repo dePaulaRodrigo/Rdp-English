@@ -101,30 +101,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Cook had his idea while ___.",
-          o:["walking to a temperance meeting","working in a factory","traveling to Egypt"],
+          o:["walking to a temperance meeting","working in his furniture shop","traveling by train to Egypt"],
           a:0,
           why:{pt:"Caminhando para uma reunião.", en:"Walking to a meeting."}
         },
         {
           q:"The train was provided by ___.",
-          o:["the Midland Counties Railway Company","the British government","Cook himself"],
+          o:["the Midland Counties Railway Company","the British government in London","Cook himself, with his own money"],
           a:0,
           why:{pt:"A companhia ferroviária Midland Counties.", en:"The Midland Counties Railway."}
         },
         {
           q:"The text says Cook's first excursion was ___.",
-          o:[
-            "not strictly the first, but one of the earliest well planned",
-            "definitely the first in the world",
-            "a failure"
-          ],
+          o:["not strictly the first, but one of the earliest well planned","without any doubt the first organized trip in the world","a failure that almost ended Cook's plans"],
           a:0,
           why:{pt:"Não a primeira, mas uma das primeiras bem planejadas.", en:"Not the first, but among the earliest planned."}
         },
@@ -136,7 +132,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Cook's company introduced ___.",
-          o:["hotel coupons and travelers' checks","credit cards","airplanes"],
+          o:["hotel coupons and travelers' checks","the first credit cards for tourists","trips by airplane to Europe"],
           a:0,
           why:{pt:"Vouchers de hotel e cheques de viagem.", en:"Hotel coupons and travelers' checks."}
         }
@@ -222,7 +218,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,25 +229,25 @@ Answer: unfair`
       items:[
         {
           q:"The temperance movement probably liked excursions because they ___.",
-          o:["offered healthy free-time activities","sold alcohol","were very expensive"],
+          o:["offered healthy free-time activities","sold cheap drinks to passengers","were too expensive for workers"],
           a:0,
           why:{pt:"Ofereciam lazer saudável.", en:"Offered healthy leisure."}
         },
         {
           q:"Crowds watching the train suggests that ___.",
-          o:["rail travel was still exciting and new","the train was late","people disliked Cook"],
+          o:["rail travel was still exciting and new","the train arrived very late","many people disliked Cook's ideas"],
           a:0,
           why:{pt:"Viajar de trem ainda era novidade.", en:"Rail travel was still new."}
         },
         {
           q:"Cook's printed handbook for Liverpool shows that he ___.",
-          o:["provided information as part of the service","wanted to sell books only","didn't go on the trip"],
+          o:["provided information as part of the service","was mainly interested in selling books","did not travel with the group himself"],
           a:0,
           why:{pt:"Fornecia informação como parte do serviço.", en:"Provided information as part of the service."}
         },
         {
           q:"The package tour helped people with little experience because ___.",
-          o:["someone else organized everything","it was free","they traveled alone"],
+          o:["someone else organized everything","the trips cost nothing at all","they could travel completely alone"],
           a:0,
           why:{pt:"Outra pessoa organizava tudo.", en:"Someone else organized everything."}
         }

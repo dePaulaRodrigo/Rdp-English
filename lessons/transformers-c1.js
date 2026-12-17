@@ -97,7 +97,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, the Transformer is now used ___.",
-          o:["for many kinds of data, not only text","only for translation","mainly in Google products"],
+          o:["for many kinds of data, not only text","only for machine translation tasks","mainly inside Google's own products"],
           a:0,
           why:{pt:"Imagens, áudio, proteínas e código.", en:"Images, audio, protein structure and code."}
         },
@@ -120,19 +120,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Positional encodings are needed because ___.",
-          o:["attention on its own ignores word order","GPUs cannot store words","every head specializes"],
+          o:["attention on its own ignores word order","GPUs cannot store words directly","each head needs its own position"],
           a:0,
           why:{pt:"Sem elas, o mecanismo ignoraria a ordem.", en:"Without them, the mechanism would ignore word order."}
         },
         {
           q:"What the authors could not have foreseen was ___.",
-          o:["how well the architecture would scale","its success in translation","the use of GPUs"],
+          o:["how well the architecture would scale","its success in machine translation","the use of GPUs to train it"],
           a:0,
           why:{pt:"O quanto ela escalaria.", en:"How well it would scale."}
         },
         {
           q:"The text links hallucination to the fact that models ___.",
-          o:["predict probable text rather than verify truth","use too little data","are trained on labelled corpora"],
+          o:["predict probable text rather than verify truth","are trained on too little data overall","learn only from carefully labelled texts"],
           a:0,
           why:{pt:"Preveem continuações plausíveis, não verdadeiras.", en:"They predict plausible continuations, not true ones."}
         }

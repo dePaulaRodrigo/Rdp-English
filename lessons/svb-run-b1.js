@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -232,19 +232,19 @@ Answer: unfair`
       items:[
         {
           q:"Having mostly tech customers made SVB vulnerable because ___.",
-          o:["they all reacted in the same way at the same time","they never had money","they did not use phones"],
+          o:["they all reacted in the same way at the same time","most of them had very little money in the bank","few of them used online banking or phones"],
           a:0,
           why:{pt:"Todos reagiram igual ao mesmo tempo.", en:"They all reacted the same way at once."}
         },
         {
           q:"The text suggests that SVB's announcement was meant to ___.",
-          o:["reassure people, but had the opposite effect","close the bank","attract new customers"],
+          o:["reassure people, but had the opposite effect","prepare customers for the closure of the bank","attract new customers from other banks"],
           a:0,
           why:{pt:"Tranquilizar, mas teve efeito oposto.", en:"Reassure people, but had the opposite effect."}
         },
         {
           q:"The government protected all depositors mainly to ___.",
-          o:["stop panic spreading to other banks","reward start-ups","punish SVB"],
+          o:["stop panic spreading to other banks","reward the start-ups for their loyalty","punish SVB's managers for their mistakes"],
           a:0,
           why:{pt:"Evitar que o pânico se espalhasse.", en:"Stop panic spreading."}
         },

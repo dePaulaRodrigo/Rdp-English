@@ -102,7 +102,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -113,29 +113,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author's criticism of physics textbooks is that they ___.",
-          o:["misrepresent the cause of the collapse","ignore the collapse","show the wrong film"],
+          o:["misrepresent the cause of the collapse","leave the collapse out completely","use a different film of the bridge"],
           a:0,
           why:{pt:"Apresentam o caso como ressonância, de forma enganosa.", en:"They misleadingly present it as resonance."}
         },
         {
           q:"Tacoma Narrows \"pushed that logic to an extreme\" because ___.",
-          o:["it was far more slender than comparable bridges","it was the longest bridge","it used deep trusses"],
+          o:["it was far more slender than comparable bridges","its main span was the longest in the world","it was stiffened with unusually deep trusses"],
           a:0,
           why:{pt:"Relação altura/vão de cerca de 1:350.", en:"A depth-to-span ratio of about 1:350."}
         },
         {
           q:"The resonance explanation is implausible because ___.",
-          o:[
-            "the gusts would have needed an unlikely regularity",
-            "the bridge had no natural frequency",
-            "the wind was too weak"
-          ],
+          o:["the gusts would have needed an unlikely regularity","the bridge did not have a natural frequency","the wind that day was far too weak to matter"],
           a:0,
           why:{pt:"As rajadas precisariam de regularidade improvável.", en:"Gusts would have needed an improbable regularity."}
         },
         {
           q:"\"Negative damping\" means that the airflow ___.",
-          o:["added energy to the motion instead of removing it","stopped the motion","cooled the steel"],
+          o:["added energy to the motion instead of removing it","brought the motion to a stop after a few minutes","cooled the steel until it became brittle"],
           a:0,
           why:{pt:"O ar alimentava o movimento.", en:"The airflow fed the motion."}
         },
@@ -147,7 +143,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The final sentence argues that the main lesson concerns ___.",
-          o:["applying a theory beyond its proper limits","the strength of wind","the cost of steel"],
+          o:["applying a theory beyond its proper limits","the power of the wind over long distances","the high cost of steel at the time"],
           a:0,
           why:{pt:"Os riscos de extrapolar uma teoria.", en:"The hazards of extrapolating a theory."}
         }

@@ -98,7 +98,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -109,19 +109,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The main problem with recurrence was that ___.",
-          o:["computation had to happen step by step","it used too little memory","it could not translate"],
+          o:["computation had to happen step by step","the models needed far too little memory","the models could not be used to translate"],
           a:0,
           why:{pt:"Cada estado dependia do anterior: computação sequencial.", en:"Each state depended on the previous one: sequential computation."}
         },
         {
           q:"Before the Transformer, attention was ___.",
-          o:["an add-on to recurrent models","unknown to researchers","used only for images"],
+          o:["an add-on to recurrent models","unknown to most researchers","used only for image tasks"],
           a:0,
           why:{pt:"Era um complemento das redes recorrentes.", en:"It was an add-on to recurrent networks."}
         },
         {
           q:"Several attention heads running in parallel allow the model to ___.",
-          o:["capture different kinds of relationships","use less data","avoid using GPUs"],
+          o:["capture different kinds of relationships","learn from much less data","work without using GPUs"],
           a:0,
           why:{
             pt:"Capturam relações gramaticais, semânticas e de longa distância.",
@@ -130,7 +130,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"GPT and BERT differ in that ___.",
-          o:["they use different halves of the architecture","only GPT is a Transformer","BERT was released in 2022"],
+          o:["they use different halves of the architecture","only GPT is based on the Transformer","BERT was not released until 2022"],
           a:0,
           why:{pt:"GPT usa o decodificador; BERT, o codificador.", en:"GPT uses the decoder; BERT uses the encoder."}
         },

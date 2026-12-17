@@ -216,7 +216,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -227,25 +227,25 @@ Answer: unfair`
       items:[
         {
           q:"The decision to use shallow girders suggests that ___.",
-          o:["cost influenced the design too much","steel was not available","the river was shallow"],
+          o:["cost influenced the design too much","steel was hard to find in 1940","the river was too shallow for trusses"],
           a:0,
           why:{pt:"Economia pesou demais no projeto.", en:"Saving money weighed too heavily on the design."}
         },
         {
           q:"The nickname \"Galloping Gertie\" shows that ___.",
-          o:["the movement was well known before the collapse","the bridge was very fast","nobody noticed the problem"],
+          o:["the movement was well known before the collapse","drivers could cross the bridge very quickly","nobody had noticed the problem until November"],
           a:0,
           why:{pt:"O movimento já era famoso.", en:"The movement was already famous."}
         },
         {
           q:"The fact that the wind was not extraordinary shows that ___.",
-          o:["the problem was in the design, not the storm","the weather forecast was wrong","the bridge was old"],
+          o:["the problem was in the design, not the storm","the weather forecast that day had been wrong","the bridge was too old to resist the wind"],
           a:0,
           why:{pt:"Um vento comum derrubou a ponte.", en:"An ordinary wind brought it down."}
         },
         {
           q:"Flutter is dangerous because ___.",
-          o:["wind and structure keep increasing each other's movement","it only happens in storms","it is easy to stop"],
+          o:["wind and structure keep increasing each other's movement","it can only happen during very violent storms","engineers can stop it easily with extra cables"],
           a:0,
           why:{pt:"Vento e estrutura se alimentam de energia.", en:"Wind and structure feed energy into each other."}
         }

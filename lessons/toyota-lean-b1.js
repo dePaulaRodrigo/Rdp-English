@@ -213,7 +213,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -224,19 +224,19 @@ Answer: unfair`
       items:[
         {
           q:"Toyota's system was partly a response to ___.",
-          o:["its lack of money and space","a law in Japan","American advice"],
+          o:["its lack of money and space","a new law passed in Japan","advice from American companies"],
           a:0,
           why:{pt:"Falta de dinheiro e mercado pequeno.", en:"Lack of money and a small market."}
         },
         {
           q:"Stopping the line immediately is useful because ___.",
-          o:["problems are solved before they multiply","workers can rest","it saves electricity"],
+          o:["problems are solved before they multiply","workers can take a short rest","the factory saves electricity"],
           a:0,
           why:{pt:"Resolve-se o problema antes que se espalhe.", en:"Problems are solved before they spread."}
         },
         {
           q:"The use of lean ideas in hospitals suggests that ___.",
-          o:["the principles apply beyond car factories","hospitals make cars","lean only works in Japan"],
+          o:["the principles apply beyond car factories","hospitals have started to make cars","lean ideas only work in Japan"],
           a:0,
           why:{pt:"Os princípios valem fora das fábricas.", en:"The principles apply outside factories."}
         },

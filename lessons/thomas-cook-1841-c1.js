@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,11 +116,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the author, the 1841 excursion was ___.",
-          o:[
-            "neither the first railway excursion nor a business",
-            "the first business trip in history",
-            "a government initiative"
-          ],
+          o:["neither the first railway excursion nor a business","the first commercial trip in the history of travel","a project organized by the British government"],
           a:0,
           why:{pt:"Nem a primeira excursão, nem um negócio.", en:"Neither first nor a business."}
         },
@@ -132,7 +128,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Cook's originality lay in ___.",
-          o:["synthesis rather than invention","inventing the train","building hotels"],
+          o:["synthesis rather than invention","inventing new trains","building his own hotels"],
           a:0,
           why:{pt:"Síntese, não invenção.", en:"Synthesis, not invention."}
         },
@@ -150,7 +146,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The 2019 collapse showed the model's dependence on ___.",
-          o:["thin margins and debt","train travel","religious groups"],
+          o:["thin margins and debt","travel by train","religious groups"],
           a:0,
           why:{pt:"Margens finas e dívida.", en:"Thin margins and debt."}
         }

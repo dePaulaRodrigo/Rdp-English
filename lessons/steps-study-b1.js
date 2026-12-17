@@ -107,20 +107,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The 10,000-step goal originally came from ___.",
-          o:["a marketing name for a pedometer","a medical study","a government guideline"],
+          o:["a marketing name for a pedometer","a large medical study in Japan","an official government guideline"],
           a:0,
           why:{pt:"Um nome de marketing de um pedômetro.", en:"A marketing name for a pedometer."}
         },
         {
           q:"The device in the study measured ___.",
-          o:["steps and walking speed","heart rate only","sleep"],
+          o:["steps and walking speed","heart rate, but not steps","hours of sleep each night"],
           a:0,
           why:{pt:"Passos e velocidade.", en:"Steps and walking speed."}
         },
@@ -132,13 +132,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Walking speed ___.",
-          o:["did not seem to matter once steps were counted","was the most important factor","was not measured"],
+          o:["did not seem to matter once steps were counted","was the most important factor in the study","was not measured by the device at all"],
           a:0,
           why:{pt:"Não parecia importar depois de contar os passos.", en:"Did not seem to matter."}
         },
         {
           q:"One limit of the study is that it ___.",
-          o:["showed an association, not proof of cause","included only young men","lasted one day"],
+          o:["showed an association, not proof of cause","included only young men in the sample","lasted for just one day per person"],
           a:0,
           why:{pt:"Mostrou uma associação, não prova de causa.", en:"Showed an association, not proof."}
         }
@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,19 +235,19 @@ Answer: unfair`
       items:[
         {
           q:"Lee's discovery about the origin of 10,000 suggests that ___.",
-          o:["popular health goals are not always scientific","Japanese science is wrong","pedometers are useless"],
+          o:["popular health goals are not always scientific","Japanese research in the 1960s was usually wrong","pedometers do not measure steps accurately"],
           a:0,
           why:{pt:"Metas populares nem sempre são científicas.", en:"Popular health goals are not always scientific."}
         },
         {
           q:"\"Healthier people may simply walk more\" explains why ___.",
-          o:["the study cannot prove cause","walking is dangerous","the study was perfect"],
+          o:["the study cannot prove cause","walking can be bad for health","the study had no weaknesses"],
           a:0,
           why:{pt:"O estudo não pode provar causa.", en:"The study cannot prove cause."}
         },
         {
           q:"Because the study included only older women, its results ___.",
-          o:["may not apply to everyone","apply to all ages","are useless"],
+          o:["may not apply to everyone","apply equally to all ages","are of no use to anyone"],
           a:0,
           why:{pt:"Podem não valer para todos.", en:"May not apply to everyone."}
         },

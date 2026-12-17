@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,35 +124,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The emergency law created a \"policy cliff\" because ___.",
-          o:[
-            "remote care would lose its legal basis when the emergency ended",
-            "it was too expensive",
-            "doctors refused to use it"
-          ],
+          o:["remote care would lose its legal basis when the emergency ended","the cost of remote care would suddenly rise for the SUS","doctors had refused to offer remote consultations"],
           a:0,
           why:{pt:"Perderia a base legal com o fim da emergência.", en:"It would lose its legal footing when the emergency ended."}
         },
         {
           q:"The CFM resolution was insufficient on its own because ___.",
-          o:["it could not cover all professions and the public system","it was illegal","it banned telemedicine"],
+          o:["it could not cover all professions and the public system","it was later declared illegal by the courts","it banned direct remote consultations"],
           a:0,
           why:{pt:"Uma resolução não resolve questões de várias profissões e do SUS.", en:"It could not settle multi-profession and SUS questions."}
         },
         {
           q:"Amending Law 8,080 rather than creating a new law ___.",
-          o:["places telehealth within the SUS principles","made the law temporary","excluded private clinics"],
+          o:["places telehealth within the SUS principles","made the new rules valid only for two years","left private clinics outside the rules"],
           a:0,
           why:{pt:"Insere a telessaúde nos princípios do SUS.", en:"It situates telehealth within SUS principles."}
         },
         {
           q:"\"Regulatory deference\" means that the statute ___.",
-          o:["leaves details to the professional councils","copies foreign laws","ignores ethics"],
+          o:["leaves details to the professional councils","copies rules from foreign telehealth laws","pays little attention to medical ethics"],
           a:0,
           why:{pt:"Deixa os detalhes aos conselhos.", en:"It leaves details to the councils."}
         },
         {
           q:"The final paragraph argues that the law's success depends on ___.",
-          o:["implementation, financing and oversight","doctors' salaries","new technology only"],
+          o:["implementation, financing and oversight","the salaries that doctors receive","new technology and nothing else"],
           a:0,
           why:{pt:"Implementação, financiamento e fiscalização.", en:"Implementation, financing and oversight."}
         }

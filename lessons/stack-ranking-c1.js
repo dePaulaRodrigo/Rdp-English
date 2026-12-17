@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,37 +119,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author considers the rationale for forced ranking ___.",
-          o:["serious, not frivolous","absurd","purely financial"],
+          o:["serious, not frivolous","close to absurd","purely financial"],
           a:0,
           why:{pt:"Séria, não frívola.", en:"Serious, not frivolous."}
         },
         {
           q:"Without a mandated curve, managers tend to ___.",
-          o:["rate almost everyone favorably","rate harshly","skip reviews"],
+          o:["rate almost everyone favorably","rate most people too harshly","skip the reviews entirely"],
           a:0,
           why:{pt:"Avaliar quase todos bem.", en:"Rate almost everyone favorably."}
         },
         {
           q:"Microsoft's system was problematic partly because it applied ___.",
-          o:["within teams regardless of their quality","only to managers","only to new hires"],
+          o:["within teams regardless of their quality","only to managers, not to engineers","only to employees in their first year"],
           a:0,
           why:{pt:"Dentro de cada equipe, independentemente da qualidade.", en:"Within teams regardless of quality."}
         },
         {
           q:"Hoarding information was a response to ___.",
-          o:["competition for limited good ratings","a lack of computers","high salaries"],
+          o:["competition for limited good ratings","a shortage of computers and tools","very high salaries in the company"],
           a:0,
           why:{pt:"Competição por notas limitadas.", en:"Competition for limited good ratings."}
         },
         {
           q:"The 2013 change was linked to ___.",
-          o:["the One Microsoft reorganization","a lawsuit","a new product"],
+          o:["the One Microsoft reorganization","a lawsuit from former employees","the launch of a new product"],
           a:0,
           why:{pt:"A reorganização One Microsoft.", en:"The One Microsoft reorganization."}
         },
         {
           q:"The author concludes that forced ranking ___.",
-          o:["fits poorly with collective knowledge work","should be universal","measures teamwork well"],
+          o:["fits poorly with collective knowledge work","should be used in every large company","measures teamwork better than other systems"],
           a:0,
           why:{pt:"Combina mal com trabalho coletivo.", en:"It fits poorly with collective work."}
         }

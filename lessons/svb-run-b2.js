@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,25 +122,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"SVB invested in bonds mainly because ___.",
-          o:["loan demand could not absorb its deposits","the law required it","start-ups asked it to"],
+          o:["loan demand could not absorb its deposits","the law required banks to hold them","its start-up customers asked it to"],
           a:0,
           why:{pt:"A demanda por empréstimos não absorvia os depósitos.", en:"Loan demand could not absorb its deposits."}
         },
         {
           q:"SVB's bonds had little credit risk but high ___.",
-          o:["sensitivity to interest rates","default risk","currency risk"],
+          o:["sensitivity to interest rates","risk of not being repaid","exposure to foreign currencies"],
           a:0,
           why:{pt:"Sensibilidade aos juros.", en:"Sensitivity to interest rates."}
         },
         {
           q:"The capital raise announcement ___.",
-          o:["signalled weakness instead of strength","solved the problem","was kept secret"],
+          o:["signalled weakness instead of strength","solved the bank's problems quickly","was kept secret from depositors"],
           a:0,
           why:{pt:"Sinalizou fraqueza.", en:"It signalled weakness."}
         },
         {
           q:"According to the Fed review, supervisors ___.",
-          o:["saw problems but did not push hard enough","had no information","caused the run"],
+          o:["saw problems but did not push hard enough","had no information about the risks","caused the run through their actions"],
           a:0,
           why:{pt:"Viram os problemas, mas não pressionaram o suficiente.", en:"Saw problems but did not push hard enough."}
         }
