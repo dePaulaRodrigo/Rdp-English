@@ -104,38 +104,38 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Banksy is ___.",
-          o:["a street artist whose identity is secret","a famous singer","the owner of Sotheby's"],
+          o:["a street artist whose identity is secret","a famous singer from London","the owner of the auction house Sotheby's"],
           a:0,
           why:{pt:"Um artista de rua de identidade secreta.", en:"A street artist with a secret identity."}
         },
         {
           q:"\"Girl with Balloon\" shows ___.",
-          o:["a girl and a heart-shaped balloon","a man with a dog","a city at night"],
+          o:["a girl and a heart-shaped balloon","a man walking with his small dog","a city at night"],
           a:0,
           why:{pt:"Uma garota e um balão de coração.", en:"A girl and a heart-shaped balloon."}
         },
         {
           q:"After the sale, the painting ___.",
-          o:["was partly cut into strips","caught fire","disappeared"],
+          o:["was partly cut into strips","caught fire in the room","disappeared from the auction house"],
           a:0,
           why:{pt:"Foi parcialmente cortada em tiras.", en:"Was partly cut into strips."}
         },
         {
           q:"The shredder was hidden ___.",
-          o:["inside the frame","under the floor","in the wall"],
+          o:["inside the frame","under the floor of the room","in the wall"],
           a:0,
           why:{pt:"Dentro da moldura.", en:"Inside the frame."}
         },
         {
           q:"In 2021, the work sold for ___.",
-          o:["18.6 million pounds","1 million pounds","186,000 pounds"],
+          o:["18.6 million pounds","just over 1 million pounds","186,000 pounds"],
           a:0,
           why:{pt:"18,6 milhões de libras.", en:"18.6 million pounds."}
         }

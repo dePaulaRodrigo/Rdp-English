@@ -106,14 +106,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Double-entry bookkeeping was developed by ___.",
-          o:["Italian merchants in the 13th and 14th centuries","Luca Pacioli alone in 1494","English banks"],
+          o:["Italian merchants in the 13th and 14th centuries","Luca Pacioli alone, working in Venice in 1494","English banks"],
           a:0,
           why:{pt:"Comerciantes italianos nos séculos XIII e XIV.", en:"Italian merchants in the 13th–14th centuries."}
         },
@@ -125,19 +125,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Pacioli wrote in Italian so that ___.",
-          o:["practical people could read it","the Church could not read it","it was cheaper"],
+          o:["practical people could read it","the Church could not read it","printing it in Latin would cost much more"],
           a:0,
           why:{pt:"Pessoas práticas pudessem ler.", en:"Practical people could read it."}
         },
         {
           q:"In the ledger, each account had ___.",
-          o:["its own page with two columns","one line","no numbers"],
+          o:["its own page with two columns","one line","no numbers, only words and names"],
           a:0,
           why:{pt:"Página própria com duas colunas.", en:"Its own page with two columns."}
         },
         {
           q:"Pacioli said he was ___.",
-          o:["describing what Venetian merchants already did","the inventor of the system","a banker"],
+          o:["describing what Venetian merchants already did","the inventor of the whole system","a banker"],
           a:0,
           why:{pt:"Descrevendo o que já se fazia.", en:"Describing existing practice."}
         }
@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,7 +234,7 @@ Answer: unfair`
       items:[
         {
           q:"Double-entry helps find errors because ___.",
-          o:["total debits must equal total credits","every amount is written in red","only one account is used"],
+          o:["total debits must equal total credits","every amount is written twice in red ink","only one account is used"],
           a:0,
           why:{pt:"Débitos totais = créditos totais.", en:"Total debits must equal total credits."}
         },
@@ -246,7 +246,7 @@ Answer: unfair`
         },
         {
           q:"The memorandum was probably used ___.",
-          o:["during the day, for quick notes","only at the end of the year","by the government"],
+          o:["during the day, for quick notes","only at the end of the year","by government officials to check taxes"],
           a:0,
           why:{pt:"Durante o dia, para anotações rápidas.", en:"For quick notes during the day."}
         },

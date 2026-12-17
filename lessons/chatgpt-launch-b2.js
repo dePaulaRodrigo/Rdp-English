@@ -99,7 +99,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -110,25 +110,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first sentence suggests that breakthroughs ___.",
-          o:["usually build on earlier work","always happen overnight","are rarely important"],
+          o:["usually build on earlier work","usually happen overnight, without warning","are rarely important"],
           a:0,
           why:{pt:"Costumam ser menos repentinos do que parecem.", en:"They are often less sudden than they appear."}
         },
         {
           q:"According to the text, the GPT-3.5 model was ___.",
-          o:["not dramatically better than earlier models","completely new","much smaller than GPT-3"],
+          o:["not dramatically better than earlier models","completely new","much smaller and cheaper to run than GPT-3"],
           a:0,
           why:{pt:"Não era muito mais capaz que os anteriores.", en:"Not dramatically more capable."}
         },
         {
           q:"The reward model was trained using ___.",
-          o:["human rankings of outputs","search engine results","users' passwords"],
+          o:["human rankings of outputs","results from a large search engine","users' passwords"],
           a:0,
           why:{pt:"Classificações humanas das respostas.", en:"Human rankings of outputs."}
         },
         {
           q:"Google saw ChatGPT as a threat mainly to its ___.",
-          o:["search business","hardware sales","email service"],
+          o:["search business","sales of phones and other hardware","email service"],
           a:0,
           why:{pt:"Ao negócio de busca.", en:"To its search business."}
         },

@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,27 +118,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the first paragraph, what was new about ChatGPT was ___.",
-          o:[
-            "making a capable model freely available to the public",
-            "the transformer architecture",
-            "the invention of RLHF"
-          ],
+          o:["making a capable model freely available to the public","the transformer architecture, which OpenAI had invented in 2022","the invention of RLHF"],
           a:0,
           why:{pt:"Expor o modelo ao público, de graça.", en:"Exposing the model to the public for free."}
         },
         {
           q:"The comparison with the graphical user interface suggests that ___.",
-          o:[
-            "packaging can be the decisive innovation",
-            "computers are more important than AI",
-            "chat windows are old-fashioned"
-          ],
+          o:["packaging can be the decisive innovation","computers are more important than AI","chat windows had become old-fashioned and unpopular"],
           a:0,
           why:{pt:"A embalagem pode ser a inovação decisiva.", en:"Packaging can be the decisive innovation."}
         },
         {
           q:"ChatGPT challenged the economics of search because search relies on ___.",
-          o:["users clicking links","subscription fees","hardware sales"],
+          o:["users clicking links","subscription fees paid every month by users","hardware sales"],
           a:0,
           why:{pt:"Usuários clicando em links.", en:"Users clicking links."}
         },

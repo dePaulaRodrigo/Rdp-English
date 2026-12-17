@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,13 +233,13 @@ Answer: unfair`
       items:[
         {
           q:"The comparison with the GDPR suggests that the AI Act ___.",
-          o:["could also influence companies outside Europe","has now replaced the GDPR in the EU","applies only to the use of personal data"],
+          o:["could also influence companies outside Europe","has now replaced the GDPR in all the countries of the EU","applies only to personal data"],
           a:0,
           why:{pt:"Como o GDPR, alcança empresas de fora.", en:"Like the GDPR, it reaches foreign companies."}
         },
         {
           q:"Emotion recognition at work is banned probably because ___.",
-          o:["it can easily be used against employees","it is too expensive for most companies","it has never worked in any real test"],
+          o:["it can easily be used against employees","it is too expensive for most European companies to use","it has never worked"],
           a:0,
           why:{pt:"Pode ser usado contra os empregados.", en:"It can be used against employees."}
         },
@@ -251,11 +251,7 @@ Answer: unfair`
         },
         {
           q:"The delay of 2026 suggests that ___.",
-          o:[
-            "applying the law was harder than expected",
-            "the EU no longer supports the law",
-            "high-risk AI is now banned"
-          ],
+          o:["applying the law was harder than expected","the European Union no longer supports the law it passed","high-risk AI is now banned"],
           a:0,
           why:{pt:"Aplicar a lei foi mais difícil do que o previsto.", en:"Applying the law proved harder than expected."}
         }

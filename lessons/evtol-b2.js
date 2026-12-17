@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -120,19 +120,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Distributing thrust across several rotors provides ___.",
-          o:["redundancy if one rotor fails","a much higher top speed","lower prices for passengers"],
+          o:["redundancy if one rotor fails","a much higher top speed than any helicopter","lower prices"],
           a:0,
           why:{pt:"Se um rotor falhar, os outros continuam.", en:"If one rotor fails, the others continue."}
         },
         {
           q:"São Paulo is mentioned because ___.",
-          o:["it already has a very large helicopter fleet","Eve's main factory is in the city center","the city has banned helicopter flights"],
+          o:["it already has a very large helicopter fleet","Eve's main factory and test center are in the city center","it banned helicopters"],
           a:0,
           why:{pt:"Uma das maiores frotas de helicópteros do mundo.", en:"One of the world's busiest helicopter fleets."}
         },
         {
           q:"Western regulators have been cautious because ___.",
-          o:["eVTOLs fail in different ways from conventional aircraft","they do not want to help Chinese companies compete","eVTOLs are louder than most helicopters"],
+          o:["eVTOLs fail in different ways from conventional aircraft","they do not want to help Chinese companies compete in Western markets","eVTOLs are too loud"],
           a:0,
           why:{pt:"Modos de falha muito diferentes.", en:"Very different failure modes."}
         },

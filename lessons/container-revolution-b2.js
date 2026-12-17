@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,7 +115,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph suggests that the container is ___.",
-          o:["an underrated cause of globalization","the only cause of globalization","less important than the internet"],
+          o:["an underrated cause of globalization","the only real cause of modern globalization","less important than the internet"],
           a:0,
           why:{pt:"Um candidato pouco glamoroso que merece atenção.", en:"A less glamorous candidate that deserves attention."}
         },
@@ -127,13 +127,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Early container shipping was held back by ___.",
-          o:["a lack of compatible equipment and sizes","the high price of steel in the 1950s","bad weather on the Atlantic routes"],
+          o:["a lack of compatible equipment and sizes","the high price of steel","bad weather on the busiest Atlantic routes in the 1950s"],
           a:0,
           why:{pt:"Equipamentos e tamanhos incompatíveis.", en:"Incompatible equipment and sizes."}
         },
         {
           q:"Corner fittings matter because they allow boxes to be ___.",
-          o:["lifted, stacked and locked on any vehicle","painted in each company's own colors","opened more quickly at customs checks"],
+          o:["lifted, stacked and locked on any vehicle","painted in each shipping company's own colors and logos","opened more quickly"],
           a:0,
           why:{pt:"Levantadas, empilhadas e travadas.", en:"Lifted, stacked and locked."}
         },

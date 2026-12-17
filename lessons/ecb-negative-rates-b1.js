@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -119,25 +119,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The ECB feared deflation because it can ___.",
-          o:["make people delay purchases","make prices rise too fast","create jobs"],
+          o:["make people delay purchases","make prices rise far too fast","create jobs"],
           a:0,
           why:{pt:"Fazer as pessoas adiarem compras.", en:"Make people delay purchases."}
         },
         {
           q:"The deposit facility rate is the rate the ECB ___.",
-          o:["pays banks for money left overnight","charges families for loans","pays governments"],
+          o:["pays banks for money left overnight","charges families for loans and mortgages","pays governments"],
           a:0,
           why:{pt:"Paga aos bancos pelo dinheiro deixado de um dia para o outro.", en:"Pays banks for overnight deposits."}
         },
         {
           q:"Besides negative rates, the ECB also ___.",
-          o:["bought large amounts of bonds","closed banks","raised taxes"],
+          o:["bought large amounts of bonds","closed several weak banks","raised taxes"],
           a:0,
           why:{pt:"Comprou grandes volumes de títulos.", en:"Bought large amounts of bonds."}
         },
         {
           q:"Negative rates ended because ___.",
-          o:["inflation rose sharply","deflation started","banks asked for it"],
+          o:["inflation rose sharply","deflation started in several countries","banks asked for it"],
           a:0,
           why:{pt:"A inflação subiu fortemente.", en:"Inflation rose sharply."}
         }
@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,7 +234,7 @@ Answer: unfair`
       items:[
         {
           q:"The question \"what happens when rates are already close to zero?\" suggests that ___.",
-          o:["normal tools had reached their limit","interest rates were still very high","the ECB had no serious problems"],
+          o:["normal tools had reached their limit","interest rates were still very high in Europe","the ECB had no problems"],
           a:0,
           why:{pt:"As ferramentas normais chegaram ao limite.", en:"Normal tools had reached their limit."}
         },
@@ -246,7 +246,7 @@ Answer: unfair`
         },
         {
           q:"The mention of other countries shows that negative rates ___.",
-          o:["were not unique to the euro area","were used only by the ECB","failed in every country"],
+          o:["were not unique to the euro area","were used only by the ECB and no other bank","failed everywhere"],
           a:0,
           why:{pt:"Não eram exclusivas da zona do euro.", en:"They were not unique to the euro area."}
         },

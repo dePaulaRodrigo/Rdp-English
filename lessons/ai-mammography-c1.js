@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,37 +121,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph suggests that earlier evidence was weak because it ___.",
-          o:["came mostly from retrospective studies","was produced in Sweden","ignored radiologists"],
+          o:["came mostly from retrospective studies","was produced only in Swedish hospitals","ignored radiologists"],
           a:0,
           why:{pt:"Vinha sobretudo de estudos retrospectivos.", en:"It came mostly from retrospective studies."}
         },
         {
           q:"MASAI tested whether AI could ___.",
-          o:["support an existing workflow safely","read mammograms with no humans","replace screening programs"],
+          o:["support an existing workflow safely","read mammograms with no humans involved at all","replace screening programs"],
           a:0,
           why:{pt:"Integrar-se ao fluxo de trabalho com segurança.", en:"Integrate into the workflow safely."}
         },
         {
           q:"The 2025 result is described as ambiguous because ___.",
-          o:["some extra cancers might be overdiagnosed","it showed more false positives","it was not randomized"],
+          o:["some extra cancers might be overdiagnosed","it showed more false positives","it was not properly randomized between groups"],
           a:0,
           why:{pt:"Parte dos achados era doença in situ.", en:"Part of the yield was in situ disease."}
         },
         {
           q:"The 2026 result carried the greatest weight because it ___.",
-          o:["addressed clinically meaningful disease","showed lower costs","proved lower mortality"],
+          o:["addressed clinically meaningful disease","showed lower costs for screening programs","proved lower mortality"],
           a:0,
           why:{pt:"Indica doença relevante detectada antes.", en:"It points to meaningful disease found earlier."}
         },
         {
           q:"Concerning mortality, the author says ___.",
-          o:["it will take years to know","it has already fallen","it is irrelevant"],
+          o:["it will take years to know","it has already fallen in the AI group","it is irrelevant"],
           a:0,
           why:{pt:"Levará anos para estabelecer.", en:"It will take years to establish."}
         },
         {
           q:"The last sentence presents MASAI as ___.",
-          o:["a credible basis for the debate","the end of the debate","a failed experiment"],
+          o:["a credible basis for the debate","the end of the debate","a failed and misleading experiment"],
           a:0,
           why:{pt:"Base empírica crível.", en:"A credible empirical foundation."}
         }

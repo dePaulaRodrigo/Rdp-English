@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,23 +119,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The expedition is described as having ___.",
-          o:[
-            "failed in its objective but become a symbol of leadership",
-            "achieved its main goal",
-            "lost most of its crew"
-          ],
+          o:["failed in its objective but become a symbol of leadership","achieved its main goal of crossing the whole continent on foot","lost most of its crew"],
           a:0,
           why:{pt:"Falhado no objetivo, mas virado símbolo de liderança.", en:"Failed but became a symbol of leadership."}
         },
         {
           q:"Earlier searches failed mainly because of ___.",
-          o:["the thick, shifting ice","lack of money","bad maps"],
+          o:["the thick, shifting ice","lack of money and of suitable ships","bad maps"],
           a:0,
           why:{pt:"O gelo espesso e móvel.", en:"The thick, shifting ice."}
         },
         {
           q:"Mensun Bound defined the search area using ___.",
-          o:["Worsley's 1915 calculations","satellite data from 1915","local legends"],
+          o:["Worsley's 1915 calculations","satellite data recorded in the Weddell Sea since 1915","local legends"],
           a:0,
           why:{pt:"Os cálculos de Worsley em 1915.", en:"Worsley's 1915 calculations."}
         },

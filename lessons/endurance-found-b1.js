@@ -108,20 +108,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Shackleton's expedition began ___.",
-          o:["as the First World War was starting","after the war ended","in 2022"],
+          o:["as the First World War was starting","a few months after the First World War had ended","in 2022"],
           a:0,
           why:{pt:"Quando a Primeira Guerra começava.", en:"As the First World War was starting."}
         },
         {
           q:"The crew lived on board for about ___.",
-          o:["ten months","ten days","ten years"],
+          o:["ten months","ten days","about two and a half years"],
           a:0,
           why:{pt:"Dez meses.", en:"Ten months."}
         },
@@ -133,7 +133,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The search area was based on ___.",
-          o:["Worsley's recorded position","satellite photos from 1915","a guess"],
+          o:["Worsley's recorded position","satellite photos taken of the Weddell Sea","a guess"],
           a:0,
           why:{pt:"A posição registrada por Worsley.", en:"Worsley's recorded position."}
         },

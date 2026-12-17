@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,19 +122,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"\"Nutritionism\" is described as ___.",
-          o:["reducing food to its nutrients","promoting traditional diets","a type of cooking"],
+          o:["reducing food to its nutrients","promoting the traditional diets of each region","a type of cooking"],
           a:0,
           why:{pt:"Reduzir o alimento a seus nutrientes.", en:"Reducing food to its nutrients."}
         },
         {
           q:"The author says the nutrient paradigm ___.",
-          o:["fits poorly with how people actually eat","is scientifically wrong","was invented in Brazil"],
+          o:["fits poorly with how people actually eat","is scientifically wrong","was first developed by Brazilian researchers"],
           a:0,
           why:{pt:"Combina mal com como as pessoas comem.", en:"Fits poorly with how people eat."}
         },
         {
           q:"NOVA groups foods by ___.",
-          o:["the nature, extent and purpose of processing","nutrient content","price"],
+          o:["the nature, extent and purpose of processing","nutrient content","the price per kilogram in supermarkets and markets"],
           a:0,
           why:{pt:"Natureza, grau e propósito do processamento.", en:"Nature, extent and purpose of processing."}
         },
@@ -146,7 +146,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Some critics argue that processing should ___.",
-          o:["complement nutrient-based assessment","be ignored","replace all science"],
+          o:["complement nutrient-based assessment","be ignored by nutrition scientists in future","replace all science"],
           a:0,
           why:{pt:"Complementar a avaliação por nutrientes.", en:"Complement nutrient-based assessment."}
         },

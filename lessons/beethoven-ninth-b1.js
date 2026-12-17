@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,19 +234,19 @@ Answer: unfair`
       items:[
         {
           q:"The public letter suggests that Vienna ___.",
-          o:["was proud of Beethoven and wanted his music","preferred Berlin's orchestras to its own","had stopped caring about new symphonies"],
+          o:["was proud of Beethoven and wanted his music","preferred Berlin's orchestras and singers to its own","had stopped caring about new symphonies"],
           a:0,
           why:{pt:"Tinha orgulho dele.", en:"Was proud of him."}
         },
         {
           q:"Umlauf told the musicians to follow him because ___.",
-          o:["Beethoven could not hear the orchestra","Beethoven did not come to the theater","Beethoven conducted far too slowly"],
+          o:["Beethoven could not hear the orchestra","Beethoven did not come to the theater that night","Beethoven conducted far too slowly"],
           a:0,
           why:{pt:"Beethoven não ouvia a orquestra.", en:"Beethoven couldn't hear."}
         },
         {
           q:"Adding voices to a symphony was surprising because ___.",
-          o:["symphonies were usually only for instruments","the singers were too young to be famous","the poem was written in a foreign language"],
+          o:["symphonies were usually only for instruments","the singers were too young and too unknown to be famous","the poem was in a foreign language"],
           a:0,
           why:{pt:"Sinfonias eram só instrumentais.", en:"Symphonies were usually instrumental."}
         },

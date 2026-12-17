@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,11 +117,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, expendable rockets made sense when ___.",
-          o:[
-            "governments were the main customers and flights were rare",
-            "satellites were cheap",
-            "private companies dominated"
-          ],
+          o:["governments were the main customers and flights were rare","satellites were cheap","private companies dominated the market and flew rockets every week"],
           a:0,
           why:{pt:"Clientes governamentais e voos raros.", en:"Government customers and rare flights."}
         },
@@ -133,13 +129,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"SpaceX focused on the first stage because it ___.",
-          o:["is the most expensive part","is the easiest to land","carries the satellites"],
+          o:["is the most expensive part","is the easiest part of the rocket to land safely at sea","carries the satellites"],
           a:0,
           why:{pt:"É a parte mais cara.", en:"It is the most expensive part."}
         },
         {
           q:"The booster cannot hover because ___.",
-          o:["its minimum thrust is too high","it has no fuel","its legs are fixed"],
+          o:["its minimum thrust is too high","it has no fuel left at all after separating from the upper stage","its legs are fixed"],
           a:0,
           why:{pt:"O empuxo mínimo é alto demais.", en:"Its minimum thrust is too high."}
         },

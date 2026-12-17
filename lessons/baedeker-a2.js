@@ -103,32 +103,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Karl Baedeker was ___.",
-          o:["a German publisher","a British king","a train driver"],
+          o:["a German publisher","a British king","a train driver from Belgium"],
           a:0,
           why:{pt:"Um editor alemão.", en:"A German publisher."}
         },
         {
           q:"His first guide, in 1832, was about ___.",
-          o:["the Rhine","Paris","Rome"],
+          o:["the Rhine","Paris","the cities of Italy"],
           a:0,
           why:{pt:"O Reno.", en:"The Rhine."}
         },
         {
           q:"The guidebooks were small so that travelers could ___.",
-          o:["carry them easily","read them faster","sell them"],
+          o:["carry them easily","read them faster","sell them later in shops"],
           a:0,
           why:{pt:"Carregá-los facilmente.", en:"Carry them easily."}
         },
         {
           q:"A star next to a museum meant ___.",
-          o:["recommended","closed","expensive"],
+          o:["recommended","closed","very expensive"],
           a:0,
           why:{pt:"Recomendado.", en:"Recommended."}
         },

@@ -98,14 +98,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"OpenAI first described ChatGPT as ___.",
-          o:["a research preview","its final product","a search engine"],
+          o:["a research preview","its final and most powerful product","a search engine"],
           a:0,
           why:{pt:"Uma prévia de pesquisa.", en:"A research preview."}
         },
@@ -117,13 +117,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"RLHF uses humans to ___.",
-          o:["write and rank answers","build computers","translate books"],
+          o:["write and rank answers","build faster computers for training","translate books"],
           a:0,
           why:{pt:"Escrevem e classificam respostas.", en:"They write and rank answers."}
         },
         {
           q:"According to the text, Google reportedly reacted with ___.",
-          o:["an internal \"code red\"","a lawsuit","no interest"],
+          o:["an internal \"code red\"","a lawsuit against OpenAI and Microsoft","no interest"],
           a:0,
           why:{pt:"Declarou um \"código vermelho\" interno.", en:"It declared an internal \"code red.\""}
         },

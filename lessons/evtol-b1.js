@@ -100,26 +100,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Most eVTOLs use ___ instead of one large rotor.",
-          o:["several small electric rotors","jet engines","wings only"],
+          o:["several small electric rotors","small jet engines mounted on the wings","wings only"],
           a:0,
           why:{pt:"Vários rotores elétricos pequenos.", en:"Several small electric rotors."}
         },
         {
           q:"eVTOLs should be cheaper to maintain because electric motors ___.",
-          o:["have fewer moving parts","use aviation fuel","are bigger"],
+          o:["have fewer moving parts","use cheaper aviation fuel than helicopters","are bigger"],
           a:0,
           why:{pt:"Menos peças móveis que os motores a combustão.", en:"Fewer moving parts than combustion engines."}
         },
         {
           q:"The EH216-S flies ___.",
-          o:["without a pilot on board","only at night","with four passengers"],
+          o:["without a pilot on board","only at night, when the sky is less busy","with four passengers"],
           a:0,
           why:{pt:"Voa de forma autônoma.", en:"It flies autonomously."}
         },
@@ -217,7 +217,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,13 +234,13 @@ Answer: unfair`
         },
         {
           q:"China's certification is important because it ___.",
-          o:["was the first in the world","allowed eVTOLs in Brazil","included a pilot"],
+          o:["was the first in the world","allowed eVTOLs to start flying passengers in Brazil","included a pilot"],
           a:0,
           why:{pt:"Foi o primeiro certificado de tipo do mundo.", en:"It was the world's first type certificate."}
         },
         {
           q:"Embraer's experience is probably useful to Eve because ___.",
-          o:["Embraer knows how to build and certify aircraft","Embraer makes batteries","Embraer owns airports"],
+          o:["Embraer knows how to build and certify aircraft","Embraer makes the batteries used in most electric aircraft","Embraer owns airports"],
           a:0,
           why:{pt:"A Embraer tem décadas de experiência em aeronaves.", en:"Embraer has decades of experience with aircraft."}
         },

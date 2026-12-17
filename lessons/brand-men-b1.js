@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,7 +233,7 @@ Answer: unfair`
       items:[
         {
           q:"We can infer that before 1931, P&G's attention went mostly to ___.",
-          o:["its biggest brand","new brands","foreign markets"],
+          o:["its biggest brand","brands that were completely new","foreign markets"],
           a:0,
           why:{pt:"À sua maior marca.", en:"Its biggest brand."}
         },
@@ -245,13 +245,13 @@ Answer: unfair`
         },
         {
           q:"The fact that the memo was approved despite breaking a rule suggests that ___.",
-          o:["the content mattered more than the format","company rules were almost never followed","the leaders did not read the whole memo"],
+          o:["the content mattered more than the format","company rules were almost never followed by managers","the leaders did not read the whole memo"],
           a:0,
           why:{pt:"O conteúdo importou mais que o formato.", en:"Content mattered more than format."}
         },
         {
           q:"Brand managers and product managers are similar because both ___.",
-          o:["take responsibility for one product's success","need training in advertising and design","work only in the sales department"],
+          o:["take responsibility for one product's success","need long training in both advertising and design","work only in sales"],
           a:0,
           why:{pt:"Respondem pelo sucesso de um produto.", en:"Both take responsibility for one product."}
         }

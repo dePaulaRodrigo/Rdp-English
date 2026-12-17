@@ -96,7 +96,7 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -109,25 +109,25 @@ Do not change my ideas. My text:
         },
         {
           q:"Netflix started as a company that ___.",
-          o:["sent DVDs by mail","made phones","sold TVs"],
+          o:["sent DVDs by mail","made phones and computers","sold TVs"],
           a:0,
           why:{pt:"Enviava DVDs pelo correio.", en:"Sent DVDs by mail."}
         },
         {
           q:"On February 1, 2013, Netflix released ___.",
-          o:["all 13 episodes at the same time","one episode","a film"],
+          o:["all 13 episodes at the same time","only one episode every Friday night","a film"],
           a:0,
           why:{pt:"Os 13 episódios de uma vez.", en:"All 13 episodes at once."}
         },
         {
           q:"Netflix used data about ___.",
-          o:["what its subscribers watched","the weather","TV prices"],
+          o:["what its subscribers watched","the weather in different cities","TV prices"],
           a:0,
           why:{pt:"O que os assinantes assistiam.", en:"What subscribers watched."}
         },
         {
           q:"Today, streaming services ___.",
-          o:["use different release models","only release weekly","only release whole seasons"],
+          o:["use different release models","only release new episodes every week","only release whole seasons"],
           a:0,
           why:{pt:"Usam modelos diferentes.", en:"Use different models."}
         }

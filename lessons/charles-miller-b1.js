@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,7 +235,7 @@ Answer: unfair`
       items:[
         {
           q:"Playing the first match in an \"open area\" suggests that ___.",
-          o:["there were no proper soccer fields yet","the match was played on a coffee farm","the players did not want an audience"],
+          o:["there were no proper soccer fields yet","the match was played on a coffee farm outside the city","the players did not want an audience"],
           a:0,
           why:{pt:"Ainda não havia campos apropriados.", en:"There were no proper fields yet."}
         },
@@ -247,7 +247,7 @@ Answer: unfair`
         },
         {
           q:"The phrase \"not that he was first, but that he organized\" shows the author thinks ___.",
-          o:["organization mattered more than being first","Miller had lied about being the first","Donohoe was more important than Miller"],
+          o:["organization mattered more than being first","Miller had lied about being the first player in Brazil","Donohoe was more important"],
           a:0,
           why:{pt:"Organizar importou mais.", en:"Organizing mattered more."}
         },

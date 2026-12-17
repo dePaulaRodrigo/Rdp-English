@@ -144,7 +144,7 @@ Do not change my ideas. My text:
       ]
     },
     {
-      id:"vocabulary",
+      id:"vocabulary", rev:1,
       title:"Words from the Text",
       type:"mc",
       reveal:"end",
@@ -155,19 +155,19 @@ Do not change my ideas. My text:
       items:[
         {
           q:"A medicine that kills bacteria is an ___.",
-          o:["antibiotic","vitamin","vaccine"],
+          o:["antibiotic","vitamin","painkiller"],
           a:0,
           why:{pt:"Antibiotic — antibiótico.", en:"Antibiotic — a medicine against bacteria."}
         },
         {
           q:"A paper from the doctor that lets you buy a medicine is a ___.",
-          o:["prescription","warning","plate"],
+          o:["prescription","warning","receipt"],
           a:0,
           why:{pt:"Prescription — receita médica.", en:"Prescription — a doctor's written order."}
         },
         {
           q:"When bacteria are not killed by a medicine, they are ___.",
-          o:["resistant","lucky","large"],
+          o:["resistant","lucky","dangerous"],
           a:0,
           why:{pt:"Resistant — resistente.", en:"Resistant — not affected."}
         },
@@ -179,7 +179,7 @@ Do not change my ideas. My text:
         },
         {
           q:"When a doctor writes the name of a medicine for you, he or she ___ it.",
-          o:["prescribes","survives","discovers"],
+          o:["prescribes","survives","recommends"],
           a:0,
           why:{pt:"Prescribe — receitar.", en:"Prescribe — order a medicine."}
         }

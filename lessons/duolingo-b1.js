@@ -104,32 +104,32 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Before Duolingo, von Ahn had ___.",
-          o:["sold two inventions to Google","worked as an English teacher","founded a university"],
+          o:["sold two inventions to Google","worked as an English teacher in Guatemala","founded a university"],
           a:0,
           why:{pt:"Vendido duas invenções ao Google.", en:"Sold two inventions to Google."}
         },
         {
           q:"Von Ahn wanted to create Duolingo because ___.",
-          o:["learning English was expensive in his country","he needed money","Google asked him"],
+          o:["learning English was expensive in his country","he needed money","Google asked him to build a free language app"],
           a:0,
           why:{pt:"Aprender inglês era caro no seu país.", en:"Learning English was expensive in his country."}
         },
         {
           q:"The streak works because ___.",
-          o:["breaking it feels like a loss","it gives free money","it is required by schools"],
+          o:["breaking it feels like a loss","it gives users free money","it is required by schools"],
           a:0,
           why:{pt:"Quebrá-la parece uma perda.", en:"Breaking it feels like a loss."}
         },
         {
           q:"In a freemium model, ___.",
-          o:["most users pay nothing","all users pay","only teachers pay"],
+          o:["most users pay nothing","all users pay a small monthly fee","only teachers pay"],
           a:0,
           why:{pt:"A maioria não paga nada.", en:"Most users pay nothing."}
         },
@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,13 +238,13 @@ Answer: unfair`
         },
         {
           q:"The internet jokes about Duo's reminders show that ___.",
-          o:["the reminders are very well known","nobody uses the app","the owl is unpopular"],
+          o:["the reminders are very well known","very few people actually use the app","the owl is unpopular"],
           a:0,
           why:{pt:"Os lembretes são muito conhecidos.", en:"The reminders are very well known."}
         },
         {
           q:"The teachers' criticism suggests the app is weaker at ___.",
-          o:["developing real conversation","teaching vocabulary","building habits"],
+          o:["developing real conversation","teaching new vocabulary to beginners","building habits"],
           a:0,
           why:{pt:"Desenvolver conversação real.", en:"Developing real conversation."}
         },

@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,25 +121,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Von Ahn recognized that free content ___.",
-          o:["is useless if people do not continue","is always effective","attracts no users"],
+          o:["is useless if people do not continue","is always effective for motivated adults","attracts no users"],
           a:0,
           why:{pt:"É inútil se as pessoas não continuam.", en:"It is useless if people do not continue."}
         },
         {
           q:"The streak exploits our ___.",
-          o:["aversion to losing what we have accumulated","love of reading","fear of owls"],
+          o:["aversion to losing what we have accumulated","love of reading and writing in our free time","fear of owls"],
           a:0,
           why:{pt:"Aversão a perder o que acumulamos.", en:"Our aversion to losing what we have accumulated."}
         },
         {
           q:"Duolingo's original business plan involved ___.",
-          o:["learners translating web content","selling books","charging all users"],
+          o:["learners translating web content","selling printed books","charging every user a monthly fee"],
           a:0,
           why:{pt:"Alunos traduzindo conteúdo da web.", en:"Learners translating web content."}
         },
         {
           q:"The author suggests Duolingo's real achievement may be ___.",
-          o:["making daily practice a habit","solving language learning","replacing schools"],
+          o:["making daily practice a habit","solving language learning for good","replacing schools"],
           a:0,
           why:{pt:"Tornar a prática diária um hábito.", en:"Making daily practice a habit."}
         }

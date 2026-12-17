@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,13 +238,13 @@ Answer: unfair`
       items:[
         {
           q:"Focusing on processing instead of nutrients makes the guide ___.",
-          o:["easier for ordinary people to use","more technical than other guides","useful mainly for doctors"],
+          o:["easier for ordinary people to use","more technical and harder to read than other guides","useful mainly for doctors"],
           a:0,
           why:{pt:"Mais fácil para as pessoas comuns.", en:"Easier for ordinary people to use."}
         },
         {
           q:"Advice about eating in company suggests that the guide sees food as ___.",
-          o:["also social and cultural","only a source of energy","a kind of medicine"],
+          o:["also social and cultural","only a source of energy for the body","a kind of medicine"],
           a:0,
           why:{pt:"Também social e cultural.", en:"Also social and cultural."}
         },
@@ -256,7 +256,7 @@ Answer: unfair`
         },
         {
           q:"The guide's influence on research suggests that it ___.",
-          o:["introduced a useful new idea","was mostly ignored abroad","contained several errors"],
+          o:["introduced a useful new idea","was mostly ignored by scientists abroad","contained several errors"],
           a:0,
           why:{pt:"Introduziu uma ideia nova e útil.", en:"It introduced a useful new idea."}
         }

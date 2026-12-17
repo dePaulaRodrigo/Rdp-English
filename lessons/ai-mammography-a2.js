@@ -104,26 +104,26 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"A mammogram is an X-ray picture of the ___.",
-          o:["breast","lungs","teeth"],
+          o:["breast","lungs","stomach"],
           a:0,
           why:{pt:"Raio X da mama.", en:"An X-ray of the breast."}
         },
         {
           q:"In many European countries, every mammogram is read by ___.",
-          o:["two radiologists","one nurse","a computer only"],
+          o:["two radiologists","one nurse","a computer program only"],
           a:0,
           why:{pt:"Dois radiologistas.", en:"Two radiologists."}
         },
         {
           q:"In the AI group, pictures with high risk went to ___.",
-          o:["two radiologists","one radiologist","no doctor"],
+          o:["two radiologists","only one radiologist","no doctor"],
           a:0,
           why:{pt:"Alto risco: dois radiologistas.", en:"High risk: two radiologists."}
         },
@@ -135,7 +135,7 @@ Do not change my ideas. My text:
         },
         {
           q:"In the study, the final decision was made by ___.",
-          o:["a radiologist","the AI","the patient"],
+          o:["a radiologist","the AI","the patient's own doctor"],
           a:0,
           why:{pt:"Sempre um radiologista.", en:"Always a radiologist."}
         }

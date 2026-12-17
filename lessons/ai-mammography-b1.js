@@ -107,20 +107,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Double reading is a problem because ___.",
-          o:["there are not enough radiologists","it misses many cancers","patients do not like it"],
+          o:["there are not enough radiologists","it misses many cancers that are small","patients do not like it"],
           a:0,
           why:{pt:"Dobra o trabalho num cenário de falta de radiologistas.", en:"It doubles the work amid a shortage of radiologists."}
         },
         {
           q:"In the AI group, exams with the highest score were read by ___.",
-          o:["two radiologists","one radiologist","the AI alone"],
+          o:["two radiologists","only one radiologist","the AI alone"],
           a:0,
           why:{pt:"Pontuação máxima: dois radiologistas.", en:"Highest score: two radiologists."}
         },
@@ -132,13 +132,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"A false positive is when ___.",
-          o:["a healthy woman is called back for tests","a cancer is missed","the AI breaks down"],
+          o:["a healthy woman is called back for tests","a cancer is missed by both radiologists","the AI breaks down"],
           a:0,
           why:{pt:"Mulher saudável chamada para mais exames.", en:"A healthy woman is called back for tests."}
         },
         {
           q:"The final results showed ___ interval cancers.",
-          o:["12% fewer","12% more","29% more"],
+          o:["12% fewer","12% more","29% more than before"],
           a:0,
           why:{pt:"Redução de 12%.", en:"A 12% reduction."}
         }

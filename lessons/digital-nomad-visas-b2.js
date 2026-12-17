@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,7 +117,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Before 2020, nomads' situation was ___.",
-          o:["tolerated rather than officially approved","fully legal","strictly punished"],
+          o:["tolerated rather than officially approved","fully legal under international agreements","strictly punished"],
           a:0,
           why:{pt:"Tolerada, não aprovada.", en:"Tolerated rather than approved."}
         },
@@ -129,17 +129,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Most schemes require proof that ___.",
-          o:[
-            "employers or clients are abroad and income is above a threshold",
-            "applicants speak the language",
-            "applicants own property"
-          ],
+          o:["employers or clients are abroad and income is above a threshold","applicants speak the local language well enough to work","applicants own property"],
           a:0,
           why:{pt:"Empregadores no exterior e renda acima do limite.", en:"Employers abroad and income above a threshold."}
         },
         {
           q:"By 2025, several schemes were moving towards ___.",
-          o:["longer, more predictable residence options","shorter stays","closing down"],
+          o:["longer, more predictable residence options","shorter stays with stricter income requirements","closing down"],
           a:0,
           why:{pt:"Opções de residência mais longas.", en:"Longer residence options."}
         },

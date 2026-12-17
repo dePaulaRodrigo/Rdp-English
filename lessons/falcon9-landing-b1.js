@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -232,19 +232,19 @@ Answer: unfair`
       items:[
         {
           q:"The text mentions the Space Shuttle to show that ___.",
-          o:["reuse alone does not guarantee low costs","SpaceX copied the Shuttle's design","the Shuttle failed on every mission"],
+          o:["reuse alone does not guarantee low costs","SpaceX copied the Shuttle's design for its own rockets","the Shuttle failed on every mission"],
           a:0,
           why:{pt:"Reutilizar não basta: tem de ser barato.", en:"Reuse alone is not enough."}
         },
         {
           q:"The early failures suggest that SpaceX ___.",
-          o:["learned through repeated attempts","gave up after the first problems","did not test its rockets enough"],
+          o:["learned through repeated attempts","gave up after the first problems and changed its plans","did not test enough"],
           a:0,
           why:{pt:"Aprendeu tentando várias vezes.", en:"It learned through repeated attempts."}
         },
         {
           q:"Landing vertically was a big deal mainly because ___.",
-          o:["no orbital-class stage had done it before","it was the first launch SpaceX ever made","the rocket was carrying astronauts"],
+          o:["no orbital-class stage had done it before","it was the very first launch SpaceX had ever attempted","it carried astronauts"],
           a:0,
           why:{pt:"Nenhum estágio orbital havia feito isso.", en:"No orbital-class stage had done it."}
         },

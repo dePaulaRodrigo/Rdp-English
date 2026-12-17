@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,7 +115,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first sentence emphasizes that the outage was ___.",
-          o:["not caused by an attack","caused by Microsoft","planned in advance"],
+          o:["not caused by an attack","caused by a faulty Microsoft update","planned in advance"],
           a:0,
           why:{
             pt:"Não foi crime nem Estado hostil: foi uma atualização de rotina.",
@@ -124,13 +124,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The discrepancy had gone unnoticed because ___.",
-          o:["earlier files never used the 21st field","nobody read the code","Windows hid the error"],
+          o:["earlier files never used the 21st field","nobody had read the code before it was released","Windows hid the error"],
           a:0,
           why:{pt:"Os arquivos anteriores nunca usaram o 21º campo.", en:"Earlier files never actually used the 21st field."}
         },
         {
           q:"The fault crashed the whole operating system because Falcon ___.",
-          o:["runs as a kernel-mode driver","was installed on Linux","used BitLocker"],
+          o:["runs as a kernel-mode driver","was installed on Linux servers as well as Windows","used BitLocker"],
           a:0,
           why:{pt:"Um erro em modo kernel derruba o sistema inteiro.", en:"A fault in kernel mode brings down the whole system."}
         },

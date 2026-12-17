@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,19 +233,19 @@ Answer: unfair`
       items:[
         {
           q:"Calling the pre-2020 situation a 'grey area' suggests that nomads ___.",
-          o:["were not clearly legal or illegal","were always breaking the law","had special visas"],
+          o:["were not clearly legal or illegal","were always breaking the law in every country","had special visas"],
           a:0,
           why:{pt:"Não estavam clara e legalmente definidos.", en:"Were not clearly legal or illegal."}
         },
         {
           q:"Governments saw the pandemic as an opportunity because ___.",
-          o:["many people could suddenly work from anywhere","tourism was growing","offices were opening"],
+          o:["many people could suddenly work from anywhere","tourism was growing faster than ever before","offices were opening"],
           a:0,
           why:{pt:"Muita gente passou a poder trabalhar de qualquer lugar.", en:"Many could work from anywhere."}
         },
         {
           q:"The phrase 'without taking local jobs' explains why countries ___.",
-          o:["see nomads as an economic benefit","fear nomads","limit tourism"],
+          o:["see nomads as an economic benefit","fear that nomads will stay forever and become citizens","limit tourism"],
           a:0,
           why:{pt:"Veem nômades como benefício econômico.", en:"See nomads as an economic benefit."}
         },

@@ -97,38 +97,38 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"In Go, a player has around ___ possible moves per turn.",
-          o:["250","35","19"],
+          o:["250","35","about 1,000"],
           a:0,
           why:{pt:"Cerca de 250, contra 35 no xadrez.", en:"About 250, against 35 in chess."}
         },
         {
           q:"A computer cannot calculate every possibility in Go because ___.",
-          o:["there are too many positions","the rules are secret","the board is too small"],
+          o:["there are too many positions","the rules of Go are kept secret by experts","the board is too small"],
           a:0,
           why:{pt:"Há posições demais.", en:"There are too many positions."}
         },
         {
           q:"One of AlphaGo's networks ___.",
-          o:["estimated who was winning","spoke to the players","moved the stones"],
+          o:["estimated who was winning","spoke to the players during the game","moved the stones"],
           a:0,
           why:{pt:"Estimava quem estava ganhando.", en:"It estimated who was winning."}
         },
         {
           q:"AlphaGo first learned from ___.",
-          o:["human experts' moves","chess games","random moves only"],
+          o:["human experts' moves","chess games played by Deep Blue","random moves only"],
           a:0,
           why:{pt:"De lances de especialistas humanos.", en:"From human experts' moves."}
         },
         {
           q:"AlphaGo Zero learned ___.",
-          o:["only by playing against itself","from Lee Sedol","from books"],
+          o:["only by playing against itself","from Lee Sedol","from books written by Go masters"],
           a:0,
           why:{pt:"Só jogando contra si mesmo.", en:"Only by playing against itself."}
         }

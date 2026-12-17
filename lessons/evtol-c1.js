@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -114,13 +114,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author argues that the current wave is different because of ___.",
-          o:["new enabling technologies","a new dream","lower ticket prices"],
+          o:["new enabling technologies","a new dream of flying over traffic jams","lower ticket prices"],
           a:0,
           why:{pt:"O que distingue esta onda é a tecnologia habilitadora.", en:"What distinguishes this wave is the enabling technology."}
         },
         {
           q:"Noise is described as ___.",
-          o:["perhaps the key factor for public acceptance","irrelevant in cities","worse than in helicopters"],
+          o:["perhaps the key factor for public acceptance","irrelevant in cities","worse than in helicopters because of the many rotors"],
           a:0,
           why:{pt:"Arguably the decisive factor.", en:"Arguably the decisive factor."}
         },
@@ -132,13 +132,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Some start-ups failed because ___.",
-          o:["Western certification took a long time","China banned them","their aircraft were too quiet"],
+          o:["Western certification took a long time","China banned them from selling their aircraft abroad","their aircraft were too quiet"],
           a:0,
           why:{pt:"O processo lento ocidental, que várias não sobreviveram.", en:"The slow Western process, which several did not survive."}
         },
         {
           q:"Rapid charging is a problem because it ___.",
-          o:["shortens battery life","is too slow","requires jet fuel"],
+          o:["shortens battery life","takes far too long for commercial use","requires jet fuel"],
           a:0,
           why:{pt:"Acelera a degradação da bateria.", en:"It accelerates battery degradation."}
         },

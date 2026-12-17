@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,13 +234,13 @@ Answer: unfair`
       items:[
         {
           q:"The text suggests the 8 x 8 rule spread because ___.",
-          o:["people repeated half of a recommendation","doctors tested it carefully for years","a law made schools teach it to children"],
+          o:["people repeated half of a recommendation","doctors had tested it carefully for many years","a law made schools teach it to children"],
           a:0,
           why:{pt:"Repetiram metade de uma recomendação.", en:"Half a recommendation was repeated."}
         },
         {
           q:"Valtin's conclusion was limited to healthy adults in a mild climate because ___.",
-          o:["heat and exercise increase water needs","sick people need much less water","he had only studied young children"],
+          o:["heat and exercise increase water needs","sick people need much less water than healthy people","he had only studied young children"],
           a:0,
           why:{pt:"Calor e exercício aumentam a necessidade.", en:"Heat and exercise raise needs."}
         },

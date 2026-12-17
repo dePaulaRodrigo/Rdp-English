@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,25 +121,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Valtin's search for evidence ended ___.",
-          o:["largely empty-handed","with strong proof","with a new rule"],
+          o:["largely empty-handed","with strong proof from several large trials","with a new rule"],
           a:0,
           why:{pt:"Praticamente de mãos vazias.", en:"Largely empty-handed."}
         },
         {
           q:"The 1945 figure was reinterpreted as ___.",
-          o:["a minimum for drinking water alone","total water from all sources","a maximum limit"],
+          o:["a minimum for drinking water alone","the total water from food and all drinks together","a maximum limit"],
           a:0,
           why:{pt:"Um mínimo só de água bebida.", en:"A minimum of drinking water alone."}
         },
         {
           q:"The claim that caffeinated drinks don't count has been ___.",
-          o:["largely undermined by recent research","proven correct","never studied"],
+          o:["largely undermined by recent research","proven correct by every study since 1945","never studied"],
           a:0,
           why:{pt:"Enfraquecida por pesquisas recentes.", en:"Undermined by research."}
         },
         {
           q:"The body's fluid balance is maintained by ___.",
-          o:["thirst, hormones and the kidneys","willpower","only the stomach"],
+          o:["thirst, hormones and the kidneys","willpower and a fixed daily routine of drinking","the stomach"],
           a:0,
           why:{pt:"Sede, hormônios e rins.", en:"Thirst, hormones and kidneys."}
         },

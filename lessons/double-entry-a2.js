@@ -104,7 +104,7 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -117,25 +117,25 @@ Do not change my ideas. My text:
         },
         {
           q:"When you buy apples with cash, the cash account gets ___.",
-          o:["a credit","a debit","nothing"],
+          o:["a credit","a debit","nothing at all on either side"],
           a:0,
           why:{pt:"Um crédito (menos dinheiro).", en:"A credit (less money)."}
         },
         {
           q:"If the two sides are not equal, ___.",
-          o:["there is a mistake","you made a profit","the bank pays you"],
+          o:["there is a mistake","you made a profit this month","the bank pays you"],
           a:0,
           why:{pt:"Há um erro.", en:"There is a mistake."}
         },
         {
           q:"Luca Pacioli was ___.",
-          o:["a teacher of mathematics","a banker","a king"],
+          o:["a teacher of mathematics","a rich banker from Florence","a king"],
           a:0,
           why:{pt:"Professor de matemática.", en:"A teacher of mathematics."}
         },
         {
           q:"Pacioli's book was important because ___.",
-          o:["it was printed, so many people could read it","he invented the system","it was secret"],
+          o:["it was printed, so many people could read it","he invented the system himself in Venice","it was secret"],
           a:0,
           why:{pt:"Foi impresso; muita gente pôde ler.", en:"It was printed, so many could read it."}
         }

@@ -105,14 +105,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Coubertin believed international competition could ___.",
-          o:["promote understanding between nations","make countries richer","replace schools"],
+          o:["promote understanding between nations","make countries richer","replace physical education in schools"],
           a:0,
           why:{pt:"Promover entendimento entre nações.", en:"Promote understanding between nations."}
         },
@@ -124,19 +124,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Money for the Games came partly from ___.",
-          o:["private donors and stamps","the IOC only","other governments"],
+          o:["private donors and stamps","the IOC and its members only","other governments"],
           a:0,
           why:{pt:"Doadores e selos.", en:"Donors and stamps."}
         },
         {
           q:"The swimming events took place ___.",
-          o:["in the open sea","in a new pool","in a river"],
+          o:["in the open sea","in a new pool built for the Games","in a river"],
           a:0,
           why:{pt:"No mar aberto.", en:"In the open sea."}
         },
         {
           q:"Winners in 1896 received ___.",
-          o:["a silver medal and an olive branch","a gold medal","money"],
+          o:["a silver medal and an olive branch","a gold medal","a prize in money and a diploma"],
           a:0,
           why:{pt:"Medalha de prata e ramo de oliveira.", en:"A silver medal and an olive branch."}
         }
@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -239,23 +239,19 @@ Answer: unfair`
         },
         {
           q:"Expectations for the marathon were high because ___.",
-          o:["Greece hadn't won the earlier track events","Louis was famous","it was the first event"],
+          o:["Greece hadn't won the earlier track events","Louis was famous","it was the first event of the whole Games"],
           a:0,
           why:{pt:"A Grécia não tinha vencido as provas anteriores.", en:"Greece hadn't won earlier track events."}
         },
         {
           q:"The phrase \"existed only in books\" means the Games ___.",
-          o:["were only a memory from history","were very popular","were written about every year"],
+          o:["were only a memory from history","were very popular","were described in new books every single year"],
           a:0,
           why:{pt:"Eram só memória histórica.", en:"Were only a historical memory."}
         },
         {
           q:"The last sentence suggests that before 1896 ___.",
-          o:[
-            "not everyone believed the Olympic idea would work",
-            "everyone loved the Olympics",
-            "the IOC had failed many times"
-          ],
+          o:["not everyone believed the Olympic idea would work","everyone loved the Olympics","the IOC had failed many times"],
           a:0,
           why:{pt:"Nem todos acreditavam na ideia.", en:"Not everyone believed in it."}
         }
