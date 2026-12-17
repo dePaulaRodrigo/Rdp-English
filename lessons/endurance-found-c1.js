@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,37 +119,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author describes the expedition of 1914–16 as having ___.",
-          o:["failed in every aim yet become a parable of leadership","achieved all its goals","lost its leader"],
+          o:["failed in every aim yet become a parable of leadership","achieved its aims, though at a terrible human cost","been forgotten until the wreck was finally found"],
           a:0,
           why:{pt:"Falhado em tudo, mas virado parábola de liderança.", en:"Failed but became a parable of leadership."}
         },
         {
           q:"The Weddell Sea's gyre made searches difficult because it ___.",
-          o:["keeps ice circulating and compacting","warms the water","moves the wreck"],
+          o:["keeps ice circulating and compacting","makes the water too warm for robots","carries wrecks far from where they sank"],
           a:0,
           why:{pt:"Mantém o gelo circulando e se compactando.", en:"Keeps ice circulating and compacting."}
         },
         {
           q:"The search was an implicit test of ___.",
-          o:["the precision of early navigation","modern satellites","Shackleton's diary"],
+          o:["the precision of early navigation","the accuracy of modern satellites","the truth of Shackleton's diary"],
           a:0,
           why:{pt:"A precisão da navegação antiga.", en:"The precision of early navigation."}
         },
         {
           q:"The wreck was preserved because of ___.",
-          o:["near-freezing water and no wood-boring organisms","a protective coating","shallow depth"],
+          o:["near-freezing water and no wood-boring organisms","a protective coating applied by the crew in 1915","the shallow depth at which the ship came to rest"],
           a:0,
           why:{pt:"Água quase congelada e ausência de organismos.", en:"Cold water and no wood-borers."}
         },
         {
           q:"The team's restraint reflects a shift towards ___.",
-          o:["in situ preservation","salvage","tourism"],
+          o:["in situ preservation","commercial salvage","polar tourism"],
           a:0,
           why:{pt:"Preservação no local.", en:"In situ preservation."}
         },
         {
           q:"The author's final idea is that discovery should mean ___.",
-          o:["knowledge without possession","ownership of artefacts","rapid recovery"],
+          o:["knowledge without possession","ownership of the artefacts","quick recovery of the wreck"],
           a:0,
           why:{pt:"Conhecimento sem posse.", en:"Knowledge without possession."}
         }

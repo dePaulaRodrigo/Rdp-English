@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,37 +122,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The rule's precision gives it ___.",
-          o:["an air of scientific authority","a commercial purpose","legal force"],
+          o:["an air of scientific authority","a clear commercial purpose","the force of an official law"],
           a:0,
           why:{pt:"Ar de autoridade científica.", en:"An air of scientific authority."}
         },
         {
           q:"The author calls the rule's genealogy a cautionary tale about ___.",
-          o:["the loss of qualifications in transmission","bottled water companies","bad kidneys"],
+          o:["the loss of qualifications in transmission","marketing by the bottled-water industry","the risks of kidney disease in adults"],
           a:0,
           why:{pt:"A perda de ressalvas na transmissão.", en:"Lost qualifications in transmission."}
         },
         {
           q:"Over time, the rule acquired ___.",
-          o:["unproven benefits like flushing out toxins","stronger evidence","official approval in 2002"],
+          o:["unproven benefits like flushing out toxins","stronger evidence from studies after 1945","official approval from Valtin in 2002"],
           a:0,
           why:{pt:"Benefícios não comprovados.", en:"Unproven benefits."}
         },
         {
           q:"According to the text, habitual coffee and tea ___.",
-          o:["contribute meaningfully to hydration","cause dehydration","should be excluded"],
+          o:["contribute meaningfully to hydration","cause dehydration in most adults","should be left out of the total"],
           a:0,
           why:{pt:"Contribuem para a hidratação.", en:"Contribute to hydration."}
         },
         {
           q:"Exercise-associated hyponatraemia is linked to ___.",
-          o:["excessive drinking in endurance sport","too little salt in food","drinking coffee"],
+          o:["excessive drinking in endurance sport","too little salt in everyday food","drinking strong coffee before exercise"],
           a:0,
           why:{pt:"Beber em excesso em provas longas.", en:"Excessive drinking in endurance sport."}
         },
         {
           q:"The author recommends that professionals ___.",
-          o:["restore the original qualifications","create a new universal rule","stop talking about water"],
+          o:["restore the original qualifications","create a new and simpler universal rule","stop giving any advice about water"],
           a:0,
           why:{pt:"Restaurar as ressalvas originais.", en:"Restore the qualifications."}
         }

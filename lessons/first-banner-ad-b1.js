@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,25 +226,25 @@ Answer: unfair`
       items:[
         {
           q:"The fact that AT&T paid a fixed fee suggests that in 1994 ___.",
-          o:["advertisers did not yet pay per click","clicks were very expensive","ads were free"],
+          o:["advertisers did not yet pay per click","each click cost advertisers a lot","websites showed ads for free"],
           a:0,
           why:{pt:"Ainda não se pagava por clique.", en:"Advertisers did not yet pay per click."}
         },
         {
           q:"The 44% figure should be read with some care because ___.",
-          o:["it comes from people involved in the campaign","it was invented by Guinness","nobody saw the ad"],
+          o:["it comes from people involved in the campaign","Guinness World Records invented the number","only a few hundred people visited the site"],
           a:0,
           why:{pt:"Vem de quem participou da campanha.", en:"It comes from people involved."}
         },
         {
           q:"Banner blindness happens mainly because ___.",
-          o:["users learn that banners rarely contain what they need","banners are invisible","screens are too small"],
+          o:["users learn that banners rarely contain what they need","most banners are too small to see on a phone","web designers hide banners at the bottom of pages"],
           a:0,
           why:{pt:"Usuários aprendem que banners raramente têm o que procuram.", en:"Users learn banners rarely hold what they need."}
         },
         {
           q:"Advertisers turned to targeting and video because ___.",
-          o:["simple banners no longer attract attention","banners became illegal","video is cheaper"],
+          o:["simple banners no longer attract attention","banner ads were banned in many countries","video ads cost less to make than banners"],
           a:0,
           why:{pt:"Banners simples não atraem mais atenção.", en:"Simple banners no longer attract attention."}
         }

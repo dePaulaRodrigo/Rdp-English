@@ -102,7 +102,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -113,25 +113,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"HotWired's key contribution, besides the term \"banner ad\", was ___.",
-          o:["reporting clicks to advertisers","inventing the mouse","creating pop-ups"],
+          o:["reporting clicks to advertisers","designing the first computer mouse","inventing the pop-up window"],
           a:0,
           why:{pt:"Informar cliques aos anunciantes.", en:"Reporting clicks to advertisers."}
         },
         {
           q:"Clicking the AT&T ad led to ___.",
-          o:["content, not a hard sell","a phone sales page","a contest"],
+          o:["content, not a hard sell","a page selling phone plans","a contest with cash prizes"],
           a:0,
           why:{pt:"Conteúdo, não venda agressiva.", en:"Content, not a hard sell."}
         },
         {
           q:"AT&T's payment model resembled ___.",
-          o:["traditional print advertising","today's auctions","pay-per-click"],
+          o:["traditional print advertising","today's real-time ad auctions","the modern pay-per-click model"],
           a:0,
           why:{pt:"Publicidade impressa tradicional.", en:"Traditional print advertising."}
         },
         {
           q:"Benway and Lane showed that users ___.",
-          o:["often overlooked information in banners","always clicked on banners","preferred animated ads"],
+          o:["often overlooked information in banners","almost always clicked on the banners","preferred animated ads to static ones"],
           a:0,
           why:{pt:"Muitas vezes não notavam informação em banners.", en:"Often overlooked information in banners."}
         },

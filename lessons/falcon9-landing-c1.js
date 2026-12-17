@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,39 +124,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The Shuttle became a \"cautionary tale\" because ___.",
-          o:["it suggested that reuse did not pay","it never flew twice","it was too small"],
+          o:["it suggested that reuse did not pay","its orbiters never flew more than once","it was too small to carry satellites"],
           a:0,
           why:{pt:"Sugeria que reutilizar não compensava.", en:"It suggested reuse did not pay."}
         },
         {
           q:"SpaceX \"inverted the premise by narrowing it\" means it ___.",
-          o:["aimed at partial rather than full reuse","built a bigger Shuttle","stopped trying to land"],
+          o:["aimed at partial rather than full reuse","built a bigger version of the Shuttle","stopped trying to land its rockets"],
           a:0,
           why:{pt:"Mirou reutilização parcial.", en:"It aimed at partial reuse."}
         },
         {
           q:"The landing burn \"admits no margin\" because ___.",
-          o:[
-            "even one engine produces more thrust than the stage weighs",
-            "fuel runs out immediately",
-            "the legs are fragile"
-          ],
+          o:["even one engine produces more thrust than the stage weighs","the stage runs out of fuel as soon as it separates","the landing legs cannot unfold until the last second"],
           a:0,
           why:{pt:"Um só motor no mínimo empurra mais que o peso do estágio.", en:"One engine at minimum exceeds the stage's weight."}
         },
         {
           q:"According to the text, the real payoff came from ___.",
-          o:["repeated reuse over many flights","the first landing alone","government subsidies"],
+          o:["repeated reuse over many flights","the first successful landing alone","large subsidies from governments"],
           a:0,
           why:{pt:"Da reutilização repetida.", en:"From repeated reuse."}
         },
         {
           q:"The last sentence suggests that the debate is now about ___.",
-          o:[
-            "governing the consequences of abundant launches",
-            "whether reuse is possible",
-            "returning to expendable rockets"
-          ],
+          o:["governing the consequences of abundant launches","whether reusing rockets is possible at all","a return to cheaper expendable rockets"],
           a:0,
           why:{pt:"Como governar as consequências.", en:"How to govern the consequences."}
         }

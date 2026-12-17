@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -114,33 +114,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, modern eVTOLs ___.",
-          o:["look very different from the traditional image of a flying car","are cars that can fly","use jet engines"],
+          o:["look very different from the traditional image of a flying car","are basically ordinary cars that have been adapted to fly","use small jet engines instead of electric motors"],
           a:0,
           why:{pt:"Pouca semelhança com a imagem clássica.", en:"Little resemblance to the classic image."}
         },
         {
           q:"Distributing thrust across several rotors provides ___.",
-          o:["redundancy if one rotor fails","higher speed","lower prices"],
+          o:["redundancy if one rotor fails","a much higher top speed","lower prices for passengers"],
           a:0,
           why:{pt:"Se um rotor falhar, os outros continuam.", en:"If one rotor fails, the others continue."}
         },
         {
           q:"São Paulo is mentioned because ___.",
-          o:[
-            "it already has a very large helicopter fleet",
-            "Eve's factory is in the city center",
-            "it banned helicopters"
-          ],
+          o:["it already has a very large helicopter fleet","Eve's main factory is in the city center","the city has banned helicopter flights"],
           a:0,
           why:{pt:"Uma das maiores frotas de helicópteros do mundo.", en:"One of the world's busiest helicopter fleets."}
         },
         {
           q:"Western regulators have been cautious because ___.",
-          o:[
-            "eVTOLs fail in different ways from conventional aircraft",
-            "they do not like Chinese companies",
-            "eVTOLs are too noisy"
-          ],
+          o:["eVTOLs fail in different ways from conventional aircraft","they do not want to help Chinese companies compete","eVTOLs are louder than most helicopters"],
           a:0,
           why:{pt:"Modos de falha muito diferentes.", en:"Very different failure modes."}
         },

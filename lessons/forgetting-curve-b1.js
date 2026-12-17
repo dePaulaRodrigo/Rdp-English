@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -116,25 +116,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Ebbinghaus avoided real words because they would ___.",
-          o:["trigger different associations","be too long","be too easy to forget"],
+          o:["trigger different associations","take too long to memorize","be forgotten too easily"],
           a:0,
           why:{pt:"Provocariam associações diferentes.", en:"They would trigger associations."}
         },
         {
           q:"\"Savings\" measured ___.",
-          o:["the time saved when relearning","money spent on books","the number of lists"],
+          o:["the time saved when relearning","the number of syllables he kept","the hours he spent each day"],
           a:0,
           why:{pt:"O tempo economizado ao reaprender.", en:"Time saved when relearning."}
         },
         {
           q:"Forgetting was fastest ___.",
-          o:["in the first hours after learning","after a month","after a year"],
+          o:["in the first hours after learning","between one week and one month","after he relearned each list"],
           a:0,
           why:{pt:"Nas primeiras horas.", en:"In the first hours."}
         },
         {
           q:"The 2015 replication found ___.",
-          o:["a curve very similar to the original","no forgetting at all","a completely different curve"],
+          o:["a curve very similar to the original","that people today forget much less","a completely different pattern"],
           a:0,
           why:{pt:"Curva muito parecida.", en:"A very similar curve."}
         }
@@ -220,7 +220,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -231,13 +231,13 @@ Answer: unfair`
       items:[
         {
           q:"Ebbinghaus tested himself probably because ___.",
-          o:["he was always available and consistent","nobody else wanted money","it was required by law"],
+          o:["he was always available and consistent","other people refused to take part","universities required it at the time"],
           a:0,
           why:{pt:"Ele estava sempre disponível.", en:"He was always available."}
         },
         {
           q:"The forgetting curve suggests that teachers should ___.",
-          o:["review new material soon after teaching it","never review","teach only once a month"],
+          o:["review new material soon after teaching it","wait a month before reviewing anything","use nonsense syllables in their lessons"],
           a:0,
           why:{pt:"Revisar logo depois de ensinar.", en:"Review soon after teaching."}
         },
@@ -249,7 +249,7 @@ Answer: unfair`
         },
         {
           q:"The 2015 replication is important because it shows that ___.",
-          o:["Ebbinghaus's results were not just luck","memory has changed since 1885","apps are better than books"],
+          o:["Ebbinghaus's results were not just luck","human memory has changed since 1885","learning apps work better than books"],
           a:0,
           why:{pt:"Os resultados não foram sorte.", en:"The results were not luck."}
         }

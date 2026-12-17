@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,21 +118,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph presents the AI Act as unusual because it ___.",
-          o:[
-            "tries to regulate before the effects are understood",
-            "was written by companies",
-            "only applies to governments"
-          ],
+          o:["tries to regulate before the effects are understood","was drafted mainly by the large technology companies","applies only to AI used by governments and police"],
           a:0,
           why:{pt:"Tenta legislar antes de os efeitos serem compreendidos.", en:"It tries to legislate before effects are understood."}
         },
         {
           q:"The example of the recommendation engine and the recruitment tool shows that ___.",
-          o:[
-            "the same model can carry different risks in different contexts",
-            "recruitment tools are always banned",
-            "recommendation engines are high risk"
-          ],
+          o:["the same model can carry different risks in different contexts","recruitment tools of every kind are banned under the Act","recommendation engines are treated as high-risk systems"],
           a:0,
           why:{
             pt:"O mesmo modelo pode ser inofensivo ou perigoso, conforme o uso.",
@@ -141,25 +133,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The Act combines product safety law with ___.",
-          o:["a fundamental-rights rationale","criminal law","tax law"],
+          o:["a fundamental-rights rationale","principles of criminal law","rules taken from tax law"],
           a:0,
           why:{pt:"Enxerta uma lógica de direitos fundamentais.", en:"It grafts on a fundamental-rights rationale."}
         },
         {
           q:"Generative models challenged the Act's logic because ___.",
-          o:["they have no single intended purpose","they are always prohibited","they are too small"],
+          o:["they have no single intended purpose","they are banned under the first tier","they are too small to be regulated"],
           a:0,
           why:{pt:"Um modelo de base não tem uma finalidade única.", en:"A foundation model has no single intended purpose."}
         },
         {
           q:"\"Systemic risk\" is presumed when a model ___.",
-          o:["exceeds a threshold of training compute","is used by governments","produces deepfakes"],
+          o:["exceeds a threshold of training compute","is used by public authorities","is able to produce deepfakes"],
           a:0,
           why:{pt:"Acima de um limite de computação de treinamento.", en:"Above a threshold of training compute."}
         },
         {
           q:"The final paragraph presents the 2026 delay as ___.",
-          o:["open to two opposing interpretations","clearly a mistake","clearly a success"],
+          o:["open to two opposing interpretations","clearly a mistake by the EU","clearly a success for the EU"],
           a:0,
           why:{pt:"Duas narrativas concorrentes.", en:"Two competing narratives."}
         }

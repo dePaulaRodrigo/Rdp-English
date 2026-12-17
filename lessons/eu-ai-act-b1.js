@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,19 +233,19 @@ Answer: unfair`
       items:[
         {
           q:"The comparison with the GDPR suggests that the AI Act ___.",
-          o:["could also influence companies outside Europe","replaced the GDPR","only applies to data"],
+          o:["could also influence companies outside Europe","has now replaced the GDPR in the EU","applies only to the use of personal data"],
           a:0,
           why:{pt:"Como o GDPR, alcança empresas de fora.", en:"Like the GDPR, it reaches foreign companies."}
         },
         {
           q:"Emotion recognition at work is banned probably because ___.",
-          o:["it can easily be used against employees","it is too expensive","it never works"],
+          o:["it can easily be used against employees","it is too expensive for most companies","it has never worked in any real test"],
           a:0,
           why:{pt:"Pode ser usado contra os empregados.", en:"It can be used against employees."}
         },
         {
           q:"The areas listed as high risk have in common that ___.",
-          o:["errors can seriously affect people's lives","they all use chatbots","they are all public services"],
+          o:["errors can seriously affect people's lives","they all depend on the use of chatbots","they are all run by public authorities"],
           a:0,
           why:{pt:"Erros afetam seriamente a vida das pessoas.", en:"Errors can seriously affect people's lives."}
         },

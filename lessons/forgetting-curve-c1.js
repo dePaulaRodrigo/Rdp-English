@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,37 +118,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The prevailing view before Ebbinghaus was that higher mental processes were ___.",
-          o:["too fluid and private for experiments","easy to measure","purely physical"],
+          o:["too fluid and private for experiments","easy to measure with simple tests","purely physical processes of the brain"],
           a:0,
           why:{pt:"Fluidos e privados demais.", en:"Too fluid and private."}
         },
         {
           q:"Ebbinghaus's strategy was to ___.",
-          o:["strip the problem down until it was tractable","study as many people as possible","rely on philosophy"],
+          o:["strip the problem down until it was tractable","study as many different people as possible","rely mainly on philosophical arguments"],
           a:0,
           why:{pt:"Reduzir o problema ao essencial.", en:"Strip the problem down."}
         },
         {
           q:"The savings method is valuable because it ___.",
-          o:["detects learning even after recall has failed","measures only recognition","is faster than recall"],
+          o:["detects learning even after recall has failed","measures recognition rather than recall","is faster to carry out than recall tests"],
           a:0,
           why:{pt:"Detecta aprendizado mesmo sem lembrança.", en:"It detects learning after recall fails."}
         },
         {
           q:"The author says Ebbinghaus documented overlearning and spacing ___.",
-          o:["half a century before they became standard","after modern psychologists","by accident"],
+          o:["half a century before they became standard","only after other psychologists had done so","almost by accident, without noticing"],
           a:0,
           why:{pt:"Meio século antes de virarem padrão.", en:"Half a century early."}
         },
         {
           q:"The main objection to Ebbinghaus's work concerns ___.",
-          o:["the use of a single subject and meaningless material","his mathematics","his nationality"],
+          o:["the use of a single subject and meaningless material","errors in the mathematics behind the curve","the short delays he used between sessions"],
           a:0,
           why:{pt:"Um só sujeito e material sem sentido.", en:"A single subject and meaningless material."}
         },
         {
           q:"The pedagogical lesson is that forgetting is ___.",
-          o:["predictable and therefore manageable","inevitable and hopeless","caused by sleep"],
+          o:["predictable and therefore manageable","inevitable, so effort is wasted","caused mainly by a lack of sleep"],
           a:0,
           why:{pt:"Previsível e administrável.", en:"Predictable and manageable."}
         }

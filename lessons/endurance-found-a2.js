@@ -104,14 +104,14 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Shackleton's plan was to ___.",
-          o:["cross Antarctica on foot","find a new island","catch whales"],
+          o:["cross Antarctica on foot","find a new island in the sea","sail around the whole world"],
           a:0,
           why:{pt:"Atravessar a Antártida a pé.", en:"Cross Antarctica on foot."}
         },
@@ -123,19 +123,19 @@ Do not change my ideas. My text:
         },
         {
           q:"Of the crew, ___.",
-          o:["every member survived","half survived","nobody survived"],
+          o:["every member survived","only half of the men survived","nobody came back home"],
           a:0,
           why:{pt:"Todos sobreviveram.", en:"Every member survived."}
         },
         {
           q:"In 2022, the team searched with ___.",
-          o:["underwater robots","divers","planes"],
+          o:["underwater robots","teams of divers","small planes"],
           a:0,
           why:{pt:"Robôs submarinos.", en:"Underwater robots."}
         },
         {
           q:"When they found the ship, the team ___.",
-          o:["took photos but did not touch it","brought it to the surface","took its name board"],
+          o:["took photos but did not touch it","brought the ship up to the surface","took the name board to a museum"],
           a:0,
           why:{pt:"Fotografou, mas não tocou.", en:"Took photos but did not touch it."}
         }
