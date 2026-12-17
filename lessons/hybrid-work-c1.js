@@ -98,7 +98,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,35 +115,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Observational data are unreliable here because ___.",
-          o:["firms with flexible policies differ in other ways","they are too old","employees refuse surveys"],
+          o:["firms with flexible policies differ in other ways","the data were collected before the pandemic","most employees refuse to answer surveys"],
           a:0,
           why:{pt:"As empresas diferem em outros aspectos.", en:"Firms differ in other ways."}
         },
         {
           q:"The findings \"challenge both camps\" because ___.",
-          o:[
-            "productivity did not fall, but benefits were in retention, not output",
-            "hybrid work increased output enormously",
-            "office work was more productive"
-          ],
+          o:["productivity did not fall, but benefits were in retention, not output","hybrid workers produced far more than their colleagues in the office","the office group turned out to be clearly more productive"],
           a:0,
           why:{pt:"Desempenho igual; ganho na retenção.", en:"Same performance; gains in retention."}
         },
         {
           q:"The managers' change of view suggests that beliefs about remote work ___.",
-          o:["may rely more on intuition than observation","are always correct","never change"],
+          o:["may rely more on intuition than observation","are usually correct when tested","rarely change, whatever the data"],
           a:0,
           why:{pt:"Mais intuição que observação.", en:"More intuition than observation."}
         },
         {
           q:"One limitation of the study is that it cannot capture ___.",
-          o:["long-term effects on innovation and new hires","promotion rates","quit rates"],
+          o:["long-term effects on innovation and new hires","the effect on promotion rates","the effect on quit rates"],
           a:0,
           why:{pt:"Efeitos de longo prazo.", en:"Long-term effects."}
         },
         {
           q:"The author recommends treating the result as ___.",
-          o:["rigorous evidence, neither universal nor irrelevant","a universal rule","an outlier to ignore"],
+          o:["rigorous evidence, neither universal nor irrelevant","a rule that applies to every company","an unusual result that can be ignored"],
           a:0,
           why:{pt:"Evidência rigorosa, nem universal nem descartável.", en:"Rigorous evidence, neither universal nor dismissible."}
         }

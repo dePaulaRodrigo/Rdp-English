@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,7 +112,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author describes the Hawthorne studies as ___.",
-          o:["a durable founding myth of management","a recent discovery","an unknown experiment"],
+          o:["a durable founding myth of management","a recent discovery in psychology","an experiment few people know about"],
           a:0,
           why:{pt:"Um dos mitos fundadores mais duradouros.", en:"One of the most durable founding myths."}
         },
@@ -124,29 +124,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The bank wiring room extended the argument that ___.",
-          o:["informal groups can matter as much as formal rules","pay is the only motivator","lighting is decisive"],
+          o:["informal groups can matter as much as formal rules","pay is the only thing that really motivates workers","lighting has a decisive effect on output"],
           a:0,
           why:{pt:"A organização informal importa tanto quanto a formal.", en:"Informal organization matters as much as formal."}
         },
         {
           q:"Critics note that the output gains coincided with ___.",
-          o:["a change to group incentive pay","better lighting","longer breaks only"],
+          o:["a change to group incentive pay","better lighting in the room","longer breaks and nothing else"],
           a:0,
           why:{pt:"Mudança para incentivo por pequeno grupo.", en:"A change to a small-group incentive scheme."}
         },
         {
           q:"The Great Depression is mentioned because it ___.",
-          o:["changed how much workers had to lose","closed the factory","ended the studies early"],
+          o:["changed how much workers had to lose","forced the factory to close for a year","brought the studies to a sudden end"],
           a:0,
           why:{pt:"Mudou o que estava em jogo para manter o emprego.", en:"It changed the stakes of keeping a job."}
         },
         {
           q:"The author's conclusion for HR is that ___.",
-          o:[
-            "human factors are real, but stories should not replace evidence",
-            "the studies should be forgotten",
-            "observation never affects behavior"
-          ],
+          o:["human factors are real, but stories should not replace evidence","the studies should be dropped from management courses","being observed never changes how people behave at work"],
           a:0,
           why:{pt:"Fatores humanos reais, mas cuidado com histórias consagradas.", en:"Real human factors, but beware of received stories."}
         }

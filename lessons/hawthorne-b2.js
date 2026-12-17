@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,13 +112,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The Hawthorne studies began as ___.",
-          o:["an industrial engineering exercise","a psychology experiment","a government project"],
+          o:["an industrial engineering exercise","a psychology experiment at Harvard","a project run by the US government"],
           a:0,
           why:{pt:"Um exercício de engenharia de produção.", en:"An industrial engineering exercise."}
         },
         {
           q:"The engineers concluded that the lighting results were affected by ___.",
-          o:["too many uncontrolled variables","bad equipment","lazy workers"],
+          o:["too many uncontrolled variables","faulty lighting equipment","workers who did not try hard"],
           a:0,
           why:{pt:"Variáveis demais sem controle.", en:"Too many uncontrolled variables."}
         },
@@ -130,13 +130,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The bank wiring room showed that ___.",
-          o:["groups can enforce their own production norms","men worked faster than women","pay was the only motivator"],
+          o:["groups can enforce their own production norms","men worked faster than the women in the test room","pay was the only thing that motivated workers"],
           a:0,
           why:{pt:"Grupos impõem normas próprias.", en:"Groups enforce their own norms."}
         },
         {
           q:"Levitt and List found that the original data ___.",
-          o:["gave little support to the dramatic claims","confirmed the effect strongly","had been lost"],
+          o:["gave little support to the dramatic claims","strongly confirmed the famous effect","had been lost many years earlier"],
           a:0,
           why:{pt:"Pouco apoio às afirmações dramáticas.", en:"Little support for the dramatic claims."}
         }

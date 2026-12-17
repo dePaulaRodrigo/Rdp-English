@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,31 +116,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The custom reached its zenith in the 18th century partly because of ___.",
-          o:["relative stability in Europe","cheap flights","railways"],
+          o:["relative stability in Europe","the new railway network","cheaper sea crossings"],
           a:0,
           why:{pt:"Relativa estabilidade na Europa.", en:"Relative stability."}
         },
         {
           q:"The bear-leader's task included ___.",
-          o:["restraining the young man's gambling and romance","carrying the luggage","painting portraits"],
+          o:["restraining the young man's gambling and romance","carrying the luggage across the Alps","painting portraits of the young man"],
           a:0,
           why:{pt:"Conter jogos e romances.", en:"Restraining gambling and romance."}
         },
         {
           q:"At the Mont Cenis pass, carriages were ___.",
-          o:["dismantled and carried by mules","left behind","pulled by trains"],
+          o:["dismantled and carried by mules","left behind in Paris","pulled up by teams of men"],
           a:0,
           why:{pt:"Desmontadas e levadas por mulas.", en:"Dismantled and carried by mules."}
         },
         {
           q:"Canaletto and Batoni are mentioned as examples of ___.",
-          o:["painters supported by British patronage","bear-leaders","critics of the tour"],
+          o:["painters supported by British patronage","tutors who led young men across Italy","critics who mocked the returning tourists"],
           a:0,
           why:{pt:"Pintores com mecenato britânico.", en:"Painters with British patronage."}
         },
         {
           q:"The text notes that the word \"tourist\" ___.",
-          o:["dates from the Grand Tour period","is Italian","appeared in 1990"],
+          o:["dates from the Grand Tour period","comes from an Italian word","first appeared in the 1990s"],
           a:0,
           why:{pt:"Data do período do Grand Tour.", en:"Dates from that period."}
         }

@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,13 +122,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the first paragraph, the tunnel's significance lies mainly in ___.",
-          o:["the coherence between engineering and political commitment","its world records","its cost"],
+          o:["the coherence between engineering and political commitment","the world records it set for length and depth","its low cost compared with other megaprojects"],
           a:0,
           why:{pt:"Coerência entre engenharia e compromisso político.", en:"Coherence between engineering and political commitment."}
         },
         {
           q:"The 1994 constitutional provision required ___.",
-          o:["moving trans-Alpine freight from road to rail","building new highways","closing the old tunnel"],
+          o:["moving trans-Alpine freight from road to rail","building new highways through the Alps","closing the 1882 summit line for good"],
           a:0,
           why:{pt:"Transferir cargas da estrada para o trilho.", en:"Moving freight from road to rail."}
         },
@@ -140,19 +140,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The tunnel's safety design was influenced by ___.",
-          o:["earlier road-tunnel fires","the 2023 derailment","the Panama Canal"],
+          o:["earlier road-tunnel fires","the 2023 derailment","tunnels in other countries"],
           a:0,
           why:{pt:"Incêndios anteriores em túneis rodoviários.", en:"Earlier road-tunnel fires."}
         },
         {
           q:"The 2023 derailment showed that redundancy ___.",
-          o:["reduces but does not eliminate risk","eliminates all risk","is unnecessary"],
+          o:["reduces but does not eliminate risk","removes every risk of serious delay","is unnecessary in a modern tunnel"],
           a:0,
           why:{pt:"Mitiga, não elimina.", en:"It mitigates rather than eliminates."}
         },
         {
           q:"The final paragraph presents the tunnel as ___.",
-          o:["part of a wider corridor","a solitary monument","a failed investment"],
+          o:["part of a wider corridor","a monument standing alone","an investment that failed"],
           a:0,
           why:{pt:"Componente de um corredor.", en:"A component of a corridor."}
         }

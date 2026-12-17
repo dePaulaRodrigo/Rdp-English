@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,19 +115,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The text describes the case as one that ___.",
-          o:["started as a business dispute and became a landmark","was decided quickly","was mainly about patents"],
+          o:["started as a business dispute and became a landmark","was decided quickly by the first judge who heard it","was mainly a dispute about software patents"],
           a:0,
           why:{pt:"Começou comercial e virou marco.", en:"It started as a commercial dispute and became a landmark."}
         },
         {
           q:"Google reproduced the declaring code so that ___.",
-          o:["Java developers could reuse their knowledge","Android would run faster","Oracle would buy Android"],
+          o:["Java developers could reuse their knowledge","Android would run faster than other systems","Oracle would agree to buy the Android code"],
           a:0,
           why:{pt:"Para que quem sabia Java aproveitasse o conhecimento.", en:"So that Java developers could transfer their knowledge."}
         },
         {
           q:"The litigation is called \"circuitous\" because ___.",
-          o:["decisions were reversed several times","it involved many countries","the judges refused to decide"],
+          o:["decisions were reversed several times","the case was heard in many countries","the judges refused to reach a decision"],
           a:0,
           why:{pt:"Decisões reformadas várias vezes.", en:"Decisions were reversed several times."}
         },
@@ -139,7 +139,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The dissent criticized the majority for ___.",
-          o:["avoiding the central question","favoring Oracle","ignoring the jury"],
+          o:["avoiding the central question","taking Oracle's side","ignoring the jury's verdict"],
           a:0,
           why:{pt:"Por esquivar-se da questão real.", en:"For sidestepping the real question."}
         }

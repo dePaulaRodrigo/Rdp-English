@@ -103,14 +103,14 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The Standard Model is a theory that explains ___.",
-          o:["very small particles","the weather","the economy"],
+          o:["very small particles","the weather on Earth","how the economy works"],
           a:0,
           why:{pt:"Partículas muito pequenas.", en:"Very small particles."}
         },
@@ -122,19 +122,19 @@ Do not change my ideas. My text:
         },
         {
           q:"The LHC is ___.",
-          o:["a 27-kilometre ring under the ground","a telescope in space","a small laboratory"],
+          o:["a 27-kilometre ring under the ground","a large telescope that works in space","a small laboratory in a university"],
           a:0,
           why:{pt:"Um anel de 27 km debaixo da terra.", en:"A 27-km ring underground."}
         },
         {
           q:"Inside the LHC, particles ___.",
-          o:["crash into each other","stop moving","become bigger"],
+          o:["crash into each other","slowly stop moving","grow much bigger"],
           a:0,
           why:{pt:"Colidem entre si.", en:"They crash into each other."}
         },
         {
           q:"In 2013, Higgs and Englert ___.",
-          o:["won the Nobel Prize in Physics","built the LHC","retired"],
+          o:["won the Nobel Prize in Physics","finished building the LHC","stopped working as scientists"],
           a:0,
           why:{pt:"Ganharam o Nobel de Física.", en:"Won the Nobel Prize in Physics."}
         }

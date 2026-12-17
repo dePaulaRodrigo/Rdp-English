@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -123,31 +123,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author finds the judgment notable partly because of ___.",
-          o:["what it chose not to decide","its unanimous vote","its length"],
+          o:["what it chose not to decide","its unanimous 9–0 vote","the length of the opinion"],
           a:0,
           why:{pt:"Tanto pelo que deixou de decidir quanto pelo que decidiu.", en:"As much for what it declined to decide as for what it held."}
         },
         {
           q:"The Federal Circuit's 2018 approach was controversial because it ___.",
-          o:["resolved fair use itself despite the jury","refused to hear the case","agreed with the district court"],
+          o:["resolved fair use itself despite the jury","refused to hear Oracle's appeal","agreed fully with Judge Alsup's ruling"],
           a:0,
           why:{pt:"Decidiu o uso justo por conta própria, apesar do júri.", en:"It resolved fair use itself despite the jury's findings."}
         },
         {
           q:"According to Breyer, much of the declaring code's value comes from ___.",
-          o:["programmers' investment in learning it","Sun's originality","Oracle's marketing"],
+          o:["programmers' investment in learning it","the originality of Sun's engineers","the strength of Oracle's marketing"],
           a:0,
           why:{pt:"Do investimento dos programadores em aprendê-lo.", en:"From programmers' investment in learning it."}
         },
         {
           q:"The image of a \"lock\" expresses the risk that enforcement would ___.",
-          o:["restrict future innovation","protect programmers","increase competition"],
+          o:["restrict future innovation","protect programmers' jobs","increase market competition"],
           a:0,
           why:{pt:"Limitaria a criatividade futura.", en:"It would limit future creativity."}
         },
         {
           q:"The final paragraph implies that the decision ___.",
-          o:["helped Google more than it clarified the law","created a clear rule for software","ended all debate"],
+          o:["helped Google more than it clarified the law","created a clear, general rule for all software","ended the debate about interfaces for good"],
           a:0,
           why:{pt:"Vitória do Google, talvez mais do que da segurança jurídica.", en:"A victory for Google, perhaps more than for legal certainty."}
         }

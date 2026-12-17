@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,25 +118,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The \"awkward gap\" in the Standard Model was that ___.",
-          o:["some particles were predicted to be massless","it had too many forces","it explained gravity"],
+          o:["some particles were predicted to be massless","it described too many forces of nature","it could not explain any known particles"],
           a:0,
           why:{pt:"Algumas partículas seriam sem massa.", en:"Some particles were predicted to be massless."}
         },
         {
           q:"In the Higgs mechanism, particles acquire mass ___.",
-          o:["in proportion to their interaction with the field","from gravity","by colliding"],
+          o:["in proportion to their interaction with the field","only through the force of gravity","by colliding with other particles"],
           a:0,
           why:{pt:"Em proporção à interação com o campo.", en:"In proportion to their interaction."}
         },
         {
           q:"ATLAS and CMS are ___.",
-          o:["detectors operated by large collaborations","particles","universities"],
+          o:["detectors operated by large collaborations","new particles predicted by the theory","universities that fund CERN's work"],
           a:0,
           why:{pt:"Detectores operados por grandes colaborações.", en:"Detectors run by large collaborations."}
         },
         {
           q:"\"Five sigma\" refers to ___.",
-          o:["the statistical level needed to claim a discovery","the mass of the particle","the number of detectors"],
+          o:["the statistical level needed to claim a discovery","the mass of the new particle in energy units","the number of detectors used at the LHC"],
           a:0,
           why:{pt:"O nível estatístico exigido para uma descoberta.", en:"The statistical level for a discovery."}
         },

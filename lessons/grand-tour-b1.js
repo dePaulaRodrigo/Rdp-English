@@ -102,42 +102,38 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The phrase \"Grand Tour\" was popularized by ___.",
-          o:["Richard Lassels, a Catholic priest","Canaletto","a British king"],
+          o:["Richard Lassels, a Catholic priest","the Venetian painter Canaletto","a British king who loved Italy"],
           a:0,
           why:{pt:"Richard Lassels, um padre católico.", en:"Richard Lassels, a Catholic priest."}
         },
         {
           q:"Grand Tourists were usually ___.",
-          o:["in their late teens or early twenties","children","retired men"],
+          o:["in their late teens or early twenties","boys of about twelve or thirteen","men who had already retired"],
           a:0,
           why:{pt:"No fim da adolescência ou início dos vinte.", en:"Late teens or early twenties."}
         },
         {
           q:"In Paris, young men might take lessons in ___.",
-          o:["French, fencing and dancing","cooking","engineering"],
+          o:["French, fencing and dancing","cooking and table manners","painting and architecture"],
           a:0,
           why:{pt:"Francês, esgrima e dança.", en:"French, fencing and dancing."}
         },
         {
           q:"Satirists criticized travelers who returned with ___.",
-          o:["expensive habits and little knowledge","too many books","new languages"],
+          o:["expensive habits and little knowledge","heavy trunks full of Latin books","a perfect command of Italian"],
           a:0,
           why:{pt:"Hábitos caros e pouco conhecimento.", en:"Expensive habits, little knowledge."}
         },
         {
           q:"The Grand Tour declined partly because ___.",
-          o:[
-            "railways and steamships made travel accessible to more people",
-            "Italy closed its borders",
-            "guidebooks disappeared"
-          ],
+          o:["railways and steamships made travel accessible to more people","Italy closed its borders to British visitors for many years","the first guidebooks to Europe stopped being published"],
           a:0,
           why:{pt:"Trens e navios a vapor popularizaram as viagens.", en:"Railways and steamships opened travel."}
         }
@@ -223,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,25 +230,25 @@ Answer: unfair`
       items:[
         {
           q:"The nickname \"bear-leader\" suggests that the young men were ___.",
-          o:["sometimes hard to control","very obedient","animals"],
+          o:["sometimes hard to control","always quiet and obedient","not very interested in Italy"],
           a:0,
           why:{pt:"Às vezes difíceis de controlar.", en:"Sometimes hard to control."}
         },
         {
           q:"Italy was the main destination because of its ___.",
-          o:["classical ruins and art","cheap hotels","cold weather"],
+          o:["classical ruins and art","cheap hotels and food","mild climate for sports"],
           a:0,
           why:{pt:"Ruínas clássicas e arte.", en:"Classical ruins and art."}
         },
         {
           q:"The works bought on the tour later ended up in many museums, which shows that ___.",
-          o:["the tour shaped British art collections","the travelers were poor","Italy gave them away"],
+          o:["the tour shaped British art collections","most travelers had very little money","Italian cities gave the works away"],
           a:0,
           why:{pt:"O tour moldou as coleções britânicas.", en:"It shaped British collections."}
         },
         {
           q:"The main legacy of the Grand Tour, according to the text, is ___.",
-          o:["the idea that travel can educate","the end of tourism","the invention of trains"],
+          o:["the idea that travel can educate","the end of travel for pleasure","the invention of the railway"],
           a:0,
           why:{pt:"A ideia de que viajar educa.", en:"Travel as education."}
         }

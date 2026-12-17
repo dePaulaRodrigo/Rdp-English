@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -230,7 +230,7 @@ Answer: unfair`
       items:[
         {
           q:"The failed negotiation with Sun suggests that Google ___.",
-          o:["first tried to pay for permission","never wanted a license","did not know Java"],
+          o:["first tried to pay for permission","had never wanted to use Java at all","did not have programmers who knew Java"],
           a:0,
           why:{pt:"Primeiro tentou uma licença.", en:"It first tried to get a license."}
         },
@@ -242,13 +242,13 @@ Answer: unfair`
         },
         {
           q:"The Supreme Court did not decide whether the code was protected because ___.",
-          o:["fair use was enough to decide the case","it had no time","Oracle withdrew the case"],
+          o:["fair use was enough to decide the case","the justices did not have enough time","Oracle had already withdrawn its claim"],
           a:0,
           why:{pt:"O uso justo bastava para decidir.", en:"Fair use was enough to decide."}
         },
         {
           q:"The dissenting justices thought that the copying was unfair mainly because ___.",
-          o:["Google copied after failing to get a license","the code was too old","Android was not successful"],
+          o:["Google copied after failing to get a license","the declaring code was too old to protect","Android had made very little money for Google"],
           a:0,
           why:{pt:"Copiou depois de não conseguir a licença.", en:"It copied after failing to agree on a license."}
         }

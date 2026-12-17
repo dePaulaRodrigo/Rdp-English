@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,25 +124,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Daphne Major was ideal because ___.",
-          o:["almost every bird could be caught and measured","it had many species","it was easy to reach"],
+          o:["almost every bird could be caught and measured","it had more finch species than any other island","it was the easiest island to reach by boat"],
           a:0,
           why:{pt:"Quase toda ave podia ser medida.", en:"Almost every bird could be measured."}
         },
         {
           q:"The Grants knew beak depth was strongly heritable because ___.",
-          o:["they had measured parents and offspring for years","Darwin said so","they guessed"],
+          o:["they had measured parents and offspring for years","Darwin had already shown it in his notes","they assumed it without any measurements"],
           a:0,
           why:{pt:"Mediram pais e filhos por anos.", en:"They measured parents and offspring."}
         },
         {
           q:"The new generation's beaks were very close to ___.",
-          o:["what the strength of selection had predicted","the pre-drought average","the large ground finch"],
+          o:["what the strength of selection had predicted","the average from before the drought","the beaks of the large ground finch"],
           a:0,
           why:{pt:"O que a seleção previa.", en:"What selection predicted."}
         },
         {
           q:"Character displacement on Daphne Major was ___.",
-          o:["observed as it happened","only inferred","never confirmed"],
+          o:["observed as it happened","only inferred from fossils","never confirmed by data"],
           a:0,
           why:{pt:"Observado em tempo real.", en:"Observed as it happened."}
         }

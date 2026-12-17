@@ -107,20 +107,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"In the 1960s, the Standard Model's equations suggested that ___.",
-          o:["many particles should have no mass","particles were too heavy","gravity did not exist"],
+          o:["many particles should have no mass","most particles should be very heavy","gravity should not exist at all"],
           a:0,
           why:{pt:"Muitas partículas não deveriam ter massa.", en:"Many particles should have no mass."}
         },
         {
           q:"According to the 1964 idea, particles gain mass by ___.",
-          o:["interacting with an invisible field","colliding with stars","absorbing light"],
+          o:["interacting with an invisible field","colliding with very distant stars","absorbing light from the Sun"],
           a:0,
           why:{pt:"Interagindo com um campo invisível.", en:"Interacting with an invisible field."}
         },
@@ -132,13 +132,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"On 4 July 2012, ATLAS and CMS ___.",
-          o:["had both independently observed a new particle","disagreed completely","announced they had failed"],
+          o:["had both independently observed a new particle","disagreed about what their data showed","announced that the search had failed"],
           a:0,
           why:{pt:"Observaram, de forma independente, uma nova partícula.", en:"Both independently observed a new particle."}
         },
         {
           q:"The Standard Model does not explain ___.",
-          o:["gravity or dark matter","particles","forces"],
+          o:["gravity or dark matter","the basic particles of matter","the electromagnetic force"],
           a:0,
           why:{pt:"A gravidade ou a matéria escura.", en:"Gravity or dark matter."}
         }
@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,19 +235,19 @@ Answer: unfair`
       items:[
         {
           q:"The long search suggests that predicting a particle ___.",
-          o:["is much easier than finding it","is impossible","requires no maths"],
+          o:["is much easier than finding it","is almost impossible to do","requires very little mathematics"],
           a:0,
           why:{pt:"É bem mais fácil do que encontrá-la.", en:"Is much easier than finding it."}
         },
         {
           q:"Two independent experiments were important because ___.",
-          o:["they confirmed each other's results","one was a copy","they competed for money"],
+          o:["they confirmed each other's results","one simply copied the other's data","they competed for the same prize money"],
           a:0,
           why:{pt:"Confirmavam os resultados um do outro.", en:"They confirmed each other."}
         },
         {
           q:"Brout did not receive the Nobel Prize because ___.",
-          o:["he had died before the award","he refused it","he did not contribute"],
+          o:["he had died before the award","he refused to accept the prize","he had not contributed to the idea"],
           a:0,
           why:{pt:"Já tinha morrido.", en:"He had died."}
         },

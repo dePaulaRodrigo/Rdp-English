@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -230,25 +230,25 @@ Answer: unfair`
       items:[
         {
           q:"The Lord Mayor's hesitation was important because ___.",
-          o:["early firebreaks might have stopped the fire","he started the fire","he called the army too soon"],
+          o:["early firebreaks might have stopped the fire","he had accidentally started the fire himself","he sent the firefighters to the wrong street"],
           a:0,
           why:{pt:"Barreiras cedo poderiam ter parado o fogo.", en:"Early firebreaks might have helped."}
         },
         {
           q:"The fire stopped mainly when ___.",
-          o:["the wind dropped and houses were blown up","it rained heavily","the river flooded"],
+          o:["the wind dropped and houses were blown up","heavy rain fell over the city for two days","the Thames flooded the streets near the river"],
           a:0,
           why:{pt:"O vento diminuiu e casas foram explodidas.", en:"The wind dropped and houses were blown up."}
         },
         {
           q:"Historians think the real death toll was higher because ___.",
-          o:["many poor people's deaths may not have been recorded","Pepys said so","the Monument lists more names"],
+          o:["many poor people's deaths may not have been recorded","Samuel Pepys wrote that thousands had died","the Monument lists hundreds of victims' names"],
           a:0,
           why:{pt:"Mortes de pobres podem não ter sido registradas.", en:"Some deaths went unrecorded."}
         },
         {
           q:"The rebuilding with brick and stone shows that the city ___.",
-          o:["learned from the disaster","became poorer","ignored the fire"],
+          o:["learned from the disaster","became much poorer","soon forgot about the fire"],
           a:0,
           why:{pt:"Aprendeu com o desastre.", en:"Learned from the disaster."}
         }

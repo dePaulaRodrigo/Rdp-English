@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,37 +116,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the fire is remembered mainly for ___.",
-          o:["its physical consequences and what was built after","its death toll","the French watchmaker"],
+          o:["its physical consequences and what was built after","the very large number of people who died in it","the trial and execution of the French watchmaker"],
           a:0,
           why:{pt:"Suas consequências físicas e o que veio depois.", en:"Its physical consequences."}
         },
         {
           q:"The French watchmaker's confession was ___.",
-          o:["almost certainly false","proven true","never recorded"],
+          o:["almost certainly false","later proven to be true","never written down"],
           a:0,
           why:{pt:"Quase certamente falsa.", en:"Almost certainly false."}
         },
         {
           q:"Civic authorities were slow partly because they were ___.",
-          o:["wary of compensation claims","away from London","busy with the plague"],
+          o:["wary of compensation claims","away from London at the time","busy dealing with the plague"],
           a:0,
           why:{pt:"Cautelosos com pedidos de indenização.", en:"Wary of compensation claims."}
         },
         {
           q:"The visionary plans were rejected mainly because of ___.",
-          o:["property rights, urgency and cost","the king's taste","religious objections"],
+          o:["property rights, urgency and cost","the king's personal taste in design","objections from the Church of England"],
           a:0,
           why:{pt:"Propriedade, urgência e custo.", en:"Property, urgency and cost."}
         },
         {
           q:"The Fire Court's role was to ___.",
-          o:["settle disputes between landlords and tenants quickly","punish arsonists","design churches"],
+          o:["settle disputes between landlords and tenants quickly","find and punish the people who started the fire","approve the designs for the new parish churches"],
           a:0,
           why:{pt:"Resolver disputas entre proprietários e inquilinos.", en:"Settle landlord–tenant disputes."}
         },
         {
           q:"The author calls the lesson \"double-edged\" because the fire ___.",
-          o:["exposed weaknesses but also spurred innovation","had no consequences","was both natural and planned"],
+          o:["exposed weaknesses but also spurred innovation","had very few lasting consequences for London","was partly natural and partly a planned attack"],
           a:0,
           why:{pt:"Expôs fraquezas e estimulou inovação.", en:"Exposed weaknesses and spurred innovation."}
         }

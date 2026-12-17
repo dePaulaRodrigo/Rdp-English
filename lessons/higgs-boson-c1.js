@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,41 +119,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the discovery illustrated how physics moves ___.",
-          o:[
-            "from mathematical consistency to prediction to experiment",
-            "from experiment to accident",
-            "from philosophy to engineering"
-          ],
+          o:["from mathematical consistency to prediction to experiment","from accidental observations to later theoretical explanations","from philosophical debate to engineering and construction"],
           a:0,
           why:{pt:"Da consistência matemática à previsão e ao experimento.", en:"From consistency to prediction to experiment."}
         },
         {
           q:"The theoretical tension was that W and Z bosons seemed ___.",
-          o:["required to be massless but were actually heavy","too light to detect","identical to photons"],
+          o:["required to be massless but were actually heavy","too light to be detected by any instrument","identical in every way to photons"],
           a:0,
           why:{pt:"Teriam de ser sem massa, mas eram pesados.", en:"Required to be massless but heavy."}
         },
         {
           q:"Spontaneous symmetry breaking allowed particles to gain mass while ___.",
-          o:["preserving the symmetry of the equations","breaking all equations","removing the weak force"],
+          o:["preserving the symmetry of the equations","breaking every equation in the theory","removing the weak force from the model"],
           a:0,
           why:{pt:"Preservando a simetria das equações.", en:"Preserving the symmetry of the equations."}
         },
         {
           q:"The LHC was conceived partly to ___.",
-          o:["close the remaining window for the particle's mass","study gravity","create dark matter"],
+          o:["close the remaining window for the particle's mass","measure the strength of gravity directly","produce and study dark matter"],
           a:0,
           why:{pt:"Fechar a faixa restante para a massa da partícula.", en:"Close the remaining mass window."}
         },
         {
           q:"The \"problem of naturalness\" concerns why ___.",
-          o:["the Higgs mass is not vastly larger","the Higgs exists","gravity is weak"],
+          o:["the Higgs mass is not vastly larger","the Higgs boson exists at all","gravity is so much weaker"],
           a:0,
           why:{pt:"A massa do Higgs não é muito maior.", en:"The Higgs mass is not vastly larger."}
         },
         {
           q:"The particle behaving exactly as predicted is described as ___.",
-          o:["both a vindication and a frustration","purely a success","a failure"],
+          o:["both a vindication and a frustration","a success with no drawbacks","an unexpected failure"],
           a:0,
           why:{pt:"Tanto uma confirmação quanto uma frustração.", en:"Both a vindication and a frustration."}
         }

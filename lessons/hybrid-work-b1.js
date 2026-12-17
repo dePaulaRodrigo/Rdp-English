@@ -213,7 +213,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -224,29 +224,25 @@ Answer: unfair`
       items:[
         {
           q:"A randomized controlled trial gives clearer answers because ___.",
-          o:["chance decides who is in each group","it uses more money","managers choose the groups"],
+          o:["chance decides who is in each group","it costs more than other studies","managers choose who goes in each group"],
           a:0,
           why:{pt:"O acaso decide os grupos.", en:"Chance decides the groups."}
         },
         {
           q:"The reduction in quitting matters to the company because ___.",
-          o:["replacing employees is expensive","it makes offices emptier","managers like it"],
+          o:["replacing employees is expensive","it leaves more empty desks in offices","managers enjoy seeing fewer people"],
           a:0,
           why:{pt:"Substituir funcionários é caro.", en:"Replacing employees is expensive."}
         },
         {
           q:"The managers' change of mind suggests that ___.",
-          o:["their expectations were not supported by the data","they were forced to agree","the study was wrong"],
+          o:["their expectations were not supported by the data","the company forced them to change their opinion","the study had made serious mistakes"],
           a:0,
           why:{pt:"As expectativas não se confirmaram.", en:"Their expectations were not confirmed."}
         },
         {
           q:"The authors' warning means that ___.",
-          o:[
-            "the results may not apply to every company or job",
-            "hybrid work is always bad",
-            "the study should be ignored"
-          ],
+          o:["the results may not apply to every company or job","hybrid work is bad for most employees","the study should not be taken seriously"],
           a:0,
           why:{pt:"Os resultados podem não valer para todos.", en:"The results may not apply everywhere."}
         }

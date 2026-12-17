@@ -97,7 +97,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Simple comparisons between firms are unreliable because ___.",
-          o:["firms that embrace remote work differ in other ways","there are too few firms","employees lie in surveys"],
+          o:["firms that embrace remote work differ in other ways","there are too few firms to compare reliably","employees rarely answer surveys honestly"],
           a:0,
           why:{pt:"As empresas diferem sistematicamente.", en:"Firms differ systematically."}
         },
@@ -120,19 +120,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The headline finding was that hybrid work ___.",
-          o:["reduced quit rates without hurting performance","increased productivity a lot","reduced promotions"],
+          o:["reduced quit rates without hurting performance","raised productivity by a very large amount","reduced the number of promotions"],
           a:0,
           why:{pt:"Menos demissões, mesmo desempenho.", en:"Fewer resignations, same performance."}
         },
         {
           q:"The savings came mainly from ___.",
-          o:["lower turnover costs","smaller offices","lower salaries"],
+          o:["lower turnover costs","smaller office space","lower salaries for staff"],
           a:0,
           why:{pt:"Menor custo de rotatividade.", en:"Lower turnover costs."}
         },
         {
           q:"The authors warn that results might differ for ___.",
-          o:["very junior staff who need in-person mentoring","software engineers","accountants"],
+          o:["very junior staff who need in-person mentoring","software engineers working on large projects","accountants and finance staff in Shanghai"],
           a:0,
           why:{pt:"Juniores que dependem de mentoria presencial.", en:"Junior staff who rely on in-person mentoring."}
         }
