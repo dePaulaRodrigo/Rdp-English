@@ -110,20 +110,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The Sistine Chapel is where cardinals ___.",
-          o:["elect a new pope","crown kings","hold markets"],
+          o:["elect a new pope","crown new kings","hold public markets"],
           a:0,
           why:{pt:"Elegem um novo papa.", en:"Elect a new pope."}
         },
         {
           q:"Julius II wanted a new ceiling partly because ___.",
-          o:["structural problems had damaged the old one","he disliked blue","Botticelli asked him"],
+          o:["structural problems had damaged the old one","he disliked the color of the blue sky","Botticelli had asked him to do it"],
           a:0,
           why:{pt:"Problemas estruturais danificaram o antigo.", en:"Structural damage."}
         },
@@ -135,13 +135,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"In his humorous poem, Michelangelo complained about ___.",
-          o:["his uncomfortable working position","the Pope's payment","the cold weather"],
+          o:["his uncomfortable working position","the small payment from the Pope","the cold weather in the chapel"],
           a:0,
           why:{pt:"A posição desconfortável.", en:"His uncomfortable position."}
         },
         {
           q:"After the 1980–1994 restoration, most experts accept that ___.",
-          o:["the cleaning showed the work much as intended","it destroyed the ceiling","the colors were fake"],
+          o:["the cleaning showed the work much as intended","the cleaning destroyed most of the original paint","the bright colors are not Michelangelo's own"],
           a:0,
           why:{pt:"Mostrou a obra como pretendida.", en:"It showed the work as intended."}
         }
@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,7 +238,7 @@ Answer: unfair`
       items:[
         {
           q:"Michelangelo's reluctance is surprising because ___.",
-          o:["the result became one of the most famous artworks ever","he loved painting","the Pope paid nothing"],
+          o:["the result became one of the most famous artworks ever","he had always preferred painting to sculpture","the Pope offered him a very large payment"],
           a:0,
           why:{pt:"O resultado se tornou uma das obras mais famosas.", en:"The result became world-famous."}
         },
@@ -250,13 +250,13 @@ Answer: unfair`
         },
         {
           q:"The myth of painting on his back may come from ___.",
-          o:["imagining the difficulty of painting a ceiling","Michelangelo's own poem","the Pope's letters"],
+          o:["imagining the difficulty of painting a ceiling","the words of Michelangelo's own poem","letters written by Pope Julius II"],
           a:0,
           why:{pt:"Imaginar a dificuldade de pintar um teto.", en:"Imagining the difficulty."}
         },
         {
           q:"Critics of the restoration feared that ___.",
-          o:["too much original material had been removed","the ceiling would fall","the colors were too dark"],
+          o:["too much original material had been removed","the ceiling would fall during the work","the colors would become too dark"],
           a:0,
           why:{pt:"Muito material original fosse removido.", en:"Too much had been removed."}
         }

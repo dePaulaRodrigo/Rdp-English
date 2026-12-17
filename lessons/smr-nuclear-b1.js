@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -230,7 +230,7 @@ Answer: unfair`
       items:[
         {
           q:"The author mentions Angra 3 to show that ___.",
-          o:["Brazil has also had problems with big nuclear projects","Brazil is building SMRs","Angra 3 is an SMR"],
+          o:["Brazil has also had problems with big nuclear projects","Brazil is already building several small reactors","Angra 3 is one of the first SMRs in the world"],
           a:0,
           why:{pt:"O Brasil também tem uma obra nuclear atrasada.", en:"Brazil also has a delayed nuclear project."}
         },
@@ -242,21 +242,13 @@ Answer: unfair`
         },
         {
           q:"The NuScale case shows that ___.",
-          o:[
-            "approval of a design does not guarantee a successful project",
-            "SMRs are dangerous",
-            "the US has stopped nuclear power"
-          ],
+          o:["approval of a design does not guarantee a successful project","small reactors are more dangerous than large ones","the US has decided to stop building nuclear plants"],
           a:0,
           why:{pt:"Projeto certificado, mas projeto comercial cancelado.", en:"A certified design, but a canceled commercial project."}
         },
         {
           q:"Data centers may help SMRs because ___.",
-          o:[
-            "tech companies are willing to buy power for many years",
-            "data centers produce electricity",
-            "they are built next to reactors in Brazil"
-          ],
+          o:["tech companies are willing to buy power for many years","data centers can produce their own electricity","data centers are built next to reactors in Brazil"],
           a:0,
           why:{pt:"Acordos de compra de longo prazo dão segurança.", en:"Long-term purchase agreements give security."}
         }

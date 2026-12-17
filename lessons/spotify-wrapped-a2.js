@@ -95,38 +95,38 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Spotify Wrapped appears ___.",
-          o:["at the beginning of December","in January","every week"],
+          o:["at the beginning of December","at the start of January","every single week"],
           a:0,
           why:{pt:"No início de dezembro.", en:"At the beginning of December."}
         },
         {
           q:"Wrapped shows users ___.",
-          o:["their favorite songs and artists","their bank account","new phones"],
+          o:["their favorite songs and artists","how much money they have spent","new phones they might like"],
           a:0,
           why:{pt:"Suas músicas e artistas favoritos.", en:"Their favorite songs and artists."}
         },
         {
           q:"In 2015, the idea was called ___.",
-          o:["Year in Music","Wrapped","Top Songs"],
+          o:["Year in Music","Spotify Wrapped","My Top Songs"],
           a:0,
           why:{pt:"Year in Music.", en:"Year in Music."}
         },
         {
           q:"The name \"Wrapped\" comes from ___.",
-          o:["a present in gift paper","a type of music","a city"],
+          o:["a present in gift paper","a type of pop music","the name of a city"],
           a:0,
           why:{pt:"Um presente embrulhado.", en:"A present in gift paper."}
         },
         {
           q:"Wrapped is good for Spotify because ___.",
-          o:["users share it with friends","it is expensive","it stops the music"],
+          o:["users share it with friends","it costs users a lot of money","it stops the music for a day"],
           a:0,
           why:{pt:"Os usuários compartilham.", en:"Users share it."}
         }

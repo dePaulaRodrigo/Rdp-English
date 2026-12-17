@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,13 +112,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author presents the Spotify model as an example of ___.",
-          o:["a practice that disappointed when copied","a failed company","a legal standard"],
+          o:["a practice that disappointed when copied","a company that failed because of its structure","a standard that the law now requires"],
           a:0,
           why:{pt:"Uma prática que decepcionou ao ser copiada.", en:"A practice that disappointed when copied."}
         },
         {
           q:"Organizing around products tends to ___.",
-          o:["fragment technical practice","slow delivery","preserve standards"],
+          o:["fragment technical practice","slow down delivery to users","keep technical standards consistent"],
           a:0,
           why:{pt:"Fragmentar a prática técnica.", en:"Fragment technical practice."}
         },
@@ -130,19 +130,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the text, the model presupposed ___.",
-          o:["high trust and independent releases","strict central control","large tribes"],
+          o:["high trust and independent releases","strict control from the center","large tribes of several hundred people"],
           a:0,
           why:{pt:"Alta confiança e lançamentos independentes.", en:"High trust and independent releases."}
         },
         {
           q:"Imitators \"inverted the original logic\" by ___.",
-          o:["adopting names but keeping central control","giving squads too much budget","abolishing tribes"],
+          o:["adopting names but keeping central control","giving each squad far too large a budget","abolishing tribes and chapters entirely"],
           a:0,
           why:{pt:"Adotando nomes e mantendo o controle central.", en:"Adopting names but keeping central control."}
         },
         {
           q:"The final metaphor compares a copied design to ___.",
-          o:["a transplant that the host may reject","a seed that always grows","a machine part"],
+          o:["a transplant that the host may reject","a seed that grows anywhere it is planted","a machine part that fits any engine"],
           a:0,
           why:{pt:"Um transplante que pode ser rejeitado.", en:"A transplant the host may reject."}
         }

@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,19 +226,19 @@ Answer: unfair`
       items:[
         {
           q:"The Greek text was crucial because ___.",
-          o:["scholars could already read Greek","it was the longest","it was in hieroglyphs"],
+          o:["scholars could already read Greek","the Greek text was the longest","the Greek was written in hieroglyphs"],
           a:0,
           why:{pt:"Os estudiosos já liam grego.", en:"Scholars could read Greek."}
         },
         {
           q:"Copies circulating in Europe meant that ___.",
-          o:["scholars could study the text without the stone","the stone was lost","only the British studied it"],
+          o:["scholars could study the text without the stone","the stone itself had been lost at sea","only British scholars could study it"],
           a:0,
           why:{pt:"Podiam estudar sem a pedra.", en:"Scholars could study without the stone."}
         },
         {
           q:"Coptic helped Champollion because it was ___.",
-          o:["a late form of the Egyptian language","the same as Greek","a secret code"],
+          o:["a late form of the Egyptian language","almost the same language as Greek","a secret code used by priests"],
           a:0,
           why:{pt:"Forma tardia do egípcio.", en:"A late form of Egyptian."}
         },

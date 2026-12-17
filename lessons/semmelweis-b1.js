@@ -92,7 +92,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -105,13 +105,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Some women begged ___.",
-          o:["not to go to the First Clinic","to see a doctor","to stay at home"],
+          o:["not to go to the First Clinic","to be seen by a doctor","to give birth at home"],
           a:0,
           why:{pt:"Elas imploravam para não ir para a Primeira Clínica.", en:"They begged not to be sent to the First Clinic."}
         },
         {
           q:"Kolletschka died after he ___.",
-          o:["cut his finger during an autopsy","examined a mother","drank contaminated water"],
+          o:["cut his finger during an autopsy","examined a sick mother","drank dirty water"],
           a:0,
           why:{
             pt:"Ele se cortou numa necropsia e teve sintomas parecidos com os das mães.",
@@ -120,7 +120,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"By 1848, mortality in the First Clinic was ___.",
-          o:["about the same as in the Second Clinic","higher than before","zero"],
+          o:["about the same as in the Second Clinic","even higher than in previous years","zero for the first time"],
           a:0,
           why:{pt:"As taxas das duas clínicas ficaram parecidas.", en:"The two clinics had similar rates."}
         },
@@ -210,7 +210,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -221,23 +221,19 @@ Answer: unfair`
       items:[
         {
           q:"The fact that some women begged not to go to the First Clinic suggests that ___.",
-          o:[
-            "people outside the hospital knew it was dangerous",
-            "the First Clinic was more expensive",
-            "the midwives were famous"
-          ],
+          o:["people outside the hospital knew it was dangerous","the First Clinic cost much more than the Second","the midwives were famous all over Vienna"],
           a:0,
           why:{pt:"A má fama da Primeira Clínica era conhecida.", en:"The First Clinic's bad reputation was well known."}
         },
         {
           q:"Kolletschka's death was important because it ___.",
-          o:["gave Semmelweis the key to the problem","closed the First Clinic","proved germ theory"],
+          o:["gave Semmelweis the key to the problem","led the hospital to close the First Clinic","proved the germ theory of disease"],
           a:0,
           why:{pt:"A morte do colega levou Semmelweis à explicação.", en:"His colleague's death led Semmelweis to the explanation."}
         },
         {
           q:"Senior doctors probably found his idea hard to accept because ___.",
-          o:["it made them responsible for the deaths","it was too expensive","the midwives did not agree"],
+          o:["it made them responsible for the deaths","washing hands cost the hospital too much","the midwives disagreed with his idea"],
           a:0,
           why:{
             pt:"A explicação dizia que os próprios médicos causavam as mortes.",
@@ -246,7 +242,7 @@ Answer: unfair`
         },
         {
           q:"The last sentence suggests that Semmelweis ___.",
-          o:["was recognized only after his death","worked with Pasteur","changed his mind in Budapest"],
+          o:["was recognized only after his death","later worked with Louis Pasteur","changed his mind after moving to Budapest"],
           a:0,
           why:{pt:"Pasteur e Lister o confirmaram anos depois da sua morte.", en:"Pasteur and Lister confirmed his ideas years after his death."}
         }

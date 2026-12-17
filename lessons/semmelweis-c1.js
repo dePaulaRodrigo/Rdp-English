@@ -95,7 +95,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -106,11 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author's main purpose in the first paragraph is to ___.",
-          o:[
-            "challenge the usual heroic version of the story",
-            "praise Semmelweis as a genius",
-            "criticize Viennese midwives"
-          ],
+          o:["challenge the usual heroic version of the story","praise Semmelweis as an ignored genius","criticize the midwives of the Second Clinic"],
           a:0,
           why:{
             pt:"O autor propõe uma leitura menos lisonjeira do que a parábola do gênio ignorado.",
@@ -119,7 +115,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The \"priest's bell\" is mentioned as ___.",
-          o:["one of the explanations Semmelweis excluded","the cause of puerperal fever","a symbol of the hospital"],
+          o:["one of the explanations Semmelweis excluded","the real cause of puerperal fever","a symbol of the hospital's authority"],
           a:0,
           why:{pt:"Era uma das explicações em circulação que ele descartou.", en:"It was one of the explanations in circulation that he excluded."}
         },
@@ -137,11 +133,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The final sentence implies that ___.",
-          o:[
-            "clinicians still do not wash their hands as often as they should",
-            "hand hygiene is no longer necessary",
-            "guidelines are too strict"
-          ],
+          o:["clinicians still do not wash their hands as often as they should","hand hygiene is no longer necessary in modern hospitals","today's guidelines on hand washing are too strict"],
           a:0,
           why:{pt:"A adesão à higiene das mãos continua abaixo do recomendado.", en:"Hand hygiene compliance is still below what guidelines require."}
         }

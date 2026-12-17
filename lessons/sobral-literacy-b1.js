@@ -106,26 +106,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Sobral's story shows that good public education ___.",
-          o:["is possible in poor places too","needs a rich economy","only works in capitals"],
+          o:["is possible in poor places too","needs a rich local economy","only works in state capitals"],
           a:0,
           why:{pt:"É possível também em lugares pobres.", en:"It is possible in poor places too."}
         },
         {
           q:"The 2000 assessment showed that ___.",
-          o:["48% of second-year students could not read","all children could read","schools were empty"],
+          o:["48% of second-year students could not read","almost all children could already read well","most schools had very few students"],
           a:0,
           why:{pt:"48% não sabiam ler.", en:"48% could not read."}
         },
         {
           q:"External evaluations helped because teachers ___.",
-          o:["knew which pupils were struggling","could skip lessons","got higher salaries"],
+          o:["knew which pupils were struggling","could skip some of their lessons","received higher salaries"],
           a:0,
           why:{pt:"Sabiam quais alunos tinham dificuldade.", en:"They knew which pupils were struggling."}
         },
@@ -137,7 +137,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to researchers, the key to success was ___.",
-          o:["a combination of measures and long-term commitment","one magic idea","more money only"],
+          o:["a combination of measures and long-term commitment","one simple idea that any city could copy","more money for schools and nothing else"],
           a:0,
           why:{pt:"Uma combinação de medidas e compromisso de longo prazo.", en:"A combination of measures and long-term commitment."}
         }

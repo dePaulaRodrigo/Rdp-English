@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,31 +111,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The 2012 paper aimed to describe how Spotify ___.",
-          o:["kept startup speed while growing","sold music","hired coaches"],
+          o:["kept startup speed while growing","sold more music subscriptions","trained its agile coaches"],
           a:0,
           why:{pt:"Mantinha a velocidade de startup ao crescer.", en:"Kept startup speed while growing."}
         },
         {
           q:"Chapters \"cut across squads\" means that they ___.",
-          o:["group people with the same skill from different squads","replace squads","are outside the company"],
+          o:["group people with the same skill from different squads","replace squads when the company grows too large","are made up of people outside the company"],
           a:0,
           why:{pt:"Agrupam pessoas da mesma especialidade de squads diferentes.", en:"They group same-skill people across squads."}
         },
         {
           q:"The \"perennial tension\" is between ___.",
-          o:["speed and technical consistency","salary and bonus","music and software"],
+          o:["speed and technical consistency","salaries and bonuses","music and software"],
           a:0,
           why:{pt:"Velocidade e consistência técnica.", en:"Speed and technical consistency."}
         },
         {
           q:"Former employees said the model ___.",
-          o:["never worked as neatly as described","worked perfectly","was secret"],
+          o:["never worked as neatly as described","worked exactly as the paper said","had been kept secret for years"],
           a:0,
           why:{pt:"Nunca funcionou tão bem quanto descrito.", en:"It never worked as neatly as described."}
         },
         {
           q:"Companies that struggled tended to ___.",
-          o:["rename units without changing decision rights","treat the paper as a source of ideas","hire Spotify staff"],
+          o:["rename units without changing decision rights","treat the paper as a source of ideas","hire former Spotify employees as coaches"],
           a:0,
           why:{pt:"Renomear sem mudar o poder de decisão.", en:"Rename units without changing decision rights."}
         }

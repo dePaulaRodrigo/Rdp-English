@@ -113,7 +113,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,19 +124,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author reminds us that the ceiling was, first of all, ___.",
-          o:["a commission shaped by patron and function","a personal project","a private gift"],
+          o:["a commission shaped by patron and function","a personal project of Michelangelo's","a private gift to the Pope"],
           a:0,
           why:{pt:"Uma encomenda.", en:"A commission."}
         },
         {
           q:"The wall cycles presented the Old Law and the New as ___.",
-          o:["stages of one providential history","opposites","unrelated stories"],
+          o:["stages of one providential history","opposites in constant conflict","unrelated stories"],
           a:0,
           why:{pt:"Etapas de uma só história providencial.", en:"Stages of one history."}
         },
         {
           q:"The sibyls were included because, in Christian tradition, they ___.",
-          o:["were thought to have foretold Christ","were saints","were Michelangelo's models"],
+          o:["were thought to have foretold Christ","had been declared saints by the Church","were portraits of Michelangelo's models"],
           a:0,
           why:{pt:"Teriam predito Cristo.", en:"Were thought to have foretold Christ."}
         },
@@ -148,13 +148,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The later scenes are larger because Michelangelo ___.",
-          o:["learned how figures read from far below","ran out of time","had more assistants"],
+          o:["learned how figures read from far below","was running out of time and money","had more assistants by then"],
           a:0,
           why:{pt:"Aprendeu como as figuras eram vistas de baixo.", en:"Learned how figures read from below."}
         },
         {
           q:"The final lesson concerns how ___.",
-          o:["our idea of a masterpiece depends on its later history","restorers always err","colors never change"],
+          o:["our idea of a masterpiece depends on its later history","restorers almost always damage the works they clean","the colors of frescoes never really change"],
           a:0,
           why:{pt:"Nossa ideia de obra-prima depende de sua história posterior.", en:"Perception depends on later history."}
         }

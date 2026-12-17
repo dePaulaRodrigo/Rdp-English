@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,13 +121,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the first paragraph, the brain–spine interface differs from earlier approaches because it ___.",
-          o:["goes around the lesion instead of repairing it","regenerates severed axons","replaces the brain"],
+          o:["goes around the lesion instead of repairing it","regenerates severed axons in the spinal cord","replaces part of the brain with a computer"],
           a:0,
           why:{pt:"Contorna a lesão em vez de repará-la.", en:"It routes around the lesion instead of repairing it."}
         },
         {
           q:"\"Elegant in conception, if demanding in execution\" means the system is ___.",
-          o:["simple in idea but hard to implement","beautiful but useless","cheap and easy"],
+          o:["simple in idea but hard to implement","beautiful to look at but of little use","cheap to make and easy to install"],
           a:0,
           why:{pt:"Ideia simples, execução difícil.", en:"Simple in idea, hard in practice."}
         },
@@ -143,19 +143,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Stable decoding for over a year is described as ___.",
-          o:["a significant achievement","a minor detail","a failure"],
+          o:["a significant achievement","a minor technical detail","a disappointing failure"],
           a:0,
           why:{pt:"Resultado nada trivial.", en:"A nontrivial result."}
         },
         {
           q:"The author says caution is needed mainly because ___.",
-          o:["one participant cannot prove general efficacy","the patient did not improve","the device was unsafe"],
+          o:["one participant cannot prove general efficacy","the patient showed almost no improvement","the device turned out to be unsafe"],
           a:0,
           why:{pt:"Um participante não estabelece eficácia generalizável.", en:"One participant cannot establish generalizable efficacy."}
         },
         {
           q:"The final sentence suggests that the line between assistance and therapy ___.",
-          o:["may be blurrier than people thought","is very clear","does not matter"],
+          o:["may be blurrier than people thought","is perfectly clear in this case","has no practical importance"],
           a:0,
           why:{pt:"Pode ser menos nítida do que se supunha.", en:"It may be less sharp than assumed."}
         }

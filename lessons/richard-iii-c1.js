@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,37 +122,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the exhumation showed that material evidence can ___.",
-          o:["unsettle long-established narratives","replace all historians","prove every legend"],
+          o:["unsettle long-established narratives","make the work of historians unnecessary","confirm almost every old legend"],
           a:0,
           why:{pt:"Abalar narrativas consolidadas.", en:"Unsettle long-established narratives."}
         },
         {
           q:"The Tudor image of Richard was that of ___.",
-          o:["a malevolent hunchback","a wise ruler","a saint"],
+          o:["a malevolent hunchback","a wise and fair ruler","a holy and devout king"],
           a:0,
           why:{pt:"Um corcunda malévolo.", en:"A malevolent hunchback."}
         },
         {
           q:"The Richard III Society's reasoning was based on ___.",
-          o:["maps and documents","dreams","DNA alone"],
+          o:["maps and documents","local legends","DNA evidence alone"],
           a:0,
           why:{pt:"Mapas e documentos.", en:"Maps and documents."}
         },
         {
           q:"Identification rested on ___.",
-          o:["the convergence of independent evidence","a single test","a written confession"],
+          o:["the convergence of independent evidence","one single DNA test","a written record from 1485"],
           a:0,
           why:{pt:"A convergência de provas independentes.", en:"Convergent independent evidence."}
         },
         {
           q:"The skeleton refuted ___.",
-          o:["the grotesque physical caricature","the date of his death","the existence of scoliosis"],
+          o:["the grotesque physical caricature","the recorded date of his death","the idea that he had scoliosis"],
           a:0,
           why:{pt:"A caricatura física grotesca.", en:"The grotesque caricature."}
         },
         {
           q:"According to the author, the bones could not answer questions about ___.",
-          o:["the fate of his nephews","his age","how he died"],
+          o:["the fate of his nephews","his age at death","how he was killed"],
           a:0,
           why:{pt:"O destino dos sobrinhos.", en:"The fate of his nephews."}
         }

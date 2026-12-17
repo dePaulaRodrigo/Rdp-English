@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -113,13 +113,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"A squad is cross-functional, which means it ___.",
-          o:["includes people with different skills","has only developers","works in many countries"],
+          o:["includes people with different skills","is made up only of developers","works across several countries"],
           a:0,
           why:{pt:"Inclui pessoas com habilidades diferentes.", en:"It includes people with different skills."}
         },
         {
           q:"A chapter's line manager is responsible for ___.",
-          o:["people's professional development","the company's budget","choosing the music"],
+          o:["people's professional development","the company's annual budget","choosing music for the app"],
           a:0,
           why:{pt:"O desenvolvimento profissional.", en:"Professional development."}
         },
@@ -131,7 +131,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to experts, the system worked because of ___.",
-          o:["a culture of trust and autonomy","the names of the teams","the size of the offices"],
+          o:["a culture of trust and autonomy","the names chosen for the teams","the size of the company's offices"],
           a:0,
           why:{pt:"Uma cultura de confiança e autonomia.", en:"A culture of trust and autonomy."}
         }
@@ -217,7 +217,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -228,19 +228,19 @@ Answer: unfair`
       items:[
         {
           q:"Tribes were kept under about 100 people probably because ___.",
-          o:["people can only know a limited number of colleagues","offices were small","the law required it"],
+          o:["people can only know a limited number of colleagues","Spotify's offices had room for about 100 people","Swedish law limited the size of each department"],
           a:0,
           why:{pt:"As pessoas só conhecem um número limitado de colegas.", en:"People can only know a limited number of colleagues."}
         },
         {
           q:"Banks copied the model mainly because they wanted to ___.",
-          o:["work like tech companies","sell music","hire coaches only"],
+          o:["work like tech companies","start selling music online","hire agile coaches and nothing else"],
           a:0,
           why:{pt:"Trabalhar como empresas de tecnologia.", en:"Work like tech companies."}
         },
         {
           q:"\"The names are the easy part\" suggests that ___.",
-          o:["changing behavior is harder than changing labels","names are useless","Spotify chose bad names"],
+          o:["changing behavior is harder than changing labels","the names of the units have no use at all","Spotify chose confusing names for its teams"],
           a:0,
           why:{pt:"Mudar comportamento é mais difícil que mudar nomes.", en:"Changing behavior is harder than changing labels."}
         },

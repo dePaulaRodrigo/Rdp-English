@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,25 +112,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author calls the stone's fame \"paradoxical\" because ___.",
-          o:["its text is a routine administrative decree","it was found by accident","it is broken"],
+          o:["its text is a routine administrative decree","it was found by soldiers, not scholars","it is broken and missing several parts"],
           a:0,
           why:{pt:"O texto é um decreto rotineiro.", en:"Its text is routine."}
         },
         {
           q:"What made the stone extraordinary was ___.",
-          o:["the same text written in three scripts","its beautiful language","its age"],
+          o:["the same text written in three scripts","the beauty of its poetic language","its age compared with other stones"],
           a:0,
           why:{pt:"O mesmo texto em três escritas.", en:"The same text in three scripts."}
         },
         {
           q:"The text says the stone's history has been entangled with ___.",
-          o:["questions of national prestige","religious conflicts","commercial trade"],
+          o:["questions of national prestige","religious conflicts in Egypt","the trade in ancient objects"],
           a:0,
           why:{pt:"Questões de prestígio nacional.", en:"National prestige."}
         },
         {
           q:"Young's main limitation was that he ___.",
-          o:["thought phonetic signs were only for foreign names","could not read Greek","never saw the stone"],
+          o:["thought phonetic signs were only for foreign names","could not read the Greek part of the text","never had a copy of the inscription"],
           a:0,
           why:{pt:"Achava os sinais fonéticos só para nomes estrangeiros.", en:"Thought phonetic signs only for foreign names."}
         },
@@ -142,7 +142,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The final sentence suggests the stone symbolizes ___.",
-          o:["evidence meeting a willingness to discard assumptions","pure luck","national victory"],
+          o:["evidence meeting a willingness to discard assumptions","the role of pure luck in great discoveries","the victory of one nation over another"],
           a:0,
           why:{pt:"Evidência + disposição de abandonar pressupostos.", en:"Evidence meeting openness."}
         }

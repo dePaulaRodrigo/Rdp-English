@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,35 +112,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Early European interpretations assumed hieroglyphs were ___.",
-          o:["symbolic emblems conveying ideas","a phonetic alphabet","Greek in disguise"],
+          o:["symbolic emblems conveying ideas","a simple phonetic alphabet","Greek written in disguise"],
           a:0,
           why:{pt:"Emblemas simbólicos.", en:"Symbolic emblems."}
         },
         {
           q:"The Greek text described the stone as written in ___.",
-          o:["sacred, native and Greek letters","Latin and Greek","only hieroglyphs"],
+          o:["sacred, native and Greek letters","Latin, Coptic and Greek letters","hieroglyphs and nothing else"],
           a:0,
           why:{pt:"Letras sagradas, nativas e gregas.", en:"Sacred, native and Greek letters."}
         },
         {
           q:"Scholars outside Britain could study the stone because ___.",
-          o:["the French had made impressions and casts","it was moved to Paris","it was photographed"],
+          o:["the French had made impressions and casts","the stone was moved to Paris after 1801","the stone had been photographed in detail"],
           a:0,
           why:{pt:"Os franceses fizeram decalques e moldes.", en:"The French made impressions and casts."}
         },
         {
           q:"Thomas Young ___.",
-          o:[
-            "found phonetic values but still saw the system as largely symbolic",
-            "deciphered the whole system",
-            "found the stone"
-          ],
+          o:["found phonetic values but still saw the system as largely symbolic","deciphered the whole system several years before Champollion","was the officer who first found the stone in 1799"],
           a:0,
           why:{pt:"Achou valores fonéticos, mas via o sistema como simbólico.", en:"Found phonetic values but saw it as symbolic."}
         },
         {
           q:"Champollion's crucial demonstration was that phonetic signs ___.",
-          o:["were used throughout native Egyptian texts","appeared only in foreign names","did not exist"],
+          o:["were used throughout native Egyptian texts","appeared only in the names of foreign kings","did not exist in hieroglyphic writing"],
           a:0,
           why:{pt:"Eram usados em todos os textos egípcios.", en:"Were used throughout native texts."}
         }

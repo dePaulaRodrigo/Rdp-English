@@ -98,26 +98,26 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"At first, Tiny Speck made ___.",
-          o:["an online game","a chat app","a phone"],
+          o:["an online game","a chat app","a new phone"],
           a:0,
           why:{pt:"Um jogo on-line.", en:"An online game."}
         },
         {
           q:"The team made a chat program because ___.",
-          o:["they lived in different cities","investors asked for it","Glitch needed it"],
+          o:["they lived in different cities","the investors asked them to","they wanted to sell it later"],
           a:0,
           why:{pt:"Moravam em cidades diferentes.", en:"They lived in different cities."}
         },
         {
           q:"Glitch closed because ___.",
-          o:["not enough people played it","it was too popular","the team got bored"],
+          o:["not enough people played it","too many people were playing it","the team was tired of making it"],
           a:0,
           why:{pt:"Poucas pessoas jogavam.", en:"Not enough people played it."}
         },
@@ -129,7 +129,7 @@ Do not change my ideas. My text:
         },
         {
           q:"In 2021, Slack ___.",
-          o:["was bought by Salesforce","closed","became a game"],
+          o:["was bought by Salesforce","closed for good","became a game again"],
           a:0,
           why:{pt:"Foi comprado pela Salesforce.", en:"It was bought by Salesforce."}
         }

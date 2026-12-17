@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,13 +118,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says Sobral complicates the assumption that ___.",
-          o:["lessons only flow from rich to poor systems","Finland has good schools","IDEB is reliable"],
+          o:["lessons only flow from rich to poor systems","Finland's schools are better than Brazil's","the IDEB index can be trusted completely"],
           a:0,
           why:{pt:"Lições só fluem de sistemas ricos para pobres.", en:"Lessons only flow from rich to poor systems."}
         },
         {
           q:"Near-universal enrolment is described as ___.",
-          o:["a real achievement that could hide the problem","a failure","irrelevant"],
+          o:["a real achievement that could hide the problem","a failure that the city tried to hide","of little importance to the story"],
           a:0,
           why:{pt:"Uma conquista real que poderia esconder o problema.", en:"A real achievement that could hide the problem."}
         },
@@ -136,23 +136,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Scripted lesson plans helped mainly by ___.",
-          o:["narrowing the gap between classrooms","replacing teacher training","making tests easier"],
+          o:["narrowing the gap between classrooms","replacing the need for teacher training","making the national tests easier to pass"],
           a:0,
           why:{pt:"Reduzindo a diferença entre salas.", en:"Narrowing the gap between classrooms."}
         },
         {
           q:"\"Institutional continuity\" refers to ___.",
-          o:[
-            "the policy surviving changes of administration",
-            "schools never changing buildings",
-            "teachers staying in one school"
-          ],
+          o:["the policy surviving changes of administration","schools staying in the same buildings for decades","teachers staying in one school for their whole career"],
           a:0,
           why:{pt:"A política sobreviver a mudanças de gestão.", en:"The policy surviving changes of administration."}
         },
         {
           q:"The author concludes that Sobral's achievement was ___.",
-          o:["as much about governance as pedagogy","only about pedagogy","only about money"],
+          o:["as much about governance as pedagogy","only a matter of teaching methods","mostly a matter of extra money"],
           a:0,
           why:{pt:"Tanto de governança quanto de pedagogia.", en:"As much about governance as pedagogy."}
         }

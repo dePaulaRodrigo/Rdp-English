@@ -110,38 +110,38 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The project was named after Aristotle because of the idea that ___.",
-          o:["the whole can be greater than its parts","data is always right","philosophy is useful at work"],
+          o:["the whole can be greater than its parts","data should guide every decision","philosophy can be useful at work"],
           a:0,
           why:{pt:"O todo pode ser maior que a soma das partes.", en:"The whole can be greater than its parts."}
         },
         {
           q:"The researchers expected success to depend on ___.",
-          o:["the combination of people","psychological safety","salaries"],
+          o:["the combination of people","psychological safety","the size of salaries"],
           a:0,
           why:{pt:"A combinação de pessoas.", en:"The combination of people."}
         },
         {
           q:"The study found that ___ mattered most.",
-          o:["how members worked together","who was on the team","how old members were"],
+          o:["how members worked together","who was on the team","how old the members were"],
           a:0,
           why:{pt:"Como os membros trabalhavam juntos.", en:"How members worked together."}
         },
         {
           q:"Psychological safety means people are not afraid to ___.",
-          o:["admit mistakes or ask questions","leave early","earn more"],
+          o:["admit mistakes or ask questions","leave work early on Fridays","ask for a higher salary"],
           a:0,
           why:{pt:"Admitir erros ou fazer perguntas.", en:"Admit mistakes or ask questions."}
         },
         {
           q:"The concept of psychological safety ___.",
-          o:["existed before Google's study","was invented by Google","appeared in 2015"],
+          o:["existed before Google's study","was invented by Google itself","first appeared in 2015"],
           a:0,
           why:{pt:"Já existia antes.", en:"It existed before the study."}
         }
@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,25 +238,25 @@ Answer: unfair`
       items:[
         {
           q:"The researchers' expectations suggest they believed success came from ___.",
-          o:["individual talent","team habits","luck"],
+          o:["individual talent","team habits","good luck"],
           a:0,
           why:{pt:"Talento individual.", en:"Individual talent."}
         },
         {
           q:"A team where nobody admits mistakes probably ___.",
-          o:["learns more slowly","is very safe","never fails"],
+          o:["learns more slowly","feels very safe","almost never fails"],
           a:0,
           why:{pt:"Aprende mais devagar.", en:"It learns more slowly."}
         },
         {
           q:"The text suggests that Google's main contribution was to ___.",
-          o:["make an existing idea popular","invent a new theory","end teamwork"],
+          o:["make an existing idea popular","invent a completely new theory","end the use of teamwork"],
           a:0,
           why:{pt:"Popularizar uma ideia existente.", en:"Make an existing idea popular."}
         },
         {
           q:"The final advice shows that psychological safety depends a lot on ___.",
-          o:["the manager's behavior","the office design","salaries"],
+          o:["the manager's behavior","the design of the office","the level of salaries"],
           a:0,
           why:{pt:"O comportamento do gestor.", en:"The manager's behavior."}
         }

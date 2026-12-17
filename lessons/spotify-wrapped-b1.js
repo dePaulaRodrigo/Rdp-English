@@ -99,26 +99,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Unlike most companies, Spotify ___.",
-          o:["gives users their data back","hides all its data","sells music CDs"],
+          o:["gives users their data back","keeps all of its data hidden","still sells music on CDs"],
           a:0,
           why:{pt:"Devolve os dados aos usuários.", en:"It gives users their data back."}
         },
         {
           q:"Spotify renamed the campaign in 2016 to ___.",
-          o:["make it different from other year-end reviews","save money","attract artists only"],
+          o:["make it different from other year-end reviews","save money on design and marketing","attract new artists to the platform"],
           a:0,
           why:{pt:"Diferenciá-la de outras retrospectivas.", en:"Make it different from other reviews."}
         },
         {
           q:"Posts from real users work well because they ___.",
-          o:["feel more trustworthy than ads","are very long","are paid"],
+          o:["feel more trustworthy than ads","are longer than most adverts","are paid for by Spotify"],
           a:0,
           why:{pt:"Parecem mais confiáveis que anúncios.", en:"They feel more trustworthy than ads."}
         },
@@ -130,7 +130,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Competitors reacted by ___.",
-          o:["creating their own summaries","suing Spotify","ignoring Wrapped"],
+          o:["creating their own summaries","taking Spotify to court","ignoring Wrapped completely"],
           a:0,
           why:{pt:"Criando seus próprios resumos.", en:"Creating their own summaries."}
         }
@@ -216,7 +216,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,19 +233,19 @@ Answer: unfair`
         },
         {
           q:"Giving artists their own Wrapped helps Spotify because ___.",
-          o:["artists promote it to their fans","artists pay for it","it replaces music"],
+          o:["artists promote it to their fans","artists pay Spotify to be included","it can be used instead of music"],
           a:0,
           why:{pt:"Artistas divulgam para os fãs.", en:"Artists promote it to their fans."}
         },
         {
           q:"The text suggests that being first gave Spotify ___.",
-          o:["a lasting advantage","legal problems","fewer users"],
+          o:["a lasting advantage","serious legal problems","fewer users over time"],
           a:0,
           why:{pt:"Uma vantagem duradoura.", en:"A lasting advantage."}
         },
         {
           q:"Turning Wrapped into a \"cultural event\" means that people ___.",
-          o:["look forward to it every year","forget it quickly","pay to see it"],
+          o:["look forward to it every year","forget it within a few days","pay a fee to see it"],
           a:0,
           why:{pt:"Esperam por ele todo ano.", en:"They look forward to it every year."}
         }

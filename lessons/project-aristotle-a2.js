@@ -107,32 +107,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Project Aristotle wanted to know ___.",
-          o:["why some teams are better than others","how to hire smart people","how to make new products"],
+          o:["why some teams are better than others","how to find and hire smart people","how to make new products faster"],
           a:0,
           why:{pt:"Por que algumas equipes são melhores.", en:"Why some teams are better."}
         },
         {
           q:"The researchers studied ___.",
-          o:["more than 180 teams","18 teams","2,000 teams"],
+          o:["more than 180 teams","only 18 small teams","more than 2,000 teams"],
           a:0,
           why:{pt:"Mais de 180 equipes.", en:"More than 180 teams."}
         },
         {
           q:"At first, the researchers thought that ___.",
-          o:["the smartest people made the best teams","safety was most important","teams were not important"],
+          o:["the smartest people made the best teams","safety was the most important thing","teams were not very important at Google"],
           a:0,
           why:{pt:"Os mais inteligentes formavam as melhores equipes.", en:"The smartest people made the best teams."}
         },
         {
           q:"On teams with psychological safety, people ___.",
-          o:["can admit mistakes without fear","never make mistakes","work alone"],
+          o:["can admit mistakes without fear","almost never make any mistakes","prefer to work alone at home"],
           a:0,
           why:{pt:"Podem admitir erros sem medo.", en:"They can admit mistakes without fear."}
         },

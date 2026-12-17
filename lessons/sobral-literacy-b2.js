@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,7 +117,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author suggests that education reform does not necessarily require ___.",
-          o:["large budgets or radical innovation","teachers","assessment"],
+          o:["large budgets or radical innovation","good teachers in every school","regular assessment of pupils"],
           a:0,
           why:{pt:"Grandes orçamentos ou inovação radical.", en:"Large budgets or radical innovation."}
         },
@@ -129,19 +129,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Assessment results were used mainly to ___.",
-          o:["identify who needed support","punish teachers","close schools"],
+          o:["identify who needed support","punish teachers whose pupils failed","decide which schools to close"],
           a:0,
           why:{pt:"Identificar quem precisava de apoio.", en:"Identify who needed support."}
         },
         {
           q:"Structured materials helped by ___.",
-          o:["reducing variation between classrooms","replacing teachers","making lessons longer"],
+          o:["reducing variation between classrooms","replacing the role of the teacher","making every lesson much longer"],
           a:0,
           why:{pt:"Reduzindo a variação entre salas.", en:"Reducing variation between classrooms."}
         },
         {
           q:"Researchers warn that Sobral should not be ___.",
-          o:["copied mechanically","studied","admired"],
+          o:["copied mechanically","studied by others","admired by experts"],
           a:0,
           why:{pt:"Copiado mecanicamente.", en:"Copied mechanically."}
         }

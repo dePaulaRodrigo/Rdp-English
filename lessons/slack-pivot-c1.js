@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -114,37 +114,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author thinks the popular version of the story ___.",
-          o:["makes the outcome sound like luck","is completely false","ignores Salesforce"],
+          o:["makes the outcome sound like luck","is invented from start to finish","gives too much credit to Salesforce"],
           a:0,
           why:{pt:"Faz o resultado parecer sorte.", en:"It makes the outcome sound like luck."}
         },
         {
           q:"Glitch is described as ___.",
-          o:["admired by critics but not commercially viable","popular but badly reviewed","never released"],
+          o:["admired by critics but not commercially viable","popular with players but badly reviewed","never actually released to the public"],
           a:0,
           why:{pt:"Elogiado, mas inviável.", en:"Admired but commercially unviable."}
         },
         {
           q:"The team built the internal tool because it ___.",
-          o:["needed to coordinate across locations","wanted to sell it","was asked by investors"],
+          o:["needed to coordinate across locations","planned to sell it from the start","had been asked to by investors"],
           a:0,
           why:{pt:"Precisava se coordenar à distância.", en:"It needed to coordinate across locations."}
         },
         {
           q:"\"The decisive move was interpretive\" means that the key step was ___.",
-          o:["recognizing what the tool could be","writing new code","hiring new engineers"],
+          o:["recognizing what the tool could be","writing a lot of new code quickly","hiring a new team of engineers"],
           a:0,
           why:{pt:"Reconhecer o que a ferramenta podia ser.", en:"Recognizing what the tool could be."}
         },
         {
           q:"Investors' role was important because they ___.",
-          o:["redirected their money instead of recovering it","bought Slack","built the tool"],
+          o:["redirected their money instead of recovering it","bought Slack from Tiny Speck in 2014","helped the team to build the tool"],
           a:0,
           why:{pt:"Redirecionaram o dinheiro.", en:"They redirected their capital."}
         },
         {
           q:"The final paragraph argues that failure ___.",
-          o:["can leave valuable capabilities behind","is secretly success","should be avoided at all costs"],
+          o:["can leave valuable capabilities behind","is really a hidden form of success","should be avoided at almost any cost"],
           a:0,
           why:{pt:"Pode deixar capacidades valiosas.", en:"It can leave valuable capabilities behind."}
         }

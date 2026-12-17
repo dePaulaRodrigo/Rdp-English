@@ -230,7 +230,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -241,7 +241,7 @@ Answer: unfair`
       items:[
         {
           q:"The internal tool was valuable \"without realizing it\" because the team ___.",
-          o:["did not see it as a product","sold it secretly","bought it from others"],
+          o:["did not see it as a product","had sold it secretly to friends","had bought it from another company"],
           a:0,
           why:{pt:"Não o via como produto.", en:"They did not see it as a product."}
         },
@@ -253,13 +253,13 @@ Answer: unfair`
         },
         {
           q:"Testing with friendly companies was a way to ___.",
-          o:["learn before a wide launch","avoid all customers","copy competitors"],
+          o:["learn before a wide launch","avoid real customers for a while","copy what competitors were doing"],
           a:0,
           why:{pt:"Aprender antes de lançar amplamente.", en:"Learn before a wide launch."}
         },
         {
           q:"The story suggests that a failure can ___.",
-          o:["produce useful knowledge","never be useful","only lose money"],
+          o:["produce useful knowledge","never be useful later","only lose money for investors"],
           a:0,
           why:{pt:"Gerar conhecimento útil.", en:"It can produce useful knowledge."}
         }

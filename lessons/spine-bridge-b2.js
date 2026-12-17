@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,31 +121,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first sentence argues that a spinal cord injury mainly destroys ___.",
-          o:["the communication between brain and spine","the motor cortex","the leg muscles"],
+          o:["the communication between brain and spine","the part of the brain that plans movement","the muscles of the legs themselves"],
           a:0,
           why:{pt:"O que se perde é a comunicação.", en:"What is lost is the communication."}
         },
         {
           q:"The earlier stimulation trial had the disadvantage that ___.",
-          o:["the patient had to adapt to fixed sequences","it required brain surgery","it caused pain"],
+          o:["the patient had to adapt to fixed sequences","it required surgery on the patient's brain","it caused the patient constant pain"],
           a:0,
           why:{pt:"O paciente sincronizava o movimento com sequências prontas.", en:"He had to time his movements to preset sequences."}
         },
         {
           q:"The machine-learning algorithms ___.",
-          o:["translate brain activity into movement intentions","replace the motor cortex","send signals to the brain"],
+          o:["translate brain activity into movement intentions","replace the motor cortex after the injury","send signals from the legs back to the brain"],
           a:0,
           why:{pt:"Traduzem atividade cortical em intenções.", en:"They translate cortical activity into intentions."}
         },
         {
           q:"The recovery with the system off is explained by ___.",
-          o:["reorganization of spared neural pathways","a new implant","medication"],
+          o:["reorganization of spared neural pathways","a second implant placed in the spine","medication taken during the trial"],
           a:0,
           why:{pt:"Reorganização de vias preservadas.", en:"Reorganization of spared pathways."}
         },
         {
           q:"The word \"agency\" in the last sentence refers to ___.",
-          o:["feeling that one's movements are one's own","a government organization","the cost of the device"],
+          o:["feeling that one's movements are one's own","the government agency that approved the trial","the high cost of the device for patients"],
           a:0,
           why:{pt:"A sensação de que o passo é seu.", en:"The sense that a step is one's own."}
         }
