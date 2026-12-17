@@ -226,7 +226,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -237,13 +237,13 @@ Answer: unfair`
       items:[
         {
           q:"The phrase \"works the other way round\" means the new system ___.",
-          o:["follows the patient's intentions instead of fixed patterns","stimulates the brain directly instead of the spine","can only be used while the patient is asleep"],
+          o:["follows the patient's intentions instead of fixed patterns","stimulates the brain directly instead of the spinal cord below the injury","works only at night"],
           a:0,
           why:{pt:"Agora a máquina segue o paciente.", en:"Now the machine follows the patient."}
         },
         {
           q:"The quick calibration and the year of stability suggest that ___.",
-          o:["the system could be practical in daily life","the results were not reliable enough","a doctor must be present all the time"],
+          o:["the system could be practical in daily life","the results were not reliable enough to publish in a journal","a doctor is needed"],
           a:0,
           why:{pt:"Pode ser prático no dia a dia.", en:"It could be practical in daily life."}
         },
@@ -255,7 +255,7 @@ Answer: unfair`
         },
         {
           q:"The last paragraph warns readers that ___.",
-          o:["one patient is not enough to prove a treatment","the treatment is too dangerous to continue","the treatment is already available everywhere"],
+          o:["one patient is not enough to prove a treatment","the treatment is too dangerous to continue in other patients","it is everywhere now"],
           a:0,
           why:{pt:"Um só paciente não basta.", en:"One patient is not enough."}
         }

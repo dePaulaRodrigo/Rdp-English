@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,19 +234,19 @@ Answer: unfair`
       items:[
         {
           q:"Increasing enrollment without improving learning suggests that ___.",
-          o:["being in school is not the same as learning","schools were too small","children did not want to study"],
+          o:["being in school is not the same as learning","the schools were too small for all the children in the city","children refused"],
           a:0,
           why:{pt:"Estar na escola não é o mesmo que aprender.", en:"Being in school is not the same as learning."}
         },
         {
           q:"Keeping the policy when leaders changed was important because ___.",
-          o:["results take years to appear","laws required it","teachers wanted change"],
+          o:["results take years to appear","the law required every new mayor to keep it","teachers asked"],
           a:0,
           why:{pt:"Os resultados levam anos.", en:"Results take years to appear."}
         },
         {
           q:"Choosing principals technically probably ___.",
-          o:["improved school management","reduced teacher training","made schools private"],
+          o:["improved school management","reduced the training that teachers received each year","privatized schools"],
           a:0,
           why:{pt:"Melhorou a gestão escolar.", en:"It improved school management."}
         },

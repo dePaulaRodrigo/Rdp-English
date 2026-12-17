@@ -100,26 +100,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Growing companies often become slower because ___.",
-          o:["decisions need more approvals","they have too much money","they hire fewer people"],
+          o:["decisions need more approvals","they have too much money to spend on new projects","fewer hires"],
           a:0,
           why:{pt:"Decisões precisam de mais aprovações.", en:"Decisions need more approvals."}
         },
         {
           q:"A squad is cross-functional, which means it ___.",
-          o:["includes people with different skills","is made up only of developers","works across several countries"],
+          o:["includes people with different skills","is made up only of developers who write code","works abroad"],
           a:0,
           why:{pt:"Inclui pessoas com habilidades diferentes.", en:"It includes people with different skills."}
         },
         {
           q:"A chapter's line manager is responsible for ___.",
-          o:["people's professional development","the company's annual budget","choosing music for the app"],
+          o:["people's professional development","the company's annual budget for each office","music choices"],
           a:0,
           why:{pt:"O desenvolvimento profissional.", en:"Professional development."}
         },
@@ -217,7 +217,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -228,7 +228,7 @@ Answer: unfair`
       items:[
         {
           q:"Tribes were kept under about 100 people probably because ___.",
-          o:["people can only know a limited number of colleagues","Spotify's offices had room for about 100 people","Swedish law limited the size of each department"],
+          o:["people can only know a limited number of colleagues","Spotify's offices only had room for about 100 people on each floor","the law said so"],
           a:0,
           why:{pt:"As pessoas só conhecem um número limitado de colegas.", en:"People can only know a limited number of colleagues."}
         },
@@ -240,7 +240,7 @@ Answer: unfair`
         },
         {
           q:"\"The names are the easy part\" suggests that ___.",
-          o:["changing behavior is harder than changing labels","the names of the units have no use at all","Spotify chose confusing names for its teams"],
+          o:["changing behavior is harder than changing labels","the names of the units are of no use at all to the teams","bad names"],
           a:0,
           why:{pt:"Mudar comportamento é mais difícil que mudar nomes.", en:"Changing behavior is harder than changing labels."}
         },

@@ -98,20 +98,20 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"At first, Tiny Speck made ___.",
-          o:["an online game","a chat app","a new phone"],
+          o:["an online game","a chat app","a new phone for business people"],
           a:0,
           why:{pt:"Um jogo on-line.", en:"An online game."}
         },
         {
           q:"The team made a chat program because ___.",
-          o:["they lived in different cities","the investors asked them to","they wanted to sell it later"],
+          o:["they lived in different cities","the investors asked them to make one for the game","to sell it"],
           a:0,
           why:{pt:"Moravam em cidades diferentes.", en:"They lived in different cities."}
         },
@@ -123,7 +123,7 @@ Do not change my ideas. My text:
         },
         {
           q:"Butterfield's idea was to ___.",
-          o:["sell the chat program","make a new game","close the company"],
+          o:["sell the chat program","make a new game for children and their parents","close it"],
           a:0,
           why:{pt:"Vender o programa de chat.", en:"Sell the chat program."}
         },
@@ -136,7 +136,7 @@ Do not change my ideas. My text:
       ]
     },
     {
-      id:"vocabulary",
+      id:"vocabulary", rev:1,
       title:"Words from the Text",
       type:"mc",
       reveal:"end",
@@ -147,19 +147,19 @@ Do not change my ideas. My text:
       items:[
         {
           q:"A place in Slack for one subject is a ___.",
-          o:["channel","office","game"],
+          o:["channel","office","group of friends"],
           a:0,
           why:{pt:"Channel — canal.", en:"Channel."}
         },
         {
           q:"To tell people officially is to ___.",
-          o:["announce","close","play"],
+          o:["announce","close","keep a secret"],
           a:0,
           why:{pt:"Announce — anunciar.", en:"Announce."}
         },
         {
           q:"When a product goes on sale for the first time, it ___.",
-          o:["launches","closes","stops"],
+          o:["launches","closes","stops selling"],
           a:0,
           why:{pt:"Launches — é lançado.", en:"It launches."}
         },

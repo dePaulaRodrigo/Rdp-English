@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -125,19 +125,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Without a mandated curve, managers tend to ___.",
-          o:["rate almost everyone favorably","rate most people too harshly","skip the reviews entirely"],
+          o:["rate almost everyone favorably","rate most people too harshly to protect themselves","skip reviews"],
           a:0,
           why:{pt:"Avaliar quase todos bem.", en:"Rate almost everyone favorably."}
         },
         {
           q:"Microsoft's system was problematic partly because it applied ___.",
-          o:["within teams regardless of their quality","only to managers, not to engineers","only to employees in their first year"],
+          o:["within teams regardless of their quality","only to managers, not to the engineers in their teams","new hires only"],
           a:0,
           why:{pt:"Dentro de cada equipe, independentemente da qualidade.", en:"Within teams regardless of quality."}
         },
         {
           q:"Hoarding information was a response to ___.",
-          o:["competition for limited good ratings","a shortage of computers and tools","very high salaries in the company"],
+          o:["competition for limited good ratings","a shortage of computers and tools in the offices","high pay"],
           a:0,
           why:{pt:"Competição por notas limitadas.", en:"Competition for limited good ratings."}
         },

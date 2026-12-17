@@ -107,14 +107,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Stack ranking was popularized by ___.",
-          o:["General Electric","Google","Vanity Fair"],
+          o:["General Electric","Google and other technology companies in the 1990s","Vanity Fair"],
           a:0,
           why:{pt:"General Electric.", en:"General Electric."}
         },
@@ -126,13 +126,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The system discouraged cooperation because ___.",
-          o:["people were compared with teammates","teams were too big","bonuses were too high"],
+          o:["people were compared with teammates","teams were too big to manage well","bonuses were high"],
           a:0,
           why:{pt:"As pessoas eram comparadas com colegas.", en:"People were compared with teammates."}
         },
         {
           q:"Vanity Fair connected stack ranking with ___.",
-          o:["Microsoft's lost decade","Microsoft's best years","GE's success"],
+          o:["Microsoft's lost decade","Microsoft's best and most successful years","GE's success"],
           a:0,
           why:{pt:"A década perdida da Microsoft.", en:"Microsoft's lost decade."}
         },
@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,13 +235,13 @@ Answer: unfair`
       items:[
         {
           q:"Avoiding strong teams was a rational choice because ___.",
-          o:["it was easier to rank high among weaker colleagues","strong teams had no bonuses","managers asked for it"],
+          o:["it was easier to rank high among weaker colleagues","strong teams did not receive any bonuses at all","managers asked"],
           a:0,
           why:{pt:"Era mais fácil ficar bem entre colegas mais fracos.", en:"It was easier to rank high among weaker colleagues."}
         },
         {
           q:"The text suggests that a review system can ___.",
-          o:["change how people behave","never affect culture","only affect salaries"],
+          o:["change how people behave","never affect a company's culture in any way","only change pay"],
           a:0,
           why:{pt:"Mudar o comportamento das pessoas.", en:"It can change how people behave."}
         },

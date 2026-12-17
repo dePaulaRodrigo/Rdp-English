@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,19 +117,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Spotify rebranded the campaign partly to ___.",
-          o:["distinguish it from generic reviews","reduce costs","meet a legal rule"],
+          o:["distinguish it from generic reviews","reduce the costs of design and production","meet a legal rule"],
           a:0,
           why:{pt:"Diferenciá-la de retrospectivas genéricas.", en:"Distinguish it from generic reviews."}
         },
         {
           q:"Wrapped converts private behavior into ___.",
-          o:["public self-expression","private data sales","paid advertising"],
+          o:["public self-expression","private data sold to advertisers and record companies","paid ads"],
           a:0,
           why:{pt:"Autoexpressão pública.", en:"Public self-expression."}
         },
         {
           q:"The author suggests the format is ___.",
-          o:["easy to imitate, but its cultural position is not","impossible to copy","losing popularity"],
+          o:["easy to imitate, but its cultural position is not","impossible to copy because of Spotify's patents","fading"],
           a:0,
           why:{pt:"Fácil de imitar, mas a posição cultural não.", en:"Easy to imitate, but not its cultural position."}
         },

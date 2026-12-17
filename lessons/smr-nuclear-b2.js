@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,13 +117,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the first paragraph, nuclear power's main problem in the West has been ___.",
-          o:["construction cost and delays","the safety of the reactors","a shortage of uranium"],
+          o:["construction cost and delays","the safety of the reactors after accidents in other countries","uranium"],
           a:0,
           why:{pt:"Megaprojetos que estouram prazos e orçamentos.", en:"Megaprojects that overrun schedules and budgets."}
         },
         {
           q:"Passive safety relies on ___.",
-          o:["natural circulation and gravity","a larger team of operators","powerful electric pumps"],
+          o:["natural circulation and gravity","a larger team of operators in each control room","pumps"],
           a:0,
           why:{pt:"Circulação natural e gravidade.", en:"Natural circulation and gravity."}
         },
@@ -135,13 +135,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Factory savings only appear when ___.",
-          o:["many identical units are ordered","the first reactor is finished","governments pay for them"],
+          o:["many identical units are ordered","the first reactor is finished and connected to the grid","the state pays"],
           a:0,
           why:{pt:"Só com dezenas de unidades encomendadas.", en:"Only with dozens of units on order."}
         },
         {
           q:"The author's final point is that ___.",
-          o:["only real projects will show whether SMRs are competitive","small reactors are already cheaper than large ones","data centers will soon build their own reactors"],
+          o:["only real projects will show whether SMRs are competitive","small reactors are already cheaper than large ones in every market where they are sold","data centers will build them"],
           a:0,
           why:{pt:"Será decidido pelas primeiras frotas construídas.", en:"It will be settled by the first fleets actually built."}
         }

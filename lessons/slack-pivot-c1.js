@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -120,19 +120,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Glitch is described as ___.",
-          o:["admired by critics but not commercially viable","popular with players but badly reviewed","never actually released to the public"],
+          o:["admired by critics but not commercially viable","popular with players but badly reviewed by most critics","never released"],
           a:0,
           why:{pt:"Elogiado, mas inviável.", en:"Admired but commercially unviable."}
         },
         {
           q:"The team built the internal tool because it ___.",
-          o:["needed to coordinate across locations","planned to sell it from the start","had been asked to by investors"],
+          o:["needed to coordinate across locations","planned to sell it to other companies from the very start","investors asked"],
           a:0,
           why:{pt:"Precisava se coordenar à distância.", en:"It needed to coordinate across locations."}
         },
         {
           q:"\"The decisive move was interpretive\" means that the key step was ___.",
-          o:["recognizing what the tool could be","writing a lot of new code quickly","hiring a new team of engineers"],
+          o:["recognizing what the tool could be","writing a large amount of new code very quickly","hiring engineers"],
           a:0,
           why:{pt:"Reconhecer o que a ferramenta podia ser.", en:"Recognizing what the tool could be."}
         },

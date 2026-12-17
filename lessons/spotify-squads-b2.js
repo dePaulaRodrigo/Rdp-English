@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,19 +111,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The 2012 paper aimed to describe how Spotify ___.",
-          o:["kept startup speed while growing","sold more music subscriptions","trained its agile coaches"],
+          o:["kept startup speed while growing","sold more music subscriptions in new countries","trained coaches"],
           a:0,
           why:{pt:"Mantinha a velocidade de startup ao crescer.", en:"Kept startup speed while growing."}
         },
         {
           q:"Chapters \"cut across squads\" means that they ___.",
-          o:["group people with the same skill from different squads","replace squads when the company grows too large","are made up of people outside the company"],
+          o:["group people with the same skill from different squads","replace squads when the company grows too large to manage","outsiders"],
           a:0,
           why:{pt:"Agrupam pessoas da mesma especialidade de squads diferentes.", en:"They group same-skill people across squads."}
         },
         {
           q:"The \"perennial tension\" is between ___.",
-          o:["speed and technical consistency","salaries and bonuses","music and software"],
+          o:["speed and technical consistency","salaries and bonuses for engineers and designers","music and software"],
           a:0,
           why:{pt:"Velocidade e consistência técnica.", en:"Speed and technical consistency."}
         },
@@ -135,7 +135,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Companies that struggled tended to ___.",
-          o:["rename units without changing decision rights","treat the paper as a source of ideas","hire former Spotify employees as coaches"],
+          o:["rename units without changing decision rights","treat the paper as a useful source of ideas rather than a set of rules","hire ex-Spotify staff"],
           a:0,
           why:{pt:"Renomear sem mudar o poder de decisão.", en:"Rename units without changing decision rights."}
         }

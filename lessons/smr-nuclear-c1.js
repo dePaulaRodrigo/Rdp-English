@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,11 +116,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, large reactors are expensive mainly because ___.",
-          o:[
-            "each project is effectively built for the first time",
-            "the technology is unproven",
-            "uranium prices are high"
-          ],
+          o:["each project is effectively built for the first time","the technology has never been proven in commercial use","uranium is costly"],
           a:0,
           why:{pt:"Cada obra é, na prática, a primeira do tipo.", en:"Each project is, in effect, first-of-a-kind."}
         },
@@ -132,13 +128,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Shrinking a plant can raise the cost per megawatt because ___.",
-          o:["some costs do not shrink with size","small reactors use more fuel","factories are expensive"],
+          o:["some costs do not shrink with size","small reactors use far more fuel for each unit of electricity","factories cost more"],
           a:0,
           why:{pt:"Contenção, segurança e licenciamento não encolhem.", en:"Containment, security and licensing do not shrink proportionally."}
         },
         {
           q:"The dilemma NuScale illustrates is that ___.",
-          o:["factories need orders, but no one wants to be first","regulators refuse SMRs","SMRs are unsafe"],
+          o:["factories need orders, but no one wants to be first","regulators refuse to approve any small reactor design","SMRs are unsafe"],
           a:0,
           why:{pt:"Ninguém quer ser o primeiro comprador.", en:"No utility wants to be the first to buy."}
         },

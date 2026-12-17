@@ -102,14 +102,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The Vogtle reactors are mentioned as an example of ___.",
-          o:["delays and high costs","small reactors","a successful SMR"],
+          o:["delays and high costs","small reactors built quickly in a factory","a successful SMR"],
           a:0,
           why:{pt:"Atrasaram anos e custaram bilhões a mais.", en:"They were years late and billions over budget."}
         },
@@ -121,13 +121,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Passive safety systems can cool the reactor ___.",
-          o:["without pumps or human action","only with electricity","with sea water"],
+          o:["without pumps or human action","only when there is electricity from the grid","with sea water"],
           a:0,
           why:{pt:"Sem bombas nem ação humana.", en:"Without pumps or human action."}
         },
         {
           q:"NuScale's Idaho project was canceled because ___.",
-          o:["the price rose and not enough buyers agreed","the design was rejected","Canada built it first"],
+          o:["the price rose and not enough buyers agreed","the design was rejected by American safety regulators","Canada built it"],
           a:0,
           why:{pt:"Preço subiu e faltaram compradores.", en:"The price rose and not enough utilities agreed to buy."}
         },
@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -236,13 +236,13 @@ Answer: unfair`
         },
         {
           q:"The word \"modular\" is key because ___.",
-          o:["factory production should reduce costs","modules are bigger","it means the reactor is portable"],
+          o:["factory production should reduce costs","modules are much bigger than traditional reactors","it is portable"],
           a:0,
           why:{pt:"Produção em fábrica, em série, para baratear.", en:"Factory production in series, to cut costs."}
         },
         {
           q:"The NuScale case shows that ___.",
-          o:["approval of a design does not guarantee a successful project","small reactors are more dangerous than large ones","the US has decided to stop building nuclear plants"],
+          o:["approval of a design does not guarantee a successful project","small reactors are more dangerous than large ones because they are new","the US quit"],
           a:0,
           why:{pt:"Projeto certificado, mas projeto comercial cancelado.", en:"A certified design, but a canceled commercial project."}
         },
