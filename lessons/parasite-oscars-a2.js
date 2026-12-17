@@ -105,32 +105,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Before 2020, Best Picture always went to ___.",
-          o:["a film in English","a Korean film","a French film"],
+          o:["a film in English","a film from South Korea or Japan","a French film"],
           a:0,
           why:{pt:"Um filme em inglês.", en:"A film in English."}
         },
         {
           q:"Parasite won ___ Oscars.",
-          o:["four","one","ten"],
+          o:["four","one","ten, more than any film before"],
           a:0,
           why:{pt:"Quatro.", en:"Four."}
         },
         {
           q:"Parasite is about ___.",
-          o:["a poor family and a rich family","a family of doctors","a war"],
+          o:["a poor family and a rich family","a family of doctors in a big hospital","a war"],
           a:0,
           why:{pt:"Uma família pobre e uma rica.", en:"A poor family and a rich family."}
         },
         {
           q:"The poor family lives in ___.",
-          o:["a small basement apartment","a big modern house","a hotel"],
+          o:["a small basement apartment","a big modern house with a garden","a hotel"],
           a:0,
           why:{pt:"Um pequeno apartamento no subsolo.", en:"A small basement apartment."}
         },

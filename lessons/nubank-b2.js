@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,19 +119,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph describes Brazilian retail banking as ___.",
-          o:["concentrated, costly and hard to enter","open and competitive","fully digital"],
+          o:["concentrated, costly and hard to enter","open, competitive and full of small new banks","fully digital"],
           a:0,
           why:{pt:"Concentrado, caro e difícil de entrar.", en:"Concentrated, costly and hard to enter."}
         },
         {
           q:"Nubank chose a \"narrow point of entry\" by ___.",
-          o:["launching a single product","buying a bank","opening many branches"],
+          o:["launching a single product","buying a small bank that already had branches","opening branches"],
           a:0,
           why:{pt:"Lançando um só produto.", en:"Launching a single product."}
         },
         {
           q:"The purple color helped because it ___.",
-          o:["turned purchases into free advertising","was cheaper to print","was required by law"],
+          o:["turned purchases into free advertising","was cheaper to print than the colors of other banks","was required"],
           a:0,
           why:{pt:"Cada compra virava propaganda.", en:"Purchases became free ads."}
         },

@@ -110,32 +110,32 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Niantic began as ___.",
-          o:["a project inside Google","a Japanese toy company","a phone maker"],
+          o:["a project inside Google","a Japanese toy company that made cards and games","a phone maker"],
           a:0,
           why:{pt:"Um projeto dentro do Google.", en:"A project inside Google."}
         },
         {
           q:"Many PokéStop locations came from ___.",
-          o:["an earlier game called Ingress","government maps","Pokémon cards"],
+          o:["an earlier game called Ingress","official maps produced by the government","Pokémon cards"],
           a:0,
           why:{pt:"Um jogo anterior chamado Ingress.", en:"An earlier game called Ingress."}
         },
         {
           q:"In its first month, the game earned about ___.",
-          o:["206 million dollars","20 million dollars","2 billion dollars"],
+          o:["206 million dollars","20 million dollars","about 2 billion dollars, a world record"],
           a:0,
           why:{pt:"206 milhões de dólares.", en:"206 million dollars."}
         },
         {
           q:"The game's money came from ___.",
-          o:["players buying extra items","the download price","advertising only"],
+          o:["players buying extra items","the price that players paid to download the game","advertising"],
           a:0,
           why:{pt:"Jogadores comprando itens extras.", en:"Players buying extra items."}
         },

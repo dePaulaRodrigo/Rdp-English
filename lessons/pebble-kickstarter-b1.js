@@ -103,26 +103,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Most investors did not support Pebble because ___.",
-          o:["hardware seemed risky and expensive","the watch already existed","Migicovsky was too old"],
+          o:["hardware seemed risky and expensive","the watch already existed and was sold by BlackBerry","he was too old"],
           a:0,
           why:{pt:"Hardware parecia arriscado e caro.", en:"Hardware seemed risky and expensive."}
         },
         {
           q:"The 100,000-dollar goal was reached ___.",
-          o:["in about two hours","in one year","on May 18"],
+          o:["in about two hours","in one year","on the last day of the campaign, May 18"],
           a:0,
           why:{pt:"Em cerca de duas horas.", en:"In about two hours."}
         },
         {
           q:"Besides money, the campaign ___.",
-          o:["proved there was real demand","gave Pebble free factories","stopped competitors"],
+          o:["proved there was real demand","gave Pebble free factories in China to build the watches","stopped rivals"],
           a:0,
           why:{pt:"Provou que havia demanda real.", en:"It proved there was real demand."}
         },
@@ -220,7 +220,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -231,19 +231,19 @@ Answer: unfair`
       items:[
         {
           q:"Reaching the goal in two hours suggests that ___.",
-          o:["investors had underestimated demand","the goal was too high","Kickstarter was new"],
+          o:["investors had underestimated demand","the goal had been set much too high for a first campaign","it was new"],
           a:0,
           why:{pt:"Os investidores subestimaram a demanda.", en:"Investors had underestimated demand."}
         },
         {
           q:"The text suggests that a successful campaign can ___.",
-          o:["also create new problems","solve every problem","replace a business plan"],
+          o:["also create new problems","solve every problem a young company faces in its first years","replace plans"],
           a:0,
           why:{pt:"Também pode criar problemas.", en:"It can also create problems."}
         },
         {
           q:"Apple's entry was dangerous for Pebble mainly because of ___.",
-          o:["Apple's resources","Apple's prices","Apple's age"],
+          o:["Apple's resources","Apple's prices, which were much lower than Pebble's","its age"],
           a:0,
           why:{pt:"Os recursos da Apple.", en:"Apple's resources."}
         },

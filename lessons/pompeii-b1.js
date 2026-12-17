@@ -108,14 +108,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The earthquake of AD 62 was ___.",
-          o:["a warning from Vesuvius","the eruption itself","caused by the Romans"],
+          o:["a warning from Vesuvius","the beginning of the eruption that buried the town","caused by Romans"],
           a:0,
           why:{pt:"Um aviso do Vesúvio.", en:"A warning from Vesuvius."}
         },
@@ -127,13 +127,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"People who stayed in Pompeii were killed mainly by ___.",
-          o:["pyroclastic flows","lava rivers","a tsunami"],
+          o:["pyroclastic flows","rivers of lava that ran through the streets","a tsunami"],
           a:0,
           why:{pt:"Fluxos piroclásticos.", en:"Pyroclastic flows."}
         },
         {
           q:"Pliny the Elder died while ___.",
-          o:["trying to rescue people","writing a letter","escaping by land"],
+          o:["trying to rescue people","writing a long letter to his nephew about the eruption","escaping by land"],
           a:0,
           why:{pt:"Tentando resgatar pessoas.", en:"Trying to rescue people."}
         },
@@ -225,7 +225,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -236,7 +236,7 @@ Answer: unfair`
       items:[
         {
           q:"Some buildings were still being repaired in AD 79, which shows that ___.",
-          o:["the town had not fully recovered from the earthquake","Romans were lazy","the eruption was expected"],
+          o:["the town had not fully recovered from the earthquake","the Romans were lazy and did not care about their buildings","they expected it"],
           a:0,
           why:{pt:"A cidade não tinha se recuperado.", en:"The town had not recovered."}
         },
@@ -248,7 +248,7 @@ Answer: unfair`
         },
         {
           q:"Early excavations focused on statues and paintings because ___.",
-          o:["they were valuable for royal collections","they were easy to find","scientists asked for them"],
+          o:["they were valuable for royal collections","they were easier to find than houses and streets","scientists asked"],
           a:0,
           why:{pt:"Eram valiosos para coleções reais.", en:"They were valuable to royal collections."}
         },

@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,19 +121,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Parasite's Best Picture win ended a monopoly that had lasted ___.",
-          o:["more than nine decades","about ten years","since 2000"],
+          o:["more than nine decades","about ten years, since the category was changed","since 2000"],
           a:0,
           why:{pt:"Mais de nove décadas.", en:"More than nine decades."}
         },
         {
           q:"The two homes in the film serve as a metaphor for ___.",
-          o:["social hierarchy","family love","modern design"],
+          o:["social hierarchy","family love and loyalty between parents and children","modern design"],
           a:0,
           why:{pt:"A hierarquia social.", en:"Social hierarchy."}
         },
         {
           q:"The film found a broad audience partly because ___.",
-          o:["its portrait of inequality resonated widely","it was in English","it had famous American actors"],
+          o:["its portrait of inequality resonated widely","it was filmed in English","famous actors"],
           a:0,
           why:{pt:"Seu retrato da desigualdade ressoou amplamente.", en:"Its portrait of inequality resonated widely."}
         },

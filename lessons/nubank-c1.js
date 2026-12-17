@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,25 +119,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"A \"contestable\" market is one in which ___.",
-          o:["the threat of entry disciplines incumbents","there are almost no regulations at all","only one company is allowed to operate"],
+          o:["the threat of entry disciplines incumbents","there are almost no regulations at all for companies that want to enter","one firm only"],
           a:0,
           why:{pt:"A ameaça de entrada disciplina os incumbentes.", en:"The threat of entry disciplines incumbents."}
         },
         {
           q:"According to the author, Nubank's first product targeted a business that was ___.",
-          o:["profitable for banks and resented by consumers","unprofitable for the banks that offered it","almost unknown to Brazilian consumers"],
+          o:["profitable for banks and resented by consumers","unprofitable for the large banks that offered it at the time","unknown"],
           a:0,
           why:{pt:"Lucrativo e detestado.", en:"Profitable and resented."}
         },
         {
           q:"Referrals \"substituted for expensive advertising\" means that ___.",
-          o:["satisfied customers did the marketing","Nubank paid customers to advertise","advertising banks was not allowed"],
+          o:["satisfied customers did the marketing","Nubank paid its customers to post advertisements online","ads were banned"],
           a:0,
           why:{pt:"Clientes satisfeitos faziam o marketing.", en:"Satisfied customers did the marketing."}
         },
         {
           q:"Pix is presented as a measure that ___.",
-          o:["weakened incumbents' payment networks","helped mainly the largest banks","replaced credit cards completely"],
+          o:["weakened incumbents' payment networks","helped mainly the largest and oldest banks in the country","replaced cards"],
           a:0,
           why:{pt:"Corroeu o valor das redes dos incumbentes.", en:"It eroded incumbents' payment networks."}
         },

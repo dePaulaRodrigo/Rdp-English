@@ -105,32 +105,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Companies pay millions for ___ during the Super Bowl.",
-          o:["a 30-second advertisement","a ticket","a stadium"],
+          o:["a 30-second advertisement","a ticket for the best seats in the stadium","a stadium"],
           a:0,
           why:{pt:"Um anúncio de 30 segundos.", en:"A 30-second advertisement."}
         },
         {
           q:"During the 2013 game, ___.",
-          o:["half the lights went out","it rained","the players left"],
+          o:["half the lights went out","it rained very hard for the whole second half","the players left"],
           a:0,
           why:{pt:"Metade das luzes se apagou.", en:"Half the lights went out."}
         },
         {
           q:"Oreo posted its picture about ___ after the blackout.",
-          o:["ten minutes","ten hours","ten days"],
+          o:["ten minutes","ten hours","about two or three days"],
           a:0,
           why:{pt:"Dez minutos depois.", en:"Ten minutes later."}
         },
         {
           q:"\"Dunk\" means ___.",
-          o:["putting a cookie in milk","eating very fast","turning off the lights"],
+          o:["putting a cookie in milk","eating very fast without stopping","turning off the lights"],
           a:0,
           why:{pt:"Molhar o biscoito no leite.", en:"Putting a cookie in milk."}
         },

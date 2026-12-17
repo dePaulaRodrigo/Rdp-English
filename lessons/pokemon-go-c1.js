@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,7 +122,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says Pokémon Go \"inverted that relationship\" by ___.",
-          o:["making the street the medium","making games more private","replacing the cinema"],
+          o:["making the street the medium","making games more private than ever before","replacing cinemas"],
           a:0,
           why:{pt:"Fazer da rua o meio.", en:"Making the street the medium."}
         },
@@ -134,19 +134,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The \"cold-start problem\" refers to ___.",
-          o:["lacking initial data at launch","playing in cold weather","phones that run too slowly"],
+          o:["lacking initial data at launch","playing outside in very cold winter weather","slow phones"],
           a:0,
           why:{pt:"Falta de dados iniciais no lançamento.", en:"Lacking initial data at launch."}
         },
         {
           q:"As a free-to-play title, the game earned money from ___.",
-          o:["optional in-app purchases","monthly subscriptions","tickets for events"],
+          o:["optional in-app purchases","monthly subscriptions paid by every player","tickets"],
           a:0,
           why:{pt:"Compras opcionais no aplicativo.", en:"Optional in-app purchases."}
         },
         {
           q:"Memorial sites complained because they ___.",
-          o:["were designated as play locations","lost most of their visitors","were closed by the authorities"],
+          o:["were designated as play locations","lost most of their visitors during the summer","were closed"],
           a:0,
           why:{pt:"Foram designados como locais de jogo.", en:"Were designated as play locations."}
         },

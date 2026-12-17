@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,13 +122,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the game turned the physical world into ___.",
-          o:["a playing field","a large museum","an open office"],
+          o:["a playing field","a large open-air museum","an office"],
           a:0,
           why:{pt:"Um campo de jogo.", en:"A playing field."}
         },
         {
           q:"The game had a ready-made map because ___.",
-          o:["Ingress players had submitted millions of locations","Google gave Niantic its complete set of maps","players drew the maps themselves after launch"],
+          o:["Ingress players had submitted millions of locations","Google gave Niantic its complete set of maps for free","players drew them"],
           a:0,
           why:{pt:"Jogadores de Ingress tinham enviado milhões de locais.", en:"Ingress players had submitted locations."}
         },
@@ -140,7 +140,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Some memorials asked ___.",
-          o:["to be removed from the map","for more players to visit","for a share of the money"],
+          o:["to be removed from the map","for more players to visit and learn about history","for money"],
           a:0,
           why:{pt:"Para ser retirados do mapa.", en:"To be removed from the map."}
         },

@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,19 +122,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The ongoing repairs in AD 79 suggest the inhabitants ___.",
-          o:["did not understand the danger of the mountain","expected an eruption","had abandoned the town"],
+          o:["did not understand the danger of the mountain","expected an eruption and were building protective walls","had left"],
           a:0,
           why:{pt:"Não entendiam o perigo.", en:"Didn't understand the danger."}
         },
         {
           q:"Many residents fled during ___.",
-          o:["the fall of ash and pumice","the pyroclastic currents","the earthquake of AD 62"],
+          o:["the fall of ash and pumice","the pyroclastic currents that came later that night","the quake of AD 62"],
           a:0,
           why:{pt:"A queda de cinzas e pedra-pomes.", en:"The ash and pumice fall."}
         },
         {
           q:"Pliny the Younger watched from ___.",
-          o:["Misenum across the bay","the forum of Pompeii","Rome"],
+          o:["Misenum across the bay","the forum of Pompeii, near the temples","Rome"],
           a:0,
           why:{pt:"Miseno, do outro lado da baía.", en:"Misenum across the bay."}
         },

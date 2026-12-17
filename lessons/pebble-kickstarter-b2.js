@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,19 +115,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Venture capitalists hesitated because hardware ___.",
-          o:["needs a lot of money before earning anything","is too easy for competitors to copy","almost never makes a profit at all"],
+          o:["needs a lot of money before earning anything","is too easy for competitors in other countries to copy","rarely profits"],
           a:0,
           why:{pt:"Precisa de muito dinheiro antes de faturar.", en:"It needs large sums before earning anything."}
         },
         {
           q:"\"Crowdfunding effectively turned customers into financiers\" means that ___.",
-          o:["customers paid before the product existed","customers received shares in the company","customers were later hired as staff"],
+          o:["customers paid before the product existed","customers received shares in the company in exchange for their money","they were hired"],
           a:0,
           why:{pt:"Os clientes pagaram antes do produto existir.", en:"Customers paid in advance."}
         },
         {
           q:"Pre-orders allowed Pebble to ___.",
-          o:["fund production without selling equity","avoid building its own watches","stop rivals from entering the market"],
+          o:["fund production without selling equity","avoid building its own watches by using another company's design","stop rivals"],
           a:0,
           why:{pt:"Financiar a produção sem ceder participação.", en:"Fund production without giving away equity."}
         },

@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,13 +226,13 @@ Answer: unfair`
       items:[
         {
           q:"The overflowing coin box was \"the best possible proof\" because ___.",
-          o:["it showed people were spending a lot to play","it proved that the machine cost very little","the bar's manager had said so to Atari"],
+          o:["it showed people were spending a lot to play","it proved that the machine had cost very little to build","the manager said so"],
           a:0,
           why:{pt:"Mostrava que as pessoas gastavam muito para jogar.", en:"It showed people spent a lot to play."}
         },
         {
           q:"The instruction \"Avoid missing ball for high score\" shows that Pong was ___.",
-          o:["very easy to understand","rather complicated","meant only for experts"],
+          o:["very easy to understand","rather complicated for people who had never played","for experts only"],
           a:0,
           why:{pt:"Muito fácil de entender.", en:"Very easy to understand."}
         },

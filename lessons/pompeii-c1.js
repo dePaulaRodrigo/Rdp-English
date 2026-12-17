@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,19 +121,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author considers the phrase \"frozen in time\" ___.",
-          o:["misleading","accurate","offensive"],
+          o:["misleading","accurate in almost every way","offensive"],
           a:0,
           why:{pt:"Enganosa.", en:"Misleading."}
         },
         {
           q:"The eruption captured a community ___.",
-          o:["in crisis and partly evacuated","on a typical day","already abandoned for years"],
+          o:["in crisis and partly evacuated","on a completely typical and ordinary day","long abandoned"],
           a:0,
           why:{pt:"Em crise e parcialmente evacuada.", en:"In crisis and partly evacuated."}
         },
         {
           q:"Besides the inscription, the October date is supported by ___.",
-          o:["botanical evidence of autumn fruits","Pliny's letters","Fiorelli's casts"],
+          o:["botanical evidence of autumn fruits","the letters that Pliny the Younger wrote to Tacitus","Fiorelli's casts"],
           a:0,
           why:{pt:"Evidência botânica de frutas de outono.", en:"Botanical evidence."}
         },

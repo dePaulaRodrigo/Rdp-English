@@ -98,14 +98,14 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Defenders of spontaneous generation argued that boiling and sealing ___.",
-          o:["destroyed a vital force in the air","were too expensive","created new organisms"],
+          o:["destroyed a vital force in the air","were too expensive for most laboratories of the time","created organisms"],
           a:0,
           why:{pt:"Destruíam uma força vital no ar.", en:"Destroyed a vital force."}
         },
@@ -117,13 +117,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Dust and microbes settled ___.",
-          o:["in the lowest bend of the neck","in the broth","outside the flask"],
+          o:["in the lowest bend of the neck","directly in the broth at the bottom of the flask","outside"],
           a:0,
           why:{pt:"Na curva mais baixa do gargalo.", en:"In the lowest bend."}
         },
         {
           q:"In 1862, Pasteur received ___.",
-          o:["the Alhumbert Prize","the Nobel Prize","a medal from Italy"],
+          o:["the Alhumbert Prize","the Nobel Prize in Physiology or Medicine","a medal"],
           a:0,
           why:{pt:"O Prêmio Alhumbert.", en:"The Alhumbert Prize."}
         },
@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,7 +226,7 @@ Answer: unfair`
       items:[
         {
           q:"Leaving the neck open was important because ___.",
-          o:["critics could not say air was excluded","it made each flask cheaper to produce","it allowed dust to reach the broth"],
+          o:["critics could not say air was excluded","it made each flask much cheaper and quicker to produce","dust got in"],
           a:0,
           why:{pt:"Os críticos não podiam dizer que o ar foi excluído.", en:"Critics couldn't say air was excluded."}
         },
@@ -238,7 +238,7 @@ Answer: unfair`
         },
         {
           q:"The story of Pouchet shows that ___.",
-          o:["unknown factors can produce misleading results","Pasteur's experiment had been wrong all along","hay contains no microorganisms at all"],
+          o:["unknown factors can produce misleading results","Pasteur's experiment had been wrong all along, as Pouchet said","hay is sterile"],
           a:0,
           why:{pt:"Fatores desconhecidos podem enganar.", en:"Unknown factors can mislead."}
         },

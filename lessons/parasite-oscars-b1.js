@@ -226,7 +226,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -243,13 +243,13 @@ Answer: unfair`
         },
         {
           q:"The universal theme of inequality probably helped the film ___.",
-          o:["connect with audiences in many countries","win prizes only inside South Korea","avoid the need for subtitles abroad"],
+          o:["connect with audiences in many countries","win prizes only inside South Korea and nearby countries","avoid subtitles"],
           a:0,
           why:{pt:"Conectar-se com públicos de vários países.", en:"Connect with audiences in many countries."}
         },
         {
           q:"Bong's comment about subtitles was meant to ___.",
-          o:["encourage audiences to try foreign films","criticize the quality of Korean films","ask cinemas to show dubbed versions"],
+          o:["encourage audiences to try foreign films","criticize the quality of most Korean films made before Parasite","ask for dubbing"],
           a:0,
           why:{pt:"Incentivar o público a experimentar filmes estrangeiros.", en:"Encourage audiences to try foreign films."}
         },

@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,7 +118,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Pix is instructive because its decisive actor was ___.",
-          o:["a public institution","a card network","a fintech start-up"],
+          o:["a public institution","a card network such as Visa or Mastercard","a fintech"],
           a:0,
           why:{pt:"Uma instituição pública.", en:"A public institution."}
         },
@@ -130,13 +130,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Mandatory participation solved ___.",
-          o:["the coordination problem of a new network","the problem of fraud and scams","the problem of rising inflation"],
+          o:["the coordination problem of a new network","the problem of fraud and scams in instant payments","inflation"],
           a:0,
           why:{pt:"O problema de coordenação.", en:"The coordination problem."}
         },
         {
           q:"\"Network effects did the rest\" means that ___.",
-          o:["each new user made Pix more useful to others","the network became slower as it grew","the banks did all of the promotion work"],
+          o:["each new user made Pix more useful to others","the network became slower and less reliable as it grew","banks did it"],
           a:0,
           why:{pt:"Cada novo usuário tornava o Pix mais útil.", en:"Each new user made Pix more useful."}
         },

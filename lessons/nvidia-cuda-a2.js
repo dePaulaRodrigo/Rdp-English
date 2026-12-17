@@ -102,32 +102,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"For many years, Nvidia was famous for ___.",
-          o:["graphics cards","smartphones","social media"],
+          o:["graphics cards","smartphones and tablets","social media"],
           a:0,
           why:{pt:"Placas de vídeo.", en:"Graphics cards."}
         },
         {
           q:"GPUs are very good at ___.",
-          o:["doing many small calculations at the same time","storing photos","making phone calls"],
+          o:["doing many small calculations at the same time","storing millions of photos and videos for a long time","phone calls"],
           a:0,
           why:{pt:"Muitos cálculos ao mesmo tempo.", en:"Many calculations at the same time."}
         },
         {
           q:"CUDA helps programmers ___.",
-          o:["use GPUs for any kind of calculation","design video games only","sell chips"],
+          o:["use GPUs for any kind of calculation","design video games for children and teenagers only","sell chips"],
           a:0,
           why:{pt:"Usar GPUs para qualquer cálculo.", en:"Use GPUs for any calculation."}
         },
         {
           q:"In 2012, researchers used Nvidia GPUs to ___.",
-          o:["recognize images","play games","send emails"],
+          o:["recognize images","play new games at much higher speeds than before","send emails"],
           a:0,
           why:{pt:"Reconhecer imagens.", en:"Recognize images."}
         },

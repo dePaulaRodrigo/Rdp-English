@@ -102,7 +102,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -113,13 +113,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Pong was historically important because it was the first game to ___.",
-          o:["prove video games could be a mass-market business","use a screen to show the game to players","be designed for playing at home"],
+          o:["prove video games could be a mass-market business","use a screen to show the game to the players for the first time ever","be played at home"],
           a:0,
           why:{pt:"Provar que jogos eram um negócio de massa.", en:"Prove games were a mass-market business."}
         },
         {
           q:"Early games like Spacewar! circulated mainly among ___.",
-          o:["scientists and engineers","children in arcades","people in bars"],
+          o:["scientists and engineers","children in arcades across the United States","people in bars"],
           a:0,
           why:{pt:"Cientistas e engenheiros.", en:"Scientists and engineers."}
         },
@@ -131,7 +131,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The coin mechanism was adapted from ___.",
-          o:["a laundromat machine","an old jukebox","a parking meter"],
+          o:["a laundromat machine","an old jukebox from a bar in California","a parking meter"],
           a:0,
           why:{pt:"Uma máquina de lavanderia.", en:"A laundromat machine."}
         },

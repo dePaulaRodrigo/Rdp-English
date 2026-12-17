@@ -107,20 +107,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Before CUDA, programming a GPU for non-graphics tasks was ___.",
-          o:["extremely difficult","very easy","illegal"],
+          o:["extremely difficult","very easy for most programmers who knew C","illegal"],
           a:0,
           why:{pt:"Extremamente difícil.", en:"Extremely difficult."}
         },
         {
           q:"Nvidia added CUDA support to ___.",
-          o:["all its new chips, even cheap ones","only its most expensive chips","its competitors' chips"],
+          o:["all its new chips, even cheap ones","only its most expensive chips for scientists and large companies","rival chips"],
           a:0,
           why:{pt:"A todos os chips novos, até os baratos.", en:"All new chips, even cheap ones."}
         },
@@ -132,7 +132,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"AlexNet was important because it showed that GPUs could ___.",
-          o:["train neural networks much faster","replace programmers","make games cheaper"],
+          o:["train neural networks much faster","replace programmers in most technology companies","make games cheaper"],
           a:0,
           why:{pt:"Treinar redes neurais muito mais rápido.", en:"Train neural networks much faster."}
         },
@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,7 +235,7 @@ Answer: unfair`
       items:[
         {
           q:"Nvidia made CUDA free probably because it wanted ___.",
-          o:["as many developers as possible to use its chips","to raise money by selling CUDA licenses later","to stop selling graphics cards to gamers"],
+          o:["as many developers as possible to use its chips","to raise a great deal of money by selling CUDA licenses to universities later","to stop selling to gamers"],
           a:0,
           why:{pt:"O máximo de desenvolvedores usando seus chips.", en:"As many developers as possible on its chips."}
         },
@@ -247,13 +247,13 @@ Answer: unfair`
         },
         {
           q:"Training developers and funding courses suggests that Nvidia ___.",
-          o:["invested in people, not only in technology","had more employees than it really needed","planned to open its own university"],
+          o:["invested in people, not only in technology","had many more employees than it really needed at that time","planned a university"],
           a:0,
           why:{pt:"Investiu em pessoas também.", en:"It invested in people too."}
         },
         {
           q:"The final sentence suggests Nvidia's position is strong because ___.",
-          o:["its software ecosystem is hard to replace","it has no real competitors in chips","its chips are the cheapest available"],
+          o:["its software ecosystem is hard to replace","it has no real competitors anywhere in the world for any kind of chip","it is cheapest"],
           a:0,
           why:{pt:"O ecossistema é difícil de substituir.", en:"Its ecosystem is hard to replace."}
         }

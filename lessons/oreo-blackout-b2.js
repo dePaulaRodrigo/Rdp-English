@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,13 +121,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author finds it ironic that the best marketing moment ___.",
-          o:["was improvised in minutes","cost the most money","was a TV commercial"],
+          o:["was improvised in minutes","cost the most money of any advertisement that year","was on TV"],
           a:0,
           why:{pt:"Foi improvisado em minutos.", en:"It was improvised in minutes."}
         },
         {
           q:"Brand executives were \"crucial\" because they could ___.",
-          o:["approve content immediately","fix the power failure","buy TV slots quickly"],
+          o:["approve content immediately","fix the power failure in the stadium themselves","buy TV slots"],
           a:0,
           why:{pt:"Aprovar conteúdo imediatamente.", en:"Approve content immediately."}
         },
@@ -139,7 +139,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Many later attempts were criticized for being ___.",
-          o:["contrived or offensive","too slow to appear","too long to read"],
+          o:["contrived or offensive","too slow to appear after the events they mentioned","too long"],
           a:0,
           why:{pt:"Forçadas ou ofensivas.", en:"Contrived or offensive."}
         },
