@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,13 +118,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Medicine viewed heavy resistance training with suspicion because it was associated with ___.",
-          o:["strain on the heart and loss of flexibility","weight loss","better sleep"],
+          o:["strain on the heart and loss of flexibility","losing weight too quickly","sleeping badly"],
           a:0,
           why:{pt:"Esforço cardíaco e perda de flexibilidade.", en:"Heart strain and loss of flexibility."}
         },
         {
           q:"The turning point happened in ___.",
-          o:["a crowded military hospital","an Olympic stadium","a university lab"],
+          o:["a crowded military hospital","an Olympic training center","a university laboratory"],
           a:0,
           why:{pt:"Num hospital militar lotado.", en:"A crowded military hospital."}
         },
@@ -136,13 +136,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The ten-repetition maximum was reassessed regularly so that ___.",
-          o:["the load kept pace with progress","patients could rest","doctors could publish"],
+          o:["the load kept pace with progress","patients could rest between sessions","doctors could publish new results"],
           a:0,
           why:{pt:"A carga acompanhasse o progresso.", en:"The load kept pace with progress."}
         },
         {
           q:"Modern programming includes periods of reduced intensity to ___.",
-          o:["avoid stagnation and injury","save money","make training boring"],
+          o:["avoid stagnation and injury","reduce the cost of training","keep training from getting easy"],
           a:0,
           why:{pt:"Evitar estagnação e lesões.", en:"Avoid stagnation and injury."}
         }

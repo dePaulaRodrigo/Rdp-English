@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,39 +124,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Before DeLorme, weightlifting was mainly associated with ___.",
-          o:["circus strongmen and enthusiasts","doctors","Olympic champions"],
+          o:["circus strongmen and enthusiasts","doctors and other clinicians","Olympic champions"],
           a:0,
           why:{pt:"Fortões de circo e entusiastas.", en:"Circus strongmen and enthusiasts."}
         },
         {
           q:"DeLorme's results were important because they showed ___.",
-          o:[
-            "faster recovery and measurable gains in strength",
-            "that heavy lifting was dangerous",
-            "that rest was unnecessary"
-          ],
+          o:["faster recovery and measurable gains in strength","that heavy lifting damaged the heart","that rest was not needed between sessions"],
           a:0,
           why:{pt:"Recuperação mais rápida e ganhos mensuráveis.", en:"Faster recovery and measurable gains."}
         },
         {
           q:"DeLorme's conceptual contribution included ___.",
-          o:["distinguishing strength from endurance","inventing the barbell","eliminating measurement"],
+          o:["distinguishing strength from endurance","inventing the modern barbell","doing without measurement"],
           a:0,
           why:{pt:"Distinguir força de resistência.", en:"Distinguishing strength from endurance."}
         },
         {
           q:"Modern practice has ___ DeLorme's insight.",
-          o:["refined rather than overturned","completely rejected","ignored"],
+          o:["refined rather than overturned","completely rejected","mostly ignored"],
           a:0,
           why:{pt:"Refinado, não derrubado.", en:"Refined, not overturned."}
         },
         {
           q:"The author's final point is that resistance training is now ___.",
-          o:[
-            "widely recommended, with gradual and tailored progression",
-            "only for young athletes",
-            "considered dangerous again"
-          ],
+          o:["widely recommended, with gradual and tailored progression","suitable only for young and healthy athletes","once again considered risky for most people"],
           a:0,
           why:{pt:"Amplamente recomendado, com progressão gradual.", en:"Widely recommended, gradually."}
         }

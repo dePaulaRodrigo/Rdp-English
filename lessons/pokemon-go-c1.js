@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,7 +122,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says Pokémon Go \"inverted that relationship\" by ___.",
-          o:["making the street the medium","making games private","replacing cinemas"],
+          o:["making the street the medium","making games more private","replacing the cinema"],
           a:0,
           why:{pt:"Fazer da rua o meio.", en:"Making the street the medium."}
         },
@@ -134,25 +134,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The \"cold-start problem\" refers to ___.",
-          o:["lacking initial data at launch","cold weather","slow phones"],
+          o:["lacking initial data at launch","playing in cold weather","phones that run too slowly"],
           a:0,
           why:{pt:"Falta de dados iniciais no lançamento.", en:"Lacking initial data at launch."}
         },
         {
           q:"As a free-to-play title, the game earned money from ___.",
-          o:["optional in-app purchases","subscriptions","ticket sales"],
+          o:["optional in-app purchases","monthly subscriptions","tickets for events"],
           a:0,
           why:{pt:"Compras opcionais no aplicativo.", en:"Optional in-app purchases."}
         },
         {
           q:"Memorial sites complained because they ___.",
-          o:["were designated as play locations","lost visitors","were closed"],
+          o:["were designated as play locations","lost most of their visitors","were closed by the authorities"],
           a:0,
           why:{pt:"Foram designados como locais de jogo.", en:"Were designated as play locations."}
         },
         {
           q:"The author suggests Pokémon Go should be seen as ___.",
-          o:["an early experiment in mixing the virtual and the civic","a simple fad","a failure"],
+          o:["an early experiment in mixing the virtual and the civic","a short-lived fad with no lasting importance","a commercial failure for its developers"],
           a:0,
           why:{pt:"Um experimento pioneiro de mistura do virtual com o cívico.", en:"An early experiment."}
         }

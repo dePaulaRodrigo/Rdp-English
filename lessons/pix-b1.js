@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -241,19 +241,19 @@ Answer: unfair`
         },
         {
           q:"The rule requiring large banks to offer Pix suggests that ___.",
-          o:["the Central Bank wanted fast, universal adoption","banks asked for it","Pix was optional"],
+          o:["the Central Bank wanted fast, universal adoption","the large banks had asked to be included","using Pix would be optional for most banks"],
           a:0,
           why:{pt:"O BC queria adoção rápida e universal.", en:"The Central Bank wanted fast, universal adoption."}
         },
         {
           q:"The comparison with cards shows that Pix ___.",
-          o:["took business from card companies","helped card companies","had no effect on cards"],
+          o:["took business from card companies","helped card companies grow faster","had almost no effect on cards"],
           a:0,
           why:{pt:"Tirou espaço dos cartões.", en:"It took business from cards."}
         },
         {
           q:"The scam problem shows that instant payments ___.",
-          o:["need strong security","are always safe","should be banned"],
+          o:["need strong security","are always completely safe","should be banned"],
           a:0,
           why:{pt:"Precisam de segurança forte.", en:"They need strong security."}
         }

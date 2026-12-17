@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,31 +118,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The Central Bank built Pix because it believed ___.",
-          o:["the market alone would not create a cheap universal option","cash was perfect","cards were too cheap"],
+          o:["the market alone would not create a cheap universal option","cash was already the cheapest and safest way to pay","card fees in Brazil were lower than in other countries"],
           a:0,
           why:{pt:"O mercado sozinho não criaria uma opção barata e universal.", en:"The market alone would not create one."}
         },
         {
           q:"Requiring large institutions to participate ensured that ___.",
-          o:["Pix was available everywhere from day one","banks could charge high fees","only big banks used it"],
+          o:["Pix was available everywhere from day one","banks could charge high fees for each transfer","only the largest banks could offer the service"],
           a:0,
           why:{pt:"Estava disponível em todo lugar desde o início.", en:"It was available everywhere from day one."}
         },
         {
           q:"The 51% figure refers to transactions ___.",
-          o:["by number, not value","by value only","outside Brazil"],
+          o:["by number, not value","by value, not number","made outside Brazil"],
           a:0,
           why:{pt:"Em quantidade, não em valor.", en:"By number, not value."}
         },
         {
           q:"Pix is attractive to fraudsters mainly because payments are ___.",
-          o:["instant and irreversible","slow","expensive"],
+          o:["instant and irreversible","slow to arrive","expensive for banks"],
           a:0,
           why:{pt:"Instantâneos e irreversíveis.", en:"Instant and irreversible."}
         },
         {
           q:"The author's broader lesson is that a central bank can ___.",
-          o:["build shared infrastructure, not just regulate","replace all private banks","eliminate fraud"],
+          o:["build shared infrastructure, not just regulate","replace private banks with public ones","bring fraud in payments to an end"],
           a:0,
           why:{pt:"Construir infraestrutura compartilhada.", en:"Build shared infrastructure."}
         }

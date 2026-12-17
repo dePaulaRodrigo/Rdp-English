@@ -106,14 +106,14 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Pokémon Go uses ___.",
-          o:["GPS and the phone's camera","a TV and a console","a computer mouse"],
+          o:["GPS and the phone's camera","a TV and a game console","a computer and a mouse"],
           a:0,
           why:{pt:"GPS e a câmera do celular.", en:"GPS and the phone's camera."}
         },
@@ -125,19 +125,19 @@ Do not change my ideas. My text:
         },
         {
           q:"PokéStops are often ___.",
-          o:["monuments and churches","people's houses","schools only"],
+          o:["monuments and churches","people's own houses","schools and nothing else"],
           a:0,
           why:{pt:"Monumentos e igrejas.", en:"Monuments and churches."}
         },
         {
           q:"The game came out first in ___.",
-          o:["the US, Australia and New Zealand","Japan","Brazil"],
+          o:["the US, Australia and New Zealand","Japan, China and South Korea","Brazil and other South American countries"],
           a:0,
           why:{pt:"EUA, Austrália e Nova Zelândia.", en:"The US, Australia and New Zealand."}
         },
         {
           q:"One problem was that some players ___.",
-          o:["did not look where they were going","paid too little","could not download it"],
+          o:["did not look where they were going","paid too little for the extra items","could not download the game at all"],
           a:0,
           why:{pt:"Não olhavam por onde andavam.", en:"Did not look where they were going."}
         }

@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,31 +124,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Private solutions failed to create an interoperable alternative partly because ___.",
-          o:["each provider wanted a closed network","technology did not exist","the law forbade it"],
+          o:["each provider wanted a closed network","the necessary technology did not exist","the law did not allow such systems"],
           a:0,
           why:{pt:"Cada provedor queria uma rede fechada.", en:"Each provider wanted a closed network."}
         },
         {
           q:"Mandatory participation solved ___.",
-          o:["the coordination problem of a new network","fraud","inflation"],
+          o:["the coordination problem of a new network","the problem of fraud and scams","the problem of rising inflation"],
           a:0,
           why:{pt:"O problema de coordenação.", en:"The coordination problem."}
         },
         {
           q:"\"Network effects did the rest\" means that ___.",
-          o:["each new user made Pix more useful to others","the network was slow","banks did all the work"],
+          o:["each new user made Pix more useful to others","the network became slower as it grew","the banks did all of the promotion work"],
           a:0,
           why:{pt:"Cada novo usuário tornava o Pix mais útil.", en:"Each new user made Pix more useful."}
         },
         {
           q:"According to the author, Pix ___ incumbents' market power.",
-          o:["redistributed rather than eliminated","completely eliminated","increased"],
+          o:["redistributed rather than eliminated","completely eliminated","greatly increased"],
           a:0,
           why:{pt:"Redistribuiu, não eliminou.", en:"Redistributed rather than eliminated."}
         },
         {
           q:"The author presents Pix as a model of ___.",
-          o:["neutral public infrastructure for private competition","state monopoly","private regulation"],
+          o:["neutral public infrastructure for private competition","a state monopoly that replaced private payment firms","regulation designed and run by private companies"],
           a:0,
           why:{pt:"Infraestrutura pública neutra para competição privada.", en:"Neutral public infrastructure."}
         }

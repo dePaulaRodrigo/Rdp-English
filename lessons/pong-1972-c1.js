@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -114,13 +114,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the author, Pong's importance lies in showing that games could be ___.",
-          o:["sold profitably to a mass audience","played on a screen","made by students"],
+          o:["sold profitably to a mass audience","played on a screen for the first time","made by university students"],
           a:0,
           why:{pt:"Vendidos com lucro ao grande público.", en:"Sold profitably to a mass audience."}
         },
         {
           q:"Computer Space failed mainly because it was ___.",
-          o:["cognitively demanding","too simple","too expensive"],
+          o:["cognitively demanding","far too simple","too expensive"],
           a:0,
           why:{pt:"Exigente do ponto de vista cognitivo.", en:"Cognitively demanding."}
         },
@@ -132,19 +132,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Regarding the Andy Capp's story, the author says ___.",
-          o:["details differ but the main point is uncontested","it never happened","every detail is proven"],
+          o:["details differ but the main point is uncontested","it is almost certainly a later invention","every detail of it has been confirmed"],
           a:0,
           why:{pt:"Detalhes variam, mas o essencial é incontestado.", en:"Details differ; core uncontested."}
         },
         {
           q:"The Magnavox litigation ended with ___.",
-          o:["a licensing agreement acknowledging Baer's priority","Atari closing","Magnavox losing"],
+          o:["a licensing agreement acknowledging Baer's priority","Atari having to close its arcade business","a clear defeat for Magnavox in court"],
           a:0,
           why:{pt:"Licenciamento reconhecendo a prioridade de Baer.", en:"Licensing acknowledging Baer."}
         },
         {
           q:"The author describes the overflowing coin box as ___.",
-          o:["the first clear signal of a new mass medium","a technical failure","a marketing trick"],
+          o:["the first clear signal of a new mass medium","a technical failure that had to be repaired","a marketing trick organized by Atari"],
           a:0,
           why:{pt:"O primeiro sinal claro de uma nova mídia de massa.", en:"The first signal of a mass medium."}
         }

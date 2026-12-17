@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,31 +115,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Venture capitalists hesitated because hardware ___.",
-          o:["needs a lot of money before earning anything","is easy to copy","is always unprofitable"],
+          o:["needs a lot of money before earning anything","is too easy for competitors to copy","almost never makes a profit at all"],
           a:0,
           why:{pt:"Precisa de muito dinheiro antes de faturar.", en:"It needs large sums before earning anything."}
         },
         {
           q:"\"Crowdfunding effectively turned customers into financiers\" means that ___.",
-          o:["customers paid before the product existed","customers bought shares","customers became employees"],
+          o:["customers paid before the product existed","customers received shares in the company","customers were later hired as staff"],
           a:0,
           why:{pt:"Os clientes pagaram antes do produto existir.", en:"Customers paid in advance."}
         },
         {
           q:"Pre-orders allowed Pebble to ___.",
-          o:["fund production without selling equity","avoid manufacturing","stop competitors"],
+          o:["fund production without selling equity","avoid building its own watches","stop rivals from entering the market"],
           a:0,
           why:{pt:"Financiar a produção sem ceder participação.", en:"Fund production without giving away equity."}
         },
         {
           q:"According to the author, proving that a market exists ___.",
-          o:["attracts larger competitors","protects a startup","lowers prices"],
+          o:["attracts larger competitors","protects a startup for years","pushes prices up for buyers"],
           a:0,
           why:{pt:"Atrai concorrentes maiores.", en:"It invites larger competitors."}
         },
         {
           q:"The epilogue illustrates ___.",
-          o:["the loyalty of early adopters","Fitbit's success","the end of smartwatches"],
+          o:["the loyalty of early adopters","the success of Fitbit","the end of smartwatches"],
           a:0,
           why:{pt:"A lealdade dos pioneiros.", en:"The loyalty of early adopters."}
         }

@@ -98,26 +98,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Computer Space sold modestly because ___.",
-          o:["it was hard to understand","it had no screen","it was too cheap"],
+          o:["it was hard to understand","it had no proper screen","it was sold too cheaply"],
           a:0,
           why:{pt:"Era difícil de entender.", en:"It was hard to understand."}
         },
         {
           q:"The Magnavox Odyssey was ___.",
-          o:["the first home video game console","an arcade machine","a computer"],
+          o:["the first home video game console","an arcade machine for bars","an early home computer"],
           a:0,
           why:{pt:"O primeiro console doméstico.", en:"The first home console."}
         },
         {
           q:"Alcorn divided each paddle into segments so that ___.",
-          o:["the ball would bounce at different angles","the game was cheaper","two balls could play"],
+          o:["the ball would bounce at different angles","the machine would cost less to build","two balls could be used at the same time"],
           a:0,
           why:{pt:"A bola ricocheteasse em ângulos diferentes.", en:"The ball bounced at different angles."}
         },
@@ -129,7 +129,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Magnavox and Atari eventually ___.",
-          o:["reached a settlement","merged","went to prison"],
+          o:["reached a settlement","merged into one company","were both closed down"],
           a:0,
           why:{pt:"Fizeram um acordo.", en:"Reached a settlement."}
         }
@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,25 +226,25 @@ Answer: unfair`
       items:[
         {
           q:"The overflowing coin box was \"the best possible proof\" because ___.",
-          o:["it showed people were spending a lot to play","it proved the machine was cheap","the manager said so"],
+          o:["it showed people were spending a lot to play","it proved that the machine cost very little","the bar's manager had said so to Atari"],
           a:0,
           why:{pt:"Mostrava que as pessoas gastavam muito para jogar.", en:"It showed people spent a lot to play."}
         },
         {
           q:"The instruction \"Avoid missing ball for high score\" shows that Pong was ___.",
-          o:["very easy to understand","very complicated","only for experts"],
+          o:["very easy to understand","rather complicated","meant only for experts"],
           a:0,
           why:{pt:"Muito fácil de entender.", en:"Very easy to understand."}
         },
         {
           q:"Magnavox sued Atari because ___.",
-          o:["it believed the idea came from the Odyssey","Atari copied its logo","Pong was dangerous"],
+          o:["it believed the idea came from the Odyssey","Atari had copied the Magnavox logo","it thought Pong was dangerous for children"],
           a:0,
           why:{pt:"Achava que a ideia veio do Odyssey.", en:"It thought the idea came from the Odyssey."}
         },
         {
           q:"The home version sold through Sears probably succeeded because ___.",
-          o:["people could play in their living rooms","it was free","arcades closed"],
+          o:["people could play in their living rooms","Sears gave the game away for free","arcades had closed across the country"],
           a:0,
           why:{pt:"Podiam jogar em casa.", en:"People could play at home."}
         }

@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -230,13 +230,13 @@ Answer: unfair`
       items:[
         {
           q:"The Milo story is a good example of progressive overload because ___.",
-          o:["the load grew slowly as he got stronger","he trained only once","he rested for four years"],
+          o:["the load grew slowly as he got stronger","he trained only once with the bull","he rested for four years between sessions"],
           a:0,
           why:{pt:"A carga crescia aos poucos.", en:"The load grew slowly."}
         },
         {
           q:"The war probably helped DeLorme's method spread because ___.",
-          o:["hospitals needed faster recovery for many patients","soldiers liked sports","weights were cheap"],
+          o:["hospitals needed faster recovery for many patients","most soldiers already enjoyed lifting weights","weights were cheap to buy during the war"],
           a:0,
           why:{pt:"Hospitais precisavam de recuperação mais rápida.", en:"Hospitals needed faster recovery."}
         },
@@ -248,7 +248,7 @@ Answer: unfair`
         },
         {
           q:"Trainers plan easier weeks because ___.",
-          o:["the body adapts while it recovers","clients get bored","gyms close"],
+          o:["the body adapts while it recovers","clients get bored with hard work","many gyms close for holidays"],
           a:0,
           why:{pt:"O corpo se adapta durante a recuperação.", en:"The body adapts while recovering."}
         }

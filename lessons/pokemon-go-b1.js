@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,25 +238,25 @@ Answer: unfair`
       items:[
         {
           q:"Combining a famous brand with new technology probably ___.",
-          o:["attracted both fans and new users","confused players","reduced downloads"],
+          o:["attracted both fans and new users","confused many of the players","reduced the number of downloads"],
           a:0,
           why:{pt:"Atraiu fãs e novos usuários.", en:"Attracted fans and new users."}
         },
         {
           q:"Using locations from Ingress helped Niantic because ___.",
-          o:["it already had a large database of places","Ingress was more popular","it was cheaper to advertise"],
+          o:["it already had a large database of places","Ingress was more popular than Pokémon","it made advertising the game cheaper"],
           a:0,
           why:{pt:"Já tinha um grande banco de lugares.", en:"It already had a database of places."}
         },
         {
           q:"The fact that the game was free suggests that ___.",
-          o:["most players never paid","it lost money","it was a charity"],
+          o:["most players never paid","the game lost money","it was run as a charity"],
           a:0,
           why:{pt:"A maioria nunca pagou.", en:"Most players never paid."}
         },
         {
           q:"The last sentence suggests that Pokémon Go ___.",
-          o:["proved augmented reality could be popular","ended augmented reality","was a failure"],
+          o:["proved augmented reality could be popular","brought augmented reality games to an end","was soon seen as a commercial failure"],
           a:0,
           why:{pt:"Provou que a realidade aumentada podia ser popular.", en:"Proved AR could be popular."}
         }
