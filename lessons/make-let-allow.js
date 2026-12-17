@@ -239,6 +239,49 @@ en:`
         8:{pt:"Make + comida: made a lasagna.", en:"Make + food: made a lasagna."},
         9:{pt:"Sugestão: let's.", en:"Suggestion: let's."},
         10:{pt:"Let's not = vamos não.", en:"Let's not = let us not."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "My mom made me [[1]] my room. (clean)",
+        "Let me [[2]] you. (help)",
+        "They don't allow us [[3]] phones in class. (use)",
+        "We were made [[4]] wait for hours.",
+        "Smoking is not [[5]] here. (permitido)",
+        "That movie made me [[6]]. (sad)",
+        "My parents let me [[7]] out late. (stay)",
+        "Are dogs [[8]] in the restaurant?"
+      ],
+      answers:{1:["clean"],2:["help"],3:["to use"],4:["to"],5:["allowed","permitted"],6:["sad"],7:["stay"],8:["allowed","permitted"]},
+      sub:{"1":"make let allow","2":"make let allow","3":"make let allow","4":"make let allow","5":"make let allow","6":"make let allow","7":"make let allow","8":"make let allow"},
+      why:{
+        1:{pt:"Make + objeto + verbo sem to.", en:"Make + object + verb without to."},
+        2:{pt:"Let + objeto + verbo sem to.", en:"Let + object + verb without to."},
+        3:{pt:"Allow + objeto + TO.", en:"Allow + object + TO."},
+        4:{pt:"Na passiva, make ganha TO: were made to.", en:"In the passive, make takes TO."},
+        5:{pt:"Passiva: is not allowed.", en:"Passive: is not allowed."},
+        6:{pt:"Make + objeto + adjetivo.", en:"Make + object + adjective."},
+        7:{pt:"Let + verbo sem to.", en:"Let + verb without to."},
+        8:{pt:"Passiva com allow.", en:"Passive with allow."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Ele me fez rir.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Deixa eu ver.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Não é permitido fumar aqui.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Meus pais não me deixavam sair.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Isso me deixa feliz.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Fomos obrigados a esperar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["He made me laugh"],2:["Let me see","Let me take a look","Let me have a look"],3:["Smoking is not allowed here","Smoking isn't allowed here","You aren't allowed to smoke here","You are not allowed to smoke here","Smoking is not permitted here","You're not allowed to smoke here","Smoking isn't permitted here"],4:["My parents didn't let me go out","My parents did not let me go out","My parents wouldn't let me go out","My parents didn't allow me to go out","My parents would not let me go out","My parents did not allow me to go out"],5:["That makes me happy","It makes me happy","This makes me happy"],6:["We were made to wait","We had to wait"]},
+      why:{
+        1:{pt:"Make + verbo sem to.", en:"Make + verb without to."},
+        2:{pt:"Let me + verbo.", en:"Let me + verb."},
+        3:{pt:"Allowed (passiva).", en:"Allowed (passive)."},
+        4:{pt:"Let me + verbo.", en:"Let me + verb."},
+        5:{pt:"Make + objeto + adjetivo.", en:"Make + object + adjective."},
+        6:{pt:"Passiva: were made to.", en:"Passive: were made to."}
       }}
   ]
 });

@@ -249,6 +249,49 @@ en:`
         8:{pt:"Take off = fazer sucesso.", en:"Take off = become successful."},
         9:{pt:"Work out = dar certo.", en:"Work out = be successful."},
         10:{pt:"Look forward to + -ING.", en:"Look forward to + -ING."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a partícula que completa o phrasal verb.", en:"Type the particle that completes the phrasal verb."},
+      lines:[
+        "Please turn [[1]] the lights when you leave. (desligar)",
+        "I need to look [[2]] this word in the dictionary.",
+        "She gave [[3]] smoking last year. (parar)",
+        "Can you pick me [[4]] at the airport?",
+        "We ran [[5]] of milk. (acabar)",
+        "I'm looking [[6]] to the trip! (ansioso)",
+        "Who looks [[7]] the kids when you work? (cuidar)",
+        "The meeting was called [[8]]. (cancelada)"
+      ],
+      answers:{1:["off"],2:["up"],3:["up"],4:["up"],5:["out"],6:["forward"],7:["after"],8:["off"]},
+      sub:{"1":"particles","2":"particles","3":"particles","4":"particles","5":"particles","6":"particles","7":"particles","8":"particles"},
+      why:{
+        1:{pt:"Desligar: turn off.", en:"Turn off."},
+        2:{pt:"Procurar: look up.", en:"Look up."},
+        3:{pt:"Largar um hábito: give up.", en:"Give up."},
+        4:{pt:"Buscar: pick up.", en:"Pick up."},
+        5:{pt:"Acabar (estoque): run out of.", en:"Run out of."},
+        6:{pt:"Look forward to.", en:"Look forward to."},
+        7:{pt:"Cuidar: look after.", en:"Look after."},
+        8:{pt:"Cancelar: call off.", en:"Call off."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Desligue a TV.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Desligue-a. (a TV)", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu desisti.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Ela cuida da mãe.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Estou ansioso para te ver.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Acabou a gasolina.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Turn off the TV","Turn the TV off","Switch off the TV","Switch the TV off"],2:["Turn it off","Switch it off"],3:["I gave up"],4:["She looks after her mother","She takes care of her mother","She looks after her mom","She takes care of her mom"],5:["I'm looking forward to seeing you","I am looking forward to seeing you","I look forward to seeing you"],6:["We ran out of gas","We've run out of gas","We have run out of gas","I ran out of gas","We ran out of gasoline","The car ran out of gas"]},
+      why:{
+        1:{pt:"Turn off; o objeto pode ficar no meio.", en:"Turn off; the object can go in the middle."},
+        2:{pt:"Com pronome, ele fica no meio: turn it off.", en:"With a pronoun, it goes in the middle: turn it off."},
+        3:{pt:"Give up.", en:"Give up."},
+        4:{pt:"Look after.", en:"Look after."},
+        5:{pt:"Look forward to + -ING.", en:"Look forward to + -ING."},
+        6:{pt:"Run out of.", en:"Run out of."}
       }}
   ]
 });

@@ -240,6 +240,49 @@ en:`
         8:{pt:"The whole + singular.", en:"The whole + singular."},
         9:{pt:"All + oração = tudo o que.", en:"All + clause = the only thing."},
         10:{pt:"Every Sunday.", en:"Every Sunday."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite every, each, all ou whole.", en:"Type every, each, all or whole."},
+      lines:[
+        "I go to the gym [[1]] day.",
+        "It rained [[2]] day. We stayed inside.",
+        "The teacher gave a book to [[3]] student, one by one.",
+        "[[4]] the students passed.",
+        "I ate the [[5]] cake by myself!",
+        "The bus comes [[6]] ten minutes.",
+        "[[7]] of my friends has a different job.",
+        "[[8]] is ready. Let's eat."
+      ],
+      answers:{1:["every"],2:["all"],3:["each"],4:["All"],5:["whole"],6:["every"],7:["Each"],8:["Everything"]},
+      sub:{"1":"every each all","2":"every each all","3":"every each all","4":"every each all","5":"every each all","6":"every each all","7":"every each all","8":"every each all"},
+      why:{
+        1:{pt:"Frequência: every day.", en:"Frequency: every day."},
+        2:{pt:"O dia inteiro: all day.", en:"All day long: all day."},
+        3:{pt:"Um por um: each.", en:"One by one: each."},
+        4:{pt:"Todos (o grupo): all the.", en:"The whole group: all the."},
+        5:{pt:"Inteiro: the whole.", en:"Entire: the whole."},
+        6:{pt:"Intervalos: every ten minutes.", en:"Intervals: every ten minutes."},
+        7:{pt:"Each of + verbo no singular.", en:"Each of + singular verb."},
+        8:{pt:"Tudo: everything (singular).", en:"Everything (singular)."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu trabalho todo dia.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eu trabalhei o dia todo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Todo mundo está aqui.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Cada aluno tem um livro.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela comeu a pizza inteira.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"O ônibus passa a cada vinte minutos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I work every day"],2:["I worked all day","I worked the whole day","I worked all day long"],3:["Everyone is here","Everybody is here"],4:["Each student has a book","Every student has a book"],5:["She ate the whole pizza","She ate all the pizza","She ate the entire pizza"],6:["The bus comes every twenty minutes","The bus comes every 20 minutes","The bus runs every twenty minutes","The bus runs every 20 minutes"]},
+      why:{
+        1:{pt:"Todo dia (frequência): every day.", en:"Every day."},
+        2:{pt:"O dia todo: all day.", en:"All day."},
+        3:{pt:"Everyone + is.", en:"Everyone + is."},
+        4:{pt:"Each + singular.", en:"Each + singular."},
+        5:{pt:"Inteira: the whole.", en:"The whole."},
+        6:{pt:"A cada: every.", en:"Every."}
       }}
   ]
 });

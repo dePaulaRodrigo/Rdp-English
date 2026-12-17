@@ -140,6 +140,49 @@ en:`
         6:{pt:"Combinado: am supposed to (ou was supposed to).", en:"An arrangement: am supposed to (or was supposed to)."},
         7:{pt:"Was supposed to: era para (e não aconteceu).", en:"Was supposed to: it was expected (and didn't happen)."},
         8:{pt:"Suppose sem BE = achar.", en:"Suppose without BE = think."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "You're [[1]] to wear a helmet here.",
+        "The train was supposed [[2]] arrive at six.",
+        "We [[3]] supposed to be here at nine. We're late!",
+        "You aren't supposed to [[4]] here. (smoke)",
+        "What am I supposed [[5]] do now?",
+        "This movie is supposed to [[6]] very good.",
+        "She [[7]] supposed to call me, but she didn't.",
+        "[[8]] we supposed to bring food?"
+      ],
+      answers:{1:["supposed"],2:["to"],3:["were"],4:["smoke"],5:["to"],6:["be"],7:["was"],8:["Are"]},
+      sub:{"1":"supposed to","2":"supposed to","3":"supposed to","4":"supposed to","5":"supposed to","6":"supposed to","7":"supposed to","8":"supposed to"},
+      why:{
+        1:{pt:"Regra ou expectativa: be supposed to.", en:"Rule or expectation: be supposed to."},
+        2:{pt:"Supposed to + verbo.", en:"Supposed to + verb."},
+        3:{pt:"Passado (expectativa não cumprida): were supposed to.", en:"Past, expectation not met: were supposed to."},
+        4:{pt:"Not supposed to + verbo: não deveria.", en:"Not supposed to + verb."},
+        5:{pt:"What am I supposed to…?", en:"What am I supposed to…?"},
+        6:{pt:"Dizem que: is supposed to be.", en:"People say: is supposed to be."},
+        7:{pt:"Was supposed to.", en:"Was supposed to."},
+        8:{pt:"Pergunta: Are we supposed to…?", en:"Question: Are we supposed to…?"}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Era para você ligar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Não pode comer aqui. (regra)", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"O que eu devo fazer?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Dizem que esse restaurante é ótimo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"O voo era para sair às oito.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Nós devíamos trazer alguma coisa?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["You were supposed to call"],2:["You aren't supposed to eat here","You are not supposed to eat here","You're not supposed to eat here"],3:["What am I supposed to do?","What should I do?"],4:["This restaurant is supposed to be great","That restaurant is supposed to be great","This restaurant is supposed to be very good"],5:["The flight was supposed to leave at eight","The flight was supposed to leave at 8","The flight was supposed to depart at eight","The flight was supposed to take off at eight"],6:["Were we supposed to bring something?","Were we supposed to bring anything?","Are we supposed to bring something?","Are we supposed to bring anything?"]},
+      why:{
+        1:{pt:"Era para: were supposed to.", en:"Were supposed to."},
+        2:{pt:"Regra: not supposed to.", en:"Rule: not supposed to."},
+        3:{pt:"What am I supposed to do?", en:"What am I supposed to do?"},
+        4:{pt:"Dizem que: is supposed to be.", en:"Is supposed to be."},
+        5:{pt:"Was supposed to.", en:"Was supposed to."},
+        6:{pt:"Supposed to em pergunta.", en:"Supposed to in a question."}
       }}
   ]
 });

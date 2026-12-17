@@ -239,6 +239,49 @@ en:`
         6:{pt:"Substantivo + adjetivo: world-famous.", en:"Noun + adjective: world-famous."},
         7:{pt:"Substantivo: breakdown.", en:"Noun: breakdown."},
         8:{pt:"Verbo: log in, separado.", en:"Verb: log in, two words."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o substantivo composto, como se escreve em inglês (junto, separado ou com hífen).", en:"Type the compound noun as English writes it (one word, two words or hyphen)."},
+      lines:[
+        "a bag for school = a [[1]]",
+        "a pool for swimming = a [[2]] pool",
+        "a trip of five days = a [[3]] trip",
+        "two cups for coffee = two coffee [[4]]",
+        "Please back [[5]] your files every day. (verbo: back up)",
+        "Do you have a [[6]] of these files? (substantivo: back up)",
+        "a boy of ten years = a [[7]] boy",
+        "a room for waiting = a [[8]] room"
+      ],
+      answers:{1:["schoolbag","school bag"],2:["swimming"],3:["five-day"],4:["cups"],5:["up"],6:["backup"],7:["ten-year-old"],8:["waiting"]},
+      sub:{"1":"compounds","2":"compounds","3":"compounds","4":"compounds","5":"compounds","6":"compounds","7":"compounds","8":"compounds"},
+      why:{
+        1:{pt:"Finalidade: substantivo + substantivo.", en:"Purpose: noun + noun."},
+        2:{pt:"-ING + substantivo: finalidade.", en:"-ING + noun: purpose."},
+        3:{pt:"Número + substantivo: hífen e sem plural.", en:"Number + noun: hyphen, no plural."},
+        4:{pt:"O plural vai na palavra principal.", en:"The plural goes on the main word."},
+        5:{pt:"Verbo: separado.", en:"Verb: two words."},
+        6:{pt:"Substantivo: junto.", en:"Noun: one word."},
+        7:{pt:"Idade antes do substantivo: hífen e sem S.", en:"Age before the noun: hyphens, no S."},
+        8:{pt:"-ING + substantivo.", en:"-ING + noun."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"um menino de oito anos", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"uma viagem de duas semanas", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"escovas de dente", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"uma nota de dez dólares", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"um ponto de ônibus", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"uma sala de reunião", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["an eight-year-old boy","an 8-year-old boy"],2:["a two-week trip","a 2-week trip"],3:["toothbrushes"],4:["a ten-dollar bill","a 10-dollar bill","a ten-dollar note"],5:["a bus stop"],6:["a meeting room","a conference room"]},
+      why:{
+        1:{pt:"Hífen e sem plural.", en:"Hyphens, no plural."},
+        2:{pt:"Número + substantivo no singular.", en:"Number + singular noun."},
+        3:{pt:"Plural na palavra principal.", en:"Plural on the main word."},
+        4:{pt:"Ten-dollar, sem S.", en:"Ten-dollar, no S."},
+        5:{pt:"Substantivo + substantivo.", en:"Noun + noun."},
+        6:{pt:"-ING + substantivo.", en:"-ING + noun."}
       }}
   ]
 });

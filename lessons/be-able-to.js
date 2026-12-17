@@ -229,6 +229,49 @@ en:`
         7:{pt:"Depois de hate not: being able to.", en:"After hate not: being able to."},
         8:{pt:"Futuro: will be able to.", en:"Future: will be able to."},
         9:{pt:"Sugestão: could.", en:"Suggestion: could."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I'd like to [[1]] able to speak Italian.",
+        "I haven't [[2]] able to sleep well lately.",
+        "She will [[3]] able to help you tomorrow.",
+        "The fire was big, but everyone [[4]] able to escape.",
+        "We finally managed [[5]] fix the car.",
+        "Sorry, I [[6]] able to come to your party.",
+        "Being [[7]] to cook is important.",
+        "I might [[8]] able to leave early."
+      ],
+      answers:{1:["be"],2:["been"],3:["be"],4:["was"],5:["to"],6:["wasn't","was not"],7:["able"],8:["be"]},
+      sub:{"1":"be able to","2":"be able to","3":"be able to","4":"be able to","5":"be able to","6":"be able to","7":"be able to","8":"be able to"},
+      why:{
+        1:{pt:"Depois de to: be able to (can não tem infinitivo).", en:"After to: be able to (can has no infinitive)."},
+        2:{pt:"Present Perfect: have been able to.", en:"Present perfect: have been able to."},
+        3:{pt:"Futuro: will be able to.", en:"Future: will be able to."},
+        4:{pt:"Conseguiu numa ocasião: was able to (não could).", en:"Managed on one occasion: was able to (not could)."},
+        5:{pt:"Managed to + verbo.", en:"Managed to + verb."},
+        6:{pt:"Negativa no passado: wasn't able to.", en:"Past negative: wasn't able to."},
+        7:{pt:"Being able to.", en:"Being able to."},
+        8:{pt:"Modal + be able to.", en:"Modal + be able to."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu não consegui dormir ontem.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Você vai conseguir vir?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu gostaria de conseguir nadar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Ela conseguiu passar na prova.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Não tenho conseguido estudar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Talvez eu consiga sair mais cedo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I couldn't sleep last night","I could not sleep last night","I wasn't able to sleep last night","I was not able to sleep last night","I couldn't sleep yesterday","I wasn't able to sleep yesterday","I could not sleep yesterday","I was not able to sleep yesterday"],2:["Will you be able to come?"],3:["I would like to be able to swim","I'd like to be able to swim"],4:["She was able to pass the test","She managed to pass the test","She passed the test","She was able to pass the exam","She managed to pass the exam"],5:["I haven't been able to study","I have not been able to study","I've not been able to study"],6:["I might be able to leave earlier","I may be able to leave earlier","Maybe I can leave earlier","Maybe I will be able to leave earlier","I might be able to leave early","I may be able to leave early","Maybe I'll be able to leave earlier"]},
+      why:{
+        1:{pt:"Negativa: couldn't ou wasn't able to.", en:"Couldn't or wasn't able to."},
+        2:{pt:"Futuro: will be able to.", en:"Will be able to."},
+        3:{pt:"To be able to.", en:"To be able to."},
+        4:{pt:"Conquista: was able to / managed to.", en:"Achievement: was able to / managed to."},
+        5:{pt:"Haven't been able to.", en:"Haven't been able to."},
+        6:{pt:"Might be able to.", en:"Might be able to."}
       }}
   ]
 });

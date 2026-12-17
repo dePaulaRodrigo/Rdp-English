@@ -270,6 +270,49 @@ en:`
         7:{pt:"Com after, a ordem já está clara: Past Perfect ou Past Simple.", en:"With after, the order is clear: Past Perfect or Past Simple."},
         8:{pt:"By then + Past Perfect.", en:"By then + Past Perfect."},
         9:{pt:"'d + particípio (had) = had: He had had.", en:"'d + past participle (had) = had: He had had."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "When we arrived, the train [[1]] already left.",
+        "I had never [[2]] snow before that trip. (see)",
+        "She was nervous because she [[3]] flown before. (never)",
+        "By the time I got home, everyone [[4]] eaten.",
+        "[[5]] you finished when she called?",
+        "He realized he had [[6]] his wallet. (lose)",
+        "We hadn't [[7]] each other for years. (meet)",
+        "After she [[8]] finished, she went home."
+      ],
+      answers:{1:["had"],2:["seen"],3:["had never"],4:["had"],5:["Had"],6:["lost"],7:["met","seen"],8:["had"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Ação anterior a outra no passado: had + particípio.", en:"Earlier past action: had + participle."},
+        2:{pt:"See → seen.", en:"See → seen."},
+        3:{pt:"Had never + particípio.", en:"Had never + participle."},
+        4:{pt:"By the time: past perfect.", en:"By the time: past perfect."},
+        5:{pt:"Pergunta: had + sujeito + particípio.", en:"Question: had + subject + participle."},
+        6:{pt:"Lose → lost.", en:"Lose → lost."},
+        7:{pt:"Meet → met.", en:"Meet → met."},
+        8:{pt:"After + past perfect.", en:"After + past perfect."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque, sem mudar o sentido. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks, keeping the meaning. Type the whole sentence."},
+      lines:[
+        {src:"She had seen the movie.", key:{pt:"NEGATIVE", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"They had left.", key:{pt:"QUESTION", en:"QUESTION"}, text:"[[2]]"},
+        {src:"I finished the work. Then I went out.", key:{pt:"AFTER", en:"AFTER"}, text:"After [[3]]"},
+        {src:"Quando cheguei, o filme já tinha começado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu nunca tinha comido sushi.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ela já tinha saído.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["She hadn't seen the movie","She had not seen the movie"],2:["Had they left?"],3:["I had finished the work I went out","I had finished the work, I went out","I finished the work I went out"],4:["When I arrived the movie had already started","When I got there the movie had already started","When I arrived the movie had already begun","When I got there the movie had already begun"],5:["I had never eaten sushi","I had never had sushi","I had never tried sushi"],6:["She had already left","She had already gone","She had already gone out"]},
+      why:{
+        1:{pt:"Negativa: hadn't.", en:"Negative: hadn't."},
+        2:{pt:"Pergunta: had antes do sujeito.", en:"Question: had before the subject."},
+        3:{pt:"After + past perfect para a primeira ação.", en:"After + past perfect for the first action."},
+        4:{pt:"Tinha começado: had started.", en:"Had started."},
+        5:{pt:"Nunca tinha: had never.", en:"Had never."},
+        6:{pt:"Já tinha: had already.", en:"Had already."}
       }}
   ]
 });

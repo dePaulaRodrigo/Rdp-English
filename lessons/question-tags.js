@@ -234,6 +234,49 @@ en:`
         6:{pt:"Let's → shall we.", en:"Let's → shall we."},
         7:{pt:"Negativa → afirmativa: did you.", en:"Negative → affirmative: did you."},
         8:{pt:"Imperativo → will you.", en:"Imperative → will you."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a question tag.", en:"Type the question tag."},
+      lines:[
+        "You're from Curitiba, [[1]]?",
+        "She doesn't eat meat, [[2]]?",
+        "They went to the party, [[3]]?",
+        "He can drive, [[4]]?",
+        "I'm right, [[5]]?",
+        "Let's go, [[6]]?",
+        "Nobody called, [[7]]?",
+        "You've been there, [[8]]?"
+      ],
+      answers:{1:["aren't you","are not you"],2:["does she"],3:["didn't they","did not they"],4:["can't he","cannot he"],5:["aren't I","are not I"],6:["shall we"],7:["did they"],8:["haven't you","have not you"]},
+      sub:{"1":"tags","2":"tags","3":"tags","4":"tags","5":"tags","6":"tags","7":"tags","8":"tags"},
+      why:{
+        1:{pt:"Afirmativa com are: tag negativa aren't you.", en:"Affirmative with are: aren't you."},
+        2:{pt:"Negativa: tag afirmativa.", en:"Negative: affirmative tag."},
+        3:{pt:"Sem auxiliar no passado: didn't.", en:"No auxiliary in the past: didn't."},
+        4:{pt:"Can → can't.", en:"Can → can't."},
+        5:{pt:"I'm: tag aren't I.", en:"I'm: aren't I."},
+        6:{pt:"Let's: shall we.", en:"Let's: shall we."},
+        7:{pt:"Nobody é negativo: tag afirmativa com they.", en:"Nobody is negative: affirmative tag with they."},
+        8:{pt:"Have → haven't.", en:"Have → haven't."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Está frio, não está?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Você gosta de café, não gosta?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ela não veio, veio?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Vamos sair, sim?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eles podem esperar, não podem?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Você já esteve em Roma, não?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["It's cold, isn't it?","It is cold, isn't it?","It's cold isn't it?","It's cold, is not it","It is cold, is not it","It's cold is not it"],2:["You like coffee, don't you?","You like coffee don't you?","You like coffee, do not you","You like coffee do not you"],3:["She didn't come, did she?","She didn't come did she?","She did not come, did she?","She did not come did she"],4:["Let's go out, shall we?","Let's go out shall we?"],5:["They can wait, can't they?","They can wait can't they?","They can wait, cannot they","They can wait cannot they"],6:["You've been to Rome, haven't you?","You have been to Rome, haven't you?","You've been to Rome haven't you?","You have been to Rome, have not you","You've been to Rome, have not you","You have been to Rome have not you","You have been to Rome haven't you","You've been to Rome have not you"]},
+      why:{
+        1:{pt:"Is → isn't it.", en:"Is → isn't it."},
+        2:{pt:"Presente sem auxiliar: don't you.", en:"Present, no auxiliary: don't you."},
+        3:{pt:"Negativa: tag afirmativa.", en:"Negative: affirmative tag."},
+        4:{pt:"Let's … shall we.", en:"Let's … shall we."},
+        5:{pt:"Can → can't they.", en:"Can → can't they."},
+        6:{pt:"Have → haven't you.", en:"Have → haven't you."}
       }}
   ]
 });

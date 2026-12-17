@@ -219,6 +219,49 @@ en:`
         6:{pt:"Lugar + oração completa: where.", en:"Place + full clause: where."},
         7:{pt:"Objeto da preposição: pode sair (também aceito: who, that).", en:"Object of a preposition: can be dropped (also accepted: who, that)."},
         8:{pt:"Depois de everything: that (ou nada).", en:"After everything: that (or nothing)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o pronome relativo (who, which, that, where, whose, what). Se ele puder sair, digite X.", en:"Type the relative pronoun (who, which, that, where, whose, what). If it can be left out, type X."},
+      lines:[
+        "The woman [[1]] lives next door is a pilot.",
+        "This is the book [[2]] I told you about.",
+        "That's the restaurant [[3]] we had our first date.",
+        "I didn't understand [[4]] he said.",
+        "He's the man [[5]] car was stolen.",
+        "The phone [[6]] broke was new.",
+        "Everything [[7]] she cooks is delicious.",
+        "My brother, [[8]] lives in Lisbon, is coming."
+      ],
+      answers:{1:["who","that"],2:["X","that","which"],3:["where"],4:["what"],5:["whose"],6:["that","which"],7:["X","that"],8:["who"]},
+      sub:{"1":"relatives","2":"relatives","3":"relatives","4":"relatives","5":"relatives","6":"relatives","7":"relatives","8":"relatives"},
+      why:{
+        1:{pt:"Pessoa, sujeito: who/that (obrigatório).", en:"Person, subject: who/that (required)."},
+        2:{pt:"Objeto: o pronome pode sair.", en:"Object: the pronoun can be dropped."},
+        3:{pt:"Lugar + frase completa: where.", en:"Place + complete clause: where."},
+        4:{pt:"A coisa que: what.", en:"The thing that: what."},
+        5:{pt:"Posse: whose.", en:"Possession: whose."},
+        6:{pt:"Coisa, sujeito: that/which (obrigatório).", en:"Thing, subject: that/which (required)."},
+        7:{pt:"Depois de everything, that (ou nada), nunca which/what.", en:"After everything: that (or nothing), never which/what."},
+        8:{pt:"Entre vírgulas: who (that não serve).", en:"Between commas: who (that doesn't work)."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Junte as duas frases com um pronome relativo. Digite a frase inteira.", en:"Join the two sentences with a relative pronoun. Type the whole sentence."},
+      lines:[
+        {src:"I have a friend. She speaks five languages.", key:{pt:"JOIN", en:"JOIN"}, text:"[[1]]"},
+        {src:"This is the car. I bought it last year.", key:{pt:"JOIN", en:"JOIN"}, text:"[[2]]"},
+        {src:"That's the hotel. We stayed there.", key:{pt:"JOIN", en:"JOIN"}, text:"[[3]]"},
+        {src:"I met a man. His son plays for Flamengo.", key:{pt:"JOIN", en:"JOIN"}, text:"[[4]]"},
+        {src:"The movie was boring. We watched it.", key:{pt:"JOIN", en:"JOIN"}, text:"[[5]]"},
+        {src:"O que eu preciso é de férias.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I have a friend who speaks five languages","I have a friend that speaks five languages","I have a friend who speaks 5 languages"],2:["This is the car I bought last year","This is the car that I bought last year","This is the car which I bought last year"],3:["That's the hotel where we stayed","That is the hotel where we stayed","That's the hotel we stayed at","That's the hotel that we stayed at","That's the hotel which we stayed at"],4:["I met a man whose son plays for Flamengo"],5:["The movie we watched was boring","The movie that we watched was boring","The movie which we watched was boring"],6:["What I need is a vacation","What I need is a holiday"]},
+      why:{
+        1:{pt:"Pessoa sujeito: who/that.", en:"Person subject: who/that."},
+        2:{pt:"Objeto: pronome opcional; não repita it.", en:"Object: pronoun optional; don't repeat it."},
+        3:{pt:"Lugar: where (ou preposição no fim).", en:"Place: where (or preposition at the end)."},
+        4:{pt:"Posse: whose.", en:"Possession: whose."},
+        5:{pt:"Oração no meio, sem it.", en:"Clause in the middle, no it."},
+        6:{pt:"O que = what.", en:"What."}
       }}
   ]
 });

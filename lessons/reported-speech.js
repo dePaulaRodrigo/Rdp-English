@@ -223,6 +223,49 @@ en:`
         5:{pt:"Tell + pessoa + not to.", en:"Tell + person + not to."},
         6:{pt:"Offer + TO (também aceito: promised).", en:"Offer + TO (also accepted: promised)."},
         7:{pt:"Ask + pessoa + TO.", en:"Ask + person + TO."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Complete o discurso indireto com o verbo no tempo certo.", en:"Complete the reported speech with the verb in the right tense."},
+      lines:[
+        "\"I am tired.\" → She said she [[1]] tired.",
+        "\"I like pizza.\" → He said he [[2]] pizza.",
+        "\"We will call you.\" → They said they [[3]] call me.",
+        "\"I can swim.\" → She said she [[4]] swim.",
+        "\"I saw the movie.\" → He said he [[5]] seen the movie.",
+        "\"Close the door.\" → She told me [[6]] close the door.",
+        "\"Don't be late.\" → He told us [[7]] to be late.",
+        "\"I'm leaving tomorrow.\" → She said she was leaving the next [[8]]."
+      ],
+      answers:{1:["was"],2:["liked"],3:["would"],4:["could"],5:["had"],6:["to"],7:["not"],8:["day"]},
+      sub:{"1":"backshift","2":"backshift","3":"backshift","4":"backshift","5":"backshift","6":"backshift","7":"backshift","8":"backshift"},
+      why:{
+        1:{pt:"Am → was.", en:"Am → was."},
+        2:{pt:"Presente → passado.", en:"Present → past."},
+        3:{pt:"Will → would.", en:"Will → would."},
+        4:{pt:"Can → could.", en:"Can → could."},
+        5:{pt:"Passado → past perfect: had + particípio.", en:"Past → past perfect: had + participle."},
+        6:{pt:"Ordem: told me to + verbo.", en:"Order: told me to + verb."},
+        7:{pt:"Ordem negativa: told us not to.", en:"Negative order: told us not to."},
+        8:{pt:"Tomorrow → the next day.", en:"Tomorrow → the next day."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Passe para o discurso indireto. Digite a frase inteira.", en:"Put it into reported speech. Type the whole sentence."},
+      lines:[
+        {src:"\"I am hungry,\" he said.", key:{pt:"REPORTED", en:"REPORTED"}, text:"[[1]]"},
+        {src:"\"I work in a bank,\" she said.", key:{pt:"REPORTED", en:"REPORTED"}, text:"[[2]]"},
+        {src:"\"We will help you,\" they told me.", key:{pt:"REPORTED", en:"REPORTED"}, text:"[[3]]"},
+        {src:"\"Wait here,\" the guard told us.", key:{pt:"REPORTED", en:"REPORTED"}, text:"[[4]]"},
+        {src:"\"Don't touch it,\" Mom told me.", key:{pt:"REPORTED", en:"REPORTED"}, text:"[[5]]"},
+        {src:"\"I have finished,\" he said.", key:{pt:"REPORTED", en:"REPORTED"}, text:"[[6]]"}
+      ],
+      answers:{1:["He said he was hungry","He said that he was hungry"],2:["She said she worked in a bank","She said that she worked in a bank"],3:["They told me they would help me","They told me that they would help me"],4:["The guard told us to wait here","The guard told us to wait there"],5:["Mom told me not to touch it"],6:["He said he had finished","He said that he had finished"]},
+      why:{
+        1:{pt:"Am → was.", en:"Am → was."},
+        2:{pt:"Work → worked.", en:"Work → worked."},
+        3:{pt:"Will → would; you → me.", en:"Will → would; you → me."},
+        4:{pt:"Ordem: told us to + verbo.", en:"Order: told us to + verb."},
+        5:{pt:"Not to + verbo.", en:"Not to + verb."},
+        6:{pt:"Have finished → had finished.", en:"Have finished → had finished."}
       }}
   ]
 });

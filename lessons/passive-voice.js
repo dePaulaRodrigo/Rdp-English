@@ -268,6 +268,49 @@ en:`
         7:{pt:"Pergunta sobre quem fez: voz ativa (Who made it?).", en:"Asking about the doer: active voice (Who made it?)."},
         8:{pt:"Passado: was made.", en:"Past: was made."},
         9:{pt:"Be allowed to.", en:"Be allowed to."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "This bridge [[1]] in 1890. (build)",
+        "English [[2]] all over the world. (speak)",
+        "The letters [[3]] yesterday. (send)",
+        "The results will [[4]] next week. (announce)",
+        "My car has [[5]]. (steal)",
+        "The room is being [[6]] right now. (clean)",
+        "The book was written [[7]] a Brazilian author.",
+        "Where [[8]] you born?"
+      ],
+      answers:{1:["was built"],2:["is spoken"],3:["were sent"],4:["be announced"],5:["been stolen"],6:["cleaned"],7:["by"],8:["were"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Passiva no passado: was + particípio.", en:"Past passive: was + past participle."},
+        2:{pt:"Passiva no presente: is + particípio.", en:"Present passive: is + past participle."},
+        3:{pt:"Plural, passado: were + particípio.", en:"Plural, past: were + past participle."},
+        4:{pt:"Passiva com will: will be + particípio.", en:"Future passive: will be + past participle."},
+        5:{pt:"Present Perfect passivo: has been + particípio.", en:"Present perfect passive: has been + past participle."},
+        6:{pt:"Passiva contínua: is being + particípio.", en:"Continuous passive: is being + past participle."},
+        7:{pt:"Quem fez a ação: by.", en:"The doer: by."},
+        8:{pt:"Nascer é passivo: were you born.", en:"Be born is passive: were you born."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Passe a frase para a voz passiva. Digite a frase inteira.", en:"Rewrite the sentence in the passive. Type the whole sentence."},
+      lines:[
+        {src:"Someone cleans the office every day.", key:{pt:"PASSIVE", en:"PASSIVE"}, text:"[[1]]"},
+        {src:"They built this house in 1950.", key:{pt:"PASSIVE", en:"PASSIVE"}, text:"[[2]]"},
+        {src:"Shakespeare wrote Hamlet.", key:{pt:"PASSIVE", en:"PASSIVE"}, text:"[[3]]"},
+        {src:"They will open the store at nine.", key:{pt:"PASSIVE", en:"PASSIVE"}, text:"[[4]]"},
+        {src:"Someone has stolen my bike.", key:{pt:"PASSIVE", en:"PASSIVE"}, text:"[[5]]"},
+        {src:"Vende-se casa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["The office is cleaned every day"],2:["This house was built in 1950"],3:["Hamlet was written by Shakespeare"],4:["The store will be opened at nine","The store will be opened at 9"],5:["My bike has been stolen"],6:["House for sale","This house is for sale","House for sale here"]},
+      why:{
+        1:{pt:"Presente: is + particípio; sem by someone.", en:"Present: is + participle; drop by someone."},
+        2:{pt:"Passado: was + particípio.", en:"Past: was + participle."},
+        3:{pt:"O autor importa: by Shakespeare.", en:"The doer matters: by Shakespeare."},
+        4:{pt:"Will be + particípio.", en:"Will be + participle."},
+        5:{pt:"Has been + particípio.", en:"Has been + participle."},
+        6:{pt:"O 'se' de anúncio: for sale.", en:"For sale."}
       }}
   ]
 });

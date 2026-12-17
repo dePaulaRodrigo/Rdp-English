@@ -239,6 +239,49 @@ en:`
         6:{pt:"Como eu me senti: moved (emocionado) by.", en:"How I felt: moved by."},
         7:{pt:"Excited about.", en:"Excited about."},
         8:{pt:"Como você vai se sentir: -ED.", en:"How you will feel: -ED."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a forma -ED ou -ING da palavra entre parênteses.", en:"Type the -ED or -ING form of the word in brackets."},
+      lines:[
+        "The movie was [[1]]. I fell asleep. (bore)",
+        "I was [[2]] during the movie. (bore)",
+        "She's [[3]] in art. (interest)",
+        "The news was [[4]]. (shock)",
+        "I'm so [[5]] about the trip! (excite)",
+        "This exercise is [[6]]. (confuse)",
+        "He was [[7]] with the results. (disappoint)",
+        "It was a [[8]] day. I need to rest. (tire)"
+      ],
+      answers:{1:["boring"],2:["bored"],3:["interested"],4:["shocking"],5:["excited"],6:["confusing"],7:["disappointed"],8:["tiring"]},
+      sub:{"1":"ed ing","2":"ed ing","3":"ed ing","4":"ed ing","5":"ed ing","6":"ed ing","7":"ed ing","8":"ed ing"},
+      why:{
+        1:{pt:"Causa o sentimento: -ING.", en:"Causes the feeling: -ING."},
+        2:{pt:"Sente: -ED.", en:"Feels it: -ED."},
+        3:{pt:"Interested in.", en:"Interested in."},
+        4:{pt:"Causa: -ING.", en:"Causes: -ING."},
+        5:{pt:"Sente: -ED; excited about.", en:"Feels: -ED; excited about."},
+        6:{pt:"Causa: -ING.", en:"Causes: -ING."},
+        7:{pt:"Disappointed with.", en:"Disappointed with."},
+        8:{pt:"Causa cansaço: tiring.", en:"Causes tiredness: tiring."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Estou entediado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"A aula foi chata.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Estou interessado em história.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Que notícia surpreendente!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela ficou decepcionada.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Estou animado com a viagem.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I am bored","I'm bored"],2:["The class was boring","The lesson was boring"],3:["I am interested in history","I'm interested in history"],4:["What surprising news","Such surprising news"],5:["She was disappointed","She got disappointed","She felt disappointed"],6:["I am excited about the trip","I'm excited about the trip"]},
+      why:{
+        1:{pt:"Sinto: bored (I'm boring = sou chato).", en:"Bored (boring = I'm dull)."},
+        2:{pt:"Causa: boring.", en:"Boring."},
+        3:{pt:"Interested in.", en:"Interested in."},
+        4:{pt:"Surprising; news é incontável (sem a).", en:"Surprising; news is uncountable (no a)."},
+        5:{pt:"Disappointed.", en:"Disappointed."},
+        6:{pt:"Excited about.", en:"Excited about."}
       }}
   ]
 });

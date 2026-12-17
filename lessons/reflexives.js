@@ -283,6 +283,49 @@ en:`
         11:{pt:"Concentrar-se é concentrate, sem reflexivo.", en:"Concentrate takes no reflexive."},
         12:{pt:"Relaxar é relax, sem reflexivo.", en:"Relax takes no reflexive."},
         13:{pt:"Encontrar-se com alguém é meet, sem reflexivo.", en:"Meet takes no reflexive."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o pronome reflexivo ou possessivo que falta.", en:"Type the missing reflexive or possessive pronoun."},
+      lines:[
+        "Be careful! Don't cut [[1]].",
+        "She taught [[2]] to play the guitar.",
+        "We enjoyed [[3]] at the party.",
+        "He lives by [[4]].",
+        "This phone isn't mine. It's [[5]]. (dela)",
+        "They looked at each [[6]] and smiled.",
+        "I built the table [[7]]. (eu mesmo)",
+        "Is this bag [[8]]? (sua)"
+      ],
+      answers:{1:["yourself"],2:["herself"],3:["ourselves"],4:["himself"],5:["hers"],6:["other"],7:["myself"],8:["yours"]},
+      sub:{"1":"reflexives","2":"reflexives","3":"reflexives","4":"reflexives","5":"reflexives","6":"reflexives","7":"reflexives","8":"reflexives"},
+      why:{
+        1:{pt:"Reflexivo de you: yourself.", en:"Reflexive of you: yourself."},
+        2:{pt:"Reflexivo de she: herself.", en:"Reflexive of she: herself."},
+        3:{pt:"Enjoy oneself: divertir-se.", en:"Enjoy oneself."},
+        4:{pt:"By + reflexivo: sozinho.", en:"By + reflexive: alone."},
+        5:{pt:"Pronome possessivo: hers.", en:"Possessive pronoun: hers."},
+        6:{pt:"Um ao outro: each other.", en:"Each other."},
+        7:{pt:"Ênfase: eu mesmo, myself.", en:"Emphasis: myself."},
+        8:{pt:"Pronome possessivo: yours.", en:"Possessive pronoun: yours."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Divirtam-se!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eu me levanto às seis.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ela se machucou.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Ele mora sozinho.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Nós nos conhecemos em 2015.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Esse carro é meu, não seu.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Enjoy yourselves","Have fun","Have a good time"],2:["I get up at six","I get up at 6","I wake up at six","I wake up at 6"],3:["She hurt herself","She got hurt"],4:["He lives alone","He lives by himself","He lives on his own"],5:["We met in 2015"],6:["This car is mine, not yours","This car is mine not yours","That car is mine, not yours","That car is mine not yours"]},
+      why:{
+        1:{pt:"Enjoy yourselves.", en:"Enjoy yourselves."},
+        2:{pt:"Levantar-se não é reflexivo em inglês: get up.", en:"Get up (not reflexive in English)."},
+        3:{pt:"Hurt oneself.", en:"Hurt oneself."},
+        4:{pt:"By himself / alone.", en:"By himself / alone."},
+        5:{pt:"Conhecer-se: meet (sem each other).", en:"Meet (no each other needed)."},
+        6:{pt:"Mine, yours.", en:"Mine, yours."}
       }}
   ]
 });

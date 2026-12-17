@@ -227,6 +227,49 @@ en:`
         9:{pt:"Estado no futuro: will be.", en:"A future state: will be."},
         10:{pt:"Plano em andamento no domingo: will be + -ING.", en:"A plan in progress on Sunday: will be + -ING."},
         11:{pt:"Ação simples, agora: will + forma base.", en:"A simple action, now: will + base form."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "This time tomorrow, I'll be [[1]] on a beach. (lie)",
+        "Don't call at eight. We'll [[2]] having dinner.",
+        "[[3]] you be using the car tonight?",
+        "By 2030, I will [[4]] finished college. (have)",
+        "By next week, they'll have [[5]] the house. (sell)",
+        "At midnight, she'll still be [[6]]. (work)",
+        "I'll [[7]] you the file tomorrow. (send, ação simples)",
+        "In ten years, we will have [[8]] married for twenty years. (be)"
+      ],
+      answers:{1:["lying"],2:["be"],3:["Will"],4:["have"],5:["sold"],6:["working"],7:["send"],8:["been"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Will be + -ING: em andamento num momento futuro.", en:"Will be + -ING: in progress at a future moment."},
+        2:{pt:"Will be + -ING.", en:"Will be + -ING."},
+        3:{pt:"Pergunta educada: Will you be + -ING?", en:"Polite question: Will you be + -ING?"},
+        4:{pt:"Future Perfect: will have + particípio.", en:"Future perfect: will have + participle."},
+        5:{pt:"Will have + particípio.", en:"Will have + participle."},
+        6:{pt:"Will be + -ING.", en:"Will be + -ING."},
+        7:{pt:"Ação simples no futuro: will + verbo, sem gerundismo.", en:"Simple future action: will + verb, no continuous."},
+        8:{pt:"Will have been.", en:"Will have been."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Amanhã a esta hora eu vou estar voando.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Vou te mandar o arquivo amanhã.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Você vai usar o carro hoje à noite?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Até sexta, eu terei terminado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Às dez eu vou estar dormindo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eles terão saído quando você chegar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["This time tomorrow I will be flying","At this time tomorrow I will be flying","I will be flying this time tomorrow","This time tomorrow I'll be flying","At this time tomorrow I'll be flying","I'll be flying this time tomorrow"],2:["I will send you the file tomorrow","I'll send you the file tomorrow","I am going to send you the file tomorrow","I'm going to send you the file tomorrow"],3:["Will you be using the car tonight?","Are you going to use the car tonight?","Are you using the car tonight?"],4:["I will have finished by Friday","By Friday I will have finished","I'll have finished by Friday","By Friday I'll have finished"],5:["At ten I will be sleeping","At 10 I will be sleeping","I will be sleeping at ten","I will be sleeping at 10","At ten I will be asleep","I will be asleep at ten","At ten I'll be sleeping","At 10 I'll be sleeping","I'll be sleeping at ten","I'll be sleeping at 10","At ten I'll be asleep","I'll be asleep at ten"],6:["They will have left when you arrive","They will have left by the time you arrive","They will have left by the time you get there","They will have left when you get there","They'll have left when you arrive","They'll have left by the time you arrive","They'll have left by the time you get there","They'll have left when you get there"]},
+      why:{
+        1:{pt:"Em andamento no futuro: will be + -ING.", en:"Will be + -ING."},
+        2:{pt:"Ação simples: will send (sem 'will be sending').", en:"Simple action: will send."},
+        3:{pt:"Pergunta educada: Will you be + -ING?", en:"Polite: Will you be + -ING?"},
+        4:{pt:"Terei terminado: will have finished; até: by.", en:"Will have finished; by."},
+        5:{pt:"Will be + -ING.", en:"Will be + -ING."},
+        6:{pt:"Will have + particípio; when + presente.", en:"Will have + participle; when + present."}
       }}
   ]
 });

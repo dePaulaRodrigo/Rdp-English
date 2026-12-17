@@ -258,6 +258,49 @@ en:`
         9:{pt:"When pede o Past Simple.", en:"When asks for the Past Simple."},
         10:{pt:"Momento terminado (in August): Past Simple.", en:"A finished moment (in August): Past Simple."},
         11:{pt:"Love é verbo de estado: Present Perfect.", en:"Love is a stative verb: Present Perfect."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I've [[1]] waiting for an hour. (be)",
+        "She has been [[2]] English since 2020. (study)",
+        "How long have you [[3]] working here?",
+        "It's [[4]] raining all day. (be)",
+        "You look tired. What have you been [[5]]? (do)",
+        "I've [[6]] three emails this morning. (write)",
+        "We have been living here [[7]] ten years.",
+        "I've [[8]] him for years. (know)"
+      ],
+      answers:{1:["been"],2:["studying"],3:["been"],4:["been"],5:["doing"],6:["written"],7:["for"],8:["known"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Have been + -ING.", en:"Have been + -ING."},
+        2:{pt:"Has been + -ING.", en:"Has been + -ING."},
+        3:{pt:"How long have you been + -ING?", en:"How long have you been + -ING?"},
+        4:{pt:"It's = it has; been + -ING.", en:"It's = it has; been + -ING."},
+        5:{pt:"Atividade recente com resultado visível.", en:"Recent activity with a visible result."},
+        6:{pt:"Quantidade terminada: Present Perfect simples.", en:"Finished quantity: simple Present Perfect."},
+        7:{pt:"Período: for.", en:"Period: for."},
+        8:{pt:"Know é verbo de estado: sem -ING.", en:"Know is stative: no -ING."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Estou esperando há meia hora.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Ela estuda piano desde criança.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Há quanto tempo você mora aqui?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Tem chovido muito.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu conheço ele há anos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"O que você tem feito?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I have been waiting for half an hour","I've been waiting for half an hour"],2:["She has been studying piano since she was a child","She has studied piano since she was a child","She has been studying the piano since she was a child","She has been playing piano since she was a child","She's been studying piano since she was a child","She's studied piano since she was a child","She's been studying the piano since she was a child","She's been playing piano since she was a child"],3:["How long have you been living here?","How long have you lived here?"],4:["It has been raining a lot","It's been raining a lot"],5:["I have known him for years","I've known him for years"],6:["What have you been doing?","What have you been up to?"]},
+      why:{
+        1:{pt:"Estou … há: have been + -ING + for.", en:"Have been + -ING + for."},
+        2:{pt:"Desde: since + frase.", en:"Since + clause."},
+        3:{pt:"How long have you been + -ING?", en:"How long have you been + -ING?"},
+        4:{pt:"Have been + -ING.", en:"Have been + -ING."},
+        5:{pt:"Know: sem -ING.", en:"Know: no -ING."},
+        6:{pt:"What have you been doing?", en:"What have you been doing?"}
       }}
   ]
 });

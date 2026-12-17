@@ -223,6 +223,49 @@ en:`
         7:{pt:"Take responsibility: substantivo.", en:"Take responsibility: noun."},
         8:{pt:"Modifica a frase: advérbio.", en:"It modifies the sentence: adverb."},
         9:{pt:"Highly recommend = recomendar muito.", en:"Highly recommend = recommend very much."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o adjetivo ou o advérbio da palavra entre parênteses.", en:"Type the adjective or adverb of the word in brackets."},
+      lines:[
+        "This soup tastes [[1]]. (delicious)",
+        "She sang [[2]]. (beautiful)",
+        "You look [[3]] today. (happy)",
+        "I feel [[4]] about what happened. (bad)",
+        "He drives very [[5]]. (careful)",
+        "I'm not feeling [[6]]. I think I have a cold. (good)",
+        "The flowers smell [[7]]. (nice)",
+        "It became [[8]] cold. (sudden)"
+      ],
+      answers:{1:["delicious"],2:["beautifully"],3:["happy"],4:["bad"],5:["carefully"],6:["well"],7:["nice","good","lovely"],8:["suddenly"]},
+      sub:{"1":"adjective adverb","2":"adjective adverb","3":"adjective adverb","4":"adjective adverb","5":"adjective adverb","6":"adjective adverb","7":"adjective adverb","8":"adjective adverb"},
+      why:{
+        1:{pt:"Verbo de ligação (taste): adjetivo.", en:"Linking verb (taste): adjective."},
+        2:{pt:"Modifica o verbo sing: advérbio.", en:"Modifies the verb sing: adverb."},
+        3:{pt:"Look (aparência): adjetivo.", en:"Look (appearance): adjective."},
+        4:{pt:"Feel: adjetivo (bad, não badly).", en:"Feel: adjective (bad, not badly)."},
+        5:{pt:"Modifica drive: advérbio.", en:"Modifies drive: adverb."},
+        6:{pt:"Saúde: well é adjetivo.", en:"Health: well is an adjective."},
+        7:{pt:"Smell: adjetivo.", en:"Smell: adjective."},
+        8:{pt:"Advérbio pode modificar a frase.", en:"An adverb can modify the clause."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Isso cheira bem.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eu me sinto mal.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ela fala inglês fluentemente.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"A comida parece ótima.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ele respondeu educadamente.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Você está bem?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["That smells good","It smells good","This smells good","That smells nice","It smells nice"],2:["I feel bad","I feel sick","I don't feel well","I do not feel well","I feel ill"],3:["She speaks English fluently","She speaks fluent English"],4:["The food looks great","The food looks amazing","The food looks delicious"],5:["He answered politely","He replied politely","He responded politely"],6:["Are you OK?","Are you okay?","Are you all right?","Are you alright?","Are you well?"]},
+      why:{
+        1:{pt:"Smell + adjetivo.", en:"Smell + adjective."},
+        2:{pt:"Feel bad (adjetivo).", en:"Feel bad (adjective)."},
+        3:{pt:"Advérbio: fluently.", en:"Adverb: fluently."},
+        4:{pt:"Look + adjetivo.", en:"Look + adjective."},
+        5:{pt:"Advérbio: politely.", en:"Adverb: politely."},
+        6:{pt:"Are you OK / all right?", en:"Are you OK?"}
       }}
   ]
 });

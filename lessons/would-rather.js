@@ -145,6 +145,49 @@ en:`
         6:{pt:"Would rather + verbo, sem TO.", en:"Would rather + verb, no TO."},
         7:{pt:"Negativa: had better not + verbo.", en:"Negative: had better not + verb."},
         8:{pt:"Would rather X than Y.", en:"Would rather X than Y."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I'd rather [[1]] at home tonight. (stay)",
+        "I'd rather walk [[2]] take the bus.",
+        "I'd prefer [[3]] tea, please. (have)",
+        "I'd rather you [[4]] smoke here. (not)",
+        "Would you rather [[5]] or swim? (run)",
+        "I prefer coffee [[6]] tea.",
+        "She'd rather not [[7]] about it. (talk)",
+        "I'd rather you [[8]] me the truth. (tell)"
+      ],
+      answers:{1:["stay"],2:["than"],3:["to have"],4:["didn't","did not"],5:["run"],6:["to"],7:["talk"],8:["told"]},
+      sub:{"1":"would rather","2":"would rather","3":"would rather","4":"would rather","5":"would rather","6":"would rather","7":"would rather","8":"would rather"},
+      why:{
+        1:{pt:"Would rather + verbo sem to.", en:"Would rather + verb without to."},
+        2:{pt:"Would rather … than.", en:"Would rather … than."},
+        3:{pt:"Would prefer + TO.", en:"Would prefer + TO."},
+        4:{pt:"Would rather + outra pessoa + passado.", en:"Would rather + someone else + past."},
+        5:{pt:"Would you rather + verbo.", en:"Would you rather + verb."},
+        6:{pt:"Prefer A to B.", en:"Prefer A to B."},
+        7:{pt:"Would rather not + verbo.", en:"Would rather not + verb."},
+        8:{pt:"Would rather + sujeito + passado.", en:"Would rather + subject + past."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu prefiro ficar em casa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Prefiro andar a pegar o ônibus.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Prefiro não falar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Prefiro que você não venha.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu prefiro chá a café.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Você prefere praia ou montanha?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I would rather stay home","I'd rather stay home","I would rather stay at home","I'd rather stay at home","I would prefer to stay home","I'd prefer to stay home","I prefer to stay home","I prefer staying home"],2:["I would rather walk than take the bus","I'd rather walk than take the bus"],3:["I would rather not talk","I'd rather not talk","I would rather not say","I'd rather not say","I'd rather not speak"],4:["I would rather you didn't come","I'd rather you didn't come","I would rather you did not come","I'd rather you did not come"],5:["I prefer tea to coffee","I prefer tea over coffee","I'd rather have tea than coffee"],6:["Do you prefer the beach or the mountains?","Would you rather go to the beach or the mountains?","Do you prefer beach or mountains?","Do you prefer the beach or the mountain?"]},
+      why:{
+        1:{pt:"Would rather + verbo.", en:"Would rather + verb."},
+        2:{pt:"Would rather … than.", en:"Would rather … than."},
+        3:{pt:"Would rather not.", en:"Would rather not."},
+        4:{pt:"Would rather + você + passado.", en:"Would rather + you + past."},
+        5:{pt:"Prefer A to B.", en:"Prefer A to B."},
+        6:{pt:"Do you prefer … or …?", en:"Do you prefer … or …?"}
       }}
   ]
 });

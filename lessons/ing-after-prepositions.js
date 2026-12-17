@@ -235,6 +235,49 @@ en:`
         6:{pt:"Look forward to + -ING.", en:"Look forward to + -ING."},
         7:{pt:"Promise + TO + verbo.", en:"Promise + TO + verb."},
         8:{pt:"Get used to + -ING.", en:"Get used to + -ING."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "I'm interested in [[1]] Japanese. (learn)",
+        "Thanks for [[2]] me. (help)",
+        "She left without [[3]] goodbye. (say)",
+        "I'm looking forward to [[4]] you. (see)",
+        "[[5]] is good for your health. (swim)",
+        "He's good at [[6]] problems. (solve)",
+        "I'm used to [[7]] up early. (get)",
+        "How about [[8]] out tonight? (go)"
+      ],
+      answers:{1:["learning"],2:["helping"],3:["saying"],4:["seeing"],5:["Swimming"],6:["solving"],7:["getting"],8:["going"]},
+      sub:{"1":"ing","2":"ing","3":"ing","4":"ing","5":"ing","6":"ing","7":"ing","8":"ing"},
+      why:{
+        1:{pt:"Depois de preposição: -ING.", en:"After a preposition: -ING."},
+        2:{pt:"For + -ING.", en:"For + -ING."},
+        3:{pt:"Without + -ING.", en:"Without + -ING."},
+        4:{pt:"O TO de look forward to é preposição: -ING.", en:"The TO in look forward to is a preposition: -ING."},
+        5:{pt:"-ING como sujeito.", en:"-ING as a subject."},
+        6:{pt:"Good at + -ING.", en:"Good at + -ING."},
+        7:{pt:"Be used to + -ING.", en:"Be used to + -ING."},
+        8:{pt:"How about + -ING.", en:"How about + -ING."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Obrigado por vir.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Ela saiu sem pagar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Fumar faz mal.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Eu sou bom em cozinhar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Que tal comer pizza?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Antes de sair, feche a janela.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Thanks for coming","Thank you for coming"],2:["She left without paying"],3:["Smoking is bad for you","Smoking is bad","Smoking is bad for your health","Smoking is harmful"],4:["I am good at cooking","I'm good at cooking"],5:["How about eating pizza?","What about eating pizza?","How about having pizza?","What about having pizza?","How about pizza?"],6:["Before leaving close the window","Before you leave close the window","Close the window before leaving","Close the window before you leave","Before going out close the window","Before you go out close the window"]},
+      why:{
+        1:{pt:"For + -ING.", en:"For + -ING."},
+        2:{pt:"Without + -ING.", en:"Without + -ING."},
+        3:{pt:"-ING como sujeito.", en:"-ING as a subject."},
+        4:{pt:"Good at + -ING.", en:"Good at + -ING."},
+        5:{pt:"How about + -ING.", en:"How about + -ING."},
+        6:{pt:"Before + -ING.", en:"Before + -ING."}
       }}
   ]
 });

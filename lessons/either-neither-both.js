@@ -227,6 +227,49 @@ en:`
         7:{pt:"Present perfect negativo: neither have I.", en:"Negative present perfect: neither have I."},
         8:{pt:"Os dois hotéis: both.", en:"The two hotels: both."},
         9:{pt:"Verbo negativo + either = nenhum dos dois.", en:"Negative verb + either = not one of the two."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite both, either ou neither.", en:"Type both, either or neither."},
+      lines:[
+        "[[1]] my parents are teachers.",
+        "You can take [[2]] bus. They both go downtown.",
+        "[[3]] of them came. Nobody came.",
+        "\"I don't like it.\" \"Me [[4]].\"",
+        "\"I love pizza.\" \"So [[5]] I.\"",
+        "She speaks [[6]] English and Spanish.",
+        "You can have [[7]] tea or coffee.",
+        "I didn't like the book, and I didn't like the movie [[8]]."
+      ],
+      answers:{1:["Both"],2:["either"],3:["Neither"],4:["neither","either"],5:["do"],6:["both"],7:["either"],8:["either"]},
+      sub:{"1":"both either neither","2":"both either neither","3":"both either neither","4":"both either neither","5":"both either neither","6":"both either neither","7":"both either neither","8":"both either neither"},
+      why:{
+        1:{pt:"Os dois: both.", en:"The two: both."},
+        2:{pt:"Qualquer um dos dois: either.", en:"Either of two."},
+        3:{pt:"Nenhum dos dois: neither.", en:"Neither."},
+        4:{pt:"Eu também não: me neither.", en:"Me neither."},
+        5:{pt:"Eu também: so do I.", en:"So do I."},
+        6:{pt:"Both … and.", en:"Both … and."},
+        7:{pt:"Either … or.", en:"Either … or."},
+        8:{pt:"Também não, no fim da negativa: either.", en:"Not … either at the end."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Os dois são médicos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Nenhum dos dois veio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu também não.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Eu também.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Pode ser qualquer um dos dois.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ela não fala nem inglês nem espanhol.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["They are both doctors","Both of them are doctors","Both are doctors","They're both doctors"],2:["Neither of them came","Neither came"],3:["Me neither","Neither do I","Nor do I","Neither am I","Neither did I","Me either"],4:["Me too","So do I","So am I","So did I"],5:["Either one is fine","Either is fine","Either one","It can be either","Either will do","Either one will do"],6:["She speaks neither English nor Spanish","She doesn't speak English or Spanish","She does not speak English or Spanish","She doesn't speak either English or Spanish","She does not speak either English or Spanish"]},
+      why:{
+        1:{pt:"Both depois do be.", en:"Both after be."},
+        2:{pt:"Neither of them + verbo afirmativo.", en:"Neither of them + affirmative verb."},
+        3:{pt:"Me neither / neither do I.", en:"Me neither / neither do I."},
+        4:{pt:"Me too / so do I.", en:"Me too / so do I."},
+        5:{pt:"Qualquer dos dois: either.", en:"Either."},
+        6:{pt:"Neither … nor (ou not … or).", en:"Neither … nor (or not … or)."}
       }}
   ]
 });

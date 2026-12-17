@@ -234,6 +234,49 @@ en:`
         9:{pt:"Adjetivo: existing = existente.", en:"Adjective: existing."},
         10:{pt:"Expressão fixa: no such thing as.", en:"Fixed expression: no such thing as."},
         11:{pt:"Hábito: be a thing.", en:"A habit: be a thing."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "There [[1]] no such thing as a free lunch.",
+        "Do ghosts [[2]]? (existir)",
+        "Is that [[3]] thing? I've never heard of it.",
+        "[[4]] there a pharmacy near here?",
+        "Dinosaurs [[5]] millions of years ago. (exist)",
+        "There's no such [[6]] as a perfect plan.",
+        "Working from home became a [[7]] during the pandemic.",
+        "Does life [[8]] on other planets?"
+      ],
+      answers:{1:["is"],2:["exist"],3:["a"],4:["Is"],5:["existed"],6:["thing"],7:["thing"],8:["exist"]},
+      sub:{"1":"exist","2":"exist","3":"exist","4":"exist","5":"exist","6":"exist","7":"exist","8":"exist"},
+      why:{
+        1:{pt:"There is no such thing as.", en:"There is no such thing as."},
+        2:{pt:"Exist: existência em geral.", en:"Exist: existence in general."},
+        3:{pt:"Isso existe? Is that a thing?", en:"Is that a thing?"},
+        4:{pt:"Lugar concreto: there is, não exist.", en:"Concrete place: there is, not exist."},
+        5:{pt:"Exist no passado.", en:"Exist in the past."},
+        6:{pt:"No such thing as.", en:"No such thing as."},
+        7:{pt:"Virar moda: become a thing.", en:"Become a thing."},
+        8:{pt:"Does … exist?", en:"Does … exist?"}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Tem uma farmácia aqui perto?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Isso existe?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Não existe almoço grátis.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Fantasmas não existem.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Não existe pessoa perfeita.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Isso virou moda.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Is there a pharmacy near here?","Is there a pharmacy nearby?","Is there a drugstore near here?","Is there a drugstore nearby?"],2:["Is that a thing?","Does that exist?","Is that a real thing?","Is this a thing?","Does this exist?"],3:["There is no such thing as a free lunch","There's no such thing as a free lunch"],4:["Ghosts don't exist","Ghosts do not exist","There are no ghosts","There is no such thing as ghosts","There's no such thing as ghosts"],5:["There is no such thing as a perfect person","Nobody is perfect","There is no perfect person","No one is perfect","There's no such thing as a perfect person","There's no perfect person"],6:["That became a thing","It became a thing","That's become a thing","It has become a thing","That has become a thing"]},
+      why:{
+        1:{pt:"Is there (não does exist).", en:"Is there."},
+        2:{pt:"Is that a thing? / Does that exist?", en:"Is that a thing?"},
+        3:{pt:"There is no such thing as.", en:"There is no such thing as."},
+        4:{pt:"Exist.", en:"Exist."},
+        5:{pt:"No such thing as.", en:"No such thing as."},
+        6:{pt:"Become a thing.", en:"Become a thing."}
       }}
   ]
 });

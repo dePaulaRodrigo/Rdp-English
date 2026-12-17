@@ -239,6 +239,49 @@ en:`
         6:{pt:"Situação real: primeira condicional (presente).", en:"Real situation: first conditional (present)."},
         7:{pt:"Consequência hipotética: would + verbo.", en:"Hypothetical result: would + verb."},
         8:{pt:"Situação real: primeira condicional (presente).", en:"Real situation: first conditional (present)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "If I [[1]] rich, I would travel the world. (be)",
+        "If she had more time, she [[2]] learn Japanese.",
+        "What would you do if you [[3]] the lottery? (win)",
+        "If I [[4]] you, I'd talk to her. (be)",
+        "I'd buy that car if it [[5]] cheaper. (be)",
+        "If we lived closer, we [[6]] see each other more. (could)",
+        "If he [[7]] so much, he'd have more money. (not / spend)",
+        "She [[8]] be happier if she changed jobs."
+      ],
+      answers:{1:["were","was"],2:["would","could","might"],3:["won"],4:["were","was"],5:["were","was"],6:["could","would"],7:["didn't spend","did not spend"],8:["would","might","could"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Hipótese: if I were (was é aceito no informal).", en:"Hypothesis: if I were (was is fine informally)."},
+        2:{pt:"Resultado imaginário: would + verbo.", en:"Imaginary result: would + verb."},
+        3:{pt:"If + passado.", en:"If + past."},
+        4:{pt:"Conselho: If I were you.", en:"Advice: If I were you."},
+        5:{pt:"If + passado (were).", en:"If + past (were)."},
+        6:{pt:"Possibilidade imaginária: could.", en:"Imaginary possibility: could."},
+        7:{pt:"If + didn't + verbo.", en:"If + didn't + verb."},
+        8:{pt:"Would + verbo, nunca na parte do if.", en:"Would + verb, never in the if part."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Se eu fosse você, eu aceitaria.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Se eu tivesse dinheiro, compraria uma casa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"O que você faria se ganhasse na loteria?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Se ela morasse aqui, poderíamos nos ver mais.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu iria se pudesse.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Se não chovesse, iríamos à praia.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["If I were you I would accept","If I were you I would accept it","If I was you I would accept it","If I was you I would accept","If I were you I would take it","If I was you I would take it"],2:["If I had money I would buy a house","I would buy a house if I had money","If I had the money I would buy a house"],3:["What would you do if you won the lottery?"],4:["If she lived here we could see each other more","If she lived here we could see each other more often","We could see each other more if she lived here"],5:["I would go if I could"],6:["If it didn't rain we would go to the beach","If it did not rain we would go to the beach","If it wasn't raining we would go to the beach","If it weren't raining we would go to the beach","We would go to the beach if it didn't rain","We would go to the beach if it wasn't raining","If it was not raining we would go to the beach","If it were not raining we would go to the beach","We would go to the beach if it did not rain","We would go to the beach if it was not raining"]},
+      why:{
+        1:{pt:"If I were you + would.", en:"If I were you + would."},
+        2:{pt:"Se + imperfeito = if + passado; -ria = would.", en:"If + past; would."},
+        3:{pt:"What would you do if + passado?", en:"What would you do if + past?"},
+        4:{pt:"Poderíamos: could.", en:"Could."},
+        5:{pt:"Would + if I could.", en:"Would + if I could."},
+        6:{pt:"If + didn't; would.", en:"If + didn't; would."}
       }}
   ]
 });

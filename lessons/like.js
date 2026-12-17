@@ -251,6 +251,49 @@ en:`
         7:{pt:"Likely = provável.", en:"Likely = probable."},
         8:{pt:"Sound like + substantivo.", en:"Sound like + noun."},
         9:{pt:"Feel like + -ING = ter vontade.", en:"Feel like + -ING = want to."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra ou expressão que falta. A pista entre parênteses ajuda.", en:"Type the missing word or phrase. The clue in brackets helps."},
+      lines:[
+        "You look [[1]] your father.",
+        "You look [[2]]. Did you sleep well? (tired)",
+        "What's your new boss [[3]]?",
+        "I feel [[4]] eating pizza.",
+        "This tastes [[5]] chicken.",
+        "She works [[6]] a nurse. (profissão)",
+        "What does your sister look [[7]]?",
+        "It sounds [[8]] a good idea."
+      ],
+      answers:{1:["like"],2:["tired"],3:["like"],4:["like"],5:["like"],6:["as"],7:["like"],8:["like"]},
+      sub:{"1":"like","2":"like","3":"like","4":"like","5":"like","6":"like","7":"like","8":"like"},
+      why:{
+        1:{pt:"Parecer com alguém: look like.", en:"Resemble: look like."},
+        2:{pt:"Look + adjetivo (sem like).", en:"Look + adjective (no like)."},
+        3:{pt:"Como é: What is … like?", en:"What is … like?"},
+        4:{pt:"Estar com vontade: feel like + -ING.", en:"Feel like + -ING."},
+        5:{pt:"Sentidos + substantivo: tastes like.", en:"Senses + noun: tastes like."},
+        6:{pt:"Função real: as.", en:"Real role: as."},
+        7:{pt:"Aparência: What does she look like?", en:"Appearance: What does she look like?"},
+        8:{pt:"Sound like + substantivo.", en:"Sound like + noun."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Ela parece com a mãe.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Você parece cansado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Como é a cidade?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Não estou com vontade de sair.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Parece uma boa ideia.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ele trabalha como garçom.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["She looks like her mother","She looks like her mom"],2:["You look tired","You seem tired"],3:["What is the city like?","What's the city like"],4:["I don't feel like going out","I do not feel like going out"],5:["It sounds like a good idea","That sounds like a good idea","Sounds like a good idea","That sounds good","It seems like a good idea"],6:["He works as a waiter"]},
+      why:{
+        1:{pt:"Look like.", en:"Look like."},
+        2:{pt:"Look + adjetivo.", en:"Look + adjective."},
+        3:{pt:"What is … like?", en:"What is … like?"},
+        4:{pt:"Feel like + -ING.", en:"Feel like + -ING."},
+        5:{pt:"Sound like.", en:"Sound like."},
+        6:{pt:"Função: as.", en:"Role: as."}
       }}
   ]
 });

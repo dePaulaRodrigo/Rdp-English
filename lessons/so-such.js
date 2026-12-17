@@ -232,6 +232,49 @@ en:`
         6:{pt:"So + adjetivo (também aceito: very).", en:"So + adjective (also accepted: very)."},
         7:{pt:"Such a place = um lugar desses.", en:"Such a place = a place like that."},
         8:{pt:"So few + contável.", en:"So few + countable."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite so, such, such a ou too.", en:"Type so, such, such a or too."},
+      lines:[
+        "It was [[1]] hot that we stayed inside.",
+        "She's [[2]] nice person.",
+        "They are [[3]] good friends.",
+        "The box is [[4]] heavy to carry. I can't.",
+        "There were [[5]] many people!",
+        "It was [[6]] a long day!",
+        "I have [[7]] much work this week.",
+        "We had [[8]] fun at the party!"
+      ],
+      answers:{1:["so"],2:["such a"],3:["such"],4:["too"],5:["so"],6:["such"],7:["so"],8:["such"]},
+      sub:{"1":"so such","2":"so such","3":"so such","4":"so such","5":"so such","6":"so such","7":"so such","8":"so such"},
+      why:{
+        1:{pt:"So + adjetivo.", en:"So + adjective."},
+        2:{pt:"Such a + adjetivo + substantivo singular.", en:"Such a + adjective + singular noun."},
+        3:{pt:"Plural: such (sem a).", en:"Plural: such (no a)."},
+        4:{pt:"Impossível: too + adjetivo + to.", en:"Impossible: too + adjective + to."},
+        5:{pt:"Quantidade: so many.", en:"Quantity: so many."},
+        6:{pt:"Such a long day.", en:"Such a long day."},
+        7:{pt:"Incontável: so much.", en:"Uncountable: so much."},
+        8:{pt:"Incontável com substantivo: such fun.", en:"Uncountable noun: such fun."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Ela é tão bonita!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Foi um dia tão bom!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Tinha tanta gente!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Estava tão frio que ficamos em casa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ele é jovem demais para dirigir.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eu tenho tanto trabalho!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["She is so beautiful","She is so pretty","She's so beautiful","She's so pretty"],2:["It was such a good day","It was such a nice day","It was such a great day"],3:["There were so many people"],4:["It was so cold that we stayed home","It was so cold we stayed home","It was so cold that we stayed at home","It was so cold we stayed at home"],5:["He is too young to drive","He's too young to drive"],6:["I have so much work"]},
+      why:{
+        1:{pt:"So + adjetivo.", en:"So + adjective."},
+        2:{pt:"Such a + adjetivo + substantivo.", en:"Such a + adjective + noun."},
+        3:{pt:"So many + contável.", en:"So many + countable."},
+        4:{pt:"So … (that).", en:"So … (that)."},
+        5:{pt:"Too + adjetivo + to.", en:"Too + adjective + to."},
+        6:{pt:"So much + incontável.", en:"So much + uncountable."}
       }}
   ]
 });
