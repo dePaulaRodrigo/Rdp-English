@@ -741,16 +741,18 @@ function route(){
 /* ---------- Privacidade e termos de uso ----------
    Contato público do responsável (canal exigido pela LGPD para agentes de pequeno porte). */
 const PRIVACY_CONTACT = "rodrigogp98@gmail.com";
-const PRIVACY_UPDATED = "08/12/2026";
+const PRIVACY_UPDATED = "17/12/2026";
 function renderPrivacy(){
   setHeader();
-  const contact = PRIVACY_CONTACT ? `<a href="mailto:${esc(PRIVACY_CONTACT)}">${esc(PRIVACY_CONTACT)}</a>` : "fale diretamente com o professor Rodrigo de Paula";
+  const contact = PRIVACY_CONTACT ? `<a href="mailto:${esc(PRIVACY_CONTACT)}">${esc(PRIVACY_CONTACT)}</a>` : "o professor responsável pelo site";
   app.innerHTML = `
   <div class="card legal" data-css="max-width:720px;margin:24px auto">
     ${t("privacyPtOnly") ? `<p class="small" lang="en" data-css="background:var(--soft);padding:10px 14px;border-radius:10px">${t("privacyPtOnly")}</p>` : ""}
     <h1 lang="pt-BR">Privacidade e termos de uso</h1>
     <p class="small muted">Última atualização: ${PRIVACY_UPDATED}</p>
-    <p>O Four Words é um site gratuito de exercícios de inglês, mantido pelo professor Rodrigo de Paula. Ele foi feito para guardar o mínimo possível sobre quem o usa: não há cadastro, e o site não pede nome, e-mail, telefone nem idade.</p>
+    <p>O Four Words é um site gratuito de exercícios de inglês, mantido por um professor particular de inglês. Ele foi feito para guardar o mínimo possível sobre quem o usa: não há cadastro, e o site não pede nome, e-mail, telefone nem idade.</p>
+    <h2>Quem é responsável</h2>
+    <p>O site e os dados descritos aqui estão sob a responsabilidade do professor que o mantém (o controlador dos dados, nos termos da LGPD). Dúvidas, pedidos e avisos: ${contact}.</p>
     <h2>O que o site guarda</h2>
     <ul>
       <li><b>O seu progresso</b>, ligado ao seu código de quatro palavras. O servidor recebe só uma versão embaralhada do código (um <i>hash</i>), nunca o código em si.</li>
@@ -768,10 +770,11 @@ function renderPrivacy(){
     <h2>Por que os dados são usados</h2>
     <p>Só para guardar o seu progresso, proteger o site contra abuso e melhorar os exercícios. Nada é vendido nem compartilhado.</p>
     <h2>Os seus direitos</h2>
-    <p>Pela Lei Geral de Proteção de Dados (Lei 13.709/2018), você pode pedir informações sobre os dados ligados ao seu código e pedir que o progresso seja apagado. Para isso, ${contact}, informando o código. Códigos criados e nunca usados são apagados automaticamente depois de 30 dias.</p>
+    <p>Pela Lei Geral de Proteção de Dados (Lei 13.709/2018), você pode pedir informações sobre os dados ligados ao seu código e pedir que o progresso seja apagado. Para isso, escreva para ${contact}, informando o código. Códigos criados e nunca usados são apagados automaticamente depois de 30 dias.</p>
     <h2>Termos de uso</h2>
     <ul>
-      <li>O site é gratuito. As explicações e os exercícios são de autoria de Rodrigo de Paula; não os copie para outros sites ou materiais sem autorização.</li>
+      <li>O site é destinado a maiores de 18 anos.</li>
+      <li>O site é gratuito. As explicações e os exercícios são de autoria do responsável pelo site; não os copie para outros sites ou materiais sem autorização.</li>
       <li><b>Guarde o seu código.</b> Ele é a única forma de recuperar o progresso, porque o site não tem contas. Quem tiver o código vê e altera o progresso; não o compartilhe.</li>
       <li>Em computadores compartilhados, toque em Sair ao terminar.</li>
       <li>Os exercícios podem ser revisados e corrigidos. Quando um exercício muda, as respostas antigas dele são apagadas, mas a sua melhor nota é mantida.</li>
