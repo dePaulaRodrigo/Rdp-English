@@ -100,12 +100,12 @@ en:`
         {q:"Please ___ your phones during the movie.", o:["turn off","to turn off","you turn off"], a:0, sub:"affirmative",
          why:{pt:"Please + imperativo: verbo na forma base.", en:"Please + imperative: base form."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — imperative, let's or could you?", type:"mc", reveal:"end",
+    { id:"mc-hard", rev:1, title:"Multiple choice — imperative, let's or could you?", type:"mc", reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
-        {q:"\"Não fique triste.\" → ___ sad.", o:["Don't be","Don't","Not be"], a:0, sub:"negative",
+        {q:"\"Não fique triste.\" → ___ sad.", o:["Don't be","Don't","Not to be"], a:0, sub:"negative",
          why:{pt:"Don't + be + adjetivo.", en:"Don't + be + adjective."}},
-        {q:"\"Vamos!\" (para os amigos, saindo de casa) → ___", o:["Let's go!","We go!","Go we!"], a:0, sub:"let's",
+        {q:"\"Vamos!\" (para os amigos, saindo de casa) → ___", o:["Let's go!","We go!","Let's to go!"], a:0, sub:"let's",
          why:{pt:"Vamos (convite) = let's.", en:"Vamos (invitation) = let's."}},
         {q:"(a um desconhecido, na rua) \"___ tell me where the station is?\"", o:["Could you","Tell","You tell"], a:0, sub:"politeness",
          why:{pt:"Pedido a um desconhecido: could you…? soa mais educado que o imperativo.", en:"A request to a stranger: could you…? sounds more polite than the imperative."}},
@@ -113,7 +113,7 @@ en:`
          why:{pt:"Manuais usam o imperativo.", en:"Manuals use the imperative."}},
         {q:"It's late. ___ make too much noise. The baby is sleeping.", o:["Let's not","Let's don't","Don't let"], a:0, sub:"let's",
          why:{pt:"Negativa de let's: let's not.", en:"Negative of let's: let's not."}},
-        {q:"\"Não esqueça o guarda-chuva!\" → ___ your umbrella!", o:["Don't forget","No forget","Not forget"], a:0, sub:"negative",
+        {q:"\"Não esqueça o guarda-chuva!\" → ___ your umbrella!", o:["Don't forget","No forget","Don't to forget"], a:0, sub:"negative",
          why:{pt:"Negativa: don't + verbo.", en:"Negative: don't + verb."}},
         {q:"\"Please, do sit down!\" Here, do ___.", o:["makes the invitation stronger","makes it negative","is a mistake"], a:0, sub:"emphatic",
          why:{pt:"Do antes do imperativo dá ênfase, num convite caloroso.", en:"Do before the imperative adds emphasis, in a warm invitation."}},
@@ -121,7 +121,7 @@ en:`
          why:{pt:"Plano já decidido é futuro (going to), não sugestão.", en:"A decided plan is future (going to), not a suggestion."}},
         {q:"___ quiet, please! The exam has started.", o:["Be","Being","You be"], a:0, sub:"affirmative",
          why:{pt:"Imperativo de To Be: be.", en:"Imperative of To Be: be."}},
-        {q:"\"I'm so nervous about the interview.\" — \"___. You'll do great!\"", o:["Don't worry","No worry","Not worry"], a:0, sub:"negative",
+        {q:"\"I'm so nervous about the interview.\" — \"___. You'll do great!\"", o:["Don't worry","No worry","Don't to worry"], a:0, sub:"negative",
          why:{pt:"Negativa: don't + verbo.", en:"Negative: don't + verb."}}
       ]},
     { id:"dialogue-medium", title:"Dialogue: Grandma's Cake", type:"gap", layout:"dialogue",

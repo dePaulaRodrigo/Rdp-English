@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,7 +121,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Trust in referees became harder to sustain because ___.",
-          o:["viewers could examine incidents in detail","referees got older","matches got longer"],
+          o:["viewers could examine incidents in detail","referees were getting older and slower every season","matches got longer"],
           a:0,
           why:{pt:"O público podia examinar os lances em detalhe.", en:"Viewers could examine incidents in detail."}
         },
@@ -133,13 +133,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"VAR may intervene in ___ categories of decision.",
-          o:["four","two","all"],
+          o:["four","only two, goals and red cards,","all"],
           a:0,
           why:{pt:"Quatro.", en:"Four."}
         },
         {
           q:"Subjective judgements typically lead the referee to ___.",
-          o:["view the footage on a pitch-side screen","ask the captains","restart the game"],
+          o:["view the footage on a pitch-side screen","ask both captains what they think happened","restart the game"],
           a:0,
           why:{pt:"Ver as imagens na tela à beira do campo.", en:"View the footage pitch-side."}
         },

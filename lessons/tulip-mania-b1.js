@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -240,13 +240,13 @@ Answer: unfair`
         },
         {
           q:"Winter trading was risky because buyers ___.",
-          o:["could not see the bulbs they were buying","had to pay for the bulbs in gold coins","had to travel to the Ottoman Empire"],
+          o:["could not see the bulbs they were buying","had to pay for the bulbs in gold coins brought from the Indies","had to travel abroad"],
           a:0,
           why:{pt:"Não podiam ver os bulbos.", en:"They could not see the bulbs."}
         },
         {
           q:"Goldgar's research suggests that the crash ___.",
-          o:["mostly affected a small wealthy group","destroyed the whole Dutch economy","never really happened at all"],
+          o:["mostly affected a small wealthy group","destroyed the whole Dutch economy for many decades","never happened"],
           a:0,
           why:{pt:"Afetou sobretudo um pequeno grupo rico.", en:"It mostly affected a small wealthy group."}
         },

@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -128,13 +128,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Wordle is presented as ___ to prevailing assumptions.",
-          o:["a counterexample","a confirmation","irrelevant"],
+          o:["a counterexample","a confirmation of what most game designers believe","irrelevant"],
           a:0,
           why:{pt:"Um contraexemplo.", en:"A counterexample."}
         },
         {
           q:"Shah's curation was essential to the game's ___.",
-          o:["sense of fairness","difficulty","advertising"],
+          o:["sense of fairness","difficulty for the most experienced players","ads"],
           a:0,
           why:{pt:"Senso de justiça.", en:"Sense of fairness."}
         },
@@ -146,7 +146,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Wardle sold the game partly because he ___.",
-          o:["did not want it to become a full-time job","needed to pay debts","was asked by Google"],
+          o:["did not want it to become a full-time job","needed money to pay debts from his earlier projects","Google asked"],
           a:0,
           why:{pt:"Não queria que virasse emprego integral.", en:"Did not want a full-time job."}
         },

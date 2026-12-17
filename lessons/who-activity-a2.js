@@ -102,7 +102,7 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -115,19 +115,19 @@ Do not change my ideas. My text:
         },
         {
           q:"Adults should do ___ of moderate activity a week.",
-          o:["150 to 300 minutes","15 to 30 minutes","1,500 minutes"],
+          o:["150 to 300 minutes","15 to 30 minutes, once or twice a week","1,500 minutes"],
           a:0,
           why:{pt:"150 a 300 minutos.", en:"150 to 300 minutes."}
         },
         {
           q:"During moderate activity, you ___.",
-          o:["breathe faster but can still talk","cannot talk at all","sit still"],
+          o:["breathe faster but can still talk","cannot talk at all because you are out of breath","sit still"],
           a:0,
           why:{pt:"Respira mais rápido, mas ainda consegue falar.", en:"Breathe faster but can still talk."}
         },
         {
           q:"\"Every move counts\" means that ___.",
-          o:["everyday activities also help","only sports count","you must go to a gym"],
+          o:["everyday activities also help","only sports with a team or a coach count","you need a gym"],
           a:0,
           why:{pt:"Atividades do dia a dia também ajudam.", en:"Everyday activities also help."}
         },

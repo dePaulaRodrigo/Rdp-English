@@ -103,26 +103,26 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Before VAR, fans could see mistakes on TV, but the referee ___.",
-          o:["could not change the decision","stopped the game","watched the replays"],
+          o:["could not change the decision","stopped the game to watch the replay on a big screen","watched replays"],
           a:0,
           why:{pt:"Não podia mudar a decisão.", en:"Could not change the decision."}
         },
         {
           q:"The VAR team tells the referee about a mistake ___.",
-          o:["through an earpiece","with a flag","after the game"],
+          o:["through an earpiece","by raising a flag on the side of the pitch","after the game"],
           a:0,
           why:{pt:"Por um ponto eletrônico.", en:"Through an earpiece."}
         },
         {
           q:"VAR can help in ___ situations.",
-          o:["four","two","ten"],
+          o:["four","only two","ten or more different"],
           a:0,
           why:{pt:"Quatro.", en:"Four."}
         },

@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,13 +118,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the 2020 guidelines' quantitative core was ___.",
-          o:["largely continuous with 2010","completely new","much stricter than before"],
+          o:["largely continuous with 2010","completely new and based on different evidence","much stricter"],
           a:0,
           why:{pt:"Em grande parte contínuo com 2010.", en:"Largely continuous with 2010."}
         },
         {
           q:"The substantive revision was ___.",
-          o:["dropping the ten-minute bout requirement","doubling the number of weekly minutes","setting a strict limit on sitting"],
+          o:["dropping the ten-minute bout requirement","doubling the number of weekly minutes for all adults","limiting sitting"],
           a:0,
           why:{pt:"Abandonar a exigência de sessões de dez minutos.", en:"Dropping the ten-minute requirement."}
         },
@@ -136,7 +136,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"On sedentary behaviour, the WHO candidly admitted that ___.",
-          o:["no safe threshold could yet be quantified","sitting is harmless for most adults","the evidence on sitting was complete"],
+          o:["no safe threshold could yet be quantified","sitting is harmless for most adults who exercise regularly","the data were complete"],
           a:0,
           why:{pt:"Ainda não era possível quantificar um limite seguro.", en:"No safe threshold could yet be quantified."}
         },

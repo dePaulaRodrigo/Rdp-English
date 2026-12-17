@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,13 +119,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Many fear Venice is becoming ___.",
-          o:["a stage set rather than a community","a modern city","an industrial area"],
+          o:["a stage set rather than a community","a modern city full of offices and new apartment buildings","an industrial area"],
           a:0,
           why:{pt:"Um cenário, não uma comunidade.", en:"A stage set rather than a community."}
         },
         {
           q:"Overnight guests were exempt because they ___.",
-          o:["already pay a hotel tax","are always residents","arrive by cruise ship"],
+          o:["already pay a hotel tax","are always residents of the Veneto region","come by ship"],
           a:0,
           why:{pt:"Já pagam taxa de hotel.", en:"They already pay a hotel tax."}
         },
@@ -137,7 +137,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Sceptics compared the fee to ___.",
-          o:["the price of a coffee","a hotel night","a train ticket"],
+          o:["the price of a coffee","one night in a cheap hotel near the station","a train ticket"],
           a:0,
           why:{pt:"O preço de um café.", en:"The price of a coffee."}
         },

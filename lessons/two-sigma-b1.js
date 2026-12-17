@@ -216,7 +216,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -227,19 +227,19 @@ Answer: unfair`
       items:[
         {
           q:"The difference between mastery learning and tutoring results suggests that ___.",
-          o:["individual attention adds even more","regular tests do not help learning","large classes give better results"],
+          o:["individual attention adds even more","regular tests do not really help students learn the material","big classes win"],
           a:0,
           why:{pt:"A atenção individual acrescenta ainda mais.", en:"Individual attention adds more."}
         },
         {
           q:"Bloom believed low results in normal classes were mainly due to ___.",
-          o:["the teaching conditions, not students' ability","students who did not work hard enough","poor textbooks and nothing else"],
+          o:["the teaching conditions, not students' ability","students who did not work hard enough at home or at school","bad books"],
           a:0,
           why:{pt:"Às condições de ensino.", en:"Teaching conditions."}
         },
         {
           q:"AI companies like Bloom's article because ___.",
-          o:["it promises huge gains from personal tutoring","it strongly criticizes the use of technology","it is short and easy for anyone to read"],
+          o:["it promises huge gains from personal tutoring","it strongly criticizes the use of technology in schools and universities","it is short"],
           a:0,
           why:{pt:"Promete grandes ganhos com tutoria individual.", en:"It promises big gains from tutoring."}
         },

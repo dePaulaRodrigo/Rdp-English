@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -230,7 +230,7 @@ Answer: unfair`
       items:[
         {
           q:"Eratosthenes's method needed the measurements to be taken ___.",
-          o:["at the same moment in both places","on different days","at night"],
+          o:["at the same moment in both places","on different days of the same summer","at night"],
           a:0,
           why:{pt:"No mesmo momento nos dois lugares.", en:"At the same moment."}
         },
@@ -242,7 +242,7 @@ Answer: unfair`
         },
         {
           q:"The story shows that good science can ___.",
-          o:["use simple tools and clever reasoning","only happen with expensive machines","ignore measurements"],
+          o:["use simple tools and clever reasoning","only happen with expensive machines and large teams","ignore measurements"],
           a:0,
           why:{pt:"Usar ferramentas simples e bom raciocínio.", en:"Use simple tools and reasoning."}
         },

@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,19 +118,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"About 90% of tutored students reached a level attained by ___ of the control class.",
-          o:["only the top 20%","the bottom 20%","everyone"],
+          o:["only the top 20%","the bottom 20% of students in the conventional class","everyone"],
           a:0,
           why:{pt:"Só os 20% melhores.", en:"Only the top 20%."}
         },
         {
           q:"Bloom suggested that group instruction might approach tutoring by ___.",
-          o:["combining several smaller improvements","eliminating tests","increasing class size"],
+          o:["combining several smaller improvements","eliminating tests and grades from the classroom completely","bigger classes"],
           a:0,
           why:{pt:"Combinando várias melhorias menores.", en:"Combining smaller improvements."}
         },
         {
           q:"One limitation is that the tutoring condition ___.",
-          o:["also included mastery learning","had no tests","used AI"],
+          o:["also included mastery learning","had no tests of any kind during the whole course","used AI"],
           a:0,
           why:{pt:"Também incluía mastery learning.", en:"Also included mastery learning."}
         },

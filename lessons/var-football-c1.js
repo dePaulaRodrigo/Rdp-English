@@ -109,7 +109,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -120,13 +120,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author suggests that football's drama partly came from ___.",
-          o:["referees' fallibility","expensive players","large stadiums"],
+          o:["referees' fallibility","the high salaries of the best players in the world","big stadiums"],
           a:0,
           why:{pt:"Da falibilidade dos árbitros.", en:"Referees' fallibility."}
         },
         {
           q:"The old 'settlement' became untenable because ___.",
-          o:["audiences could dissect every incident","referees refused to work","rules became simpler"],
+          o:["audiences could dissect every incident","referees refused to work without help from video","rules got simpler"],
           a:0,
           why:{pt:"O público podia dissecar cada lance.", en:"Audiences could dissect every incident."}
         },
@@ -138,7 +138,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Requiring the referee to review footage preserves the principle that ___.",
-          o:["the on-field official keeps final authority","VAR decides everything","players can appeal"],
+          o:["the on-field official keeps final authority","the video team in another room decides everything","players can appeal"],
           a:0,
           why:{pt:"O árbitro de campo mantém a autoridade final.", en:"The on-field official keeps final authority."}
         },
@@ -150,7 +150,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author concludes that VAR ___.",
-          o:["narrowed errors without delivering certainty","failed completely","made football perfect"],
+          o:["narrowed errors without delivering certainty","failed completely and should now be abandoned by the leagues","made football perfect"],
           a:0,
           why:{pt:"Reduziu erros sem trazer certeza.", en:"Narrowed errors without certainty."}
         }

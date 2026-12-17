@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,13 +122,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Most successful smartphone games, according to the author, ___.",
-          o:["are designed to keep players engaged endlessly","offer only one short puzzle each day","avoid sending notifications to players"],
+          o:["are designed to keep players engaged endlessly","offer only one short puzzle each day to every player in the world","avoid notifications"],
           a:0,
           why:{pt:"São feitos para prender os jogadores sem fim.", en:"Are designed to keep players engaged endlessly."}
         },
         {
           q:"Shah filtered out obscure words to ___.",
-          o:["keep the challenge fair","make the game harder","save time for Wardle"],
+          o:["keep the challenge fair","make the game harder for experienced players of word games","save time"],
           a:0,
           why:{pt:"Manter o desafio justo.", en:"Keep the challenge fair."}
         },
@@ -140,7 +140,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Wardle declined to ___.",
-          o:["add ads or harvest data","sell the game","release it publicly"],
+          o:["add ads or harvest data","sell the game to a large company for a lot of money","release it"],
           a:0,
           why:{pt:"Adicionar anúncios ou coletar dados.", en:"Add ads or harvest data."}
         },

@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,13 +118,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the backdrop to the guidelines was \"apt\" because ___.",
-          o:["people were moving less during lockdowns","gyms had just reopened across the world","the WHO was celebrating an anniversary"],
+          o:["people were moving less during lockdowns","gyms had just reopened across the world after the first wave","an anniversary"],
           a:0,
           why:{pt:"As pessoas se mexiam menos nos confinamentos.", en:"People were moving less during lockdowns."}
         },
         {
           q:"The ten-minute rule was dropped because ___.",
-          o:["shorter episodes also bring benefits","most people disliked the rule","the rule was far too easy to follow"],
+          o:["shorter episodes also bring benefits","most people disliked the rule and did not follow it","it was too easy"],
           a:0,
           why:{pt:"Episódios mais curtos também trazem benefícios.", en:"Shorter episodes also bring benefits."}
         },
@@ -136,7 +136,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Regarding sitting time, the evidence ___.",
-          o:["could not yet specify a safe threshold","showed that sitting is not harmful","set a daily limit of two hours"],
+          o:["could not yet specify a safe threshold","showed that sitting for many hours each day is not harmful","set a limit"],
           a:0,
           why:{pt:"Ainda não permitia definir um limite seguro.", en:"Could not yet specify a threshold."}
         },
