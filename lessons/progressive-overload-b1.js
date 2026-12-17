@@ -102,26 +102,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Milo of Croton was a famous ___.",
-          o:["wrestler","doctor","farmer"],
+          o:["wrestler","doctor","farmer who raised cattle"],
           a:0,
           why:{pt:"Lutador.", en:"Wrestler."}
         },
         {
           q:"Many doctors in the 20th century believed heavy lifting ___.",
-          o:["was bad for the heart","was the best therapy","was only for women"],
+          o:["was bad for the heart","was the best therapy for any kind of injury","was for women"],
           a:0,
           why:{pt:"Fazia mal ao coração.", en:"Was bad for the heart."}
         },
         {
           q:"DeLorme trusted weight training because ___.",
-          o:["it had helped him recover as a boy","the army ordered it","he was a wrestler"],
+          o:["it had helped him recover as a boy","the army ordered every doctor to use it","he wrestled"],
           a:0,
           why:{pt:"Ajudou-o a se recuperar quando menino.", en:"It helped him recover as a boy."}
         },

@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,19 +124,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Before DeLorme, weightlifting was mainly associated with ___.",
-          o:["circus strongmen and enthusiasts","doctors and other clinicians","Olympic champions"],
+          o:["circus strongmen and enthusiasts","doctors and other clinicians working in hospitals","champions"],
           a:0,
           why:{pt:"Fortões de circo e entusiastas.", en:"Circus strongmen and enthusiasts."}
         },
         {
           q:"DeLorme's results were important because they showed ___.",
-          o:["faster recovery and measurable gains in strength","that heavy lifting damaged the heart","that rest was not needed between sessions"],
+          o:["faster recovery and measurable gains in strength","that heavy lifting damaged the heart of most patients over time","no rest needed"],
           a:0,
           why:{pt:"Recuperação mais rápida e ganhos mensuráveis.", en:"Faster recovery and measurable gains."}
         },
         {
           q:"DeLorme's conceptual contribution included ___.",
-          o:["distinguishing strength from endurance","inventing the modern barbell","doing without measurement"],
+          o:["distinguishing strength from endurance","inventing the modern barbell used in gyms around the world","no measuring"],
           a:0,
           why:{pt:"Distinguir força de resistência.", en:"Distinguishing strength from endurance."}
         },

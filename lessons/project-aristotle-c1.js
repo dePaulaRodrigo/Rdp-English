@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,19 +122,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author finds the study instructive because it ___.",
-          o:["failed to confirm its own starting assumption","proved talent is all that matters","used very little data"],
+          o:["failed to confirm its own starting assumption","proved that talent is all that matters in a successful team","used little data"],
           a:0,
           why:{pt:"Não confirmou a própria premissa.", en:"It failed to confirm its starting assumption."}
         },
         {
           q:"The variables studied included ___.",
-          o:["tenure and social ties","salaries only","office locations only"],
+          o:["tenure and social ties","salaries and bonuses, but nothing about relationships","offices only"],
           a:0,
           why:{pt:"Tempo de casa e laços sociais.", en:"Tenure and social ties."}
         },
         {
           q:"\"Group norms\" are defined as ___.",
-          o:["tacit conventions governing behavior","written company rules","performance targets"],
+          o:["tacit conventions governing behavior","written company rules that every employee must sign","targets"],
           a:0,
           why:{pt:"Convenções tácitas.", en:"Tacit conventions."}
         },
@@ -150,7 +150,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to Edmondson, productive environments combine ___.",
-          o:["high safety with high standards","comfort with low pressure","conflict with fear"],
+          o:["high safety with high standards","comfort and very low pressure to perform","conflict and fear"],
           a:0,
           why:{pt:"Alta segurança com altos padrões.", en:"High safety with high standards."}
         },

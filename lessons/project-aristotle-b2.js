@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,19 +121,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Google's initial assumption was that great teams were ___.",
-          o:["collections of great individuals","teams with strong norms","small teams"],
+          o:["collections of great individuals","teams with strong norms about how members treat each other","small teams"],
           a:0,
           why:{pt:"Coleções de grandes indivíduos.", en:"Collections of great individuals."}
         },
         {
           q:"\"The data stubbornly refused to cooperate\" means that ___.",
-          o:["the expected patterns did not appear","the data was lost","employees refused interviews"],
+          o:["the expected patterns did not appear","the data was lost after the computers in the office broke","people refused"],
           a:0,
           why:{pt:"Os padrões esperados não apareceram.", en:"The expected patterns did not appear."}
         },
         {
           q:"Group norms are described as ___.",
-          o:["unwritten rules of interaction","official company policies","salary rules"],
+          o:["unwritten rules of interaction","official company policies written by the HR department","pay rules"],
           a:0,
           why:{pt:"Regras não escritas de interação.", en:"Unwritten rules of interaction."}
         },

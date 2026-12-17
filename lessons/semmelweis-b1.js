@@ -92,7 +92,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -105,13 +105,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Some women begged ___.",
-          o:["not to go to the First Clinic","to be seen by a doctor","to give birth at home"],
+          o:["not to go to the First Clinic","to be seen by a doctor instead of a midwife","to go home"],
           a:0,
           why:{pt:"Elas imploravam para não ir para a Primeira Clínica.", en:"They begged not to be sent to the First Clinic."}
         },
         {
           q:"Kolletschka died after he ___.",
-          o:["cut his finger during an autopsy","examined a sick mother","drank dirty water"],
+          o:["cut his finger during an autopsy","examined a mother who had a high fever","drank water"],
           a:0,
           why:{
             pt:"Ele se cortou numa necropsia e teve sintomas parecidos com os das mães.",
@@ -120,7 +120,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"By 1848, mortality in the First Clinic was ___.",
-          o:["about the same as in the Second Clinic","even higher than in previous years","zero for the first time"],
+          o:["about the same as in the Second Clinic","even higher than in any of the previous years","zero"],
           a:0,
           why:{pt:"As taxas das duas clínicas ficaram parecidas.", en:"The two clinics had similar rates."}
         },

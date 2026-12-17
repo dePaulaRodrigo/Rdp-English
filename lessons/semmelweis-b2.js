@@ -96,7 +96,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -107,11 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the problem had a \"curious geography\" because ___.",
-          o:[
-            "mortality depended on which clinic a woman entered",
-            "most patients came from other countries",
-            "the clinics were in different cities"
-          ],
+          o:["mortality depended on which clinic a woman entered","most patients came from other countries far from Vienna","different cities"],
           a:0,
           why:{
             pt:"A diferença entre as duas clínicas do mesmo hospital é o ponto.",
@@ -120,13 +116,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Semmelweis approached the problem \"almost like an epidemiologist\" because he ___.",
-          o:["compared data and eliminated hypotheses","studied germs under a microscope","interviewed the midwives"],
+          o:["compared data and eliminated hypotheses","studied germs under a microscope in his laboratory","asked midwives"],
           a:0,
           why:{pt:"Ele comparou taxas e descartou explicações uma a uma.", en:"He compared rates and ruled out explanations one by one."}
         },
         {
           q:"Kolletschka's death mattered because ___.",
-          o:["his illness resembled puerperal fever","he was Semmelweis's superior","it happened in the Second Clinic"],
+          o:["his illness resembled puerperal fever","he was Semmelweis's superior and his closest friend at the hospital","it was in the Second Clinic"],
           a:0,
           why:{pt:"A doença do colega era muito parecida com a das mães.", en:"His illness was strikingly similar to the mothers'."}
         },

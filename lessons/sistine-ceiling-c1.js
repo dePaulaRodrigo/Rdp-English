@@ -113,7 +113,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,13 +124,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author reminds us that the ceiling was, first of all, ___.",
-          o:["a commission shaped by patron and function","a personal project of Michelangelo's","a private gift to the Pope"],
+          o:["a commission shaped by patron and function","a personal project that Michelangelo planned for many years","a gift"],
           a:0,
           why:{pt:"Uma encomenda.", en:"A commission."}
         },
         {
           q:"The wall cycles presented the Old Law and the New as ___.",
-          o:["stages of one providential history","opposites in constant conflict","unrelated stories"],
+          o:["stages of one providential history","opposites in constant conflict with each other","unrelated"],
           a:0,
           why:{pt:"Etapas de uma só história providencial.", en:"Stages of one history."}
         },
@@ -142,7 +142,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Regarding the theological programme, most scholars assume ___.",
-          o:["some collaboration with theologians","Michelangelo invented it alone","the Pope designed it"],
+          o:["some collaboration with theologians","Michelangelo invented it completely on his own","the Pope did it"],
           a:0,
           why:{pt:"Alguma colaboração.", en:"Some collaboration."}
         },

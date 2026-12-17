@@ -107,32 +107,32 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Richard III died ___.",
-          o:["in a battle in 1485","in his bed in 1585","in London in 2012"],
+          o:["in a battle in 1485","in his own bed in London in 1585","in 2012"],
           a:0,
           why:{pt:"Numa batalha em 1485.", en:"In a battle in 1485."}
         },
         {
           q:"Nobody knew where his body was because ___.",
-          o:["the church was destroyed","he was buried at sea","he was never buried"],
+          o:["the church was destroyed","he was buried at sea far from the coast","he was never buried"],
           a:0,
           why:{pt:"A igreja foi destruída.", en:"The church was destroyed."}
         },
         {
           q:"The archaeologists dug under ___.",
-          o:["a car park","a castle","a river"],
+          o:["a car park","an old castle on a hill outside the city","a river"],
           a:0,
           why:{pt:"Um estacionamento.", en:"A car park."}
         },
         {
           q:"The skeleton had ___.",
-          o:["a curved back and wounds","no skull","a crown"],
+          o:["a curved back and wounds","no skull","a gold crown on its head"],
           a:0,
           why:{pt:"As costas curvadas e ferimentos.", en:"A curved back and wounds."}
         },

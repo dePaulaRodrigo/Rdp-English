@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,19 +122,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"After the friary was demolished, ___.",
-          o:["its site disappeared under later buildings","it became a cathedral","the king's body was moved to London"],
+          o:["its site disappeared under later buildings","it became a cathedral","the king's body was moved to Westminster Abbey in London"],
           a:0,
           why:{pt:"O local desapareceu sob construções posteriores.", en:"Its site disappeared under later buildings."}
         },
         {
           q:"Tudor chroniclers and Shakespeare portrayed Richard as ___.",
-          o:["a deformed tyrant","a hero","a scholar"],
+          o:["a deformed tyrant","a hero who loved his people","a scholar"],
           a:0,
           why:{pt:"Um tirano deformado.", en:"A deformed tyrant."}
         },
         {
           q:"The search owed much to ___.",
-          o:["the persistence of the Richard III Society","a government order","luck alone"],
+          o:["the persistence of the Richard III Society","an official order from the British government","luck"],
           a:0,
           why:{pt:"A persistência da Sociedade Ricardo III.", en:"The Richard III Society's persistence."}
         },

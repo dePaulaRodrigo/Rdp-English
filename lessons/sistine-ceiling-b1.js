@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,19 +238,19 @@ Answer: unfair`
       items:[
         {
           q:"Michelangelo's reluctance is surprising because ___.",
-          o:["the result became one of the most famous artworks ever","he had always preferred painting to sculpture","the Pope offered him a very large payment"],
+          o:["the result became one of the most famous artworks ever","he had always preferred painting to sculpture and said so openly","he was paid well"],
           a:0,
           why:{pt:"O resultado se tornou uma das obras mais famosas.", en:"The result became world-famous."}
         },
         {
           q:"Fresco requires speed because ___.",
-          o:["the plaster dries quickly","pigments are expensive","the chapel closes early"],
+          o:["the plaster dries quickly","the pigments were very expensive and hard to find in Rome","the chapel closes"],
           a:0,
           why:{pt:"O reboco seca rápido.", en:"The plaster dries quickly."}
         },
         {
           q:"The myth of painting on his back may come from ___.",
-          o:["imagining the difficulty of painting a ceiling","the words of Michelangelo's own poem","letters written by Pope Julius II"],
+          o:["imagining the difficulty of painting a ceiling","the words of Michelangelo's own humorous poem about the work","papal letters"],
           a:0,
           why:{pt:"Imaginar a dificuldade de pintar um teto.", en:"Imagining the difficulty."}
         },

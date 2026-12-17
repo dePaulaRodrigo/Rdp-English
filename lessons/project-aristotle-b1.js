@@ -110,20 +110,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The project was named after Aristotle because of the idea that ___.",
-          o:["the whole can be greater than its parts","data should guide every decision","philosophy can be useful at work"],
+          o:["the whole can be greater than its parts","data should guide every single decision in a company","philosophy helps"],
           a:0,
           why:{pt:"O todo pode ser maior que a soma das partes.", en:"The whole can be greater than its parts."}
         },
         {
           q:"The researchers expected success to depend on ___.",
-          o:["the combination of people","psychological safety","the size of salaries"],
+          o:["the combination of people","psychological safety within each group","salaries"],
           a:0,
           why:{pt:"A combinação de pessoas.", en:"The combination of people."}
         },
@@ -135,7 +135,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Psychological safety means people are not afraid to ___.",
-          o:["admit mistakes or ask questions","leave work early on Fridays","ask for a higher salary"],
+          o:["admit mistakes or ask questions","leave work early on Fridays without asking their manager","ask for more"],
           a:0,
           why:{pt:"Admitir erros ou fazer perguntas.", en:"Admit mistakes or ask questions."}
         },

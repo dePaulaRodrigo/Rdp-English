@@ -113,7 +113,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,7 +124,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The chapel walls had frescoes of the lives of ___.",
-          o:["Moses and Christ","the popes","Roman emperors"],
+          o:["Moses and Christ","the popes who had lived in Rome before Sixtus IV","emperors"],
           a:0,
           why:{pt:"Moisés e Cristo.", en:"Moses and Christ."}
         },
@@ -136,13 +136,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"A giornata was ___.",
-          o:["one day's section of fresco","a type of pigment","a scaffold"],
+          o:["one day's section of fresco","a type of pigment made from crushed stone","a scaffold"],
           a:0,
           why:{pt:"A parte de afresco de um dia.", en:"One day's section."}
         },
         {
           q:"The image of Michelangelo lying on his back comes mainly from ___.",
-          o:["twentieth-century cinema","his sonnet","Vatican records"],
+          o:["twentieth-century cinema","his sonnet about painting the ceiling","Vatican records"],
           a:0,
           why:{pt:"Do cinema do século XX.", en:"20th-century cinema."}
         },

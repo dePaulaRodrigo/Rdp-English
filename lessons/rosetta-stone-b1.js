@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -232,13 +232,13 @@ Answer: unfair`
         },
         {
           q:"Copies circulating in Europe meant that ___.",
-          o:["scholars could study the text without the stone","the stone itself had been lost at sea","only British scholars could study it"],
+          o:["scholars could study the text without the stone","the stone itself had been lost at sea on its way to Britain","only Britain had it"],
           a:0,
           why:{pt:"Podiam estudar sem a pedra.", en:"Scholars could study without the stone."}
         },
         {
           q:"Coptic helped Champollion because it was ___.",
-          o:["a late form of the Egyptian language","almost the same language as Greek","a secret code used by priests"],
+          o:["a late form of the Egyptian language","almost exactly the same language as ancient Greek","a code"],
           a:0,
           why:{pt:"Forma tardia do egípcio.", en:"A late form of Egyptian."}
         },
