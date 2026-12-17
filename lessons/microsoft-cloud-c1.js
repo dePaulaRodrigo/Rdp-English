@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,7 +121,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Microsoft's case is instructive because it shows an incumbent ___.",
-          o:["changing before decline became irreversible","being destroyed by a challenger","refusing to change"],
+          o:["changing before decline became irreversible","being destroyed by a smaller challenger that moved faster","refusing to change"],
           a:0,
           why:{pt:"Mudando antes do declínio irreversível.", en:"Changing before irreversible decline."}
         },
@@ -133,13 +133,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Writing off the Nokia business is described as ___.",
-          o:["accepting sunk costs","a new investment","a legal obligation"],
+          o:["accepting sunk costs","a new investment in phones and tablets","a legal obligation"],
           a:0,
           why:{pt:"Reconhecer custos irrecuperáveis.", en:"Acknowledging sunk costs."}
         },
         {
           q:"Subscriptions aligned incentives with ___.",
-          o:["continuous product improvement","one-off launches","lower prices"],
+          o:["continuous product improvement","one-off launches of a new version every few years","lower prices"],
           a:0,
           why:{pt:"Melhoria contínua do produto.", en:"Continuous improvement."}
         },

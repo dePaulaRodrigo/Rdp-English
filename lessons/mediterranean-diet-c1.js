@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,25 +121,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the Mediterranean diet is both ___.",
-          o:["a cultural tradition and a research construct","a medicine and a sport","a recipe book and a law"],
+          o:["a cultural tradition and a research construct","a medicine and a sport","a recipe book and a law protected by the European Union"],
           a:0,
           why:{pt:"Tradição cultural e construto de pesquisa.", en:"A tradition and a research construct."}
         },
         {
           q:"Regarding Keys's broader claims about dietary fat, the text says they ___.",
-          o:["have been fiercely contested","are universally accepted","were never published"],
+          o:["have been fiercely contested","are universally accepted by nutrition scientists today","were never published"],
           a:0,
           why:{pt:"Foram fortemente contestadas.", en:"Have been fiercely contested."}
         },
         {
           q:"Carlisle's analysis looked for ___.",
-          o:["baseline distributions unlikely under real randomization","plagiarism","wrong recipes"],
+          o:["baseline distributions unlikely under real randomization","plagiarism copied from earlier Spanish and Italian studies","wrong recipes"],
           a:0,
           why:{pt:"Distribuições iniciais improváveis.", en:"Improbable baseline distributions."}
         },
         {
           q:"The revised article reframed some findings as ___.",
-          o:["more guarded and associational","stronger than before","completely false"],
+          o:["more guarded and associational","stronger and more certain than in the original article","completely false"],
           a:0,
           why:{pt:"Mais cautelosos e associativos.", en:"More guarded and associational."}
         },

@@ -218,7 +218,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -229,17 +229,13 @@ Answer: unfair`
       items:[
         {
           q:"Being able to issue invoices matters because ___.",
-          o:[
-            "it allows MEIs to sell to companies and the government",
-            "it makes taxes higher",
-            "it is required to open a bank account"
-          ],
+          o:["it allows MEIs to sell to companies and the government","it makes the taxes paid by each microentrepreneur much higher","it opens bank accounts"],
           a:0,
           why:{pt:"Permite vender a empresas e ao governo.", en:"It allows them to sell to companies and the government."}
         },
         {
           q:"The low monthly payment suggests that the government's main goal was ___.",
-          o:["to bring people into the formal system","to raise a lot of tax money","to reduce the number of companies"],
+          o:["to bring people into the formal system","to raise a large amount of tax money from small businesses","to reduce companies"],
           a:0,
           why:{pt:"Formalizar, não arrecadar muito.", en:"To formalize, not to collect much tax."}
         },

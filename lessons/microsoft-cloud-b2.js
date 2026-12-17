@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,19 +118,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the first sentence, incumbents usually fail because ___.",
-          o:["their profits blind them to market changes","they suddenly stop making any money","they grow too fast to manage well"],
+          o:["their profits blind them to market changes","they suddenly stop making any money at all from their products","they grow too fast"],
           a:0,
           why:{pt:"Os lucros os cegam para as mudanças.", en:"Profits blind them to change."}
         },
         {
           q:"Releasing Office on iOS and Android meant accepting that ___.",
-          o:["Microsoft no longer controlled customers' devices","Windows would soon stop being sold to customers","Office would be given away free on phones"],
+          o:["Microsoft no longer controlled customers' devices","Windows would soon stop being sold to customers in most countries","Office would be free"],
           a:0,
           why:{pt:"A Microsoft não escolhia mais os aparelhos.", en:"Microsoft no longer chose the devices."}
         },
         {
           q:"Renaming \"Windows Azure\" signaled that ___.",
-          o:["the cloud was no longer tied to Windows","the Azure service was about to close","Linux could not be used on Azure"],
+          o:["the cloud was no longer tied to Windows","the Azure service was about to be closed down and replaced","Linux was banned"],
           a:0,
           why:{pt:"A nuvem não dependia mais do Windows.", en:"The cloud was no longer tied to Windows."}
         },

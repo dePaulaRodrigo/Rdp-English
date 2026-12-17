@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,19 +117,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Yunus's \"radical conclusion\" was that the poor ___.",
-          o:["were excluded by banking practices, not uncreditworthy","did not really need credit to improve their lives","should be encouraged to save rather than borrow"],
+          o:["were excluded by banking practices, not uncreditworthy","did not really need credit to improve their lives, only better jobs and schools","should save"],
           a:0,
           why:{pt:"Eram excluídos pelas práticas bancárias.", en:"They were excluded by banking practices."}
         },
         {
           q:"The phrase \"cause célèbre\" suggests that microfinance became ___.",
-          o:["widely celebrated and promoted","banned in several countries","quickly forgotten by donors"],
+          o:["widely celebrated and promoted","banned in several countries after a few years","forgotten"],
           a:0,
           why:{pt:"Amplamente celebrada.", en:"Widely celebrated."}
         },
         {
           q:"Crediamigo adapted the model to ___.",
-          o:["the urban informal economy of the Northeast","farming communities in rural Bangladesh","the needs of large Brazilian companies"],
+          o:["the urban informal economy of the Northeast","farming communities in rural Bangladesh and India","big firms"],
           a:0,
           why:{pt:"Economia informal urbana do Nordeste.", en:"The urban informal economy of the Northeast."}
         },
@@ -141,7 +141,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author's view is that the evidence ___.",
-          o:["undermines the grand claim, not the idea itself","proves that microcredit has no value at all","confirms nearly all of the early claims"],
+          o:["undermines the grand claim, not the idea itself","proves that microcredit has no value at all for any of the borrowers studied","confirms it"],
           a:0,
           why:{pt:"Mina a grande promessa, não a ideia.", en:"It undermines the grand claim, not the idea."}
         },

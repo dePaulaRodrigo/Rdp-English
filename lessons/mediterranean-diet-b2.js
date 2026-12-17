@@ -110,7 +110,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,7 +121,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Keys noticed low heart disease rates in Crete despite ___.",
-          o:["relatively modest incomes","high meat consumption","a cold climate"],
+          o:["relatively modest incomes","high meat consumption in every village","a cold climate"],
           a:0,
           why:{pt:"Rendas relativamente modestas.", en:"Relatively modest incomes."}
         },
@@ -133,13 +133,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Randomized nutrition trials are difficult because diets are ___.",
-          o:["hard to assign and maintain","too cheap","always identical"],
+          o:["hard to assign and maintain","too cheap to interest the companies that fund research","always the same"],
           a:0,
           why:{pt:"Difíceis de designar e manter.", en:"Hard to assign and maintain."}
         },
         {
           q:"The PREDIMED problems included ___.",
-          o:["whole clinics being assigned to diets at one site","invented data","the wrong journal"],
+          o:["whole clinics being assigned to diets at one site","invented data about thousands of participants","the wrong journal"],
           a:0,
           why:{pt:"Clínicas inteiras alocadas num local.", en:"Whole clinics assigned at one site."}
         },

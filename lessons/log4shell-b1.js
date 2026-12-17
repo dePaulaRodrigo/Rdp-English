@@ -214,7 +214,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -225,7 +225,7 @@ Answer: unfair`
       items:[
         {
           q:"The fact that the flaw was reported privately suggests that the researcher ___.",
-          o:["wanted to give the team time to fix it","wanted to attack companies","did not care"],
+          o:["wanted to give the team time to fix it","wanted to attack the companies that used Log4j","did not care"],
           a:0,
           why:{pt:"Para dar tempo de corrigir.", en:"To give time for a fix."}
         },
@@ -237,11 +237,7 @@ Answer: unfair`
         },
         {
           q:"\"A dependency of a dependency\" suggests that ___.",
-          o:[
-            "software is built from many layers of other software",
-            "Log4j was very large",
-            "Java is a dangerous language"
-          ],
+          o:["software is built from many layers of other software","Log4j was very large","the Java language is too dangerous to use in banks"],
           a:0,
           why:{pt:"Software é feito de camadas de outros softwares.", en:"Software is built in layers."}
         },

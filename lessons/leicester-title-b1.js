@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,7 +234,7 @@ Answer: unfair`
       items:[
         {
           q:"Comparing Leicester's odds with 'absurd events' suggests that the title seemed ___.",
-          o:["almost impossible","very likely","already decided"],
+          o:["almost impossible","very likely from the first weeks of the season","already decided"],
           a:0,
           why:{pt:"Quase impossível.", en:"Almost impossible."}
         },
@@ -246,7 +246,7 @@ Answer: unfair`
         },
         {
           q:"Buying Mahrez 'for a small fee' shows that Leicester ___.",
-          o:["recruited cleverly","had no scouts","spent a fortune"],
+          o:["recruited cleverly","had no scouts working in other countries","spent a fortune"],
           a:0,
           why:{pt:"Contratou com inteligência.", en:"Recruited cleverly."}
         },

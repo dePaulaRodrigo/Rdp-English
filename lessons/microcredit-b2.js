@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,25 +116,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The villagers in Jobra had been borrowing from moneylenders ___.",
-          o:["at extremely high rates","without interest","from commercial banks"],
+          o:["at extremely high rates","without paying any interest at all","from banks"],
           a:0,
           why:{pt:"A juros ruinosos.", en:"At ruinous rates."}
         },
         {
           q:"Joint liability means that ___.",
-          o:["group members are affected if one of them defaults","the bank pays all debts","only men can borrow"],
+          o:["group members are affected if one of them defaults","the bank pays the debts of members who cannot repay","only men can borrow"],
           a:0,
           why:{pt:"Se alguém não paga, o grupo é afetado.", en:"If one defaults, the group is affected."}
         },
         {
           q:"High repayment rates seemed to show that ___.",
-          o:["poor people were good borrowers","interest rates were low","banks were generous"],
+          o:["poor people were good borrowers","interest rates charged by Grameen were very low","banks were generous"],
           a:0,
           why:{pt:"Os pobres eram bons pagadores.", en:"The poor were creditworthy."}
         },
         {
           q:"Crediamigo's share of the market in 2021 was about ___.",
-          o:["three-quarters","one-quarter","half"],
+          o:["three-quarters","only about one-quarter","half"],
           a:0,
           why:{pt:"Cerca de três quartos.", en:"About three-quarters."}
         },

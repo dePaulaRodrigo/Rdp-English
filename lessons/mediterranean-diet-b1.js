@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -120,19 +120,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"In the traditional pattern, the main source of fat is ___.",
-          o:["olive oil","butter","red meat"],
+          o:["olive oil","butter","red meat and cheese"],
           a:0,
           why:{pt:"Azeite.", en:"Olive oil."}
         },
         {
           q:"Observational studies cannot prove ___.",
-          o:["cause and effect","anything at all","associations"],
+          o:["cause and effect","anything at all about diet and health","associations"],
           a:0,
           why:{pt:"Causa e efeito.", en:"Cause and effect."}
         },
         {
           q:"The PREDIMED control group received ___.",
-          o:["advice to reduce fat","extra olive oil","free nuts"],
+          o:["advice to reduce fat","extra olive oil every week from the researchers","free nuts"],
           a:0,
           why:{pt:"Conselho para reduzir gordura.", en:"Advice to reduce fat."}
         },
@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -241,7 +241,7 @@ Answer: unfair`
         },
         {
           q:"PREDIMED was important because it ___.",
-          o:["assigned people to diets instead of just observing them","followed Ancel Keys's own family for many decades","included no comparison group in its design"],
+          o:["assigned people to diets instead of just observing them","followed Ancel Keys's own family and friends for many decades in Crete","had no control group"],
           a:0,
           why:{pt:"Alocou pessoas em vez de só observar.", en:"It assigned people instead of just observing."}
         },
@@ -253,7 +253,7 @@ Answer: unfair`
         },
         {
           q:"The text suggests that a retraction ___.",
-          o:["can strengthen trust in how science corrects itself","always means that the data were invented","proves that the diet is harmful to health"],
+          o:["can strengthen trust in how science corrects itself","always means that the data in the study were invented by the authors","proves harm"],
           a:0,
           why:{pt:"Pode reforçar a confiança na autocorreção.", en:"Can show science correcting itself."}
         }

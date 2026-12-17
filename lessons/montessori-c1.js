@@ -102,7 +102,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,19 +119,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Her psychiatric work convinced her that the children's incapacity was largely due to ___.",
-          o:["a lack of suitable stimuli","genetic causes","poor teaching"],
+          o:["a lack of suitable stimuli","genetic causes that no school could change","poor teaching"],
           a:0,
           why:{pt:"Falta de estímulos adequados.", en:"A lack of suitable stimuli."}
         },
         {
           q:"What distinguished her approach was mainly ___.",
-          o:["a methodological stance based on observation","one famous set of teaching materials","strict discipline in the classroom"],
+          o:["a methodological stance based on observation","one famous set of teaching materials that she invented in Rome","strict discipline"],
           a:0,
           why:{pt:"Uma postura metodológica de observação.", en:"An observation-based stance."}
         },
         {
           q:"Kilpatrick criticized the method for ___.",
-          o:["leaving too little room for imaginative play","costing too much for ordinary families","relying too heavily on new technology"],
+          o:["leaving too little room for imaginative play","costing too much for ordinary families in the United States","using technology"],
           a:0,
           why:{pt:"Pouco espaço para o brincar imaginativo.", en:"Too little room for imaginative play."}
         },

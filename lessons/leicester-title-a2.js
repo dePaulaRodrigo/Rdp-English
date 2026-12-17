@@ -101,20 +101,20 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"In 2014-15, Leicester was almost ___.",
-          o:["relegated","champion","sold"],
+          o:["relegated","champion","sold to new owners"],
           a:0,
           why:{pt:"Rebaixado.", en:"Relegated."}
         },
         {
           q:"Betting companies gave Leicester a chance of ___.",
-          o:["5,000 to 1","50 to 1","2 to 1"],
+          o:["5,000 to 1","50 to 1","2 to 1, like the big clubs"],
           a:0,
           why:{pt:"5.000 para 1.", en:"5,000 to 1."}
         },
@@ -126,7 +126,7 @@ Do not change my ideas. My text:
         },
         {
           q:"Leicester became champions when ___.",
-          o:["Tottenham drew with Chelsea","Leicester beat Chelsea","Arsenal lost"],
+          o:["Tottenham drew with Chelsea","Leicester beat Chelsea at home","Arsenal lost"],
           a:0,
           why:{pt:"O Tottenham empatou com o Chelsea.", en:"Tottenham drew with Chelsea."}
         },

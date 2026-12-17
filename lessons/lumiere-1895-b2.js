@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,19 +118,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, the Lumières' main contribution was ___.",
-          o:["technical elegance plus commercial acumen","the first moving image ever","sound films"],
+          o:["technical elegance plus commercial acumen","the first moving image ever recorded by any inventor","sound films"],
           a:0,
           why:{pt:"Elegância técnica e tino comercial.", en:"Technical elegance and commercial acumen."}
         },
         {
           q:"Compared with Edison's apparatus, the Cinématographe was ___.",
-          o:["lighter and more portable","heavier and studio-bound","only for one viewer"],
+          o:["lighter and more portable","heavier and could only be used in a studio","only for one viewer"],
           a:0,
           why:{pt:"Mais leve e portátil.", en:"Lighter and more portable."}
         },
         {
           q:"The first programme consisted of ___.",
-          o:["short scenes of ordinary life","a feature-length drama","news about politics"],
+          o:["short scenes of ordinary life","a feature-length drama","news about French politics and the government"],
           a:0,
           why:{pt:"Cenas curtas do cotidiano.", en:"Short everyday scenes."}
         },

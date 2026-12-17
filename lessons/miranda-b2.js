@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -134,7 +134,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Warren's central point was that the privilege against self-incrimination ___.",
-          o:["also applies in the police station","only applies in court","can never be waived"],
+          o:["also applies in the police station","only applies inside a courtroom during the trial itself","can never be waived"],
           a:0,
           why:{
             pt:"O privilégio vale também no interrogatório policial, e pode ser renunciado.",
@@ -143,7 +143,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author mentions Miranda's retrial in order to ___.",
-          o:["qualify the dissenters' fears","prove that he was innocent","criticize the Arizona police"],
+          o:["qualify the dissenters' fears","prove that he was innocent of the crimes he was accused of","blame the police"],
           a:0,
           why:{
             pt:"A nova condenação mostra que o temor dos vencidos não se confirmou nesse caso.",
@@ -152,7 +152,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"In Dickerson, the Supreme Court ___.",
-          o:["refused to let a statute replace Miranda","approved the 1968 statute","overruled Miranda"],
+          o:["refused to let a statute replace Miranda","approved the 1968 statute that Congress had passed against Miranda","overruled Miranda"],
           a:0,
           why:{
             pt:"A Corte disse que o Congresso não podia derrubar Miranda por lei.",

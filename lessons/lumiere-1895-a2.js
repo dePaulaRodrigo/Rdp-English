@@ -102,26 +102,26 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"The Lumière family factory made ___.",
-          o:["photographic plates","cars","chocolate"],
+          o:["photographic plates","cars","chocolate and sweets"],
           a:0,
           why:{pt:"Placas fotográficas.", en:"Photographic plates."}
         },
         {
           q:"The Cinématographe was ___.",
-          o:["a camera and a projector","only a camera","a type of theater"],
+          o:["a camera and a projector","only a camera for taking photographs","a type of theater"],
           a:0,
           why:{pt:"Câmera e projetor.", en:"A camera and a projector."}
         },
         {
           q:"The first paid screening was in ___.",
-          o:["the basement of a café","a big theater","the Lumière factory"],
+          o:["the basement of a café","a big theater","the Lumière family's own factory in Lyon"],
           a:0,
           why:{pt:"No subsolo de um café.", en:"A café basement."}
         },

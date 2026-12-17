@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,13 +235,13 @@ Answer: unfair`
       items:[
         {
           q:"Having two detectors far apart was important because ___.",
-          o:["a real signal must appear in both","one was a backup for holidays","the government required it"],
+          o:["a real signal must appear in both","one was a backup for the weeks when the other was closed","the law said so"],
           a:0,
           why:{pt:"Um sinal real deve aparecer nos dois.", en:"A real signal must appear in both."}
         },
         {
           q:"The seven-millisecond difference suggests that ___.",
-          o:["the wave reached one detector slightly before the other","the detectors were broken","the signal was fake"],
+          o:["the wave reached one detector slightly before the other","the detectors were broken","the signal was a test created by the scientists"],
           a:0,
           why:{pt:"A onda chegou a um detector um pouco antes.", en:"The wave reached one detector first."}
         },

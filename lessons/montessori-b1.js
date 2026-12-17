@@ -97,32 +97,32 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Montessori was struck by how much children with disabilities could learn when ___.",
-          o:["given suitable materials","punished","left alone"],
+          o:["given suitable materials","punished for their mistakes in front of the other children","left alone"],
           a:0,
           why:{pt:"Recebiam materiais adequados.", en:"Given suitable materials."}
         },
         {
           q:"The housing company asked her to ___.",
-          o:["organize a space for young children","design apartments","run a hospital"],
+          o:["organize a space for young children","design new apartments for the families of San Lorenzo","run a hospital"],
           a:0,
           why:{pt:"Organizar um espaço para crianças.", en:"Organize a space for children."}
         },
         {
           q:"Montessori approached the room like ___.",
-          o:["a scientist in a laboratory","a manager in an office","an artist in a studio"],
+          o:["a scientist in a laboratory","a manager in a busy office full of workers","an artist"],
           a:0,
           why:{pt:"Um cientista num laboratório.", en:"A scientist in a lab."}
         },
         {
           q:"Her materials ___.",
-          o:["showed children their own mistakes","needed an adult to correct them","were only for decoration"],
+          o:["showed children their own mistakes","needed an adult to check and correct every answer","were decorative"],
           a:0,
           why:{pt:"Mostravam os próprios erros.", en:"Showed children their mistakes."}
         },

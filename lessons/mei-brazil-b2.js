@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,19 +122,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Informality was bad for the state because ___.",
-          o:["it lost revenue and statistical information","it had to pay far too many pensions","there were too many small companies"],
+          o:["it lost revenue and statistical information","it had to pay far too many pensions to informal workers","there were too many companies"],
           a:0,
           why:{pt:"Perdia receita e visibilidade estatística.", en:"It lost revenue and statistical visibility."}
         },
         {
           q:"The phrase \"stripping formalization down to its essentials\" means ___.",
-          o:["making it as simple as possible","removing all rules","increasing the requirements"],
+          o:["making it as simple as possible","removing all the rules that applied to small businesses","increasing requirements"],
           a:0,
           why:{pt:"Simplificar ao máximo.", en:"Making it as simple as possible."}
         },
         {
           q:"A large overshoot of the ceiling can result in ___.",
-          o:["retroactive reclassification and higher taxes","a small fine, with no other consequence","an automatic increase in the ceiling"],
+          o:["retroactive reclassification and higher taxes","a small fine, with no other consequence for the business or its owner","a higher ceiling"],
           a:0,
           why:{pt:"Desenquadramento retroativo.", en:"Retroactive reclassification."}
         },

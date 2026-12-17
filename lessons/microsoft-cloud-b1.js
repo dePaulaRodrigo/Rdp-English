@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,19 +234,19 @@ Answer: unfair`
       items:[
         {
           q:"Releasing Office for the iPad showed that Microsoft was willing to ___.",
-          o:["support rival platforms","abandon Office","stop selling software"],
+          o:["support rival platforms","abandon Office and focus only on the cloud","stop selling software"],
           a:0,
           why:{pt:"Apoiar plataformas rivais.", en:"Support rival platforms."}
         },
         {
           q:"Saying it \"loves Linux\" was surprising because Microsoft ___.",
-          o:["had once fought it","had created it","did not know it"],
+          o:["had once fought it","had created it","had never heard of it before 2014"],
           a:0,
           why:{pt:"Já tinha combatido o Linux.", en:"It had once fought Linux."}
         },
         {
           q:"The growth mindset is about ___.",
-          o:["learning from mistakes","never making mistakes","working alone"],
+          o:["learning from mistakes","never making a mistake at work","working alone"],
           a:0,
           why:{pt:"Aprender com os erros.", en:"Learning from mistakes."}
         },
