@@ -215,7 +215,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives",
+      id:"comparatives", rev:1,
       title:"Bigger, Biggest",
       type:"gap",
       layout:"text",
@@ -233,7 +233,7 @@ Do not change my ideas. My text:
       opts:{
         "1":["the biggest","the bigger","biggest"],
         "2":["more","most","much"],
-        "3":["more successful","most successful","successfuller"],
+        "3":["more successful","most successful","successful"],
         "4":["the worst","the worse","the baddest"],
         "5":["richer","the richest","more rich"]
       },

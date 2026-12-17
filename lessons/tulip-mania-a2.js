@@ -217,7 +217,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives",
+      id:"comparatives", rev:1,
       title:"Higher and Higher: Comparatives",
       type:"gap",
       layout:"text",
@@ -234,9 +234,9 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["higher","more high","highest"],
-        "2":["more expensive","expensiver","most expensive"],
-        "3":["worse","badder","more bad"],
-        "4":["less dramatic","less dramaticer","fewer dramatic"],
+        "2":["more expensive","expensive","most expensive"],
+        "3":["worse","bad","more bad"],
+        "4":["less dramatic","less dramatically","fewer dramatic"],
         "5":["harder","more hard","hardest"]
       },
       answers:{

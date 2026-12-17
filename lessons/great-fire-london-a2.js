@@ -211,7 +211,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-passive",
+      id:"past-passive", rev:1,
       title:"What Happened? The Past Passive",
       type:"gap",
       layout:"text",
@@ -229,7 +229,7 @@ Do not change my ideas. My text:
       opts:{
         "1":["was","were","is"],
         "2":["were","was","are"],
-        "3":["blown","blowed","blew"],
+        "3":["blown","blowing","blew"],
         "4":["designed","design","designing"],
         "5":["were","was","did"]
       },

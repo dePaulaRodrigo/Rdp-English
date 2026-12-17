@@ -215,7 +215,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"superlatives",
+      id:"superlatives", rev:1,
       title:"Superlatives",
       type:"gap",
       layout:"text",
@@ -232,10 +232,10 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["the biggest","the bigger","the most big"],
-        "2":["the most powerful","the powerfulest","more powerful"],
+        "2":["the most powerful","the more powerful","more powerful"],
         "3":["the farthest","the most far","farther"],
         "4":["the happiest","the most happy","happier"],
-        "5":["the most beautiful","the beautifulest","more beautiful"]
+        "5":["the most beautiful","the more beautiful","more beautiful"]
       },
       answers:{
         "1":["the biggest"],

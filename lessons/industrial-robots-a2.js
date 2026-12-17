@@ -206,7 +206,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"can-could",
+      id:"can-could", rev:1,
       title:"Abilities: can and could",
       type:"gap",
       layout:"text",
@@ -222,7 +222,7 @@ Do not change my ideas. My text:
         "Fifty years ago, robots [[5]] learn new tasks by themselves."
       ],
       opts:{
-        "1":["could","can","coulds"],
+        "1":["could","can","could to"],
         "2":["couldn't","can't","didn't could"],
         "3":["can","could","cans"],
         "4":["can","could","can to"],

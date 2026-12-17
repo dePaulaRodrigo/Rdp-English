@@ -214,7 +214,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"adjective-order",
+      id:"adjective-order", rev:1,
       title:"Describing Paintings: Adjectives",
       type:"gap",
       layout:"text",
@@ -231,10 +231,10 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["bright colors","colors bright","brights colors"],
-        "2":["modern streets","streets moderns","moderns streets"],
+        "2":["modern streets","streets modern","modern street"],
         "3":["big, serious","bigs, serious","serious bigs"],
         "4":["red sun","sun red","reds sun"],
-        "5":["negative","negatives","negativing"]
+        "5":["negative","negatives","negatively"]
       },
       answers:{
         "1":["bright colors"],

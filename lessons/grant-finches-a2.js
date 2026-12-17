@@ -215,7 +215,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"irregular-past",
+      id:"irregular-past", rev:1,
       title:"Irregular Past Verbs",
       type:"gap",
       layout:"text",
@@ -232,10 +232,10 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["saw","seed","seen"],
-        "2":["went","goed","gone"],
-        "3":["caught","catched","caughted"],
+        "2":["went","going","gone"],
+        "3":["caught","catching","catches"],
         "4":["died","dead","dyed"],
-        "5":["became","becomed","become"]
+        "5":["became","becoming","become"]
       },
       answers:{
         "1":["saw"],

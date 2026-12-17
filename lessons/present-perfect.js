@@ -182,7 +182,7 @@ en:`
         {q:"\"Moro em Santos há cinco anos.\" → I ___ in Santos for five years.", o:["'ve lived","live","lived"], a:0, sub:"continues",
          why:{pt:"Começou no passado e continua: Present Perfect.", en:"Started in the past and continues: Present Perfect."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Bucket Lists", type:"gap", layout:"dialogue",
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Bucket Lists", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. Quando houver um verbo entre parênteses, escolha o particípio ou a forma correta. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue. When there is a verb in parentheses, choose the past participle or the correct form. Tap a blank and choose an option."},
       scene:{pt:"Pedro, brasileiro, e Lin, uma colega de Singapura, conversam sobre viagens num intervalo do curso.", en:"Pedro, a Brazilian, and Lin, a classmate from Singapore, talk about travel during a break in their course."},
       lines:[
@@ -197,7 +197,7 @@ en:`
         ["Pedro","Sand dunes with blue lagoons. I've [[10]] (take) hundreds of photos there."],
         ["Lin","I've [[11]] (just / add) it to my bucket list!"]
       ],
-      bank:["been","gone","have","has","visited","visitted","left","leaved","traveled","travel","seen","saw","ever visited","visited ever","heard","heared","haven't","didn't","taken","took","just added","added just"],
+      bank:["been","gone","have","has","visited","visitted","left","leaving","traveled","travel","seen","saw","ever visited","visited ever","heard","hearing","haven't","didn't","taken","took","just added","added just"],
       answers:{1:["been"],2:["have"],3:["visited"],4:["left"],5:["traveled"],6:["seen"],7:["ever visited"],8:["heard"],9:["haven't"],10:["taken"],11:["just added"]},
       sub:{1:"been / gone",2:"short answers",3:"participles",4:"participles",5:"participles",6:"participles",7:"ever / never",8:"participles",9:"short answers",10:"participles",11:"yet / already / just"},
       why:{
@@ -213,7 +213,7 @@ en:`
         10:{pt:"Particípio de take: taken.", en:"Past participle of take: taken."},
         11:{pt:"Just vem antes do particípio.", en:"Just goes before the participle."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The Hotel Interview", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: The Hotel Interview", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. Decida entre o Present Perfect e o Past Simple. O banco tem opções a mais.", en:"Complete the dialogue. Choose between the Present Perfect and the Past Simple. The bank has extra options."},
       scene:{pt:"Carla faz uma entrevista para trabalhar na recepção de um hotel em Miami.", en:"Carla is having an interview for a front desk job at a hotel in Miami."},
       lines:[
@@ -232,7 +232,7 @@ en:`
         ["Interviewer","And have you [[12]] the job description?"],
         ["Carla","Yes, I [[13]] it yesterday."]
       ],
-      bank:["worked","work","have","did","left","leaved","taken","took","dealt","dealed","dropped","has dropped","found","has found","visited","read","readed","seen","saw"],
+      bank:["worked","work","have","did","left","leaving","taken","took","dealt","dealing","dropped","has dropped","found","has found","visited","read","reading","seen","saw"],
       answers:{1:["worked"],2:["have"],3:["worked"],4:["did"],5:["left"],6:["taken"],7:["dealt"],8:["dropped"],9:["found"],10:["visited"],11:["read"],12:["seen"],13:["read"]},
       sub:{1:"experiences",2:"short answers",3:"golden rule",4:"golden rule",5:"golden rule",6:"participles",7:"experiences",8:"golden rule",9:"golden rule",10:"experiences",11:"participles",12:"present result",13:"golden rule"},
       why:{

@@ -116,12 +116,12 @@ en:`
     <p class="note"><i>Worth</i> is followed by a noun or -ING: It's worth the money.<br>It's worth seeing.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — should, may, might", type:"mc",
+    { id:"mc-easy", rev:1, title:"Multiple choice — should, may, might", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
-        {q:"You ___ read this book. It's great.", o:["should","shoulds","should to"], a:0, sub:"should",
+        {q:"You ___ read this book. It's great.", o:["should","should be","should to"], a:0, sub:"should",
          why:{pt:"Conselho: should + forma base.", en:"Advice: should + base form."}},
-        {q:"It ___ rain today. Take an umbrella.", o:["might","mights","might to"], a:0, sub:"may / might",
+        {q:"It ___ rain today. Take an umbrella.", o:["might","may to","might to"], a:0, sub:"may / might",
          why:{pt:"Possibilidade: might + forma base.", en:"Possibility: might + base form."}},
         {q:"___ I help you? (muito educado)", o:["May","Do","Am"], a:0, sub:"may / might",
          why:{pt:"Oferta muito educada: May I…?", en:"Very polite offer: May I…?"}},
@@ -131,7 +131,7 @@ en:`
          why:{pt:"Sem TO depois do modal.", en:"No TO after a modal."}},
         {q:"You ___ eat so much sugar. It's bad for you.", o:["shouldn't","don't should","not should"], a:0, sub:"should",
          why:{pt:"Negativa de modal: shouldn't, sem DO.", en:"Modal negative: shouldn't, no DO."}},
-        {q:"He ___ be at home. I'm not sure.", o:["might","must to","mights"], a:0, sub:"deduction",
+        {q:"He ___ be at home. I'm not sure.", o:["might","must to","may to"], a:0, sub:"deduction",
          why:{pt:"Talvez: might.", en:"Perhaps: might."}},
         {q:"You'd ___ leave now, or you'll miss the bus.", o:["better","best","good"], a:0, sub:"had better",
          why:{pt:"Conselho com aviso: had better.", en:"Advice with a warning: had better."}},
@@ -148,7 +148,7 @@ en:`
         {q:"You ought ___ apologize.", o:["to","—","for"], a:0, sub:"should",
          why:{pt:"Ought é o único que leva TO.", en:"Ought is the only one with TO."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — modals in context", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — modals in context", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {q:"Modals ___ take S in the third person.", o:["never","always","sometimes"], a:0, sub:"modal rules",
@@ -165,9 +165,9 @@ en:`
          why:{pt:"Maybe é advérbio; may be é modal + verbo.", en:"Maybe is an adverb; may be is modal + verb."}},
         {q:"What ___ we do if it rains?", o:["should","do should","should to"], a:0, sub:"should",
          why:{pt:"WH + modal + sujeito + verbo.", en:"WH + modal + subject + verb."}},
-        {q:"You ___ take a jacket. It might get cold in the mountains.", o:["should","must to","shoulds"], a:0, sub:"should",
+        {q:"You ___ take a jacket. It might get cold in the mountains.", o:["should","must to","should be"], a:0, sub:"should",
          why:{pt:"Conselho: should.", en:"Advice: should."}},
-        {q:"He's not answering. He ___ be in a meeting.", o:["could","coulds","can to"], a:0, sub:"deduction",
+        {q:"He's not answering. He ___ be in a meeting.", o:["could","could to","can to"], a:0, sub:"deduction",
          why:{pt:"Talvez: could.", en:"Perhaps: could."}},
         {q:"I ___ go to the party. I haven't decided yet.", o:["might","must","can't"], a:0, sub:"may / might",
          why:{pt:"Possibilidade: might.", en:"Possibility: might."}},

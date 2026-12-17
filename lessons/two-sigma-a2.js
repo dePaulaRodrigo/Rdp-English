@@ -211,7 +211,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"as-as",
+      id:"as-as", rev:1,
       title:"Comparing: as ... as, not as ... as",
       type:"gap",
       layout:"text",
@@ -228,7 +228,7 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["as","than","like"],
-        "2":["effective","more effective","effectiver"],
+        "2":["effective","more effective","effectively"],
         "3":["as","than","so"],
         "4":["well","good","better"],
         "5":["as","so much","more"]

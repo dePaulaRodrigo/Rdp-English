@@ -140,7 +140,7 @@ en:`
     <p class="note">Brazilians do not need a visa for several South American countries: an ID card is enough there.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — have to, must, need", type:"mc",
+    { id:"mc-easy", rev:1, title:"Multiple choice — have to, must, need", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {q:"I ___ work on Saturday. My boss asked me.", o:["have to","has to","must to"], a:0, sub:"have to",
@@ -151,7 +151,7 @@ en:`
          why:{pt:"Have to usa DO na pergunta.", en:"Have to uses DO in questions."}},
         {q:"You ___ have to bring anything. We have everything.", o:["don't","mustn't","doesn't"], a:0, sub:"mustn't / don't have to",
          why:{pt:"Não precisa: don't have to.", en:"Not necessary: don't have to."}},
-        {q:"Passengers ___ wear seatbelts.", o:["must","musts","must to"], a:0, sub:"must",
+        {q:"Passengers ___ wear seatbelts.", o:["must","have","must to"], a:0, sub:"must",
          why:{pt:"Regra escrita: must + forma base.", en:"Written rule: must + base form."}},
         {q:"I ___ sleep. I'm exhausted.", o:["need to","need","needs to"], a:0, sub:"need to",
          why:{pt:"Need + TO + verbo.", en:"Need + TO + verb."}},
@@ -172,7 +172,7 @@ en:`
         {q:"We ___ hurry. The flight leaves in an hour.", o:["have to","has to","must to"], a:0, sub:"have to",
          why:{pt:"Com we: have to.", en:"With we: have to."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — obligation, prohibition or choice?", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — obligation, prohibition or choice?", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {q:"\"Não precisa vir amanhã.\" → ___", o:["You don't have to come tomorrow.","You mustn't come tomorrow.","You must not to come tomorrow."], a:0, sub:"mustn't / don't have to",
@@ -185,7 +185,7 @@ en:`
          why:{pt:"Regra: must.", en:"Rule: must."}},
         {q:"Kids under two ___ to pay for a seat.", o:["don't have","mustn't","must not"], a:0, sub:"mustn't / don't have to",
          why:{pt:"Não precisa: don't have to.", en:"Not necessary: don't have to."}},
-        {q:"I ___ call my mom tonight. I promised her.", o:["must","musted","have"], a:0, sub:"must",
+        {q:"I ___ call my mom tonight. I promised her.", o:["must","had","have"], a:0, sub:"must",
          why:{pt:"Obrigação de quem fala: must.", en:"Obligation from the speaker: must."}},
         {q:"\"Do Brazilians need a visa to visit Chile?\" — \"No, they ___.\"", o:["don't","mustn't","needn't to"], a:0, sub:"need to",
          why:{pt:"Resposta curta com do: they don't.", en:"Short answer with do: they don't."}},
@@ -244,7 +244,7 @@ en:`
         10:{pt:"Do we have to…? (também aceito: need).", en:"Do we have to…? (also accepted: need)."},
         11:{pt:"Não precisa: don't have to.", en:"Not necessary: don't have to."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The Visa Appointment", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: The Visa Appointment", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. Atenção à diferença entre mustn't e don't have to, e ao must de dedução. O banco tem formas erradas.", en:"Complete the dialogue. Watch the difference between mustn't and don't have to, and must for deduction. The bank has wrong forms."},
       scene:{pt:"Ana vai fazer o pedido de visto para trabalhar no Canadá. Ela conversa com a irmã, Bia, na véspera da entrevista.", en:"Ana is applying for a work visa for Canada. She talks to her sister, Bia, the day before the interview."},
       lines:[
@@ -260,7 +260,7 @@ en:`
         ["Bia","Do you want help? I [[10]] work tomorrow, so I can go with you."],
         ["Ana","Really? You're the best!"]
       ],
-      bank:["have","need","has","have to","must to","don't have to","mustn't","must","had to","musted","Did","Do","can't"],
+      bank:["have","need","has","have to","must to","don't have to","mustn't","must","had to","must have","Did","Do","can't"],
       answers:{1:["have","need"],2:["need","have"],3:["have to"],4:["don't have to"],5:["mustn't","can't"],6:["must"],7:["had to"],8:["Did"],9:["mustn't","can't"],10:["don't have to"]},
       sub:{1:"have to",2:"need to",3:"have to",4:"mustn't / don't have to",5:"mustn't / don't have to",6:"deduction",7:"past",8:"past",9:"mustn't / don't have to",10:"mustn't / don't have to"},
       why:{

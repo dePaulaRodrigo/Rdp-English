@@ -156,16 +156,16 @@ en:`
     <p class="note">A <i>trip</i> is a specific journey; <i>travel</i> is traveling in general: How was your trip?<br>I love travel.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — past simple", type:"mc",
+    { id:"mc-easy", rev:1, title:"Multiple choice — past simple", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
-        {q:"We ___ to the beach last weekend.", o:["went","go","goed"], a:0, sub:"irregular",
+        {q:"We ___ to the beach last weekend.", o:["went","go","gone"], a:0, sub:"irregular",
          why:{pt:"Go é irregular: went.", en:"Go is irregular: went."}},
         {q:"I ___ my grandmother yesterday.", o:["visited","visitted","visit"], a:0, sub:"spelling",
          why:{pt:"Sílaba forte no início (VIsit): não dobra.", en:"Stress at the start (VIsit): no doubling."}},
         {q:"She ___ English in Canada last year.", o:["studied","studyed","studies"], a:0, sub:"spelling",
          why:{pt:"Consoante + Y: IED.", en:"Consonant + Y: IED."}},
-        {q:"They ___ a lot of photos.", o:["took","taked","take"], a:0, sub:"irregular",
+        {q:"They ___ a lot of photos.", o:["took","taken","take"], a:0, sub:"irregular",
          why:{pt:"Take é irregular: took.", en:"Take is irregular: took."}},
         {q:"The bus ___ in front of the hotel.", o:["stopped","stoped","stop"], a:0, sub:"spelling",
          why:{pt:"Consoante + vogal + consoante: dobra.", en:"Consonant + vowel + consonant: double."}},
@@ -177,18 +177,18 @@ en:`
          why:{pt:"A resposta curta repete o did.", en:"The short answer repeats did."}},
         {q:"What ___ you eat in Bahia?", o:["did","do","were"], a:0, sub:"did",
          why:{pt:"WH + did + sujeito + forma base.", en:"WH + did + subject + base form."}},
-        {q:"Who ___ this delicious cake?", o:["made","did make","maked"], a:0, sub:"subject questions",
+        {q:"Who ___ this delicious cake?", o:["made","did make","make"], a:0, sub:"subject questions",
          why:{pt:"Who é o sujeito: sem did, verbo no passado.", en:"Who is the subject: no did, past verb."}},
         {q:"We ___ for the hotel by card.", o:["paid","payed","pay"], a:0, sub:"irregular",
          why:{pt:"Pay é irregular: paid.", en:"Pay is irregular: paid."}},
-        {q:"I ___ a postcard to my mom.", o:["wrote","writed","write"], a:0, sub:"irregular",
+        {q:"I ___ a postcard to my mom.", o:["wrote","written","write"], a:0, sub:"irregular",
          why:{pt:"Write é irregular: wrote.", en:"Write is irregular: wrote."}},
         {q:"They ___ in Lisbon two years ago.", o:["were","did","was"], a:0, sub:"to be",
          why:{pt:"Lugar: To Be; they: were.", en:"Place: To Be; they: were."}},
-        {q:"In 1876, Alexander Graham Bell ___ the first telephone call.", o:["made","did","maked"], a:0, sub:"irregular",
+        {q:"In 1876, Alexander Graham Bell ___ the first telephone call.", o:["made","did","make"], a:0, sub:"irregular",
          why:{pt:"Make a call; make é irregular: made.", en:"Make a call; make is irregular: made."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — stories and questions in the past", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — stories and questions in the past", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {q:"Princess Isabel ___ the Lei Áurea in 1888.", o:["signed","signs","has signed"], a:0, sub:"uses",
@@ -201,13 +201,13 @@ en:`
          why:{pt:"A sílaba extra só aparece depois de T e D.", en:"The extra syllable only comes after T and D."}},
         {q:"\"Worked\" sounds like ___.", o:["/wɜrkt/","/wɜrkɪd/","/wɜrkd/"], a:0, sub:"pronunciation",
          why:{pt:"Depois de som surdo (k), o -ED soa /t/.", en:"After a voiceless sound (k), -ED sounds /t/."}},
-        {q:"She ___ me the news last night.", o:["told","telled","said"], a:0, sub:"irregular",
+        {q:"She ___ me the news last night.", o:["told","tell","said"], a:0, sub:"irregular",
          why:{pt:"Tell + pessoa; say não leva a pessoa direto.", en:"Tell + person; say does not take a person directly."}},
         {q:"What ___ at the airport? Everybody was running!", o:["happened","did happen","happen"], a:0, sub:"subject questions",
          why:{pt:"What é o sujeito: sem did.", en:"What is the subject: no did."}},
         {q:"I ___ any souvenirs this time.", o:["didn't buy","didn't bought","not bought"], a:0, sub:"did",
          why:{pt:"Didn't + forma base.", en:"Didn't + base form."}},
-        {q:"He ___ the whole book in one night.", o:["read","readed","reads"], a:0, sub:"irregular",
+        {q:"He ___ the whole book in one night.", o:["read","reading","reads"], a:0, sub:"irregular",
          why:{pt:"Read não muda na escrita, mas o passado soa /rɛd/.", en:"Read keeps its spelling, but the past sounds /rɛd/."}},
         {q:"First, we checked in. ___, we had a coffee.", o:["Then","Before","Ago"], a:0, sub:"narratives",
          why:{pt:"Sequência: then.", en:"Sequence: then."}},
@@ -226,7 +226,7 @@ en:`
         {q:"Last weekend, we ___ to my grandmother's house.", o:["went","were go","did went"], a:0, sub:"irregular",
          why:{pt:"Afirmativa: só o verbo no passado, sem was nem did.", en:"Affirmative: just the past verb, with no was or did."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: A Week in Salvador", type:"gap", layout:"dialogue",
+    { id:"dialogue-medium", rev:1, title:"Dialogue: A Week in Salvador", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. Quando houver um verbo entre parênteses, escolha o passado dele. Toque em uma lacuna e escolha a palavra.", en:"Complete the dialogue. When there is a verb in parentheses, choose its past form. Tap a blank and choose the word."},
       scene:{pt:"Rui acaba de voltar de uma semana em Salvador com a família. A amiga Bia quer saber tudo.", en:"Rui has just come back from a week in Salvador with his family. His friend Bia wants to know everything."},
       lines:[
@@ -243,7 +243,7 @@ en:`
         ["Bia","And how much [[12]] the hotel cost?"],
         ["Rui","Not much. We [[13]] (pay) about four hundred reais a night."]
       ],
-      bank:["was","were","stayed","staied","did","do","visited","visitted","took","taked","ate","eated","rained","bought","buyed","loved","paid","payed"],
+      bank:["was","were","stayed","staied","did","do","visited","visitted","took","taken","ate","eaten","rained","bought","buying","loved","paid","payed"],
       answers:{1:["was"],2:["stayed"],3:["did"],4:["visited"],5:["took"],6:["did"],7:["ate"],8:["rained"],9:["did"],10:["bought"],11:["loved"],12:["did"],13:["paid"]},
       sub:{1:"to be",2:"spelling",3:"did",4:"spelling",5:"irregular",6:"did",7:"irregular",8:"regular",9:"did",10:"irregular",11:"spelling",12:"did",13:"irregular"},
       why:{
@@ -261,7 +261,7 @@ en:`
         12:{pt:"WH + did + sujeito + forma base.", en:"WH + did + subject + base form."},
         13:{pt:"Pay é irregular: paid.", en:"Pay is irregular: paid."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Stars over the Atacama", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: Stars over the Atacama", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. Não há pistas: escolha o verbo e a forma pelo contexto. O banco tem formas que não existem.", en:"Complete the dialogue. There are no clues: choose the verb and form from the context. The bank has forms that do not exist."},
       scene:{pt:"Mia voltou de uma viagem ao Deserto do Atacama, no Chile. O colega Leo pergunta como foi.", en:"Mia has come back from a trip to the Atacama Desert, in Chile. Her coworker Leo asks how it went."},
       lines:[
@@ -280,7 +280,7 @@ en:`
         ["Leo","I [[13]] know he liked photography."],
         ["Mia","Neither did I! He [[14]] me it was a hobby from college."]
       ],
-      bank:["was","were","arrived","arrive","did","do","took","taked","drove","drived","woke","waked","wore","weared","bought","buyed","didn't","don't","told","said"],
+      bank:["was","were","arrived","arrive","did","do","took","taken","drove","driven","woke","wake","wore","worn","bought","buying","didn't","don't","told","said"],
       answers:{1:["was"],2:["arrived"],3:["did"],4:["took"],5:["did"],6:["drove"],7:["was"],8:["woke"],9:["was"],10:["wore"],11:["took"],12:["bought"],13:["didn't"],14:["told"]},
       sub:{1:"to be",2:"regular",3:"did",4:"irregular",5:"did",6:"irregular",7:"to be",8:"irregular",9:"to be",10:"irregular",11:"subject questions",12:"irregular",13:"did",14:"irregular"},
       why:{

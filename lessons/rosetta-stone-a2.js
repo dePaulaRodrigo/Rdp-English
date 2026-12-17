@@ -209,7 +209,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"could-couldnt",
+      id:"could-couldnt", rev:1,
       title:"Ability in the Past: could / couldn't",
       type:"gap",
       layout:"text",
@@ -226,7 +226,7 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["could","can","couldn't to"],
-        "2":["could","could to","coulded"],
+        "2":["could","could to","can"],
         "3":["compare","compared","comparing"],
         "4":["understand","understood","understanding"],
         "5":["could","can't","couldn't"]

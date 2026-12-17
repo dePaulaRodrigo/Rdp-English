@@ -220,7 +220,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives",
+      id:"comparatives", rev:1,
       title:"Earth and Mars",
       type:"gap",
       layout:"text",
@@ -236,7 +236,7 @@ Do not change my ideas. My text:
         "1":["thinner","more thin","thiner"],
         "2":["farther","far","more far"],
         "3":["faster","more fast","fastly"],
-        "4":["more difficult","difficulter","most difficult"],
+        "4":["more difficult","difficult","most difficult"],
         "5":["lighter","more light","lightter"]
       },
       answers:{

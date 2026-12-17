@@ -134,7 +134,7 @@ en:`
     <p class="note">Marital status, jobs and age use To Be: <i>I'm married</i>, <i>She's a lawyer</i>, <i>He's 40</i>.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — am, is, are", type:"mc",
+    { id:"mc-easy", rev:1, title:"Multiple choice — am, is, are", type:"mc",
       instructions:{pt:"Escolha a forma correta do verbo To Be.", en:"Choose the correct form of To Be."},
       items:[
         {q:"I ___ a teacher.", o:["am","is","are"], a:0, sub:"conjugation",
@@ -149,7 +149,7 @@ en:`
          why:{pt:"Na pergunta, o To Be vem antes do sujeito.", en:"In questions, To Be comes before the subject."}},
         {q:"\"Is he your brother?\" — \"Yes, he ___.\"", o:["is","'s","does"], a:0, sub:"short answers",
          why:{pt:"Resposta curta afirmativa, sem contração.", en:"Affirmative short answer, with no contraction."}},
-        {q:"\"Are you tired?\" — \"No, I ___.\"", o:["'m not","amn't","not"], a:0, sub:"short answers",
+        {q:"\"Are you tired?\" — \"No, I ___.\"", o:["'m not","am","not"], a:0, sub:"short answers",
          why:{pt:"I am not só tem a contração I'm not.", en:"I am not only contracts to I'm not."}},
         {q:"My parents ___ at home.", o:["are","is"], a:0, sub:"conjugation",
          why:{pt:"Sujeito no plural: are.", en:"Plural subject: are."}},

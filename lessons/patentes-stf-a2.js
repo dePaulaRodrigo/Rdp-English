@@ -103,7 +103,7 @@ Do not change my ideas. My text:
         6:{pt:"Supreme Court — o STF.", en:"Supreme Court — the STF."},
         7:{pt:"Against the Constitution — inconstitucional.", en:"Against the Constitution — unconstitutional."}
       }},
-    { id:"past-simple", title:"The Story in the Past", type:"gap", layout:"text",
+    { id:"past-simple", rev:1, title:"The Story in the Past", type:"gap", layout:"text",
       instructions:{pt:"Escolha a forma certa do verbo em cada lacuna. A história está no passado.", en:"Choose the correct form of the verb in each blank. The story is in the past."},
       lines:[
         "INPI [[1]] very slow, so an old rule [[2]] patents extra time.",
@@ -111,7 +111,7 @@ Do not change my ideas. My text:
         "In May 2021, the STF [[4]] that the rule was against the Constitution, and patents for medicines [[5]] their extra time.",
         "A few months later, Congress [[6]] the rule from the law."
       ],
-      opts:{1:["was","were","is"],2:["gave","gives","given"],3:["asked","asks","ask"],4:["decided","decides","deciding"],5:["lost","lose","losed"],6:["removed","remove","removing"]},
+      opts:{1:["was","were","is"],2:["gave","gives","given"],3:["asked","asks","ask"],4:["decided","decides","deciding"],5:["lost","lose","losing"],6:["removed","remove","removing"]},
       answers:{1:["was"],2:["gave"],3:["asked"],4:["decided"],5:["lost"],6:["removed"]},
       why:{
         1:{pt:"Passado de be com sujeito no singular — was.", en:"Past of be with a singular subject — was."},

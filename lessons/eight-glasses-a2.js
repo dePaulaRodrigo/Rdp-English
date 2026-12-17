@@ -217,7 +217,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"countable-uncountable",
+      id:"countable-uncountable", rev:1,
       title:"How Much or How Many?",
       type:"gap",
       layout:"text",
@@ -237,7 +237,7 @@ Do not change my ideas. My text:
         "2":["How many","How much","How lot"],
         "3":["a lot of","many","a few"],
         "4":["many","much","a little"],
-        "5":["advice","advices","an advice"]
+        "5":["advice","advise","an advice"]
       },
       answers:{
         "1":["How much"],

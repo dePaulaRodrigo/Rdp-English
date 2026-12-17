@@ -209,7 +209,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple-irregular",
+      id:"past-simple-irregular", rev:1,
       title:"Irregular Verbs in the Past",
       type:"gap",
       layout:"text",
@@ -222,11 +222,11 @@ Do not change my ideas. My text:
         "It [[5]] into the water."
       ],
       opts:{
-        "1":["blew","blowed","blown"],
-        "2":["left","leaved","leaft"],
-        "3":["came","comed","come"],
-        "4":["broke","breaked","broken"],
-        "5":["fell","falled","fallen"]
+        "1":["blew","blowing","blown"],
+        "2":["left","leaves","leaving"],
+        "3":["came","coming","come"],
+        "4":["broke","breaking","broken"],
+        "5":["fell","falling","fallen"]
       },
       answers:{
         "1":["blew"],

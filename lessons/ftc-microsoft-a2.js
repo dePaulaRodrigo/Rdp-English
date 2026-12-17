@@ -106,7 +106,7 @@ Do not change my ideas. My text:
         6:{pt:"Higher court — tribunal superior.", en:"Higher court — a court above the first one."},
         7:{pt:"A FTC encerrou (ended) o caso.", en:"The FTC ended the case."}
       }},
-    { id:"past-simple", title:"The Story in the Past", type:"gap", layout:"text",
+    { id:"past-simple", rev:1, title:"The Story in the Past", type:"gap", layout:"text",
       instructions:{pt:"Escolha a forma certa do verbo em cada lacuna. A história está no passado.", en:"Choose the correct form of the verb in each blank. The story is in the past."},
       lines:[
         "In January 2022, Microsoft [[1]] that it wanted to buy Activision Blizzard.",
@@ -114,7 +114,7 @@ Do not change my ideas. My text:
         "Microsoft [[4]] contracts with Nintendo and Sony.",
         "The judge [[5]] no, and Microsoft [[6]] the company in October 2023."
       ],
-      opts:{1:["said","says","sayed"],2:["was","were","is"],3:["asked","asks","ask"],4:["signed","signs","signing"],5:["said","sayed","says"],6:["bought","buyed","buys"]},
+      opts:{1:["said","says","sayed"],2:["was","were","is"],3:["asked","asks","ask"],4:["signed","signs","signing"],5:["said","sayed","says"],6:["bought","buying","buys"]},
       answers:{1:["said"],2:["was"],3:["asked"],4:["signed"],5:["said"],6:["bought"]},
       why:{
         1:{pt:"Say é irregular — say, said, said.", en:"Say is irregular — say, said, said."},

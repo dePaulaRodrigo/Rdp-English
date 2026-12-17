@@ -218,7 +218,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"must-should",
+      id:"must-should", rev:1,
       title:"Advice and Rules: must, mustn't, should",
       type:"gap",
       layout:"text",
@@ -235,10 +235,10 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["mustn't","must","should"],
-        "2":["should","mustn't","shoulds"],
-        "3":["must","mustn't","musts"],
+        "2":["should","mustn't","should to"],
+        "3":["must","mustn't","must to"],
         "4":["mustn't","must","don't must"],
-        "5":["should","shoulds","should to"]
+        "5":["should","shouldn't","should to"]
       },
       answers:{
         "1":["mustn't"],

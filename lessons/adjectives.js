@@ -116,7 +116,7 @@ en:`
     <p class="note">For buildings and mountains, <i>tall</i> or <i>high</i>; for people, only <i>tall</i>.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — adjective position", type:"mc",
+    { id:"mc-easy", rev:1, title:"Multiple choice — adjective position", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {q:"I live in a ___.", o:["big house","house big","bigs house"], a:0, sub:"position",
@@ -131,7 +131,7 @@ en:`
          why:{pt:"One para não repetir um substantivo no singular.", en:"One replaces a singular noun."}},
         {q:"These shoes are old. I need new ___.", o:["ones","one","them"], a:0, sub:"one / ones",
          why:{pt:"Ones para o plural.", en:"Ones for the plural."}},
-        {q:"Do you want to see something ___?", o:["interesting","interestings","an interesting"], a:0, sub:"exceptions",
+        {q:"Do you want to see something ___?", o:["interesting","interested","an interesting"], a:0, sub:"exceptions",
          why:{pt:"Com something, o adjetivo vem depois.", en:"With something, the adjective comes after."}},
         {q:"I love ___ coffee.", o:["Brazilian","brazilian","Brazil's"], a:0, sub:"nationalities",
          why:{pt:"Nacionalidade com letra maiúscula.", en:"Nationalities take a capital letter."}},
@@ -143,12 +143,12 @@ en:`
          why:{pt:"Forma antes de material.", en:"Shape before material."}},
         {q:"São Paulo is a ___.", o:["noisy city","city noisy","noisy"], a:0, sub:"position",
          why:{pt:"A + adjetivo + substantivo.", en:"A + adjective + noun."}},
-        {q:"You look ___. Did you sleep well?", o:["tired","a tired","tireds"], a:0, sub:"after the verb",
+        {q:"You look ___. Did you sleep well?", o:["tired","a tired","tiring"], a:0, sub:"after the verb",
          why:{pt:"Depois de look, o adjetivo vem sozinho.", en:"After look, the adjective stands alone."}},
         {q:"Let's meet at ___. Around seven is fine.", o:["sevenish","seven-ish o'clock","sevens"], a:0, sub:"-ish",
          why:{pt:"-ish com horas: mais ou menos.", en:"-ish with times: approximately."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — order and exceptions", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — order and exceptions", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {q:"\"Uma linda casa velha\" → a ___", o:["beautiful old house","old beautiful house","house beautiful old"], a:0, sub:"order",
@@ -159,7 +159,7 @@ en:`
          why:{pt:"Substantivo como adjetivo, antes.", en:"Noun as adjective, first."}},
         {q:"\"Instituto de ciência e tecnologia\" → ___", o:["science and technology institute","institute of science technology","institute science and technology"], a:0, sub:"noun as adjective",
          why:{pt:"A ordem é invertida.", en:"The order is reversed."}},
-        {q:"The government should help ___.", o:["the poor","the poors","poor"], a:0, sub:"the + adjective",
+        {q:"The government should help ___.", o:["the poor","a poor","poor"], a:0, sub:"the + adjective",
          why:{pt:"The + adjetivo = grupo de pessoas, sem S.", en:"The + adjective = a group of people, no S."}},
         {q:"There's ___ in the newspaper today.", o:["nothing new","new nothing","nothing news"], a:0, sub:"exceptions",
          why:{pt:"Com nothing, o adjetivo vem depois.", en:"With nothing, the adjective comes after."}},
@@ -175,13 +175,13 @@ en:`
          why:{pt:"Tamanho antes de cor.", en:"Size before color."}},
         {q:"My house is old, but it's ___.", o:["a cozy house","a house cozy","cozy a house"], a:0, sub:"position",
          why:{pt:"A + adjetivo + substantivo.", en:"A + adjective + noun."}},
-        {q:"\"Ele está com medo.\" → He is ___.", o:["afraid","an afraid","afraids"], a:0, sub:"after the verb",
+        {q:"\"Ele está com medo.\" → He is ___.", o:["afraid","an afraid","fear"], a:0, sub:"after the verb",
          why:{pt:"Afraid só depois do verbo.", en:"Afraid only after the verb."}},
         {q:"Which jacket? — The ___ one.", o:["black leather","leather black","blacks leather"], a:0, sub:"order",
          why:{pt:"Cor antes de material.", en:"Color before material."}},
         {q:"\"A praia estava muito bonita.\" → The beach was ___ beautiful.", o:["very","much","many"], a:0, sub:"position",
          why:{pt:"Muito + adjetivo: very.", en:"Muito + adjective: very."}},
-        {q:"My neighbors are very ___.", o:["nice","nices","a nice"], a:0, sub:"no plural",
+        {q:"My neighbors are very ___.", o:["nice","nicely","a nice"], a:0, sub:"no plural",
          why:{pt:"Adjetivo não vai para o plural nem leva artigo sozinho.", en:"Adjectives don't go plural and take no article on their own."}}
       ]},
     { id:"dialogue-medium", title:"Dialogue: My New Apartment", type:"gap", layout:"dialogue",
@@ -216,7 +216,7 @@ en:`
         7:{pt:"Ones para o plural.", en:"Ones for the plural."},
         8:{pt:"Anything else: depois do pronome.", en:"Anything else: after the pronoun."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Describing a Hometown", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: Describing a Hometown", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. O banco tem formas erradas.", en:"Complete the dialogue. The bank has wrong forms."},
       scene:{pt:"Numa aula on-line, Diego conta para a colega Mei, de Taiwan, como é a cidade dele, Ouro Preto.", en:"In an online class, Diego tells his classmate Mei, from Taiwan, about his hometown, Ouro Preto."},
       lines:[
@@ -234,7 +234,7 @@ en:`
         ["Diego","Sure. This is my parents' house. The [[7]] one."],
         ["Mei","It's lovely!"]
       ],
-      bank:["small historic","historic small","years old","old years","beautiful old","old beautifuls","quiet","a quiet","typical","special","cheese","little white","white little"],
+      bank:["small historic","historic small","years old","old years","beautiful old","old beautiful","quiet","a quiet","typical","special","cheese","little white","white little"],
       answers:{1:["small historic"],2:["years old"],3:["beautiful old"],4:["quiet"],5:["typical","special"],6:["cheese","typical"],7:["little white"]},
       sub:{1:"order",2:"exceptions",3:"order",4:"after the verb",5:"exceptions",6:"noun as adjective",7:"order"},
       why:{

@@ -214,7 +214,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple",
+      id:"past-simple", rev:1,
       title:"What Happened?",
       type:"gap",
       layout:"text",
@@ -231,10 +231,10 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["created","create","creat"],
-        "2":["bought","buyed","buys"],
-        "3":["wrote","writed","written"],
-        "4":["took","taked","takes"],
-        "5":["won","winned","wins"]
+        "2":["bought","buying","buys"],
+        "3":["wrote","writing","written"],
+        "4":["took","taking","takes"],
+        "5":["won","winning","wins"]
       },
       answers:{
         "1":["created"],

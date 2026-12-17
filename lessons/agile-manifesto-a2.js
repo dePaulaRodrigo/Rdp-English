@@ -199,7 +199,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"more-than",
+      id:"more-than", rev:1,
       title:"Comparing Values",
       type:"gap",
       layout:"text",
@@ -215,7 +215,7 @@ Do not change my ideas. My text:
         "For agile teams, contracts are [[5]] important than collaboration."
       ],
       opts:{
-        "1":["more important","importanter","most important"],
+        "1":["more important","important","most important"],
         "2":["than","that","then"],
         "3":["the most","the more","most"],
         "4":["better","gooder","more good"],

@@ -207,7 +207,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives",
+      id:"comparatives", rev:1,
       title:"Comparing the Treatments",
       type:"gap",
       layout:"text",
@@ -224,8 +224,8 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["faster","more fast","fastest"],
-        "2":["best","better","goodest"],
-        "3":["worse","badder","worst"],
+        "2":["best","better","good"],
+        "3":["worse","bad","worst"],
         "4":["more","most","much"],
         "5":["rarer","more rare than","rarest"]
       },

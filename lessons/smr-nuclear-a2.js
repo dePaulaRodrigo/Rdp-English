@@ -212,7 +212,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives",
+      id:"comparatives", rev:1,
       title:"Big or Small? Comparatives",
       type:"gap",
       layout:"text",
@@ -227,7 +227,7 @@ Do not change my ideas. My text:
       opts:{
         "1":["smaller","more small","smallest"],
         "2":["faster","more fast","fastest"],
-        "3":["more expensive","expensiver","most expensive"],
+        "3":["more expensive","expensive","most expensive"],
         "4":["cheaper","more cheap","cheapest"],
         "5":["better","gooder","more good"]
       },

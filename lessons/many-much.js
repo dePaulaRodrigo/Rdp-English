@@ -170,18 +170,18 @@ en:`
         {q:"How ___ bags of rice do we need?", o:["many","much","lot"], a:0, sub:"how many",
          why:{pt:"Bags é contável: how many.", en:"Bags is countable: how many."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — countable or uncountable?", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — countable or uncountable?", type:"mc", rev:3, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
-        {q:"She gave me some good ___.", o:["advice","advices","an advice"], a:0, sub:"uncountables",
+        {q:"She gave me some good ___.", o:["advice","advise","an advice"], a:0, sub:"uncountables",
          why:{pt:"Advice é incontável.", en:"Advice is uncountable."}},
-        {q:"The ___ is on the website.", o:["information","informations","an information"], a:0, sub:"uncountables",
+        {q:"The ___ is on the website.", o:["information","informed","an information"], a:0, sub:"uncountables",
          why:{pt:"Information é incontável.", en:"Information is uncountable."}},
-        {q:"How much ___ do you have?", o:["luggage","luggages","bags"], a:0, sub:"uncountables",
+        {q:"How much ___ do you have?", o:["luggage","a luggage","bags"], a:0, sub:"uncountables",
          why:{pt:"Luggage é incontável: how much.", en:"Luggage is uncountable: how much."}},
-        {q:"We bought some new ___ for the living room.", o:["furniture","furnitures","a furniture"], a:0, sub:"uncountables",
+        {q:"We bought some new ___ for the living room.", o:["furniture","one furniture","a furniture"], a:0, sub:"uncountables",
          why:{pt:"Furniture é incontável.", en:"Furniture is uncountable."}},
-        {q:"Let me give you a piece of ___.", o:["advice","advices","advise"], a:0, sub:"units",
+        {q:"Let me give you a piece of ___.", o:["advice","an advice","advise"], a:0, sub:"units",
          why:{pt:"A piece of + incontável.", en:"A piece of + uncountable."}},
         {q:"Two ___, please. (duas xícaras de café)", o:["coffees","coffee","cup coffee"], a:0, sub:"meaning",
          why:{pt:"Coffees = xícaras de café.", en:"Coffees = cups of coffee."}},
@@ -189,7 +189,7 @@ en:`
          why:{pt:"Times = vezes (contável).", en:"Times = occasions (countable)."}},
         {q:"There's ___ traffic today.", o:["a lot of","many","a lot"], a:0, sub:"a lot of",
          why:{pt:"Traffic é incontável: a lot of.", en:"Traffic is uncountable: a lot of."}},
-        {q:"What ___ weather!", o:["nice","a nice","nices"], a:0, sub:"uncountables",
+        {q:"What ___ weather!", o:["nice","a nice","nicely"], a:0, sub:"uncountables",
          why:{pt:"Weather é incontável: sem a.", en:"Weather is uncountable: no a."}},
         {q:"I have ___ homework tonight.", o:["a lot of","many","a lots"], a:0, sub:"uncountables",
          why:{pt:"Homework é incontável: a lot of.", en:"Homework is uncountable: a lot of."}},
@@ -237,7 +237,7 @@ en:`
         9:{pt:"Preço: how much.", en:"Price: how much."},
         10:{pt:"Com verbo: a lot.", en:"With a verb: a lot."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: At the Farmers' Market", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: At the Farmers' Market", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo sem pistas. O banco tem formas erradas.", en:"Complete the dialogue without cues. The bank has wrong forms."},
       scene:{pt:"Na feira, Dona Célia compra frutas com Seu Jorge, o feirante.", en:"At the street market, Célia buys fruit from Jorge, the vendor."},
       lines:[
@@ -252,7 +252,7 @@ en:`
         ["Jorge","How [[10]] bags do you need?"],
         ["Célia","Just one. I brought my own."]
       ],
-      bank:["much","many","any","a lot of","a lot","advice","advices","piece","pieces","an advice","many rain"],
+      bank:["much","many","any","a lot of","a lot","advice","advise","piece","pieces","an advice","many rain"],
       answers:{1:["much"],2:["many"],3:["any","many"],4:["many"],5:["much"],6:["advice"],7:["piece"],8:["a lot of"],9:["a lot"],10:["many"]},
       sub:{1:"how much",2:"how many",3:"many",4:"many",5:"much",6:"uncountables",7:"units",8:"a lot of",9:"a lot",10:"how many"},
       why:{

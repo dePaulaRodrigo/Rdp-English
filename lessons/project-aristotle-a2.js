@@ -222,7 +222,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"should",
+      id:"should", rev:1,
       title:"Should, Shouldn't",
       type:"gap",
       layout:"text",
@@ -238,7 +238,7 @@ Do not change my ideas. My text:
         "You [[5]] say when you don't understand something."
       ],
       opts:{
-        "1":["should","shouldn't","shoulds"],
+        "1":["should","shouldn't","should to"],
         "2":["shouldn't","should","don't should"],
         "3":["shouldn't","should","shouldn't to"],
         "4":["should","shouldn't","should to"],

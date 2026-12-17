@@ -217,7 +217,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"should-imperative",
+      id:"should-imperative", rev:1,
       title:"Should and the Imperative",
       type:"gap",
       layout:"text",
@@ -233,11 +233,11 @@ Do not change my ideas. My text:
         "Children [[5]] be active for an hour every day."
       ],
       opts:{
-        "1":["should","should to","shoulds"],
+        "1":["should","should to","shouldn't"],
         "2":["Take","Takes","You should to take"],
         "3":["shouldn't","should","don't should"],
         "4":["Walk","Walks","To walk"],
-        "5":["should","should to","shoulding"]
+        "5":["should","should to","should be"]
       },
       answers:{
         "1":["should"],

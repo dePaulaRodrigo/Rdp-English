@@ -226,7 +226,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives-numbers",
+      id:"comparatives-numbers", rev:1,
       title:"Comparatives: Higher, Cheaper, More Crowded",
       type:"gap",
       layout:"text",
@@ -241,7 +241,7 @@ Do not change my ideas. My text:
       opts:{
         "1":["higher","more high","highest"],
         "2":["cheaper","more cheap","cheapest"],
-        "3":["more crowded","crowdeder","most crowded"],
+        "3":["more crowded","crowded","most crowded"],
         "4":["bigger","more big","biggest"],
         "5":["easier","more easy","easiest"]
       },

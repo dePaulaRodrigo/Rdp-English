@@ -217,7 +217,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"must-have-to",
+      id:"must-have-to", rev:1,
       title:"Rules: Must, Have to, Don't Have to",
       type:"gap",
       layout:"text",
@@ -233,7 +233,7 @@ Do not change my ideas. My text:
         "Small shops [[5]] use special software, but it helps."
       ],
       opts:{
-        "1":["must","musts","must to"],
+        "1":["must","have","must to"],
         "2":["has to","have to","has"],
         "3":["don't have to","mustn't","have to"],
         "4":["mustn't","don't have to","must"],

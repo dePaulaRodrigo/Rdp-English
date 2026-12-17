@@ -209,7 +209,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-irregular",
+      id:"past-irregular", rev:1,
       title:"Who Won?",
       type:"gap",
       layout:"text",
@@ -225,11 +225,11 @@ Do not change my ideas. My text:
         "Later, they [[5]] that it was brilliant."
       ],
       opts:{
-        "1":["beat","beated","beaten"],
-        "2":["won","winned","win"],
+        "1":["beat","beating","beaten"],
+        "2":["won","winning","win"],
         "3":["watched","watch","watcht"],
-        "4":["thought","thinked","thinks"],
-        "5":["understood","understanded","understand"]
+        "4":["thought","thinking","thinks"],
+        "5":["understood","understanding","understand"]
       },
       answers:{
         "1":["beat"],

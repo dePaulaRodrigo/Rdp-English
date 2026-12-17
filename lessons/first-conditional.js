@@ -134,7 +134,7 @@ en:`
     </table>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — zero and first conditional", type:"mc",
+    { id:"mc-easy", rev:1, title:"Multiple choice — zero and first conditional", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {q:"If it ___ tomorrow, I'll stay home.", o:["rains","will rain","rained"], a:0, sub:"no will after if",
@@ -145,7 +145,7 @@ en:`
          why:{pt:"Consequência futura: won't.", en:"Future result: won't."}},
         {q:"I'll call you when I ___ home.", o:["get","will get","got"], a:0, sub:"no will after if",
          why:{pt:"Depois de when: presente.", en:"After when: present."}},
-        {q:"If we leave now, we ___ catch the train.", o:["might","might to","mights"], a:0, sub:"first",
+        {q:"If we leave now, we ___ catch the train.", o:["might","might to","may to"], a:0, sub:"first",
          why:{pt:"Modal + verbo: might catch.", en:"Modal + verb: might catch."}},
         {q:"If you mix blue and yellow, you ___ green.", o:["get","got","will got"], a:0, sub:"zero",
          why:{pt:"Verdade geral: presente.", en:"General truth: present."}},
@@ -161,7 +161,7 @@ en:`
          why:{pt:"Hábito: presente (can't).", en:"Habit: present (can't)."}},
         {q:"She'll be angry if you ___ late again.", o:["are","will be","were"], a:0, sub:"no will after if",
          why:{pt:"Depois de if: presente.", en:"After if: present."}},
-        {q:"If you're tired, you ___ go to bed early.", o:["should","should to","shoulds"], a:0, sub:"first",
+        {q:"If you're tired, you ___ go to bed early.", o:["should","should to","should be"], a:0, sub:"first",
          why:{pt:"Conselho: should + verbo.", en:"Advice: should + verb."}},
         {q:"I'll text you as soon as I ___.", o:["arrive","will arrive","arrived"], a:0, sub:"no will after if",
          why:{pt:"Depois de as soon as: presente.", en:"After as soon as: present."}}

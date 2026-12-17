@@ -219,7 +219,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"ordinals-superlatives",
+      id:"ordinals-superlatives", rev:1,
       title:"The First, The Fastest",
       type:"gap",
       layout:"text",
@@ -232,7 +232,7 @@ Do not change my ideas. My text:
         "Berlin is a very [[5]] course."
       ],
       opts:{
-        "1":["first","one","firstest"],
+        "1":["first","one","firsts"],
         "2":["fastest","faster","most fast"],
         "3":["second","two","twice"],
         "4":["longest","longer","most long"],

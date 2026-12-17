@@ -212,7 +212,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"lend-borrow",
+      id:"lend-borrow", rev:1,
       title:"Lend or Borrow?",
       type:"gap",
       layout:"text",
@@ -229,7 +229,7 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["borrowed","lent","lend"],
-        "2":["lent","borrowed","lended"],
+        "2":["lent","borrowed","lend"],
         "3":["lend","borrow","lent"],
         "4":["borrow","lend","lent"],
         "5":["lends","borrows","lend"]

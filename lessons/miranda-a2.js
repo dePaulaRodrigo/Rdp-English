@@ -226,7 +226,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"modals",
+      id:"modals", rev:1,
       title:"Rights and Rules: must, can, can't",
       type:"gap",
       layout:"text",
@@ -242,7 +242,7 @@ Do not change my ideas. My text:
         "A court [[5]] use a confession if the police did not give the warning."
       ],
       opts:{
-        "1":["must","musts","must to"],
+        "1":["must","have","must to"],
         "2":["can","cans","can to"],
         "3":["can","can to","cans"],
         "4":["can't","don't can","not can"],

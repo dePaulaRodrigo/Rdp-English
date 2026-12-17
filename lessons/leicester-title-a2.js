@@ -216,7 +216,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple-irregular",
+      id:"past-simple-irregular", rev:1,
       title:"Past Simple: Regular and Irregular Verbs",
       type:"gap",
       layout:"text",
@@ -229,10 +229,10 @@ Do not change my ideas. My text:
         "The players [[5]] with great joy."
       ],
       opts:{
-        "1":["won","winned","win"],
+        "1":["won","winning","win"],
         "2":["believed","belief","believes"],
-        "3":["scored","scoreded","score"],
-        "4":["drew","drawed","draw"],
+        "3":["scored","scoring","score"],
+        "4":["drew","drawing","draw"],
         "5":["celebrated","celebrate","celebratted"]
       },
       answers:{

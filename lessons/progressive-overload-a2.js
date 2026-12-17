@@ -213,7 +213,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"get-comparative",
+      id:"get-comparative", rev:1,
       title:"Getting Stronger: get + Comparative",
       type:"gap",
       layout:"text",
@@ -231,9 +231,9 @@ Do not change my ideas. My text:
       opts:{
         "1":["stronger","more strong","strongest"],
         "2":["easier","more easy","easyer"],
-        "3":["heavier","more heavy","heavyer"],
+        "3":["heavier","more heavy","heavy"],
         "4":["faster","more fast","fastly"],
-        "5":["worse","badder","more bad"]
+        "5":["worse","bad","more bad"]
       },
       answers:{
         "1":["stronger"],

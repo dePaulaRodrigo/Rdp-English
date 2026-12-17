@@ -213,7 +213,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple-neg",
+      id:"past-simple-neg", rev:1,
       title:"Past Simple: Positive and Negative",
       type:"gap",
       layout:"text",
@@ -233,7 +233,7 @@ Do not change my ideas. My text:
         "2":["didn't","doesn't","wasn't"],
         "3":["made","didn't made","make"],
         "4":["didn't","don't","wasn't"],
-        "5":["became","becomed","didn't became"]
+        "5":["became","becoming","didn't became"]
       },
       answers:{
         "1":["played"],
