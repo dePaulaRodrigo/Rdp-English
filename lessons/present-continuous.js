@@ -305,6 +305,50 @@ en:`
         12:{pt:"Think no sentido de considerar: -ING; pergunta com are.", en:"Think meaning considering: -ING; question with are."},
         13:{pt:"Think de opinião: sem -ING.", en:"Think as opinion: no -ING."},
         14:{pt:"Mom = she: is + -ING.", en:"Mom = she: is + -ING."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "Be quiet! The baby [[1]] sleeping.",
+        "I'm [[2]] dinner right now.",
+        "Look! It's [[3]].",
+        "They're [[4]] in the pool.",
+        "She's [[5]] on the beach.",
+        "We [[6]] working today. It's a holiday.",
+        "What [[7]] you doing?",
+        "I [[8]] this song. Can you play it again?"
+      ],
+      answers:{1:["is"],2:["making","cooking","having","eating"],3:["raining"],4:["swimming"],5:["lying"],6:["aren't","are not"],7:["are"],8:["love","like"]},
+      hint:{"2":"make","3":"rain","4":"swim","5":"lie","6":"not","8":"love"},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Continuous: be + verbo-ING; the baby: is.", en:"Continuous: be + verb-ING; the baby: is."},
+        2:{pt:"Depois de am/is/are: verbo-ING. Make perde o E: making.", en:"After am/is/are: verb-ING. Make drops the E: making."},
+        3:{pt:"Ação acontecendo agora: be + -ING.", en:"Action happening now: be + -ING."},
+        4:{pt:"Consoante + vogal + consoante: dobra a última (swimming).", en:"Consonant + vowel + consonant: double the last one (swimming)."},
+        5:{pt:"IE vira Y: lie → lying.", en:"IE becomes Y: lie → lying."},
+        6:{pt:"Negativa com we: aren't + -ING.", en:"Negative with we: aren't + -ING."},
+        7:{pt:"Pergunta: WH + are + you + -ING.", en:"Question: WH + are + you + -ING."},
+        8:{pt:"Love é verbo de estado: fica no Simple, sem -ING.", en:"Love is a stative verb: it stays in the Simple, with no -ING."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"He is driving.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"You are listening.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"She is writing an email.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[3]]"},
+        {src:"I read the news every day.", key:{pt:"AGORA", en:"NOW"}, text:"[[4]]"},
+        {src:"Eu estou estudando.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eles estão esperando o ônibus.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["He is not driving","He isn't driving","He's not driving"],2:["Are you listening?"],3:["Is she writing an email?"],4:["I am reading the news now","I'm reading the news now"],5:["I am studying","I'm studying"],6:["They are waiting for the bus","They're waiting for the bus"]},
+      why:{
+        1:{pt:"Negativa: not depois de is.", en:"Negative: not after is."},
+        2:{pt:"Pergunta: are antes do sujeito.", en:"Question: are before the subject."},
+        3:{pt:"Pergunta: is antes do sujeito.", en:"Question: is before the subject."},
+        4:{pt:"Agora: am + -ING.", en:"Now: am + -ING."},
+        5:{pt:"Estou + -ndo = am + -ING.", en:"am + -ING."},
+        6:{pt:"Esperar alguém ou algo: wait for.", en:"Wait for something."}
       }}
   ]
 });

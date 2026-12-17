@@ -266,6 +266,49 @@ en:`
         8:{pt:"Afirmativa: a lot of.", en:"Affirmative: a lot of."},
         9:{pt:"Sem substantivo depois: a lot.", en:"No noun after it: a lot."},
         10:{pt:"Bags é contável: how many.", en:"Bags is countable: how many."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite much ou many.", en:"Type much or many."},
+      lines:[
+        "How [[1]] money do you have?",
+        "How [[2]] brothers do you have?",
+        "There aren't [[3]] cars on the road today.",
+        "I don't have [[4]] time.",
+        "How [[5]] water do you drink a day?",
+        "She doesn't eat [[6]] bread.",
+        "How [[7]] people are coming?",
+        "We don't have [[8]] furniture."
+      ],
+      answers:{1:["much"],2:["many"],3:["many"],4:["much"],5:["much"],6:["much"],7:["many"],8:["much"]},
+      sub:{"1":"countable","2":"countable","3":"countable","4":"countable","5":"countable","6":"countable","7":"countable","8":"countable"},
+      why:{
+        1:{pt:"Money é incontável: much.", en:"Money is uncountable: much."},
+        2:{pt:"Brothers é contável: many.", en:"Brothers is countable: many."},
+        3:{pt:"Cars é contável: many.", en:"Cars is countable: many."},
+        4:{pt:"Time é incontável: much.", en:"Time is uncountable: much."},
+        5:{pt:"Water é incontável: much.", en:"Water is uncountable: much."},
+        6:{pt:"Bread é incontável: much.", en:"Bread is uncountable: much."},
+        7:{pt:"People é contável e plural: many.", en:"People is countable and plural: many."},
+        8:{pt:"Furniture é incontável: much.", en:"Furniture is uncountable: much."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Quanto dinheiro?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Quantos filhos você tem?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu não tenho muito tempo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Quanto custa?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela tem muitos amigos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ele me deu um conselho.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["How much money?"],2:["How many children do you have?","How many kids do you have?"],3:["I don't have much time","I do not have much time","I don't have a lot of time","I do not have a lot of time"],4:["How much is it?","How much does it cost?"],5:["She has a lot of friends","She has lots of friends","She has many friends"],6:["He gave me some advice","He gave me a piece of advice","He gave me advice"]},
+      why:{
+        1:{pt:"Incontável: how much.", en:"Uncountable: how much."},
+        2:{pt:"Contável: how many.", en:"Countable: how many."},
+        3:{pt:"Negativa com incontável: much.", en:"Negative with uncountable: much."},
+        4:{pt:"Preço: how much.", en:"Price: how much."},
+        5:{pt:"Na afirmativa, o mais natural é a lot of.", en:"In affirmatives, a lot of is most natural."},
+        6:{pt:"Advice é incontável: some advice ou a piece of advice.", en:"Advice is uncountable: some advice or a piece of advice."}
       }}
   ]
 });

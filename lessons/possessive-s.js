@@ -332,6 +332,49 @@ en:`
         10:{pt:"Um carro das duas: 's só no último.", en:"One car they share: 's only on the last name."},
         11:{pt:"Tempo no plural terminado em S: só o apóstrofo.", en:"Plural time expression ending in S: just the apostrophe."},
         12:{pt:"Partes de coisas levam of, com artigo.", en:"Parts of things take of, with the article."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a forma com apóstrofo que falta.", en:"Type the missing form with an apostrophe."},
+      lines:[
+        "This is [[1]] car. (my father)",
+        "The [[2]] room is upstairs. (the children)",
+        "My [[3]] house is big. (parents)",
+        "Is this [[4]] phone? (Maria)",
+        "We're having dinner at [[5]] tonight. (my aunt)",
+        "[[6]] wedding is in May. (Paul and Rita)",
+        "The [[7]] office is on the second floor. (teachers)",
+        "I bought medicine at the [[8]]. (pharmacist)"
+      ],
+      answers:{1:["my father's"],2:["children's"],3:["parents'"],4:["Maria's"],5:["my aunt's"],6:["Paul and Rita's"],7:["teachers'"],8:["pharmacist's","pharmacy"]},
+      sub:{"1":"apostrophe","2":"apostrophe","3":"apostrophe","4":"apostrophe","5":"apostrophe","6":"apostrophe","7":"apostrophe","8":"apostrophe"},
+      why:{
+        1:{pt:"Um dono: 's.", en:"One owner: 's."},
+        2:{pt:"Plural irregular sem S: + 's.", en:"Irregular plural with no S: + 's."},
+        3:{pt:"Plural com S: só o apóstrofo.", en:"Plural with S: only the apostrophe."},
+        4:{pt:"Nome + 's.", en:"Name + 's."},
+        5:{pt:"'S sem substantivo: a casa de alguém.", en:"'S with no noun: someone's house."},
+        6:{pt:"Dois donos da mesma coisa: 's só no último.", en:"Two owners of one thing: 's only on the last one."},
+        7:{pt:"Plural com S: só o apóstrofo.", en:"Plural with S: only the apostrophe."},
+        8:{pt:"Loja ou consultório: 's sem o substantivo.", en:"Shop or office: 's with no noun."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva com 's (ou só '). Digite a expressão inteira.", en:"Rewrite with 's (or just '). Type the whole phrase."},
+      lines:[
+        {src:"the bag of my sister", key:{pt:"'S", en:"'S"}, text:"[[1]]"},
+        {src:"the toys of the kids", key:{pt:"'S", en:"'S"}, text:"[[2]]"},
+        {src:"the name of the man", key:{pt:"'S", en:"'S"}, text:"[[3]]"},
+        {src:"the cars of the women", key:{pt:"'S", en:"'S"}, text:"[[4]]"},
+        {src:"o cachorro do Pedro", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"a mãe da minha esposa", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["my sister's bag"],2:["the kids' toys"],3:["the man's name"],4:["the women's cars"],5:["Pedro's dog"],6:["my wife's mother","my wife's mom","my wife's mum"]},
+      why:{
+        1:{pt:"Pessoa + 's + coisa.", en:"Person + 's + thing."},
+        2:{pt:"Plural com S: só o apóstrofo.", en:"Plural with S: only the apostrophe."},
+        3:{pt:"Pessoa + 's.", en:"Person + 's."},
+        4:{pt:"Plural irregular: + 's.", en:"Irregular plural: + 's."},
+        5:{pt:"Pedro + 's + dog.", en:"Pedro + 's + dog."},
+        6:{pt:"my wife + 's + mother.", en:"my wife + 's + mother."}
       }}
   ]
 });

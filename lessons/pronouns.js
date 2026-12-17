@@ -316,6 +316,49 @@ en:`
         12:{pt:"There é lá.", en:"There refers to a place."},
         13:{pt:"Depois de preposição, usa-se o objeto.", en:"After a preposition, use the object form."},
         14:{pt:"They are → they're.", en:"They are → they're."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o pronome ou possessivo que falta.", en:"Type the missing pronoun or possessive."},
+      lines:[
+        "This is Ana. [[1]] is my cousin.",
+        "I love my parents. I call [[2]] every day.",
+        "[[3]] is raining.",
+        "Paulo is here with [[4]] wife.",
+        "Maria lost [[5]] keys.",
+        "We love [[6]] new house.",
+        "The dog is eating [[7]] food.",
+        "Can you help [[8]]? I'm lost."
+      ],
+      answers:{1:["She"],2:["them"],3:["It"],4:["his"],5:["her"],6:["our"],7:["its"],8:["me"]},
+      sub:{"1":"pronouns","2":"pronouns","3":"pronouns","4":"pronouns","5":"pronouns","6":"pronouns","7":"pronouns","8":"pronouns"},
+      why:{
+        1:{pt:"Sujeito feminino: she.", en:"Female subject: she."},
+        2:{pt:"Objeto plural: them.", en:"Plural object: them."},
+        3:{pt:"Tempo: o sujeito it é obrigatório.", en:"Weather: the subject it is required."},
+        4:{pt:"Possessivo de he: his.", en:"Possessive for he: his."},
+        5:{pt:"Possessivo de she: her.", en:"Possessive for she: her."},
+        6:{pt:"Possessivo de we: our.", en:"Possessive for we: our."},
+        7:{pt:"Possessivo de it: its (sem apóstrofo).", en:"Possessive for it: its (no apostrophe)."},
+        8:{pt:"Objeto de I: me.", en:"Object of I: me."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Está muito quente hoje.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"É meio-dia.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"É importante estudar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Eu amo ela.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"O carro dele é azul.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Nós moramos com eles.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["It is very hot today","It's very hot today"],2:["It is noon","It is midday","It is twelve o'clock","It is 12 o'clock","It's noon","It's midday","It's twelve o'clock","It's 12 o'clock"],3:["It is important to study","It's important to study"],4:["I love her"],5:["His car is blue"],6:["We live with them"]},
+      why:{
+        1:{pt:"Tempo: it é obrigatório.", en:"Weather: it is required."},
+        2:{pt:"Horas: it is.", en:"Time: it is."},
+        3:{pt:"Sujeito it + to + verbo.", en:"Subject it + to + verb."},
+        4:{pt:"Objeto: her (não she).", en:"Object: her (not she)."},
+        5:{pt:"Dele = his, antes do substantivo.", en:"His, before the noun."},
+        6:{pt:"Depois de preposição: them.", en:"After a preposition: them."}
       }}
   ]
 });

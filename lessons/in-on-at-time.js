@@ -222,6 +222,34 @@ en:`
         8:{pt:"Data: on.", en:"Date: on."},
         9:{pt:"Até lá, sem parar: until then.", en:"All the time up to then: until."},
         10:{pt:"See you on Thursday (também aceito: sem preposição, na fala).", en:"See you on Thursday (also accepted: no preposition, in speech)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite in, on ou at. Se não precisar de preposição, digite X.", en:"Type in, on or at. If no preposition is needed, type X."},
+      lines:[
+        "My birthday is [[1]] July.",
+        "The class starts [[2]] eight o'clock.",
+        "We go to Mass [[3]] Sundays.",
+        "I was born [[4]] 1998.",
+        "See you [[5]] Monday morning!",
+        "I study [[6]] night.",
+        "Christmas is [[7]] December 25th.",
+        "I'll call you [[8]] tomorrow.",
+        "It's very hot here [[9]] the summer.",
+        "She has a meeting [[10]] next Friday."
+      ],
+      answers:{1:["in"],2:["at"],3:["on"],4:["in"],5:["on"],6:["at"],7:["on"],8:["X"],9:["in"],10:["X"]},
+      sub:{"1":"time","2":"time","3":"time","4":"time","5":"time","6":"time","7":"time","8":"time","9":"time","10":"time"},
+      why:{
+        1:{pt:"Mês: in.", en:"Month: in."},
+        2:{pt:"Hora: at.", en:"Clock time: at."},
+        3:{pt:"Dia da semana: on.", en:"Day of the week: on."},
+        4:{pt:"Ano: in.", en:"Year: in."},
+        5:{pt:"Quando o dia aparece, ele manda: on.", en:"When the day appears, it wins: on."},
+        6:{pt:"At night.", en:"At night."},
+        7:{pt:"Data: on.", en:"Date: on."},
+        8:{pt:"Tomorrow, next, last, this: sem preposição.", en:"Tomorrow, next, last, this: no preposition."},
+        9:{pt:"Estação do ano: in.", en:"Season: in."},
+        10:{pt:"Com next, sem preposição.", en:"With next, no preposition."}
       }}
   ]
 });

@@ -300,6 +300,50 @@ en:`
         13:{pt:"Passado com I: was.", en:"Past with I: was."},
         14:{pt:"Idade no passado, com you: were.", en:"Age in the past, with you: were."},
         15:{pt:"Next month: futuro do To Be.", en:"Next month: future of To Be."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "I [[1]] at the beach yesterday.",
+        "We [[2]] very tired last night.",
+        "[[3]] you at the party on Saturday?",
+        "The movie [[4]] good. It was boring.",
+        "My grandmother was [[5]] in 1950.",
+        "There [[6]] a lot of people at Mass this morning.",
+        "\"Was the test hard?\" \"No, it [[7]].\"",
+        "Where [[8]] your parents last week?"
+      ],
+      answers:{1:["was"],2:["were"],3:["Were"],4:["wasn't","was not"],5:["born"],6:["were"],7:["wasn't","was not"],8:["were"]},
+      hint:{"1":"be","2":"be","3":"be","4":"be + not","6":"be","7":"be","8":"be"},
+      sub:{"1":"conjugation","2":"conjugation","3":"conjugation","4":"conjugation","5":"conjugation","6":"conjugation","7":"conjugation","8":"conjugation"},
+      why:{
+        1:{pt:"Passado com I: was.", en:"Past with I: was."},
+        2:{pt:"Passado com we: were.", en:"Past with we: were."},
+        3:{pt:"Pergunta com you: were antes do sujeito.", en:"Question with you: were before the subject."},
+        4:{pt:"Negativa com the movie (it): wasn't.", en:"Negative with the movie (it): wasn't."},
+        5:{pt:"Nascer: be born.", en:"Be born."},
+        6:{pt:"There + plural no passado: there were.", en:"There + plural in the past: there were."},
+        7:{pt:"Resposta curta negativa: it wasn't.", en:"Negative short answer: it wasn't."},
+        8:{pt:"WH + were + sujeito no plural.", en:"WH + were + plural subject."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Passe a frase para o passado. Digite a frase inteira.", en:"Put the sentence in the past. Type the whole sentence."},
+      lines:[
+        {src:"I am at work.", key:{pt:"PASSADO", en:"PAST"}, text:"[[1]]"},
+        {src:"They are in Rome.", key:{pt:"PASSADO", en:"PAST"}, text:"[[2]]"},
+        {src:"The weather is nice.", key:{pt:"PASSADO", en:"PAST"}, text:"[[3]]"},
+        {src:"We aren't hungry.", key:{pt:"PASSADO", en:"PAST"}, text:"[[4]]"},
+        {src:"Is she sick?", key:{pt:"PASSADO", en:"PAST"}, text:"[[5]]"},
+        {src:"There are two cats in the garden.", key:{pt:"PASSADO", en:"PAST"}, text:"[[6]]"}
+      ],
+      answers:{1:["I was at work"],2:["They were in Rome"],3:["The weather was nice"],4:["We weren't hungry","We were not hungry"],5:["Was she sick?"],6:["There were two cats in the garden"]},
+      why:{
+        1:{pt:"am → was.", en:"am → was."},
+        2:{pt:"are → were.", en:"are → were."},
+        3:{pt:"is → was.", en:"is → was."},
+        4:{pt:"aren't → weren't.", en:"aren't → weren't."},
+        5:{pt:"Na pergunta, is → was, ainda antes do sujeito.", en:"In the question, is → was, still before the subject."},
+        6:{pt:"there are → there were.", en:"there are → there were."}
       }}
   ]
 });

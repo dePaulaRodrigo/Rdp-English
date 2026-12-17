@@ -344,6 +344,49 @@ en:`
         13:{pt:"Home não leva artigo nem to.", en:"Home takes no article and no to."},
         14:{pt:"Refeições não levam artigo.", en:"Meals take no article."},
         15:{pt:"Ideias em geral não levam artigo.", en:"Ideas in general take no article."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a, an ou the. Se não precisar de artigo, digite X.", en:"Type a, an or the. If no article is needed, type X."},
+      lines:[
+        "I'm [[1]] engineer.",
+        "She works at [[2]] university.",
+        "We waited for [[3]] hour.",
+        "Can you close [[4]] door, please?",
+        "I love [[5]] music.",
+        "My son is in [[6]] bed. He's sick.",
+        "[[7]] sun is very strong today.",
+        "He plays [[8]] piano."
+      ],
+      answers:{1:["an"],2:["a"],3:["an"],4:["the"],5:["X"],6:["X"],7:["The"],8:["the"]},
+      sub:{"1":"articles","2":"articles","3":"articles","4":"articles","5":"articles","6":"articles","7":"articles","8":"articles"},
+      why:{
+        1:{pt:"Profissão leva artigo; som de vogal: an.", en:"Jobs take an article; vowel sound: an."},
+        2:{pt:"University começa com som de consoante (/ju/): a.", en:"University starts with a consonant sound (/ju/): a."},
+        3:{pt:"Hour tem H mudo: an.", en:"Hour has a silent H: an."},
+        4:{pt:"Coisa específica, que os dois sabem qual é: the.", en:"A specific thing both people know: the."},
+        5:{pt:"Coisas em geral, sem artigo.", en:"Things in general: no article."},
+        6:{pt:"In bed, at home, at work: sem artigo.", en:"In bed, at home, at work: no article."},
+        7:{pt:"Coisa única: the sun.", en:"Unique thing: the sun."},
+        8:{pt:"Instrumento musical: the.", en:"Musical instrument: the."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu sou professor.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Ela é advogada.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu gosto de café.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"O café está frio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"A vida é bela.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ele está no trabalho.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I am a teacher","I'm a teacher"],2:["She is a lawyer","She is an attorney","She's a lawyer","She's an attorney"],3:["I like coffee"],4:["The coffee is cold"],5:["Life is beautiful"],6:["He is at work","He's at work"]},
+      why:{
+        1:{pt:"Profissão: a/an.", en:"Jobs: a/an."},
+        2:{pt:"Profissão: a/an.", en:"Jobs: a/an."},
+        3:{pt:"Em geral, sem artigo.", en:"In general, no article."},
+        4:{pt:"Café específico: the.", en:"Specific coffee: the."},
+        5:{pt:"Vida em geral: sem artigo.", en:"Life in general: no article."},
+        6:{pt:"At work, sem artigo.", en:"At work, no article."}
       }}
   ]
 });

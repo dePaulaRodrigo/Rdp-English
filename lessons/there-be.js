@@ -300,6 +300,50 @@ en:`
         10:{pt:"Futuro, com bags no plural: there are going to be.", en:"Future, with plural bags: there are going to be."},
         11:{pt:"Anything é singular: is there.", en:"Anything is singular: is there."},
         12:{pt:"Every town é o sujeito e \"possui\": has.", en:"Every town is the subject and \"owns\": has."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "There [[1]] a bakery on my street.",
+        "There [[2]] three bedrooms in the apartment.",
+        "[[3]] there a bank near here?",
+        "There [[4]] any milk in the fridge.",
+        "\"Are there any chairs?\" \"Yes, there [[5]].\"",
+        "How many students [[6]] there in your class?",
+        "There [[7]] a lot of traffic today.",
+        "There [[8]] a storm last night."
+      ],
+      answers:{1:["is"],2:["are"],3:["Is"],4:["isn't","is not"],5:["are"],6:["are"],7:["is"],8:["was"]},
+      hint:{"1":"be","2":"be","4":"not","7":"be","8":"be"},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Singular: there is.", en:"Singular: there is."},
+        2:{pt:"Plural: there are.", en:"Plural: there are."},
+        3:{pt:"Pergunta: is antes de there.", en:"Question: is before there."},
+        4:{pt:"Milk é incontável: there isn't.", en:"Milk is uncountable: there isn't."},
+        5:{pt:"Resposta curta: yes, there are.", en:"Short answer: yes, there are."},
+        6:{pt:"How many + plural: are there.", en:"How many + plural: are there."},
+        7:{pt:"Traffic é incontável: there is.", en:"Traffic is uncountable: there is."},
+        8:{pt:"Passado, singular: there was.", en:"Past, singular: there was."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"Tem uma farmácia perto daqui.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Tem muitas pessoas aqui.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Não tem água.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"There is a problem.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[4]]"},
+        {src:"There are some eggs.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[5]]"},
+        {src:"There is a church in the square.", key:{pt:"PASSADO", en:"PAST"}, text:"[[6]]"}
+      ],
+      answers:{1:["There is a pharmacy near here","There is a drugstore near here","There is a pharmacy nearby","There is a drugstore nearby","There's a pharmacy near here","There's a drugstore near here","There's a pharmacy nearby","There's a drugstore nearby"],2:["There are a lot of people here","There are many people here","There are lots of people here"],3:["There is no water","There isn't any water","There is not any water","There's no water","There's not any water"],4:["Is there a problem?"],5:["There aren't any eggs","There are not any eggs","There are no eggs"],6:["There was a church in the square"]},
+      why:{
+        1:{pt:"Existir: there is (nunca have).", en:"Existence: there is (never have)."},
+        2:{pt:"People é plural: there are.", en:"People is plural: there are."},
+        3:{pt:"Negativa: there is no ou there isn't any.", en:"Negative: there is no or there isn't any."},
+        4:{pt:"Pergunta: is there.", en:"Question: is there."},
+        5:{pt:"Na negativa, some vira any (ou there are no).", en:"In the negative, some becomes any (or there are no)."},
+        6:{pt:"Passado: there was.", en:"Past: there was."}
       }}
   ]
 });

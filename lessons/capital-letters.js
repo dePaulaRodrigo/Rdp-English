@@ -442,6 +442,49 @@ en:`
         17:{pt:"Agosto é inverno no Brasil. Estações ficam com minúscula.", en:"August is winter in Brazil. Seasons are lowercase."},
         18:{pt:"Em títulos, as palavras principais levam maiúscula; <i>the</i> e <i>in</i> ficam com minúscula no meio.", en:"In titles, the main words take a capital letter; <i>the</i> and <i>in</i> stay lowercase in the middle."},
         19:{pt:"O pronome I é sempre maiúsculo.", en:"The pronoun I is always a capital letter."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list", caseSensitive:true,
+      instructions:{pt:"Digite a palavra com ou sem letra maiúscula, como deve ser em inglês.", en:"Type the word with or without a capital letter, as English requires."},
+      lines:[
+        "I speak [[1]]. (english)",
+        "My wife is [[2]]. (brazilian)",
+        "See you on [[3]]. (monday)",
+        "My birthday is in [[4]]. (april)",
+        "It's very cold in the [[5]]. (winter)",
+        "Yesterday [[6]] went to the market. (i)",
+        "We have a [[7]] test tomorrow. (french)",
+        "I like [[8]] food. (italian)"
+      ],
+      answers:{1:["English"],2:["Brazilian"],3:["Monday"],4:["April"],5:["winter"],6:["I"],7:["French"],8:["Italian"]},
+      sub:{"1":"capitals","2":"capitals","3":"capitals","4":"capitals","5":"capitals","6":"capitals","7":"capitals","8":"capitals"},
+      why:{
+        1:{pt:"Idiomas têm maiúscula.", en:"Languages take a capital letter."},
+        2:{pt:"Nacionalidades têm maiúscula.", en:"Nationalities take a capital letter."},
+        3:{pt:"Dias da semana têm maiúscula.", en:"Days of the week take a capital letter."},
+        4:{pt:"Meses têm maiúscula.", en:"Months take a capital letter."},
+        5:{pt:"Estações do ano não têm maiúscula.", en:"Seasons don't take a capital letter."},
+        6:{pt:"O pronome I é sempre maiúsculo.", en:"The pronoun I is always capitalized."},
+        7:{pt:"Matéria de idioma também tem maiúscula.", en:"A language as a school subject is also capitalized."},
+        8:{pt:"Adjetivo de nacionalidade tem maiúscula.", en:"Nationality adjectives take a capital letter."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform", caseSensitive:true,
+      instructions:{pt:"Reescreva a frase com as letras maiúsculas certas.", en:"Rewrite the sentence with the right capital letters."},
+      lines:[
+        {src:"i live in brazil.", key:{pt:"MAIÚSCULAS", en:"CAPITALS"}, text:"[[1]]"},
+        {src:"she is japanese.", key:{pt:"MAIÚSCULAS", en:"CAPITALS"}, text:"[[2]]"},
+        {src:"my class is on tuesday.", key:{pt:"MAIÚSCULAS", en:"CAPITALS"}, text:"[[3]]"},
+        {src:"we go to mexico in july.", key:{pt:"MAIÚSCULAS", en:"CAPITALS"}, text:"[[4]]"},
+        {src:"do you speak spanish?", key:{pt:"MAIÚSCULAS", en:"CAPITALS"}, text:"[[5]]"},
+        {src:"christmas is in december.", key:{pt:"MAIÚSCULAS", en:"CAPITALS"}, text:"[[6]]"}
+      ],
+      answers:{1:["I live in Brazil"],2:["She is Japanese","She's Japanese"],3:["My class is on Tuesday"],4:["We go to Mexico in July"],5:["Do you speak Spanish?"],6:["Christmas is in December"]},
+      why:{
+        1:{pt:"I e nomes de países: maiúscula.", en:"I and country names: capital letter."},
+        2:{pt:"Início da frase e nacionalidade: maiúscula.", en:"Sentence start and nationality: capital letter."},
+        3:{pt:"Dia da semana: maiúscula.", en:"Day of the week: capital letter."},
+        4:{pt:"País e mês: maiúscula.", en:"Country and month: capital letter."},
+        5:{pt:"Idioma: maiúscula.", en:"Language: capital letter."},
+        6:{pt:"Datas comemorativas e meses: maiúscula.", en:"Holidays and months: capital letter."}
       }}
   ]
 });

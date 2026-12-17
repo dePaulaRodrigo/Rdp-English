@@ -282,6 +282,50 @@ en:`
         10:{pt:"Idade: How old is…?", en:"Age: How old is…?"},
         11:{pt:"Idade se diz com To Be.", en:"Age is expressed with To Be."},
         12:{pt:"Ter medo é be afraid; pergunta: are antes do sujeito.", en:"Be afraid; question: are before the subject."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "My name [[1]] Lucas.",
+        "I [[2]] hungry. Let's eat!",
+        "We [[3]] from Brazil.",
+        "[[4]] you a student?",
+        "She [[5]] 25 years old.",
+        "They [[6]] at home. They're at work.",
+        "\"Is it cold today?\" \"Yes, it [[7]].\"",
+        "I'm [[8]] afraid of dogs. I love them!"
+      ],
+      answers:{1:["is"],2:["am"],3:["are"],4:["Are"],5:["is"],6:["aren't","are not"],7:["is"],8:["not"]},
+      hint:{"1":"be","2":"be","3":"be","4":"be","5":"be","6":"be + not","7":"be"},
+      sub:{"1":"conjugation","2":"conjugation","3":"conjugation","4":"conjugation","5":"conjugation","6":"conjugation","7":"conjugation","8":"conjugation"},
+      why:{
+        1:{pt:"Name é singular: is.", en:"Name is singular: is."},
+        2:{pt:"Com I, usa-se am. Fome em inglês é be hungry.", en:"With I, use am. Hunger: be hungry."},
+        3:{pt:"Com we, usa-se are.", en:"With we, use are."},
+        4:{pt:"Pergunta: are antes do sujeito.", en:"Question: are before the subject."},
+        5:{pt:"Idade se diz com To Be.", en:"Age takes To Be."},
+        6:{pt:"Negativa com they: aren't.", en:"Negative with they: aren't."},
+        7:{pt:"Resposta curta afirmativa: sem contração (it is).", en:"Affirmative short answer: no contraction (it is)."},
+        8:{pt:"Negativa com I'm: I'm not.", en:"Negative with I'm: I'm not."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"He is a doctor.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"You are tired.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"I am late.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[3]]"},
+        {src:"The museum is open on Mondays.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[4]]"},
+        {src:"Eu tenho 30 anos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ela está com frio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["He is not a doctor","He isn't a doctor","He's not a doctor"],2:["Are you tired?"],3:["I am not late","I'm not late"],4:["Is the museum open on Mondays?"],5:["I am 30 years old","I am 30","I am thirty years old","I am thirty","I'm 30 years old","I'm 30","I'm thirty years old","I'm thirty"],6:["She is cold","She's cold"]},
+      why:{
+        1:{pt:"Negativa: not depois de is.", en:"Negative: not after is."},
+        2:{pt:"Pergunta: are antes do sujeito.", en:"Question: are before the subject."},
+        3:{pt:"Com I, só I'm not (não existe amn't).", en:"With I, only I'm not (there is no amn't)."},
+        4:{pt:"Pergunta: is antes do sujeito.", en:"Question: is before the subject."},
+        5:{pt:"Idade: be + número (years old é opcional). Nunca have.", en:"Age: be + number (years old is optional). Never have."},
+        6:{pt:"Estar com frio: be cold.", en:"Feeling cold: be cold."}
       }}
   ]
 });

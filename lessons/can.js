@@ -258,6 +258,50 @@ en:`
         8:{pt:"Can't help + -ING.", en:"Can't help + -ING."},
         9:{pt:"Pedido: can you + verbo.", en:"Request: can you + verb."},
         10:{pt:"Com os sentidos: can see.", en:"With the senses: can see."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "I can [[1]] the guitar.",
+        "She [[2]] swim. She never learned.",
+        "[[3]] you help me, please?",
+        "He can [[4]] three languages.",
+        "\"Can your son ride a bike?\" \"Yes, he [[5]].\"",
+        "I can [[6]] the sea from my window.",
+        "I can't [[7]] to see you!",
+        "Where [[8]] I buy tickets?"
+      ],
+      answers:{1:["play"],2:["can't","cannot","can not"],3:["Can","Could"],4:["speak"],5:["can"],6:["see"],7:["wait"],8:["can"]},
+      hint:{"1":"play","2":"not","4":"speak","6":"see"},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Depois de can, verbo na base, sem to.", en:"After can, base verb with no to."},
+        2:{pt:"Negativa: can't (ou cannot).", en:"Negative: can't (or cannot)."},
+        3:{pt:"Pedido: can antes do sujeito.", en:"Request: can before the subject."},
+        4:{pt:"Can + verbo na base: sem S na terceira pessoa.", en:"Can + base verb: no S in the third person."},
+        5:{pt:"Resposta curta: he can.", en:"Short answer: he can."},
+        6:{pt:"Com os sentidos: can see, can hear.", en:"With the senses: can see, can hear."},
+        7:{pt:"Expressão: can't wait (mal posso esperar).", en:"Expression: can't wait."},
+        8:{pt:"Pergunta com WH: WH + can + sujeito.", en:"WH question: WH + can + subject."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"He can drive.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"You can cook.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"They can come tomorrow.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[3]]"},
+        {src:"Eu sei nadar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Você pode abrir a janela?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ela não consegue ouvir você.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["He can't drive","He cannot drive","He can not drive"],2:["Can you cook?"],3:["Can they come tomorrow?"],4:["I can swim"],5:["Can you open the window?","Could you open the window?"],6:["She can't hear you","She cannot hear you"]},
+      why:{
+        1:{pt:"Negativa: can't.", en:"Negative: can't."},
+        2:{pt:"Pergunta: can antes do sujeito.", en:"Question: can before the subject."},
+        3:{pt:"Pergunta: can antes do sujeito.", en:"Question: can before the subject."},
+        4:{pt:"Saber fazer algo (habilidade): can + verbo.", en:"Ability: can + verb."},
+        5:{pt:"Pedido: Can you…?", en:"Request: Can you…?"},
+        6:{pt:"Conseguir ouvir: can hear.", en:"Can hear."}
       }}
   ]
 });

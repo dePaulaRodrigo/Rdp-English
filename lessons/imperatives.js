@@ -151,6 +151,50 @@ en:`
         5:{pt:"Sugestão que inclui quem fala: let's.", en:"A suggestion including the speaker: let's."},
         6:{pt:"Instrução: verbo na forma base.", en:"Instruction: base form."},
         7:{pt:"Negativa do imperativo: don't + verbo.", en:"Negative imperative: don't + verb."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "[[1]] the window, please. It's cold.",
+        "[[2]] touch that! It's hot.",
+        "[[3]] go to the beach! It's sunny.",
+        "Let's [[4]] eat out tonight. I'm tired.",
+        "[[5]] careful! The floor is wet.",
+        "Don't [[6]] late, please.",
+        "[[7]] left at the corner.",
+        "Please [[8]] down. The doctor will see you soon."
+      ],
+      answers:{1:["Close","Shut"],2:["Don't","Do not"],3:["Let's"],4:["not"],5:["Be"],6:["be"],7:["Turn"],8:["sit"]},
+      hint:{"1":"close","7":"turn","8":"sit"},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Imperativo: verbo na base, sem sujeito.", en:"Imperative: base verb, no subject."},
+        2:{pt:"Imperativo negativo: don't + verbo.", en:"Negative imperative: don't + verb."},
+        3:{pt:"Sugestão incluindo você: let's + verbo.", en:"Suggestion including yourself: let's + verb."},
+        4:{pt:"Negativa de let's: let's not.", en:"Negative of let's: let's not."},
+        5:{pt:"Imperativo de To Be: be.", en:"Imperative of To Be: be."},
+        6:{pt:"Negativa com To Be: don't be.", en:"Negative with To Be: don't be."},
+        7:{pt:"Instruções: imperativo.", en:"Directions: imperative."},
+        8:{pt:"Please + imperativo.", en:"Please + imperative."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"Open the door.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"Be quiet.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[2]]"},
+        {src:"Let's watch a movie.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[3]]"},
+        {src:"Não se preocupe.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Vamos almoçar!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Por favor, sente-se.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Don't open the door","Do not open the door"],2:["Don't be quiet","Do not be quiet"],3:["Let's not watch a movie"],4:["Don't worry","Do not worry"],5:["Let's have lunch","Let's eat lunch","Let's go to lunch","Let's go have lunch","Let's go and have lunch"],6:["Please sit down","Sit down please","Please have a seat","Please take a seat","Please sit"]},
+      why:{
+        1:{pt:"Don't + verbo.", en:"Don't + verb."},
+        2:{pt:"Don't be.", en:"Don't be."},
+        3:{pt:"Let's not + verbo.", en:"Let's not + verb."},
+        4:{pt:"Imperativo negativo: don't + verbo.", en:"Negative imperative: don't + verb."},
+        5:{pt:"Vamos (sugestão): let's + verbo.", en:"Suggestion: let's + verb."},
+        6:{pt:"Please + imperativo.", en:"Please + imperative."}
       }}
   ]
 });

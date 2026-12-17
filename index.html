@@ -943,7 +943,8 @@ const norm = s => String(s||"").toLowerCase().replace(/[’‘]/g,"'").replace(/
 const normC = s => String(s||"").replace(/[’‘]/g,"'").replace(/\s+/g," ").trim();
 /* Compara respostas; em exercícios com caseSensitive, maiúsculas e minúsculas contam. */
 /* Respostas digitadas: aspas curvas, espaços e pontuação final não contam. */
-const normT = s => String(s||"").replace(/[“”]/g,'"').replace(/\s+([,.!?;:])/g,"$1").replace(/[.!?;:,]+$/,"");
+/* Vírgulas também não contam ("No, I'm not" = "No I'm not"). */
+const normT = s => String(s||"").replace(/[“”]/g,'"').replace(/,/g," ").replace(/\s+([.!?;:])/g,"$1").replace(/[.!?;:]+$/,"");
 const same = (ex,a,b) => { if(ex.input==="type"){ a=normT(a); b=normT(b); } return ex.caseSensitive ? normC(a)===normC(b) : norm(a)===norm(b); };
 /* Texto digitado que vai para as estatísticas: só letras sem acento, espaço, apóstrofo e hífen, no máximo 40 caracteres.
    Assim nada que o aluno digitar (e-mail, telefone, código, comandos) é registrado como foi escrito. */
@@ -2045,7 +2046,7 @@ function renderGap(l, ex){
     html += `<div class="lines text" lang="en">${ex.lines.map(line=> line.startsWith("## ") ? `<h4 class="tsub">${esc(line.slice(3))}</h4>` : `<p>${fill(line)}</p>`).join("")}</div>`;
   } else if(ex.layout==="transform"){
     /* Reescrita com palavra-chave: frase original, palavra-chave e frase nova com a lacuna. */
-    html += `<div class="lines" lang="en">${ex.lines.map((it,i)=>`<div class="tf"><p class="src"><span class="num muted">${i+1}.</span> ${esc(it.src)}</p><p class="key">${esc(it.key)}</p><p class="tgt">${fill(it.text)}</p></div>`).join("")}</div>`;
+    html += `<div class="lines" lang="en">${ex.lines.map((it,i)=>`<div class="tf"><p class="src"${ex.srcLang?` lang="${esc(ex.srcLang)}"`:""}><span class="num muted">${i+1}.</span> ${esc(it.src)}</p><p class="key">${esc(tx(it.key))}</p><p class="tgt">${fill(it.text)}</p></div>`).join("")}</div>`;
   } else {
     html += `<div class="lines list" lang="en">${ex.lines.map((line,i)=>`<p><span class="num">${i+1}.</span><span>${fill(line)}</span></p>`).join("")}</div>`;
   }
@@ -2059,7 +2060,7 @@ function renderGap(l, ex){
     if(c<tot) html += `<div class="revealbar"><button class="btn plain sm" id="reveal">${reveal?lt("hideAnswers"):lt("showAnswers")}</button></div>`;
     html += `<div class="corr">${Object.keys(ex.answers).map(k=>{
       const acc=ex.answers[k], ok=accepts(ex, acc, p.answers[k]);
-      const alt = acc.length>1 ? ` <span class="muted small">(${lt("also")}: ${esc(acc.slice(1).join(" / "))})</span>` : "";
+      const alt = acc.length>1 ? ` <span class="muted small">(${lt("also")}: ${esc(acc.slice(1,5).join(" / "))}${acc.length>5?" …":""})</span>` : "";
       return `<div><span class="k ${ok?"ok":"no"}">${ok?"✓":"✗"} ${k}</span> ${tx(ex.why[k])}${alt}</div>`;
     }).join("")}</div>`;
   }

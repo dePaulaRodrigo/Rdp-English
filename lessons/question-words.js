@@ -309,6 +309,49 @@ en:`
         8:{pt:"O To Be inverte; a preposição vai para o fim.", en:"To Be inverts; the preposition goes to the end."},
         9:{pt:"WH + auxiliar + sujeito + verbo.", en:"WH + auxiliary + subject + verb."},
         10:{pt:"O modal inverte com o sujeito.", en:"The modal inverts with the subject."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra interrogativa que falta.", en:"Type the missing question word."},
+      lines:[
+        "[[1]] do you live? In Recife.",
+        "[[2]] is your birthday? In June.",
+        "How [[3]] is your brother? He's 12.",
+        "[[4]] is that woman? She's my boss.",
+        "How [[5]] is this shirt? It's $20.",
+        "[[6]] are you sad? Because I lost my job.",
+        "[[7]] one do you want, the red or the blue?",
+        "What is the weather [[8]] in Curitiba?"
+      ],
+      answers:{1:["Where"],2:["When"],3:["old"],4:["Who"],5:["much"],6:["Why"],7:["Which"],8:["like"]},
+      sub:{"1":"question words","2":"question words","3":"question words","4":"question words","5":"question words","6":"question words","7":"question words","8":"question words"},
+      why:{
+        1:{pt:"Lugar: where.", en:"Place: where."},
+        2:{pt:"Tempo: when.", en:"Time: when."},
+        3:{pt:"Idade: how old.", en:"Age: how old."},
+        4:{pt:"Pessoa: who.", en:"Person: who."},
+        5:{pt:"Preço: how much.", en:"Price: how much."},
+        6:{pt:"Motivo: why.", en:"Reason: why."},
+        7:{pt:"Escolha entre poucas opções: which.", en:"Choice between a few options: which."},
+        8:{pt:"Como é (descrição): what is it like.", en:"Description: what is it like."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Faça a pergunta cuja resposta é a parte entre colchetes. Use a palavra em destaque.", en:"Write the question whose answer is the part in brackets. Use the word in bold."},
+      lines:[
+        {src:"She lives [in Rio].", key:"WHERE", text:"[[1]]"},
+        {src:"They start work [at nine].", key:"WHAT TIME", text:"[[2]]"},
+        {src:"He is [from Chile].", key:"WHERE", text:"[[3]]"},
+        {src:"[Paula] called you.", key:"WHO", text:"[[4]]"},
+        {src:"I like [pizza].", key:"WHAT", text:"[[5]]"},
+        {src:"The class is [two hours] long.", key:"HOW LONG", text:"[[6]]"}
+      ],
+      answers:{1:["Where does she live?"],2:["What time do they start work?","What time do they start?"],3:["Where is he from?","Where's he from"],4:["Who called you?","Who called me?"],5:["What do you like?"],6:["How long is the class?"]},
+      why:{
+        1:{pt:"WH + does + sujeito + verbo na base.", en:"WH + does + subject + base verb."},
+        2:{pt:"WH + do + sujeito + verbo.", en:"WH + do + subject + verb."},
+        3:{pt:"Com To Be, sem do; preposição no fim: Where is he from?", en:"With To Be, no do; preposition at the end: Where is he from?"},
+        4:{pt:"Pergunta sobre o sujeito: sem do.", en:"Question about the subject: no do."},
+        5:{pt:"WH + do + you + verbo.", en:"WH + do + you + verb."},
+        6:{pt:"Duração: how long + is.", en:"Length: how long + is."}
       }}
   ]
 });

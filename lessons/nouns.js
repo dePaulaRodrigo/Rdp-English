@@ -319,6 +319,49 @@ en:`
         12:{pt:"No sentido de vezes, time é contável.", en:"Meaning occasions, time is countable."},
         13:{pt:"Work (trabalho, esforço) é incontável.", en:"Work (effort) is uncountable."},
         14:{pt:"Job (emprego) é contável.", en:"A job (a position) is countable."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o plural da palavra entre parênteses.", en:"Type the plural of the word in brackets."},
+      lines:[
+        "I have two [[1]]. (child)",
+        "Brush your [[2]] after meals. (tooth)",
+        "There are three [[3]] on the table. (box)",
+        "We visited five [[4]] in Italy. (city)",
+        "The [[5]] are playing in the park. (boy)",
+        "Cut the bread with these [[6]]. (knife)",
+        "Many [[7]] live in this building. (person)",
+        "My [[8]] hurt after the walk. (foot)"
+      ],
+      answers:{1:["children"],2:["teeth"],3:["boxes"],4:["cities"],5:["boys"],6:["knives"],7:["people"],8:["feet"]},
+      sub:{"1":"plural","2":"plural","3":"plural","4":"plural","5":"plural","6":"plural","7":"plural","8":"plural"},
+      why:{
+        1:{pt:"Irregular: child → children.", en:"Irregular: child → children."},
+        2:{pt:"Irregular: tooth → teeth.", en:"Irregular: tooth → teeth."},
+        3:{pt:"Terminado em X: + ES.", en:"Ending in X: + ES."},
+        4:{pt:"Consoante + Y: IES.", en:"Consonant + Y: IES."},
+        5:{pt:"Vogal + Y: só S.", en:"Vowel + Y: just S."},
+        6:{pt:"Terminado em FE: VES.", en:"Ending in FE: VES."},
+        7:{pt:"Irregular: person → people.", en:"Irregular: person → people."},
+        8:{pt:"Irregular: foot → feet.", en:"Irregular: foot → feet."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Passe a frase para o plural. Digite a frase inteira.", en:"Put the sentence in the plural. Type the whole sentence."},
+      lines:[
+        {src:"The man is here.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[1]]"},
+        {src:"The bus is late.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[2]]"},
+        {src:"The leaf is yellow.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[3]]"},
+        {src:"The mouse is in the kitchen.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[4]]"},
+        {src:"This baby is crying.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[5]]"},
+        {src:"The dish is dirty.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[6]]"}
+      ],
+      answers:{1:["The men are here"],2:["The buses are late"],3:["The leaves are yellow"],4:["The mice are in the kitchen"],5:["These babies are crying"],6:["The dishes are dirty"]},
+      why:{
+        1:{pt:"man → men; is → are.", en:"man → men; is → are."},
+        2:{pt:"Terminado em S: + ES.", en:"Ending in S: + ES."},
+        3:{pt:"Terminado em F: VES.", en:"Ending in F: VES."},
+        4:{pt:"mouse → mice.", en:"mouse → mice."},
+        5:{pt:"baby → babies; this → these.", en:"baby → babies; this → these."},
+        6:{pt:"Terminado em SH: + ES.", en:"Ending in SH: + ES."}
       }}
   ]
 });

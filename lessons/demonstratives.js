@@ -301,6 +301,49 @@ en:`
         9:{pt:"Expressão fixa: this is it.", en:"Fixed expression: this is it."},
         10:{pt:"That's why = é por isso que.", en:"That's why = that is the reason."},
         11:{pt:"Expressão fixa: that's all.", en:"Fixed expression: that's all."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite this, that, these ou those.", en:"Type this, that, these or those."},
+      lines:[
+        "[[1]] is my brother, Tom. (perto, um)",
+        "Look at [[2]] birds in the sky! (longe, vários)",
+        "[[3]] shoes are very comfortable. (perto, vários)",
+        "Who is [[4]] man over there? (longe, um)",
+        "Hello, [[5]] is Carla. Can I speak to João? (telefone)",
+        "I'm busy [[6]] week. (no tempo, atual)",
+        "\"I passed the test!\" \"[[7]] great!\"",
+        "In [[8]] days, people didn't have phones. (passado)"
+      ],
+      answers:{1:["This"],2:["those"],3:["These"],4:["that"],5:["this"],6:["this"],7:["That is","That's"],8:["those"]},
+      sub:{"1":"this that","2":"this that","3":"this that","4":"this that","5":"this that","6":"this that","7":"this that","8":"this that"},
+      why:{
+        1:{pt:"Perto, singular: this.", en:"Near, singular: this."},
+        2:{pt:"Longe, plural: those.", en:"Far, plural: those."},
+        3:{pt:"Perto, plural: these.", en:"Near, plural: these."},
+        4:{pt:"Longe, singular: that.", en:"Far, singular: that."},
+        5:{pt:"Ao telefone, para se apresentar: this is.", en:"On the phone, to say who you are: this is."},
+        6:{pt:"Tempo atual: this week.", en:"Current time: this week."},
+        7:{pt:"Reagir ao que foi dito: that.", en:"Reacting to what was said: that."},
+        8:{pt:"Passado distante: in those days.", en:"Distant past: in those days."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Passe a frase para o plural. Digite a frase inteira.", en:"Put the sentence in the plural. Type the whole sentence."},
+      lines:[
+        {src:"This is my book.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[1]]"},
+        {src:"That car is expensive.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[2]]"},
+        {src:"Is this your key?", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[3]]"},
+        {src:"That woman is a nurse.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[4]]"},
+        {src:"This child is my son.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[5]]"},
+        {src:"That isn't my bag.", key:{pt:"PLURAL", en:"PLURAL"}, text:"[[6]]"}
+      ],
+      answers:{1:["These are my books"],2:["Those cars are expensive"],3:["Are these your keys?"],4:["Those women are nurses"],5:["These children are my sons"],6:["Those aren't my bags","Those are not my bags"]},
+      why:{
+        1:{pt:"this is → these are.", en:"this is → these are."},
+        2:{pt:"that → those, e o verbo vai para o plural.", en:"that → those, and the verb goes plural."},
+        3:{pt:"is this → are these.", en:"is this → are these."},
+        4:{pt:"woman → women; nurse → nurses.", en:"woman → women; nurse → nurses."},
+        5:{pt:"child → children.", en:"child → children."},
+        6:{pt:"that isn't → those aren't.", en:"that isn't → those aren't."}
       }}
   ]
 });

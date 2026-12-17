@@ -534,6 +534,30 @@ en:`
          why:{pt:"No inglês americano, a data segue o formato mês/dia — July fourth 7/4.", en:"In American English, dates follow the month/day format — July fourth 7/4."}},
         {q:"___ = 8", o:["20 − 12","12 − 20","20 + 12"], a:0, say:"Twenty minus twelve equals eight.", sub:"math",
          why:{pt:"Minus é o sinal −.", en:"Minus is the − sign."}}
-      ]}
+      ]},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Escreva o número por extenso, em inglês.", en:"Write the number in words, in English."},
+      lines:[
+        "21 = [[1]]",
+        "40 = [[2]]",
+        "15 = [[3]]",
+        "50 = [[4]]",
+        "12 = [[5]]",
+        "3rd = [[6]]",
+        "5th = [[7]]",
+        "12th = [[8]]"
+      ],
+      answers:{1:["twenty-one"],2:["forty"],3:["fifteen"],4:["fifty"],5:["twelve"],6:["third"],7:["fifth"],8:["twelfth"]},
+      sub:{"1":"spelling","2":"spelling","3":"spelling","4":"spelling","5":"spelling","6":"spelling","7":"spelling","8":"spelling"},
+      why:{
+        1:{pt:"Dezenas + unidade com hífen: twenty-one.", en:"Tens + unit with a hyphen: twenty-one."},
+        2:{pt:"Forty, sem U.", en:"Forty, with no U."},
+        3:{pt:"Fifteen (não fiveteen).", en:"Fifteen (not fiveteen)."},
+        4:{pt:"Fifty (não fivety).", en:"Fifty (not fivety)."},
+        5:{pt:"Twelve.", en:"Twelve."},
+        6:{pt:"Ordinal irregular: third.", en:"Irregular ordinal: third."},
+        7:{pt:"Ordinal: fifth (VE vira F).", en:"Ordinal: fifth (VE becomes F)."},
+        8:{pt:"Ordinal: twelfth.", en:"Ordinal: twelfth."}
+      }}
   ]
 });

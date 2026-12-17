@@ -245,6 +245,49 @@ en:`
         5:{pt:"Something + adjetivo: typical (também aceito: special).", en:"Something + adjective: typical (also accepted: special)."},
         6:{pt:"Substantivo como adjetivo: a cheese snack (também aceito: typical).", en:"Noun as adjective: a cheese snack (also accepted: typical)."},
         7:{pt:"Tamanho antes de cor.", en:"Size before color."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o adjetivo na posição certa. Atenção: adjetivo não vai para o plural.", en:"Type the adjective. Remember: adjectives have no plural."},
+      lines:[
+        "She has a [[1]] car. (red)",
+        "They are [[2]] people. (nice)",
+        "I need [[3]] shoes. (comfortable)",
+        "The soup is [[4]]. (hot)",
+        "It's a [[5]] day. (beautiful)",
+        "My grandparents live in a [[6]] house. (old, big)",
+        "Where is the [[7]] station? (bus)",
+        "Is there anything [[8]] on TV? (interesting)"
+      ],
+      answers:{1:["red"],2:["nice"],3:["comfortable"],4:["hot"],5:["beautiful"],6:["big old"],7:["bus"],8:["interesting"]},
+      sub:{"1":"position","2":"position","3":"position","4":"position","5":"position","6":"position","7":"position","8":"position"},
+      why:{
+        1:{pt:"O adjetivo vem antes do substantivo.", en:"The adjective comes before the noun."},
+        2:{pt:"Adjetivo não tem plural: nice, nunca nices.", en:"Adjectives have no plural: nice, never nices."},
+        3:{pt:"Adjetivo invariável, antes do substantivo.", en:"Invariable adjective, before the noun."},
+        4:{pt:"Depois de To Be, o adjetivo fica sozinho.", en:"After To Be, the adjective stands alone."},
+        5:{pt:"Adjetivo antes do substantivo.", en:"Adjective before the noun."},
+        6:{pt:"Tamanho antes de idade: big old.", en:"Size before age: big old."},
+        7:{pt:"Substantivo como adjetivo, no singular: bus station.", en:"Noun used as an adjective, singular: bus station."},
+        8:{pt:"Depois de anything, something, nothing, o adjetivo vem depois.", en:"After anything, something, nothing, the adjective comes after."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu tenho um carro vermelho.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Elas são mulheres inteligentes.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"A casa é grande.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Ele é um homem alto.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eles moram num apartamento pequeno.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eu quero algo doce.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I have a red car"],2:["They are intelligent women","They are smart women","They're intelligent women","They're smart women"],3:["The house is big","The house is large"],4:["He is a tall man","He's a tall man"],5:["They live in a small apartment","They live in a little apartment"],6:["I want something sweet"]},
+      why:{
+        1:{pt:"Adjetivo antes do substantivo.", en:"Adjective before the noun."},
+        2:{pt:"Adjetivo sem plural, antes de women.", en:"No plural adjective, before women."},
+        3:{pt:"Depois de is, o adjetivo sozinho.", en:"After is, the adjective alone."},
+        4:{pt:"Adjetivo antes do substantivo.", en:"Adjective before the noun."},
+        5:{pt:"Adjetivo antes do substantivo.", en:"Adjective before the noun."},
+        6:{pt:"Something + adjetivo.", en:"Something + adjective."}
       }}
   ]
 });

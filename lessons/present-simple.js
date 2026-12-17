@@ -316,6 +316,50 @@ en:`
         13:{pt:"Everybody leva o verbo no singular, com S.", en:"Everybody takes a singular verb, with S."},
         14:{pt:"Pergunta com you: do.", en:"Question with you: do."},
         15:{pt:"He: o verbo ganha S.", en:"He: the verb takes S."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "She [[1]] in São Paulo.",
+        "My father [[2]] coffee every morning.",
+        "He [[3]] TV at night.",
+        "My sister [[4]] math at a school.",
+        "The baby [[5]] a lot.",
+        "I [[6]] like spicy food.",
+        "[[7]] your brother work on Sundays?",
+        "We [[8]] go to Mass on Sundays."
+      ],
+      answers:{1:["lives"],2:["drinks"],3:["watches"],4:["teaches"],5:["cries"],6:["don't","do not"],7:["Does"],8:["always","usually","often","sometimes","never"]},
+      hint:{"1":"live","2":"drink","3":"watch","4":"teach","5":"cry","6":"not","8":"always, never..."},
+      sub:{"1":"third person","2":"third person","3":"third person","4":"third person","5":"third person","6":"third person","7":"third person","8":"third person"},
+      why:{
+        1:{pt:"Terceira pessoa (she): verbo + S.", en:"Third person (she): verb + S."},
+        2:{pt:"My father = he: verbo + S.", en:"My father = he: verb + S."},
+        3:{pt:"Terminado em CH: + ES.", en:"Ending in CH: + ES."},
+        4:{pt:"Terminado em CH: + ES.", en:"Ending in CH: + ES."},
+        5:{pt:"Consoante + Y: troca por IES.", en:"Consonant + Y: change to IES."},
+        6:{pt:"Negativa com I: don't + verbo.", en:"Negative with I: don't + verb."},
+        7:{pt:"Pergunta com he (your brother): does.", en:"Question with he (your brother): does."},
+        8:{pt:"Advérbio de frequência vem antes do verbo principal.", en:"Frequency adverbs go before the main verb."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"She speaks French.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"They play soccer.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"He goes to the gym.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[3]]"},
+        {src:"I work on Saturdays.", key:{pt:"SHE", en:"SHE"}, text:"[[4]]"},
+        {src:"My kids have breakfast at seven.", key:{pt:"MY SON", en:"MY SON"}, text:"[[5]]"},
+        {src:"We study English.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[6]]"}
+      ],
+      answers:{1:["She doesn't speak French","She does not speak French"],2:["Do they play soccer?"],3:["Does he go to the gym?"],4:["She works on Saturdays"],5:["My son has breakfast at seven","My son has breakfast at 7"],6:["We don't study English","We do not study English"]},
+      why:{
+        1:{pt:"Negativa: doesn't + verbo sem S.", en:"Negative: doesn't + verb without S."},
+        2:{pt:"Pergunta: do + sujeito + verbo.", en:"Question: do + subject + verb."},
+        3:{pt:"Com does, o verbo volta à base: go.", en:"With does, the verb goes back to the base form: go."},
+        4:{pt:"Com she: verbo + S.", en:"With she: verb + S."},
+        5:{pt:"Have na terceira pessoa: has.", en:"Have in the third person: has."},
+        6:{pt:"Negativa com we: don't + verbo.", en:"Negative with we: don't + verb."}
       }}
   ]
 });
