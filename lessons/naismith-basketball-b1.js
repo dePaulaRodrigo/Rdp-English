@@ -108,26 +108,26 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Basketball is unusual because ___.",
-          o:["it had a single inventor","it is very old","it is played outside"],
+          o:["it had a single inventor","it is very old and comes from ancient games","it is played outside"],
           a:0,
           why:{pt:"Teve um único inventor.", en:"It had a single inventor."}
         },
         {
           q:"Luther Gulick wanted a game that was ___.",
-          o:["interesting, easy and safe","fast and violent","only for experts"],
+          o:["interesting, easy and safe","fast and violent, like football","only for experts"],
           a:0,
           why:{pt:"Interessante, fácil e seguro.", en:"Interesting, easy and safe."}
         },
         {
           q:"Naismith decided players could not run with the ball because ___.",
-          o:["running led to tackling","the gym was dark","it was too slow"],
+          o:["running led to tackling","the gym was too dark to see the other players","it was too slow"],
           a:0,
           why:{pt:"Correr levava a derrubar os outros.", en:"Running led to tackling."}
         },

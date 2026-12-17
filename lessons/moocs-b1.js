@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference", rev:1,
+      id:"inference", rev:2,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,19 +235,19 @@ Answer: unfair`
       items:[
         {
           q:"The huge response to the 2011 course showed that ___.",
-          o:["there was strong interest in free online learning","Stanford urgently needed to raise more money","very few people were interested in AI then"],
+          o:["there was strong interest in free online learning","Stanford urgently needed to raise more money for its research","few liked AI"],
           a:0,
           why:{pt:"Havia grande interesse por ensino on-line gratuito.", en:"There was strong interest in free online learning."}
         },
         {
           q:"The fact that most learners already had degrees suggests that MOOCs ___.",
-          o:["did not reach the people who needed them most","were much too easy for most learners","were designed mainly for children"],
+          o:["did not reach the people who needed them most","were much too easy for most of the learners who took them","were for children"],
           a:0,
           why:{pt:"Não alcançaram quem mais precisava.", en:"They did not reach those who needed them most."}
         },
         {
           q:"Selling certificates suggests that people are more willing to pay for ___.",
-          o:["proof of learning","free videos","longer courses"],
+          o:["proof of learning","free videos from the best universities in the world","longer courses"],
           a:0,
           why:{pt:"Comprovação do aprendizado.", en:"Proof of learning."}
         },

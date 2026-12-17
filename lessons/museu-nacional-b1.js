@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,13 +238,13 @@ Answer: unfair`
         },
         {
           q:"Storing collections in other buildings proved ___.",
-          o:["important for saving some items","useless","dangerous"],
+          o:["important for saving some items","useless, because those buildings also burned that night","dangerous"],
           a:0,
           why:{pt:"Importante para salvar alguns itens.", en:"Important for saving some items."}
         },
         {
           q:"Finding Luzia was celebrated because ___.",
-          o:["she is one of the oldest humans found in the Americas","she was a queen","her skull was made of gold"],
+          o:["she is one of the oldest humans found in the Americas","she was a queen of an ancient people in Brazil","her skull was gold"],
           a:0,
           why:{pt:"É um dos humanos mais antigos achados nas Américas.", en:"She is one of the oldest humans in the Americas."}
         },

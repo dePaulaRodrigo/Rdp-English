@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,13 +233,13 @@ Answer: unfair`
       items:[
         {
           q:"The fact that the target \"sounded almost impossible\" suggests that Norway's result was ___.",
-          o:["surprising","expected","a failure"],
+          o:["surprising","expected by everyone from the start","a failure"],
           a:0,
           why:{pt:"Foi surpreendente.", en:"It was surprising."}
         },
         {
           q:"The text suggests the most important factor was ___.",
-          o:["making EVs cheaper than conventional cars","banning gasoline cars","building electric buses"],
+          o:["making EVs cheaper than conventional cars","banning gasoline and diesel cars in all large cities","electric buses"],
           a:0,
           why:{pt:"Tornar o elétrico mais barato.", en:"Making EVs cheaper."}
         },

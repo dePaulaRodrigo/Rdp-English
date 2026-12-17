@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,25 +118,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph presents Norway as both proof of a rapid transition and ___.",
-          o:["an example of unusual conditions","a failed experiment","a typical European country"],
+          o:["an example of unusual conditions","a failed experiment that other governments should avoid","a typical country"],
           a:0,
           why:{pt:"Também um caso de condições incomuns.", en:"Also a case of unusual conditions."}
         },
         {
           q:"The tax exemptions \"inverted the usual price relationship\" because EVs became ___.",
-          o:["cheaper to buy than combustion cars","more expensive to run each year","free for some families"],
+          o:["cheaper to buy than combustion cars","more expensive to run each year than diesel cars of the same size","free"],
           a:0,
           why:{pt:"Mais baratos para comprar.", en:"Cheaper to buy."}
         },
         {
           q:"According to the author, local measures mattered mainly because they ___.",
-          o:["signaled that the policy would last","saved drivers large sums of money","replaced the national tax measures"],
+          o:["signaled that the policy would last","saved drivers large sums of money every single month","replaced taxes"],
           a:0,
           why:{pt:"Sinalizavam permanência.", en:"They signaled permanence."}
         },
         {
           q:"Hydropower made the policy environmentally coherent because ___.",
-          o:["each EV delivered close to its full emissions benefit","electricity from dams was more expensive than oil","it reduced the total number of cars on the road"],
+          o:["each EV delivered close to its full emissions benefit","electricity from dams was more expensive than oil and gas for drivers","fewer cars"],
           a:0,
           why:{pt:"Cada elétrico entregava quase todo o benefício de emissões.", en:"Each EV delivered nearly its full benefit."}
         },

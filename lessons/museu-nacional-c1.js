@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,19 +116,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author argues that the destruction reflected ___.",
-          o:["decades of accumulated vulnerability","a single unlucky accident","an attack"],
+          o:["decades of accumulated vulnerability","a single unlucky accident that nobody could have foreseen","an attack"],
           a:0,
           why:{pt:"Décadas de vulnerabilidade acumulada.", en:"Decades of accumulated vulnerability."}
         },
         {
           q:"The warnings of staff are described as ___.",
-          o:["a chronicle of a disaster foretold","exaggerated","recent"],
+          o:["a chronicle of a disaster foretold","exaggerated by staff who wanted more money","recent"],
           a:0,
           why:{pt:"Crônica de um desastre anunciado.", en:"A chronicle of a disaster foretold."}
         },
         {
           q:"Type specimens are important because ___.",
-          o:["scientific species descriptions depend on them","they are valuable to collectors","they are decorative"],
+          o:["scientific species descriptions depend on them","they are valuable to private collectors around the world","they are decorative"],
           a:0,
           why:{pt:"Descrições científicas de espécies dependem deles.", en:"Species descriptions depend on them."}
         },
@@ -140,7 +140,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The reconstruction is framed as ___.",
-          o:["more than restoration","a simple repair","a temporary measure"],
+          o:["more than restoration","a simple repair of the damaged rooms and roof","a temporary measure"],
           a:0,
           why:{pt:"Mais do que restauração.", en:"More than restoration."}
         },

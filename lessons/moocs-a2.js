@@ -103,7 +103,7 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -116,19 +116,19 @@ Do not change my ideas. My text:
         },
         {
           q:"In 2012, Coursera, edX and Udacity offered courses from ___.",
-          o:["famous universities","primary schools","companies only"],
+          o:["famous universities","primary schools in many countries","companies only"],
           a:0,
           why:{pt:"Universidades famosas.", en:"Famous universities."}
         },
         {
           q:"Some courses had more than ___ students.",
-          o:["100,000","1,000","100"],
+          o:["100,000","1,000","just one hundred"],
           a:0,
           why:{pt:"Mais de 100 mil.", en:"More than 100,000."}
         },
         {
           q:"The main problem was that ___.",
-          o:["very few people finished the courses","the courses were too expensive","nobody signed up"],
+          o:["very few people finished the courses","the courses were far too expensive for most people","nobody signed up"],
           a:0,
           why:{pt:"Pouquíssimos terminavam os cursos.", en:"Very few people finished."}
         },

@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,13 +122,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the author, most sports are histories of ___.",
-          o:["gradual accumulation of custom","single inventions","royal decrees"],
+          o:["gradual accumulation of custom","single inventions by a few teachers","royal decrees"],
           a:0,
           why:{pt:"Acúmulo gradual de costumes.", en:"Gradual accumulation of custom."}
         },
         {
           q:"Naismith isolated the mechanism of violence, which was ___.",
-          o:["the ball carrier who had to be stopped by force","the hard floor","the number of players"],
+          o:["the ball carrier who had to be stopped by force","the hard floor that injured players who fell","the number of players"],
           a:0,
           why:{pt:"Quem carregava a bola e precisava ser parado à força.", en:"The ball carrier stopped by force."}
         },
@@ -146,7 +146,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author warns that basketball's success ___.",
-          o:["also depended on the YMCA's network","was due only to its design","was accidental"],
+          o:["also depended on the YMCA's network","was due only to the quality of its design","was accidental"],
           a:0,
           why:{pt:"Também dependeu da rede da ACM.", en:"Also depended on the YMCA network."}
         },

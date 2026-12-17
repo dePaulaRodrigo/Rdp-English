@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,25 +122,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Basketball differs from football and cricket because it ___.",
-          o:["can be traced to one inventor and date","is older","began outdoors"],
+          o:["can be traced to one inventor and date","is several centuries older than both of them","began outdoors"],
           a:0,
           why:{pt:"Tem inventor e data conhecidos.", en:"It has a known inventor and date."}
         },
         {
           q:"Naismith traced rough play to ___.",
-          o:["the need to tackle ball carriers","the hard floor","the size of the ball"],
+          o:["the need to tackle ball carriers","the hard floor of the gymnasium","the size of the ball"],
           a:0,
           why:{pt:"A necessidade de derrubar quem carrega a bola.", en:"The need to tackle ball carriers."}
         },
         {
           q:"A horizontal goal above head height ___.",
-          o:["rewards controlled shots","rewards powerful throws","helps defenders"],
+          o:["rewards controlled shots","rewards the most powerful throws from far away","helps defenders"],
           a:0,
           why:{pt:"Favorece arremessos controlados.", en:"Rewards controlled shots."}
         },
         {
           q:"The ten-foot height of the first baskets ___.",
-          o:["is still the standard today","was later doubled","was chosen by the students"],
+          o:["is still the standard today","was later doubled to make the game harder","was chosen by students"],
           a:0,
           why:{pt:"Ainda é o padrão.", en:"Is still the standard."}
         },

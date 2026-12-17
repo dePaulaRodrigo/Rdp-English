@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,29 +119,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The MOOC boom was sparked by ___.",
-          o:["a free Stanford AI course","a government programme","the pandemic"],
+          o:["a free Stanford AI course","a government programme in the United States and Europe","the pandemic"],
           a:0,
           why:{pt:"Um curso gratuito de IA de Stanford.", en:"A free Stanford AI course."}
         },
         {
           q:"The MOOC promise rested on the idea that ___.",
-          o:[
-            "recorded lectures could make elite education almost free",
-            "universities would raise fees",
-            "teachers were unnecessary"
-          ],
+          o:["recorded lectures could make elite education almost free","universities would raise their fees for students on campus","teachers were unnecessary"],
           a:0,
           why:{pt:"Aulas gravadas tornariam a educação de elite quase gratuita.", en:"Recorded lectures could make elite education almost free."}
         },
         {
           q:"The 2019 study found that completion rates ___.",
-          o:["had not improved","had doubled","were above 80%"],
+          o:["had not improved","had doubled since the first years of MOOCs","were above 80%"],
           a:0,
           why:{pt:"Não tinham melhorado.", en:"Had not improved."}
         },
         {
           q:"\"Rather than levelling the playing field\" means that MOOCs ___.",
-          o:["did not reduce inequality","made education equal","were only for athletes"],
+          o:["did not reduce inequality","made education equal for rich and poor learners everywhere","were for athletes"],
           a:0,
           why:{pt:"Não reduziram a desigualdade.", en:"They did not reduce inequality."}
         },

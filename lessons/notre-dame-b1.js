@@ -107,20 +107,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"\"The forest\" was ___.",
-          o:["the oak framework of the roof","a park near the cathedral","a stained-glass window"],
+          o:["the oak framework of the roof","a park with old trees near the cathedral","a stained-glass window"],
           a:0,
           why:{pt:"A estrutura de carvalho do telhado.", en:"The oak roof framework."}
         },
         {
           q:"The spire had been added ___.",
-          o:["in the nineteenth century","in the year 1163","after the fire of 2019"],
+          o:["in the nineteenth century","in 1163","after the fire of 2019, as a temporary structure"],
           a:0,
           why:{pt:"No século XIX.", en:"In the nineteenth century."}
         },
@@ -138,7 +138,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The extra donations were ___.",
-          o:["set aside for further work","returned to the donors","spent on other churches"],
+          o:["set aside for further work","returned to the donors who asked for their money back","spent elsewhere"],
           a:0,
           why:{pt:"Reservadas para mais obras.", en:"Set aside for further work."}
         }
@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,19 +235,19 @@ Answer: unfair`
       items:[
         {
           q:"The huge number of donors suggests that Notre-Dame was seen as ___.",
-          o:["a symbol for people worldwide","only a French monument","a tourist attraction only"],
+          o:["a symbol for people worldwide","only a monument for French Catholics and tourists","a tourist site"],
           a:0,
           why:{pt:"Um símbolo para pessoas do mundo todo.", en:"A symbol for people worldwide."}
         },
         {
           q:"Using medieval techniques shows a desire to ___.",
-          o:["respect the original craftsmanship","save money","finish faster"],
+          o:["respect the original craftsmanship","save money on materials and on the workers' salaries","finish faster"],
           a:0,
           why:{pt:"Respeitar o trabalho artesanal original.", en:"Respect the original craftsmanship."}
         },
         {
           q:"The pale stone \"that had been dark for centuries\" means that ___.",
-          o:["dirt had covered its real colour","it was painted black","the fire changed its colour"],
+          o:["dirt had covered its real colour","it had been painted black during the nineteenth century","the fire did it"],
           a:0,
           why:{pt:"A sujeira cobria a cor verdadeira.", en:"Dirt had covered its real colour."}
         },

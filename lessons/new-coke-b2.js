@@ -95,7 +95,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension", rev:1,
+      id:"comprehension", rev:2,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,19 +112,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The company replaced the original instead of selling both because ___.",
-          o:["it feared splitting its own market share","the old formula had become illegal","stores had no space for two colas"],
+          o:["it feared splitting its own market share","the old formula had become illegal to sell in the United States","stores had no space"],
           a:0,
           why:{pt:"Temia dividir a própria participação.", en:"It feared splitting its own share."}
         },
         {
           q:"According to the text, consumers were buying ___.",
-          o:["continuity, memory and identity, not just a flavor","the lowest price they could find in the store","a drink that they believed was good for health"],
+          o:["continuity, memory and identity, not just a flavor","the lowest price they could find in the store or at the gas station","a health drink"],
           a:0,
           why:{pt:"Continuidade, memória e identidade.", en:"Continuity, memory and identity."}
         },
         {
           q:"After the return of Coca-Cola Classic, its sales ___.",
-          o:["surpassed their pre-crisis levels","never fully recovered","stayed below Pepsi's sales"],
+          o:["surpassed their pre-crisis levels","never fully recovered after the summer of 1985","stayed below Pepsi"],
           a:0,
           why:{pt:"Superaram o nível pré-crise.", en:"They surpassed pre-crisis levels."}
         },
