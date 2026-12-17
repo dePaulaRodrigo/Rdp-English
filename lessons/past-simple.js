@@ -298,6 +298,50 @@ en:`
         12:{pt:"Buy é irregular: bought.", en:"Buy is irregular: bought."},
         13:{pt:"Didn't + forma base.", en:"Didn't + base form."},
         14:{pt:"Tell + pessoa: told me.", en:"Tell + person: told me."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "We [[1]] to Salvador last summer.",
+        "I [[2]] my keys at home this morning.",
+        "She [[3]] English at a school in Lisbon.",
+        "The bus [[4]] suddenly.",
+        "They [[5]] a lot of photos on the trip.",
+        "I didn't [[6]] the email.",
+        "Where [[7]] you buy that jacket?",
+        "Who [[8]] you yesterday? (call)"
+      ],
+      answers:{1:["went"],2:["left","forgot"],3:["studied"],4:["stopped"],5:["took"],6:["see","read","get"],7:["did"],8:["called"]},
+      hint:{"1":"go","2":"leave","3":"study","4":"stop","5":"take","6":"see"},
+      sub:{"1":"forms","2":"forms","3":"forms","4":"forms","5":"forms","6":"forms","7":"forms","8":"forms"},
+      why:{
+        1:{pt:"Go é irregular: went.", en:"Go is irregular: went."},
+        2:{pt:"Leave é irregular: left.", en:"Leave is irregular: left."},
+        3:{pt:"Consoante + Y: IED.", en:"Consonant + Y: IED."},
+        4:{pt:"Consoante + vogal + consoante: dobra a última (stopped).", en:"Consonant + vowel + consonant: double the last one (stopped)."},
+        5:{pt:"Take é irregular: took.", en:"Take is irregular: took."},
+        6:{pt:"Depois de didn't, o verbo volta à base.", en:"After didn't, the verb goes back to the base form."},
+        7:{pt:"Pergunta no passado: WH + did + sujeito + verbo.", en:"Past question: WH + did + subject + verb."},
+        8:{pt:"Pergunta sobre o sujeito: sem did, verbo no passado.", en:"Question about the subject: no did, verb in the past."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Passe a frase para o passado. Digite a frase inteira.", en:"Put the sentence in the past. Type the whole sentence."},
+      lines:[
+        {src:"I work from home.", key:{pt:"PASSADO", en:"PAST"}, text:"Yesterday [[1]]"},
+        {src:"She buys bread.", key:{pt:"PASSADO", en:"PAST"}, text:"Yesterday [[2]]"},
+        {src:"We don't watch TV.", key:{pt:"PASSADO", en:"PAST"}, text:"Last night [[3]]"},
+        {src:"Do you like the movie?", key:{pt:"PASSADO", en:"PAST"}, text:"[[4]]"},
+        {src:"He pays the bills.", key:{pt:"PASSADO", en:"PAST"}, text:"[[5]]"},
+        {src:"Where does she go?", key:{pt:"PASSADO", en:"PAST"}, text:"[[6]]"}
+      ],
+      answers:{1:["I worked from home"],2:["she bought bread"],3:["we didn't watch TV","we did not watch TV"],4:["Did you like the movie?"],5:["He paid the bills"],6:["Where did she go?"]},
+      why:{
+        1:{pt:"Regular: + ED.", en:"Regular: + ED."},
+        2:{pt:"Buy → bought.", en:"Buy → bought."},
+        3:{pt:"Negativa no passado: didn't + verbo na base.", en:"Past negative: didn't + base verb."},
+        4:{pt:"Pergunta no passado: did.", en:"Past question: did."},
+        5:{pt:"Pay → paid (não payed).", en:"Pay → paid (not payed)."},
+        6:{pt:"Does → did; o verbo continua na base.", en:"Does → did; the verb stays in the base form."}
       }}
   ]
 });

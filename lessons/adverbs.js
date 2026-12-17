@@ -241,6 +241,49 @@ en:`
         7:{pt:"Intensidade antes do adjetivo: very (também aceito: really).", en:"Degree before the adjective: very (also accepted: really)."},
         8:{pt:"Advérbio de good: incredibly well.", en:"Adverb of good: incredibly well."},
         9:{pt:"Hardly ever = quase nunca.", en:"Hardly ever = almost never."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o advérbio formado a partir da palavra entre parênteses.", en:"Type the adverb formed from the word in brackets."},
+      lines:[
+        "Please drive [[1]]. (careful)",
+        "She speaks English very [[2]]. (good)",
+        "He runs very [[3]]. (fast)",
+        "We worked [[4]] all day. (hard)",
+        "The kids played [[5]] in the garden. (happy)",
+        "I [[6]] go to the gym. Maybe once a year. (quase nunca)",
+        "She answered [[7]]. (polite)",
+        "I arrived [[8]] this morning. (late)"
+      ],
+      answers:{1:["carefully"],2:["well"],3:["fast"],4:["hard"],5:["happily"],6:["hardly ever","rarely","seldom"],7:["politely"],8:["late"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Adjetivo + LY.", en:"Adjective + LY."},
+        2:{pt:"Good → well (irregular).", en:"Good → well (irregular)."},
+        3:{pt:"Fast não muda: o advérbio é fast.", en:"Fast doesn't change: the adverb is fast."},
+        4:{pt:"Hard (com esforço) não muda; hardly é 'quase não'.", en:"Hard (with effort) doesn't change; hardly means 'almost not'."},
+        5:{pt:"Y vira ILY.", en:"Y becomes ILY."},
+        6:{pt:"Quase nunca: hardly ever.", en:"Hardly ever."},
+        7:{pt:"Adjetivo + LY.", en:"Adjective + LY."},
+        8:{pt:"Late não muda; lately é 'ultimamente'.", en:"Late doesn't change; lately means 'recently'."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Ela canta muito bem.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Fale devagar, por favor.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ele dirige rápido.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Ultimamente eu tenho dormido mal.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela trabalha muito.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eu quase nunca como carne.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["She sings very well"],2:["Speak slowly please","Please speak slowly","Speak slowly, please"],3:["He drives fast"],4:["Lately I have been sleeping badly","Lately I have slept badly","I have been sleeping badly lately","I have slept badly lately","Lately I have been sleeping poorly","I have been sleeping poorly lately","Lately I've been sleeping badly","Lately I've slept badly","I've been sleeping badly lately","I've slept badly lately","Lately I've been sleeping poorly","I've been sleeping poorly lately"],5:["She works hard","She works a lot","She works very hard"],6:["I hardly ever eat meat","I rarely eat meat","I seldom eat meat","I almost never eat meat"]},
+      why:{
+        1:{pt:"Bem: well.", en:"Well."},
+        2:{pt:"Devagar: slowly.", en:"Slowly."},
+        3:{pt:"Fast não muda.", en:"Fast doesn't change."},
+        4:{pt:"Ultimamente: lately. Mal: badly.", en:"Lately; badly."},
+        5:{pt:"Trabalhar muito: work hard (ou a lot).", en:"Work hard (or a lot)."},
+        6:{pt:"Quase nunca: hardly ever, antes do verbo.", en:"Hardly ever, before the verb."}
       }}
   ]
 });

@@ -274,6 +274,49 @@ en:`
         8:{pt:"Pergunta no passado com have to: did.", en:"Past question with have to: did."},
         9:{pt:"Não pode acontecer: mustn't (também aceito: can't).", en:"Must not happen: mustn't (also accepted: can't)."},
         10:{pt:"Não precisa: don't have to.", en:"Not necessary: don't have to."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "I [[1]] to work on Saturdays. It's my schedule.",
+        "She [[2]] to wear a uniform at work.",
+        "You [[3]] smoke here. It's forbidden.",
+        "You don't [[4]] to come. It's optional.",
+        "We [[5]] to leave early yesterday.",
+        "Do I [[6]] to bring anything?",
+        "I really [[7]] call my mom. I miss her.",
+        "He doesn't [[8]] to work tomorrow. It's a holiday."
+      ],
+      answers:{1:["have"],2:["has"],3:["mustn't","must not","can't","cannot"],4:["have"],5:["had"],6:["have","need"],7:["must","should"],8:["have","need"]},
+      sub:{"1":"obligation","2":"obligation","3":"obligation","4":"obligation","5":"obligation","6":"obligation","7":"obligation","8":"obligation"},
+      why:{
+        1:{pt:"Obrigação externa: have to.", en:"External obligation: have to."},
+        2:{pt:"Terceira pessoa: has to.", en:"Third person: has to."},
+        3:{pt:"Proibição: mustn't.", en:"Prohibition: mustn't."},
+        4:{pt:"Não é necessário: don't have to.", en:"Not necessary: don't have to."},
+        5:{pt:"Obrigação no passado: had to.", en:"Past obligation: had to."},
+        6:{pt:"Pergunta: Do I have to…?", en:"Question: Do I have to…?"},
+        7:{pt:"Obrigação que eu mesmo sinto: must.", en:"Obligation I feel myself: must."},
+        8:{pt:"Doesn't have to: não precisa.", en:"Doesn't have to: not necessary."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"She has to work today.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"You have to pay.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"I have to wake up early.", key:{pt:"PASSADO", en:"PAST"}, text:"[[3]]"},
+        {src:"Você não pode estacionar aqui. (proibido)", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Você não precisa pagar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eu tive que trabalhar no domingo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["She doesn't have to work today","She does not have to work today"],2:["Do you have to pay?"],3:["I had to wake up early"],4:["You mustn't park here","You must not park here","You can't park here","You cannot park here"],5:["You don't have to pay","You do not have to pay","You don't need to pay","You do not need to pay"],6:["I had to work on Sunday"]},
+      why:{
+        1:{pt:"Negativa: doesn't have to.", en:"Negative: doesn't have to."},
+        2:{pt:"Pergunta: Do you have to…?", en:"Question: Do you have to…?"},
+        3:{pt:"Passado: had to.", en:"Past: had to."},
+        4:{pt:"Proibição: mustn't (ou can't).", en:"Prohibition: mustn't (or can't)."},
+        5:{pt:"Não precisa: don't have to.", en:"Don't have to."},
+        6:{pt:"Tive que: had to.", en:"Had to."}
       }}
   ]
 });

@@ -249,6 +249,49 @@ en:`
         11:{pt:"Particípio de read: read.", en:"Past participle of read: read."},
         12:{pt:"Particípio de see: seen.", en:"Past participle of see: seen."},
         13:{pt:"Yesterday é tempo terminado: Past Simple.", en:"Yesterday is finished time: Past Simple."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "I have [[1]] to Chile twice. (be)",
+        "She has [[2]] her homework. (finish)",
+        "[[3]] you ever eaten sushi?",
+        "We haven't [[4]] the new movie yet. (see)",
+        "He has [[5]] his phone. He can't find it. (lose)",
+        "I've [[6]] written the email. (já)",
+        "Have you finished [[7]]? (ainda)",
+        "They have [[8]] a new car. (buy)"
+      ],
+      answers:{1:["been"],2:["finished","already finished"],3:["Have"],4:["seen"],5:["lost"],6:["already","just"],7:["yet"],8:["bought"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Experiência de viagem: have been to.", en:"Travel experience: have been to."},
+        2:{pt:"Particípio regular: + ED.", en:"Regular participle: + ED."},
+        3:{pt:"Pergunta: have + sujeito + ever + particípio.", en:"Question: have + subject + ever + participle."},
+        4:{pt:"See → seen.", en:"See → seen."},
+        5:{pt:"Lose → lost; resultado no presente.", en:"Lose → lost; result in the present."},
+        6:{pt:"Já: already, entre have e o particípio.", en:"Already, between have and the participle."},
+        7:{pt:"Ainda (em pergunta): yet, no fim.", en:"Yet, at the end of a question."},
+        8:{pt:"Buy → bought.", en:"Buy → bought."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"She has called.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"You have been to Rome.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"Eu nunca vi neve.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Você já comeu feijoada?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela acabou de chegar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Eu ainda não terminei.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["She hasn't called","She has not called","She's not called"],2:["Have you been to Rome?","Have you ever been to Rome?"],3:["I have never seen snow"],4:["Have you ever eaten feijoada?","Have you ever had feijoada?","Have you ever tried feijoada?"],5:["She has just arrived","She just arrived"],6:["I have not finished yet","I haven't finished yet","I have not finished it yet","I haven't finished it yet","I've not finished yet","I've not finished it yet"]},
+      why:{
+        1:{pt:"Negativa: hasn't + particípio.", en:"Negative: hasn't + participle."},
+        2:{pt:"Pergunta: have antes do sujeito.", en:"Question: have before the subject."},
+        3:{pt:"Experiência de vida: have never + particípio.", en:"Life experience: have never + participle."},
+        4:{pt:"Já (alguma vez): ever.", en:"Ever, for experiences."},
+        5:{pt:"Acabou de: has just + particípio.", en:"Has just + participle."},
+        6:{pt:"Ainda não: haven't … yet.", en:"Haven't … yet."}
       }}
   ]
 });

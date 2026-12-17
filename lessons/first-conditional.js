@@ -262,6 +262,49 @@ en:`
         6:{pt:"Se não sair às sete: unless.", en:"If you don't leave by seven: unless."},
         7:{pt:"Depois de as soon as: presente.", en:"After as soon as: present."},
         8:{pt:"Depois de if: presente.", en:"After if: present."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "If it [[1]] tomorrow, we'll stay home. (rain)",
+        "If you study, you [[2]] pass. (pass)",
+        "If she [[3]] late, we'll start without her. (be)",
+        "I won't go [[4]] you come with me.",
+        "If you [[5]] hungry, there's food in the fridge. (be)",
+        "We'll miss the bus if we [[6]] hurry. (not)",
+        "What will you do if you [[7]] the job? (get)",
+        "If I see him, I [[8]] tell him. (will)"
+      ],
+      answers:{1:["rains"],2:["will","'ll"],3:["is"],4:["unless"],5:["are","get"],6:["don't","do not"],7:["get"],8:["will","'ll"]},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Na parte do if: presente.", en:"In the if part: present."},
+        2:{pt:"Na outra parte: will + verbo.", en:"In the other part: will + verb."},
+        3:{pt:"If + presente (is), nunca will be.", en:"If + present (is), never will be."},
+        4:{pt:"A não ser que: unless.", en:"Unless."},
+        5:{pt:"Presente na parte do if.", en:"Present in the if part."},
+        6:{pt:"Negativa no presente: don't.", en:"Present negative: don't."},
+        7:{pt:"If + presente.", en:"If + present."},
+        8:{pt:"Resultado: will.", en:"Result: will."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Se chover, eu vou ficar em casa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Se você precisar, me liga.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu não vou se você não for.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Se ela chegar cedo, nós vamos jantar juntos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"O que você vai fazer se perder o emprego?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Se você não estudar, não vai passar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["If it rains I will stay home","If it rains I will stay at home","I will stay home if it rains","I will stay at home if it rains","If it rains I'll stay home","If it rains I'll stay at home","I'll stay home if it rains","I'll stay at home if it rains"],2:["If you need anything call me","If you need me call me","Call me if you need anything","Call me if you need me","If you need to call me","If you need help call me","Call me if you need help"],3:["I won't go if you don't go","I will not go if you do not go","I won't go unless you go","I won't go if you don't","I will not go if you don't go","I'll not go if you do not go","I'll not go if you don't go","I won't go if you do not go","I will not go unless you go","I'll not go unless you go","I will not go if you do not","I will not go if you don't","I'll not go if you do not","I'll not go if you don't","I won't go if you do not"],4:["If she arrives early we will have dinner together","If she gets here early we will have dinner together","If she arrives early we will eat dinner together","We will have dinner together if she arrives early","If she arrives early we'll have dinner together","If she gets here early we'll have dinner together","If she arrives early we'll eat dinner together","We'll have dinner together if she arrives early"],5:["What will you do if you lose your job?","What are you going to do if you lose your job?","What'll you do if you lose your job"],6:["If you don't study you won't pass","If you do not study you will not pass","You won't pass if you don't study","Unless you study you won't pass","If you do not study you'll not pass","If you do not study you won't pass","If you don't study you will not pass","If you don't study you'll not pass","You will not pass if you do not study","You will not pass if you don't study","You'll not pass if you do not study","You'll not pass if you don't study","You won't pass if you do not study","Unless you study you will not pass","Unless you study you'll not pass"]},
+      why:{
+        1:{pt:"If + presente, will + verbo.", en:"If + present, will + verb."},
+        2:{pt:"If + presente + imperativo.", en:"If + present + imperative."},
+        3:{pt:"If + don't, ou unless.", en:"If + don't, or unless."},
+        4:{pt:"Se + subjuntivo (chegar) = if + presente.", en:"If + present."},
+        5:{pt:"Pergunta: What will you do if…?", en:"What will you do if…?"},
+        6:{pt:"Negativa: don't … won't.", en:"Negative: don't … won't."}
       }}
   ]
 });

@@ -234,6 +234,49 @@ en:`
         11:{pt:"Have got to = have to.", en:"Have got to = have to."},
         12:{pt:"Compromisso, presente: have.", en:"Appointment, present: have."},
         13:{pt:"Experiência: have a good meeting.", en:"Experience: have a good meeting."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "I've [[1]] a new car.",
+        "She [[2]] got two brothers.",
+        "We haven't [[3]] any money.",
+        "[[4]] you got a pen?",
+        "\"Has he got a dog?\" \"Yes, he [[5]].\"",
+        "I've got [[6]] go. Bye!",
+        "I [[7]] breakfast at seven every day.",
+        "She [[8]] a headache."
+      ],
+      answers:{1:["got"],2:["has","'s"],3:["got"],4:["Have"],5:["has"],6:["to"],7:["have","eat"],8:["has","has got","'s got"]},
+      sub:{"1":"have got","2":"have got","3":"have got","4":"have got","5":"have got","6":"have got","7":"have got","8":"have got"},
+      why:{
+        1:{pt:"Have got = have (posse).", en:"Have got = have (possession)."},
+        2:{pt:"Terceira pessoa: has got.", en:"Third person: has got."},
+        3:{pt:"Negativa: haven't got.", en:"Negative: haven't got."},
+        4:{pt:"Pergunta: Have you got…?", en:"Question: Have you got…?"},
+        5:{pt:"Resposta curta: has, sem got.", en:"Short answer: has, without got."},
+        6:{pt:"Have got to = have to.", en:"Have got to = have to."},
+        7:{pt:"Comer (ação) não usa have got: have breakfast.", en:"Eating (an action) doesn't take have got: have breakfast."},
+        8:{pt:"Dor: have/has (got) a headache.", en:"Pain: have/has (got) a headache."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"He has got a car.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"You have got time.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"I have a cold.", key:{pt:"HAVE GOT", en:"HAVE GOT"}, text:"[[3]]"},
+        {src:"She has blue eyes.", key:{pt:"HAVE GOT", en:"HAVE GOT"}, text:"[[4]]"},
+        {src:"Do they have kids?", key:{pt:"HAVE GOT", en:"HAVE GOT"}, text:"[[5]]"},
+        {src:"I have to leave.", key:{pt:"HAVE GOT", en:"HAVE GOT"}, text:"[[6]]"}
+      ],
+      answers:{1:["He hasn't got a car","He has not got a car","He doesn't have a car","He does not have a car","He's not got a car"],2:["Have you got time?","Do you have time?"],3:["I have got a cold","I've got a cold"],4:["She has got blue eyes","She's got blue eyes"],5:["Have they got kids?","Have they got children?"],6:["I have got to leave","I've got to leave","I've gotta leave","I have gotta leave"]},
+      why:{
+        1:{pt:"Negativa: hasn't got.", en:"Negative: hasn't got."},
+        2:{pt:"Pergunta: Have you got…?", en:"Question: Have you got…?"},
+        3:{pt:"Have = have got.", en:"Have = have got."},
+        4:{pt:"Has = has got.", en:"Has = has got."},
+        5:{pt:"Pergunta com have got: sem do.", en:"Question with have got: no do."},
+        6:{pt:"Have to = have got to.", en:"Have to = have got to."}
       }}
   ]
 });

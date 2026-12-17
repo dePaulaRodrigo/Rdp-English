@@ -257,6 +257,49 @@ en:`
         10:{pt:"Na fala, who + preposição no fim.", en:"In speech, who + preposition at the end."},
         11:{pt:"She's é she is.", en:"She's is she is."},
         12:{pt:"O vestido é dela: whose.", en:"The dress is hers: whose."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite whose, who ou who's.", en:"Type whose, who or who's."},
+      lines:[
+        "[[1]] bag is this?",
+        "[[2]] is that man?",
+        "[[3]] calling, please?",
+        "That's the woman [[4]] son is a doctor.",
+        "[[5]] car did you borrow?",
+        "I have a friend [[6]] lives in Paris.",
+        "\"[[7]] is this?\" \"It's mine.\"",
+        "He's the singer [[8]] song won the prize."
+      ],
+      answers:{1:["Whose"],2:["Who"],3:["Who's","Who is"],4:["whose"],5:["Whose"],6:["who","that"],7:["Whose"],8:["whose"]},
+      sub:{"1":"whose","2":"whose","3":"whose","4":"whose","5":"whose","6":"whose","7":"whose","8":"whose"},
+      why:{
+        1:{pt:"De quem: whose.", en:"Whose."},
+        2:{pt:"Quem: who.", en:"Who."},
+        3:{pt:"Who's = who is.", en:"Who's = who is."},
+        4:{pt:"Cujo: whose.", en:"Whose (possession)."},
+        5:{pt:"De quem: whose + substantivo.", en:"Whose + noun."},
+        6:{pt:"Pessoa sujeito: who.", en:"Person as subject: who."},
+        7:{pt:"Whose sozinho: de quem é.", en:"Whose on its own."},
+        8:{pt:"Cuja: whose.", en:"Whose (possession)."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"De quem é este celular?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"De quem são essas chaves?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Este é o homem cuja casa pegou fogo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Quem é ela?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Conheço uma mulher cujo marido é piloto.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Quem está ligando?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Whose phone is this?","Whose cell phone is this?","Whose is this phone?"],2:["Whose keys are these?","Whose keys are those?","Whose are these keys?","Whose are those keys?"],3:["This is the man whose house caught fire","This is the man whose house burned down","This is the man whose house was on fire"],4:["Who is she?","Who's she"],5:["I know a woman whose husband is a pilot"],6:["Who is calling?","Who's calling"]},
+      why:{
+        1:{pt:"Whose + substantivo + is this.", en:"Whose + noun + is this."},
+        2:{pt:"Plural: whose … are these.", en:"Plural: whose … are these."},
+        3:{pt:"Cuja: whose.", en:"Whose."},
+        4:{pt:"Quem: who.", en:"Who."},
+        5:{pt:"Cujo: whose.", en:"Whose."},
+        6:{pt:"Who is (who's) + -ING.", en:"Who is + -ING."}
       }}
   ]
 });

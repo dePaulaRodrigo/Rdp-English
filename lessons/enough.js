@@ -234,6 +234,49 @@ en:`
         8:{pt:"Demais: too.", en:"More than is good: too."},
         9:{pt:"Contável: too many.", en:"Countable: too many."},
         10:{pt:"Enough + substantivo (advice).", en:"Enough + noun (advice)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite enough ou too.", en:"Type enough or too."},
+      lines:[
+        "This coffee is [[1]] hot. I can't drink it.",
+        "We don't have [[2]] chairs for everyone.",
+        "He isn't tall [[3]] to play basketball.",
+        "I'm [[4]] tired to go out tonight.",
+        "Is the room big [[5]] for four people?",
+        "You're driving [[6]] fast. Slow down!",
+        "Do you have [[7]] money for the ticket?",
+        "She didn't study hard [[8]]."
+      ],
+      answers:{1:["too"],2:["enough"],3:["enough"],4:["too"],5:["enough"],6:["too"],7:["enough"],8:["enough"]},
+      sub:{"1":"position","2":"position","3":"position","4":"position","5":"position","6":"position","7":"position","8":"position"},
+      why:{
+        1:{pt:"Excesso: too + adjetivo.", en:"Excess: too + adjective."},
+        2:{pt:"Enough antes do substantivo.", en:"Enough before a noun."},
+        3:{pt:"Enough depois do adjetivo.", en:"Enough after an adjective."},
+        4:{pt:"Too + adjetivo + to.", en:"Too + adjective + to."},
+        5:{pt:"Adjetivo + enough + for.", en:"Adjective + enough + for."},
+        6:{pt:"Excesso: too + advérbio.", en:"Excess: too + adverb."},
+        7:{pt:"Enough + substantivo.", en:"Enough + noun."},
+        8:{pt:"Enough depois do advérbio.", en:"Enough after an adverb."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Não temos tempo suficiente.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Ele não é velho o suficiente para dirigir.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Está quente demais.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"A sopa está boa o suficiente.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Ela é jovem demais para votar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Já chega!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["We don't have enough time","We do not have enough time"],2:["He isn't old enough to drive","He is not old enough to drive","He's not old enough to drive"],3:["It is too hot","It's too hot"],4:["The soup is good enough"],5:["She is too young to vote","She's too young to vote"],6:["That is enough","Enough","That's enough"]},
+      why:{
+        1:{pt:"Enough antes do substantivo.", en:"Enough before a noun."},
+        2:{pt:"Adjetivo + enough + to.", en:"Adjective + enough + to."},
+        3:{pt:"Demais: too + adjetivo.", en:"Too + adjective."},
+        4:{pt:"Adjetivo + enough.", en:"Adjective + enough."},
+        5:{pt:"Too + adjetivo + to.", en:"Too + adjective + to."},
+        6:{pt:"Enough sozinho.", en:"Enough on its own."}
       }}
   ]
 });

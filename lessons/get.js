@@ -232,6 +232,49 @@ en:`
         7:{pt:"Chegar: get there.", en:"Arrive: get there."},
         8:{pt:"Permanecer: stay.", en:"Remain: stay."},
         9:{pt:"Get over = superar.", en:"Get over = recover from."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "It's [[1]] dark. Let's go home.",
+        "What time did you [[2]] home?",
+        "I [[3]] up at six every day.",
+        "She got [[4]] last year. Her husband is Italian.",
+        "I [[5]] your message. Thanks!",
+        "Don't [[6]] angry. It was a joke.",
+        "How do you get [[7]] with your boss? (relacionar-se)",
+        "We got [[8]] the bus at the last stop."
+      ],
+      answers:{1:["getting"],2:["get"],3:["get","wake"],4:["married"],5:["got","received"],6:["get"],7:["along","on"],8:["off"]},
+      sub:{"1":"get","2":"get","3":"get","4":"get","5":"get","6":"get","7":"get","8":"get"},
+      why:{
+        1:{pt:"Mudança em andamento: getting + adjetivo.", en:"Change in progress: getting + adjective."},
+        2:{pt:"Chegar em casa: get home (sem to).", en:"Arrive home: get home (no to)."},
+        3:{pt:"Levantar: get up.", en:"Get up."},
+        4:{pt:"Casar-se: get married.", en:"Get married."},
+        5:{pt:"Receber: get (passado got).", en:"Receive: get (past got)."},
+        6:{pt:"Ficar + adjetivo: get angry.", en:"Get + adjective: get angry."},
+        7:{pt:"Dar-se bem: get along.", en:"Get along."},
+        8:{pt:"Descer do ônibus: get off.", en:"Get off the bus."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Está ficando frio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eu cheguei tarde.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ela ficou nervosa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Nós nos casamos em 2020.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Entre no carro.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ele se dá bem com todo mundo.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["It is getting cold","It is getting colder","It's getting cold","It's getting colder"],2:["I got home late","I arrived late","I got here late","I got there late"],3:["She got nervous"],4:["We got married in 2020"],5:["Get in the car","Get into the car"],6:["He gets along with everyone","He gets along with everybody","He gets on with everyone","He gets on with everybody"]},
+      why:{
+        1:{pt:"Ficando: getting + adjetivo.", en:"Getting + adjective."},
+        2:{pt:"Chegar: get (home/here/there) ou arrive.", en:"Get home/here/there, or arrive."},
+        3:{pt:"Ficar + adjetivo (mudança): get.", en:"Get + adjective (change)."},
+        4:{pt:"Casar-se: get married.", en:"Get married."},
+        5:{pt:"Entrar no carro: get in.", en:"Get in the car."},
+        6:{pt:"Dar-se bem: get along with.", en:"Get along with."}
       }}
   ]
 });

@@ -288,6 +288,49 @@ en:`
         9:{pt:"Tirar foto: take a photo.", en:"Take a photo."},
         10:{pt:"Receber visitas: have someone over.", en:"Guests: have someone over."},
         11:{pt:"Tempo que algo leva: it takes.", en:"How long: it takes."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "Let's [[1]] lunch together.",
+        "I [[2]] a shower every morning.",
+        "We had a great [[3]] at the party. (tempo)",
+        "Did you [[4]] a good trip?",
+        "I'm [[5]] a coffee. Do you want one?",
+        "We're having some friends [[6]] tonight.",
+        "Can I [[7]] a look?",
+        "Don't forget to [[8]] your medicine."
+      ],
+      answers:{1:["have"],2:["take","have"],3:["time"],4:["have"],5:["having"],6:["over"],7:["have","take"],8:["take"]},
+      sub:{"1":"have","2":"have","3":"have","4":"have","5":"have","6":"have","7":"have","8":"have"},
+      why:{
+        1:{pt:"Refeições: have lunch (não take).", en:"Meals: have lunch."},
+        2:{pt:"Tomar banho: take (ou have) a shower.", en:"Take (or have) a shower."},
+        3:{pt:"Divertir-se: have a great time.", en:"Have a great time."},
+        4:{pt:"Experiências: have a good trip.", en:"Experiences: have a good trip."},
+        5:{pt:"Tomar uma bebida: have a coffee.", en:"Drinks: have a coffee."},
+        6:{pt:"Receber visitas: have someone over.", en:"Have someone over."},
+        7:{pt:"Dar uma olhada: have a look.", en:"Have a look."},
+        8:{pt:"Tomar remédio: take (não have).", en:"Medicine: take."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu tomo café da manhã às sete.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Vamos tomar um café?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Divirta-se!", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Tome o remédio depois do almoço.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu vou receber uns amigos no sábado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Nós tivemos uma discussão.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I have breakfast at seven","I have breakfast at 7","I eat breakfast at seven","I eat breakfast at 7","I've breakfast at seven","I've breakfast at 7"],2:["Let's have a coffee","Shall we have a coffee?","Do you want to have a coffee?","Let's get a coffee"],3:["Have fun","Have a good time","Have a great time","Enjoy yourself"],4:["Take the medicine after lunch","Take your medicine after lunch"],5:["I am having some friends over on Saturday","I am having friends over on Saturday","I will have some friends over on Saturday","I'm having some friends over on Saturday","I'm having friends over on Saturday","I'll have some friends over on Saturday"],6:["We had an argument","We had a fight","We had a discussion"]},
+      why:{
+        1:{pt:"Tomar café da manhã: have breakfast.", en:"Have breakfast."},
+        2:{pt:"Tomar uma bebida: have.", en:"Have a drink."},
+        3:{pt:"Have fun.", en:"Have fun."},
+        4:{pt:"Remédio: take.", en:"Medicine: take."},
+        5:{pt:"Receber visitas: have someone over.", en:"Have someone over."},
+        6:{pt:"Ter uma discussão: have an argument.", en:"Have an argument."}
       }}
   ]
 });

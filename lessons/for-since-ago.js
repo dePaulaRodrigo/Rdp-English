@@ -215,6 +215,49 @@ en:`
         8:{pt:"Atrás, com Past Simple: ago.", en:"Back from now, with the Past Simple: ago."},
         9:{pt:"It's been + período + since.", en:"It's been + period + since."},
         10:{pt:"Since = já que.", en:"Since = because."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite for, since ou ago.", en:"Type for, since or ago."},
+      lines:[
+        "I've lived here [[1]] 2019.",
+        "She has worked here [[2]] five years.",
+        "We met three years [[3]].",
+        "I haven't seen him [[4]] Christmas.",
+        "They talked [[5]] two hours.",
+        "He left ten minutes [[6]].",
+        "I've known her [[7]] we were kids.",
+        "It hasn't rained [[8]] weeks."
+      ],
+      answers:{1:["since"],2:["for"],3:["ago"],4:["since"],5:["for"],6:["ago"],7:["since"],8:["for"]},
+      sub:{"1":"for since ago","2":"for since ago","3":"for since ago","4":"for since ago","5":"for since ago","6":"for since ago","7":"for since ago","8":"for since ago"},
+      why:{
+        1:{pt:"Ponto de partida: since.", en:"Starting point: since."},
+        2:{pt:"Período: for.", en:"Period: for."},
+        3:{pt:"Tempo atrás, com passado: ago.", en:"Time back from now, with the past: ago."},
+        4:{pt:"Ponto de partida: since.", en:"Starting point: since."},
+        5:{pt:"Duração: for.", en:"Duration: for."},
+        6:{pt:"Tempo atrás: ago.", en:"Back from now: ago."},
+        7:{pt:"Since + frase com o ponto de partida.", en:"Since + clause with the starting point."},
+        8:{pt:"Período: for.", en:"Period: for."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu moro aqui há dez anos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eu cheguei há duas horas.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ela trabalha aqui desde março.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Nós nos casamos há cinco anos.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu não te vejo há meses.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Há quanto tempo você estuda inglês?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I have lived here for ten years","I have been living here for ten years","I have lived here for 10 years","I have been living here for 10 years","I've lived here for ten years","I've been living here for ten years","I've lived here for 10 years","I've been living here for 10 years"],2:["I arrived two hours ago","I got here two hours ago","I arrived 2 hours ago"],3:["She has worked here since March","She has been working here since March","She's worked here since March","She's been working here since March"],4:["We got married five years ago","We got married 5 years ago","We married five years ago"],5:["I haven't seen you for months","I have not seen you for months","I haven't seen you in months","I have not seen you in months","I've not seen you for months","I've not seen you in months"],6:["How long have you studied English?","How long have you been studying English?"]},
+      why:{
+        1:{pt:"Há (até agora): Present Perfect + for, nunca o presente simples.", en:"Present Perfect + for, never the Present Simple."},
+        2:{pt:"Há (atrás): passado + ago.", en:"Past + ago."},
+        3:{pt:"Desde: Present Perfect + since.", en:"Present Perfect + since."},
+        4:{pt:"Fato terminado: passado + ago.", en:"Finished event: past + ago."},
+        5:{pt:"Negativa com período: haven't + for (ou in).", en:"Negative with a period: haven't + for (or in)."},
+        6:{pt:"Há quanto tempo: How long have you…?", en:"How long have you…?"}
       }}
   ]
 });

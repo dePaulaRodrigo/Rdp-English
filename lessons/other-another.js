@@ -145,6 +145,49 @@ en:`
         5:{pt:"Other + plural: sem S.", en:"Other + plural: no S."},
         6:{pt:"Another + número + plural = mais.", en:"Another + number + plural = more."},
         7:{pt:"O outro lado (de dois): the other.", en:"The other side (of two): the other."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite other, another, others ou the other.", en:"Type other, another, others or the other."},
+      lines:[
+        "Can I have [[1]] coffee, please?",
+        "I have two brothers. One is a doctor, and [[2]] is a teacher.",
+        "Some people like tea. [[3]] prefer coffee.",
+        "Do you have any [[4]] colors?",
+        "We help each [[5]].",
+        "This shirt is too small. Do you have [[6]] one?",
+        "Where are [[7]] students? Only three are here.",
+        "I'll call you [[8]] day."
+      ],
+      answers:{1:["another"],2:["the other"],3:["Others"],4:["other"],5:["other"],6:["another"],7:["the other"],8:["another","some other"]},
+      sub:{"1":"other","2":"other","3":"other","4":"other","5":"other","6":"other","7":"other","8":"other"},
+      why:{
+        1:{pt:"Mais um (singular): another.", en:"One more (singular): another."},
+        2:{pt:"O outro (de dois): the other.", en:"The second of two: the other."},
+        3:{pt:"Outros, sozinho (sem substantivo): others.", en:"Others, on its own."},
+        4:{pt:"Antes de plural: other.", en:"Before a plural: other."},
+        5:{pt:"Um ao outro: each other.", en:"Each other."},
+        6:{pt:"Um outro (singular): another.", en:"A different one: another."},
+        7:{pt:"Os outros (do grupo): the other + plural.", en:"The rest of the group: the other + plural."},
+        8:{pt:"Outro dia (futuro): another day.", en:"Another day."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Quero outra cerveja.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eles se amam.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Onde está o outro sapato?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Você tem outras cores?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Alguns gostam, outros não.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Fica para outro dia.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I want another beer","I would like another beer"],2:["They love each other","They love one another"],3:["Where is the other shoe?","Where's the other shoe"],4:["Do you have other colors?","Do you have any other colors?"],5:["Some like it, others don't","Some like it others don't","Some people like it, others don't","Some people like it others don't","Some like it, others do not","Some like it others do not","Some people like it, others do not","Some people like it others do not"],6:["Maybe another day","Let's leave it for another day","Another day","Some other time","Let's do it another day"]},
+      why:{
+        1:{pt:"Mais uma: another (uma palavra só).", en:"Another (one word)."},
+        2:{pt:"Um ao outro: each other.", en:"Each other."},
+        3:{pt:"O outro (de dois): the other.", en:"The other."},
+        4:{pt:"Plural: other (sem S).", en:"Plural: other (no S)."},
+        5:{pt:"Outros sozinho: others.", en:"Others on its own."},
+        6:{pt:"Outro dia: another day.", en:"Another day."}
       }}
   ]
 });

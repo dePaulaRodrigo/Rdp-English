@@ -246,6 +246,49 @@ en:`
         7:{pt:"Quase certeza, ação em andamento: must + be + -ING.", en:"Almost certain, action in progress: must + be + -ING."},
         8:{pt:"Conselho negativo: shouldn't (também aceito: mustn't).", en:"Negative advice: shouldn't (also accepted: mustn't)."},
         9:{pt:"Conselho com aviso: had better.", en:"Advice with a warning: had better."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "You [[1]] see a doctor. You look sick.",
+        "It [[2]] rain later. I'm not sure.",
+        "You shouldn't [[3]] so much coffee. (drink)",
+        "[[4]] I come in?",
+        "She [[5]] be at home. Her car is outside.",
+        "That [[6]] be Paulo. He's in Europe.",
+        "We [[7]] better go. It's late.",
+        "[[8]] we order a pizza?"
+      ],
+      answers:{1:["should"],2:["might","may","could"],3:["drink"],4:["May","Can","Could"],5:["must"],6:["can't","cannot"],7:["had"],8:["Shall","Should"]},
+      sub:{"1":"modals","2":"modals","3":"modals","4":"modals","5":"modals","6":"modals","7":"modals","8":"modals"},
+      why:{
+        1:{pt:"Conselho: should.", en:"Advice: should."},
+        2:{pt:"Possibilidade incerta: might.", en:"Uncertain possibility: might."},
+        3:{pt:"Modal + verbo na base, sem to.", en:"Modal + base verb, no to."},
+        4:{pt:"Pedir permissão formalmente: May I…?", en:"Formal permission: May I…?"},
+        5:{pt:"Dedução certa: must.", en:"Strong deduction: must."},
+        6:{pt:"Dedução negativa: can't.", en:"Negative deduction: can't."},
+        7:{pt:"Expressão: had better ('é melhor').", en:"Expression: had better."},
+        8:{pt:"Oferta ou sugestão: Shall we…?", en:"Offer or suggestion: Shall we…?"}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Você deveria descansar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Talvez ela venha.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Ele deve estar cansado.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Não pode ser verdade.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Posso abrir a janela?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"É melhor você ir.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["You should rest","You should get some rest"],2:["She might come","She may come","Maybe she will come","She could come","Maybe she'll come"],3:["He must be tired"],4:["It can't be true","It cannot be true","That can't be true","That cannot be true"],5:["Can I open the window?","May I open the window?","Could I open the window?"],6:["You had better go","You'd better go","You should go"]},
+      why:{
+        1:{pt:"Conselho: should.", en:"Advice: should."},
+        2:{pt:"Talvez: might + verbo.", en:"Might + verb."},
+        3:{pt:"Dedução: must be.", en:"Deduction: must be."},
+        4:{pt:"Dedução negativa: can't be.", en:"Negative deduction: can't be."},
+        5:{pt:"Permissão: Can/May I…?", en:"Permission: Can/May I…?"},
+        6:{pt:"É melhor: had better (abreviado 'd better).", en:"Had better ('d better)."}
       }}
   ]
 });

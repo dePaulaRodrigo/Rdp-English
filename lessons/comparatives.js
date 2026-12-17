@@ -274,6 +274,49 @@ en:`
         8:{pt:"Cada vez pior: worse and worse.", en:"More and more bad: worse and worse."},
         9:{pt:"Cada vez pior: worse and worse.", en:"More and more bad: worse and worse."},
         10:{pt:"Superlativo de adjetivo longo: the most important.", en:"Superlative of a long adjective: the most important."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a forma certa do adjetivo entre parênteses.", en:"Type the right form of the adjective in brackets."},
+      lines:[
+        "Rio is [[1]] than São Paulo in the summer. (hot)",
+        "This book is [[2]] than the movie. (interesting)",
+        "My new phone is [[3]] than the old one. (good)",
+        "Today is [[4]] than yesterday. (bad)",
+        "She is [[5]] than her sister. (happy)",
+        "It's the [[6]] city in Brazil. (big)",
+        "It's the [[7]] restaurant in town. (expensive)",
+        "He is as tall [[8]] his father."
+      ],
+      answers:{1:["hotter"],2:["more interesting"],3:["better"],4:["worse"],5:["happier"],6:["biggest"],7:["most expensive"],8:["as"]},
+      sub:{"1":"comparative","2":"comparative","3":"comparative","4":"comparative","5":"comparative","6":"comparative","7":"comparative","8":"comparative"},
+      why:{
+        1:{pt:"Curto, consoante-vogal-consoante: dobra + ER.", en:"Short, consonant-vowel-consonant: double + ER."},
+        2:{pt:"Adjetivo longo: more.", en:"Long adjective: more."},
+        3:{pt:"Irregular: good → better.", en:"Irregular: good → better."},
+        4:{pt:"Irregular: bad → worse.", en:"Irregular: bad → worse."},
+        5:{pt:"Terminado em Y: IER.", en:"Ending in Y: IER."},
+        6:{pt:"Superlativo curto: the + dobra + EST.", en:"Short superlative: the + double + EST."},
+        7:{pt:"Superlativo longo: the most.", en:"Long superlative: the most."},
+        8:{pt:"Igualdade: as … as.", en:"Equality: as … as."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Meu carro é mais rápido que o seu.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Este é o melhor dia da minha vida.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Inglês é mais fácil que alemão.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Ela é tão inteligente quanto o irmão.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"O hotel foi pior do que eu esperava.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"É a cidade mais bonita do Brasil.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["My car is faster than yours","My car is faster than your car"],2:["This is the best day of my life"],3:["English is easier than German"],4:["She is as smart as her brother","She is as intelligent as her brother","She's as smart as her brother","She's as intelligent as her brother"],5:["The hotel was worse than I expected"],6:["It is the most beautiful city in Brazil","It's the most beautiful city in Brazil"]},
+      why:{
+        1:{pt:"Curto: + ER than.", en:"Short: + ER than."},
+        2:{pt:"Good → the best; 'de' no superlativo: of (ou in para lugar).", en:"Good → the best; of after the superlative."},
+        3:{pt:"Easy → easier.", en:"Easy → easier."},
+        4:{pt:"Tão … quanto: as … as.", en:"As … as."},
+        5:{pt:"Bad → worse than.", en:"Bad → worse than."},
+        6:{pt:"Superlativo longo: the most; lugar: in.", en:"Long superlative: the most; place: in."}
       }}
   ]
 });

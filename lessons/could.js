@@ -251,6 +251,50 @@ en:`
         8:{pt:"Conquista numa ocasião: managed to ou was able to.", en:"An achievement on one occasion: managed to or was able to."},
         9:{pt:"Hoje, negativa: can't.", en:"Today, negative: can't."},
         10:{pt:"Sugestão ou oferta: could (também aceito: can).", en:"Suggestion or offer: could (also accepted: can)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "When I was five, I [[1]] swim.",
+        "I [[2]] sleep last night. It was too hot.",
+        "[[3]] you pass the salt, please?",
+        "Could I [[4]] your pen? (borrow)",
+        "Take an umbrella. It [[5]] rain later.",
+        "We [[6]] go to the beach this weekend, if you want.",
+        "She was able [[7]] finish the race.",
+        "I could [[8]] hear him. The music was loud. (quase não)"
+      ],
+      answers:{1:["could"],2:["couldn't","could not"],3:["Could"],4:["borrow"],5:["could","might","may"],6:["could"],7:["to"],8:["hardly","barely"]},
+      hint:{"2":"not"},
+      sub:{"1":"could","2":"could","3":"could","4":"could","5":"could","6":"could","7":"could","8":"could"},
+      why:{
+        1:{pt:"Habilidade no passado: could.", en:"Past ability: could."},
+        2:{pt:"Negativa no passado: couldn't.", en:"Past negative: couldn't."},
+        3:{pt:"Pedido educado: Could you…?", en:"Polite request: Could you…?"},
+        4:{pt:"Could + verbo na base.", en:"Could + base verb."},
+        5:{pt:"Possibilidade: could.", en:"Possibility: could."},
+        6:{pt:"Sugestão: could.", en:"Suggestion: could."},
+        7:{pt:"Conseguiu numa ocasião: was able to.", en:"Managed on one occasion: was able to."},
+        8:{pt:"Quase não: hardly.", en:"Hardly."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"He could read.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"You could help me.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"I can speak French.", key:{pt:"PASSADO", en:"PAST"}, text:"When I was young, [[3]]"},
+        {src:"Você poderia me ajudar?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu não consegui dormir.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Nós poderíamos jantar fora.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["He couldn't read","He could not read"],2:["Could you help me?"],3:["I could speak French"],4:["Could you help me?"],5:["I couldn't sleep","I could not sleep","I wasn't able to sleep","I was not able to sleep"],6:["We could eat out","We could have dinner out","We could go out for dinner","We could go out to dinner"]},
+      why:{
+        1:{pt:"Negativa: couldn't.", en:"Negative: couldn't."},
+        2:{pt:"Pedido: could antes do sujeito.", en:"Request: could before the subject."},
+        3:{pt:"Can → could.", en:"Can → could."},
+        4:{pt:"Pedido educado: Could you…?", en:"Polite request: Could you…?"},
+        5:{pt:"Não conseguir (passado): couldn't.", en:"Couldn't."},
+        6:{pt:"Sugestão: could.", en:"Suggestion: could."}
       }}
   ]
 });

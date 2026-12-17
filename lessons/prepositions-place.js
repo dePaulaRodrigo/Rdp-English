@@ -224,6 +224,49 @@ en:`
         9:{pt:"Dentro de transporte público: on the train.", en:"In public transportation: on the train."},
         10:{pt:"For + substantivo.", en:"For + noun."},
         11:{pt:"Around the corner = logo ali, virando a esquina (também aceito: on).", en:"Around the corner = very close (also accepted: on)."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a preposição que falta. Se não precisar, digite X.", en:"Type the missing preposition. If none is needed, type X."},
+      lines:[
+        "We arrived [[1]] London at night.",
+        "We arrived [[2]] the airport late.",
+        "I'm going [[3]] home now.",
+        "She goes to work [[4]] bus.",
+        "I go to school [[5]] foot.",
+        "The keys are [[6]] the table.",
+        "Let's meet [[7]] the bus stop.",
+        "He got [[8]] the taxi and left."
+      ],
+      answers:{1:["in"],2:["at"],3:["X"],4:["by"],5:["on"],6:["on"],7:["at"],8:["into","in"]},
+      sub:{"1":"place","2":"place","3":"place","4":"place","5":"place","6":"place","7":"place","8":"place"},
+      why:{
+        1:{pt:"Arrive + cidade/país: in.", en:"Arrive + city/country: in."},
+        2:{pt:"Arrive + lugar específico: at.", en:"Arrive + specific place: at."},
+        3:{pt:"Go home: sem to.", en:"Go home: no to."},
+        4:{pt:"Meio de transporte: by.", en:"Means of transport: by."},
+        5:{pt:"A pé: on foot.", en:"On foot."},
+        6:{pt:"Sobre a superfície: on.", en:"On a surface: on."},
+        7:{pt:"Ponto específico: at.", en:"Specific point: at."},
+        8:{pt:"Entrar no carro/táxi: get into.", en:"Get into a car/taxi."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Cheguei em casa às dez.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Ela mora em Paris.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu vou de carro.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"O livro está em cima da mesa.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Nos encontramos no aeroporto.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ele foi à farmácia comprar remédio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I got home at ten","I got home at 10","I arrived home at ten","I arrived home at 10"],2:["She lives in Paris"],3:["I am going by car","I will go by car","I go by car","I am driving","I'm going by car","I'll go by car","I'm driving"],4:["The book is on the table"],5:["We met at the airport","Let's meet at the airport","We will meet at the airport","We'll meet at the airport"],6:["He went to the pharmacy to buy medicine","He went to the drugstore to buy medicine","He went to the pharmacy to get medicine","He went to the drugstore to get medicine"]},
+      why:{
+        1:{pt:"Home: sem preposição.", en:"Home: no preposition."},
+        2:{pt:"Cidade: in.", en:"City: in."},
+        3:{pt:"De carro: by car.", en:"By car."},
+        4:{pt:"Em cima: on.", en:"On."},
+        5:{pt:"Ponto específico: at.", en:"Specific point: at."},
+        6:{pt:"Go to + lugar; finalidade: to + verbo.", en:"Go to + place; purpose: to + verb."}
       }}
   ]
 });

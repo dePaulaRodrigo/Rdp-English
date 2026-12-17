@@ -131,6 +131,49 @@ en:`
         5:{pt:"Antes de our: most of.", en:"Before our: most of."},
         6:{pt:"Principalmente: mostly.", en:"Mainly: mostly."},
         7:{pt:"Quase (terminei): almost.", en:"Nearly (finished): almost."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite most, most of ou almost.", en:"Type most, most of or almost."},
+      lines:[
+        "[[1]] people like music.",
+        "[[2]] my friends live in São Paulo.",
+        "I [[3]] missed the bus.",
+        "[[4]] everyone came to the party.",
+        "It's [[5]] ten o'clock.",
+        "[[6]] the students passed the test.",
+        "I eat meat [[7]] every day.",
+        "[[8]] of them speak English."
+      ],
+      answers:{1:["Most"],2:["Most of"],3:["almost","nearly"],4:["Almost","Nearly"],5:["almost","nearly"],6:["Most of"],7:["almost","nearly"],8:["Most"]},
+      sub:{"1":"most almost","2":"most almost","3":"most almost","4":"most almost","5":"most almost","6":"most almost","7":"most almost","8":"most almost"},
+      why:{
+        1:{pt:"Em geral, sem the: most + substantivo.", en:"In general, no the: most + noun."},
+        2:{pt:"Grupo específico (my, the): most of.", en:"Specific group (my, the): most of."},
+        3:{pt:"Quase (com verbo): almost.", en:"Almost, with a verb."},
+        4:{pt:"Quase todos: almost everyone.", en:"Almost everyone."},
+        5:{pt:"Quase (com número): almost.", en:"Almost, with a number."},
+        6:{pt:"Com the: most of.", en:"With the: most of."},
+        7:{pt:"Quase todo dia: almost every day.", en:"Almost every day."},
+        8:{pt:"Com pronome: most of them.", en:"With a pronoun: most of them."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"A maioria das pessoas trabalha.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"A maioria dos meus amigos é casada.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Quase todo mundo veio.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Eu quase caí.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Quase todos os alunos passaram.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"A maioria deles fala inglês.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["Most people work"],2:["Most of my friends are married"],3:["Almost everyone came","Almost everybody came","Nearly everyone came","Nearly everybody came"],4:["I almost fell","I nearly fell"],5:["Almost all the students passed","Almost all of the students passed","Nearly all the students passed","Nearly all of the students passed","Almost all students passed"],6:["Most of them speak English"]},
+      why:{
+        1:{pt:"Pessoas em geral: most people (sem of).", en:"Most people (no of)."},
+        2:{pt:"Most of + my.", en:"Most of + my."},
+        3:{pt:"Almost everyone (não most everyone).", en:"Almost everyone."},
+        4:{pt:"Almost + verbo.", en:"Almost + verb."},
+        5:{pt:"Quase todos: almost all (não almost the students).", en:"Almost all."},
+        6:{pt:"Most of them.", en:"Most of them."}
       }}
   ]
 });

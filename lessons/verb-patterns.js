@@ -241,6 +241,49 @@ en:`
         7:{pt:"Refuse + TO.", en:"Refuse + TO."},
         8:{pt:"Suggest + -ING.", en:"Suggest + -ING."},
         9:{pt:"Promise + not + TO.", en:"Promise + not + TO."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite o verbo entre parênteses na forma certa: com TO ou com -ING.", en:"Type the verb in brackets in the right form: with TO or with -ING."},
+      lines:[
+        "I want [[1]] a new phone. (buy)",
+        "She enjoys [[2]]. (cook)",
+        "We decided [[3]] home. (stay)",
+        "He finished [[4]] the report. (write)",
+        "I need [[5]] more. (sleep)",
+        "Do you mind [[6]] the door? (close)",
+        "I went to the store [[7]] milk. (buy)",
+        "I want you [[8]] me. (help)"
+      ],
+      answers:{1:["to buy"],2:["cooking"],3:["to stay"],4:["writing"],5:["to sleep"],6:["closing"],7:["to buy"],8:["to help"]},
+      sub:{"1":"to ing","2":"to ing","3":"to ing","4":"to ing","5":"to ing","6":"to ing","7":"to ing","8":"to ing"},
+      why:{
+        1:{pt:"Want + TO.", en:"Want + TO."},
+        2:{pt:"Enjoy + -ING.", en:"Enjoy + -ING."},
+        3:{pt:"Decide + TO.", en:"Decide + TO."},
+        4:{pt:"Finish + -ING.", en:"Finish + -ING."},
+        5:{pt:"Need + TO.", en:"Need + TO."},
+        6:{pt:"Mind + -ING.", en:"Mind + -ING."},
+        7:{pt:"Finalidade (para): TO.", en:"Purpose: TO."},
+        8:{pt:"Quero que você…: want you to.", en:"Want you to."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu quero que você venha.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Ela gosta de nadar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Eu vim aqui para estudar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Pare de reclamar.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Decidimos não ir.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Você se importa de esperar?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I want you to come"],2:["She likes swimming","She likes to swim","She enjoys swimming"],3:["I came here to study"],4:["Stop complaining"],5:["We decided not to go"],6:["Do you mind waiting?","Would you mind waiting?"]},
+      why:{
+        1:{pt:"Quero que você…: want you to (nunca want that you).", en:"Want you to (never want that you)."},
+        2:{pt:"Like + -ING ou TO.", en:"Like + -ING or TO."},
+        3:{pt:"Para (finalidade): TO, sem for.", en:"Purpose: TO, not for."},
+        4:{pt:"Stop + -ING.", en:"Stop + -ING."},
+        5:{pt:"Negativa: not to.", en:"Negative: not to."},
+        6:{pt:"Mind + -ING.", en:"Mind + -ING."}
       }}
   ]
 });

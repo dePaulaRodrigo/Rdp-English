@@ -339,6 +339,49 @@ en:`
         8:{pt:"Be é estado: só used to.", en:"Be is a state: only used to."},
         9:{pt:"No longer vem antes do verbo, na afirmativa.", en:"No longer goes before the verb, in an affirmative."},
         10:{pt:"WH + did + sujeito + use to.", en:"WH + did + subject + use to."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "I [[1]] to live in Recife.",
+        "Did you [[2]] to play soccer?",
+        "She didn't [[3]] to like coffee.",
+        "We used to [[4]] to the beach every summer. (go)",
+        "He doesn't smoke [[5]]. (mais)",
+        "There [[6]] to be a cinema here.",
+        "My grandfather [[7]] tell us stories every night.",
+        "I [[8]] go to the gym. Now I do. (antes não)"
+      ],
+      answers:{1:["used"],2:["use"],3:["use"],4:["go"],5:["anymore","any more"],6:["used"],7:["would","used to"],8:["didn't use to","did not use to","never used to"]},
+      sub:{"1":"used to","2":"used to","3":"used to","4":"used to","5":"used to","6":"used to","7":"used to","8":"used to"},
+      why:{
+        1:{pt:"Hábito ou estado no passado: used to.", en:"Past habit or state: used to."},
+        2:{pt:"Com did, sem D: use to.", en:"With did, no D: use to."},
+        3:{pt:"Com didn't, sem D: use to.", en:"With didn't, no D: use to."},
+        4:{pt:"Used to + verbo na base.", en:"Used to + base verb."},
+        5:{pt:"Não mais: not … anymore.", en:"Not … anymore."},
+        6:{pt:"There used to be: havia antigamente.", en:"There used to be."},
+        7:{pt:"Ação repetida no passado: would (ou used to).", en:"Repeated past action: would (or used to)."},
+        8:{pt:"Negativa: didn't use to.", en:"Negative: didn't use to."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Eu morava em Minas.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Ela não gostava de peixe.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Você jogava videogame?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Aqui tinha uma padaria.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Eu não fumo mais.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Ele não trabalha mais aqui.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I used to live in Minas"],2:["She didn't use to like fish","She did not use to like fish","She never used to like fish"],3:["Did you use to play video games?","Did you use to play videogames?"],4:["There used to be a bakery here"],5:["I don't smoke anymore","I do not smoke anymore","I don't smoke any more","I no longer smoke","I do not smoke any more"],6:["He doesn't work here anymore","He does not work here anymore","He doesn't work here any more","He no longer works here","He does not work here any more"]},
+      why:{
+        1:{pt:"Estado no passado: used to.", en:"Past state: used to."},
+        2:{pt:"Negativa: didn't use to.", en:"Negative: didn't use to."},
+        3:{pt:"Pergunta: Did you use to…?", en:"Did you use to…?"},
+        4:{pt:"Tinha (existia): there used to be.", en:"There used to be."},
+        5:{pt:"Não … mais: not … anymore.", en:"Not … anymore."},
+        6:{pt:"Not … anymore, no fim.", en:"Not … anymore, at the end."}
       }}
   ]
 });

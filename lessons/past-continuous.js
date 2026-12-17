@@ -265,6 +265,50 @@ en:`
         9:{pt:"Ação em andamento, interrompida pelo apagão.", en:"Action in progress, interrupted by the blackout."},
         10:{pt:"Ação completa, com duração definida: Past Simple.", en:"Complete action with a set duration: Past Simple."},
         11:{pt:"While + ação longa.", en:"While + long action."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite a palavra que falta. A pista entre parênteses ajuda.", en:"Type the missing word. The clue in brackets helps."},
+      lines:[
+        "At 8 p.m. yesterday, I [[1]] dinner.",
+        "They [[2]] soccer when it started to rain.",
+        "What [[3]] you doing at midnight?",
+        "She wasn't [[4]] when I called. (listen)",
+        "I was walking home when I [[5]] an old friend. (meet)",
+        "While we [[6]] TV, the lights went out. (watch)",
+        "The sun [[7]] and the birds were singing. (shine)",
+        "When the phone rang, I [[8]] a shower. (take)"
+      ],
+      answers:{1:["was having","was eating","was making","was cooking"],2:["were playing"],3:["were"],4:["listening"],5:["met"],6:["were watching"],7:["was shining"],8:["was taking"]},
+      hint:{"1":"have","2":"play"},
+      sub:{"1":"form","2":"form","3":"form","4":"form","5":"form","6":"form","7":"form","8":"form"},
+      why:{
+        1:{pt:"Ação em andamento num momento do passado: was + -ING.", en:"Action in progress at a past moment: was + -ING."},
+        2:{pt:"Ação longa interrompida: were + -ING.", en:"Long action interrupted: were + -ING."},
+        3:{pt:"Pergunta com you: were + sujeito + -ING.", en:"Question with you: were + subject + -ING."},
+        4:{pt:"Wasn't + -ING.", en:"Wasn't + -ING."},
+        5:{pt:"A ação curta que interrompe fica no Past Simple.", en:"The short action that interrupts is in the Past Simple."},
+        6:{pt:"While + ação longa: Past Continuous.", en:"While + long action: Past Continuous."},
+        7:{pt:"Descrição de cena: Past Continuous.", en:"Setting the scene: Past Continuous."},
+        8:{pt:"Ação em andamento quando outra aconteceu.", en:"Action in progress when another happened."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Reescreva a frase como pede a palavra em destaque. Digite a frase inteira.", en:"Rewrite the sentence as the word in bold asks. Type the whole sentence."},
+      lines:[
+        {src:"I was sleeping.", key:{pt:"NEGATIVA", en:"NEGATIVE"}, text:"[[1]]"},
+        {src:"They were working.", key:{pt:"PERGUNTA", en:"QUESTION"}, text:"[[2]]"},
+        {src:"She is driving.", key:{pt:"PASSADO", en:"PAST"}, text:"[[3]]"},
+        {src:"We are waiting for you.", key:{pt:"PASSADO", en:"PAST"}, text:"[[4]]"},
+        {src:"Eu estava dormindo quando você ligou.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"O que você estava fazendo?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["I wasn't sleeping","I was not sleeping"],2:["Were they working?"],3:["She was driving"],4:["We were waiting for you"],5:["I was sleeping when you called"],6:["What were you doing?"]},
+      why:{
+        1:{pt:"Negativa: wasn't + -ING.", en:"Negative: wasn't + -ING."},
+        2:{pt:"Pergunta: were antes do sujeito.", en:"Question: were before the subject."},
+        3:{pt:"Is → was.", en:"Is → was."},
+        4:{pt:"Are → were.", en:"Are → were."},
+        5:{pt:"Estava + -ndo = was + -ING; a interrupção no Past Simple.", en:"Was + -ING; the interruption in the Past Simple."},
+        6:{pt:"What + were + you + -ING.", en:"What + were + you + -ING."}
       }}
   ]
 });

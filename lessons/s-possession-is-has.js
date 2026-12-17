@@ -195,6 +195,30 @@ en:`
         11:{pt:"Antes de -ing, 's é is.", en:"Before -ing, 's is is."},
         12:{pt:"Antes de particípio (been), 's é has.", en:"Before a past participle (been), 's is has."},
         13:{pt:"Antes de particípio, com objeto depois (a job), 's é has.", en:"Before a past participle followed by an object (a job), 's is has."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Escreva por extenso o que o 's significa: is, has ou (posse) digite 's.", en:"Write out what the 's means: is, has, or (possession) type 's."},
+      lines:[
+        "She's a nurse. → She [[1]] a nurse.",
+        "He's finished. → He [[2]] finished.",
+        "It's raining. → It [[3]] raining.",
+        "She's got a cat. → She [[4]] got a cat.",
+        "That's Pedro's car. → That is Pedro[[5]] car.",
+        "He's been to Peru. → He [[6]] been to Peru.",
+        "Ana's tired. → Ana [[7]] tired.",
+        "Ana's left. → Ana [[8]] left."
+      ],
+      answers:{1:["is"],2:["has"],3:["is"],4:["has"],5:["'s"],6:["has"],7:["is"],8:["has"]},
+      sub:{"1":"is has","2":"is has","3":"is has","4":"is has","5":"is has","6":"is has","7":"is has","8":"is has"},
+      why:{
+        1:{pt:"'s + substantivo/adjetivo: is.", en:"'s + noun/adjective: is."},
+        2:{pt:"'s + particípio: has.", en:"'s + participle: has."},
+        3:{pt:"'s + -ING: is.", en:"'s + -ING: is."},
+        4:{pt:"'s got: has got.", en:"'s got: has got."},
+        5:{pt:"Nome + 's + substantivo: posse.", en:"Name + 's + noun: possession."},
+        6:{pt:"'s been: has been.", en:"'s been: has been."},
+        7:{pt:"'s + adjetivo: is.", en:"'s + adjective: is."},
+        8:{pt:"'s + particípio (left): has.", en:"'s + participle (left): has."}
       }}
   ]
 });

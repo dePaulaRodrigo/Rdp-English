@@ -238,6 +238,49 @@ en:`
         8:{pt:"Contável, positivo: a few.", en:"Countable, positive: a few."},
         9:{pt:"A few slices.", en:"A few slices."},
         10:{pt:"A little cheese.", en:"A little cheese."}
+      }},
+    { id:"type-gap", rev:1, title:"Type the answer", type:"gap", input:"type", layout:"list",
+      instructions:{pt:"Digite some, any, a few ou a little.", en:"Type some, any, a few or a little."},
+      lines:[
+        "There's [[1]] milk in the fridge.",
+        "Do you have [[2]] questions?",
+        "I don't have [[3]] money.",
+        "I have [[4]] friends in Rio. Three or four.",
+        "Can I have [[5]] sugar in my coffee?",
+        "Would you like [[6]] cake?",
+        "There isn't [[7]] bread left.",
+        "I need [[8]] help, please."
+      ],
+      answers:{1:["some","a little"],2:["any"],3:["any"],4:["a few"],5:["a little","some"],6:["some"],7:["any"],8:["some","a little"]},
+      sub:{"1":"some any","2":"some any","3":"some any","4":"some any","5":"some any","6":"some any","7":"some any","8":"some any"},
+      why:{
+        1:{pt:"Afirmativa: some.", en:"Affirmative: some."},
+        2:{pt:"Pergunta: any.", en:"Question: any."},
+        3:{pt:"Negativa: any.", en:"Negative: any."},
+        4:{pt:"Poucos (contável, sentido positivo): a few.", en:"Some (countable): a few."},
+        5:{pt:"Um pouco (incontável): a little.", en:"A small amount (uncountable): a little."},
+        6:{pt:"Oferta: some, mesmo em pergunta.", en:"Offer: some, even in a question."},
+        7:{pt:"Negativa: any.", en:"Negative: any."},
+        8:{pt:"Help é incontável: some (ou a little).", en:"Help is uncountable: some (or a little)."}
+      }},
+    { id:"rewrite", rev:1, title:"Rewrite", type:"gap", input:"type", layout:"transform",
+      instructions:{pt:"Escreva a frase em inglês. Digite a frase inteira.", en:"Write the sentence in English. Type the whole sentence."},
+      lines:[
+        {src:"Não tem ninguém aqui.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[1]]"},
+        {src:"Eu não vi nada.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[2]]"},
+        {src:"Você quer um pouco de água?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[3]]"},
+        {src:"Eu tenho alguns amigos aqui.", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[4]]"},
+        {src:"Tem algum banco perto daqui?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[5]]"},
+        {src:"Alguém ligou?", key:{pt:"EM INGLÊS", en:"IN ENGLISH"}, text:"[[6]]"}
+      ],
+      answers:{1:["There is nobody here","There is no one here","There isn't anybody here","There is not anybody here","There isn't anyone here","There is not anyone here","There's nobody here","There's no one here","There's not anybody here","There's not anyone here"],2:["I didn't see anything","I did not see anything","I saw nothing"],3:["Do you want some water?","Would you like some water?","Do you want a little water?","Would you like a little water?"],4:["I have some friends here","I have a few friends here"],5:["Is there a bank near here?","Is there any bank near here?","Is there a bank nearby?","Are there any banks near here?","Are there any banks nearby?"],6:["Did anyone call?","Did anybody call?","Did someone call?","Did somebody call?"]},
+      why:{
+        1:{pt:"Só uma negação: nobody ou not … anybody.", en:"Only one negative: nobody or not … anybody."},
+        2:{pt:"Só uma negação: didn't … anything.", en:"Only one negative."},
+        3:{pt:"Oferta: some.", en:"Offer: some."},
+        4:{pt:"Afirmativa: some ou a few.", en:"Some or a few."},
+        5:{pt:"Pergunta: a ou any.", en:"Question: a or any."},
+        6:{pt:"Pergunta: anyone (ou someone).", en:"Question: anyone (or someone)."}
       }}
   ]
 });
