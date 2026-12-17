@@ -111,18 +111,18 @@ Do not change my ideas or my opinion. My text:
         5:{pt:"Substantivo de slow: -NESS — slowness.", en:"Noun from slow: -NESS — slowness."},
         6:{pt:"Adjetivo antes de effect — immediate (sem -ly).", en:"An adjective before effect — immediate (no -ly)."}
       }},
-    { id:"inference", title:"Reading Between the Lines", type:"mc", reveal:"end",
+    { id:"inference", title:"Reading Between the Lines", type:"mc", reveal:"end", rev:1,
       instructions:{pt:"Estas perguntas pedem conclusões a partir do texto. A correção aparece no final.", en:"These questions ask you to draw conclusions from the text. You will see the answers at the end."},
       items:[
-        {q:"\"The exception became the rule\" means that the extension ___.", o:["happened in most cases","was rarely used","was illegal from the start"], a:0,
+        {q:"\"The exception became the rule\" means that the extension ___.", o:["happened in most cases","was used only in rare cases","was illegal from the start"], a:0,
          why:{pt:"A regra deveria ser exceção, mas atingia a maioria das patentes (92% nas farmacêuticas).", en:"It was meant to be rare, but it reached most patents (92% of pharmaceutical ones)."}},
-        {q:"Generic medicines arrived late because ___.", o:["patents lasted longer than 20 years","INPI rejected them","the STF banned them"], a:0,
+        {q:"Generic medicines arrived late because ___.", o:["patents lasted longer than 20 years","INPI refused to approve generic versions","the STF banned their sale during the pandemic"], a:0,
          why:{pt:"Enquanto a patente vale, ninguém pode lançar a cópia.", en:"While the patent is valid, no one can sell a copy."}},
-        {q:"The Prosecutor General's main complaint was that the rule ___.", o:["made patent terms uncertain","was too short","helped generic companies"], a:0,
+        {q:"The Prosecutor General's main complaint was that the rule ___.", o:["made patent terms uncertain","gave patents too little protection","helped generic companies too much"], a:0,
          why:{pt:"O argumento central: o prazo da patente ficava indefinido.", en:"The central argument: the patent term became uncertain."}},
-        {q:"The STF treated medicines differently probably because ___.", o:["public health was at stake","they had fewer patents","INPI asked for it"], a:0,
+        {q:"The STF treated medicines differently probably because ___.", o:["public health was at stake","drug companies asked for it","medicine patents were all very new"], a:0,
          why:{pt:"A suspensão veio na pandemia, e o prazo dos remédios afeta a saúde pública.", en:"The suspension came during the pandemic, and medicine patents affect public health."}},
-        {q:"Congress removed the rule in August 2021. This means the law ___ the court's decision.", o:["was updated to match","went against","had no relation to"], a:0,
+        {q:"Congress removed the rule in August 2021. This means the law ___ the court's decision.", o:["was updated to match","went directly against","had nothing to do with"], a:0,
          why:{pt:"A revogação alinhou o texto da lei à decisão do STF.", en:"Removing the rule brought the law in line with the decision."}}
       ]}
   ]

@@ -352,7 +352,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"vocabulary","type":"mc","reveal":"end","n":6},
 {"id":"summary","type":"gap","n":7},
 {"id":"past-simple","type":"gap","n":6}]},
-{"id":"patentes-stf-b1","title":"Patents and Brazil's Supreme Court","area":"advocacia","icon":"💊","color":"#efe9f7","level":"B1","part":1,"order":102,"tags":["patents","intellectual property","propriedade intelectual","patente","STF","ADI 5529","INPI","backlog","generic medicines","unconstitutional","utility model"],"kw":[],"kind":"reading","set":"patentes-stf","setTitle":"Patents and Brazil's Supreme Court","year":2021,"v":"5edfac74","exercises":[{"id":"comprehension","type":"mc","n":6},
+{"id":"patentes-stf-b1","title":"Patents and Brazil's Supreme Court","area":"advocacia","icon":"💊","color":"#efe9f7","level":"B1","part":1,"order":102,"tags":["patents","intellectual property","propriedade intelectual","patente","STF","ADI 5529","INPI","backlog","generic medicines","unconstitutional","utility model"],"kw":[],"kind":"reading","set":"patentes-stf","setTitle":"Patents and Brazil's Supreme Court","year":2021,"v":"c4b4c0f9","exercises":[{"id":"comprehension","type":"mc","n":6},
 {"id":"vocabulary","type":"gap","n":7},
 {"id":"word-forms","type":"gap","n":6},
 {"id":"inference","type":"mc","reveal":"end","n":5}]},
