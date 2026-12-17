@@ -217,7 +217,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -228,29 +228,25 @@ Answer: unfair`
       items:[
         {
           q:"Waterfall often failed in software because ___.",
-          o:["requirements changed during the work","developers were lazy","computers were slow"],
+          o:["requirements changed during the work","the testing phase was always skipped","teams had too many daily meetings"],
           a:0,
           why:{pt:"Os requisitos mudavam no meio do projeto.", en:"Requirements changed during the work."}
         },
         {
           q:"The phrase \"the items on the right still have value\" shows that the authors ___.",
-          o:["did not reject plans and documents completely","hated documentation","wanted no contracts"],
+          o:["did not reject plans and documents completely","thought documentation was a waste of time","wanted to stop using contracts in projects"],
           a:0,
           why:{pt:"Não rejeitavam totalmente planos e documentos.", en:"They did not reject plans and documents completely."}
         },
         {
           q:"Frequent delivery helps because ___.",
-          o:["the team gets feedback early","customers pay less","there is less work"],
+          o:["the team gets feedback early","customers pay less for each sprint","developers can work fewer hours"],
           a:0,
           why:{pt:"O retorno chega cedo.", en:"Feedback comes early."}
         },
         {
           q:"\"Agile theater\" suggests that ___.",
-          o:[
-            "changing words is easier than changing decisions",
-            "agile is always successful",
-            "meetings are always useless"
-          ],
+          o:["changing words is easier than changing decisions","agile works best in large organizations","sprints should last more than two weeks"],
           a:0,
           why:{pt:"Mudar palavras é mais fácil que mudar decisões.", en:"Changing words is easier than changing decisions."}
         }

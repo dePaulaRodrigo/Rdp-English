@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,13 +122,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the Ninth has accumulated ___.",
-          o:["many diverse meanings and uses","a single fixed meaning","no audience"],
+          o:["many diverse meanings and uses","one fixed meaning over time","a small, specialist audience"],
           a:0,
           why:{pt:"Muitos significados diversos.", en:"Many diverse meanings."}
         },
         {
           q:"Contemporary reactions to the premiere were ___.",
-          o:["enthusiastic but not uncritical","entirely negative","silent"],
+          o:["enthusiastic but not uncritical","almost entirely negative","polite but indifferent"],
           a:0,
           why:{pt:"Entusiasmadas, mas não acríticas.", en:"Enthusiastic but critical."}
         },
@@ -140,19 +140,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The symphony's power comes partly from the tension between ___.",
-          o:["a simple melody and its complex treatment","two orchestras","German and Italian lyrics"],
+          o:["a simple melody and its complex treatment","the orchestra and the four soloists' voices","German poetry and Italian operatic style"],
           a:0,
           why:{pt:"Melodia simples e tratamento complexo.", en:"Simple melody, complex treatment."}
         },
         {
           q:"The Unger anecdote ___.",
-          o:["comes from later recollections and varies between versions","was filmed","was invented in 1972"],
+          o:["comes from later recollections and varies between versions","appears in the official report of the 1824 concert","was first told by Beethoven himself in his letters"],
           a:0,
           why:{pt:"Vem de lembranças e varia.", en:"Comes from recollections; varies."}
         },
         {
           q:"The author's preferred reading presents joy as ___.",
-          o:["an aspiration not yet achieved","a possession","an illusion"],
+          o:["an aspiration not yet achieved","a possession already secured","an illusion the music exposes"],
           a:0,
           why:{pt:"Uma aspiração ainda não alcançada.", en:"An unachieved aspiration."}
         }

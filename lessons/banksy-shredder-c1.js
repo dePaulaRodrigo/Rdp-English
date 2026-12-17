@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,19 +119,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says avant-garde art history includes ___.",
-          o:["gestures against institutions and their absorption","only museum exhibitions","the end of auctions"],
+          o:["gestures against institutions and their absorption","exhibitions organized by the great museums","the slow decline of auction houses since 1900"],
           a:0,
           why:{pt:"Gestos contra instituições e sua absorção.", en:"Gestures against institutions and their absorption."}
         },
         {
           q:"Banksy's target was ___.",
-          o:["the auction house as a symbol of art as an asset","the buyer personally","street artists"],
+          o:["the auction house as a symbol of art as an asset","the anonymous buyer who paid over a million","other street artists who sell their work"],
           a:0,
           why:{pt:"A casa de leilões como símbolo da arte como ativo.", en:"The auction house as a symbol."}
         },
         {
           q:"Sotheby's claim of ignorance ___.",
-          o:["did little to dispel suspicion","was proved true","was never made"],
+          o:["did little to dispel suspicion","was later confirmed by Banksy","was never actually made public"],
           a:0,
           why:{pt:"Pouco dissipou as suspeitas.", en:"Did little to dispel suspicion."}
         },
@@ -143,13 +143,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Sceptics believe that Banksy ___.",
-          o:["can no longer stand outside the system","defeated the market","was paid by Sotheby's"],
+          o:["can no longer stand outside the system","has beaten the art market at its own game","had not planned the shredding in advance"],
           a:0,
           why:{pt:"Não consegue mais ficar fora do sistema.", en:"Can no longer stand outside the system."}
         },
         {
           q:"The author concludes that the work is best seen as ___.",
-          o:["an unresolved argument","a failed prank","a simple object"],
+          o:["an unresolved argument","a prank that failed","a simple luxury object"],
           a:0,
           why:{pt:"Um argumento sem resolução.", en:"An unresolved argument."}
         }

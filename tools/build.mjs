@@ -200,12 +200,13 @@ fs.writeFileSync(path.join(DIR, "catalog.js"),
 {
   const bias = [];
   for (const id of Object.keys(LESSONS)) for (const ex of LESSONS[id].exercises) if (ex.type === "mc" && ex.items.length >= 4) {
-    const hit = ex.items.filter(it => { const n = it.o.map(o => o.length), mx = Math.max(...n); return n[it.a] === mx && n.filter(x => x === mx).length === 1; }).length;
+    // "Mais longa" = pelo menos 25% e 4 caracteres a mais que a segunda mais longa (diferença que o aluno percebe).
+    const hit = ex.items.filter(it => { const n = it.o.map(o => o.length), c = n[it.a], other = Math.max(...n.filter((_, j) => j !== it.a)); return c >= other * 1.25 && c - other >= 4; }).length;
     if (hit / ex.items.length >= 0.7) bias.push(`${id} › ${ex.id} (${hit}/${ex.items.length})`);
   }
   if (bias.length) {
     fs.writeFileSync(path.join(DIR, "..", "tools", "distratores-longos.txt"),
-      "Gerado por tools/build.mjs. Exercícios de múltipla escolha em que a opção mais longa é a certa em 70% ou mais dos itens.\n\n" + bias.join("\n") + "\n");
+      "Gerado por tools/build.mjs. Exercícios de múltipla escolha em que a resposta certa é visivelmente a mais longa (25% e 4 caracteres a mais que a segunda) em 70% ou mais dos itens.\n\n" + bias.join("\n") + "\n");
     console.log(`Aviso: ${bias.length} exercícios de múltipla escolha deixam a resposta certa como a opção mais longa (lista em tools/distratores-longos.txt).`);
   }
 }

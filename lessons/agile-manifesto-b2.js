@@ -94,7 +94,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The waterfall model promised ___ but often failed to deliver it.",
-          o:["predictability","flexibility","creativity"],
+          o:["predictability","flexibility for customers","faster creative work"],
           a:0,
           why:{pt:"Prometia previsibilidade.", en:"It promised predictability."}
         },
@@ -117,19 +117,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The nuance \"often lost in later debates\" is that ___.",
-          o:["the items on the right still have value","the manifesto has twelve values","plans are useless"],
+          o:["the items on the right still have value","the manifesto actually lists twelve values","plans should be replaced by daily meetings"],
           a:0,
           why:{pt:"Os itens da direita ainda têm valor.", en:"The items on the right still have value."}
         },
         {
           q:"Critics say agile has been ___.",
-          o:["commercialized into certifications and rituals","abandoned by most companies","made illegal"],
+          o:["commercialized into certifications and rituals","abandoned by most large software companies","limited to small software start-ups"],
           a:0,
           why:{pt:"Comercializado em certificações e rituais.", en:"Commercialized into certifications and rituals."}
         },
         {
           q:"Defenders argue that problems come from ___.",
-          o:["poor implementation, not the values","the values themselves","the number of signatories"],
+          o:["poor implementation, not the values","the four values themselves, which are vague","the small number of people who signed it"],
           a:0,
           why:{pt:"Implementação ruim.", en:"Poor implementation."}
         }

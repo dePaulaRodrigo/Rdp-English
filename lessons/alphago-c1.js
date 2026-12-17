@@ -99,7 +99,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -110,25 +110,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph claims that AI milestones are often ___.",
-          o:["later dismissed as mere computation","forgotten immediately","considered dangerous"],
+          o:["later dismissed as mere computation","forgotten as soon as they are announced","seen mainly as threats to human jobs"],
           a:0,
           why:{pt:"Depois reclassificados como mera computação.", en:"Later reclassified as mere computation."}
         },
         {
           q:"AlphaGo's victory resists \"deflation\" because ___.",
-          o:["it involved something resembling judgment","Go is more popular than chess","it was the first AI victory"],
+          o:["it involved something resembling judgment","Go is a nobler game than chess","it came from searching deeper than humans"],
           a:0,
           why:{pt:"Envolveu algo parecido com julgamento.", en:"It involved something like judgment."}
         },
         {
           q:"The value network replaced ___.",
-          o:["hand-coded evaluation functions","the policy network","human players"],
+          o:["hand-coded evaluation functions","the supervised policy network","the Monte Carlo tree search"],
           a:0,
           why:{pt:"Substituiu funções de avaliação codificadas à mão.", en:"It replaced hand-coded evaluation functions."}
         },
         {
           q:"The value of move 37 became clear ___.",
-          o:["only many moves later","immediately","never"],
+          o:["only many moves later","immediately, to every commentator","after the whole match had ended"],
           a:0,
           why:{pt:"Só muitos lances depois.", en:"Only many moves later."}
         },
@@ -140,7 +140,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The final paragraph argues that superhuman AI in a domain ___.",
-          o:["changes human practice without ending it","always ends human practice","has no effect on humans"],
+          o:["changes human practice without ending it","always brings that human practice to an end","has little real effect on human players"],
           a:0,
           why:{pt:"Transforma a prática humana sem extingui-la.", en:"It transforms human practice without extinguishing it."}
         }

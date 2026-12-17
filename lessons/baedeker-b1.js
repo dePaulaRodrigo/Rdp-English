@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -239,19 +239,19 @@ Answer: unfair`
         },
         {
           q:"Traveling incognito helped Baedeker ___.",
-          o:["see places as ordinary travelers did","avoid paying","become famous"],
+          o:["see places as ordinary travelers did","get lower prices at the best hotels","avoid paying for his own journeys"],
           a:0,
           why:{pt:"Ver como um viajante comum.", en:"See places as ordinary travelers."}
         },
         {
           q:"\"Baedeker\" becoming a common word shows ___.",
-          o:["how dominant his guides became","that he changed his name","that guides were rare"],
+          o:["how dominant his guides became","that he had changed his own name","that few people owned guidebooks"],
           a:0,
           why:{pt:"O quanto seus guias dominaram.", en:"How dominant his guides were."}
         },
         {
           q:"The tension mentioned at the end is between ___.",
-          o:["freedom and following the crowd","price and quality","trains and boats"],
+          o:["freedom and following the crowd","the price and the quality of hotels","traveling by train and by steamboat"],
           a:0,
           why:{pt:"Liberdade e seguir a multidão.", en:"Freedom and following the crowd."}
         }

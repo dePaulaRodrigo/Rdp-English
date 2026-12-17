@@ -104,7 +104,7 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -117,25 +117,25 @@ Do not change my ideas. My text:
         },
         {
           q:"By his fifties, Beethoven was ___.",
-          o:["almost completely deaf","blind","retired"],
+          o:["almost completely deaf","almost completely blind","too ill to write music"],
           a:0,
           why:{pt:"Quase totalmente surdo.", en:"Almost completely deaf."}
         },
         {
           q:"The new thing in the Ninth Symphony was ___.",
-          o:["a choir and singers in the last part","electric instruments","no orchestra"],
+          o:["a choir and singers in the last part","a piano solo at the very beginning","a short length of only twenty minutes"],
           a:0,
           why:{pt:"Coro e cantores no final.", en:"A choir and singers at the end."}
         },
         {
           q:"The \"Ode to Joy\" is a poem by ___.",
-          o:["Friedrich Schiller","Beethoven","Caroline Unger"],
+          o:["Friedrich Schiller","Ludwig van Beethoven","the singer Caroline Unger"],
           a:0,
           why:{pt:"Friedrich Schiller.", en:"Friedrich Schiller."}
         },
         {
           q:"At the end, Caroline Unger ___.",
-          o:["turned Beethoven around to see the audience","conducted the orchestra","left the stage"],
+          o:["turned Beethoven around to see the audience","took the baton and conducted the orchestra","sang a song she wrote herself at the end"],
           a:0,
           why:{pt:"Virou Beethoven para ver o público.", en:"Turned Beethoven to face the audience."}
         }

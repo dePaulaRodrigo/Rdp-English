@@ -100,7 +100,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -111,19 +111,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Deep Blue's techniques failed at Go mainly because ___.",
-          o:["nobody could write a reliable formula to judge positions","computers were too slow","Go has secret rules"],
+          o:["nobody could write a reliable formula to judge positions","computers in the 1990s were too slow to search at all","the rules of Go are too complicated to program"],
           a:0,
           why:{pt:"Ninguém conseguia formular a avaliação de posições.", en:"No one could formalize position evaluation."}
         },
         {
           q:"AlphaGo's value network was used to ___.",
-          o:["estimate the probability of winning","propose candidate moves","talk to commentators"],
+          o:["estimate the probability of winning","propose the candidate moves to search","learn from 30 million human positions"],
           a:0,
           why:{pt:"Estimar a probabilidade de vitória.", en:"Estimate the probability of winning."}
         },
         {
           q:"Move 37 baffled commentators because it ___.",
-          o:["went against professional convention","was illegal","ended the game"],
+          o:["went against professional convention","broke one of the official rules of Go","was played far too early in the game"],
           a:0,
           why:{pt:"Contrariava a convenção profissional.", en:"It went against professional convention."}
         },
@@ -135,7 +135,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the last paragraph, the episode suggested that machines can ___.",
-          o:["extend human expertise","only copy humans","never be creative"],
+          o:["extend human expertise","do no more than copy humans","never be truly creative in Go"],
           a:0,
           why:{pt:"Podem ampliar a expertise humana.", en:"They can extend human expertise."}
         }

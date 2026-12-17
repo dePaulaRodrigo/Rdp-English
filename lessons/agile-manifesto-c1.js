@@ -92,7 +92,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -103,49 +103,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author calls the manifesto \"curiously modest\" because ___.",
-          o:[
-            "it is short and prescribes no method, yet had huge influence",
-            "its authors were unknown",
-            "it was rejected at first"
-          ],
+          o:["it is short and prescribes no method, yet had huge influence","its seventeen authors were unknown outside their own companies","it was ignored by the industry for most of its first decade"],
           a:0,
           why:{pt:"Curto e sem método, mas muito influente.", en:"Short and method-free, yet hugely influential."}
         },
         {
           q:"The paradigm the authors reacted against treated software projects like ___.",
-          o:["civil-engineering works","artistic projects","scientific experiments"],
+          o:["civil-engineering works","artistic or creative projects","laboratory science experiments"],
           a:0,
           why:{pt:"Obras de engenharia civil.", en:"Civil-engineering works."}
         },
         {
           q:"According to the text, the manifesto is mainly ___.",
-          o:["an argument about priorities under uncertainty","a rejection of all planning","a technical standard"],
+          o:["an argument about priorities under uncertainty","a complete rejection of planning and process","a technical standard for software contracts"],
           a:0,
           why:{pt:"Um argumento sobre prioridades sob incerteza.", en:"An argument about priorities under uncertainty."}
         },
         {
           q:"The author suggests that sustainable pace and technical excellence ___.",
-          o:["receive less attention than ceremonies","are the most famous parts","were added later"],
+          o:["receive less attention than ceremonies","are the best-known parts of the document","were added by critics years after 2001"],
           a:0,
           why:{pt:"Recebem menos atenção que as cerimônias.", en:"They get less attention than ceremonies."}
         },
         {
           q:"\"Agile theater\" occurs when ___.",
-          o:[
-            "teams iterate on work whose scope was decided elsewhere",
-            "teams have full authority",
-            "there are no meetings"
-          ],
+          o:["teams iterate on work whose scope was decided elsewhere","teams receive full authority over the product roadmap","companies hold no daily stand-ups or retrospectives"],
           a:0,
           why:{pt:"Iterar sobre escopo decidido em outro lugar.", en:"Iterating on scope decided elsewhere."}
         },
         {
           q:"The author's final advice is to ask whether ___.",
-          o:[
-            "the conditions agile presupposes are present",
-            "the company has enough certifications",
-            "Scrum is used correctly"
-          ],
+          o:["the conditions agile presupposes are present","the company holds enough agile certifications","every team is using Scrum exactly as written"],
           a:0,
           why:{pt:"Se as condições pressupostas existem.", en:"Whether the presupposed conditions exist."}
         }

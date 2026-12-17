@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,29 +234,25 @@ Answer: unfair`
       items:[
         {
           q:"The public letter suggests that Vienna ___.",
-          o:["was proud of Beethoven and wanted his music","disliked Beethoven","had no orchestra"],
+          o:["was proud of Beethoven and wanted his music","preferred Berlin's orchestras to its own","had stopped caring about new symphonies"],
           a:0,
           why:{pt:"Tinha orgulho dele.", en:"Was proud of him."}
         },
         {
           q:"Umlauf told the musicians to follow him because ___.",
-          o:["Beethoven could not hear the orchestra","Beethoven was absent","Beethoven was too slow"],
+          o:["Beethoven could not hear the orchestra","Beethoven did not come to the theater","Beethoven conducted far too slowly"],
           a:0,
           why:{pt:"Beethoven não ouvia a orquestra.", en:"Beethoven couldn't hear."}
         },
         {
           q:"Adding voices to a symphony was surprising because ___.",
-          o:["symphonies were usually only for instruments","singers were expensive","Schiller forbade it"],
+          o:["symphonies were usually only for instruments","the singers were too young to be famous","the poem was written in a foreign language"],
           a:0,
           why:{pt:"Sinfonias eram só instrumentais.", en:"Symphonies were usually instrumental."}
         },
         {
           q:"The waving hats and handkerchiefs were important because ___.",
-          o:[
-            "Beethoven could see the applause even if he couldn't hear it",
-            "it was a Viennese law",
-            "the theater was dark"
-          ],
+          o:["Beethoven could see the applause even if he couldn't hear it","they were the usual way to applaud in Viennese theaters","the audience wanted the orchestra to play the finale again"],
           a:0,
           why:{pt:"Ele podia ver o aplauso.", en:"He could see the applause."}
         }

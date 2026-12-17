@@ -102,7 +102,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -113,31 +113,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The weekly schedule shaped ___.",
-          o:["both viewing habits and the craft of TV","only advertising","only DVD sales"],
+          o:["both viewing habits and the craft of TV","advertising, but not the way series were written","only the sales of series on DVD"],
           a:0,
           why:{pt:"Hábitos e o ofício da TV.", en:"Habits and the craft of TV."}
         },
         {
           q:"Netflix earned revenue mainly from ___.",
-          o:["monthly subscription fees","advertising","DVD sales"],
+          o:["monthly subscription fees","advertising before episodes","selling DVDs of its series"],
           a:0,
           why:{pt:"Mensalidades.", en:"Monthly fees."}
         },
         {
           q:"Netflix's analysts saw overlap between fans of ___.",
-          o:["the original series, the director and the lead actor","sports and news","children's shows"],
+          o:["the original series, the director and the lead actor","political news programs and live sports coverage","British comedies and American family dramas"],
           a:0,
           why:{pt:"Série original, diretor e ator principal.", en:"Original series, director, actor."}
         },
         {
           q:"Releasing the full season aimed to ___.",
-          o:["deepen engagement and retain subscribers","maximize viewers at one hour","sell advertising"],
+          o:["deepen engagement and retain subscribers","attract the largest audience at one hour","sell more advertising during each episode"],
           a:0,
           why:{pt:"Aprofundar engajamento e reter assinantes.", en:"Deepen engagement and retain subscribers."}
         },
         {
           q:"One limitation of full-season drops is that they ___.",
-          o:["compress the cultural conversation into a few days","cost less","require a pilot"],
+          o:["compress the cultural conversation into a few days","cost far more to produce than weekly episodes","force the company to make a pilot episode first"],
           a:0,
           why:{pt:"Comprimem a conversa em poucos dias.", en:"Compress the conversation."}
         }

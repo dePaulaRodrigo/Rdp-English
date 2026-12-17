@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,7 +226,7 @@ Answer: unfair`
       items:[
         {
           q:"Netflix was \"not bound by those rules\" because ___.",
-          o:["it didn't depend on live audiences or a fixed schedule","it was illegal","it had no subscribers"],
+          o:["it didn't depend on live audiences or a fixed schedule","it had already made more money than any TV network","its subscribers had asked it to stop making series"],
           a:0,
           why:{pt:"Não dependia de audiência ao vivo.", en:"It didn't depend on live audiences."}
         },
@@ -238,13 +238,13 @@ Answer: unfair`
         },
         {
           q:"Weekly releases have returned partly because ___.",
-          o:["they keep people talking about a show for longer","binge-watching is illegal","viewers asked for DVDs"],
+          o:["they keep people talking about a show for longer","most viewers have stopped using streaming services","binge-watching was found to damage viewers' health"],
           a:0,
           why:{pt:"Mantêm a conversa por mais tempo.", en:"They keep people talking longer."}
         },
         {
           q:"The last sentence suggests that release strategy ___.",
-          o:["affects how stories are experienced","is only technical","doesn't matter"],
+          o:["affects how stories are experienced","is mostly a technical decision","has little effect on audiences"],
           a:0,
           why:{pt:"Afeta como as histórias são vividas.", en:"Affects how stories are experienced."}
         }

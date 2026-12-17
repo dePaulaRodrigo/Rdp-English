@@ -214,7 +214,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -225,13 +225,13 @@ Answer: unfair`
       items:[
         {
           q:"The text mentions Deep Blue to show that ___.",
-          o:["Go turned out much harder than chess","chess is a better game","IBM created AlphaGo"],
+          o:["Go turned out much harder than chess","IBM's methods worked well for Go too","chess was more popular than Go then"],
           a:0,
           why:{pt:"O go se mostrou bem mais difícil.", en:"Go proved much harder."}
         },
         {
           q:"Self-play allowed AlphaGo to ___.",
-          o:["go beyond what it learned from humans","copy Lee Sedol","avoid mistakes completely"],
+          o:["go beyond what it learned from humans","copy the style of Lee Sedol exactly","play without making a single mistake"],
           a:0,
           why:{pt:"Superar o que aprendeu com humanos.", en:"Go beyond what it learned from humans."}
         },
@@ -243,7 +243,7 @@ Answer: unfair`
         },
         {
           q:"Lee Sedol's retirement statement suggests that he felt ___.",
-          o:["humans could no longer compete with AI at Go","AlphaGo had cheated","Go was boring"],
+          o:["humans could no longer compete with AI at Go","AlphaGo had won the match by breaking the rules","he wanted to start playing chess professionally"],
           a:0,
           why:{pt:"Que humanos não competem mais com a IA.", en:"That humans could no longer compete."}
         }

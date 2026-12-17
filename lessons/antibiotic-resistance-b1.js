@@ -226,7 +226,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -243,19 +243,19 @@ Answer: unfair`
         },
         {
           q:"Fleming's warning was based on ___.",
-          o:["what he had seen in the laboratory","statistics from the WHO","complaints from patients"],
+          o:["what he had seen in the laboratory","statistics published by the WHO","complaints he received from patients"],
           a:0,
           why:{pt:"Ele viu bactérias ficarem resistentes no laboratório.", en:"He had seen bacteria become resistant in the laboratory."}
         },
         {
           q:"Prescribing antibiotics for colds is a problem because ___.",
-          o:["antibiotics do not act on viruses","colds are always serious","it is too expensive"],
+          o:["antibiotics do not act on viruses","colds usually become serious infections","antibiotics cost too much for most people"],
           a:0,
           why:{pt:"Resfriados são virais; o antibiótico só cria resistência.", en:"Colds are viral; the antibiotic only creates resistance."}
         },
         {
           q:"The Brazilian rule that a prescription is valid for only ten days probably aims to ___.",
-          o:["stop people from reusing old prescriptions","make doctors work more","help pharmacies sell more"],
+          o:["stop people from reusing old prescriptions","make patients visit their doctors more often","help pharmacies control the price of medicines"],
           a:0,
           why:{pt:"Evita que a receita seja usada de novo depois.", en:"It stops the prescription from being used again later."}
         }

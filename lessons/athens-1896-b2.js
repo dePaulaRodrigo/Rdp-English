@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -123,25 +123,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Choosing Athens ___.",
-          o:["linked the movement to ancient prestige","was Coubertin's first idea","made the Games cheaper"],
+          o:["linked the movement to ancient prestige","was Coubertin's original plan for 1896","made the Games cheaper to organize"],
           a:0,
           why:{pt:"Ligou o movimento ao prestígio antigo.", en:"Linked it to ancient prestige."}
         },
         {
           q:"The project was rescued mainly by ___.",
-          o:["private generosity and public enthusiasm","the French government","the IOC's money"],
+          o:["private generosity and public enthusiasm","a large loan from the French government","money raised by the new IOC in Paris"],
           a:0,
           why:{pt:"Generosidade privada e entusiasmo popular.", en:"Private generosity and public enthusiasm."}
         },
         {
           q:"Third-placed athletes in 1896 ___.",
-          o:["received nothing at the time","got bronze medals","got olive branches"],
+          o:["received nothing at the time","received bronze medals and diplomas","received olive branches like the winners"],
           a:0,
           why:{pt:"Não receberam nada na época.", en:"Received nothing at the time."}
         },
         {
           q:"Before the marathon, Spyridon Louis ___.",
-          o:["had not won the Greek trial race","was a famous champion","had won the triple jump"],
+          o:["had not won the Greek trial race","was already a famous Greek champion","had won an earlier race in Paris"],
           a:0,
           why:{pt:"Não tinha vencido a seletiva.", en:"Hadn't won the trial race."}
         }

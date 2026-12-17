@@ -109,7 +109,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -120,37 +120,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Becoming a \"common noun\" shows that Baedeker ___.",
-          o:["dominated the guidebook market","changed his name","wrote dictionaries"],
+          o:["dominated the guidebook market","gave his name to a type of hotel","also published famous dictionaries"],
           a:0,
           why:{pt:"Dominou o mercado.", en:"Dominated the market."}
         },
         {
           q:"The guides promised that the unfamiliar could be ___.",
-          o:["known, ordered and evaluated in advance","avoided completely","experienced without books"],
+          o:["known, ordered and evaluated in advance","avoided by staying on the main routes","enjoyed without carrying any book"],
           a:0,
           why:{pt:"Conhecido, ordenado e avaliado antes.", en:"Known and evaluated in advance."}
         },
         {
           q:"Baedeker's main addition to Murray's model was ___.",
-          o:["obsessive verification and revision","the numbered route","the exclamation mark"],
+          o:["obsessive verification and revision","the arrangement along numbered routes","the system of exclamation marks"],
           a:0,
           why:{pt:"Verificação e revisão obsessivas.", en:"Obsessive verification."}
         },
         {
           q:"According to the author, the asterisk ___ value.",
-          o:["did not merely describe but conferred","had no effect on","reduced"],
+          o:["did not merely describe but conferred","simply recorded the existing","had almost no effect on"],
           a:0,
           why:{pt:"Não só descrevia, mas conferia.", en:"Conferred, not just described."}
         },
         {
           q:"Satirists mocked tourists who ___.",
-          o:["seemed more interested in confirming the text than looking","never used guidebooks","traveled alone"],
+          o:["seemed more interested in confirming the text than looking","refused to carry any guidebook at all on their journeys","preferred to hire a local human guide in every city"],
           a:0,
           why:{pt:"Queriam mais confirmar o texto que olhar.", en:"Confirmed the text rather than looked."}
         },
         {
           q:"Today's review platforms differ from Baedeker because their ratings come from ___.",
-          o:["millions of users of varying reliability","anonymous professional editors","governments"],
+          o:["millions of users of varying reliability","anonymous professional editors who travel","official tourism boards in each country"],
           a:0,
           why:{pt:"Milhões de usuários.", en:"Millions of users."}
         }

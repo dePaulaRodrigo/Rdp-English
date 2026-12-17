@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,19 +235,19 @@ Answer: unfair`
       items:[
         {
           q:"The researchers' main worry at the start was whether AI could ___.",
-          o:["reduce work without harming women","replace all radiologists","make mammograms cheaper"],
+          o:["reduce work without harming women","replace both radiologists in every exam","make each mammogram much cheaper to produce"],
           a:0,
           why:{pt:"Dividir a carga sem pôr as mulheres em risco.", en:"Share the load without putting women at risk."}
         },
         {
           q:"Detecting more cancers is good only if ___.",
-          o:["it changes outcomes for women","it costs less","the AI is fast"],
+          o:["it changes outcomes for women","it does not cost more than before","the AI reads the images faster"],
           a:0,
           why:{pt:"Só importa se fizer diferença.", en:"It only matters if it makes a difference."}
         },
         {
           q:"The fall in interval cancers suggests that AI ___.",
-          o:["helped catch cancers that would otherwise appear later","caused fewer cancers","made women healthier"],
+          o:["helped catch cancers that would otherwise appear later","prevented cancers from forming in the first place","made the women in the trial healthier in general"],
           a:0,
           why:{pt:"Detectou cedo o que apareceria depois.", en:"It caught early what would appear later."}
         },
