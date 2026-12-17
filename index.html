@@ -426,7 +426,7 @@ const UI = { pt:{
   offlineSaved:"Sem conexão. O progresso foi salvo neste aparelho e será enviado quando a internet voltar.",
   saveRejected:"O servidor recusou o envio do progresso. Ele continua salvo neste aparelho.",
   logoutPending:"Sem conexão: o progresso ainda não enviado fica neste aparelho e será enviado na próxima vez que você entrar com este código aqui.",
-  newCodeTitle:"Guarde estas <span class=\"hl\">quatro palavras.</span>", newCodeSub:"Anote em algum lugar seguro. É com ele que você volta ao seu progresso. Quem tiver o código vê a sua sessão.",
+  newCodeTitle:"Guarde estas <span class=\"hl\">quatro palavras.</span>", newCodeSub:"Anote-as em algum lugar seguro. É com este código que você volta ao seu progresso. Quem tiver o código vê a sua sessão.",
   copyCode:"Copiar código", copy:"Copiar", noted:"Anotei, continuar", copied:"Código copiado.", copyFail:"Não foi possível copiar. Anote o código.",
   yourCode:"Seu código", showCode:"Mostrar código", hideCode:"Ocultar código", logout:"Sair", logoutNote:"Ao sair, o progresso continua guardado com este código.",
   lessons:"Lições", lessonsSub:"Gramática praticada com o vocabulário da sua área.",
@@ -1272,6 +1272,7 @@ async function login(c, isNew){
 }
 
 function renderNewCode(){
+  codeShown = true;   /* tela do código novo: o código aparece logo (o aluno precisa anotá-lo); nas outras telas continua oculto por padrão */
   setHeader();
   app.innerHTML = `
   <div class="card" style="max-width:520px;margin:24px auto">

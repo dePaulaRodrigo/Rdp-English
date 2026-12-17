@@ -1,11 +1,11 @@
 addLesson({
   id:"imperatives",
-  title:"Imperativo e Let's",
+  title:"Imperative and Let's",
   area:"Inglês Cotidiano", icon:"👉", color:"#eef0e2", level:"A1", part:3, order:16.1,
   tags:["imperative","don't","let's","let's not","please","instructions","recipes"],
   explanation:{
 pt:`
-    <h2>Imperativo e Let's</h2>
+    <h2>Imperative and Let's</h2>
     <h3>Quando usar</h3>
     <p>O imperativo dá instruções, ordens, conselhos e avisos, e também faz convites:</p>
     <ul>

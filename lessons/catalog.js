@@ -63,7 +63,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"mc-hard","type":"mc","reveal":"end","n":19},
 {"id":"dialogue-medium","type":"gap","n":14},
 {"id":"dialogue-hard","type":"gap","n":15}]},
-{"id":"imperatives","title":"Imperativo e Let's","area":"Inglês Cotidiano","icon":"👉","color":"#eef0e2","level":"A1","part":3,"order":16.1,"tags":["imperative","don't","let's","let's not","please","instructions","recipes"],"kw":[],"v":"60969cb4","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"imperatives","title":"Imperative and Let's","area":"Inglês Cotidiano","icon":"👉","color":"#eef0e2","level":"A1","part":3,"order":16.1,"tags":["imperative","don't","let's","let's not","please","instructions","recipes"],"kw":[],"v":"5200ff76","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":7}]},
 {"id":"present-continuous","title":"Present Continuous","area":"Inglês Cotidiano","icon":"⏳","color":"#f7ede4","level":"A1","part":3,"order":17,"tags":["present continuous","-ing","spelling","stative verbs","present simple vs continuous","right now","home"],"kw":["A grafia do -ING","Present Simple × Present Continuous","Verbos de estado","Being: \"estar sendo\"","-ING spelling","Stative verbs","Being"],"v":"e930b96e","exercises":[{"id":"mc-easy","type":"mc","n":16},
