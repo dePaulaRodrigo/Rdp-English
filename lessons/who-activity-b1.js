@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,7 +234,7 @@ Answer: unfair`
       items:[
         {
           q:"Publishing the guidelines during the pandemic was important because ___.",
-          o:["many people were less active at home","gyms were full","people were exercising more"],
+          o:["many people were less active at home","gyms were too full to use safely","most people were exercising more than ever"],
           a:0,
           why:{pt:"Muitos estavam menos ativos em casa.", en:"Many people were less active at home."}
         },
@@ -246,13 +246,13 @@ Answer: unfair`
         },
         {
           q:"Including advice on sitting suggests that ___.",
-          o:["sitting has its own health risks","sitting is healthy","only sport matters"],
+          o:["sitting has its own health risks","sitting for long periods is healthy","only sport really matters for health"],
           a:0,
           why:{pt:"Ficar sentado tem riscos próprios.", en:"Sitting has its own risks."}
         },
         {
           q:"The WHO's main hope was to ___.",
-          o:["get inactive people to start moving","close gyms","create new sports"],
+          o:["get inactive people to start moving","close gyms during the pandemic","create new kinds of sports"],
           a:0,
           why:{pt:"Fazer pessoas inativas começarem a se mexer.", en:"Get inactive people moving."}
         }

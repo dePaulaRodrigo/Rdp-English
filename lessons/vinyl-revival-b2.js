@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,25 +116,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"In 2006, LP sales in the US ___.",
-          o:["reached their lowest point","reached a record","were stable"],
+          o:["reached their lowest point","reached a new record","stayed about the same"],
           a:0,
           why:{pt:"Chegaram ao ponto mais baixo.", en:"Reached their lowest point."}
         },
         {
           q:"Record Store Day gave the vinyl culture ___.",
-          o:["an annual focal point","government money","a new format"],
+          o:["an annual focal point","money from the government","a new type of record"],
           a:0,
           why:{pt:"Um ponto focal anual.", en:"An annual focal point."}
         },
         {
           q:"In 2024, vinyl represented ___ of physical music revenue.",
-          o:["nearly three-quarters","about a tenth","all"],
+          o:["nearly three-quarters","only about a tenth","more than it ever had before"],
           a:0,
           why:{pt:"Quase três quartos.", en:"Nearly three-quarters."}
         },
         {
           q:"For younger buyers, records also function as ___.",
-          o:["markers of taste and identity","investments only","school materials"],
+          o:["markers of taste and identity","financial investments only","materials for school projects"],
           a:0,
           why:{pt:"Marcas de gosto e identidade.", en:"Markers of taste and identity."}
         },

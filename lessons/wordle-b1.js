@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,13 +238,13 @@ Answer: unfair`
       items:[
         {
           q:"Removing obscure words probably made the game ___.",
-          o:["fairer and more enjoyable","more difficult","less popular"],
+          o:["fairer and more enjoyable","much more difficult","less popular with players"],
           a:0,
           why:{pt:"Mais justo e agradável.", en:"Fairer and more enjoyable."}
         },
         {
           q:"Having one puzzle a day for everyone created ___.",
-          o:["a shared daily conversation","competition for money","boredom"],
+          o:["a shared daily conversation","competition for cash prizes","boredom after a few days"],
           a:0,
           why:{pt:"Uma conversa diária compartilhada.", en:"A shared daily conversation."}
         },
@@ -256,7 +256,7 @@ Answer: unfair`
         },
         {
           q:"The New York Times probably bought Wordle mainly to ___.",
-          o:["attract new users to its games","make it paid immediately","close it"],
+          o:["attract new users to its games","make it paid from the next day","close it down after a few months"],
           a:0,
           why:{pt:"Atrair novos usuários para seus jogos.", en:"Attract new users."}
         }

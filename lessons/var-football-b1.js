@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,19 +235,19 @@ Answer: unfair`
       items:[
         {
           q:"The phrase 'only one chance to get it right' highlights that referees ___.",
-          o:["had no way to correct mistakes","were careless","could ask the crowd"],
+          o:["had no way to correct mistakes","did not pay enough attention","could ask the crowd for help"],
           a:0,
           why:{pt:"Não tinham como corrigir erros.", en:"Had no way to correct mistakes."}
         },
         {
           q:"'Minimum interference, maximum benefit' means that VAR should ___.",
-          o:["intervene rarely but usefully","check every pass","replace the referee"],
+          o:["intervene rarely but usefully","check every pass in the match","replace the referee on the pitch"],
           a:0,
           why:{pt:"Intervir pouco, mas com utilidade.", en:"Intervene rarely but usefully."}
         },
         {
           q:"The rise in penalties suggests that VAR ___.",
-          o:["spotted fouls that referees had missed","encouraged diving","made referees lazy"],
+          o:["spotted fouls that referees had missed","encouraged players to dive more often","made referees less careful on the pitch"],
           a:0,
           why:{pt:"Detectou faltas que os árbitros não viam.", en:"Spotted fouls referees missed."}
         },

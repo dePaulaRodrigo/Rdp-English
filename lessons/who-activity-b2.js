@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,31 +118,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the backdrop to the guidelines was \"apt\" because ___.",
-          o:["people were moving less during lockdowns","gyms had just opened","the WHO was celebrating"],
+          o:["people were moving less during lockdowns","gyms had just reopened across the world","the WHO was celebrating an anniversary"],
           a:0,
           why:{pt:"As pessoas se mexiam menos nos confinamentos.", en:"People were moving less during lockdowns."}
         },
         {
           q:"The ten-minute rule was dropped because ___.",
-          o:["shorter episodes also bring benefits","people disliked it","it was too easy"],
+          o:["shorter episodes also bring benefits","most people disliked the rule","the rule was far too easy to follow"],
           a:0,
           why:{pt:"Episódios mais curtos também trazem benefícios.", en:"Shorter episodes also bring benefits."}
         },
         {
           q:"The shift in emphasis was from ___.",
-          o:["structured exercise to active living","walking to running","children to adults"],
+          o:["structured exercise to active living","walking to running and other sports","programs for children to programs for adults"],
           a:0,
           why:{pt:"Exercício estruturado para vida ativa.", en:"Structured exercise to active living."}
         },
         {
           q:"Regarding sitting time, the evidence ___.",
-          o:["could not yet specify a safe threshold","showed sitting is safe","set a limit of two hours"],
+          o:["could not yet specify a safe threshold","showed that sitting is not harmful","set a daily limit of two hours"],
           a:0,
           why:{pt:"Ainda não permitia definir um limite seguro.", en:"Could not yet specify a threshold."}
         },
         {
           q:"Presenting chores as legitimate activity aims to ___.",
-          o:["lower the barrier to getting started","replace sport","sell gym memberships"],
+          o:["lower the barrier to getting started","replace sport with housework","sell more gym memberships"],
           a:0,
           why:{pt:"Reduzir a barreira para começar.", en:"Lower the barrier to starting."}
         }

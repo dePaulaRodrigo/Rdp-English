@@ -104,20 +104,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"CDs became popular because they promised ___.",
-          o:["clearer sound and portability","bigger covers","lower prices only"],
+          o:["clearer sound and portability","bigger and more beautiful covers","much lower prices than records"],
           a:0,
           why:{pt:"Som mais limpo e portabilidade.", en:"Clearer sound and portability."}
         },
         {
           q:"Record Store Day was created by ___.",
-          o:["independent shops and labels","streaming companies","the government"],
+          o:["independent shops and labels","large streaming companies","the US government"],
           a:0,
           why:{pt:"Lojas e gravadoras independentes.", en:"Independent shops and labels."}
         },
@@ -135,7 +135,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"One limit of the revival is that ___.",
-          o:["streaming still produces most of the income","vinyl is illegal","nobody buys CDs"],
+          o:["streaming still produces most of the income","vinyl records are now very hard to find","young people do not own record players"],
           a:0,
           why:{pt:"O streaming ainda gera a maior parte da receita.", en:"Streaming still produces most income."}
         }

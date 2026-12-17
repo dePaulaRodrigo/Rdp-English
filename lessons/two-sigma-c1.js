@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,37 +116,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The essay's longevity comes from ___.",
-          o:["a striking claim combined with a normative challenge","its length","government support"],
+          o:["a striking claim combined with a normative challenge","its unusual length and the detail of its data","strong support from the US government"],
           a:0,
           why:{pt:"Afirmação impactante e desafio normativo.", en:"A striking claim plus a challenge."}
         },
         {
           q:"Bloom argued that the usual distribution of achievement is ___.",
-          o:["an artefact of instruction","a natural law","caused by genetics"],
+          o:["an artefact of instruction","a natural law of learning","mainly caused by genetics"],
           a:0,
           why:{pt:"Um artefato do ensino.", en:"An artefact of instruction."}
         },
         {
           q:"\"Alterable variables\" were factors that ___.",
-          o:["could be improved and combined","could never change","only affected tutors"],
+          o:["could be improved and combined","could never be changed by schools","affected only the work of tutors"],
           a:0,
           why:{pt:"Podiam ser melhorados e combinados.", en:"Could be improved and combined."}
         },
         {
           q:"The author criticizes technologists for treating the figure as ___.",
-          o:["an established constant","a minor detail","an error"],
+          o:["an established constant","an unimportant detail","an obvious error"],
           a:0,
           why:{pt:"Uma constante estabelecida.", en:"An established constant."}
         },
         {
           q:"Tests closely matched to the material ___.",
-          o:["tend to inflate effect sizes","reduce effect sizes","are always unfair"],
+          o:["tend to inflate effect sizes","usually reduce effect sizes","are unfair to most students"],
           a:0,
           why:{pt:"Tendem a inflar efeitos.", en:"Tend to inflate effects."}
         },
         {
           q:"According to the author, the key to tutoring's effectiveness is ___.",
-          o:["a tight loop between error and response","the tutor's personality","longer lessons"],
+          o:["a tight loop between error and response","the personality and warmth of the tutor","lessons that last much longer than usual"],
           a:0,
           why:{pt:"Ciclo curto entre erro e resposta.", en:"A tight error–response loop."}
         }

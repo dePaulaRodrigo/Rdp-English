@@ -200,15 +200,16 @@ fs.writeFileSync(path.join(DIR, "catalog.js"),
 {
   const bias = [];
   for (const id of Object.keys(LESSONS)) for (const ex of LESSONS[id].exercises) if (ex.type === "mc" && ex.items.length >= 4) {
-    // "Mais longa" = pelo menos 25% e 4 caracteres a mais que a segunda mais longa (diferença que o aluno percebe).
-    const hit = ex.items.filter(it => { const n = it.o.map(o => o.length), c = n[it.a], other = Math.max(...n.filter((_, j) => j !== it.a)); return c >= other * 1.25 && c - other >= 4; }).length;
+    // Conta o item quando a resposta certa é a mais longa (estritamente). Com 3 opções, o acaso daria cerca de 1/3.
+    // 1ª revisão (17/12/2026): eliminou os casos em que a certa era visivelmente mais longa (25% e 4 caracteres a mais).
+    const hit = ex.items.filter(it => { const n = it.o.map(o => o.length), c = n[it.a], other = Math.max(...n.filter((_, j) => j !== it.a)); return c > other; }).length;
     if (hit / ex.items.length >= 0.7) bias.push(`${id} › ${ex.id} (${hit}/${ex.items.length})`);
   }
   if (bias.length) {
     fs.writeFileSync(path.join(DIR, "..", "tools", "distratores-longos.txt"),
-      "Gerado por tools/build.mjs. Exercícios de múltipla escolha em que a resposta certa é visivelmente a mais longa (25% e 4 caracteres a mais que a segunda) em 70% ou mais dos itens.\n\n" + bias.join("\n") + "\n");
+      "Gerado por tools/build.mjs. Exercícios de múltipla escolha em que a resposta certa é a opção mais longa em 70% ou mais dos itens (escolher sempre a mais longa já daria a conclusão).\n\n" + bias.join("\n") + "\n");
     console.log(`Aviso: ${bias.length} exercícios de múltipla escolha deixam a resposta certa como a opção mais longa (lista em tools/distratores-longos.txt).`);
-  }
+  } else fs.rmSync(path.join(DIR, "..", "tools", "distratores-longos.txt"), { force: true });
 }
 let md = "# Roteiro de áudios\n\nGerado por tools/build.mjs — não editar à mão.\n\nSalve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.mjs`. Os botões de áudio aparecem sozinhos.\n";
 for (const g of script) {

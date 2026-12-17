@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,19 +122,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Most successful smartphone games, according to the author, ___.",
-          o:["are designed to keep players engaged endlessly","have one puzzle a day","avoid notifications"],
+          o:["are designed to keep players engaged endlessly","offer only one short puzzle each day","avoid sending notifications to players"],
           a:0,
           why:{pt:"São feitos para prender os jogadores sem fim.", en:"Are designed to keep players engaged endlessly."}
         },
         {
           q:"Shah filtered out obscure words to ___.",
-          o:["keep the challenge fair","make it harder","save time"],
+          o:["keep the challenge fair","make the game harder","save time for Wardle"],
           a:0,
           why:{pt:"Manter o desafio justo.", en:"Keep the challenge fair."}
         },
         {
           q:"The share grids were described as ___.",
-          o:["cryptic but personal","boring","full of spoilers"],
+          o:["cryptic but personal","dull and repetitive","full of spoilers"],
           a:0,
           why:{pt:"Enigmáticos, mas pessoais.", en:"Cryptic but personal."}
         },
@@ -146,7 +146,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author's main argument is that Wordle succeeded because it ___.",
-          o:["respected players' time","was very complex","had many levels"],
+          o:["respected players' time","was very complex to play","offered many levels to unlock"],
           a:0,
           why:{pt:"Respeitava o tempo dos jogadores.", en:"Respected players' time."}
         }

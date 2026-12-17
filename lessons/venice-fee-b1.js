@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,25 +235,25 @@ Answer: unfair`
       items:[
         {
           q:"Targeting day-trippers rather than hotel guests suggests that the city ___.",
-          o:["wants visitors who stay and spend more","dislikes all tourists","wants fewer hotels"],
+          o:["wants visitors who stay and spend more","does not want any tourists at all","wants to reduce the number of hotels"],
           a:0,
           why:{pt:"Quer visitantes que fiquem e gastem mais.", en:"Wants visitors who stay and spend more."}
         },
         {
           q:"Critics thought 5 euros was ___.",
-          o:["too little to change behaviour","too expensive","illegal"],
+          o:["too little to change behaviour","far too expensive for families","against European law"],
           a:0,
           why:{pt:"Pouco demais para mudar comportamentos.", en:"Too little to change behaviour."}
         },
         {
           q:"The higher price for late bookings aimed to ___.",
-          o:["encourage planning ahead","punish residents","reduce hotel prices"],
+          o:["encourage planning ahead","make residents pay more","reduce the price of hotels"],
           a:0,
           why:{pt:"Incentivar o planejamento.", en:"Encourage planning ahead."}
         },
         {
           q:"The final paragraph suggests that overtourism ___.",
-          o:["needs more than one solution","has been solved","is not a real problem"],
+          o:["needs more than one solution","has now been solved","is not a real problem"],
           a:0,
           why:{pt:"Precisa de mais de uma solução.", en:"Needs more than one solution."}
         }

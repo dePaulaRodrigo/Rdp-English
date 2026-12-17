@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -118,37 +118,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the 2020 guidelines' quantitative core was ___.",
-          o:["largely continuous with 2010","completely new","much stricter"],
+          o:["largely continuous with 2010","completely new","much stricter than before"],
           a:0,
           why:{pt:"Em grande parte contínuo com 2010.", en:"Largely continuous with 2010."}
         },
         {
           q:"The substantive revision was ___.",
-          o:["dropping the ten-minute bout requirement","doubling the minutes","banning sitting"],
+          o:["dropping the ten-minute bout requirement","doubling the number of weekly minutes","setting a strict limit on sitting"],
           a:0,
           why:{pt:"Abandonar a exigência de sessões de dez minutos.", en:"Dropping the ten-minute requirement."}
         },
         {
           q:"Incidental movement is now treated as ___.",
-          o:["a legitimate contribution","negligible","dangerous"],
+          o:["a legitimate contribution","too small to count","potentially dangerous"],
           a:0,
           why:{pt:"Uma contribuição legítima.", en:"A legitimate contribution."}
         },
         {
           q:"On sedentary behaviour, the WHO candidly admitted that ___.",
-          o:["no safe threshold could yet be quantified","sitting is harmless","the evidence was complete"],
+          o:["no safe threshold could yet be quantified","sitting is harmless for most adults","the evidence on sitting was complete"],
           a:0,
           why:{pt:"Ainda não era possível quantificar um limite seguro.", en:"No safe threshold could yet be quantified."}
         },
         {
           q:"Demanding thresholds risk ___.",
-          o:["alienating those furthest from them","motivating everyone","reducing deaths"],
+          o:["alienating those furthest from them","motivating almost everyone equally","reducing deaths more than easy goals"],
           a:0,
           why:{pt:"Afastar quem está mais longe deles.", en:"Alienating those furthest from them."}
         },
         {
           q:"The author's final point is that the guidelines' effect on behaviour ___.",
-          o:["remains an empirical question","is already proven","is clearly negative"],
+          o:["remains an empirical question","has already been proven","is clearly negative"],
           a:0,
           why:{pt:"Continua uma questão empírica.", en:"It remains an empirical question."}
         }
