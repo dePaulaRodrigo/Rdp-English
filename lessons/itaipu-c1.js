@@ -109,7 +109,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -120,7 +120,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the first paragraph, the 1973 treaty ___.",
-          o:["turned a border dispute into a shared enterprise","gave the plant to Brazil","ended all disagreements"],
+          o:["turned a border dispute into a shared enterprise","gave Brazil full ownership of the future plant","settled every disagreement between the countries"],
           a:0,
           why:{pt:"Transformou um conflito potencial em empresa conjunta.", en:"It turned a potential conflict into a jointly owned enterprise."}
         },
@@ -132,33 +132,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The HVDC system is called a \"technical showcase\" because ___.",
-          o:[
-            "it solved a political constraint in an impressive way",
-            "it was built for tourists",
-            "it produces electricity"
-          ],
+          o:["it solved a political constraint in an impressive way","it was built mainly to attract visitors to the dam","it was the first system of its kind in South America"],
           a:0,
           why:{pt:"Transformou uma restrição política em vitrine técnica.", en:"It turned a political constraint into a technical showcase."}
         },
         {
           q:"Many Paraguayans considered the arrangement unfair because ___.",
-          o:[
-            "the compensation for their surplus energy was low",
-            "they received no electricity",
-            "Brazil owned the dam alone"
-          ],
+          o:["the compensation for their surplus energy was low","Paraguay received almost none of the electricity","Brazil owned and controlled the whole dam alone"],
           a:0,
           why:{pt:"Compensação considerada irrisória.", en:"Compensation many considered derisory."}
         },
         {
           q:"Renegotiation became possible once ___.",
-          o:["the construction debt had been paid","the reservoir was emptied","new turbines were installed"],
+          o:["the construction debt had been paid","the reservoir had been partly emptied","new generating units had been installed"],
           a:0,
           why:{pt:"Depois da quitação da dívida, por volta de 2023.", en:"After the construction debt was paid off around 2023."}
         },
         {
           q:"The final sentence argues that the costs of large dams ___.",
-          o:["fall mostly on people living near them","are equally shared","are only financial"],
+          o:["fall mostly on people living near them","are shared equally by both countries","are almost entirely financial"],
           a:0,
           why:{pt:"Recaem desproporcionalmente sobre quem vive perto.", en:"They fall disproportionately on those nearest."}
         }

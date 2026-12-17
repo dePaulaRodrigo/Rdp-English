@@ -118,7 +118,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -129,7 +129,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Japan's tourism surge has ___.",
-          o:["outpaced almost every forecast","disappointed experts","stopped in 2025"],
+          o:["outpaced almost every forecast","disappointed most experts","stopped growing in 2025"],
           a:0,
           why:{pt:"Superou quase todas as previsões.", en:"Outpaced almost every forecast."}
         },
@@ -141,19 +141,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the text, visitors are ___.",
-          o:["concentrated in a few hotspots","evenly spread","avoiding cities"],
+          o:["concentrated in a few hotspots","spread evenly across Japan","avoiding the large cities"],
           a:0,
           why:{pt:"Concentrados em poucos pontos.", en:"Concentrated in a few hotspots."}
         },
         {
           q:"The Yoshida Trail measures cited ___.",
-          o:["overcrowding and unprepared hikers","bad weather","lack of hotels"],
+          o:["overcrowding and unprepared hikers","bad weather on the mountain","a shortage of hotels nearby"],
           a:0,
           why:{pt:"Superlotação e alpinistas despreparados.", en:"Overcrowding and unprepared hikers."}
         },
         {
           q:"The government's emphasis is increasingly on ___.",
-          o:["dispersing visitors beyond the usual circuit","reducing tourism","closing Kyoto"],
+          o:["dispersing visitors beyond the usual circuit","reducing the total number of tourists","limiting the number of visitors to Kyoto"],
           a:0,
           why:{pt:"Dispersar visitantes.", en:"Dispersing visitors."}
         }

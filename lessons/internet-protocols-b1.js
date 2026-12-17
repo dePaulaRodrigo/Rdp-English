@@ -95,20 +95,20 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"ARPA created ARPANET so that researchers could ___.",
-          o:["share expensive computers","play games","make phone calls"],
+          o:["share expensive computers","play games with each other","make cheaper phone calls"],
           a:0,
           why:{pt:"Compartilhar computadores caros e distantes.", en:"Share expensive computers that were far apart."}
         },
         {
           q:"Unlike telephone networks, ARPANET ___.",
-          o:["divided messages into packets","used a dedicated line","only worked at night"],
+          o:["divided messages into packets","opened a dedicated line for each message","worked only at night, when lines were free"],
           a:0,
           why:{pt:"Dividia as mensagens em pacotes.", en:"It divided messages into packets."}
         },
@@ -120,13 +120,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"TCP is responsible for ___.",
-          o:["making sure data arrives correctly and in order","giving every computer an address","creating web pages"],
+          o:["making sure data arrives correctly and in order","giving every computer on the network an address","creating and displaying pages on the Web"],
           a:0,
           why:{pt:"O TCP garante a entrega correta e em ordem.", en:"TCP makes sure data arrives correctly and in order."}
         },
         {
           q:"The number of Web users exploded after ___.",
-          o:["CERN made the software freely available","ARPANET closed","Kleinrock retired"],
+          o:["CERN made the software freely available","ARPANET was finally closed down in 1990","Kleinrock left his laboratory at UCLA"],
           a:0,
           why:{pt:"Em 1993, o CERN liberou o software.", en:"In 1993, CERN made the software freely available."}
         }
@@ -212,7 +212,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -223,29 +223,25 @@ Answer: unfair`
       items:[
         {
           q:"The fact that ARPANET's first message crashed the system suggests that ___.",
-          o:[
-            "early networking technology was experimental",
-            "the student made a mistake",
-            "Stanford's computer was broken"
-          ],
+          o:["early networking technology was experimental","the student had typed the wrong password","Stanford's computer had been broken for weeks"],
           a:0,
           why:{pt:"Era uma tecnologia experimental.", en:"It was experimental technology."}
         },
         {
           q:"Packet switching made the network more reliable because ___.",
-          o:["packets could avoid a broken line","packets were bigger","it used telephone lines"],
+          o:["packets could avoid a broken line","packets were larger than messages","it ran on ordinary telephone lines"],
           a:0,
           why:{pt:"Se uma linha falhasse, os pacotes iam por outro caminho.", en:"If one line failed, packets could go another way."}
         },
         {
           q:"Cerf and Kahn's work was necessary because ___.",
-          o:["different kinds of networks could not communicate","ARPANET was too slow","nobody used ARPANET"],
+          o:["different kinds of networks could not communicate","ARPANET was too slow for most of its users","very few researchers were using ARPANET"],
           a:0,
           why:{pt:"Redes de rádio, satélite e ARPANET não se falavam.", en:"Radio, satellite and ARPANET networks could not talk."}
         },
         {
           q:"The last paragraph suggests that the Web was important mainly because it ___.",
-          o:["made the internet usable for ordinary people","replaced TCP/IP","was invented in the United States"],
+          o:["made the internet usable for ordinary people","replaced TCP/IP with a faster system","was invented in the United States"],
           a:0,
           why:{pt:"Tornou a internet fácil de usar.", en:"It made the internet easy to use."}
         }

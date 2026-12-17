@@ -214,7 +214,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -225,25 +225,25 @@ Answer: unfair`
       items:[
         {
           q:"The author says real robots were \"far less dramatic\" than Čapek's because ___.",
-          o:["they did simple, repetitive factory work","they never worked","they were invented in Europe"],
+          o:["they did simple, repetitive factory work","they did not work well for many years","they were first built in Europe, not the US"],
           a:0,
           why:{pt:"Faziam trabalho repetitivo de fábrica, sem rebelião.", en:"They did repetitive factory work, with no rebellion."}
         },
         {
           q:"Cobots helped smaller companies because ___.",
-          o:["they need no cages and are easier to use","they are bigger","they only paint cars"],
+          o:["they need no cages and are easier to use","they are bigger and lift heavier loads","they can only be used to paint cars"],
           a:0,
           why:{pt:"Menores, sem gaiola, trabalham com pessoas.", en:"Smaller, no cage, they work with people."}
         },
         {
           q:"The IFR figures suggest that ___.",
-          o:["automation is growing fast, especially in China","robots are disappearing","Brazil is the biggest market"],
+          o:["automation is growing fast, especially in China","the number of robots in factories is falling","Brazil has become the biggest robot market"],
           a:0,
           why:{pt:"Recorde de robôs, com a China à frente.", en:"A record number, with China in front."}
         },
         {
           q:"The last paragraph suggests that humanoids ___.",
-          o:["are not yet ready to replace human workers","are already common","are cheaper than cobots"],
+          o:["are not yet ready to replace human workers","are already common in most factories","cost less than cobots to buy and use"],
           a:0,
           why:{pt:"Ainda caros e lentos.", en:"Still expensive and slow."}
         }

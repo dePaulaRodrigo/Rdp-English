@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,7 +235,7 @@ Answer: unfair`
       items:[
         {
           q:"Calling the mission a \"technology demonstration\" means its main goal was to ___.",
-          o:["prove that the technology works","find water","carry astronauts"],
+          o:["prove that the technology works","look for signs of water","prepare for carrying astronauts"],
           a:0,
           why:{pt:"Provar que a tecnologia funciona.", en:"To prove the technology works."}
         },
@@ -247,13 +247,13 @@ Answer: unfair`
         },
         {
           q:"The smartphone-like processor shows that ___.",
-          o:["commercial technology can work in space","NASA had no money","the helicopter was a toy"],
+          o:["commercial technology can work in space","NASA did not have enough money for the project","the helicopter was not taken very seriously"],
           a:0,
           why:{pt:"Tecnologia comercial funciona no espaço.", en:"Commercial technology can work in space."}
         },
         {
           q:"Flying 72 times instead of 5 suggests that the helicopter ___.",
-          o:["was much more robust than expected","was badly planned","was too expensive"],
+          o:["was much more robust than expected","had been badly planned from the start","cost far more than NASA had expected"],
           a:0,
           why:{pt:"Foi bem mais robusto do que o previsto.", en:"It was far more robust than expected."}
         }

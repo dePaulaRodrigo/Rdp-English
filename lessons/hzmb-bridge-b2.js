@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,31 +122,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The first paragraph presents the design as ___.",
-          o:["a response to several constraints","a purely aesthetic choice","a copy of another bridge"],
+          o:["a response to several constraints","a mainly aesthetic choice","a copy of an older bridge"],
           a:0,
           why:{pt:"Uma resposta a várias restrições.", en:"A response to several constraints."}
         },
         {
           q:"Cable-stayed spans were used where ___.",
-          o:["navigation channels permitted","the sea was deepest","the airport was closest"],
+          o:["navigation channels permitted","the water was deepest","the airport was nearest"],
           a:0,
           why:{pt:"Onde os canais de navegação permitiam.", en:"Where navigation channels permitted."}
         },
         {
           q:"The islands were built with steel cylinders because this method was ___.",
-          o:["much faster than conventional reclamation","cheaper than concrete","required by the airport"],
+          o:["much faster than conventional reclamation","cheaper than using concrete for the walls","required by the airport authority"],
           a:0,
           why:{pt:"Muito mais rápido.", en:"Much faster."}
         },
         {
           q:"The tunnel elements were ___.",
-          o:["cast in a factory and lowered into a trench","bored through rock","assembled on the islands"],
+          o:["cast in a factory and lowered into a trench","bored through rock by tunnel machines","assembled on the two islands"],
           a:0,
           why:{pt:"Moldados em fábrica e afundados.", en:"Cast in a factory and lowered."}
         },
         {
           q:"According to the last paragraph, early traffic was low partly due to ___.",
-          o:["quota and permit systems","typhoon damage","high tolls only"],
+          o:["quota and permit systems","typhoon damage","very high tolls"],
           a:0,
           why:{pt:"Sistemas de cotas e licenças.", en:"Quota and permit systems."}
         }

@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,7 +117,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the familiar story of Impressionism ___.",
-          o:["flattens a more interesting reality","is completely false","is too complicated"],
+          o:["flattens a more interesting reality","is completely invented","is far too complicated"],
           a:0,
           why:{pt:"Simplifica uma realidade mais interessante.", en:"Flattens a richer reality."}
         },
@@ -129,13 +129,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The cooperative's bland title signalled ___.",
-          o:["professional seriousness","revolution","humor"],
+          o:["professional seriousness","open revolution","a sense of humor"],
           a:0,
           why:{pt:"Seriedade profissional.", en:"Professional seriousness."}
         },
         {
           q:"Degas wanted a broad membership so that ___.",
-          o:["the show couldn't be dismissed as a group of rejects","sales would be higher","Monet would leave"],
+          o:["the show couldn't be dismissed as a group of rejects","the cooperative would sell many more works","Monet would leave the group of painters"],
           a:0,
           why:{pt:"A mostra não fosse vista como de recusados.", en:"So it couldn't be dismissed."}
         },
@@ -147,7 +147,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author concludes the legacy is ___.",
-          o:["as institutional as it is aesthetic","only aesthetic","only commercial"],
+          o:["as institutional as it is aesthetic","only a question of painting style","mainly commercial and financial"],
           a:0,
           why:{pt:"Tão institucional quanto estético.", en:"As institutional as aesthetic."}
         }

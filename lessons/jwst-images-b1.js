@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -232,25 +232,25 @@ Answer: unfair`
       items:[
         {
           q:"Keeping the telescope cold is necessary because ___.",
-          o:["its own heat would interfere with infrared observations","it would melt","the rocket required it"],
+          o:["its own heat would interfere with infrared observations","the telescope's mirror would melt in direct sunlight","the Ariane 5 rocket could only carry cold equipment"],
           a:0,
           why:{pt:"O próprio calor atrapalharia as observações.", en:"Its own heat would interfere."}
         },
         {
           q:"Seeing SMACS 0723 \"as it appeared 4.6 billion years ago\" means ___.",
-          o:["its light took that long to reach us","it no longer exists","it was photographed then"],
+          o:["its light took that long to reach us","it disappeared long ago","it was photographed back then"],
           a:0,
           why:{pt:"Sua luz levou esse tempo para chegar.", en:"Its light took that long to reach us."}
         },
         {
           q:"Taking just over 12 hours suggests that Webb is ___.",
-          o:["very efficient","very slow","damaged"],
+          o:["very efficient","rather slow","partly damaged"],
           a:0,
           why:{pt:"Muito eficiente.", en:"Very efficient."}
         },
         {
           q:"Finding very early galaxies helps scientists ___.",
-          o:["study the early universe","build rockets","find water on Earth"],
+          o:["study the early universe","design better rockets","find water on Earth"],
           a:0,
           why:{pt:"Estudar o universo primitivo.", en:"Study the early universe."}
         }

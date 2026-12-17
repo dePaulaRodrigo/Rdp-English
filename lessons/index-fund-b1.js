@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -121,29 +121,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Paul Samuelson challenged the industry to ___.",
-          o:["create a fund that copied a market index","stop charging fees","close all mutual funds"],
+          o:["create a fund that copied a market index","stop charging investors any fees at all","close the mutual funds that lost money"],
           a:0,
           why:{pt:"Criar um fundo que copiasse um índice.", en:"Create a fund copying an index."}
         },
         {
           q:"Vanguard had a reason to keep costs low because ___.",
-          o:["it was owned by its funds' investors","the government required it","it had no employees"],
+          o:["it was owned by its funds' investors","the government required it by law","it had very few employees to pay"],
           a:0,
           why:{pt:"Era dos investidores dos fundos.", en:"It was owned by the funds' investors."}
         },
         {
           q:"Some critics called indexing \"un-American\" because ___.",
-          o:["accepting average returns seemed like giving up","it was invented abroad","it was illegal"],
+          o:["accepting average returns seemed like giving up","the idea had come from European investors","the law did not allow funds to copy an index"],
           a:0,
           why:{pt:"Aceitar a média parecia desistir.", en:"Accepting average seemed like giving up."}
         },
         {
           q:"According to Morningstar, by the start of 2024 ___.",
-          o:[
-            "passive funds held more assets than active ones in the US",
-            "index funds had disappeared",
-            "ETFs were banned"
-          ],
+          o:["passive funds held more assets than active ones in the US","index funds had almost disappeared from the market","active funds were growing faster than ever before"],
           a:0,
           why:{pt:"Passivos superaram ativos nos EUA.", en:"Passive overtook active in the US."}
         }
@@ -229,7 +225,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -240,25 +236,25 @@ Answer: unfair`
       items:[
         {
           q:"Samuelson's welcome suggests that ___.",
-          o:["some respected economists supported the idea","everyone hated the fund","he worked for Vanguard"],
+          o:["some respected economists supported the idea","almost every economist disliked the fund","Samuelson was paid by Vanguard"],
           a:0,
           why:{pt:"Alguns economistas respeitados apoiavam a ideia.", en:"Some respected economists supported it."}
         },
         {
           q:"The fund could not buy all 500 stocks at first because ___.",
-          o:["it had raised too little money","the law did not allow it","some companies refused"],
+          o:["it had raised too little money","the law did not allow it","some companies refused to sell"],
           a:0,
           why:{pt:"Captou pouco dinheiro.", en:"It raised too little money."}
         },
         {
           q:"\"The numbers made the argument\" means that ___.",
-          o:["results over time proved Bogle right","Bogle wrote many books","prices went down"],
+          o:["results over time proved Bogle right","Bogle wrote many popular books","stock prices went down for years"],
           a:0,
           why:{pt:"Os resultados provaram que ele tinha razão.", en:"Results proved Bogle right."}
         },
         {
           q:"Competitors launched their own index products probably because ___.",
-          o:["investors were moving money to them","Bogle forced them","active funds became illegal"],
+          o:["investors were moving money to them","Bogle asked them to do it","active funds were banned by law"],
           a:0,
           why:{pt:"Os investidores migravam para eles.", en:"Investors were moving money there."}
         }

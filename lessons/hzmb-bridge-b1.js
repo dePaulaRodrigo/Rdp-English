@@ -109,7 +109,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
@@ -122,25 +122,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The artificial islands are where ___.",
-          o:["the road changes from bridge to tunnel","the toll booths are","ships stop"],
+          o:["the road changes from bridge to tunnel","drivers pay the toll to cross","large ships stop to unload cargo"],
           a:0,
           why:{pt:"Onde a ponte vira túnel.", en:"Where bridge becomes tunnel."}
         },
         {
           q:"A high bridge would have been a problem for ___.",
-          o:["ships and aircraft","fish","trains"],
+          o:["ships and aircraft","fishing boats only","the dolphins"],
           a:0,
           why:{pt:"Para navios e aviões.", en:"For ships and aircraft."}
         },
         {
           q:"The tunnel sections were ___.",
-          o:["built in a factory and sunk into place","dug under the seabed","made of steel cylinders"],
+          o:["built in a factory and sunk into place","dug through the rock under the seabed","made from giant steel cylinders"],
           a:0,
           why:{pt:"Feitos em fábrica e afundados.", en:"Built in a factory and sunk."}
         },
         {
           q:"Traffic was lower than expected partly because ___.",
-          o:["private cars need special permits","the bridge was closed","it is too slow"],
+          o:["private cars need special permits","the bridge closed for long repairs","the journey takes too long"],
           a:0,
           why:{pt:"Carros particulares precisam de licença.", en:"Private cars need permits."}
         }

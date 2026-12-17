@@ -97,7 +97,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -108,11 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the text, the nuclear-war story ___.",
-          o:[
-            "confuses ARPANET with separate research by Baran",
-            "is confirmed by ARPANET's architects",
-            "was invented by journalists in 1969"
-          ],
+          o:["confuses ARPANET with separate research by Baran","is confirmed by the people who designed ARPANET","was invented by journalists in October 1969"],
           a:0,
           why:{pt:"Vem do trabalho de Baran na RAND, separado da ARPANET.", en:"It comes from Baran's separate work at RAND."}
         },
@@ -124,23 +120,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Cerf and Kahn's design asked networks only to ___.",
-          o:["make a best effort to deliver packets","guarantee perfect reliability","use the same hardware"],
+          o:["make a best effort to deliver packets","guarantee that no packet is ever lost","use the same hardware everywhere"],
           a:0,
           why:{pt:"Apenas o melhor esforço de entrega.", en:"Only a best effort to deliver."}
         },
         {
           q:"One advantage of the end-to-end principle is that ___.",
-          o:["new applications need no one's permission","it prevents spam","it makes networks uniform"],
+          o:["new applications need no one's permission","the network stops most spam automatically","every network becomes exactly the same"],
           a:0,
           why:{pt:"Novas aplicações sem pedir permissão.", en:"New applications without anyone's permission."}
         },
         {
           q:"The author suggests that the original engineers ___.",
-          o:[
-            "did not foresee security problems because they trusted each other",
-            "ignored all warnings",
-            "designed the network to authenticate users"
-          ],
+          o:["did not foresee security problems because they trusted each other","were warned about security problems but chose to ignore them","designed the network from the start to check who users were"],
           a:0,
           why:{pt:"Comunidade pequena de pesquisadores confiáveis.", en:"A small community of trusted researchers."}
         }

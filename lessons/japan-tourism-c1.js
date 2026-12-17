@@ -119,7 +119,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -130,25 +130,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Japan reopened fully to independent travellers ___.",
-          o:["only in late 2022","in early 2020","in 2019"],
+          o:["only in late 2022","early in 2021","at the end of 2019"],
           a:0,
           why:{pt:"Só no final de 2022.", en:"Only in late 2022."}
         },
         {
           q:"The text says the weak yen offered foreigners ___.",
-          o:["a substantial discount","higher prices","fewer flights"],
+          o:["a substantial discount","noticeably higher prices","fewer direct flights"],
           a:0,
           why:{pt:"Um desconto substancial.", en:"A substantial discount."}
         },
         {
           q:"According to the author, currency alone ___.",
-          o:["does not account for the phenomenon","explains everything","is irrelevant"],
+          o:["does not account for the phenomenon","explains almost all of the growth","has played no part in the growth"],
           a:0,
           why:{pt:"Não explica sozinha o fenômeno.", en:"Does not explain it alone."}
         },
         {
           q:"The author calls the Fujikawaguchiko screen 'as revealing as it was unusual' because it ___.",
-          o:["shows how far crowds had disrupted local life","was very cheap","attracted more tourists"],
+          o:["shows how far crowds had disrupted local life","was paid for by the tourists themselves","made the town even more popular online"],
           a:0,
           why:{pt:"Mostra o quanto as multidões perturbavam a vida local.", en:"Shows how crowds disrupted local life."}
         },
@@ -160,7 +160,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The durability of the boom depends on ___.",
-          o:["reconciling ambitions with local tolerance","the yen getting weaker","more social media"],
+          o:["reconciling ambitions with local tolerance","the yen becoming weaker still","even more images on social media"],
           a:0,
           why:{pt:"Conciliar ambições e tolerância local.", en:"Reconciling ambitions with local tolerance."}
         }

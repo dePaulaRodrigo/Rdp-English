@@ -233,7 +233,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -244,25 +244,25 @@ Answer: unfair`
       items:[
         {
           q:"The first paragraph suggests that before the pandemic, Japan seemed ___.",
-          o:["attractive but expensive","boring","dangerous"],
+          o:["attractive but expensive","boring for most visitors","dangerous for tourists"],
           a:0,
           why:{pt:"Atraente, mas caro.", en:"Attractive but expensive."}
         },
         {
           q:"The screen in Fujikawaguchiko shows that ___.",
-          o:["tourism can disturb daily life in small towns","Mount Fuji is ugly","stores dislike money"],
+          o:["tourism can disturb daily life in small towns","Mount Fuji is less beautiful than people think","local stores did not want tourists' money"],
           a:0,
           why:{pt:"O turismo pode atrapalhar a vida em cidades pequenas.", en:"Tourism can disturb daily life."}
         },
         {
           q:"The daily cap on the Yoshida Trail is mainly meant to ___.",
-          o:["reduce dangerous crowding","raise money only","stop all climbing"],
+          o:["reduce dangerous crowding","raise money for the town","stop all climbing on Fuji"],
           a:0,
           why:{pt:"Reduzir aglomerações perigosas.", en:"Reduce dangerous crowding."}
         },
         {
           q:"Spreading visitors across the country means ___.",
-          o:["encouraging trips to less famous places","closing Kyoto","reducing flights"],
+          o:["encouraging trips to less famous places","closing Kyoto to foreign visitors","reducing the number of flights"],
           a:0,
           why:{pt:"Incentivar viagens a lugares menos famosos.", en:"Encouraging trips to less famous places."}
         }

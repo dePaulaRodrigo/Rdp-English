@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,25 +124,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The cooperative chose a deliberately neutral name, probably to ___.",
-          o:["avoid looking like a rebellious faction","hide the artists' names","attract the Academy"],
+          o:["avoid looking like a rebellious faction","keep the artists' own names secret","win the support of the Academy"],
           a:0,
           why:{pt:"Não parecer um grupo rebelde.", en:"Avoid seeming rebellious."}
         },
         {
           q:"Opening before the Salon ensured that the show ___.",
-          o:["could not be dismissed as a collection of rejects","would sell more","would be reviewed by the jury"],
+          o:["could not be dismissed as a collection of rejects","would sell more paintings than the Salon","would be reviewed by the Salon's jury"],
           a:0,
           why:{pt:"Não fosse vista como só de recusados.", en:"Couldn't be seen as rejects."}
         },
         {
           q:"According to the text, the 1874 show presented ___.",
-          o:["a range of approaches, not a unified style","one strict style","only Monet's work"],
+          o:["a range of approaches, not a unified style","one strict style that all members followed","mainly the work of Monet and his friends"],
           a:0,
           why:{pt:"Várias abordagens, não um estilo único.", en:"A range of approaches."}
         },
         {
           q:"The group's long-term impact included ___.",
-          o:["shifting authority to dealers, collectors and critics","strengthening the Academy","ending art sales"],
+          o:["shifting authority to dealers, collectors and critics","making the Academy stronger than before","bringing private sales of art to an end"],
           a:0,
           why:{pt:"Transferir autoridade ao mercado.", en:"Shifting authority to the market."}
         }

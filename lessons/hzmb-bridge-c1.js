@@ -112,7 +112,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -123,25 +123,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author suggests that the bridge's design is best seen as ___.",
-          o:["a way of reconciling conflicting demands","a record-breaking monument","a political symbol"],
+          o:["a way of reconciling conflicting demands","a monument built mainly to break records","a political symbol with little practical use"],
           a:0,
           why:{pt:"Conciliar exigências incompatíveis.", en:"Reconciling incompatible demands."}
         },
         {
           q:"A tunnel throughout was rejected because it would have been ___.",
-          o:["too expensive and technically hard","too short","dangerous for dolphins"],
+          o:["too expensive and technically hard","too short to be worth building","a danger to the dolphins"],
           a:0,
           why:{pt:"Caro demais e tecnicamente difícil.", en:"Too expensive and technically daunting."}
         },
         {
           q:"Steel cylinders compressed reclamation timelines because they ___.",
-          o:["allowed islands to be formed in months","were cheaper than sand","required no dredging at all"],
+          o:["allowed islands to be formed in months","cost much less than the sand they replaced","meant that no dredging was needed at all"],
           a:0,
           why:{pt:"Ilhas em meses, não anos.", en:"Islands in months, not years."}
         },
         {
           q:"The 120-year service life influenced decisions on ___.",
-          o:["concrete durability and corrosion protection","the bridge's color","toll prices"],
+          o:["concrete durability and corrosion protection","the color and lighting of the bridge","the level of the tolls for drivers"],
           a:0,
           why:{pt:"Durabilidade e proteção contra corrosão.", en:"Durability and corrosion protection."}
         },
@@ -153,7 +153,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The final question suggests that ___.",
-          o:["short-term traffic may be the wrong measure","the project failed","the bridge should be closed"],
+          o:["short-term traffic may be the wrong measure","the project should be seen as a failure","the bridge ought to be closed to cars"],
           a:0,
           why:{pt:"O tráfego inicial pode ser a medida errada.", en:"Early traffic may be the wrong measure."}
         }
