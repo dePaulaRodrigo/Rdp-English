@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,13 +112,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The Lean Startup's premise is that the greatest risk for a new venture is ___.",
-          o:["building something nobody wants","technical failure","competition"],
+          o:["building something nobody wants","failing for technical reasons","strong competition from rivals"],
           a:0,
           why:{pt:"Construir algo que ninguém quer.", en:"Building something nobody wants."}
         },
         {
           q:"Houston tested demand with ___.",
-          o:["representations rather than finished software","a finished product","a market survey"],
+          o:["representations rather than finished software","a finished product sold at a low price","a large survey of possible customers"],
           a:0,
           why:{pt:"Representações, não software pronto.", en:"Representations, not finished software."}
         },
@@ -130,19 +130,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the text, one distortion of the method is ___.",
-          o:["confusing learning with launching","too much quality control","ignoring metrics"],
+          o:["confusing learning with launching","spending too long on quality control","paying no attention to metrics"],
           a:0,
           why:{pt:"Confundir aprender com lançar.", en:"Conflating learning with launching."}
         },
         {
           q:"Critics argue that customer feedback ___.",
-          o:["rarely leads to products that redefine a category","always produces radical innovation","is too expensive"],
+          o:["rarely leads to products that redefine a category","usually produces radical, category-changing ideas","is too expensive for most start-ups to collect"],
           a:0,
           why:{pt:"As pessoas raramente pedem produtos que redefinem categorias.", en:"People rarely ask for category-defining products."}
         },
         {
           q:"The author concludes that the Lean Startup is ___.",
-          o:["best for reducing uncertainty about demand","a universal recipe","useless for software"],
+          o:["best for reducing uncertainty about demand","a recipe that works in every situation","of little use for software companies"],
           a:0,
           why:{pt:"Melhor para reduzir incerteza sobre demanda.", en:"Best for reducing demand uncertainty."}
         }

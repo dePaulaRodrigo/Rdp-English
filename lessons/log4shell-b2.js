@@ -98,7 +98,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,25 +115,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the text, the root cause was ___.",
-          o:["a feature rather than a coding slip","a typing error","a hardware problem"],
+          o:["a feature rather than a coding slip","a simple typing error by a programmer","a problem in the servers' hardware"],
           a:0,
           why:{pt:"Um recurso, não um deslize.", en:"A feature, not a slip."}
         },
         {
           q:"An attacker often only needed to ___.",
-          o:["get a crafted string written to a log","steal a password","access the building"],
+          o:["get a crafted string written to a log","steal an administrator's password","enter the company's building"],
           a:0,
           why:{pt:"Fazer um texto ir parar num log.", en:"Get a crafted string logged."}
         },
         {
           q:"Many companies struggled because they ___.",
-          o:["did not know where they used Log4j","could not download fixes","had no internet"],
+          o:["did not know where they used Log4j","could not download the fixes in time","lost their internet connection"],
           a:0,
           why:{pt:"Não sabiam onde usavam o Log4j.", en:"They did not know where they used Log4j."}
         },
         {
           q:"The review board recommended ___.",
-          o:["software bills of materials","banning open source","stopping Java"],
+          o:["software bills of materials","a ban on open-source software","replacing Java with other languages"],
           a:0,
           why:{pt:"Listas de componentes (SBOMs).", en:"Software bills of materials."}
         }

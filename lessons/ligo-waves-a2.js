@@ -103,20 +103,20 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Einstein compared gravitational waves to ___.",
-          o:["waves from a stone in a lake","sound in the air","light from the sun"],
+          o:["waves from a stone in a lake","the sound of music in the air","light that comes from the Sun"],
           a:0,
           why:{pt:"Ondas de uma pedra no lago.", en:"Waves from a stone in a lake."}
         },
         {
           q:"Einstein thought the waves were ___.",
-          o:["too small to measure","very easy to see","dangerous"],
+          o:["too small to measure","very easy to see","dangerous for people"],
           a:0,
           why:{pt:"Pequenas demais para medir.", en:"Too small to measure."}
         },
@@ -128,13 +128,13 @@ Do not change my ideas. My text:
         },
         {
           q:"The signal in 2015 lasted ___.",
-          o:["less than one second","one hour","one week"],
+          o:["less than one second","about one hour","almost a whole week"],
           a:0,
           why:{pt:"Menos de um segundo.", en:"Less than one second."}
         },
         {
           q:"The waves came from ___.",
-          o:["two black holes that crashed together","the Sun","an earthquake"],
+          o:["two black holes that crashed together","a very big explosion on the Sun","a strong earthquake in Louisiana"],
           a:0,
           why:{pt:"Dois buracos negros que colidiram.", en:"Two black holes that crashed together."}
         }

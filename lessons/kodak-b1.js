@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -245,27 +245,19 @@ Answer: unfair`
         },
         {
           q:"The executives' question about TV screens shows that ___.",
-          o:[
-            "they could not imagine how people would use digital photos",
-            "televisions were rare",
-            "they hated technology"
-          ],
+          o:["they could not imagine how people would use digital photos","very few families owned a television at that time","they disliked new technology of every kind"],
           a:0,
           why:{pt:"Não imaginavam o uso das fotos digitais.", en:"They could not imagine how digital photos would be used."}
         },
         {
           q:"Kodak's dilemma was that ___.",
-          o:[
-            "success in digital would hurt its most profitable business",
-            "digital cameras were illegal",
-            "it had no engineers"
-          ],
+          o:["success in digital would hurt its most profitable business","digital cameras could not legally be sold in the US","it had no engineers who understood digital sensors"],
           a:0,
           why:{pt:"O digital canibalizaria o filme.", en:"Digital would cannibalize film."}
         },
         {
           q:"The text suggests that Kodak's main problem was ___.",
-          o:["acting too slowly, not lack of technology","lack of patents","bad engineers"],
+          o:["acting too slowly, not lack of technology","not owning enough important patents","the poor quality of its engineers"],
           a:0,
           why:{pt:"Tinha a tecnologia, mas agiu devagar.", en:"It had the technology but acted slowly."}
         }

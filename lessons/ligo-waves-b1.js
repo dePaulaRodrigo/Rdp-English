@@ -107,38 +107,38 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Einstein's theory describes gravity as ___.",
-          o:["a curving of space and time","a type of magnetism","a chemical force"],
+          o:["a curving of space and time","a special type of magnetism","a force between electric charges"],
           a:0,
           why:{pt:"Uma curvatura do espaço e do tempo.", en:"A curving of space and time."}
         },
         {
           q:"Gravitational waves ___ everything they pass through.",
-          o:["stretch and squeeze","heat","destroy"],
+          o:["stretch and squeeze","heat and cool","break and destroy"],
           a:0,
           why:{pt:"Esticam e comprimem.", en:"Stretch and squeeze."}
         },
         {
           q:"The LIGO instruments must be protected from ___.",
-          o:["earthquakes and traffic","sunlight","cold weather"],
+          o:["earthquakes and traffic","strong sunlight","very cold weather"],
           a:0,
           why:{pt:"Terremotos e tráfego.", en:"Earthquakes and traffic."}
         },
         {
           q:"The signal came from ___.",
-          o:["two black holes merging","a supernova","the Moon"],
+          o:["two black holes merging","a star exploding nearby","the movement of the Moon"],
           a:0,
           why:{pt:"Dois buracos negros se fundindo.", en:"Two black holes merging."}
         },
         {
           q:"Since 2015, scientists have ___.",
-          o:["observed dozens of similar events","found no more signals","closed LIGO"],
+          o:["observed dozens of similar events","found no more signals of this kind","closed one of the two LIGO detectors"],
           a:0,
           why:{pt:"Observado dezenas de eventos semelhantes.", en:"Observed dozens of similar events."}
         }

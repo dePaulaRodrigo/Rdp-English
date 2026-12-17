@@ -221,7 +221,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -232,25 +232,25 @@ Answer: unfair`
       items:[
         {
           q:"The Lumières' big advantage over Edison was that ___.",
-          o:["their films could be watched by many people together","their films had color","they were American"],
+          o:["their films could be watched by many people together","their films were in color, while Edison's were not","they had more money to spend than Edison's company"],
           a:0,
           why:{pt:"Muitas pessoas podiam assistir juntas.", en:"Many could watch together."}
         },
         {
           q:"The small first audience suggests that ___.",
-          o:["people did not yet know what to expect","tickets were very expensive","the café was closed"],
+          o:["people did not yet know what to expect","tickets were far too expensive for most","the café was closed on the first night"],
           a:0,
           why:{pt:"As pessoas não sabiam o que esperar.", en:"People didn't know what to expect."}
         },
         {
           q:"Sending operators around the world helped the Lumières ___.",
-          o:["spread their invention and make new films","avoid taxes","close the factory"],
+          o:["spread their invention and make new films","pay less tax on their company's profits","close their factory in Lyon for good"],
           a:0,
           why:{pt:"Espalhar a invenção e fazer novos filmes.", en:"Spread the invention."}
         },
         {
           q:"The text suggests the true future of cinema was ___.",
-          o:["telling stories, as Méliès did","science only","billiards"],
+          o:["telling stories, as Méliès did","showing science to students","filming everyday street scenes"],
           a:0,
           why:{pt:"Contar histórias.", en:"Storytelling."}
         }

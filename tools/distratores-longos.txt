@@ -1,17 +1,5 @@
 Gerado por tools/build.mjs. Exercícios de múltipla escolha em que a resposta certa é visivelmente a mais longa (25% e 4 caracteres a mais que a segunda) em 70% ou mais dos itens.
 
-kodak-b1 › inference (3/4)
-kodak-b2 › comprehension (4/5)
-kodak-c1 › comprehension (5/6)
-lean-startup-b1 › inference (3/4)
-lean-startup-c1 › comprehension (5/6)
-ligo-waves-a2 › comprehension (4/5)
-ligo-waves-b1 › comprehension (5/5)
-ligo-waves-b2 › comprehension (5/5)
-ligo-waves-c1 › comprehension (5/6)
-lind-trials-b1 › inference (3/4)
-log4shell-b2 › comprehension (4/5)
-lumiere-1895-b1 › inference (4/4)
 mediterranean-diet-b1 › inference (4/4)
 mei-brazil-b2 › comprehension (4/5)
 mei-brazil-c1 › comprehension (5/6)

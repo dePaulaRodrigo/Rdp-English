@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,35 +119,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Einstein was pessimistic because he believed ___.",
-          o:["no instrument could detect such tiny effects","the theory was wrong","the waves did not exist"],
+          o:["no instrument could detect such tiny effects","his own theory might contain a serious error","the waves were too dangerous to study"],
           a:0,
           why:{pt:"Nenhum instrumento detectaria efeitos tão pequenos.", en:"No instrument could detect them."}
         },
         {
           q:"\"Prove him half wrong\" means that ___.",
-          o:[
-            "the waves existed and could, after all, be measured",
-            "Einstein's theory was wrong",
-            "only half the waves exist"
-          ],
+          o:["the waves existed and could, after all, be measured","Einstein's theory of gravity turned out to be wrong","only half of the waves he predicted were found"],
           a:0,
           why:{pt:"As ondas existiam e, afinal, podiam ser medidas.", en:"The waves could be measured after all."}
         },
         {
           q:"A passing wave ___.",
-          o:["lengthens one arm and shortens the other","breaks the mirrors","stops the laser"],
+          o:["lengthens one arm and shortens the other","moves the mirrors out of position","switches the laser off for a moment"],
           a:0,
           why:{pt:"Alonga um braço e encurta o outro.", en:"Lengthens one arm and shortens the other."}
         },
         {
           q:"The \"chirp\" refers to ___.",
-          o:["the rising frequency of the signal","a bird near the detector","a computer error"],
+          o:["the rising frequency of the signal","a noise made by birds near the detector","a computer error in the first data"],
           a:0,
           why:{pt:"A frequência crescente do sinal.", en:"The rising frequency of the signal."}
         },
         {
           q:"According to the author, the main importance of the discovery is ___.",
-          o:["giving astronomers a new way to observe","the Nobel Prize","proving Einstein wrong"],
+          o:["giving astronomers a new way to observe","winning the Nobel Prize for its leaders","proving that Einstein had been wrong"],
           a:0,
           why:{pt:"Dar aos astrônomos uma nova forma de observar.", en:"A new way to observe."}
         }

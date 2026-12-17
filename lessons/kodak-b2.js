@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,25 +119,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author argues that Kodak's real problem was ___.",
-          o:["the cost of abandoning a profitable present","not seeing the future","a lack of engineers"],
+          o:["the cost of abandoning a profitable present","its failure to see where technology was going","a shortage of skilled engineers"],
           a:0,
           why:{pt:"Viu o futuro, mas abandonar o presente era caro.", en:"It saw the future, but abandoning the present was costly."}
         },
         {
           q:"In the \"razor and blades\" model, profit comes mainly from ___.",
-          o:["recurring sales of consumables","the initial product","advertising"],
+          o:["recurring sales of consumables","selling the camera itself","advertising in magazines"],
           a:0,
           why:{pt:"Vendas recorrentes de consumíveis.", en:"Recurring sales of consumables."}
         },
         {
           q:"Management's first response to Sasson's camera was ___.",
-          o:["polite curiosity and concern for film","immediate investment","complete rejection"],
+          o:["polite curiosity and concern for film","immediate and very large investment","complete and angry rejection"],
           a:0,
           why:{pt:"Curiosidade educada e preocupação com o filme.", en:"Polite curiosity and concern about film."}
         },
         {
           q:"Managers lacked incentives to speed up digital because ___.",
-          o:["their bonuses depended on film results","digital was illegal","they did not have patents"],
+          o:["their bonuses depended on film results","digital cameras were not yet legal","Kodak had no digital patents"],
           a:0,
           why:{pt:"Bônus atrelados ao filme.", en:"Bonuses tied to film."}
         },

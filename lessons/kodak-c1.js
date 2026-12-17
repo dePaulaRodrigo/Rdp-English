@@ -109,7 +109,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -126,31 +126,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Kodak's leadership reacted to Sasson's camera by ___.",
-          o:["recognizing its long-term threat","ignoring it completely","launching it immediately"],
+          o:["recognizing its long-term threat","ignoring it for many years","launching it on the market at once"],
           a:0,
           why:{pt:"Reconheceu a ameaça de longo prazo.", en:"It recognized the long-term threat."}
         },
         {
           q:"Kodak's patent portfolio later ___.",
-          o:["generated substantial licensing income","was worthless","was stolen by rivals"],
+          o:["generated substantial licensing income","turned out to be almost worthless","was copied by rivals without payment"],
           a:0,
           why:{pt:"Gerou receita de licenciamento.", en:"It generated licensing income."}
         },
         {
           q:"According to Christensen's theory, managers underinvest in disruptive technologies because ___.",
-          o:["they focus on their most profitable customers and products","they are lazy","regulators forbid it"],
+          o:["they focus on their most profitable customers and products","they rarely understand how the new technology works","regulators make it hard to invest in new products"],
           a:0,
           why:{pt:"Alocam recursos ao que é mais lucrativo hoje.", en:"They allocate resources to what is most profitable now."}
         },
         {
           q:"The text says digital photography also eliminated ___.",
-          o:["much of the printing and processing business","the need for lenses","social networks"],
+          o:["much of the printing and processing business","the need for good lenses in cameras","the market for camera phones"],
           a:0,
           why:{pt:"A impressão e a revelação.", en:"Printing and processing."}
         },
         {
           q:"The \"enduring lesson\" is that waiting for a technology to become profitable ___.",
-          o:["usually lets others capture the profits","is always the safest strategy","guarantees success"],
+          o:["usually lets others capture the profits","is normally the safest strategy","almost always guarantees success"],
           a:0,
           why:{pt:"Outros capturam os lucros antes.", en:"Others capture the profits first."}
         }

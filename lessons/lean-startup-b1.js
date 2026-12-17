@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,23 +226,19 @@ Answer: unfair`
       items:[
         {
           q:"Houston's screencast was a smart choice because ___.",
-          o:[
-            "it tested interest without finishing the complex product",
-            "it was very expensive",
-            "it replaced the product"
-          ],
+          o:["it tested interest without finishing the complex product","it cost less than any other kind of advertising","it could be used instead of building the product"],
           a:0,
           why:{pt:"Testou o interesse antes de terminar o produto.", en:"It tested interest before finishing the product."}
         },
         {
           q:"Posting on a website for programmers was effective because ___.",
-          o:["those users understood the problem well","programmers pay more","it was the only website"],
+          o:["those users understood the problem well","programmers usually pay more for services","it was the most popular site on the internet"],
           a:0,
           why:{pt:"Público que conhecia bem o problema.", en:"An audience that knew the problem well."}
         },
         {
           q:"The difference between 15,000 and 75,000 shows that ___.",
-          o:["demand was much stronger than expected","the video was too long","the team made a mistake"],
+          o:["demand was much stronger than expected","the video was far too long to watch","the team had counted the sign-ups wrongly"],
           a:0,
           why:{pt:"Demanda muito acima do esperado.", en:"Demand far above expectations."}
         },

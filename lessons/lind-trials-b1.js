@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,11 +235,7 @@ Answer: unfair`
       items:[
         {
           q:"The comparison between scurvy and naval battles shows that ___.",
-          o:[
-            "disease was a bigger danger than the enemy",
-            "the Navy fought very few battles",
-            "sailors were not afraid of scurvy"
-          ],
+          o:["disease was a bigger danger than the enemy","the Navy fought very few battles at that time","sailors were not really afraid of scurvy"],
           a:0,
           why:{pt:"Mais mortes por escorbuto do que em batalhas.", en:"More deaths from scurvy than in battles."}
         },
@@ -251,13 +247,13 @@ Answer: unfair`
         },
         {
           q:"The gap between 1753 and 1795 suggests that ___.",
-          o:["good evidence did not change practice quickly","Lind's book was lost","lemons were not available"],
+          o:["good evidence did not change practice quickly","Lind's book was lost for over forty years","lemons could not be bought in Britain then"],
           a:0,
           why:{pt:"Quatro décadas entre a publicação e a adoção.", en:"Four decades between publication and adoption."}
         },
         {
           q:"The author calls the method \"revolutionary\" mainly because ___.",
-          o:["it compared treatments in a fair way","it discovered vitamin C","it used expensive fruit"],
+          o:["it compared treatments in a fair way","it discovered the role of vitamin C","it used fruit that was very expensive"],
           a:0,
           why:{pt:"O mérito está na comparação justa, não na explicação.", en:"The merit is the fair comparison, not the explanation."}
         }

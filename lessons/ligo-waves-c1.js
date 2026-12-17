@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,7 +119,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author says the detection added ___ to astronomy.",
-          o:["an entirely different channel of information","a better telescope","a new type of light"],
+          o:["an entirely different channel of information","a much larger optical telescope","a new type of visible light"],
           a:0,
           why:{pt:"Um canal de informação totalmente diferente.", en:"An entirely different channel."}
         },
@@ -131,13 +131,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Achieving the necessary sensitivity required ___.",
-          o:["decades of engineering and sustained funding","a single experiment","luck"],
+          o:["decades of engineering and sustained funding","one single experiment that worked first time","a great deal of luck and very little money"],
           a:0,
           why:{pt:"Décadas de engenharia e financiamento contínuo.", en:"Decades of engineering and funding."}
         },
         {
           q:"The 2015 signal was \"almost textbook\" because ___.",
-          o:["it was very clear and matched predictions","it was copied from a book","it was very weak"],
+          o:["it was very clear and matched predictions","it was later printed in physics textbooks","it was so weak that it was nearly missed"],
           a:0,
           why:{pt:"Era muito claro e batia com as previsões.", en:"It was very clear and matched predictions."}
         },
@@ -149,7 +149,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The final sentence suggests that the cosmos can now be ___.",
-          o:["heard as well as seen","visited","controlled"],
+          o:["heard as well as seen","visited by spacecraft","controlled by humans"],
           a:0,
           why:{pt:"Ouvido, além de visto.", en:"Heard as well as seen."}
         }
