@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,41 +116,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the author, earlier educational technologies disappointed because ___.",
-          o:["access to content was not the real constraint","they were too expensive","teachers rejected them"],
+          o:["access to content was not the real constraint","they were too expensive for most schools","teachers refused to use them in class"],
           a:0,
           why:{pt:"O acesso ao conteúdo não era a restrição real.", en:"Access to content was not the real constraint."}
         },
         {
           q:"The author's \"second, subtler diagnosis\" is that the scarcest resource is ___.",
-          o:["sustained attention","money","information"],
+          o:["sustained attention","money for courses","good information"],
           a:0,
           why:{pt:"Atenção sustentada.", en:"Sustained attention."}
         },
         {
           q:"The streak turns stopping study into ___.",
-          o:["a noticeable loss","a reward","a non-event"],
+          o:["a noticeable loss","a small reward","a non-event"],
           a:0,
           why:{pt:"Uma perda perceptível.", en:"A noticeable loss."}
         },
         {
           q:"A/B testing allows Duolingo to ___.",
-          o:["tune its mechanics precisely","translate the web","avoid advertising"],
+          o:["tune its mechanics precisely","translate texts from the web","avoid showing advertising"],
           a:0,
           why:{pt:"Ajustar suas mecânicas com precisão.", en:"Tune its mechanics precisely."}
         },
         {
           q:"Critics worry that gamified incentives may ___.",
-          o:[
-            "replace the goal of communication with external targets",
-            "make the app too difficult",
-            "reduce the number of users"
-          ],
+          o:["replace the goal of communication with external targets","make the lessons too difficult for most beginners","reduce the number of people who use the app"],
           a:0,
           why:{pt:"Substituir o objetivo da comunicação por metas externas.", en:"Replace communication with external targets."}
         },
         {
           q:"The author concludes that Duolingo has shown that ___.",
-          o:["habit formation can be designed","apps replace teachers","grammar is unnecessary"],
+          o:["habit formation can be designed","apps can fully replace teachers","grammar teaching is unnecessary"],
           a:0,
           why:{pt:"A formação de hábitos pode ser projetada.", en:"Habit formation can be designed."}
         }

@@ -106,7 +106,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -117,19 +117,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"According to the author, Canva's significance lies mainly in ___.",
-          o:["rejecting the premise that design is for specialists","one single feature","its low prices"],
+          o:["rejecting the premise that design is for specialists","one single feature that no competitor could copy","offering lower prices than any desktop program"],
           a:0,
           why:{pt:"Rejeitar a premissa de que design é para especialistas.", en:"Rejecting the specialist premise."}
         },
         {
           q:"Fusion Books is described as ___.",
-          o:["a constrained experiment","a failed company","a design school"],
+          o:["a constrained experiment","a business that failed","a school for designers"],
           a:0,
           why:{pt:"Um experimento restrito.", en:"A constrained experiment."}
         },
         {
           q:"The author suggests the 100 rejections also reflect ___.",
-          o:["structural disadvantages of outsiders","a bad idea","Perkins's lack of effort"],
+          o:["structural disadvantages of outsiders","weaknesses in the original idea","a lack of effort on Perkins's part"],
           a:0,
           why:{pt:"Desvantagens estruturais de quem está de fora.", en:"Structural disadvantages of outsiders."}
         },
@@ -141,13 +141,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"Incumbents did not compete because ___.",
-          o:["they would cannibalize their own revenue","they did not know about Canva","the law prevented them"],
+          o:["they would cannibalize their own revenue","they had never heard of Canva","the law did not allow them to"],
           a:0,
           why:{pt:"Canibalizariam a própria receita.", en:"They would cannibalize their own revenue."}
         },
         {
           q:"The final sentence suggests that disruption often begins with ___.",
-          o:["users that established firms ignore","the richest customers","government contracts"],
+          o:["users that established firms ignore","the richest and most loyal customers","large contracts with governments"],
           a:0,
           why:{pt:"Usuários que as empresas estabelecidas ignoram.", en:"Users established firms ignore."}
         }

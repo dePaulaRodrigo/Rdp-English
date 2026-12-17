@@ -216,7 +216,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -233,19 +233,19 @@ Answer: unfair`
         },
         {
           q:"Washington's illness was probably caused by ___.",
-          o:["his work in the caissons","the ferry accident","tetanus"],
+          o:["his work in the caissons","the ferry accident in 1869","the same tetanus as his father"],
           a:0,
           why:{pt:"Ele também trabalhou nos caixões.", en:"He also worked in the caissons."}
         },
         {
           q:"Emily's role required ___.",
-          o:["technical knowledge and communication skills","only family connections","physical work on the towers"],
+          o:["technical knowledge and communication skills","good family connections, but no technical knowledge","heavy physical work on the towers and cables"],
           a:0,
           why:{pt:"Ela aprendeu engenharia e representava o marido.", en:"She learned engineering and represented her husband."}
         },
         {
           q:"Honoring Emily as the first to cross suggests that ___.",
-          o:["her contribution was recognized at the time","she paid for the bridge","she designed the towers"],
+          o:["her contribution was recognized at the time","she had paid for most of the bridge herself","she had designed the towers on her own"],
           a:0,
           why:{pt:"A homenagem reconhecia o papel dela.", en:"The honor recognized her role."}
         }

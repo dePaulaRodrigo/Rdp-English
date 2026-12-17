@@ -224,7 +224,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -235,19 +235,19 @@ Answer: unfair`
       items:[
         {
           q:"Playing the first match in an \"open area\" suggests that ___.",
-          o:["there were no proper soccer fields yet","the game was played on a farm","the match was cancelled"],
+          o:["there were no proper soccer fields yet","the match was played on a coffee farm","the players did not want an audience"],
           a:0,
           why:{pt:"Ainda não havia campos apropriados.", en:"There were no proper fields yet."}
         },
         {
           q:"At first, soccer in São Paulo was mainly played by ___.",
-          o:["the British community and its employees","factory workers","students in public schools"],
+          o:["the British community and its employees","workers from the city's textile factories","students from São Paulo's public schools"],
           a:0,
           why:{pt:"A comunidade britânica e seus funcionários.", en:"The British community and its employees."}
         },
         {
           q:"The phrase \"not that he was first, but that he organized\" shows the author thinks ___.",
-          o:["organization mattered more than being first","Miller lied","Donohoe was more important"],
+          o:["organization mattered more than being first","Miller had lied about being the first","Donohoe was more important than Miller"],
           a:0,
           why:{pt:"Organizar importou mais.", en:"Organizing mattered more."}
         },

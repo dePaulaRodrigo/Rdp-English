@@ -222,7 +222,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -239,19 +239,19 @@ Answer: unfair`
         },
         {
           q:"McElroy's idea was surprising because P&G brands would ___.",
-          o:["compete against each other","stop advertising","share one manager"],
+          o:["compete against each other","spend less on advertising","all share a single manager"],
           a:0,
           why:{pt:"Competiriam entre si.", en:"They would compete against each other."}
         },
         {
           q:"The fact that the memo was approved despite breaking a rule suggests that ___.",
-          o:["the content mattered more than the format","rules were never followed","nobody read it"],
+          o:["the content mattered more than the format","company rules were almost never followed","the leaders did not read the whole memo"],
           a:0,
           why:{pt:"O conteúdo importou mais que o formato.", en:"Content mattered more than format."}
         },
         {
           q:"Brand managers and product managers are similar because both ___.",
-          o:["take responsibility for one product's success","write computer code","work only in sales"],
+          o:["take responsibility for one product's success","need training in advertising and design","work only in the sales department"],
           a:0,
           why:{pt:"Respondem pelo sucesso de um produto.", en:"Both take responsibility for one product."}
         }

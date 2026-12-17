@@ -108,38 +108,38 @@ Do not change my ideas. My text:
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Most food guides talk about ___.",
-          o:["calories, proteins and vitamins","restaurants","food prices"],
+          o:["calories, proteins and vitamins","restaurants and cafés in the city","the prices of food in shops"],
           a:0,
           why:{pt:"Calorias, proteínas e vitaminas.", en:"Calories, proteins and vitamins."}
         },
         {
           q:"Brazil's 2014 guide talks mainly about ___.",
-          o:["real food and how people eat","numbers","sports"],
+          o:["real food and how people eat","numbers like calories and grams","sports and doing exercise"],
           a:0,
           why:{pt:"Comida de verdade e como as pessoas comem.", en:"Real food and how people eat."}
         },
         {
           q:"Ultra-processed products are ___.",
-          o:["made in factories with many industrial ingredients","fruit and vegetables","made at home"],
+          o:["made in factories with many industrial ingredients","fruit, vegetables and other food from the farm","meals that people cook at home every day"],
           a:0,
           why:{pt:"Feitos em fábricas com muitos ingredientes industriais.", en:"Made in factories with many ingredients."}
         },
         {
           q:"The guide's golden rule is to prefer ___.",
-          o:["natural food and home-made meals","packaged snacks","soft drinks"],
+          o:["natural food and home-made meals","packaged snacks and instant noodles","diet soft drinks and sweets"],
           a:0,
           why:{pt:"Comida natural e refeições caseiras.", en:"Natural food and home-made meals."}
         },
         {
           q:"Experts liked that the guide ___.",
-          o:["respected Brazilian food culture","banned all sweets","was very long"],
+          o:["respected Brazilian food culture","told people to stop eating sweets","gave exact numbers for calories"],
           a:0,
           why:{pt:"Respeitava a cultura alimentar brasileira.", en:"It respected Brazilian food culture."}
         }

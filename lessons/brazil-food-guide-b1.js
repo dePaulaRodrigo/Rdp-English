@@ -227,7 +227,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -238,25 +238,25 @@ Answer: unfair`
       items:[
         {
           q:"Focusing on processing instead of nutrients makes the guide ___.",
-          o:["easier for ordinary people to use","more technical","only for doctors"],
+          o:["easier for ordinary people to use","more technical than other guides","useful mainly for doctors"],
           a:0,
           why:{pt:"Mais fácil para as pessoas comuns.", en:"Easier for ordinary people to use."}
         },
         {
           q:"Advice about eating in company suggests that the guide sees food as ___.",
-          o:["also social and cultural","only fuel","a medicine"],
+          o:["also social and cultural","only a source of energy","a kind of medicine"],
           a:0,
           why:{pt:"Também social e cultural.", en:"Also social and cultural."}
         },
         {
           q:"Being critical of food advertising is important because ___.",
-          o:["ads often promote ultra-processed products","ads are always false","ads are illegal"],
+          o:["ads often promote ultra-processed products","ads are always completely false","ads for food are illegal in Brazil"],
           a:0,
           why:{pt:"Anúncios costumam promover ultraprocessados.", en:"Ads often promote ultra-processed products."}
         },
         {
           q:"The guide's influence on research suggests that it ___.",
-          o:["introduced a useful new idea","was ignored abroad","contained errors"],
+          o:["introduced a useful new idea","was mostly ignored abroad","contained several errors"],
           a:0,
           why:{pt:"Introduziu uma ideia nova e útil.", en:"It introduced a useful new idea."}
         }

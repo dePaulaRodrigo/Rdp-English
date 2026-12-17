@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -115,33 +115,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author argues that the container's success depended mainly on ___.",
-          o:["standardization and systems thinking","the invention of the box","government subsidies"],
+          o:["standardization and systems thinking","the invention of the metal box itself","large subsidies from the US government"],
           a:0,
           why:{pt:"A invenção importou menos que a padronização.", en:"Invention mattered less than standardization."}
         },
         {
           q:"McLean's cost figures ___.",
-          o:["made the case but did not guarantee the savings","were false","were enough to change the industry"],
+          o:["made the case but did not guarantee the savings","turned out to be greatly exaggerated","were enough on their own to change the industry"],
           a:0,
           why:{pt:"Realizar a economia exigiu transformar a indústria.", en:"Realizing the savings required overturning the industry."}
         },
         {
           q:"According to the text, standardization involved ___.",
-          o:[
-            "giving up some first-mover advantage for a larger market",
-            "keeping designs secret",
-            "using only American equipment"
-          ],
+          o:["giving up some first-mover advantage for a larger market","keeping each company's container designs secret","using only equipment made in the United States"],
           a:0,
           why:{pt:"Sacrificar vantagem do pioneiro por mercado maior.", en:"Sacrificing first-mover advantage for a larger market."}
         },
         {
           q:"The text claims that containerization ___.",
-          o:[
-            "may have boosted trade more than many trade agreements",
-            "had no effect on manufacturing",
-            "reduced global trade"
-          ],
+          o:["may have boosted trade more than many trade agreements","had little effect on where goods were manufactured","slowly reduced the total volume of world trade"],
           a:0,
           why:{pt:"Pesquisas sugerem efeito maior que muitos acordos.", en:"Research suggests a bigger effect than many agreements."}
         },
@@ -153,7 +145,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The \"double lesson\" for managers concerns ___.",
-          o:["shared rules and hidden risks","costs and salaries","ships and trucks"],
+          o:["shared rules and hidden risks","costs and workers' salaries","ships, trains and trucks"],
           a:0,
           why:{pt:"Regras comuns e riscos ocultos.", en:"Common rules and hidden risks."}
         }

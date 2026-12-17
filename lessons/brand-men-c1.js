@@ -109,7 +109,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -120,7 +120,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author considers the memo's reputation as a \"birth certificate\" ___.",
-          o:["somewhat exaggerated","completely false","fully accurate"],
+          o:["somewhat exaggerated","completely invented","entirely accurate"],
           a:0,
           why:{pt:"Um tanto exagerada.", en:"Somewhat exaggerated."}
         },
@@ -132,23 +132,19 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The functional arrangement was \"corrosive\" for Camay because ___.",
-          o:["it was always overshadowed by Ivory","it had no sales department","it was too expensive"],
+          o:["it was always overshadowed by Ivory","it had no sales or advertising team","its perfume made it too expensive"],
           a:0,
           why:{pt:"Vivia ofuscado pelo Ivory.", en:"It was always overshadowed by Ivory."}
         },
         {
           q:"The second premise was counterintuitive because it ___.",
-          o:["allowed P&G's brands to compete with each other","eliminated advertising","gave power to customers"],
+          o:["allowed P&G's brands to compete with each other","moved all advertising decisions to one department","asked customers to choose the company's products"],
           a:0,
           why:{pt:"Permitia que as marcas competissem entre si.", en:"It let P&G brands compete with each other."}
         },
         {
           q:"The author suggests the three-page length ___.",
-          o:[
-            "is part of the legend but not what mattered",
-            "caused the memo's rejection",
-            "was the main reason for success"
-          ],
+          o:["is part of the legend but not what mattered","was the reason it was rejected at first","explains most of the memo's success"],
           a:0,
           why:{pt:"Faz parte da lenda, mas não foi o essencial.", en:"It is legend, not what mattered."}
         },

@@ -220,7 +220,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -231,33 +231,25 @@ Answer: unfair`
       items:[
         {
           q:"The high cost of shipping before containers suggests that ___.",
-          o:["trade between distant countries was limited","ships were very small","workers were well paid"],
+          o:["trade between distant countries was limited","most cargo ships were too small for long trips","dock workers earned more than ship captains"],
           a:0,
           why:{pt:"Custos altos limitavam o comércio distante.", en:"High costs limited distant trade."}
         },
         {
           q:"McLean's background in trucking probably helped him because ___.",
-          o:[
-            "he saw the problem from the point of view of land transport",
-            "he owned many ships",
-            "he worked as a longshoreman"
-          ],
+          o:["he saw the problem from the point of view of land transport","he already owned a large fleet of cargo ships","he had worked for years as a longshoreman"],
           a:0,
           why:{pt:"Ele via o problema pelo lado do transporte terrestre.", en:"He saw the problem from the land side."}
         },
         {
           q:"Standard sizes were essential because ___.",
-          o:[
-            "every port, train and truck could handle the same box",
-            "they made containers prettier",
-            "they protected dock jobs"
-          ],
+          o:["every port, train and truck could handle the same box","they made the containers cheaper to paint and repair","they protected the jobs of dock workers in every port"],
           a:0,
           why:{pt:"A mesma caixa em qualquer lugar.", en:"The same box anywhere."}
         },
         {
           q:"The Ever Given case shows that ___.",
-          o:["efficient systems can also be vulnerable","containers are no longer used","the Suez Canal is closed"],
+          o:["efficient systems can also be vulnerable","ships have stopped using containers","the Suez Canal has been closed since"],
           a:0,
           why:{pt:"Eficiência com fragilidade.", en:"Efficiency with fragility."}
         }

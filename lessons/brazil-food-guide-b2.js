@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,31 +122,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Nutrient-based advice is described as ___.",
-          o:["scientific but hard to apply","easy but unscientific","outdated and wrong"],
+          o:["scientific but hard to apply","easy to apply but unscientific","outdated and full of errors"],
           a:0,
           why:{pt:"Científica, mas difícil de aplicar.", en:"Scientific but hard to apply."}
         },
         {
           q:"NOVA was developed by ___.",
-          o:["researchers at the University of São Paulo","a food company","the WHO"],
+          o:["researchers at the University of São Paulo","a large Brazilian food company","experts from the World Health Organization"],
           a:0,
           why:{pt:"Pesquisadores da USP.", en:"Researchers at the University of São Paulo."}
         },
         {
           q:"Ultra-processed products are designed to be ___.",
-          o:["convenient, durable and highly palatable","home-made","unprocessed"],
+          o:["convenient, durable and highly palatable","similar to food prepared at home","natural or only minimally processed"],
           a:0,
           why:{pt:"Práticos, duráveis e muito saborosos.", en:"Convenient, durable and palatable."}
         },
         {
           q:"Rather than prescribing quantities, the guide aims to ___.",
-          o:["strengthen people's autonomy","ban certain foods","count calories"],
+          o:["strengthen people's autonomy","ban certain kinds of food","make people count calories"],
           a:0,
           why:{pt:"Fortalecer a autonomia das pessoas.", en:"Strengthen people's autonomy."}
         },
         {
           q:"Some scientists criticize NOVA because ___.",
-          o:["its categories can be imprecise","it is too long","it ignores processing"],
+          o:["its categories can be imprecise","it is far too long to read","it pays little attention to processing"],
           a:0,
           why:{pt:"Suas categorias podem ser imprecisas.", en:"Its categories can be imprecise."}
         }

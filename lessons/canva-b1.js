@@ -106,32 +106,32 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Understanding the Text",
       type:"mc",
       instructions:{pt:"Escolha a opção certa de acordo com o texto.", en:"Choose the correct option according to the text."},
       items:[
         {
           q:"Perkins got the idea for Canva while ___.",
-          o:["teaching design software","working at Google","kitesurfing"],
+          o:["teaching design software","working as a Google engineer","kitesurfing with investors"],
           a:0,
           why:{pt:"Ensinando software de design.", en:"Teaching design software."}
         },
         {
           q:"Fusion Books showed that ___.",
-          o:["ordinary people could design professionally","yearbooks were unpopular","investors liked Perth"],
+          o:["ordinary people could design professionally","few schools wanted to design yearbooks","investors were happy to invest in Perth"],
           a:0,
           why:{pt:"Pessoas comuns podiam fazer design profissional.", en:"Ordinary people could design professionally."}
         },
         {
           q:"After each rejection, Perkins ___.",
-          o:["improved her presentation","stopped for a year","moved to the US"],
+          o:["improved her presentation","stopped for a whole year","moved to the United States"],
           a:0,
           why:{pt:"Melhorava a apresentação.", en:"She improved her presentation."}
         },
         {
           q:"Bill Tai helped mainly by ___.",
-          o:["connecting her with his network","writing the software","buying Fusion Books"],
+          o:["connecting her with his network","writing the first version of the software","buying her yearbook company"],
           a:0,
           why:{pt:"Conectando-a com sua rede.", en:"Connecting her with his network."}
         },
@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,7 +234,7 @@ Answer: unfair`
       items:[
         {
           q:"Starting with yearbooks was probably a way to ___.",
-          o:["test the idea with less risk","avoid design","get rich fast"],
+          o:["test the idea with less risk","avoid working on design","get rich very quickly"],
           a:0,
           why:{pt:"Testar a ideia com menos risco.", en:"Test the idea with less risk."}
         },
@@ -246,13 +246,13 @@ Answer: unfair`
         },
         {
           q:"Recruiting Cameron Adams probably helped because ___.",
-          o:["investors trusted an experienced engineer","he paid for the company","he lived in Perth"],
+          o:["investors trusted an experienced engineer","he invested most of his own money","he already lived and worked in Perth"],
           a:0,
           why:{pt:"Investidores confiavam num engenheiro experiente.", en:"Investors trusted an experienced engineer."}
         },
         {
           q:"The freemium model helps Canva because ___.",
-          o:["free users can become paying customers","it makes no money","it stops competitors"],
+          o:["free users can become paying customers","it brings in no money at all","it stops other companies from competing"],
           a:0,
           why:{pt:"Usuários grátis podem virar pagantes.", en:"Free users can become paying customers."}
         }

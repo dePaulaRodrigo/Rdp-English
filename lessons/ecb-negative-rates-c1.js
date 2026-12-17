@@ -107,7 +107,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -124,31 +124,31 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author describes the danger in 2014 as ___.",
-          o:["deflation, not just slow growth","high inflation","a currency collapse"],
+          o:["deflation, not just slow growth","inflation rising far above target","a sudden collapse of the euro"],
           a:0,
           why:{pt:"Deflação, não só crescimento lento.", en:"Deflation, not just slow growth."}
         },
         {
           q:"The two-tier system was meant to ___.",
-          o:["protect part of banks' reserves from the charge","raise rates for savers","end asset purchases"],
+          o:["protect part of banks' reserves from the charge","raise the interest rates paid to savers","bring large-scale asset purchases to an end"],
           a:0,
           why:{pt:"Proteger parte das reservas da cobrança.", en:"Protect part of reserves from the charge."}
         },
         {
           q:"Evaluating the policy is difficult because ___.",
-          o:["it was combined with other measures","no data exists","it lasted one month"],
+          o:["it was combined with other measures","almost no reliable data exists","it lasted for only a few months"],
           a:0,
           why:{pt:"Foi combinada com outras medidas.", en:"It was combined with other measures."}
         },
         {
           q:"Sceptics argue that eroded bank profits could ___.",
-          o:["reduce the lending the policy wanted","increase savings","end inflation"],
+          o:["reduce the lending the policy wanted","encourage households to save more","push inflation far above target"],
           a:0,
           why:{pt:"Reduzir o crédito que a política queria.", en:"Reduce the lending the policy wanted."}
         },
         {
           q:"The author's final view is that going further below zero ___.",
-          o:["brings growing distortions","always helps more","has no effect"],
+          o:["brings growing distortions","keeps helping more and more","makes no real difference"],
           a:0,
           why:{pt:"Traz distorções crescentes.", en:"It brings growing distortions."}
         }

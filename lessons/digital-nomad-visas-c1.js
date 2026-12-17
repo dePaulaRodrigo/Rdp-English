@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,7 +119,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The phrase 'the digital nomad predates the visa' means that ___.",
-          o:["nomads existed before the visas","the visas created nomads","nomads are older people"],
+          o:["nomads existed before the visas","the visas created the first nomads","most nomads are older professionals"],
           a:0,
           why:{pt:"Os nômades existiam antes dos vistos.", en:"Nomads existed before the visas."}
         },
@@ -131,25 +131,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The 'underlying bargain' is that nomads ___.",
-          o:["bring foreign income without entering the local labour market","pay no taxes","become citizens"],
+          o:["bring foreign income without entering the local labour market","pay no taxes at all in exchange for a short stay","receive a path to citizenship after twelve months"],
           a:0,
           why:{pt:"Trazem renda estrangeira sem entrar no mercado de trabalho local.", en:"Bring foreign income without entering the labour market."}
         },
         {
           q:"The EY survey noted a shift towards ___.",
-          o:["longer, more predictable residence pathways","fewer visas","tourism-only schemes"],
+          o:["longer, more predictable residence pathways","fewer visas and stricter income thresholds","schemes aimed mainly at short-term tourists"],
           a:0,
           why:{pt:"Vias de residência mais longas e previsíveis.", en:"Longer, more predictable pathways."}
         },
         {
           q:"Tax systems struggle because nomads are ___.",
-          o:["neither clearly residents nor visitors","always residents","always tourists"],
+          o:["neither clearly residents nor visitors","always tax residents where they work","treated as ordinary tourists everywhere"],
           a:0,
           why:{pt:"Nem claramente residentes nem visitantes.", en:"Neither residents nor visitors."}
         },
         {
           q:"The final sentence frames the visa as ___.",
-          o:["an example of a broader remote-work dilemma","a complete failure","a purely tourist policy"],
+          o:["an example of a broader remote-work dilemma","a policy that has largely failed to attract anyone","a tourism measure with no link to work"],
           a:0,
           why:{pt:"Exemplo de um dilema mais amplo.", en:"An example of a broader dilemma."}
         }

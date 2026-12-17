@@ -219,7 +219,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -230,29 +230,25 @@ Answer: unfair`
       items:[
         {
           q:"The fact that Falcon runs in the kernel helps to explain why ___.",
-          o:["an error in it could stop the whole system","it was easy to remove","Mac computers crashed too"],
+          o:["an error in it could stop the whole system","it was easy to remove from the computers","Mac computers crashed at the same time"],
           a:0,
           why:{pt:"Um erro no nível mais profundo derruba tudo.", en:"An error at the deepest level brings everything down."}
         },
         {
           q:"The text mentions that less than 1% of Windows machines were affected in order to show that ___.",
-          o:["the impact depended on who used the software","the problem was small","Microsoft exaggerated"],
+          o:["the impact depended on who used the software","the problem was really small and unimportant","Microsoft had exaggerated the number of crashes"],
           a:0,
           why:{pt:"Poucas máquinas, mas em serviços críticos.", en:"Few machines, but in critical services."}
         },
         {
           q:"The mismatch between 21 and 20 fields suggests that ___.",
-          o:["the error should have been caught by testing","the file was attacked by hackers","Windows had a bug"],
+          o:["the error should have been caught by testing","hackers had changed the file before it was sent","the problem was caused by a bug in Windows"],
           a:0,
           why:{pt:"Um descompasso simples que os testes deveriam pegar.", en:"A simple mismatch that testing should have caught."}
         },
         {
           q:"Gradual releases would help because ___.",
-          o:[
-            "problems would affect only a few machines at first",
-            "updates would be smaller",
-            "computers would not need restarting"
-          ],
+          o:["problems would affect only a few machines at first","each update would be smaller and faster to download","computers would never need to restart after updates"],
           a:0,
           why:{pt:"O problema apareceria primeiro em poucas máquinas.", en:"The problem would appear on a few machines first."}
         }

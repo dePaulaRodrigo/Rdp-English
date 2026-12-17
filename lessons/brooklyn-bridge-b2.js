@@ -105,7 +105,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -116,25 +116,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The bridge was innovative because it ___.",
-          o:["used steel wire for its main cables","had no towers","was made of iron"],
+          o:["used steel wire for its main cables","was the first bridge to have towers","had main cables made of iron wire"],
           a:0,
           why:{pt:"Primeira ponte pênsil com cabos de aço.", en:"The first suspension bridge with steel cables."}
         },
         {
           q:"Before Brooklyn, John Roebling had ___.",
-          o:["built famous suspension bridges","never designed a bridge","worked in caissons"],
+          o:["built famous suspension bridges","never designed a large bridge","worked for years inside caissons"],
           a:0,
           why:{pt:"Pontes em Niágara e Cincinnati.", en:"Bridges at Niagara Falls and Cincinnati."}
         },
         {
           q:"Caisson disease is caused by ___.",
-          o:["nitrogen bubbles when pressure falls too fast","cold water","dust from granite"],
+          o:["nitrogen bubbles when pressure falls too fast","the very cold water of the East River","breathing dust from the granite towers"],
           a:0,
           why:{pt:"Bolhas de nitrogênio na descompressão rápida.", en:"Nitrogen bubbles during fast decompression."}
         },
         {
           q:"Emily defended the project before trustees who ___.",
-          o:["wanted to replace the chief engineer","wanted to stop the bridge","wanted to lower its height"],
+          o:["wanted to replace the chief engineer","wanted to stop building the bridge","wanted to make the bridge much lower"],
           a:0,
           why:{pt:"Queriam substituir o engenheiro-chefe.", en:"They wanted to replace the chief engineer."}
         },

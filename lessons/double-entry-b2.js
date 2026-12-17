@@ -108,7 +108,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -119,25 +119,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author suggests bookkeeping is often ___.",
-          o:["underestimated","overvalued","illegal"],
+          o:["underestimated","overvalued","misunderstood by merchants"],
           a:0,
           why:{pt:"Subestimada.", en:"Underestimated."}
         },
         {
           q:"Double entry gave merchants a picture of ___.",
-          o:["what they owned, what they owed and their profits","only their sales","their competitors' accounts"],
+          o:["what they owned, what they owed and their profits","their total sales, but not their debts","the accounts and prices of their competitors"],
           a:0,
           why:{pt:"O que tinham, deviam e lucravam.", en:"What they owned, owed and earned."}
         },
         {
           q:"The Summa was accessible to merchants because it was ___.",
-          o:["written in Italian and printed","short and in Latin","free"],
+          o:["written in Italian and printed","short and written in Latin","given away free to traders"],
           a:0,
           why:{pt:"Em italiano e impresso.", en:"In Italian and printed."}
         },
         {
           q:"A trial balance was used to ___.",
-          o:["check that debits and credits agreed","calculate taxes","pay employees"],
+          o:["check that debits and credits agreed","calculate the taxes owed to the city","pay the employees at the end of each month"],
           a:0,
           why:{pt:"Verificar se débitos e créditos batiam.", en:"Check debits and credits agreed."}
         },

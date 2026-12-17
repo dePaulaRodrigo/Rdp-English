@@ -111,7 +111,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -122,13 +122,13 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"Sombart's argument was that double entry ___.",
-          o:["allowed the firm to be seen as separate from its owner","followed capitalism","was invented in Germany"],
+          o:["allowed the firm to be seen as separate from its owner","appeared only after capitalism was already established","was first developed by German merchants"],
           a:0,
           why:{pt:"Permitia ver a firma separada do dono.", en:"It let the firm be seen as separate from its owner."}
         },
         {
           q:"Sceptics argue that bookkeeping ___.",
-          o:["followed commercial expansion rather than driving it","caused the Renaissance","was useless"],
+          o:["followed commercial expansion rather than driving it","was the main cause of the Italian Renaissance","was of little practical use to merchants"],
           a:0,
           why:{pt:"Seguiu a expansão, não a impulsionou.", en:"It followed expansion rather than driving it."}
         },
@@ -140,11 +140,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The journal's function was to ___.",
-          o:[
-            "turn records into standardized entries with debtor and creditor",
-            "store rough notes",
-            "list possessions only"
-          ],
+          o:["turn records into standardized entries with debtor and creditor","keep rough daily notes before anything was organized","list the merchant's possessions at the start of business"],
           a:0,
           why:{pt:"Padronizar lançamentos com devedor e credor.", en:"Standardize entries with debtor and creditor."}
         },
@@ -156,7 +152,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"The author's view of accounting scandals is that they were ___.",
-          o:["abuses of the confidence the method inspires","failures of double entry","caused by Pacioli's errors"],
+          o:["abuses of the confidence the method inspires","proof that double entry itself does not work","the result of errors in Pacioli's treatise"],
           a:0,
           why:{pt:"Abusos da confiança que o método inspira.", en:"Abuses of the confidence it inspires."}
         }

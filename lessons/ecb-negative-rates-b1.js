@@ -223,7 +223,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -234,25 +234,25 @@ Answer: unfair`
       items:[
         {
           q:"The question \"what happens when rates are already close to zero?\" suggests that ___.",
-          o:["normal tools had reached their limit","rates were very high","the ECB had no problems"],
+          o:["normal tools had reached their limit","interest rates were still very high","the ECB had no serious problems"],
           a:0,
           why:{pt:"As ferramentas normais chegaram ao limite.", en:"Normal tools had reached their limit."}
         },
         {
           q:"Combining several measures suggests that negative rates alone ___.",
-          o:["were not considered enough","solved everything","were illegal"],
+          o:["were not considered enough","solved the problem quickly","were not allowed by law"],
           a:0,
           why:{pt:"Não eram consideradas suficientes.", en:"They were not considered enough."}
         },
         {
           q:"The mention of other countries shows that negative rates ___.",
-          o:["were not unique to the euro area","existed only in Europe","failed everywhere"],
+          o:["were not unique to the euro area","were used only by the ECB","failed in every country"],
           a:0,
           why:{pt:"Não eram exclusivas da zona do euro.", en:"They were not unique to the euro area."}
         },
         {
           q:"The text's conclusion about the policy is ___.",
-          o:["balanced: results are debated","very positive","completely negative"],
+          o:["balanced: results are debated","clearly positive","completely negative"],
           a:0,
           why:{pt:"Equilibrada: os resultados são debatidos.", en:"Balanced: results are debated."}
         }

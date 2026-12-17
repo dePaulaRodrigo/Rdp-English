@@ -101,7 +101,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -112,45 +112,37 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author proposes reading the bridge's history as ___.",
-          o:["a lesson about risk, authority and credit","a simple success story","a criticism of steel"],
+          o:["a lesson about risk, authority and credit","a simple story of engineering success","an argument against using steel cables"],
           a:0,
           why:{pt:"Risco, autoridade e mérito.", en:"Risk, authority and credit."}
         },
         {
           q:"Washington Roebling stopped excavating the Manhattan caisson partly because ___.",
-          o:["the human cost had become too high","the money ran out","the river froze"],
+          o:["the human cost had become too high","the project had run out of money","the river had frozen that winter"],
           a:0,
           why:{pt:"O custo humano tinha ficado inaceitável.", en:"The human cost had become unacceptable."}
         },
         {
           q:"The phrase \"the bodies of those who bore the danger\" emphasizes that ___.",
-          o:[
-            "workers' health influenced engineering decisions",
-            "engineers ignored workers",
-            "soil mechanics was irrelevant"
-          ],
+          o:["workers' health influenced engineering decisions","engineers paid little attention to the workers","soil mechanics played no part in the decision"],
           a:0,
           why:{pt:"A saúde dos operários moldou as decisões.", en:"Workers' health shaped the decisions."}
         },
         {
           q:"The fraudulent wire could not be removed because ___.",
-          o:["it had already been spun into the cables","it was too heavy","the contractor refused"],
+          o:["it had already been spun into the cables","it was too heavy for the workers to move","the contractor refused to take it back"],
           a:0,
           why:{pt:"Já estava incorporado aos cabos.", en:"It had already been spun into the cables."}
         },
         {
           q:"The author's view of Emily's role is that ___.",
-          o:[
-            "she was an essential partner, though the main concepts were Washington's",
-            "she designed the whole bridge",
-            "her role was exaggerated"
-          ],
+          o:["she was an essential partner, though the main concepts were Washington's","she designed the whole bridge herself after her husband fell ill","her role has been greatly exaggerated by later writers"],
           a:0,
           why:{pt:"Uma parceria: conceitos dele, execução dependente dela.", en:"A partnership: his concepts, execution dependent on her."}
         },
         {
           q:"The final sentence suggests that dedication stones ___.",
-          o:["oversimplify who created great works","always tell the truth","should be removed"],
+          o:["oversimplify who created great works","usually tell the full and accurate story","should be removed from public buildings"],
           a:0,
           why:{pt:"A autoria raramente é tão singular.", en:"Authorship is rarely so singular."}
         }

@@ -215,7 +215,7 @@ Answer: unfair`
       }
     },
     {
-      id:"inference",
+      id:"inference", rev:1,
       title:"Reading Between the Lines",
       type:"mc",
       reveal:"end",
@@ -226,25 +226,25 @@ Answer: unfair`
       items:[
         {
           q:"The success of ChatGPT surprised even OpenAI, which suggests that ___.",
-          o:["the public's interest was underestimated","the technology was secret","the company did not want users"],
+          o:["the public's interest was underestimated","the company had kept the technology secret","OpenAI had not wanted many people to use it"],
           a:0,
           why:{pt:"O interesse do público foi subestimado.", en:"Public interest was underestimated."}
         },
         {
           q:"The text suggests that ChatGPT's interface was important because ___.",
-          o:["it made the technology accessible to everyone","it was very beautiful","it was expensive"],
+          o:["it made the technology accessible to everyone","it looked more beautiful than other websites","it was only available to paying programmers"],
           a:0,
           why:{pt:"Tornou a tecnologia acessível a todos.", en:"It made the technology accessible."}
         },
         {
           q:"Google's reaction shows that ___.",
-          o:["big companies felt threatened","Google owned ChatGPT","the launch failed"],
+          o:["big companies felt threatened","Google had built ChatGPT itself","the launch had clearly failed"],
           a:0,
           why:{pt:"As grandes empresas se sentiram ameaçadas.", en:"Big companies felt threatened."}
         },
         {
           q:"The last paragraph presents the launch as ___.",
-          o:["a turning point despite clear problems","a complete failure","a purely technical event"],
+          o:["a turning point despite clear problems","a failure that few people remember","a purely technical event for experts"],
           a:0,
           why:{pt:"Um marco, apesar dos problemas.", en:"A turning point despite problems."}
         }

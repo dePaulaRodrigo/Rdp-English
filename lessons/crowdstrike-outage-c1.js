@@ -103,7 +103,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -114,7 +114,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
       items:[
         {
           q:"The author suggests that the incident ___.",
-          o:["illustrated debates that already existed","started a completely new debate","was mainly a legal problem"],
+          o:["illustrated debates that already existed","started a debate that nobody had had before","was mainly a legal problem for Microsoft"],
           a:0,
           why:{pt:"Três debates que o precederam.", en:"Three debates that preceded it."}
         },
@@ -126,29 +126,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"According to the text, serious incidents typically result from ___.",
-          o:["several small failures combined","one dramatic mistake","deliberate sabotage"],
+          o:["several small failures combined","one single, dramatic mistake","deliberate sabotage by outsiders"],
           a:0,
           why:{pt:"Cada salvaguarda falhou de modo banal.", en:"Each safeguard failed in an unremarkable way."}
         },
         {
           q:"Rapid response content bypassed staged rollouts because it was ___.",
-          o:["treated as data rather than code","too large to test","sent by Microsoft"],
+          o:["treated as data rather than code","too large to be tested in time","sent directly by Microsoft"],
           a:0,
           why:{pt:"Era tratado como dado, não como código.", en:"It was treated as data rather than code."}
         },
         {
           q:"Competitors view Microsoft's proposal with suspicion because ___.",
-          o:[
-            "Microsoft's products would keep deeper access",
-            "it would make Windows slower",
-            "it is technically impossible"
-          ],
+          o:["Microsoft's products would keep deeper access","it would make every Windows computer slower","engineers say it is technically impossible"],
           a:0,
           why:{pt:"Os produtos da Microsoft manteriam acesso mais profundo.", en:"Microsoft's own products would retain deeper access."}
         },
         {
           q:"The final paragraph argues that monoculture is ___.",
-          o:["efficient normally but fragile in a crisis","always the safest option","illegal in most countries"],
+          o:["efficient normally but fragile in a crisis","the safest option in almost every situation","already banned in most large economies"],
           a:0,
           why:{pt:"Eficiente em tempos normais, frágil nos excepcionais.", en:"Efficient in normal times, fragile in exceptional ones."}
         }

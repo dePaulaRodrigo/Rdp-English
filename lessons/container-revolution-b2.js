@@ -104,7 +104,7 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
   },
   exercises:[
     {
-      id:"comprehension",
+      id:"comprehension", rev:1,
       title:"Close Reading",
       type:"mc",
       reveal:"end",
@@ -121,25 +121,25 @@ Do not change my ideas or my opinion, and do not add arguments of your own. My t
         },
         {
           q:"McLean's motivation came from ___.",
-          o:["his drivers' long waiting times at ports","a government request","a shipping accident"],
+          o:["his drivers' long waiting times at ports","a request from the US government","a serious accident with one of his ships"],
           a:0,
           why:{pt:"As horas de espera dos motoristas.", en:"His drivers' hours of waiting."}
         },
         {
           q:"Early container shipping was held back by ___.",
-          o:["a lack of compatible equipment and sizes","high steel prices","bad weather"],
+          o:["a lack of compatible equipment and sizes","the high price of steel in the 1950s","bad weather on the Atlantic routes"],
           a:0,
           why:{pt:"Equipamentos e tamanhos incompatíveis.", en:"Incompatible equipment and sizes."}
         },
         {
           q:"Corner fittings matter because they allow boxes to be ___.",
-          o:["lifted, stacked and locked on any vehicle","painted","opened faster"],
+          o:["lifted, stacked and locked on any vehicle","painted in each company's own colors","opened more quickly at customs checks"],
           a:0,
           why:{pt:"Levantadas, empilhadas e travadas.", en:"Lifted, stacked and locked."}
         },
         {
           q:"The Ever Given episode is used to show ___.",
-          o:["the risks of concentration in global trade","the end of containerization","the size of the Suez Canal"],
+          o:["the risks of concentration in global trade","the end of the container era in shipping","how small the Suez Canal really is"],
           a:0,
           why:{pt:"Vulnerabilidades concentradas.", en:"Concentrated vulnerabilities."}
         }
