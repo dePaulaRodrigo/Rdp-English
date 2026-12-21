@@ -5,71 +5,345 @@ addLesson({
   tags:["register","formal and informal","get vs obtain","phrasal verbs vs Latin verbs","emails","making plans"],
   explanation:{
 pt:`
-    <h2>Registro: informal, neutro e formal</h2>
-    <p>O inglês tem duas camadas de vocabulário. A camada germânica, de palavras curtas e phrasal verbs, soa informal. A camada latina, que chegou pelo francês, soa formal. A mesma ideia muda de registro conforme a camada escolhida.</p>
-    <table>
-      <tr><th>Informal</th><th>Neutro</th><th>Formal</th></tr>
-      <tr><td>get</td><td>receive</td><td>obtain</td></tr>
-      <tr><td>find out</td><td>discover</td><td>ascertain</td></tr>
-      <tr><td>ask for</td><td>request</td><td>solicit</td></tr>
-      <tr><td>help</td><td>assist</td><td>facilitate</td></tr>
-      <tr><td>start</td><td>begin</td><td>commence</td></tr>
-      <tr><td>buy</td><td>purchase</td><td>acquire</td></tr>
-    </table>
-    <h3>Fórmulas de e-mail</h3>
-    <p>Abertura:</p>
-    <ul>
-      <li>Hey Tom, — amigo ou colega próximo</li>
-      <li>Hi Tom, — colega, cliente conhecido</li>
-      <li>Dear Mr. Smith, — primeiro contato, contexto formal</li>
-    </ul>
-    <p>Fechamento:</p>
-    <ul>
-      <li>Thanks! — informal</li>
-      <li>Best, — neutro</li>
-      <li>Sincerely, — formal</li>
-    </ul>
-    <h3>Expressões do e-mail formal</h3>
-    <ul>
-      <li>I am writing regarding… — Escrevo a respeito de…</li>
-      <li>We apologize for any inconvenience. — Pedimos desculpas por qualquer transtorno.</li>
-      <li>Please do not hesitate to contact me. — Fique à vontade para me contatar.</li>
-    </ul>
-    <p class="note">Erro típico do brasileiro: soar formal demais na conversa. As palavras latinas são cognatas, então parecem mais fáceis, e o brasileiro diz <i>"I will utilize the car"</i> ou <i>"Can you assist me?"</i> entre amigos. Na conversa, prefira a camada germânica: <b>use</b>, <b>help</b>, <b>get</b>, <b>find out</b>.<br>
-    O erro oposto aparece na escrita formal: <i>gonna</i>, <i>wanna</i> e contrações em excesso num relatório.</p>`,
+<div class="kit">
+<h2>Registro: informal, neutro e formal</h2>
+<p class="gist">A mesma ideia tem várias roupas. Escolha a palavra e a estrutura conforme a situação: conversa, e-mail de trabalho ou documento oficial.</p>
+<div class="legend"><span class="r1">informal</span><span class="r2">neutro</span><span class="r3">formal</span></div>
+<div class="formula"><span class="r1">find out</span><i>+</i><span class="r2">discover</span><i>+</i><span class="r3">ascertain</span></div>
+
+<h3>As duas camadas do vocabulário</h3>
+<p>O inglês tem duas camadas de palavras. A germânica, de palavras curtas e phrasal verbs, soa informal. A latina, que chegou pelo francês, soa formal. Para o brasileiro, a armadilha é que a camada latina parece mais fácil, porque é cognata.</p>
+<table>
+<tr><th>Informal</th><th>Neutro</th><th>Formal</th></tr>
+<tr><td><span class="r1">get</span></td><td><span class="r2">receive</span></td><td><span class="r3">obtain</span></td></tr>
+<tr><td><span class="r1">find out</span></td><td><span class="r2">discover</span></td><td><span class="r3">ascertain</span></td></tr>
+<tr><td><span class="r1">ask for</span></td><td><span class="r2">request</span></td><td><span class="r3">solicit</span></td></tr>
+<tr><td><span class="r1">help</span></td><td><span class="r2">assist</span></td><td><span class="r3">facilitate</span></td></tr>
+<tr><td><span class="r1">start</span></td><td><span class="r2">begin</span></td><td><span class="r3">commence</span></td></tr>
+<tr><td><span class="r1">buy</span></td><td><span class="r2">purchase</span></td><td><span class="r3">acquire</span></td></tr>
+<tr><td><span class="r1">put off</span></td><td><span class="r2">postpone</span></td><td><span class="r3">defer</span></td></tr>
+<tr><td><span class="r1">look into</span></td><td><span class="r2">investigate</span></td><td><span class="r3">examine</span></td></tr>
+<tr><td><span class="r1">set up</span></td><td><span class="r2">establish</span></td><td><span class="r3">institute</span></td></tr>
+<tr><td><span class="r1">need</span></td><td><span class="r2">need</span></td><td><span class="r3">require</span></td></tr>
+<tr><td><span class="r1">enough</span></td><td><span class="r2">enough</span></td><td><span class="r3">sufficient</span></td></tr>
+<tr><td><span class="r1">about</span></td><td><span class="r2">about</span></td><td><span class="r3">approximately</span></td></tr>
+<tr><td><span class="r1">but</span></td><td><span class="r2">but, however</span></td><td><span class="r3">however, nevertheless</span></td></tr>
+<tr><td><span class="r1">so</span></td><td><span class="r2">so</span></td><td><span class="r3">therefore, consequently</span></td></tr>
+</table>
+<p>As palavras formais não estão "erradas" na conversa: estão fora de lugar, como terno na praia. <i>Ascertain</i>, <i>commence</i> e <i>solicit</i> soam burocráticos até em muitos e-mails.</p>
+
+<h3>A gramática também tem registro</h3>
+<p class="cond">Contrações — comuns na fala e no e-mail; evitadas no texto formal</p>
+<ul class="ex">
+<li><span class="r1">I'm sorry, we can't come.</span></li>
+<li><span class="r3">We regret that we are unable to attend.</span></li>
+</ul>
+<p class="cond">Phrasal verb ou verbo de uma palavra</p>
+<ul class="ex">
+<li><span class="r1">We need to cut down on costs.</span></li>
+<li><span class="r3">We need to reduce costs.</span></li>
+</ul>
+<p class="cond">Pessoal ou impessoal — passiva, it is…</p>
+<ul class="ex">
+<li><span class="r1">We think you should book early.</span></li>
+<li><span class="r3">It is recommended that tickets be booked in advance.</span></li>
+</ul>
+<p class="cond">Verbo ou substantivo — o formal transforma ações em coisas</p>
+<ul class="ex">
+<li><span class="r2">We decided to close the branch because sales fell.</span></li>
+<li><span class="r3">The decision to close the branch was due to a decline in sales.</span></li>
+</ul>
+<p class="cond">Preposição no fim ou antes de whom</p>
+<ul class="ex">
+<li><span class="r1">Who did you talk to?</span></li>
+<li><span class="r3">To whom did you speak?</span></li>
+<li><span class="r2">the person I worked with</span> <span class="ar">→</span> <span class="r3">the person with whom I worked</span></li>
+</ul>
+<p class="cond">Palavras vagas — só na conversa</p>
+<ul class="ex">
+<li><span class="r1">We need some stuff for the party, like drinks and things.</span></li>
+<li><span class="r1">It's kind of expensive.</span> <span class="pt">— formal: It is rather expensive.</span></li>
+</ul>
+<p class="cond">And e But no começo da frase — informal ou de efeito</p>
+<ul class="ex">
+<li><span class="r1">But that's not the point.</span></li>
+<li><span class="r3">However, that is not the main issue.</span></li>
+</ul>
+<p class="cond">One como sujeito genérico — muito formal</p>
+<ul class="ex">
+<li><span class="r1">You never know.</span> <span class="ar">→</span> <span class="r3">One never knows.</span></li>
+</ul>
+<p>Estruturas que só aparecem no registro formal têm lições próprias: The Subjunctive (C1) e Inversion for Emphasis (C1).</p>
+
+<h3>Pedidos: do direto ao muito cortês</h3>
+<p>Registro e cortesia andam juntos: quanto mais formal, mais indireto o pedido.</p>
+<ul class="ex">
+<li><span class="r1">Send me the file.</span> <span class="pt">— só entre pessoas muito próximas</span></li>
+<li><span class="r1">Can you send me the file?</span></li>
+<li><span class="r2">Could you send me the file, please?</span></li>
+<li><span class="r2">Would you mind sending me the file?</span></li>
+<li><span class="r3">I would be grateful if you could send me the file.</span></li>
+<li><span class="r3">I was wondering if you could send me the file.</span> <span class="pt">— o passado deixa o pedido mais suave</span></li>
+</ul>
+
+<h3>A mesma mensagem em três registros</h3>
+<ul class="ex">
+<li><span class="r1">Hey, what time's the meeting?</span></li>
+<li><span class="r2">Hi Tom, could you tell me what time the meeting is?</span></li>
+<li><span class="r3">Dear Mr. Smith, could you please confirm the time of the meeting?</span></li>
+</ul>
+<ul class="ex">
+<li><span class="r1">Sorry I'm late!</span></li>
+<li><span class="r2">I'm sorry for the delay.</span></li>
+<li><span class="r3">Please accept my apologies for the delay.</span></li>
+</ul>
+
+<h3>E-mail: abertura</h3>
+<table>
+<tr><th>Abertura</th><th>Quando</th></tr>
+<tr><td><span class="r1">Hey Tom,</span></td><td>amigo, colega próximo</td></tr>
+<tr><td><span class="r1">Hi Tom,</span> <span class="r1">Hi all,</span> <span class="r1">Hi team,</span></td><td>colega, cliente conhecido, grupo</td></tr>
+<tr><td><span class="r2">Hello Tom,</span></td><td>neutro, quase sempre seguro</td></tr>
+<tr><td><span class="r3">Dear Mr. Smith,</span> <span class="r3">Dear Ms. Lee,</span></td><td>primeiro contato, contexto formal</td></tr>
+<tr><td><span class="r3">Dear Hiring Manager,</span></td><td>destinatário sem nome</td></tr>
+<tr><td><span class="r3">To whom it may concern,</span></td><td>muito formal; hoje soa antiquado</td></tr>
+</table>
+<p class="cond">Títulos — com o sobrenome, nunca com o nome</p>
+<ul class="ex">
+<li>Mr. Smith, Ms. Lee, Dr. Costa <span class="pt">— <s>Mr. Rodrigo</s></span></li>
+<li>Ms. <span class="pt">— para mulheres, sem indicar estado civil; Mrs. só se ela usar</span></li>
+</ul>
+<p>No inglês americano, <i>Mr.</i>, <i>Ms.</i> e <i>Dr.</i> levam ponto; no britânico, não: <i>Mr Smith</i>. Na carta comercial americana, a saudação pode terminar com dois-pontos: <i>Dear Mr. Smith:</i></p>
+
+<h3>E-mail: fechamento</h3>
+<table>
+<tr><th>Fechamento</th><th>Quando</th></tr>
+<tr><td><span class="r1">Thanks!</span> <span class="r1">Cheers,</span></td><td>informal; <i>Cheers</i> é mais britânico</td></tr>
+<tr><td><span class="r2">Best,</span> <span class="r2">Best regards,</span></td><td>neutro, o mais usado no trabalho</td></tr>
+<tr><td><span class="r2">Kind regards,</span></td><td>neutro, um pouco mais cortês</td></tr>
+<tr><td><span class="r3">Sincerely,</span></td><td>formal, americano</td></tr>
+<tr><td><span class="r3">Yours sincerely,</span></td><td>formal, britânico, destinatário com nome</td></tr>
+<tr><td><span class="r3">Yours faithfully,</span></td><td>formal, britânico, sem nome (Dear Sir or Madam)</td></tr>
+</table>
+
+<h3>Frases do e-mail formal</h3>
+<ul class="ex">
+<li><span class="r3">I am writing regarding…</span> <span class="pt">= Escrevo a respeito de…</span></li>
+<li><span class="r3">I am writing to inform you that…</span></li>
+<li><span class="r2">Following up on our conversation,…</span> <span class="pt">= Dando continuidade à nossa conversa…</span></li>
+<li><span class="r2">I've attached the report.</span> <span class="ar">→</span> <span class="r3">Please find the report attached.</span></li>
+<li><span class="r3">We apologize for any inconvenience.</span> <span class="pt">= Pedimos desculpas por qualquer transtorno.</span></li>
+<li><span class="r3">Please do not hesitate to contact me.</span> <span class="pt">= Fique à vontade para me contatar.</span></li>
+<li><span class="r3">I look forward to hearing from you.</span> <span class="pt">— com -⁠ING: <s>to hear</s></span></li>
+<li><span class="r2">Thank you for your quick reply.</span></li>
+</ul>
+
+<h3>Muito informal: fala e mensagens</h3>
+<p>Formas reais de música, filmes e redes sociais. Entenda todas; use só com amigos e nunca num texto de trabalho.</p>
+<p class="cond">Formas reduzidas da fala</p>
+<ul class="ex">
+<li><span class="r1">gonna</span> <span class="pt">= going to</span>; <span class="r1">wanna</span> <span class="pt">= want to</span>; <span class="r1">gotta</span> <span class="pt">= have got to</span></li>
+<li><span class="r1">kinda</span> <span class="pt">= kind of</span>; <span class="r1">dunno</span> <span class="pt">= don't know</span>; <span class="r1">lemme</span> <span class="pt">= let me</span>; <span class="r1">gimme</span> <span class="pt">= give me</span></li>
+<li><span class="r1">y'all</span> <span class="pt">= you all — sul dos Estados Unidos</span></li>
+</ul>
+<p class="cond">Abreviações de mensagem</p>
+<ul class="ex">
+<li><span class="r1">btw</span> <span class="pt">= by the way</span>; <span class="r1">idk</span> <span class="pt">= I don't know</span>; <span class="r1">tbh</span> <span class="pt">= to be honest</span></li>
+<li><span class="r1">imo</span> <span class="pt">= in my opinion</span>; <span class="r1">ngl</span> <span class="pt">= not gonna lie</span>; <span class="r1">fr</span> <span class="pt">= for real</span></li>
+<li><span class="r1">u</span> <span class="pt">= you</span>; <span class="r1">thx</span> <span class="pt">= thanks</span>; <span class="r1">lol</span> <span class="pt">= laughing out loud — hoje, só indica tom leve</span></li>
+</ul>
+<p class="cond">Expressões do dia a dia</p>
+<ul class="ex">
+<li><span class="r1">No worries.</span> <span class="pt">= Imagina, tranquilo.</span></li>
+<li><span class="r1">My bad.</span> <span class="pt">= Foi mal.</span></li>
+<li><span class="r1">Sounds good.</span> <span class="pt">= Combinado.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Na conversa, prefira a camada germânica.</b><br>✓ Can you help me? I'll use the car.<br><span class="no">✗ <s>Can you assist me? I will utilize the car.</s> — entre amigos, soa robótico</span></li>
+<li><b>No texto formal, nada de gonna, wanna e excesso de contrações.</b><br>✓ We are going to review the budget.<br><span class="no">✗ <s>We're gonna review the budget.</s> — num relatório</span></li>
+<li><b>"Att." não é fechamento em inglês.</b><br>✓ Best regards, Rodrigo<br><span class="no">✗ <s>Att., Rodrigo</s> — em inglês, Att. = à atenção de</span></li>
+<li><b>Beijos e abraços não fecham e-mail de trabalho.</b><br>✓ Best, Ana<br><span class="no">✗ <s>Kisses, Ana</s> <s>Hugs, Ana</s></span></li>
+<li><b>Título vai com o sobrenome.</b><br>✓ Dear Mr. de Paula, ou Dear Rodrigo,<br><span class="no">✗ <s>Dear Mr. Rodrigo,</s> — decalque de "Sr. Rodrigo"</span></li>
+<li><b>"Professor(a)" não é forma de chamar alguém.</b><br>✓ Excuse me, Ms. Lima… ou Excuse me, Ana…<br><span class="no">✗ <s>Excuse me, teacher…</s></span></li>
+<li><b>"Prezados" vira Dear all.</b><br>✓ Dear all, ou Dear team,<br><span class="no">✗ <s>Dear friends,</s> — num e-mail de trabalho</span></li>
+<li><b>look forward to pede -⁠ING.</b><br>✓ I look forward to hearing from you.<br><span class="no">✗ <s>I look forward to hear from you.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Register: informal, neutral and formal</h2>
-    <p>English has two layers of vocabulary. The Germanic layer, made of short words and phrasal verbs, sounds informal. The Latin layer, which came through French, sounds formal. The same idea changes register depending on the layer you choose.</p>
-    <table>
-      <tr><th>Informal</th><th>Neutral</th><th>Formal</th></tr>
-      <tr><td>get</td><td>receive</td><td>obtain</td></tr>
-      <tr><td>find out</td><td>discover</td><td>ascertain</td></tr>
-      <tr><td>ask for</td><td>request</td><td>solicit</td></tr>
-      <tr><td>help</td><td>assist</td><td>facilitate</td></tr>
-      <tr><td>start</td><td>begin</td><td>commence</td></tr>
-      <tr><td>buy</td><td>purchase</td><td>acquire</td></tr>
-    </table>
-    <h3>Email formulas</h3>
-    <p>Opening:</p>
-    <ul>
-      <li>Hey Tom, — a friend or close colleague</li>
-      <li>Hi Tom, — a colleague, a client you know</li>
-      <li>Dear Mr. Smith, — first contact, formal context</li>
-    </ul>
-    <p>Closing:</p>
-    <ul>
-      <li>Thanks! — informal</li>
-      <li>Best, — neutral</li>
-      <li>Sincerely, — formal</li>
-    </ul>
-    <h3>Formal email phrases</h3>
-    <ul>
-      <li>I am writing regarding…</li>
-      <li>We apologize for any inconvenience.</li>
-      <li>Please do not hesitate to contact me.</li>
-    </ul>
-    <p class="note">Typical mistake for Brazilians: sounding too formal in conversation. Latin words are cognates, so they feel easier, and Brazilians say <i>"I will utilize the car"</i> or <i>"Can you assist me?"</i> to friends. In conversation, prefer the Germanic layer: <b>use</b>, <b>help</b>, <b>get</b>, <b>find out</b>.<br>
-    The opposite mistake shows up in formal writing: <i>gonna</i>, <i>wanna</i> and too many contractions in a report.</p>`
+<div class="kit">
+<h2>Register: Informal, Neutral and Formal</h2>
+<p class="gist">The same idea comes in different clothes. Choose the word and the structure for the situation: a chat, a work email or an official document.</p>
+<div class="legend"><span class="r1">informal</span><span class="r2">neutral</span><span class="r3">formal</span></div>
+<div class="formula"><span class="r1">find out</span><i>+</i><span class="r2">discover</span><i>+</i><span class="r3">ascertain</span></div>
+
+<h3>The two layers of vocabulary</h3>
+<p>English has two layers of words. The Germanic layer, with short words and phrasal verbs, sounds informal. The Latin layer, which came through French, sounds formal. For Brazilians, the trap is that the Latin layer looks easier, because its words are cognates.</p>
+<table>
+<tr><th>Informal</th><th>Neutral</th><th>Formal</th></tr>
+<tr><td><span class="r1">get</span></td><td><span class="r2">receive</span></td><td><span class="r3">obtain</span></td></tr>
+<tr><td><span class="r1">find out</span></td><td><span class="r2">discover</span></td><td><span class="r3">ascertain</span></td></tr>
+<tr><td><span class="r1">ask for</span></td><td><span class="r2">request</span></td><td><span class="r3">solicit</span></td></tr>
+<tr><td><span class="r1">help</span></td><td><span class="r2">assist</span></td><td><span class="r3">facilitate</span></td></tr>
+<tr><td><span class="r1">start</span></td><td><span class="r2">begin</span></td><td><span class="r3">commence</span></td></tr>
+<tr><td><span class="r1">buy</span></td><td><span class="r2">purchase</span></td><td><span class="r3">acquire</span></td></tr>
+<tr><td><span class="r1">put off</span></td><td><span class="r2">postpone</span></td><td><span class="r3">defer</span></td></tr>
+<tr><td><span class="r1">look into</span></td><td><span class="r2">investigate</span></td><td><span class="r3">examine</span></td></tr>
+<tr><td><span class="r1">set up</span></td><td><span class="r2">establish</span></td><td><span class="r3">institute</span></td></tr>
+<tr><td><span class="r1">need</span></td><td><span class="r2">need</span></td><td><span class="r3">require</span></td></tr>
+<tr><td><span class="r1">enough</span></td><td><span class="r2">enough</span></td><td><span class="r3">sufficient</span></td></tr>
+<tr><td><span class="r1">about</span></td><td><span class="r2">about</span></td><td><span class="r3">approximately</span></td></tr>
+<tr><td><span class="r1">but</span></td><td><span class="r2">but, however</span></td><td><span class="r3">however, nevertheless</span></td></tr>
+<tr><td><span class="r1">so</span></td><td><span class="r2">so</span></td><td><span class="r3">therefore, consequently</span></td></tr>
+</table>
+<p>Formal words are not "wrong" in conversation: they are out of place, like a suit at the beach. <i>Ascertain</i>, <i>commence</i> and <i>solicit</i> sound bureaucratic even in many emails.</p>
+
+<h3>Grammar has register too</h3>
+<p class="cond">Contractions — common in speech and email; avoided in formal writing</p>
+<ul class="ex">
+<li><span class="r1">I'm sorry, we can't come.</span></li>
+<li><span class="r3">We regret that we are unable to attend.</span></li>
+</ul>
+<p class="cond">Phrasal verb or one-word verb</p>
+<ul class="ex">
+<li><span class="r1">We need to cut down on costs.</span></li>
+<li><span class="r3">We need to reduce costs.</span></li>
+</ul>
+<p class="cond">Personal or impersonal — passive, it is…</p>
+<ul class="ex">
+<li><span class="r1">We think you should book early.</span></li>
+<li><span class="r3">It is recommended that tickets be booked in advance.</span></li>
+</ul>
+<p class="cond">Verb or noun — formal English turns actions into things</p>
+<ul class="ex">
+<li><span class="r2">We decided to close the branch because sales fell.</span></li>
+<li><span class="r3">The decision to close the branch was due to a decline in sales.</span></li>
+</ul>
+<p class="cond">Preposition at the end or before whom</p>
+<ul class="ex">
+<li><span class="r1">Who did you talk to?</span></li>
+<li><span class="r3">To whom did you speak?</span></li>
+<li><span class="r2">the person I worked with</span> <span class="ar">→</span> <span class="r3">the person with whom I worked</span></li>
+</ul>
+<p class="cond">Vague words — conversation only</p>
+<ul class="ex">
+<li><span class="r1">We need some stuff for the party, like drinks and things.</span></li>
+<li><span class="r1">It's kind of expensive.</span> <span class="pt">— formal: It is rather expensive.</span></li>
+</ul>
+<p class="cond">And and But at the start of a sentence — informal or for effect</p>
+<ul class="ex">
+<li><span class="r1">But that's not the point.</span></li>
+<li><span class="r3">However, that is not the main issue.</span></li>
+</ul>
+<p class="cond">One as a general subject — very formal</p>
+<ul class="ex">
+<li><span class="r1">You never know.</span> <span class="ar">→</span> <span class="r3">One never knows.</span></li>
+</ul>
+<p>Structures found only in formal register have their own lessons: The Subjunctive (C1) and Inversion for Emphasis (C1).</p>
+
+<h3>Requests: from direct to very polite</h3>
+<p>Register and politeness go together: the more formal, the more indirect the request.</p>
+<ul class="ex">
+<li><span class="r1">Send me the file.</span> <span class="pt">— only between very close people</span></li>
+<li><span class="r1">Can you send me the file?</span></li>
+<li><span class="r2">Could you send me the file, please?</span></li>
+<li><span class="r2">Would you mind sending me the file?</span></li>
+<li><span class="r3">I would be grateful if you could send me the file.</span></li>
+<li><span class="r3">I was wondering if you could send me the file.</span> <span class="pt">— the past tense softens the request</span></li>
+</ul>
+
+<h3>The same message in three registers</h3>
+<ul class="ex">
+<li><span class="r1">Hey, what time's the meeting?</span></li>
+<li><span class="r2">Hi Tom, could you tell me what time the meeting is?</span></li>
+<li><span class="r3">Dear Mr. Smith, could you please confirm the time of the meeting?</span></li>
+</ul>
+<ul class="ex">
+<li><span class="r1">Sorry I'm late!</span></li>
+<li><span class="r2">I'm sorry for the delay.</span></li>
+<li><span class="r3">Please accept my apologies for the delay.</span></li>
+</ul>
+
+<h3>Email: greetings</h3>
+<table>
+<tr><th>Greeting</th><th>When</th></tr>
+<tr><td><span class="r1">Hey Tom,</span></td><td>friend, close colleague</td></tr>
+<tr><td><span class="r1">Hi Tom,</span> <span class="r1">Hi all,</span> <span class="r1">Hi team,</span></td><td>colleague, known client, group</td></tr>
+<tr><td><span class="r2">Hello Tom,</span></td><td>neutral, almost always safe</td></tr>
+<tr><td><span class="r3">Dear Mr. Smith,</span> <span class="r3">Dear Ms. Lee,</span></td><td>first contact, formal context</td></tr>
+<tr><td><span class="r3">Dear Hiring Manager,</span></td><td>recipient without a name</td></tr>
+<tr><td><span class="r3">To whom it may concern,</span></td><td>very formal; sounds dated today</td></tr>
+</table>
+<p class="cond">Titles — with the last name, never the first name</p>
+<ul class="ex">
+<li>Mr. Smith, Ms. Lee, Dr. Costa <span class="pt">— <s>Mr. Rodrigo</s></span></li>
+<li>Ms. <span class="pt">— for women, without marking marital status; Mrs. only if she uses it</span></li>
+</ul>
+<p>In American English, <i>Mr.</i>, <i>Ms.</i> and <i>Dr.</i> take a period; in British English, they don't: <i>Mr Smith</i>. In an American business letter, the greeting can end with a colon: <i>Dear Mr. Smith:</i></p>
+
+<h3>Email: closings</h3>
+<table>
+<tr><th>Closing</th><th>When</th></tr>
+<tr><td><span class="r1">Thanks!</span> <span class="r1">Cheers,</span></td><td>informal; <i>Cheers</i> is more British</td></tr>
+<tr><td><span class="r2">Best,</span> <span class="r2">Best regards,</span></td><td>neutral, the most common at work</td></tr>
+<tr><td><span class="r2">Kind regards,</span></td><td>neutral, a little more polite</td></tr>
+<tr><td><span class="r3">Sincerely,</span></td><td>formal, American</td></tr>
+<tr><td><span class="r3">Yours sincerely,</span></td><td>formal, British, named recipient</td></tr>
+<tr><td><span class="r3">Yours faithfully,</span></td><td>formal, British, no name (Dear Sir or Madam)</td></tr>
+</table>
+
+<h3>Formal email phrases</h3>
+<ul class="ex">
+<li><span class="r3">I am writing regarding…</span></li>
+<li><span class="r3">I am writing to inform you that…</span></li>
+<li><span class="r2">Following up on our conversation,…</span></li>
+<li><span class="r2">I've attached the report.</span> <span class="ar">→</span> <span class="r3">Please find the report attached.</span></li>
+<li><span class="r3">We apologize for any inconvenience.</span></li>
+<li><span class="r3">Please do not hesitate to contact me.</span></li>
+<li><span class="r3">I look forward to hearing from you.</span> <span class="pt">— with -⁠ING: <s>to hear</s></span></li>
+<li><span class="r2">Thank you for your quick reply.</span></li>
+</ul>
+
+<h3>Very informal: speech and messages</h3>
+<p>Real forms from songs, movies and social media. Understand all of them; use them only with friends and never in a work text.</p>
+<p class="cond">Reduced forms of speech</p>
+<ul class="ex">
+<li><span class="r1">gonna</span> <span class="pt">= going to</span>; <span class="r1">wanna</span> <span class="pt">= want to</span>; <span class="r1">gotta</span> <span class="pt">= have got to</span></li>
+<li><span class="r1">kinda</span> <span class="pt">= kind of</span>; <span class="r1">dunno</span> <span class="pt">= don't know</span>; <span class="r1">lemme</span> <span class="pt">= let me</span>; <span class="r1">gimme</span> <span class="pt">= give me</span></li>
+<li><span class="r1">y'all</span> <span class="pt">= you all — Southern United States</span></li>
+</ul>
+<p class="cond">Message abbreviations</p>
+<ul class="ex">
+<li><span class="r1">btw</span> <span class="pt">= by the way</span>; <span class="r1">idk</span> <span class="pt">= I don't know</span>; <span class="r1">tbh</span> <span class="pt">= to be honest</span></li>
+<li><span class="r1">imo</span> <span class="pt">= in my opinion</span>; <span class="r1">ngl</span> <span class="pt">= not gonna lie</span>; <span class="r1">fr</span> <span class="pt">= for real</span></li>
+<li><span class="r1">u</span> <span class="pt">= you</span>; <span class="r1">thx</span> <span class="pt">= thanks</span>; <span class="r1">lol</span> <span class="pt">= laughing out loud — today, it just marks a light tone</span></li>
+</ul>
+<p class="cond">Everyday expressions</p>
+<ul class="ex">
+<li><span class="r1">No worries.</span> <span class="pt">= No problem.</span></li>
+<li><span class="r1">My bad.</span> <span class="pt">= My mistake.</span></li>
+<li><span class="r1">Sounds good.</span> <span class="pt">= OK, agreed.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>In conversation, prefer the Germanic layer.</b><br>✓ Can you help me? I'll use the car.<br><span class="no">✗ <s>Can you assist me? I will utilize the car.</s> — between friends, it sounds robotic</span></li>
+<li><b>In formal writing, no gonna, wanna or too many contractions.</b><br>✓ We are going to review the budget.<br><span class="no">✗ <s>We're gonna review the budget.</s> — in a report</span></li>
+<li><b>"Att." is not a closing in English.</b><br>✓ Best regards, Rodrigo<br><span class="no">✗ <s>Att., Rodrigo</s> — in English, Att. = for the attention of</span></li>
+<li><b>Kisses and hugs don't close a work email.</b><br>✓ Best, Ana<br><span class="no">✗ <s>Kisses, Ana</s> <s>Hugs, Ana</s></span></li>
+<li><b>Titles go with the last name.</b><br>✓ Dear Mr. de Paula, or Dear Rodrigo,<br><span class="no">✗ <s>Dear Mr. Rodrigo,</s> — a calque of "Sr. Rodrigo"</span></li>
+<li><b>"Teacher" is not a form of address.</b><br>✓ Excuse me, Ms. Lima… or Excuse me, Ana…<br><span class="no">✗ <s>Excuse me, teacher…</s></span></li>
+<li><b>"Prezados" becomes Dear all.</b><br>✓ Dear all, or Dear team,<br><span class="no">✗ <s>Dear friends,</s> — in a work email</span></li>
+<li><b>look forward to takes -⁠ING.</b><br>✓ I look forward to hearing from you.<br><span class="no">✗ <s>I look forward to hear from you.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", rev:1, title:"Multiple choice — choose the register", type:"mc",

@@ -498,7 +498,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"register","title":"Register: Informal, Neutral and Formal","area":"Inglês Cotidiano","icon":"🎩","color":"#f2ede4","level":"C1","part":16,"order":77,"tags":["register","formal and informal","get vs obtain","phrasal verbs vs Latin verbs","emails","making plans"],"kw":["Fórmulas de e-mail","Expressões do e-mail formal","Email formulas","Formal email phrases"],"v":"5a69c707","exercises":[{"id":"mc-easy","type":"mc","n":20},
+{"id":"register","title":"Register: Informal, Neutral and Formal","area":"Inglês Cotidiano","icon":"🎩","color":"#f2ede4","level":"C1","part":16,"order":77,"tags":["register","formal and informal","get vs obtain","phrasal verbs vs Latin verbs","emails","making plans"],"kw":["As duas camadas do vocabulário","A gramática também tem registro","Pedidos: do direto ao muito cortês","A mesma mensagem em três registros","E-mail: abertura","E-mail: fechamento","Frases do e-mail formal","Muito informal: fala e mensagens","The two layers of vocabulary","Grammar has register too","Requests: from direct to very polite","The same message in three registers","Email: greetings","Email: closings","Formal email phrases","Very informal: speech and messages"],"v":"fc3f4065","exercises":[{"id":"mc-easy","type":"mc","n":20},
 {"id":"mc-hard","type":"mc","reveal":"end","n":20},
 {"id":"dialogue-medium","type":"gap","n":18},
 {"id":"dialogue-hard","type":"gap","n":17},
