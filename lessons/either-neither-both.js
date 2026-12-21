@@ -5,61 +5,395 @@ addLesson({
   tags:["either","neither","both","either … or","neither … nor","both … and","me neither","so do I","neither do I","either at the end","choosing a restaurant or hotel"],
   explanation:{
 pt:`
-    <h2>Either, neither, both</h2>
-    <h3>As estruturas</h3>
-    <ul>
-      <li><b>both … and</b> = tanto … quanto, os dois: The hotel is both cheap and clean.</li>
-      <li><b>either … or</b> = ou … ou: We can eat either pizza or sushi.</li>
-      <li><b>neither … nor</b> = nem … nem: Neither the fish nor the chicken is available.</li>
-    </ul>
-    <p class="note">Com <i>neither … nor</i>, o verbo fica na <b>afirmativa</b>: My mom likes neither seafood nor Chinese food. (<s>doesn't like neither</s>). Com o verbo na negativa, use <i>either … or</i>: My mom doesn't like either seafood or Chinese food.</p>
-    <h3>Com OF</h3>
-    <ul>
-      <li><b>Both (of)</b> my parents are teachers.</li>
-      <li><b>Either of</b> the hotels is fine.<br><b>Neither of</b> them speaks Spanish.</li>
-      <li>Com pronome, o <i>of</i> é obrigatório: both of us<br>neither of them (<s>both us</s>).</li>
-      <li>Sem <i>of</i>, <i>either</i> e <i>neither</i> pedem singular: either day<br>neither answer.</li>
-    </ul>
-    <h3>A posição de BOTH</h3>
-    <p>Antes do verbo principal e depois do be: They <b>both</b> work.<br>We are <b>both</b> tired.</p>
-    <h3>Concordar: eu também, eu também não</h3>
-    <table>
-      <tr><th>Eu também</th><th>Eu também não</th></tr>
-      <tr><td>I like it. — Me too.<br>So do I.</td><td>I don't like it. — Me neither.<br>Neither do I.</td></tr>
-      <tr><td>I'm tired. — So am I.</td><td>I'm not hungry. — Neither am I.</td></tr>
-      <tr><td>I went. — So did I.</td><td>I can't swim. — Neither can I.</td></tr>
-      <tr><td>I like it <b>too</b>.</td><td>I don't like it <b>either</b>.</td></tr>
-    </table>
-    <p class="note">Na negativa, \"também\" é <b>either</b>, não <i>too</i>: I don't speak French either.</p>
-    <p class="note">Pronúncia: <i>either</i> /ˈiːðər/ (mais comum nos EUA) ou /ˈaɪðər/. As duas estão certas.</p>`,
+<div class="kit">
+<h2>Either, Neither, Both</h2>
+<p class="gist">Para falar de <b>duas</b> coisas ou pessoas: <b>both</b> = os dois; <b>either</b> = um ou outro, qualquer um dos dois; <b>neither</b> = nenhum dos dois.</p>
+<div class="legend"><span class="r4">both, either, neither</span><span class="r1">primeira opção</span><span class="r3">segunda opção</span></div>
+<div class="formula"><span class="r4">both</span><i>+</i><span class="r1">A</span><i>+</i><span>and</span><i>+</i><span class="r3">B</span></div>
+<div class="formula"><span class="r4">either</span><i>+</i><span class="r1">A</span><i>+</i><span>or</span><i>+</i><span class="r3">B</span></div>
+<div class="formula"><span class="r4">neither</span><i>+</i><span class="r1">A</span><i>+</i><span>nor</span><i>+</i><span class="r3">B</span></div>
+
+<h3>As três ideias</h3>
+<table>
+<tr><th>Palavra</th><th>Ideia</th></tr>
+<tr><td><b>both</b></td><td>os dois, ambos<br><span class="pt">Both hotels are good.</span></td></tr>
+<tr><td><b>either</b></td><td>um ou outro, qualquer um dos dois<br><span class="pt">Either hotel is fine.</span></td></tr>
+<tr><td><b>neither</b></td><td>nenhum dos dois, nem um nem outro<br><span class="pt">Neither hotel is good.</span></td></tr>
+</table>
+<p>As três são só para <b>dois</b>. Para três ou mais: <i>all</i>, <i>any</i>, <i>none</i>. <i>None of my three brothers</i>, não <s>neither of my three brothers</s>. Mais nas lições Every, Each, All, Whole (B1) e Few, Little, Some, Any, No (A2).</p>
+
+<h3>Com substantivo, com OF, sozinhos</h3>
+<p class="cond">Both + plural; either e neither + singular</p>
+<ul class="ex">
+<li><span class="r4">Both</span> cars are new.</li>
+<li>You can park on <span class="r4">either</span> side. <span class="pt">— não <s>either sides</s></span></li>
+<li><span class="r4">Neither</span> answer is correct.</li>
+</ul>
+<p class="cond">Com OF — antes de the, my, these, us, them</p>
+<ul class="ex">
+<li><span class="r4">Both of</span> my parents are teachers. <span class="pt">— ou Both my parents, sem OF</span></li>
+<li><span class="r4">Either of</span> the hotels is fine.</li>
+<li><span class="r4">Neither of</span> them speaks Spanish.</li>
+</ul>
+<p class="cond">Com pronome, o OF é obrigatório</p>
+<ul class="ex">
+<li><span class="r4">both of</span> us, <span class="r4">either of</span> you, <span class="r4">neither of</span> them <span class="pt">— não <s>both us</s></span></li>
+</ul>
+<p class="cond">Sozinhos, como pronome</p>
+<ul class="ex">
+<li>Tea or coffee? — <span class="r4">Both</span>, please!</li>
+<li>Which day is better, Monday or Tuesday? — <span class="r4">Either</span> is fine. <span class="pt">= Tanto faz.</span></li>
+<li>Which one do you want? — <span class="r4">Neither</span>. <span class="pt">= Nenhum dos dois.</span></li>
+<li>I don't like <span class="r4">either</span> (of them). <span class="pt">= Não gosto de nenhum dos dois.</span></li>
+</ul>
+<p class="cond">Either one, neither one — comum na fala</p>
+<ul class="ex">
+<li>You can take <span class="r4">either one</span>.</li>
+</ul>
+
+<h3>Concordância do verbo</h3>
+<p class="cond">Both — plural</p>
+<ul class="ex">
+<li><span class="r4">Both</span> my sisters live in Recife.</li>
+</ul>
+<p class="cond">Either of e neither of — singular no formal, plural no informal</p>
+<ul class="ex">
+<li><span class="r4">Neither of</span> them is ready. <span class="pt">— formal</span></li>
+<li><span class="r4">Neither of</span> them are ready. <span class="pt">— informal, muito comum</span></li>
+</ul>
+<p class="cond">Either … or e neither … nor — o verbo concorda com o mais próximo</p>
+<ul class="ex">
+<li><span class="r4">Either</span> <span class="r1">my sister</span> or <span class="r3">my parents</span> are coming.</li>
+<li><span class="r4">Neither</span> <span class="r1">the kids</span> nor <span class="r3">their father</span> likes fish.</li>
+</ul>
+
+<h3>Both … and — tanto … quanto</h3>
+<ul class="ex">
+<li>The hotel is <span class="r4">both</span> <span class="r1">cheap</span> and <span class="r3">clean</span>.</li>
+<li>She speaks <span class="r4">both</span> <span class="r1">English</span> and <span class="r3">Spanish</span>.</li>
+<li>Coffee is popular <span class="r4">both</span> <span class="r1">here</span> and <span class="r3">around the world</span>.</li>
+</ul>
+<p>As duas partes têm a mesma forma: dois adjetivos, dois substantivos, duas expressões. <s>She both speaks English and Spanish.</s></p>
+
+<h3>Either … or — ou … ou</h3>
+<ul class="ex">
+<li>We can eat <span class="r4">either</span> <span class="r1">pizza</span> or <span class="r3">sushi</span>.</li>
+<li><span class="r4">Either</span> <span class="r1">we stay home</span>, or <span class="r3">we go out</span>. Decide!</li>
+<li>You can pay <span class="r4">either</span> <span class="r1">in cash</span> or <span class="r3">by card</span>.</li>
+</ul>
+<p class="cond">Na negativa — nem um nem outro</p>
+<ul class="ex">
+<li>My mom doesn't like <span class="r4">either</span> <span class="r1">seafood</span> or <span class="r3">Chinese food</span>.</li>
+</ul>
+
+<h3>Neither … nor — nem … nem</h3>
+<ul class="ex">
+<li>I have visited <span class="r4">neither</span> <span class="r1">Italy</span> nor <span class="r3">Portugal</span>.</li>
+<li><span class="r4">Neither</span> <span class="r1">the fish</span> nor <span class="r3">the chicken</span> is available.</li>
+</ul>
+<p class="cond">O verbo fica na afirmativa — a negação já está no NEITHER</p>
+<ul class="ex">
+<li>My mom likes <span class="r4">neither</span> <span class="r1">seafood</span> nor <span class="r3">Chinese food</span>. <span class="pt">— não <s>doesn't like neither</s></span></li>
+</ul>
+<p><i>Neither … nor</i> é mais formal e enfático; na conversa, <i>not … either … or</i> é mais comum.</p>
+<p class="cond">Nor sem neither — "e também não", com inversão</p>
+<ul class="ex">
+<li>He didn't call, nor did he write. <span class="pt">— formal</span></li>
+</ul>
+
+<h3>A posição de both</h3>
+<p class="cond">Antes do verbo principal</p>
+<ul class="ex">
+<li>They <span class="r4">both</span> work in a hospital.</li>
+</ul>
+<p class="cond">Depois do BE, de auxiliares e de modais</p>
+<ul class="ex">
+<li>We are <span class="r4">both</span> tired.</li>
+<li>We have <span class="r4">both</span> been there.</li>
+<li>We can <span class="r4">both</span> swim.</li>
+</ul>
+<p class="cond">Depois de pronome objeto</p>
+<ul class="ex">
+<li>I love you <span class="r4">both</span>. <span class="pt">= Amo vocês dois.</span></li>
+<li>I invited them <span class="r4">both</span>. <span class="pt">= I invited both of them.</span></li>
+</ul>
+<p class="cond">Em resposta curta — both of + pronome</p>
+<ul class="ex">
+<li>Who wants dessert? — <span class="r4">Both of</span> us do.</li>
+</ul>
+
+<h3>Both na negativa</h3>
+<p class="cond">"Nenhum dos dois" é NEITHER, não "both … not"</p>
+<ul class="ex">
+<li><span class="r4">Neither of</span> them came. <span class="pt">= Nenhum dos dois veio.</span></li>
+</ul>
+<p class="cond">Not both — só um dos dois</p>
+<ul class="ex">
+<li>I didn't read <span class="r4">both</span> books, just one. <span class="pt">= Não li os dois, só um.</span></li>
+<li>You can't have <span class="r4">both</span>. <span class="pt">= Não dá para ficar com os dois.</span></li>
+</ul>
+
+<h3>Either em outros sentidos</h3>
+<p class="cond">Em pergunta — algum dos dois</p>
+<ul class="ex">
+<li>Have you seen <span class="r4">either</span> of them? <span class="pt">= Você viu algum dos dois?</span></li>
+</ul>
+<p class="cond">On either side, at either end — dos dois lados</p>
+<ul class="ex">
+<li>There are trees <span class="r4">on either side</span> of the street.</li>
+</ul>
+<p class="cond">Either way — de um jeito ou de outro</p>
+<ul class="ex">
+<li>We can take the bus or walk. <span class="r4">Either way</span>, we'll be late. <span class="pt">= De qualquer jeito…</span></li>
+</ul>
+
+<h3>Eu também, eu também não</h3>
+<table>
+<tr><th>Eu também</th><th>Eu também não</th></tr>
+<tr><td>I like pizza.<br>— Me too.<br>— So do I.<br>— I do too.</td><td>I don't like fish.<br>— Me neither.<br>— Neither do I.<br>— I don't either.</td></tr>
+<tr><td>I'm tired.<br>— So am I.</td><td>I'm not hungry.<br>— Neither am I.</td></tr>
+<tr><td>I went to Rio.<br>— So did I.</td><td>I can't swim.<br>— Neither can I.</td></tr>
+<tr><td>I've seen it.<br>— So have I.</td><td>I won't go.<br>— Neither will I.</td></tr>
+</table>
+<p>Com <i>so</i> e <i>neither</i>, o auxiliar acompanha a frase original e vem antes do sujeito. <i>Me too</i> e <i>me neither</i> são os mais comuns na fala. <i>Nor do I</i> = <i>neither do I</i>, mais britânico.</p>
+<p class="cond">Para discordar — sujeito + auxiliar</p>
+<ul class="ex">
+<li>I love horror movies. — I don't. <span class="pt">= Eu não.</span></li>
+<li>I don't like coffee. — I do. <span class="pt">= Eu gosto.</span></li>
+</ul>
+<p class="cond">Either no fim = também, na negativa</p>
+<ul class="ex">
+<li>I don't speak French <span class="r4">either</span>. <span class="pt">— não <s>I don't speak French too</s></span></li>
+</ul>
+
+<h3>Pronúncia</h3>
+<p><i>Either</i> e <i>neither</i> têm duas pronúncias aceitas: /ˈiðər/, algo como "ídher", a mais comum nos EUA, e /ˈaɪðər/, algo como "áidher". As duas estão certas.</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Me either — no lugar de me neither</p>
+<ul class="ex">
+<li>I don't get it. — Me either. <span class="pt">— comum nos EUA; padrão: Me neither.</span></li>
+</ul>
+<p class="cond">The both of</p>
+<ul class="ex">
+<li>I'll take the both of you. <span class="pt">— padrão: both of you</span></li>
+</ul>
+<p class="cond">Dupla negação</p>
+<ul class="ex">
+<li>I don't like neither. <span class="pt">— padrão: I don't like either. / I like neither.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Uma negação só.</b><br>✓ I don't like either of them.<br>✓ I like neither of them.<br><span class="no">✗ <s>I don't like neither of them.</s></span></li>
+<li><b>"Também" na negativa é EITHER.</b><br>✓ She doesn't eat meat either.<br><span class="no">✗ <s>She doesn't eat meat too.</s></span></li>
+<li><b>"Nenhum dos dois" é NEITHER; NONE é para três ou mais.</b><br>✓ Neither of my two sisters smokes.<br><span class="no">✗ <s>None of my two sisters smokes.</s></span></li>
+<li><b>"Os dois não vieram" é NEITHER … CAME.</b><br>✓ Neither of them came.<br><span class="no">✗ <s>Both of them didn't come.</s></span></li>
+<li><b>Either e neither sem OF pedem singular.</b><br>✓ Neither option is good.<br><span class="no">✗ <s>Neither options are good.</s></span></li>
+<li><b>Com pronome, BOTH OF.</b><br>✓ Both of us are from Bahia.<br>✓ We are both from Bahia.<br><span class="no">✗ <s>Both us are from Bahia.</s> <s>The both of us are from Bahia.</s></span></li>
+<li><b>Both não vai depois do verbo principal.</b><br>✓ They both work here.<br><span class="no">✗ <s>They work both here.</s></span></li>
+<li><b>"Eu também" com o auxiliar certo.</b><br>✓ I'm Brazilian. — So am I.<br><span class="no">✗ <s>I'm Brazilian. — So do I.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Either, neither, both</h2>
-    <h3>The structures</h3>
-    <ul>
-      <li><b>both … and</b> = the two together: The hotel is both cheap and clean.</li>
-      <li><b>either … or</b> = one or the other: We can eat either pizza or sushi.</li>
-      <li><b>neither … nor</b> = not one and not the other: Neither the fish nor the chicken is available.</li>
-    </ul>
-    <p class="note">With <i>neither … nor</i>, the verb stays <b>affirmative</b>: My mom likes neither seafood nor Chinese food. (<s>doesn't like neither</s>). With a negative verb, use <i>either … or</i>: My mom doesn't like either seafood or Chinese food.</p>
-    <h3>With OF</h3>
-    <ul>
-      <li><b>Both (of)</b> my parents are teachers.</li>
-      <li><b>Either of</b> the hotels is fine.<br><b>Neither of</b> them speaks Spanish.</li>
-      <li>With a pronoun, <i>of</i> is required: both of us<br>neither of them (<s>both us</s>).</li>
-      <li>Without <i>of</i>, <i>either</i> and <i>neither</i> take a singular noun: either day<br>neither answer.</li>
-    </ul>
-    <h3>Position of BOTH</h3>
-    <p>Before the main verb and after be: They <b>both</b> work.<br>We are <b>both</b> tired.</p>
-    <h3>Agreeing: me too, me neither</h3>
-    <table>
-      <tr><th>Same (affirmative)</th><th>Same (negative)</th></tr>
-      <tr><td>I like it. — Me too.<br>So do I.</td><td>I don't like it. — Me neither.<br>Neither do I.</td></tr>
-      <tr><td>I'm tired. — So am I.</td><td>I'm not hungry. — Neither am I.</td></tr>
-      <tr><td>I went. — So did I.</td><td>I can't swim. — Neither can I.</td></tr>
-      <tr><td>I like it <b>too</b>.</td><td>I don't like it <b>either</b>.</td></tr>
-    </table>
-    <p class="note">In negatives, use <b>either</b>, not <i>too</i>: I don't speak French either.</p>
-    <p class="note">Pronunciation: <i>either</i> /ˈiːðər/ (most common in the US) or /ˈaɪðər/. Both are correct.</p>`
+<div class="kit">
+<h2>Either, Neither, Both</h2>
+<p class="gist">For talking about <b>two</b> things or people: <b>both</b> = the two; <b>either</b> = one or the other, any one of the two; <b>neither</b> = not one and not the other.</p>
+<div class="legend"><span class="r4">both, either, neither</span><span class="r1">first option</span><span class="r3">second option</span></div>
+<div class="formula"><span class="r4">both</span><i>+</i><span class="r1">A</span><i>+</i><span>and</span><i>+</i><span class="r3">B</span></div>
+<div class="formula"><span class="r4">either</span><i>+</i><span class="r1">A</span><i>+</i><span>or</span><i>+</i><span class="r3">B</span></div>
+<div class="formula"><span class="r4">neither</span><i>+</i><span class="r1">A</span><i>+</i><span>nor</span><i>+</i><span class="r3">B</span></div>
+
+<h3>The three ideas</h3>
+<table>
+<tr><th>Word</th><th>Idea</th></tr>
+<tr><td><b>both</b></td><td>the two, one and the other<br><span class="pt">Both hotels are good.</span></td></tr>
+<tr><td><b>either</b></td><td>one or the other, any one of the two<br><span class="pt">Either hotel is fine.</span></td></tr>
+<tr><td><b>neither</b></td><td>not one and not the other<br><span class="pt">Neither hotel is good.</span></td></tr>
+</table>
+<p>All three are only for <b>two</b>. For three or more: <i>all</i>, <i>any</i>, <i>none</i>. <i>None of my three brothers</i>, not <s>neither of my three brothers</s>. More in the lessons Every, Each, All, Whole (B1) and Few, Little, Some, Any, No (A2).</p>
+
+<h3>With a noun, with OF, on their own</h3>
+<p class="cond">Both + plural; either and neither + singular</p>
+<ul class="ex">
+<li><span class="r4">Both</span> cars are new.</li>
+<li>You can park on <span class="r4">either</span> side. <span class="pt">— not <s>either sides</s></span></li>
+<li><span class="r4">Neither</span> answer is correct.</li>
+</ul>
+<p class="cond">With OF — before the, my, these, us, them</p>
+<ul class="ex">
+<li><span class="r4">Both of</span> my parents are teachers. <span class="pt">— or Both my parents, without OF</span></li>
+<li><span class="r4">Either of</span> the hotels is fine.</li>
+<li><span class="r4">Neither of</span> them speaks Spanish.</li>
+</ul>
+<p class="cond">With a pronoun, OF is required</p>
+<ul class="ex">
+<li><span class="r4">both of</span> us, <span class="r4">either of</span> you, <span class="r4">neither of</span> them <span class="pt">— not <s>both us</s></span></li>
+</ul>
+<p class="cond">On their own, as pronouns</p>
+<ul class="ex">
+<li>Tea or coffee? — <span class="r4">Both</span>, please!</li>
+<li>Which day is better, Monday or Tuesday? — <span class="r4">Either</span> is fine. <span class="pt">= Tanto faz.</span></li>
+<li>Which one do you want? — <span class="r4">Neither</span>. <span class="pt">= Nenhum dos dois.</span></li>
+<li>I don't like <span class="r4">either</span> (of them). <span class="pt">= Não gosto de nenhum dos dois.</span></li>
+</ul>
+<p class="cond">Either one, neither one — common in speech</p>
+<ul class="ex">
+<li>You can take <span class="r4">either one</span>.</li>
+</ul>
+
+<h3>Verb agreement</h3>
+<p class="cond">Both — plural</p>
+<ul class="ex">
+<li><span class="r4">Both</span> my sisters live in Recife.</li>
+</ul>
+<p class="cond">Either of and neither of — singular in formal English, plural in informal</p>
+<ul class="ex">
+<li><span class="r4">Neither of</span> them is ready. <span class="pt">— formal</span></li>
+<li><span class="r4">Neither of</span> them are ready. <span class="pt">— informal, very common</span></li>
+</ul>
+<p class="cond">Either … or and neither … nor — the verb agrees with the nearer one</p>
+<ul class="ex">
+<li><span class="r4">Either</span> <span class="r1">my sister</span> or <span class="r3">my parents</span> are coming.</li>
+<li><span class="r4">Neither</span> <span class="r1">the kids</span> nor <span class="r3">their father</span> likes fish.</li>
+</ul>
+
+<h3>Both … and — "tanto … quanto"</h3>
+<ul class="ex">
+<li>The hotel is <span class="r4">both</span> <span class="r1">cheap</span> and <span class="r3">clean</span>.</li>
+<li>She speaks <span class="r4">both</span> <span class="r1">English</span> and <span class="r3">Spanish</span>.</li>
+<li>Coffee is popular <span class="r4">both</span> <span class="r1">here</span> and <span class="r3">around the world</span>.</li>
+</ul>
+<p>The two parts have the same form: two adjectives, two nouns, two phrases. <s>She both speaks English and Spanish.</s></p>
+
+<h3>Either … or — "ou … ou"</h3>
+<ul class="ex">
+<li>We can eat <span class="r4">either</span> <span class="r1">pizza</span> or <span class="r3">sushi</span>.</li>
+<li><span class="r4">Either</span> <span class="r1">we stay home</span>, or <span class="r3">we go out</span>. Decide!</li>
+<li>You can pay <span class="r4">either</span> <span class="r1">in cash</span> or <span class="r3">by card</span>.</li>
+</ul>
+<p class="cond">In the negative — not one and not the other</p>
+<ul class="ex">
+<li>My mom doesn't like <span class="r4">either</span> <span class="r1">seafood</span> or <span class="r3">Chinese food</span>.</li>
+</ul>
+
+<h3>Neither … nor — "nem … nem"</h3>
+<ul class="ex">
+<li>I have visited <span class="r4">neither</span> <span class="r1">Italy</span> nor <span class="r3">Portugal</span>.</li>
+<li><span class="r4">Neither</span> <span class="r1">the fish</span> nor <span class="r3">the chicken</span> is available.</li>
+</ul>
+<p class="cond">The verb stays affirmative — the negation is already in NEITHER</p>
+<ul class="ex">
+<li>My mom likes <span class="r4">neither</span> <span class="r1">seafood</span> nor <span class="r3">Chinese food</span>. <span class="pt">— not <s>doesn't like neither</s></span></li>
+</ul>
+<p><i>Neither … nor</i> is more formal and emphatic; in conversation, <i>not … either … or</i> is more common.</p>
+<p class="cond">Nor without neither — "and also not", with inversion</p>
+<ul class="ex">
+<li>He didn't call, nor did he write. <span class="pt">— formal</span></li>
+</ul>
+
+<h3>Where both goes</h3>
+<p class="cond">Before the main verb</p>
+<ul class="ex">
+<li>They <span class="r4">both</span> work in a hospital.</li>
+</ul>
+<p class="cond">After BE, auxiliaries and modals</p>
+<ul class="ex">
+<li>We are <span class="r4">both</span> tired.</li>
+<li>We have <span class="r4">both</span> been there.</li>
+<li>We can <span class="r4">both</span> swim.</li>
+</ul>
+<p class="cond">After an object pronoun</p>
+<ul class="ex">
+<li>I love you <span class="r4">both</span>. <span class="pt">= Amo vocês dois.</span></li>
+<li>I invited them <span class="r4">both</span>. <span class="pt">= I invited both of them.</span></li>
+</ul>
+<p class="cond">In a short answer — both of + pronoun</p>
+<ul class="ex">
+<li>Who wants dessert? — <span class="r4">Both of</span> us do.</li>
+</ul>
+
+<h3>Both in the negative</h3>
+<p class="cond">"Not one and not the other" is NEITHER, not "both … not"</p>
+<ul class="ex">
+<li><span class="r4">Neither of</span> them came. <span class="pt">= Nenhum dos dois veio.</span></li>
+</ul>
+<p class="cond">Not both — only one of the two</p>
+<ul class="ex">
+<li>I didn't read <span class="r4">both</span> books, just one. <span class="pt">= Não li os dois, só um.</span></li>
+<li>You can't have <span class="r4">both</span>. <span class="pt">= Não dá para ficar com os dois.</span></li>
+</ul>
+
+<h3>Either with other meanings</h3>
+<p class="cond">In questions — either one of the two</p>
+<ul class="ex">
+<li>Have you seen <span class="r4">either</span> of them? <span class="pt">= Você viu algum dos dois?</span></li>
+</ul>
+<p class="cond">On either side, at either end — on both sides</p>
+<ul class="ex">
+<li>There are trees <span class="r4">on either side</span> of the street.</li>
+</ul>
+<p class="cond">Either way — one way or the other</p>
+<ul class="ex">
+<li>We can take the bus or walk. <span class="r4">Either way</span>, we'll be late. <span class="pt">= De qualquer jeito…</span></li>
+</ul>
+
+<h3>Me too, me neither</h3>
+<table>
+<tr><th>Me too</th><th>Me neither</th></tr>
+<tr><td>I like pizza.<br>— Me too.<br>— So do I.<br>— I do too.</td><td>I don't like fish.<br>— Me neither.<br>— Neither do I.<br>— I don't either.</td></tr>
+<tr><td>I'm tired.<br>— So am I.</td><td>I'm not hungry.<br>— Neither am I.</td></tr>
+<tr><td>I went to Rio.<br>— So did I.</td><td>I can't swim.<br>— Neither can I.</td></tr>
+<tr><td>I've seen it.<br>— So have I.</td><td>I won't go.<br>— Neither will I.</td></tr>
+</table>
+<p>With <i>so</i> and <i>neither</i>, the auxiliary matches the original sentence and comes before the subject. <i>Me too</i> and <i>me neither</i> are the most common in speech. <i>Nor do I</i> = <i>neither do I</i>, more British.</p>
+<p class="cond">To disagree — subject + auxiliary</p>
+<ul class="ex">
+<li>I love horror movies. — I don't. <span class="pt">= Eu não.</span></li>
+<li>I don't like coffee. — I do. <span class="pt">= Eu gosto.</span></li>
+</ul>
+<p class="cond">Either at the end = too, in the negative</p>
+<ul class="ex">
+<li>I don't speak French <span class="r4">either</span>. <span class="pt">— not <s>I don't speak French too</s></span></li>
+</ul>
+
+<h3>Pronunciation</h3>
+<p><i>Either</i> and <i>neither</i> have two accepted pronunciations: /ˈiðər/, the more common one in the US, and /ˈaɪðər/. Both are correct.</p>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Me either — instead of me neither</p>
+<ul class="ex">
+<li>I don't get it. — Me either. <span class="pt">— common in the US; standard: Me neither.</span></li>
+</ul>
+<p class="cond">The both of</p>
+<ul class="ex">
+<li>I'll take the both of you. <span class="pt">— standard: both of you</span></li>
+</ul>
+<p class="cond">Double negative</p>
+<ul class="ex">
+<li>I don't like neither. <span class="pt">— standard: I don't like either. / I like neither.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Only one negative.</b><br>✓ I don't like either of them.<br>✓ I like neither of them.<br><span class="no">✗ <s>I don't like neither of them.</s></span></li>
+<li><b>"Também" in the negative is EITHER.</b><br>✓ She doesn't eat meat either.<br><span class="no">✗ <s>She doesn't eat meat too.</s></span></li>
+<li><b>"Nenhum dos dois" is NEITHER; NONE is for three or more.</b><br>✓ Neither of my two sisters smokes.<br><span class="no">✗ <s>None of my two sisters smokes.</s></span></li>
+<li><b>"Os dois não vieram" is NEITHER … CAME.</b><br>✓ Neither of them came.<br><span class="no">✗ <s>Both of them didn't come.</s></span></li>
+<li><b>Either and neither without OF take the singular.</b><br>✓ Neither option is good.<br><span class="no">✗ <s>Neither options are good.</s></span></li>
+<li><b>With a pronoun, BOTH OF.</b><br>✓ Both of us are from Bahia.<br>✓ We are both from Bahia.<br><span class="no">✗ <s>Both us are from Bahia.</s> <s>The both of us are from Bahia.</s></span></li>
+<li><b>Both doesn't go after the main verb.</b><br>✓ They both work here.<br><span class="no">✗ <s>They work both here.</s></span></li>
+<li><b>"Eu também" with the right auxiliary.</b><br>✓ I'm Brazilian. — So am I.<br><span class="no">✗ <s>I'm Brazilian. — So do I.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
