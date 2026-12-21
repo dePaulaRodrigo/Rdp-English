@@ -219,7 +219,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":9},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"would-rather","title":"Would Rather, Prefer, Had Better","area":"Inglês Cotidiano","icon":"⚖️","color":"#f1ebe0","level":"B1","part":7,"order":35.1,"tags":["would rather","prefer","would prefer","had better","'d better","choosing a restaurant"],"kw":[],"v":"dbb4bf03","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"would-rather","title":"Would Rather, Prefer, Had Better","area":"Inglês Cotidiano","icon":"⚖️","color":"#f1ebe0","level":"B1","part":7,"order":35.1,"tags":["would rather","prefer","would prefer","had better","'d better","choosing a restaurant"],"kw":["Prefer — preferência em geral","Would prefer — numa situação","Would rather — numa situação, mais comum na fala","Had better — aviso","O 'D: would ou had?","Como comparar","Rather sem would: outras palavras","Prefer — a general preference","Would prefer — in one situation","Would rather — in one situation, more common in speech","Had better — a warning","'D: would or had?","How to compare","Rather without would: other words"],"v":"447850da","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},

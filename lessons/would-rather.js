@@ -5,71 +5,425 @@ addLesson({
   tags:["would rather","prefer","would prefer","had better","'d better","choosing a restaurant"],
   explanation:{
 pt:`
-    <h2>Would Rather, Prefer, Had Better</h2>
-    <h3>Quando usar</h3>
-    <table>
-      <tr><th>Estrutura</th><th>Sentido</th><th>Exemplo</th></tr>
-      <tr><td>prefer</td><td>preferência em geral</td><td>I <b>prefer</b> tea <b>to</b> coffee.</td></tr>
-      <tr><td>would prefer</td><td>preferência agora, numa situação</td><td>I<b>'d prefer to</b> sit by the window.</td></tr>
-      <tr><td>would rather</td><td>preferência agora (mais comum na fala)</td><td>I<b>'d rather</b> stay home tonight.</td></tr>
-      <tr><td>had better</td><td>aviso: é melhor (senão, algo ruim)</td><td>You<b>'d better</b> leave now, or you'll miss the bus.</td></tr>
-    </table>
-    <h3>A forma</h3>
-    <p>Cada estrutura pede uma forma diferente do verbo:</p>
-    <ul>
-      <li><b>would rather + verbo</b> (sem TO), com <b>than</b> para comparar: I'd rather <b>walk than take</b> a taxi.</li>
-      <li><b>prefer + substantivo + TO + substantivo</b>: I prefer <b>the beach to</b> the mountains.</li>
-      <li><b>prefer + -ING</b> ou <b>prefer + TO</b> (em geral): I prefer <b>walking</b>. / I prefer <b>to walk</b>.</li>
-      <li><b>would prefer + TO</b> (numa situação): I'd prefer <b>to walk</b>.</li>
-      <li><b>had better + verbo</b> (sem TO): You'd better <b>call</b> her.</li>
-    </ul>
-    <table>
-      <tr><th>Forma</th><th>Would rather</th><th>Had better</th></tr>
-      <tr><td>Afirmativa</td><td>My son would rather play outside.<br>My son'd rather play outside.</td><td>My son had better study.<br>My son'd better study.</td></tr>
-      <tr><td>Negativa</td><td>My son would rather not play outside.</td><td>My son had better not miss the test.</td></tr>
-      <tr><td>Pergunta</td><td>Would your son rather play outside?</td><td>(rara; use <i>Should he…?</i>)</td></tr>
-    </table>
-    <p>Para escolher entre duas opções: <b>Would you rather</b> live in Rio <b>or</b> in Lisbon?</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Sem TO depois de RATHER e de BETTER</b>: I'd rather <b>stay</b>. You'd better <b>go</b>. (<s>I'd rather to stay</s>, <s>You'd better to go</s>)</li>
-      <li><b>Com PREFER, a comparação é TO, não THAN</b>: I prefer pizza <b>to</b> pasta. (<s>I prefer pizza than pasta</s>) Com WOULD RATHER, é THAN: I'd rather have pizza <b>than</b> pasta.</li>
-      <li><b>O NOT vem depois de RATHER e de BETTER</b>: I'd rather <b>not</b> say. You'd better <b>not</b> be late. (<s>I'd not rather</s>, <s>You hadn't better</s>)</li>
-      <li><b>O 'D muda de sentido</b>: em <i>I'd rather</i>, é WOULD; em <i>I'd better</i>, é HAD. Apesar do HAD, <i>had better</i> fala do presente ou do futuro.</li>
-    </ul>`,
+<div class="kit">
+<h2>Would Rather, Prefer, Had Better</h2>
+<p class="gist">Preferir e avisar: <b>prefer</b> (em geral), <b>would prefer</b> e <b>would rather</b> (agora, numa situação), <b>had better</b> (é melhor…, senão…).</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">estrutura</span><span class="r2">verbo</span><span class="r3">a outra opção</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">would rather / had better</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<h3>Quando usar</h3>
+<table>
+<tr><th>Forma</th><th>Ideia</th></tr>
+<tr><td><b>prefer</b></td><td>preferência em geral, de sempre<br><span class="pt">I prefer tea to coffee.</span></td></tr>
+<tr><td><b>would prefer</b></td><td>preferência agora, numa situação; educado<br><span class="pt">I'd prefer to sit by the window.</span></td></tr>
+<tr><td><b>would rather</b></td><td>preferência agora, numa situação; o mais comum na fala<br><span class="pt">I'd rather stay home tonight.</span></td></tr>
+<tr><td><b>had better</b></td><td>aviso: é melhor fazer isso, senão algo ruim acontece<br><span class="pt">You'd better leave now, or you'll miss the bus.</span></td></tr>
+</table>
+
+<h3>Prefer — preferência em geral</h3>
+<p class="cond">Prefer + substantivo + TO + substantivo</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer</span> tea <span class="r3">to coffee</span>. <span class="pt">= Prefiro chá a café.</span></li>
+<li><span class="r1">Most kids</span> <span class="r4">prefer</span> the beach <span class="r3">to the mountains</span>.</li>
+</ul>
+<p class="cond">Prefer + -⁠ING + TO + -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer</span> <span class="r2">walking</span> <span class="r3">to driving</span>.</li>
+<li><span class="r1">She</span> <span class="r4">prefers</span> <span class="r2">reading</span> <span class="r3">to watching TV</span>.</li>
+</ul>
+<p class="cond">Prefer + TO + verbo — com RATHER THAN para comparar</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer to</span> <span class="r2">work</span> in the morning.</li>
+<li><span class="r1">I</span> <span class="r4">prefer to</span> <span class="r2">walk</span> <span class="r3">rather than drive</span>. <span class="pt">— não <s>to to drive</s></span></li>
+</ul>
+<p>Em geral, <i>prefer walking</i> e <i>prefer to walk</i> têm o mesmo sentido. Para comparar, cada uma tem o seu par: <i>walking to driving</i>; <i>to walk rather than drive</i>.</p>
+<p class="cond">Prefer + pessoa + TO + verbo; prefer it when</p>
+<ul class="ex">
+<li><span class="r1">My boss</span> <span class="r4">prefers</span> us <span class="r2">to arrive</span> early. <span class="pt">= Meu chefe prefere que a gente chegue cedo.</span></li>
+<li><span class="r1">I</span> <span class="r4">prefer it when</span> you <span class="r2">call</span> first. <span class="pt">= Prefiro quando você liga antes.</span></li>
+</ul>
+<p class="cond">Prefer é verbo de estado — sem -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer</span> the blue one. <span class="pt">— não <s>I'm preferring</s></span></li>
+</ul>
+<p class="cond">Ortografia e pronúncia</p>
+<ul class="ex">
+<li>prefer /prɪˈfɝ/ <span class="ar">→</span> preferred, preferring <span class="pt">— o R dobra: a sílaba forte é a última</span></li>
+<li>preference /ˈprɛfərəns/ <span class="pt">— a sílaba forte muda para a primeira</span></li>
+<li>preferable /ˈprɛfərəbəl/ <span class="pt">= preferível: <i>preferable to</i></span></li>
+</ul>
+
+<h3>Would prefer — numa situação</h3>
+<p class="cond">Pedidos, ofertas e escolhas do momento</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer</span> tea, please.</li>
+<li><span class="r1">I</span><span class="r4">'d prefer to</span> <span class="r2">sit</span> by the window.</li>
+<li><span class="r4">Would</span> <span class="r1">you</span> <span class="r4">prefer</span> tea or coffee? <span class="pt">— oferta educada</span></li>
+</ul>
+<p class="cond">Negativa — I'D PREFER NOT TO</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer not to</span> <span class="r2">say</span>. <span class="pt">= Prefiro não dizer.</span></li>
+</ul>
+<p class="cond">Comparação — RATHER THAN</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer to</span> <span class="r2">stay</span> in <span class="r3">rather than go out</span>.</li>
+</ul>
+<p class="cond">Com outra pessoa — pessoa + TO, ou IT IF + passado</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer</span> you <span class="r2">to call</span> first.</li>
+<li><span class="r1">I</span><span class="r4">'d prefer it if</span> you <span class="r2">didn't smoke</span> here. <span class="pt">= Preferia que você não fumasse aqui.</span></li>
+</ul>
+<p class="cond">Preferência sobre o passado — WOULD HAVE PREFERRED</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d have preferred to</span> <span class="r2">take</span> the train. <span class="pt">= Eu teria preferido ir de trem.</span></li>
+</ul>
+<p>Depois de <i>would prefer</i>, use TO + verbo. Com -⁠ING soa estranho: <s>I'd prefer sitting by the window.</s></p>
+
+<h3>Would rather — numa situação, mais comum na fala</h3>
+<p class="cond">Would rather + verbo, sem TO; THAN para comparar</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather</span> <span class="r2">stay</span> home tonight.</li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> <span class="r2">walk</span> <span class="r3">than take a taxi</span>.</li>
+<li><span class="r1">We</span><span class="r4">'d rather</span> <span class="r2">have</span> the fish. <span class="pt">— com substantivo, em geral entra HAVE</span></li>
+</ul>
+<p class="cond">Negativa — NOT depois de RATHER</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather not</span> <span class="r2">talk</span> about it.</li>
+<li>Do you want to come? — <span class="r1">I</span><span class="r4">'d rather not</span>. <span class="pt">= Prefiro não. Resposta completa.</span></li>
+</ul>
+<p class="cond">Pergunta — escolha entre duas opções</p>
+<ul class="ex">
+<li><span class="r4">Would</span> <span class="r1">you</span> <span class="r4">rather</span> <span class="r2">stay</span> or <span class="r2">go</span>?</li>
+<li><span class="r4">Would</span> <span class="r1">you</span> <span class="r4">rather</span> <span class="r2">be</span> able to fly or <span class="r2">be</span> invisible? <span class="pt">— a brincadeira "Would you rather…?" = "O que você prefere…?"</span></li>
+<li><span class="r4">Wouldn't</span> <span class="r1">you</span> <span class="r4">rather</span> <span class="r2">sit</span> down? <span class="pt">— sugestão: não prefere se sentar?</span></li>
+</ul>
+<p class="cond">Com outra pessoa — would rather + sujeito + passado</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather</span> you <span class="r2">didn't tell</span> anyone. <span class="pt">= Preferia que você não contasse a ninguém.</span></li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> you <span class="r2">came</span> tomorrow. <span class="pt">— fala do futuro, mas o verbo vai para o passado</span></li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> you <span class="r2">hadn't said</span> that. <span class="pt">— sobre o passado: past perfect</span></li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> he <span class="r2">were</span> here. <span class="pt">— formal: WERE para todas as pessoas</span></li>
+</ul>
+<p>Mais na lição Wish, If Only, I'd Rather (B2).</p>
+<p class="cond">Sobre o passado — would rather + HAVE + particípio</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather</span> <span class="r2">have stayed</span> home. <span class="pt">= Preferia ter ficado em casa.</span></li>
+</ul>
+<p class="cond">Rather than — no começo ou no meio da frase</p>
+<ul class="ex">
+<li><span class="r3">Rather than wait</span>, we took a taxi. <span class="pt">= Em vez de esperar…</span></li>
+<li>I sent an email <span class="r3">rather than calling</span>. <span class="pt">— forma base ou -⁠ING</span></li>
+</ul>
+<p class="cond">Would sooner — sinônimo informal</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d sooner</span> <span class="r2">walk</span> than wait for the bus.</li>
+</ul>
+
+<h3>Had better — aviso</h3>
+<p class="cond">Had better + verbo, sem TO — numa situação concreta</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">take</span> an umbrella. It's going to rain.</li>
+<li><span class="r1">We</span><span class="r4">'d better</span> <span class="r2">hurry</span>, or we'll miss the train.</li>
+</ul>
+<p class="cond">I'd better go — para encerrar uma conversa</p>
+<ul class="ex">
+<li>It's late. <span class="r1">I</span><span class="r4">'d better</span> <span class="r2">go</span>. <span class="pt">= Preciso ir.</span></li>
+</ul>
+<p class="cond">Negativa — NOT depois de BETTER</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better not</span> <span class="r2">be</span> late again. <span class="pt">— tom de ameaça</span></li>
+<li><span class="r1">We</span><span class="r4">'d better not</span> <span class="r2">tell</span> Mom.</li>
+</ul>
+<p class="cond">Apesar do HAD, fala do presente ou do futuro</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">call</span> her tomorrow. <span class="pt">— não é passado</span></li>
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">have finished</span> by Monday. <span class="pt">= É bom que você tenha terminado até segunda.</span></li>
+</ul>
+<p class="cond">Pergunta e question tag — raras</p>
+<ul class="ex">
+<li><span class="r1">We</span><span class="r4">'d better</span> <span class="r2">go</span>, hadn't we?</li>
+<li>Should we leave now? <span class="pt">— no lugar de <i>Had we better leave?</i>, formal e raro</span></li>
+</ul>
+<p><i>Had better</i> é mais forte que <i>should</i> e tem uma consequência no ar. Para conselho geral, use <i>should</i>: <i>People should eat more vegetables.</i></p>
+<p class="cond">Had best — mais raro, regional</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d best</span> <span class="r2">leave</span> now.</li>
+</ul>
+
+<h3>O 'D: would ou had?</h3>
+<table>
+<tr><th>Forma</th><th>O 'D é…</th></tr>
+<tr><td>I'd rather<br>I'd prefer<br>I'd sooner</td><td>WOULD</td></tr>
+<tr><td>I'd better<br>I'd best</td><td>HAD</td></tr>
+</table>
+<p>Na fala, o 'D de <i>you'd better</i> quase some: soa como <i>you better</i>.</p>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th></th><th>Would rather</th><th>Had better</th></tr>
+<tr><td>Afirmativa</td><td>My son would rather play outside.<br>My son'd rather play outside.</td><td>My son had better study.<br>My son'd better study.</td></tr>
+<tr><td>Negativa</td><td>My son would rather not play outside.</td><td>My son had better not miss the test.</td></tr>
+<tr><td>Pergunta</td><td>Would your son rather play outside?</td><td>Should my son study? <span class="pt">— no lugar de <i>Had my son better…?</i></span></td></tr>
+<tr><td>Pergunta negativa</td><td>Wouldn't your son rather play outside?</td><td>Hadn't my son better study? <span class="pt">— formal, britânico</span></td></tr>
+</table>
+
+<h3>Como comparar</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>prefer X <b>to</b> Y</td><td>I prefer tea to coffee.<br>I prefer walking to driving.</td></tr>
+<tr><td>prefer to do X <b>rather than</b> do Y</td><td>I prefer to walk rather than drive.</td></tr>
+<tr><td>would prefer to do X <b>rather than</b> do Y</td><td>I'd prefer to walk rather than drive.</td></tr>
+<tr><td>would rather do X <b>than</b> do Y</td><td>I'd rather walk than drive.</td></tr>
+</table>
+
+<h3>Rather sem would: outras palavras</h3>
+<p class="cond">Rather + adjetivo — bastante, um tanto</p>
+<ul class="ex">
+<li>It's rather cold today. <span class="pt">= Está bem frio hoje.</span></li>
+</ul>
+<p class="cond">Or rather — ou melhor</p>
+<ul class="ex">
+<li>He's arriving Thursday, or rather Friday morning. <span class="pt">= …ou melhor, sexta de manhã.</span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">You better — sem o HAD</p>
+<ul class="ex">
+<li>You better watch out. <span class="pt">— padrão: You'd better watch out.</span></li>
+<li>Better hurry. <span class="pt">— padrão: You'd better hurry.</span></li>
+</ul>
+<p class="cond">Would rather + outra pessoa + presente</p>
+<ul class="ex">
+<li>I'd rather you don't. <span class="pt">— comum na fala; padrão: I'd rather you didn't.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Sem TO depois de RATHER e de BETTER.</b><br>✓ I'd rather stay.<br>✓ You'd better go.<br><span class="no">✗ <s>I'd rather to stay.</s> <s>You'd better to go.</s></span></li>
+<li><b>Com PREFER, a comparação é TO; com WOULD RATHER, é THAN.</b><br>✓ I prefer pizza to pasta.<br>✓ I'd rather have pizza than pasta.<br><span class="no">✗ <s>I prefer pizza than pasta.</s></span></li>
+<li><b>"Prefiro mais" é só PREFER.</b><br>✓ I prefer coffee to tea.<br><span class="no">✗ <s>I prefer more coffee than tea.</s></span></li>
+<li><b>NOT vem depois de RATHER e de BETTER.</b><br>✓ I'd rather not say.<br>✓ You'd better not be late.<br><span class="no">✗ <s>I wouldn't rather say.</s> <s>You hadn't better be late.</s></span></li>
+<li><b>"É melhor você…" (aviso) é YOU'D BETTER.</b><br>✓ You'd better see a doctor.<br><span class="no">✗ <s>Is better you see a doctor.</s></span></li>
+<li><b>"Preferia que você…" é I'D RATHER YOU + passado.</b><br>✓ I'd rather you came with us.<br><span class="no">✗ <s>I'd rather you to come with us.</s></span></li>
+<li><b>Had better não é para conselho geral.</b><br>✓ Children should sleep eight hours.<br><span class="no">✗ <s>Children had better sleep eight hours.</s></span></li>
+<li><b>Had better: sempre HAD, nunca HAVE.</b><br>✓ We'd better leave.<br><span class="no">✗ <s>We have better leave.</s></span></li>
+<li><b>Preferable já é comparativo.</b><br>✓ Walking is preferable to driving.<br><span class="no">✗ <s>Walking is more preferable than driving.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Would Rather, Prefer, Had Better</h2>
-    <h3>When to use them</h3>
-    <table>
-      <tr><th>Structure</th><th>Meaning</th><th>Example</th></tr>
-      <tr><td>prefer</td><td>a general preference</td><td>I <b>prefer</b> tea <b>to</b> coffee.</td></tr>
-      <tr><td>would prefer</td><td>a preference now, in one situation</td><td>I<b>'d prefer to</b> sit by the window.</td></tr>
-      <tr><td>would rather</td><td>a preference now (more common in speech)</td><td>I<b>'d rather</b> stay home tonight.</td></tr>
-      <tr><td>had better</td><td>a warning: or something bad happens</td><td>You<b>'d better</b> leave now, or you'll miss the bus.</td></tr>
-    </table>
-    <h3>The form</h3>
-    <p>Each structure takes a different verb form:</p>
-    <ul>
-      <li><b>would rather + verb</b> (no TO), with <b>than</b> to compare: I'd rather <b>walk than take</b> a taxi.</li>
-      <li><b>prefer + noun + TO + noun</b>: I prefer <b>the beach to</b> the mountains.</li>
-      <li><b>prefer + -ING</b> or <b>prefer + TO</b> (in general): I prefer <b>walking</b>. / I prefer <b>to walk</b>.</li>
-      <li><b>would prefer + TO</b> (in one situation): I'd prefer <b>to walk</b>.</li>
-      <li><b>had better + verb</b> (no TO): You'd better <b>call</b> her.</li>
-    </ul>
-    <table>
-      <tr><th>Form</th><th>Would rather</th><th>Had better</th></tr>
-      <tr><td>Affirmative</td><td>My son would rather play outside.<br>My son'd rather play outside.</td><td>My son had better study.<br>My son'd better study.</td></tr>
-      <tr><td>Negative</td><td>My son would rather not play outside.</td><td>My son had better not miss the test.</td></tr>
-      <tr><td>Question</td><td>Would your son rather play outside?</td><td>(rare; use <i>Should he…?</i>)</td></tr>
-    </table>
-    <p>To choose between two options: <b>Would you rather</b> live in Rio <b>or</b> in Lisbon?</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>No TO after RATHER or BETTER</b>: I'd rather <b>stay</b>. You'd better <b>go</b>. (<s>I'd rather to stay</s>, <s>You'd better to go</s>)</li>
-      <li><b>With PREFER, compare with TO, not THAN</b>: I prefer pizza <b>to</b> pasta. (<s>I prefer pizza than pasta</s>) With WOULD RATHER, it's THAN: I'd rather have pizza <b>than</b> pasta.</li>
-      <li><b>NOT comes after RATHER and BETTER</b>: I'd rather <b>not</b> say. You'd better <b>not</b> be late. (<s>I'd not rather</s>, <s>You hadn't better</s>)</li>
-      <li><b>'D changes meaning</b>: in <i>I'd rather</i>, it's WOULD; in <i>I'd better</i>, it's HAD. Despite HAD, <i>had better</i> is about the present or the future.</li>
-    </ul>`
+<div class="kit">
+<h2>Would Rather, Prefer, Had Better</h2>
+<p class="gist">Preferring and warning: <b>prefer</b> (in general), <b>would prefer</b> and <b>would rather</b> (now, in one situation), <b>had better</b> (you should…, or else…).</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">structure</span><span class="r2">verb</span><span class="r3">the other option</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">would rather / had better</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<h3>When to use them</h3>
+<table>
+<tr><th>Form</th><th>Idea</th></tr>
+<tr><td><b>prefer</b></td><td>a general, lasting preference<br><span class="pt">I prefer tea to coffee.</span></td></tr>
+<tr><td><b>would prefer</b></td><td>a preference now, in one situation; polite<br><span class="pt">I'd prefer to sit by the window.</span></td></tr>
+<tr><td><b>would rather</b></td><td>a preference now, in one situation; the most common in speech<br><span class="pt">I'd rather stay home tonight.</span></td></tr>
+<tr><td><b>had better</b></td><td>a warning: do this, or something bad will happen<br><span class="pt">You'd better leave now, or you'll miss the bus.</span></td></tr>
+</table>
+
+<h3>Prefer — a general preference</h3>
+<p class="cond">Prefer + noun + TO + noun</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer</span> tea <span class="r3">to coffee</span>. <span class="pt">= Prefiro chá a café.</span></li>
+<li><span class="r1">Most kids</span> <span class="r4">prefer</span> the beach <span class="r3">to the mountains</span>.</li>
+</ul>
+<p class="cond">Prefer + -⁠ING + TO + -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer</span> <span class="r2">walking</span> <span class="r3">to driving</span>.</li>
+<li><span class="r1">She</span> <span class="r4">prefers</span> <span class="r2">reading</span> <span class="r3">to watching TV</span>.</li>
+</ul>
+<p class="cond">Prefer + TO + verb — with RATHER THAN to compare</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer to</span> <span class="r2">work</span> in the morning.</li>
+<li><span class="r1">I</span> <span class="r4">prefer to</span> <span class="r2">walk</span> <span class="r3">rather than drive</span>. <span class="pt">— not <s>to to drive</s></span></li>
+</ul>
+<p>In general, <i>prefer walking</i> and <i>prefer to walk</i> mean the same. To compare, each one has its own pair: <i>walking to driving</i>; <i>to walk rather than drive</i>.</p>
+<p class="cond">Prefer + person + TO + verb; prefer it when</p>
+<ul class="ex">
+<li><span class="r1">My boss</span> <span class="r4">prefers</span> us <span class="r2">to arrive</span> early. <span class="pt">= Meu chefe prefere que a gente chegue cedo.</span></li>
+<li><span class="r1">I</span> <span class="r4">prefer it when</span> you <span class="r2">call</span> first. <span class="pt">= Prefiro quando você liga antes.</span></li>
+</ul>
+<p class="cond">Prefer is a state verb — no -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">prefer</span> the blue one. <span class="pt">— not <s>I'm preferring</s></span></li>
+</ul>
+<p class="cond">Spelling and pronunciation</p>
+<ul class="ex">
+<li>prefer /prɪˈfɝ/ <span class="ar">→</span> preferred, preferring <span class="pt">— the R doubles: the stress is on the last syllable</span></li>
+<li>preference /ˈprɛfərəns/ <span class="pt">— the stress moves to the first syllable</span></li>
+<li>preferable /ˈprɛfərəbəl/ <span class="pt">= preferível: <i>preferable to</i></span></li>
+</ul>
+
+<h3>Would prefer — in one situation</h3>
+<p class="cond">Requests, offers and choices of the moment</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer</span> tea, please.</li>
+<li><span class="r1">I</span><span class="r4">'d prefer to</span> <span class="r2">sit</span> by the window.</li>
+<li><span class="r4">Would</span> <span class="r1">you</span> <span class="r4">prefer</span> tea or coffee? <span class="pt">— a polite offer</span></li>
+</ul>
+<p class="cond">Negative — I'D PREFER NOT TO</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer not to</span> <span class="r2">say</span>. <span class="pt">= Prefiro não dizer.</span></li>
+</ul>
+<p class="cond">Comparing — RATHER THAN</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer to</span> <span class="r2">stay</span> in <span class="r3">rather than go out</span>.</li>
+</ul>
+<p class="cond">With another person — person + TO, or IT IF + past</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d prefer</span> you <span class="r2">to call</span> first.</li>
+<li><span class="r1">I</span><span class="r4">'d prefer it if</span> you <span class="r2">didn't smoke</span> here. <span class="pt">= Preferia que você não fumasse aqui.</span></li>
+</ul>
+<p class="cond">A preference about the past — WOULD HAVE PREFERRED</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d have preferred to</span> <span class="r2">take</span> the train. <span class="pt">= Eu teria preferido ir de trem.</span></li>
+</ul>
+<p>After <i>would prefer</i>, use TO + verb. -⁠ING sounds odd: <s>I'd prefer sitting by the window.</s></p>
+
+<h3>Would rather — in one situation, more common in speech</h3>
+<p class="cond">Would rather + verb, no TO; THAN to compare</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather</span> <span class="r2">stay</span> home tonight.</li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> <span class="r2">walk</span> <span class="r3">than take a taxi</span>.</li>
+<li><span class="r1">We</span><span class="r4">'d rather</span> <span class="r2">have</span> the fish. <span class="pt">— with a noun, HAVE usually comes in</span></li>
+</ul>
+<p class="cond">Negative — NOT after RATHER</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather not</span> <span class="r2">talk</span> about it.</li>
+<li>Do you want to come? — <span class="r1">I</span><span class="r4">'d rather not</span>. <span class="pt">= Prefiro não. A complete answer.</span></li>
+</ul>
+<p class="cond">Question — choosing between two options</p>
+<ul class="ex">
+<li><span class="r4">Would</span> <span class="r1">you</span> <span class="r4">rather</span> <span class="r2">stay</span> or <span class="r2">go</span>?</li>
+<li><span class="r4">Would</span> <span class="r1">you</span> <span class="r4">rather</span> <span class="r2">be</span> able to fly or <span class="r2">be</span> invisible? <span class="pt">— the "Would you rather…?" game = "O que você prefere…?"</span></li>
+<li><span class="r4">Wouldn't</span> <span class="r1">you</span> <span class="r4">rather</span> <span class="r2">sit</span> down? <span class="pt">— a suggestion: não prefere se sentar?</span></li>
+</ul>
+<p class="cond">With another person — would rather + subject + past</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather</span> you <span class="r2">didn't tell</span> anyone. <span class="pt">= Preferia que você não contasse a ninguém.</span></li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> you <span class="r2">came</span> tomorrow. <span class="pt">— about the future, but the verb goes into the past</span></li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> you <span class="r2">hadn't said</span> that. <span class="pt">— about the past: past perfect</span></li>
+<li><span class="r1">I</span><span class="r4">'d rather</span> he <span class="r2">were</span> here. <span class="pt">— formal: WERE for every person</span></li>
+</ul>
+<p>More in the lesson Wish, If Only, I'd Rather (B2).</p>
+<p class="cond">About the past — would rather + HAVE + participle</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d rather</span> <span class="r2">have stayed</span> home. <span class="pt">= Preferia ter ficado em casa.</span></li>
+</ul>
+<p class="cond">Rather than — at the start or in the middle of a sentence</p>
+<ul class="ex">
+<li><span class="r3">Rather than wait</span>, we took a taxi. <span class="pt">= Em vez de esperar…</span></li>
+<li>I sent an email <span class="r3">rather than calling</span>. <span class="pt">— base form or -⁠ING</span></li>
+</ul>
+<p class="cond">Would sooner — an informal synonym</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d sooner</span> <span class="r2">walk</span> than wait for the bus.</li>
+</ul>
+
+<h3>Had better — a warning</h3>
+<p class="cond">Had better + verb, no TO — in a specific situation</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">take</span> an umbrella. It's going to rain.</li>
+<li><span class="r1">We</span><span class="r4">'d better</span> <span class="r2">hurry</span>, or we'll miss the train.</li>
+</ul>
+<p class="cond">I'd better go — to end a conversation</p>
+<ul class="ex">
+<li>It's late. <span class="r1">I</span><span class="r4">'d better</span> <span class="r2">go</span>. <span class="pt">= Preciso ir.</span></li>
+</ul>
+<p class="cond">Negative — NOT after BETTER</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better not</span> <span class="r2">be</span> late again. <span class="pt">— a threatening tone</span></li>
+<li><span class="r1">We</span><span class="r4">'d better not</span> <span class="r2">tell</span> Mom.</li>
+</ul>
+<p class="cond">Despite HAD, it's about the present or the future</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">call</span> her tomorrow. <span class="pt">— not the past</span></li>
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">have finished</span> by Monday. <span class="pt">= É bom que você tenha terminado até segunda.</span></li>
+</ul>
+<p class="cond">Questions and question tags — rare</p>
+<ul class="ex">
+<li><span class="r1">We</span><span class="r4">'d better</span> <span class="r2">go</span>, hadn't we?</li>
+<li>Should we leave now? <span class="pt">— instead of <i>Had we better leave?</i>, formal and rare</span></li>
+</ul>
+<p><i>Had better</i> is stronger than <i>should</i> and has a consequence in the air. For general advice, use <i>should</i>: <i>People should eat more vegetables.</i></p>
+<p class="cond">Had best — rarer, regional</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d best</span> <span class="r2">leave</span> now.</li>
+</ul>
+
+<h3>'D: would or had?</h3>
+<table>
+<tr><th>Form</th><th>The 'D is…</th></tr>
+<tr><td>I'd rather<br>I'd prefer<br>I'd sooner</td><td>WOULD</td></tr>
+<tr><td>I'd better<br>I'd best</td><td>HAD</td></tr>
+</table>
+<p>In speech, the 'D in <i>you'd better</i> almost disappears: it sounds like <i>you better</i>.</p>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th></th><th>Would rather</th><th>Had better</th></tr>
+<tr><td>Affirmative</td><td>My son would rather play outside.<br>My son'd rather play outside.</td><td>My son had better study.<br>My son'd better study.</td></tr>
+<tr><td>Negative</td><td>My son would rather not play outside.</td><td>My son had better not miss the test.</td></tr>
+<tr><td>Question</td><td>Would your son rather play outside?</td><td>Should my son study? <span class="pt">— instead of <i>Had my son better…?</i></span></td></tr>
+<tr><td>Negative question</td><td>Wouldn't your son rather play outside?</td><td>Hadn't my son better study? <span class="pt">— formal, British</span></td></tr>
+</table>
+
+<h3>How to compare</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>prefer X <b>to</b> Y</td><td>I prefer tea to coffee.<br>I prefer walking to driving.</td></tr>
+<tr><td>prefer to do X <b>rather than</b> do Y</td><td>I prefer to walk rather than drive.</td></tr>
+<tr><td>would prefer to do X <b>rather than</b> do Y</td><td>I'd prefer to walk rather than drive.</td></tr>
+<tr><td>would rather do X <b>than</b> do Y</td><td>I'd rather walk than drive.</td></tr>
+</table>
+
+<h3>Rather without would: other words</h3>
+<p class="cond">Rather + adjective — quite, somewhat</p>
+<ul class="ex">
+<li>It's rather cold today. <span class="pt">= Está bem frio hoje.</span></li>
+</ul>
+<p class="cond">Or rather — or more exactly</p>
+<ul class="ex">
+<li>He's arriving Thursday, or rather Friday morning. <span class="pt">= …ou melhor, sexta de manhã.</span></li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">You better — without HAD</p>
+<ul class="ex">
+<li>You better watch out. <span class="pt">— standard: You'd better watch out.</span></li>
+<li>Better hurry. <span class="pt">— standard: You'd better hurry.</span></li>
+</ul>
+<p class="cond">Would rather + another person + present</p>
+<ul class="ex">
+<li>I'd rather you don't. <span class="pt">— common in speech; standard: I'd rather you didn't.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>No TO after RATHER or BETTER.</b><br>✓ I'd rather stay.<br>✓ You'd better go.<br><span class="no">✗ <s>I'd rather to stay.</s> <s>You'd better to go.</s></span></li>
+<li><b>With PREFER, compare with TO; with WOULD RATHER, with THAN.</b><br>✓ I prefer pizza to pasta.<br>✓ I'd rather have pizza than pasta.<br><span class="no">✗ <s>I prefer pizza than pasta.</s></span></li>
+<li><b>"Prefiro mais" is just PREFER.</b><br>✓ I prefer coffee to tea.<br><span class="no">✗ <s>I prefer more coffee than tea.</s></span></li>
+<li><b>NOT comes after RATHER and BETTER.</b><br>✓ I'd rather not say.<br>✓ You'd better not be late.<br><span class="no">✗ <s>I wouldn't rather say.</s> <s>You hadn't better be late.</s></span></li>
+<li><b>"É melhor você…" (a warning) is YOU'D BETTER.</b><br>✓ You'd better see a doctor.<br><span class="no">✗ <s>Is better you see a doctor.</s></span></li>
+<li><b>"Preferia que você…" is I'D RATHER YOU + past.</b><br>✓ I'd rather you came with us.<br><span class="no">✗ <s>I'd rather you to come with us.</s></span></li>
+<li><b>Had better is not for general advice.</b><br>✓ Children should sleep eight hours.<br><span class="no">✗ <s>Children had better sleep eight hours.</s></span></li>
+<li><b>Had better: always HAD, never HAVE.</b><br>✓ We'd better leave.<br><span class="no">✗ <s>We have better leave.</s></span></li>
+<li><b>Preferable is already comparative.</b><br>✓ Walking is preferable to driving.<br><span class="no">✗ <s>Walking is more preferable than driving.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", title:"Multiple choice — rather, prefer, better", type:"mc",
