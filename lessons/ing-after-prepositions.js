@@ -132,6 +132,7 @@ pt:`
 <tr><td>admit to, confess to</td><td>He admitted to <span class="r2">taking</span> the money.</td></tr>
 <tr><td>the key to</td><td>The key to <span class="r2">learning</span> is practice.</td></tr>
 <tr><td>prefer … to …</td><td>I prefer <span class="r2">walking</span> to <span class="r2">driving</span>.</td></tr>
+<tr><td>be close to</td><td>I'm close to <span class="r2">finishing</span> the book.</td></tr>
 <tr><td>be opposed to</td><td>She's opposed to <span class="r2">changing</span> the rules.</td></tr>
 </table>
 <ol class="exc">
@@ -328,6 +329,7 @@ en:`
 <tr><td>admit to, confess to</td><td>He admitted to <span class="r2">taking</span> the money.</td></tr>
 <tr><td>the key to</td><td>The key to <span class="r2">learning</span> is practice.</td></tr>
 <tr><td>prefer … to …</td><td>I prefer <span class="r2">walking</span> to <span class="r2">driving</span>.</td></tr>
+<tr><td>be close to</td><td>I'm close to <span class="r2">finishing</span> the book.</td></tr>
 <tr><td>be opposed to</td><td>She's opposed to <span class="r2">changing</span> the rules.</td></tr>
 </table>
 <ol class="exc">
