@@ -515,7 +515,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"discourse-markers","title":"Linking Words and Hedging","area":"Inglês Cotidiano","icon":"🔗","color":"#e6eef0","level":"C1","part":16,"order":80,"tags":["linking words","however","moreover","admittedly","in the end","hedging","suggest","tend to","cities and transportation"],"kw":["Conectivos por função","Despite × although","Hedging","Linking words by function"],"v":"784be8ca","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"discourse-markers","title":"Linking Words and Hedging","area":"Inglês Cotidiano","icon":"🔗","color":"#e6eef0","level":"C1","part":16,"order":80,"tags":["linking words","however","moreover","admittedly","in the end","hedging","suggest","tend to","cities and transportation"],"kw":["Conectivos por função","A gramática dos conectivos","Hedging: afirmar com cautela","Na fala e nas mensagens","Linking words by function","The grammar of linking words","Hedging: claiming with care","In speech and messages"],"v":"6be02350","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"dialogue-hard","type":"gap","n":7},
