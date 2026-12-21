@@ -5,69 +5,383 @@ addLesson({
   tags:["so","such","very","too","so much","so many","such a","so … that","too … to","such as","memorable trip"],
   explanation:{
 pt:`
-    <h2>Very, so, too</h2>
-    <ul>
-      <li><b>very</b> = muito: It's very hot today.</li>
-      <li><b>so</b> = tão (muitas vezes com consequência): It's so hot (that) I could stay at the beach all day.</li>
-      <li><b>too</b> = demais, de um jeito ruim: It's too hot. I can't go out.</li>
-    </ul>
-    <h3>TOO + adjetivo + TO = impossível</h3>
-    <p>The tea is <b>too hot to drink</b>.<br>She's <b>too young to drive</b>. Compare: The tea is <b>very hot</b>, but I can drink it.</p>
-    <h3>SO × SUCH</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplos</th></tr>
-      <tr><td><b>so</b> + adjetivo / advérbio</td><td>She is so nice.<br>He drives so fast.</td></tr>
-      <tr><td><b>such a / an</b> + adjetivo + substantivo</td><td>She is such a nice person.<br>It was such an amazing trip.</td></tr>
-      <tr><td><b>such</b> + adjetivo + plural / incontável</td><td>They are such good friends.<br>It was such bad weather.</td></tr>
-    </table>
-    <h3>Com consequência: SO / SUCH … (THAT)</h3>
-    <p>It was <b>so good (that)</b> I watched it twice. = It was <b>such a good movie (that)</b> I watched it twice. O <i>that</i> pode cair.</p>
-    <h3>Quantidades</h3>
-    <ul>
-      <li><b>so much</b> + incontável: so much work<br><b>so many</b> + contável: so many people</li>
-      <li><b>so little</b> time<br><b>so few</b> people</li>
-      <li><b>such a lot of</b> = so much / so many</li>
-    </ul>
-    <h3>Expressões</h3>
-    <ul>
-      <li>What a shame! = Such a shame! (Que pena!)</li>
-      <li>I've never seen <b>such a thing</b>. (uma coisa dessas)</li>
-      <li><b>such as</b> = como, por exemplo: fruits such as mango and papaya</li>
-      <li><b>So far, so good.</b> (Até agora, tudo bem.)</li>
-    </ul>
-    <p class="note">Cuidado: <i>I'm tired <b>too</b></i> = eu também estou cansado. <i>I'm <b>too</b> tired</i> = estou cansado demais.</p>`,
+<div class="kit">
+<h2>So, Such, Very, Too</h2>
+<p class="gist"><b>very</b> = muito; <b>so</b> e <b>such</b> = tão, tanto (muitas vezes com consequência); <b>too</b> = demais, além do que dá.</p>
+<div class="legend"><span class="r4">intensificador</span><span class="r1">adjetivo</span><span class="r3">substantivo</span><span class="r2">consequência</span></div>
+<div class="formula"><span class="r4">so</span><i>+</i><span class="r1">adjetivo</span></div>
+<div class="formula"><span class="r4">such a / an</span><i>+</i><span class="r1">adjetivo</span><i>+</i><span class="r3">substantivo</span></div>
+
+<h3>Very, so, too</h3>
+<p class="cond">Very — muito, sem consequência</p>
+<ul class="ex">
+<li>It's <span class="r4">very</span> <span class="r1">hot</span> today.</li>
+<li>My job was <span class="r4">very</span> <span class="r1">hard</span> today.</li>
+</ul>
+<p class="cond">So — tão; emoção ou consequência</p>
+<ul class="ex">
+<li>It's <span class="r4">so</span> <span class="r1">hot</span> today! <span class="pt">— emoção: que calor!</span></li>
+<li>It's <span class="r4">so</span> <span class="r1">hot</span> <span class="r2">that I could stay at the beach all day</span>.</li>
+</ul>
+<p class="cond">Too — demais: mais do que se quer ou do que dá</p>
+<ul class="ex">
+<li>It's <span class="r4">too</span> <span class="r1">hot</span>. I can't go out.</li>
+<li>This bag is <span class="r4">too</span> <span class="r1">heavy</span> for me.</li>
+</ul>
+<p>Em português, "muito" serve para os três: "está muito quente" pode ser <i>very hot</i> (fato), <i>so hot</i> (emoção) ou <i>too hot</i> (problema). Pergunte: há um problema? Use <i>too</i>.</p>
+
+<h3>So × such</h3>
+<p>Os dois são "tão". O que muda é o que vem depois.</p>
+<p class="cond">So + adjetivo ou advérbio — sem substantivo</p>
+<ul class="ex">
+<li>She is <span class="r4">so</span> <span class="r1">nice</span>.</li>
+<li>He drives <span class="r4">so</span> fast.</li>
+</ul>
+<p class="cond">Such a / an + adjetivo + substantivo no singular</p>
+<ul class="ex">
+<li>She is <span class="r4">such a</span> <span class="r1">nice</span> <span class="r3">person</span>.</li>
+<li>It was <span class="r4">such an</span> <span class="r1">amazing</span> <span class="r3">trip</span>.</li>
+</ul>
+<p class="cond">Such + adjetivo + plural ou incontável — sem A</p>
+<ul class="ex">
+<li>They are <span class="r4">such</span> <span class="r1">good</span> <span class="r3">friends</span>.</li>
+<li>We had <span class="r4">such</span> <span class="r1">bad</span> <span class="r3">weather</span>.</li>
+</ul>
+<p class="cond">Such + substantivo, sem adjetivo — ênfase</p>
+<ul class="ex">
+<li>It was <span class="r4">such a</span> <span class="r3">surprise</span>! <span class="pt">= Foi uma surpresa e tanto!</span></li>
+<li>She's <span class="r4">such a</span> <span class="r3">genius</span>!</li>
+<li><span class="r4">What a</span> <span class="r3">mess</span>! <span class="pt">= Such a mess! = Que bagunça!</span></li>
+</ul>
+<p class="cond">A mesma ideia com so e com such</p>
+<ul class="ex">
+<li>The movie was <span class="r4">so</span> <span class="r1">good</span>.<ul class="ex"><li>It was <span class="r4">such a</span> <span class="r1">good</span> <span class="r3">movie</span>.</li></ul></li>
+</ul>
+
+<h3>Com consequência — so / such … (that)</h3>
+<ul class="ex">
+<li>It was <span class="r4">so</span> <span class="r1">good</span> <span class="r2">(that) I watched it twice</span>.</li>
+<li>It was <span class="r4">such a</span> <span class="r1">good</span> <span class="r3">movie</span> <span class="r2">(that) I watched it twice</span>.</li>
+<li>I was <span class="r4">so</span> <span class="r1">tired</span> <span class="r2">I fell asleep on the bus</span>. <span class="pt">— na fala, o THAT costuma cair</span></li>
+</ul>
+<p class="cond">Formal e literário — so + adjetivo + a + substantivo</p>
+<ul class="ex">
+<li>It was <span class="r4">so</span> <span class="r1">big</span> a <span class="r3">problem</span> that nobody could solve it. <span class="pt">= It was such a big problem…</span></li>
+<li>So strange was the noise that we all stopped. <span class="pt">— inversão: lição Inversion for Emphasis (C1)</span></li>
+</ul>
+
+<h3>Quantidades</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td><b>so much</b> + incontável</td><td>I have so much work!</td></tr>
+<tr><td><b>so many</b> + plural</td><td>There were so many people!</td></tr>
+<tr><td><b>so little</b> + incontável</td><td>We have so little time.</td></tr>
+<tr><td><b>so few</b> + plural</td><td>So few people came.</td></tr>
+<tr><td><b>such a lot of</b></td><td>We had such a lot of fun.<br><span class="pt">= so much, so many</span></td></tr>
+</table>
+<p class="cond">So much / so many sozinhos e com verbo</p>
+<ul class="ex">
+<li>Thank you <span class="r4">so much</span>!</li>
+<li>I miss you <span class="r4">so much</span>.</li>
+<li>I love this city <span class="r4">so much</span>.</li>
+</ul>
+<p class="cond">Too much, too many, too little, too few</p>
+<ul class="ex">
+<li>There's <span class="r4">too much</span> sugar in this coffee.</li>
+<li>I have <span class="r4">too many</span> emails.</li>
+<li>You eat <span class="r4">too little</span>. <span class="pt">= Você come pouco demais.</span></li>
+</ul>
+
+<h3>Too + adjetivo + TO — não dá</h3>
+<ul class="ex">
+<li>The tea is <span class="r4">too</span> <span class="r1">hot</span> <span class="r2">to drink</span>. <span class="pt">= Não dá para beber.</span></li>
+<li>She's <span class="r4">too</span> <span class="r1">young</span> <span class="r2">to drive</span>.</li>
+<li>The box is <span class="r4">too</span> <span class="r1">heavy</span> <span class="r2">for me to carry</span>. <span class="pt">— FOR + pessoa antes do TO</span></li>
+</ul>
+<p class="cond">Very não impede nada</p>
+<ul class="ex">
+<li>The tea is <span class="r4">very</span> <span class="r1">hot</span>, but I can drink it.</li>
+</ul>
+<p>O contrário de <i>too</i> é <i>not … enough</i>: <i>She's not old enough to drive.</i> Mais na lição Enough (A2).</p>
+<p class="cond">Much too, far too, way too — muito demais</p>
+<ul class="ex">
+<li>It's <span class="r4">much too</span> <span class="r1">expensive</span>. <span class="pt">— não <s>too much expensive</s></span></li>
+<li>You're <span class="r4">way too</span> <span class="r1">late</span>. <span class="pt">— way: informal</span></li>
+</ul>
+
+<h3>Too com sentido positivo — frases feitas</h3>
+<ul class="ex">
+<li>You're <span class="r4">too</span> <span class="r1">kind</span>! <span class="pt">= Você é muito gentil! Agradecimento.</span></li>
+<li>It's <span class="r4">too</span> <span class="r1">good</span> to be true. <span class="pt">= Bom demais para ser verdade.</span></li>
+</ul>
+<p class="cond">Not too — não muito</p>
+<ul class="ex">
+<li>How was the test? — <span class="r4">Not too</span> <span class="r1">bad</span>. <span class="pt">= Nada mal.</span></li>
+</ul>
+
+<h3>Very não combina com tudo</h3>
+<p class="cond">Com comparativo — much, a lot, so much</p>
+<ul class="ex">
+<li>This one is <span class="r4">much</span> <span class="r1">better</span>. <span class="pt">— não <s>very better</s></span></li>
+<li>It's <span class="r4">so much</span> <span class="r1">easier</span> now.</li>
+</ul>
+<p class="cond">Com adjetivo extremo — absolutely, really, so</p>
+<ul class="ex">
+<li>I'm <span class="r4">absolutely</span> <span class="r1">exhausted</span>. <span class="pt">— exhausted já é "muito cansado"</span></li>
+<li>The food was <span class="r4">really</span> <span class="r1">amazing</span>.</li>
+<li>It's <span class="r4">absolutely</span> <span class="r1">freezing</span> out there.</li>
+</ul>
+<p>Outros extremos: <i>huge, tiny, starving, delicious, perfect, impossible, terrible</i>. <i>Very delicious</i> se ouve, mas <i>really delicious</i> soa mais natural.</p>
+<p class="cond">Com verbo — very much no fim</p>
+<ul class="ex">
+<li>I like it <span class="r4">very much</span>. <span class="pt">— não <s>I very like it</s></span></li>
+<li>Thank you <span class="r4">very much</span>.</li>
+</ul>
+<p class="cond">The very — "o próprio", "exatamente"</p>
+<ul class="ex">
+<li>At the very end of the movie… <span class="pt">= bem no final</span></li>
+<li>That's the very thing I needed. <span class="pt">= exatamente o que eu precisava</span></li>
+</ul>
+
+<h3>Outros usos de so e such</h3>
+<p class="cond">Such as — como, por exemplo</p>
+<ul class="ex">
+<li>I like tropical fruits, such as mango and papaya.</li>
+</ul>
+<p class="cond">Such a thing, no such — uma coisa dessas, nenhum</p>
+<ul class="ex">
+<li>I've never seen such a thing. <span class="pt">= Nunca vi uma coisa dessas.</span></li>
+<li>There's no such thing as a free lunch. <span class="pt">= Não existe almoço grátis.</span></li>
+</ul>
+<p class="cond">So no lugar de uma frase</p>
+<ul class="ex">
+<li>Is it going to rain? — I think so. I hope not. <span class="pt">= Acho que sim. Espero que não.</span></li>
+</ul>
+<p class="cond">Expressões</p>
+<ul class="ex">
+<li>So far, so good. <span class="pt">= Até agora, tudo bem.</span></li>
+<li>an hour or so <span class="pt">= mais ou menos uma hora</span></li>
+<li>so-so <span class="pt">= mais ou menos, regular</span></li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em séries e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">So + verbo ou expressão — ênfase</p>
+<ul class="ex">
+<li>I so need a vacation. <span class="pt">= Preciso muito de férias.</span></li>
+<li>I'm so not going. <span class="pt">= Eu não vou de jeito nenhum.</span></li>
+<li>That's so last year. <span class="pt">= Isso é muito ultrapassado.</span></li>
+</ul>
+<p class="cond">Too sozinho = muito</p>
+<ul class="ex">
+<li>That's too cute! <span class="pt">— muito fofo; não é crítica</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Muito" sem problema é VERY, não TOO.</b><br>✓ Your house is very beautiful.<br><span class="no">✗ <s>Your house is too beautiful.</s></span></li>
+<li><b>Com substantivo, SUCH; sem substantivo, SO.</b><br>✓ It was such a nice day.<br>✓ The day was so nice.<br><span class="no">✗ <s>It was so nice day.</s> <s>It was a so nice day.</s></span></li>
+<li><b>SUCH A, nesta ordem.</b><br>✓ She's such a good teacher.<br><span class="no">✗ <s>She's a such good teacher.</s></span></li>
+<li><b>Sem A no plural e no incontável.</b><br>✓ They're such nice people.<br><span class="no">✗ <s>They're such a nice people.</s></span></li>
+<li><b>"Muito caro demais" é MUCH TOO.</b><br>✓ It's much too expensive.<br><span class="no">✗ <s>It's too much expensive.</s></span></li>
+<li><b>Antes de adjetivo, só TOO.</b><br>✓ I'm too tired.<br><span class="no">✗ <s>I'm too much tired.</s></span></li>
+<li><b>VERY não vai antes de comparativo.</b><br>✓ It's much better.<br><span class="no">✗ <s>It's very better.</s></span></li>
+<li><b>TOO no fim é "também"; antes do adjetivo, "demais".</b><br>✓ I'm tired too. <span class="no">— também</span><br>✓ I'm too tired. <span class="no">— cansado demais</span></li>
+<li><b>"Gosto muito" é LIKE … VERY MUCH, no fim.</b><br>✓ I like it very much.<br><span class="no">✗ <s>I very like it.</s> <s>I like very much it.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Very, so, too</h2>
-    <ul>
-      <li><b>very</b>: It's very hot today.</li>
-      <li><b>so</b> (often with a result): It's so hot (that) I could stay at the beach all day.</li>
-      <li><b>too</b> = more than is good: It's too hot. I can't go out.</li>
-    </ul>
-    <h3>TOO + adjective + TO = impossible</h3>
-    <p>The tea is <b>too hot to drink</b>.<br>She's <b>too young to drive</b>. Compare: The tea is <b>very hot</b>, but I can drink it.</p>
-    <h3>SO × SUCH</h3>
-    <table>
-      <tr><th>Form</th><th>Examples</th></tr>
-      <tr><td><b>so</b> + adjective / adverb</td><td>She is so nice.<br>He drives so fast.</td></tr>
-      <tr><td><b>such a / an</b> + adjective + noun</td><td>She is such a nice person.<br>It was such an amazing trip.</td></tr>
-      <tr><td><b>such</b> + adjective + plural / uncountable</td><td>They are such good friends.<br>It was such bad weather.</td></tr>
-    </table>
-    <h3>With a result: SO / SUCH … (THAT)</h3>
-    <p>It was <b>so good (that)</b> I watched it twice. = It was <b>such a good movie (that)</b> I watched it twice. <i>That</i> can be dropped.</p>
-    <h3>Quantities</h3>
-    <ul>
-      <li><b>so much</b> + uncountable: so much work<br><b>so many</b> + countable: so many people</li>
-      <li><b>so little</b> time<br><b>so few</b> people</li>
-      <li><b>such a lot of</b> = so much / so many</li>
-    </ul>
-    <h3>Expressions</h3>
-    <ul>
-      <li>What a shame! = Such a shame!</li>
-      <li>I've never seen <b>such a thing</b>.</li>
-      <li><b>such as</b> = for example: fruits such as mango and papaya</li>
-      <li><b>So far, so good.</b></li>
-    </ul>
-    <p class="note">Careful: <i>I'm tired <b>too</b></i> = me too. <i>I'm <b>too</b> tired</i> = more tired than is good.</p>`
+<div class="kit">
+<h2>So, Such, Very, Too</h2>
+<p class="gist"><b>very</b> = a lot; <b>so</b> and <b>such</b> = so much, to that degree (often with a result); <b>too</b> = more than is wanted or possible.</p>
+<div class="legend"><span class="r4">intensifier</span><span class="r1">adjective</span><span class="r3">noun</span><span class="r2">result</span></div>
+<div class="formula"><span class="r4">so</span><i>+</i><span class="r1">adjective</span></div>
+<div class="formula"><span class="r4">such a / an</span><i>+</i><span class="r1">adjective</span><i>+</i><span class="r3">noun</span></div>
+
+<h3>Very, so, too</h3>
+<p class="cond">Very — a lot, no result</p>
+<ul class="ex">
+<li>It's <span class="r4">very</span> <span class="r1">hot</span> today.</li>
+<li>My job was <span class="r4">very</span> <span class="r1">hard</span> today.</li>
+</ul>
+<p class="cond">So — emotion or a result</p>
+<ul class="ex">
+<li>It's <span class="r4">so</span> <span class="r1">hot</span> today! <span class="pt">— emotion: que calor!</span></li>
+<li>It's <span class="r4">so</span> <span class="r1">hot</span> <span class="r2">that I could stay at the beach all day</span>.</li>
+</ul>
+<p class="cond">Too — more than you want or more than is possible</p>
+<ul class="ex">
+<li>It's <span class="r4">too</span> <span class="r1">hot</span>. I can't go out.</li>
+<li>This bag is <span class="r4">too</span> <span class="r1">heavy</span> for me.</li>
+</ul>
+<p>In Portuguese, "muito" covers all three: "está muito quente" can be <i>very hot</i> (a fact), <i>so hot</i> (emotion) or <i>too hot</i> (a problem). Ask: is there a problem? Use <i>too</i>.</p>
+
+<h3>So × such</h3>
+<p>Both mean "tão". What changes is what comes after them.</p>
+<p class="cond">So + adjective or adverb — no noun</p>
+<ul class="ex">
+<li>She is <span class="r4">so</span> <span class="r1">nice</span>.</li>
+<li>He drives <span class="r4">so</span> fast.</li>
+</ul>
+<p class="cond">Such a / an + adjective + singular noun</p>
+<ul class="ex">
+<li>She is <span class="r4">such a</span> <span class="r1">nice</span> <span class="r3">person</span>.</li>
+<li>It was <span class="r4">such an</span> <span class="r1">amazing</span> <span class="r3">trip</span>.</li>
+</ul>
+<p class="cond">Such + adjective + plural or uncountable — no A</p>
+<ul class="ex">
+<li>They are <span class="r4">such</span> <span class="r1">good</span> <span class="r3">friends</span>.</li>
+<li>We had <span class="r4">such</span> <span class="r1">bad</span> <span class="r3">weather</span>.</li>
+</ul>
+<p class="cond">Such + noun, no adjective — emphasis</p>
+<ul class="ex">
+<li>It was <span class="r4">such a</span> <span class="r3">surprise</span>! <span class="pt">= Foi uma surpresa e tanto!</span></li>
+<li>She's <span class="r4">such a</span> <span class="r3">genius</span>!</li>
+<li><span class="r4">What a</span> <span class="r3">mess</span>! <span class="pt">= Such a mess! = Que bagunça!</span></li>
+</ul>
+<p class="cond">The same idea with so and with such</p>
+<ul class="ex">
+<li>The movie was <span class="r4">so</span> <span class="r1">good</span>.<ul class="ex"><li>It was <span class="r4">such a</span> <span class="r1">good</span> <span class="r3">movie</span>.</li></ul></li>
+</ul>
+
+<h3>With a result — so / such … (that)</h3>
+<ul class="ex">
+<li>It was <span class="r4">so</span> <span class="r1">good</span> <span class="r2">(that) I watched it twice</span>.</li>
+<li>It was <span class="r4">such a</span> <span class="r1">good</span> <span class="r3">movie</span> <span class="r2">(that) I watched it twice</span>.</li>
+<li>I was <span class="r4">so</span> <span class="r1">tired</span> <span class="r2">I fell asleep on the bus</span>. <span class="pt">— in speech, THAT usually drops</span></li>
+</ul>
+<p class="cond">Formal and literary — so + adjective + a + noun</p>
+<ul class="ex">
+<li>It was <span class="r4">so</span> <span class="r1">big</span> a <span class="r3">problem</span> that nobody could solve it. <span class="pt">= It was such a big problem…</span></li>
+<li>So strange was the noise that we all stopped. <span class="pt">— inversion: lesson Inversion for Emphasis (C1)</span></li>
+</ul>
+
+<h3>Quantities</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td><b>so much</b> + uncountable</td><td>I have so much work!</td></tr>
+<tr><td><b>so many</b> + plural</td><td>There were so many people!</td></tr>
+<tr><td><b>so little</b> + uncountable</td><td>We have so little time.</td></tr>
+<tr><td><b>so few</b> + plural</td><td>So few people came.</td></tr>
+<tr><td><b>such a lot of</b></td><td>We had such a lot of fun.<br><span class="pt">= so much, so many</span></td></tr>
+</table>
+<p class="cond">So much / so many alone and with verbs</p>
+<ul class="ex">
+<li>Thank you <span class="r4">so much</span>!</li>
+<li>I miss you <span class="r4">so much</span>.</li>
+<li>I love this city <span class="r4">so much</span>.</li>
+</ul>
+<p class="cond">Too much, too many, too little, too few</p>
+<ul class="ex">
+<li>There's <span class="r4">too much</span> sugar in this coffee.</li>
+<li>I have <span class="r4">too many</span> emails.</li>
+<li>You eat <span class="r4">too little</span>. <span class="pt">= Você come pouco demais.</span></li>
+</ul>
+
+<h3>Too + adjective + TO — it can't be done</h3>
+<ul class="ex">
+<li>The tea is <span class="r4">too</span> <span class="r1">hot</span> <span class="r2">to drink</span>. <span class="pt">= Não dá para beber.</span></li>
+<li>She's <span class="r4">too</span> <span class="r1">young</span> <span class="r2">to drive</span>.</li>
+<li>The box is <span class="r4">too</span> <span class="r1">heavy</span> <span class="r2">for me to carry</span>. <span class="pt">— FOR + person before TO</span></li>
+</ul>
+<p class="cond">Very doesn't stop anything</p>
+<ul class="ex">
+<li>The tea is <span class="r4">very</span> <span class="r1">hot</span>, but I can drink it.</li>
+</ul>
+<p>The opposite of <i>too</i> is <i>not … enough</i>: <i>She's not old enough to drive.</i> More in the lesson Enough (A2).</p>
+<p class="cond">Much too, far too, way too — far more than enough</p>
+<ul class="ex">
+<li>It's <span class="r4">much too</span> <span class="r1">expensive</span>. <span class="pt">— not <s>too much expensive</s></span></li>
+<li>You're <span class="r4">way too</span> <span class="r1">late</span>. <span class="pt">— way: informal</span></li>
+</ul>
+
+<h3>Too with a positive meaning — set phrases</h3>
+<ul class="ex">
+<li>You're <span class="r4">too</span> <span class="r1">kind</span>! <span class="pt">= Você é muito gentil! A thank-you.</span></li>
+<li>It's <span class="r4">too</span> <span class="r1">good</span> to be true. <span class="pt">= Bom demais para ser verdade.</span></li>
+</ul>
+<p class="cond">Not too — not very</p>
+<ul class="ex">
+<li>How was the test? — <span class="r4">Not too</span> <span class="r1">bad</span>. <span class="pt">= Nada mal.</span></li>
+</ul>
+
+<h3>Very doesn't go with everything</h3>
+<p class="cond">With comparatives — much, a lot, so much</p>
+<ul class="ex">
+<li>This one is <span class="r4">much</span> <span class="r1">better</span>. <span class="pt">— not <s>very better</s></span></li>
+<li>It's <span class="r4">so much</span> <span class="r1">easier</span> now.</li>
+</ul>
+<p class="cond">With extreme adjectives — absolutely, really, so</p>
+<ul class="ex">
+<li>I'm <span class="r4">absolutely</span> <span class="r1">exhausted</span>. <span class="pt">— exhausted already means "very tired"</span></li>
+<li>The food was <span class="r4">really</span> <span class="r1">amazing</span>.</li>
+<li>It's <span class="r4">absolutely</span> <span class="r1">freezing</span> out there.</li>
+</ul>
+<p>Other extremes: <i>huge, tiny, starving, delicious, perfect, impossible, terrible</i>. You hear <i>very delicious</i>, but <i>really delicious</i> sounds more natural.</p>
+<p class="cond">With verbs — very much at the end</p>
+<ul class="ex">
+<li>I like it <span class="r4">very much</span>. <span class="pt">— not <s>I very like it</s></span></li>
+<li>Thank you <span class="r4">very much</span>.</li>
+</ul>
+<p class="cond">The very — "the exact", "the extreme"</p>
+<ul class="ex">
+<li>At the very end of the movie… <span class="pt">= bem no final</span></li>
+<li>That's the very thing I needed. <span class="pt">= exatamente o que eu precisava</span></li>
+</ul>
+
+<h3>Other uses of so and such</h3>
+<p class="cond">Such as — for example</p>
+<ul class="ex">
+<li>I like tropical fruits, such as mango and papaya.</li>
+</ul>
+<p class="cond">Such a thing, no such — a thing like that, none</p>
+<ul class="ex">
+<li>I've never seen such a thing. <span class="pt">= Nunca vi uma coisa dessas.</span></li>
+<li>There's no such thing as a free lunch. <span class="pt">= Não existe almoço grátis.</span></li>
+</ul>
+<p class="cond">So in place of a clause</p>
+<ul class="ex">
+<li>Is it going to rain? — I think so. I hope not. <span class="pt">= Acho que sim. Espero que não.</span></li>
+</ul>
+<p class="cond">Expressions</p>
+<ul class="ex">
+<li>So far, so good. <span class="pt">= Até agora, tudo bem.</span></li>
+<li>an hour or so <span class="pt">= mais ou menos uma hora</span></li>
+<li>so-so <span class="pt">= mais ou menos, regular</span></li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p>These forms show up in TV series and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">So + verb or expression — emphasis</p>
+<ul class="ex">
+<li>I so need a vacation. <span class="pt">= Preciso muito de férias.</span></li>
+<li>I'm so not going. <span class="pt">= Eu não vou de jeito nenhum.</span></li>
+<li>That's so last year. <span class="pt">= Isso é muito ultrapassado.</span></li>
+</ul>
+<p class="cond">Too alone = very</p>
+<ul class="ex">
+<li>That's too cute! <span class="pt">— very cute; not a criticism</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Muito" with no problem is VERY, not TOO.</b><br>✓ Your house is very beautiful.<br><span class="no">✗ <s>Your house is too beautiful.</s></span></li>
+<li><b>With a noun, SUCH; without a noun, SO.</b><br>✓ It was such a nice day.<br>✓ The day was so nice.<br><span class="no">✗ <s>It was so nice day.</s> <s>It was a so nice day.</s></span></li>
+<li><b>SUCH A, in this order.</b><br>✓ She's such a good teacher.<br><span class="no">✗ <s>She's a such good teacher.</s></span></li>
+<li><b>No A with plural and uncountable nouns.</b><br>✓ They're such nice people.<br><span class="no">✗ <s>They're such a nice people.</s></span></li>
+<li><b>"Muito caro demais" is MUCH TOO.</b><br>✓ It's much too expensive.<br><span class="no">✗ <s>It's too much expensive.</s></span></li>
+<li><b>Before an adjective, just TOO.</b><br>✓ I'm too tired.<br><span class="no">✗ <s>I'm too much tired.</s></span></li>
+<li><b>VERY doesn't go before a comparative.</b><br>✓ It's much better.<br><span class="no">✗ <s>It's very better.</s></span></li>
+<li><b>TOO at the end means "also"; before an adjective, "excessively".</b><br>✓ I'm tired too. <span class="no">— também</span><br>✓ I'm too tired. <span class="no">— cansado demais</span></li>
+<li><b>"Gosto muito" is LIKE … VERY MUCH, at the end.</b><br>✓ I like it very much.<br><span class="no">✗ <s>I very like it.</s> <s>I like very much it.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

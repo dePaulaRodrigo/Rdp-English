@@ -266,7 +266,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"so-such","title":"So, Such, Very, Too","area":"Inglês Cotidiano","icon":"✨","color":"#f4f0e1","level":"B1","part":8,"order":43,"tags":["so","such","very","too","so much","so many","such a","so … that","too … to","such as","memorable trip"],"kw":["TOO + adjetivo + TO = impossível","SO × SUCH","Com consequência: SO / SUCH … (THAT)","Quantidades","Expressões","TOO + adjective + TO = impossible","With a result: SO / SUCH … (THAT)","Quantities","Expressions"],"v":"fa283af3","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"so-such","title":"So, Such, Very, Too","area":"Inglês Cotidiano","icon":"✨","color":"#f4f0e1","level":"B1","part":8,"order":43,"tags":["so","such","very","too","so much","so many","such a","so … that","too … to","such as","memorable trip"],"kw":["Very, so, too","So × such","Com consequência — so / such … (that)","Quantidades","Too + adjetivo + TO — não dá","Too com sentido positivo — frases feitas","Very não combina com tudo","Outros usos de so e such","With a result — so / such … (that)","Quantities","Too + adjective + TO — it can't be done","Too with a positive meaning — set phrases","Very doesn't go with everything","Other uses of so and such"],"v":"1d9408d9","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":8},
 {"id":"dialogue-hard","type":"gap","n":8},
