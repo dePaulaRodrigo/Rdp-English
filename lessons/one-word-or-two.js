@@ -5,71 +5,451 @@ addLesson({
   tags:["everyday vs every day","maybe vs may be","anyone vs any one","already vs all ready","sometime vs some time","a lot","cannot","login vs log in","its vs it's","your vs you're","their there they're","than vs then","everyday messages"],
   explanation:{
 pt:`
-    <h2>Junto ou separado muda o sentido</h2>
-    <table>
-      <tr><th>Junto</th><th>Separado</th></tr>
-      <tr><td><b>everyday</b> = do dia a dia (adjetivo): everyday clothes</td><td><b>every day</b> = todo dia: I work every day.</td></tr>
-      <tr><td><b>maybe</b> = talvez: Maybe it'll rain.</td><td><b>may be</b> = pode ser (verbo): It may be cold.</td></tr>
-      <tr><td><b>anyone</b> = qualquer pessoa</td><td><b>any one</b> = qualquer um (de um grupo)</td></tr>
-      <tr><td><b>everyone</b> = todo mundo</td><td><b>every one</b> = cada um (de um grupo)</td></tr>
-      <tr><td><b>already</b> = já</td><td><b>all ready</b> = todos prontos</td></tr>
-      <tr><td><b>altogether</b> = no total, completamente</td><td><b>all together</b> = todos juntos</td></tr>
-      <tr><td><b>sometime</b> = algum dia</td><td><b>some time</b> = um tempo</td></tr>
-      <tr><td><b>anyway</b> = de qualquer forma</td><td><b>any way</b> = qualquer jeito</td></tr>
-      <tr><td><b>into</b> = para dentro</td><td><b>in to</b>: Log in to your account.</td></tr>
-    </table>
-    <p class="note"><b>sometimes</b> = às vezes. Dica para <i>everyday</i>: se dá para trocar por <i>each day</i>, são duas palavras.</p>
-    <h3>Sempre juntos ou sempre separados</h3>
-    <ul>
-      <li>Juntos: <b>cannot</b><br>nobody<br>online<br>website<br>email</li>
-      <li>Separados: <b>a lot</b> (<s>alot</s>)<br><b>each other</b><br><b>in front</b><br><b>at least</b><br><b>all right</b> (<i>alright</i> é informal)</li>
-    </ul>
-    <h3>Verbo separado, substantivo junto</h3>
-    <p>log in → a login<br>set up → a setup<br>work out → a workout<br>back up → a backup<br>check out → a checkout</p>
-    <h3>Os erros que até os nativos cometem</h3>
-    <table>
-      <tr><th>Forma</th><th>Sentido</th></tr>
-      <tr><td><b>its</b><br><b>it's</b></td><td>dele (coisa)<br>it is</td></tr>
-      <tr><td><b>your</b><br><b>you're</b></td><td>seu<br>you are</td></tr>
-      <tr><td><b>their</b><br><b>there</b><br><b>they're</b></td><td>deles<br>lá<br>they are</td></tr>
-      <tr><td><b>whose</b><br><b>who's</b></td><td>de quem<br>who is</td></tr>
-      <tr><td><b>than</b><br><b>then</b></td><td>do que<br>então</td></tr>
-      <tr><td><b>lose</b><br><b>loose</b></td><td>perder<br>frouxo</td></tr>
-      <tr><td><b>affect</b><br><b>effect</b></td><td>afetar (verbo)<br>efeito (substantivo)</td></tr>
-    </table>`,
+<div class="kit">
+<h2>Junto ou separado?</h2>
+<p class="gist">Muitas palavras soam iguais escritas juntas ou separadas, mas o sentido e a classe gramatical mudam. <br>I work out <span class="r2">every day</span>. My <span class="r1">everyday</span> routine is simple.</p>
+<div class="legend"><span class="r1">junto</span><span class="r2">separado</span><span class="r3">com hífen</span></div>
+<div class="formula"><span class="r1">everyday</span><i>≠</i><span class="r2">every day</span></div>
+
+<h3>Pares que mudam de sentido</h3>
+<p class="cond">everyday × every day</p>
+<ul class="ex">
+<li><span class="r1">everyday</span> = comum, do dia a dia (adjetivo): <span class="r1">everyday</span> clothes, <span class="r1">everyday</span> English</li>
+<li><span class="r2">every day</span> = todo dia: I work <span class="r2">every day</span>.</li>
+</ul>
+<p>Teste: se der para trocar por <i>each day</i>, são duas palavras.</p>
+<p class="cond">maybe × may be</p>
+<ul class="ex">
+<li><span class="r1">Maybe</span> it'll rain. <span class="pt">= talvez (advérbio)</span></li>
+<li>It <span class="r2">may be</span> cold tonight. <span class="pt">= pode estar (verbo)</span></li>
+</ul>
+<p>Teste: se der para trocar por <i>perhaps</i>, é uma palavra; se der para trocar por <i>might be</i>, são duas.</p>
+<p class="cond">everyone × every one, anyone × any one</p>
+<ul class="ex">
+<li><span class="r1">Everyone</span> is here. <span class="pt">= todo mundo</span></li>
+<li><span class="r2">Every one</span> of the cookies was eaten. <span class="pt">= cada um, de um grupo; quase sempre com <i>of</i></span></li>
+<li><span class="r1">Anyone</span> can learn. <span class="pt">= qualquer pessoa</span></li>
+<li>Pick <span class="r2">any one</span> of these books. <span class="pt">= qualquer um do grupo</span></li>
+</ul>
+<p class="cond">already × all ready</p>
+<ul class="ex">
+<li>I've <span class="r1">already</span> eaten. <span class="pt">= já</span></li>
+<li>We're <span class="r2">all ready</span>. <span class="pt">= todos prontos</span></li>
+</ul>
+<p class="cond">altogether × all together</p>
+<ul class="ex">
+<li>It's <span class="r1">altogether</span> different. <span class="pt">= completamente</span></li>
+<li>That's $40 <span class="r1">altogether</span>. <span class="pt">= no total</span></li>
+<li>Let's sing <span class="r2">all together</span>. <span class="pt">= todos juntos</span></li>
+</ul>
+<p class="cond">sometime × some time × sometimes</p>
+<ul class="ex">
+<li>Let's meet <span class="r1">sometime</span>. <span class="pt">= algum dia, em algum momento</span></li>
+<li>I need <span class="r2">some time</span>. <span class="pt">= um tempo</span></li>
+<li>I <span class="r1">sometimes</span> cook. <span class="pt">= às vezes</span></li>
+</ul>
+<p class="cond">someday × some day</p>
+<ul class="ex">
+<li><span class="r1">Someday</span> I'll visit Japan. <span class="pt">= um dia, no futuro</span></li>
+<li>Choose <span class="r2">some day</span> next week. <span class="pt">= algum dia da semana</span></li>
+</ul>
+<p class="cond">anyway × any way</p>
+<ul class="ex">
+<li><span class="r1">Anyway</span>, let's go. <span class="pt">= de qualquer forma, enfim</span></li>
+<li>Is there <span class="r2">any way</span> to fix it? <span class="pt">= algum jeito</span></li>
+</ul>
+<p class="cond">anytime × any time</p>
+<ul class="ex">
+<li>Call me <span class="r1">anytime</span>. <span class="pt">= a qualquer hora; mais americano</span></li>
+<li>Do you have <span class="r2">any time</span> tomorrow? <span class="pt">= algum tempo livre</span></li>
+<li>You can cancel at <span class="r2">any time</span>. <span class="pt">— depois de <i>at</i>, sempre separado</span></li>
+</ul>
+<p class="cond">anymore × any more</p>
+<ul class="ex">
+<li>I don't live there <span class="r1">anymore</span>. <span class="pt">= não… mais (tempo); britânico: any more</span></li>
+<li>Is there <span class="r2">any more</span> coffee? <span class="pt">= mais (quantidade)</span></li>
+</ul>
+<p class="cond">awhile × a while</p>
+<ul class="ex">
+<li>Stay <span class="r1">awhile</span>. <span class="pt">= por um tempo (advérbio)</span></li>
+<li>I waited for <span class="r2">a while</span>. <span class="pt">= um tempo (substantivo); depois de <i>for</i>, separado</span></li>
+</ul>
+<p class="cond">apart × a part</p>
+<ul class="ex">
+<li>They live two miles <span class="r1">apart</span>. <span class="pt">= separados, à distância</span></li>
+<li>I want to be <span class="r2">a part</span> of the team. <span class="pt">= uma parte</span></li>
+</ul>
+<p class="cond">into × in to, onto × on to</p>
+<ul class="ex">
+<li>She walked <span class="r1">into</span> the room. <span class="pt">= para dentro de</span></li>
+<li>Log <span class="r2">in to</span> your account. <span class="pt">— <i>log in</i> + <i>to</i>; muita gente escreve <i>into</i></span></li>
+<li>The cat jumped <span class="r1">onto</span> the table. <span class="pt">= para cima de</span></li>
+<li>Let's move <span class="r2">on to</span> the next topic. <span class="pt">— <i>move on</i> + <i>to</i></span></li>
+</ul>
+<p class="cond">nobody × no body, however × how ever</p>
+<ul class="ex">
+<li><span class="r1">Nobody</span> came. <span class="pt">= ninguém</span></li>
+<li><span class="r1">However</span>, it's late. <span class="pt">= porém</span></li>
+<li><span class="r2">How ever</span> did you find it? <span class="pt">= como é que…? (ênfase; raro)</span></li>
+</ul>
+
+<h3>Sempre juntos</h3>
+<table>
+<tr><td><span class="r1">cannot</span></td><td><span class="r1">nobody</span></td><td><span class="r1">everybody</span></td></tr>
+<tr><td><span class="r1">nowadays</span></td><td><span class="r1">today</span></td><td><span class="r1">tonight</span></td></tr>
+<tr><td><span class="r1">online</span></td><td><span class="r1">website</span></td><td><span class="r1">email</span></td></tr>
+<tr><td><span class="r1">whereas</span></td><td><span class="r1">nevertheless</span></td><td><span class="r1">wherever</span></td></tr>
+</table>
+<p class="cond">cannot × can not</p>
+<ul class="ex">
+<li>I <span class="r1">cannot</span> swim. <span class="pt">— a forma normal</span></li>
+<li>You <span class="r2">can not</span> only read it but also download it. <span class="pt">— separado só quando <i>not</i> pertence a outra parte da frase</span></li>
+</ul>
+<p><i>E-mail</i> e <i>web site</i> são formas antigas; hoje o normal é <i>email</i> e <i>website</i>.</p>
+
+<h3>Sempre separados</h3>
+<table>
+<tr><td><span class="r2">a lot</span></td><td><span class="r2">each other</span></td><td><span class="r2">every time</span></td></tr>
+<tr><td><span class="r2">in front of</span></td><td><span class="r2">at least</span></td><td><span class="r2">in fact</span></td></tr>
+<tr><td><span class="r2">as well</span></td><td><span class="r2">in case</span></td><td><span class="r2">thank you</span></td></tr>
+<tr><td><span class="r2">no one</span></td><td><span class="r2">high school</span></td><td><span class="r2">ice cream</span></td></tr>
+</table>
+<p class="cond">no one — britânico também: no-one</p>
+<ul class="ex">
+<li><span class="r2">No one</span> answered.</li>
+</ul>
+<p class="cond">all right — a forma padrão</p>
+<ul class="ex">
+<li>Are you <span class="r2">all right</span>? <span class="pt">— <i>alright</i> é muito comum, mas ainda é visto como informal</span></li>
+</ul>
+<p class="cond">thank you × thank-you</p>
+<ul class="ex">
+<li><span class="r2">Thank you</span> for coming. <span class="pt">— verbo: separado</span></li>
+<li>She sent a <span class="r3">thank-you</span> note. <span class="pt">— antes de substantivo: com hífen</span></li>
+</ul>
+
+<h3>Verbo separado, substantivo junto</h3>
+<p>Muitos phrasal verbs viram substantivo ou adjetivo numa palavra só (às vezes com hífen).</p>
+<table>
+<tr><th>Verbo (separado)</th><th>Substantivo (junto)</th></tr>
+<tr><td><span class="r2">log in</span></td><td><span class="r1">login</span></td></tr>
+<tr><td><span class="r2">set up</span></td><td><span class="r1">setup</span></td></tr>
+<tr><td><span class="r2">work out</span></td><td><span class="r1">workout</span></td></tr>
+<tr><td><span class="r2">back up</span></td><td><span class="r1">backup</span></td></tr>
+<tr><td><span class="r2">check out</span></td><td><span class="r1">checkout</span></td></tr>
+<tr><td><span class="r2">break down</span></td><td><span class="r1">breakdown</span></td></tr>
+<tr><td><span class="r2">take off</span></td><td><span class="r1">takeoff</span></td></tr>
+<tr><td><span class="r2">shut down</span></td><td><span class="r1">shutdown</span></td></tr>
+<tr><td><span class="r2">make up</span></td><td><span class="r1">makeup</span></td></tr>
+<tr><td><span class="r2">follow up</span></td><td><span class="r3">follow-up</span></td></tr>
+<tr><td><span class="r2">sign up</span></td><td><span class="r3">sign-up</span> <span class="pt">(ou signup)</span></td></tr>
+</table>
+<ul class="ex">
+<li>Remember to <span class="r2">back up</span> your files. A <span class="r1">backup</span> can save your work.</li>
+<li>I <span class="r2">work out</span> three times a week. Today's <span class="r1">workout</span> was hard.</li>
+<li>The plane will <span class="r2">take off</span> soon. <span class="r1">Takeoff</span> is at 9:40.</li>
+</ul>
+<p>Com <i>every day</i> × <i>everyday</i> acontece o mesmo: a forma junta é a que vem antes de um substantivo.</p>
+
+<h3>O hífen antes do substantivo</h3>
+<p class="cond">Adjetivo composto antes do substantivo — com hífen; depois do verbo — sem</p>
+<ul class="ex">
+<li>She's a <span class="r3">well-known</span> writer. <span class="ar">→</span> The writer is <span class="r2">well known</span>.</li>
+<li>I have a <span class="r3">full-time</span> job. <span class="ar">→</span> I work <span class="r2">full time</span>.</li>
+<li>An <span class="r3">up-to-date</span> map. <span class="ar">→</span> The map is <span class="r2">up to date</span>.</li>
+</ul>
+<p class="cond">Idade e medida antes do substantivo — com hífen e sem S</p>
+<ul class="ex">
+<li>A <span class="r3">ten-year-old</span> girl. <span class="ar">→</span> She is <span class="r2">ten years old</span>.</li>
+<li>A <span class="r3">two-hour</span> meeting. <span class="ar">→</span> The meeting lasted <span class="r2">two hours</span>.</li>
+</ul>
+<p class="cond">Advérbio em -⁠LY — sem hífen</p>
+<ul class="ex">
+<li>A <span class="r2">highly paid</span> job. <span class="pt">— <s>highly-paid</s></span></li>
+</ul>
+<p>Os substantivos compostos (<i>bus stop</i>, <i>toothbrush</i>, <i>mother-in-law</i>) estão na lição Compound Nouns and Adjectives (B1).</p>
+
+<h3>Os erros que até os nativos cometem</h3>
+<p>Não são questão de junto ou separado, mas confundem do mesmo jeito, porque soam iguais ou quase.</p>
+<table>
+<tr><th>Forma</th><th>Sentido</th></tr>
+<tr><td>its<br>it's</td><td>dele, dela (coisa)<br>it is, it has</td></tr>
+<tr><td>your<br>you're</td><td>seu<br>you are</td></tr>
+<tr><td>their<br>there<br>they're</td><td>deles<br>lá, há<br>they are</td></tr>
+<tr><td>whose<br>who's</td><td>de quem<br>who is, who has</td></tr>
+<tr><td>were<br>where<br>we're</td><td>eram, estavam<br>onde<br>we are</td></tr>
+<tr><td>to<br>too<br>two</td><td>para<br>também, demais<br>dois</td></tr>
+<tr><td>than<br>then</td><td>do que<br>então, depois</td></tr>
+<tr><td>lose<br>loose</td><td>perder<br>frouxo, solto</td></tr>
+<tr><td>affect<br>effect</td><td>afetar (verbo)<br>efeito (substantivo)</td></tr>
+<tr><td>accept<br>except</td><td>aceitar<br>exceto</td></tr>
+</table>
+<ul class="ex">
+<li>The dog wagged <span class="r1">its</span> tail. <span class="r1">It's</span> late.</li>
+<li><span class="r1">Their</span> house is over <span class="r1">there</span>. <span class="r1">They're</span> home.</li>
+<li>She's taller <span class="r1">than</span> me. We had dinner, and <span class="r1">then</span> we left.</li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem o tempo todo em redes sociais e mensagens. Entenda, mas não use em textos formais.</p>
+<p class="cond">Juntas por engano</p>
+<ul class="ex">
+<li>alot, eachother, infact, aswell, incase, noone, everytime <span class="pt">— padrão: a lot, each other, in fact, as well, in case, no one, every time</span></li>
+<li>I go to the gym everyday. <span class="pt">— padrão: every day</span></li>
+</ul>
+<p class="cond">Formas da fala escritas numa palavra só</p>
+<ul class="ex">
+<li>gonna, wanna, gotta, kinda, lemme, dunno <span class="pt">— padrão: going to, want to, have got to, kind of, let me, don't know</span></li>
+</ul>
+<p class="cond">ANYMORE na afirmativa = hoje em dia — dialetal (meio-oeste dos EUA)</p>
+<ul class="ex">
+<li>Everything is so expensive anymore. <span class="pt">— padrão: Everything is so expensive nowadays.</span></li>
+</ul>
+<p class="cond">Trocas por som</p>
+<ul class="ex">
+<li>Your welcome. <span class="pt">— padrão: You're welcome.</span></li>
+<li>I should of called. <span class="pt">— padrão: should have (should've)</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Todo dia" são duas palavras.</b><br>✓ I study English every day.<br><span class="no">✗ <s>I study English everyday.</s></span></li>
+<li><b>A LOT são sempre duas palavras.</b><br>✓ Thanks a lot.<br><span class="no">✗ <s>Thanks alot.</s></span></li>
+<li><b>"Talvez" é MAYBE; "pode ser" é MAY BE.</b><br>✓ Maybe she's busy. She may be busy.<br><span class="no">✗ <s>She maybe busy.</s> <s>May be she's busy.</s></span></li>
+<li><b>"Uns aos outros" é EACH OTHER, separado.</b><br>✓ They love each other.<br><span class="no">✗ <s>They love eachother.</s></span></li>
+<li><b>"Na frente de" é IN FRONT OF, separado.</b><br>✓ I'm in front of the bank.<br><span class="no">✗ <s>I'm infront of the bank.</s></span></li>
+<li><b>ANYMORE só na negativa ou em pergunta.</b><br>✓ I don't smoke anymore.<br><span class="no">✗ <s>I smoke anymore.</s></span></li>
+<li><b>Com idade antes do substantivo, hífen e sem S.</b><br>✓ a five-year-old boy<br><span class="no">✗ <s>a five-years-old boy</s> <s>a five years old boy</s></span></li>
+<li><b>"Separado" é APART; "uma parte" é A PART.</b><br>✓ We live apart. I'm a part of the group.<br><span class="no">✗ <s>I'm apart of the group.</s></span></li>
+<li><b>THANK YOU, separado, quando é agradecimento.</b><br>✓ Thank you!<br><span class="no">✗ <s>Thankyou!</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>One word or two changes the meaning</h2>
-    <table>
-      <tr><th>One word</th><th>Two words</th></tr>
-      <tr><td><b>everyday</b> = ordinary (adjective): everyday clothes</td><td><b>every day</b> = each day: I work every day.</td></tr>
-      <tr><td><b>maybe</b> = perhaps: Maybe it'll rain.</td><td><b>may be</b> = might be (verb): It may be cold.</td></tr>
-      <tr><td><b>anyone</b> = any person</td><td><b>any one</b> = any single one (of a group)</td></tr>
-      <tr><td><b>everyone</b> = all the people</td><td><b>every one</b> = each one (of a group)</td></tr>
-      <tr><td><b>already</b> = before now</td><td><b>all ready</b> = all prepared</td></tr>
-      <tr><td><b>altogether</b> = in total, completely</td><td><b>all together</b> = all in one group</td></tr>
-      <tr><td><b>sometime</b> = at some point</td><td><b>some time</b> = a period of time</td></tr>
-      <tr><td><b>anyway</b> = in any case</td><td><b>any way</b> = any method</td></tr>
-      <tr><td><b>into</b> = movement inside</td><td><b>in to</b>: Log in to your account.</td></tr>
-    </table>
-    <p class="note"><b>sometimes</b> = occasionally. Tip for <i>everyday</i>: if you can replace it with <i>each day</i>, it's two words.</p>
-    <h3>Always one word or always two</h3>
-    <ul>
-      <li>One word: <b>cannot</b><br>nobody<br>online<br>website<br>email</li>
-      <li>Two words: <b>a lot</b> (<s>alot</s>)<br><b>each other</b><br><b>in front</b><br><b>at least</b><br><b>all right</b> (<i>alright</i> is informal)</li>
-    </ul>
-    <h3>Verb apart, noun together</h3>
-    <p>log in → a login<br>set up → a setup<br>work out → a workout<br>back up → a backup<br>check out → a checkout</p>
-    <h3>Mistakes even native speakers make</h3>
-    <table>
-      <tr><th>Form</th><th>Meaning</th></tr>
-      <tr><td><b>its</b><br><b>it's</b></td><td>belonging to it<br>it is</td></tr>
-      <tr><td><b>your</b><br><b>you're</b></td><td>belonging to you<br>you are</td></tr>
-      <tr><td><b>their</b><br><b>there</b><br><b>they're</b></td><td>belonging to them<br>in that place<br>they are</td></tr>
-      <tr><td><b>whose</b><br><b>who's</b></td><td>belonging to whom<br>who is</td></tr>
-      <tr><td><b>than</b><br><b>then</b></td><td>comparison<br>next, at that time</td></tr>
-      <tr><td><b>lose</b><br><b>loose</b></td><td>not find<br>not tight</td></tr>
-      <tr><td><b>affect</b><br><b>effect</b></td><td>verb<br>noun</td></tr>
-    </table>`
+<div class="kit">
+<h2>One Word or Two?</h2>
+<p class="gist">Many words sound the same written as one word or two, but the meaning and the part of speech change. <br>I work out <span class="r2">every day</span>. My <span class="r1">everyday</span> routine is simple.</p>
+<div class="legend"><span class="r1">one word</span><span class="r2">two words</span><span class="r3">hyphenated</span></div>
+<div class="formula"><span class="r1">everyday</span><i>≠</i><span class="r2">every day</span></div>
+
+<h3>Pairs that change meaning</h3>
+<p class="cond">everyday × every day</p>
+<ul class="ex">
+<li><span class="r1">everyday</span> = ordinary, of daily life (adjective): <span class="r1">everyday</span> clothes, <span class="r1">everyday</span> English</li>
+<li><span class="r2">every day</span> = each day: I work <span class="r2">every day</span>.</li>
+</ul>
+<p>Test: if you can replace it with <i>each day</i>, it's two words.</p>
+<p class="cond">maybe × may be</p>
+<ul class="ex">
+<li><span class="r1">Maybe</span> it'll rain. <span class="pt">= perhaps (adverb)</span></li>
+<li>It <span class="r2">may be</span> cold tonight. <span class="pt">= might be (verb)</span></li>
+</ul>
+<p>Test: if you can replace it with <i>perhaps</i>, it's one word; if you can replace it with <i>might be</i>, it's two.</p>
+<p class="cond">everyone × every one, anyone × any one</p>
+<ul class="ex">
+<li><span class="r1">Everyone</span> is here. <span class="pt">= all the people</span></li>
+<li><span class="r2">Every one</span> of the cookies was eaten. <span class="pt">= each one in a group; almost always with <i>of</i></span></li>
+<li><span class="r1">Anyone</span> can learn. <span class="pt">= any person</span></li>
+<li>Pick <span class="r2">any one</span> of these books. <span class="pt">= any single one in the group</span></li>
+</ul>
+<p class="cond">already × all ready</p>
+<ul class="ex">
+<li>I've <span class="r1">already</span> eaten. <span class="pt">— time</span></li>
+<li>We're <span class="r2">all ready</span>. <span class="pt">= all of us are ready</span></li>
+</ul>
+<p class="cond">altogether × all together</p>
+<ul class="ex">
+<li>It's <span class="r1">altogether</span> different. <span class="pt">= completely</span></li>
+<li>That's $40 <span class="r1">altogether</span>. <span class="pt">= in total</span></li>
+<li>Let's sing <span class="r2">all together</span>. <span class="pt">= everyone at the same time</span></li>
+</ul>
+<p class="cond">sometime × some time × sometimes</p>
+<ul class="ex">
+<li>Let's meet <span class="r1">sometime</span>. <span class="pt">= at some point</span></li>
+<li>I need <span class="r2">some time</span>. <span class="pt">= an amount of time</span></li>
+<li>I <span class="r1">sometimes</span> cook. <span class="pt">= occasionally</span></li>
+</ul>
+<p class="cond">someday × some day</p>
+<ul class="ex">
+<li><span class="r1">Someday</span> I'll visit Japan. <span class="pt">= one day in the future</span></li>
+<li>Choose <span class="r2">some day</span> next week. <span class="pt">= any day of the week</span></li>
+</ul>
+<p class="cond">anyway × any way</p>
+<ul class="ex">
+<li><span class="r1">Anyway</span>, let's go. <span class="pt">= in any case</span></li>
+<li>Is there <span class="r2">any way</span> to fix it? <span class="pt">= any method</span></li>
+</ul>
+<p class="cond">anytime × any time</p>
+<ul class="ex">
+<li>Call me <span class="r1">anytime</span>. <span class="pt">= whenever you want; more American</span></li>
+<li>Do you have <span class="r2">any time</span> tomorrow? <span class="pt">= any free time</span></li>
+<li>You can cancel at <span class="r2">any time</span>. <span class="pt">— after <i>at</i>, always two words</span></li>
+</ul>
+<p class="cond">anymore × any more</p>
+<ul class="ex">
+<li>I don't live there <span class="r1">anymore</span>. <span class="pt">= no longer (time); British: any more</span></li>
+<li>Is there <span class="r2">any more</span> coffee? <span class="pt">= more (quantity)</span></li>
+</ul>
+<p class="cond">awhile × a while</p>
+<ul class="ex">
+<li>Stay <span class="r1">awhile</span>. <span class="pt">= for a short time (adverb)</span></li>
+<li>I waited for <span class="r2">a while</span>. <span class="pt">= a period of time (noun); after <i>for</i>, two words</span></li>
+</ul>
+<p class="cond">apart × a part</p>
+<ul class="ex">
+<li>They live two miles <span class="r1">apart</span>. <span class="pt">= separated by a distance</span></li>
+<li>I want to be <span class="r2">a part</span> of the team. <span class="pt">= one piece of something</span></li>
+</ul>
+<p class="cond">into × in to, onto × on to</p>
+<ul class="ex">
+<li>She walked <span class="r1">into</span> the room. <span class="pt">— movement inside</span></li>
+<li>Log <span class="r2">in to</span> your account. <span class="pt">— <i>log in</i> + <i>to</i>; many people write <i>into</i></span></li>
+<li>The cat jumped <span class="r1">onto</span> the table. <span class="pt">— movement to a surface</span></li>
+<li>Let's move <span class="r2">on to</span> the next topic. <span class="pt">— <i>move on</i> + <i>to</i></span></li>
+</ul>
+<p class="cond">nobody × no body, however × how ever</p>
+<ul class="ex">
+<li><span class="r1">Nobody</span> came. <span class="pt">= no person</span></li>
+<li><span class="r1">However</span>, it's late. <span class="pt">— contrast</span></li>
+<li><span class="r2">How ever</span> did you find it? <span class="pt">— emphatic "how"; rare</span></li>
+</ul>
+
+<h3>Always one word</h3>
+<table>
+<tr><td><span class="r1">cannot</span></td><td><span class="r1">nobody</span></td><td><span class="r1">everybody</span></td></tr>
+<tr><td><span class="r1">nowadays</span></td><td><span class="r1">today</span></td><td><span class="r1">tonight</span></td></tr>
+<tr><td><span class="r1">online</span></td><td><span class="r1">website</span></td><td><span class="r1">email</span></td></tr>
+<tr><td><span class="r1">whereas</span></td><td><span class="r1">nevertheless</span></td><td><span class="r1">wherever</span></td></tr>
+</table>
+<p class="cond">cannot × can not</p>
+<ul class="ex">
+<li>I <span class="r1">cannot</span> swim. <span class="pt">— the normal form</span></li>
+<li>You <span class="r2">can not</span> only read it but also download it. <span class="pt">— two words only when <i>not</i> belongs to another part of the sentence</span></li>
+</ul>
+<p><i>E-mail</i> and <i>web site</i> are older forms; today <i>email</i> and <i>website</i> are normal.</p>
+
+<h3>Always two words</h3>
+<table>
+<tr><td><span class="r2">a lot</span></td><td><span class="r2">each other</span></td><td><span class="r2">every time</span></td></tr>
+<tr><td><span class="r2">in front of</span></td><td><span class="r2">at least</span></td><td><span class="r2">in fact</span></td></tr>
+<tr><td><span class="r2">as well</span></td><td><span class="r2">in case</span></td><td><span class="r2">thank you</span></td></tr>
+<tr><td><span class="r2">no one</span></td><td><span class="r2">high school</span></td><td><span class="r2">ice cream</span></td></tr>
+</table>
+<p class="cond">no one — British also: no-one</p>
+<ul class="ex">
+<li><span class="r2">No one</span> answered.</li>
+</ul>
+<p class="cond">all right — the standard form</p>
+<ul class="ex">
+<li>Are you <span class="r2">all right</span>? <span class="pt">— <i>alright</i> is very common, but still seen as informal</span></li>
+</ul>
+<p class="cond">thank you × thank-you</p>
+<ul class="ex">
+<li><span class="r2">Thank you</span> for coming. <span class="pt">— verb: two words</span></li>
+<li>She sent a <span class="r3">thank-you</span> note. <span class="pt">— before a noun: hyphenated</span></li>
+</ul>
+
+<h3>Verb in two words, noun in one</h3>
+<p>Many phrasal verbs become a noun or adjective in one word (sometimes hyphenated).</p>
+<table>
+<tr><th>Verb (two words)</th><th>Noun (one word)</th></tr>
+<tr><td><span class="r2">log in</span></td><td><span class="r1">login</span></td></tr>
+<tr><td><span class="r2">set up</span></td><td><span class="r1">setup</span></td></tr>
+<tr><td><span class="r2">work out</span></td><td><span class="r1">workout</span></td></tr>
+<tr><td><span class="r2">back up</span></td><td><span class="r1">backup</span></td></tr>
+<tr><td><span class="r2">check out</span></td><td><span class="r1">checkout</span></td></tr>
+<tr><td><span class="r2">break down</span></td><td><span class="r1">breakdown</span></td></tr>
+<tr><td><span class="r2">take off</span></td><td><span class="r1">takeoff</span></td></tr>
+<tr><td><span class="r2">shut down</span></td><td><span class="r1">shutdown</span></td></tr>
+<tr><td><span class="r2">make up</span></td><td><span class="r1">makeup</span></td></tr>
+<tr><td><span class="r2">follow up</span></td><td><span class="r3">follow-up</span></td></tr>
+<tr><td><span class="r2">sign up</span></td><td><span class="r3">sign-up</span> <span class="pt">(or signup)</span></td></tr>
+</table>
+<ul class="ex">
+<li>Remember to <span class="r2">back up</span> your files. A <span class="r1">backup</span> can save your work.</li>
+<li>I <span class="r2">work out</span> three times a week. Today's <span class="r1">workout</span> was hard.</li>
+<li>The plane will <span class="r2">take off</span> soon. <span class="r1">Takeoff</span> is at 9:40.</li>
+</ul>
+<p>The same happens with <i>every day</i> × <i>everyday</i>: the one-word form is the one that comes before a noun.</p>
+
+<h3>The hyphen before a noun</h3>
+<p class="cond">Compound adjective before the noun — hyphenated; after the verb — no hyphen</p>
+<ul class="ex">
+<li>She's a <span class="r3">well-known</span> writer. <span class="ar">→</span> The writer is <span class="r2">well known</span>.</li>
+<li>I have a <span class="r3">full-time</span> job. <span class="ar">→</span> I work <span class="r2">full time</span>.</li>
+<li>An <span class="r3">up-to-date</span> map. <span class="ar">→</span> The map is <span class="r2">up to date</span>.</li>
+</ul>
+<p class="cond">Age and measurements before the noun — hyphenated, no S</p>
+<ul class="ex">
+<li>A <span class="r3">ten-year-old</span> girl. <span class="ar">→</span> She is <span class="r2">ten years old</span>.</li>
+<li>A <span class="r3">two-hour</span> meeting. <span class="ar">→</span> The meeting lasted <span class="r2">two hours</span>.</li>
+</ul>
+<p class="cond">Adverb ending in -⁠LY — no hyphen</p>
+<ul class="ex">
+<li>A <span class="r2">highly paid</span> job. <span class="pt">— <s>highly-paid</s></span></li>
+</ul>
+<p>Compound nouns (<i>bus stop</i>, <i>toothbrush</i>, <i>mother-in-law</i>) are in the lesson Compound Nouns and Adjectives (B1).</p>
+
+<h3>Mistakes even native speakers make</h3>
+<p>These are not about one word or two, but they get mixed up the same way, because they sound the same or almost.</p>
+<table>
+<tr><th>Form</th><th>Meaning</th></tr>
+<tr><td>its<br>it's</td><td>belonging to it<br>it is, it has</td></tr>
+<tr><td>your<br>you're</td><td>belonging to you<br>you are</td></tr>
+<tr><td>their<br>there<br>they're</td><td>belonging to them<br>in that place<br>they are</td></tr>
+<tr><td>whose<br>who's</td><td>belonging to whom<br>who is, who has</td></tr>
+<tr><td>were<br>where<br>we're</td><td>past of are<br>in what place<br>we are</td></tr>
+<tr><td>to<br>too<br>two</td><td>preposition<br>also, excessively<br>the number 2</td></tr>
+<tr><td>than<br>then</td><td>comparison<br>next, at that time</td></tr>
+<tr><td>lose<br>loose</td><td>stop having<br>not tight</td></tr>
+<tr><td>affect<br>effect</td><td>verb<br>noun (result)</td></tr>
+<tr><td>accept<br>except</td><td>agree to take<br>but, apart from</td></tr>
+</table>
+<ul class="ex">
+<li>The dog wagged <span class="r1">its</span> tail. <span class="r1">It's</span> late.</li>
+<li><span class="r1">Their</span> house is over <span class="r1">there</span>. <span class="r1">They're</span> home.</li>
+<li>She's taller <span class="r1">than</span> me. We had dinner, and <span class="r1">then</span> we left.</li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms appear all the time on social media and in text messages. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Joined by mistake</p>
+<ul class="ex">
+<li>alot, eachother, infact, aswell, incase, noone, everytime <span class="pt">— standard: a lot, each other, in fact, as well, in case, no one, every time</span></li>
+<li>I go to the gym everyday. <span class="pt">— standard: every day</span></li>
+</ul>
+<p class="cond">Spoken forms written as one word</p>
+<ul class="ex">
+<li>gonna, wanna, gotta, kinda, lemme, dunno <span class="pt">— standard: going to, want to, have got to, kind of, let me, don't know</span></li>
+</ul>
+<p class="cond">Positive ANYMORE = nowadays — dialectal (US Midwest)</p>
+<ul class="ex">
+<li>Everything is so expensive anymore. <span class="pt">— standard: Everything is so expensive nowadays.</span></li>
+</ul>
+<p class="cond">Sound-alike swaps</p>
+<ul class="ex">
+<li>Your welcome. <span class="pt">— standard: You're welcome.</span></li>
+<li>I should of called. <span class="pt">— standard: should have (should've)</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Each day" is two words.</b><br>✓ I study English every day.<br><span class="no">✗ <s>I study English everyday.</s></span></li>
+<li><b>A LOT is always two words.</b><br>✓ Thanks a lot.<br><span class="no">✗ <s>Thanks alot.</s></span></li>
+<li><b>"Perhaps" is MAYBE; "might be" is MAY BE.</b><br>✓ Maybe she's busy. She may be busy.<br><span class="no">✗ <s>She maybe busy.</s> <s>May be she's busy.</s></span></li>
+<li><b>EACH OTHER is two words.</b><br>✓ They love each other.<br><span class="no">✗ <s>They love eachother.</s></span></li>
+<li><b>IN FRONT OF is three words.</b><br>✓ I'm in front of the bank.<br><span class="no">✗ <s>I'm infront of the bank.</s></span></li>
+<li><b>ANYMORE only in negatives or questions.</b><br>✓ I don't smoke anymore.<br><span class="no">✗ <s>I smoke anymore.</s></span></li>
+<li><b>With age before a noun, hyphens and no S.</b><br>✓ a five-year-old boy<br><span class="no">✗ <s>a five-years-old boy</s> <s>a five years old boy</s></span></li>
+<li><b>"Separated" is APART; "one piece" is A PART.</b><br>✓ We live apart. I'm a part of the group.<br><span class="no">✗ <s>I'm apart of the group.</s></span></li>
+<li><b>THANK YOU is two words when you thank someone.</b><br>✓ Thank you!<br><span class="no">✗ <s>Thankyou!</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
