@@ -49,7 +49,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 45 | `compounds` — Compound Nouns and Adjectives | B1 | feito (661fc50) | feito |
 | 48 | `either-neither-both` — Either, Neither, Both | B1 | feito (37e452f) | feito |
 | 49 | `every-each-all` — Every, Each, All, Whole | B1 | feito (2ba2d1b) | feito |
-| 52 | `like` — Like, Look Like, As | B1 | em andamento (2026-12-21T23:03Z) | — |
+| 52 | `like` — Like, Look Like, As | B1 | feito (1c3f336) | feito |
 | 55 | `ing-after-prepositions` — -ING After Prepositions | B1 | em andamento (2026-12-21T23:03Z) | — |
 | 57 | `make-let-allow` — Make, Let, Allow (and Make × Do) | B1 | em andamento (2026-12-21T23:03Z) | — |
 | 59 | `phrasal-verbs` — Phrasal Verbs | B1 | em andamento (2026-12-21T23:03Z) | — |
