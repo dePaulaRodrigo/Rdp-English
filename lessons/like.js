@@ -5,89 +5,455 @@ addLesson({
   tags:["like","look like","look alike","what is he like","seem","sounds like","feel like","like vs as","unlike","likely","family resemblance"],
   explanation:{
 pt:`
-    <h2>LIKE como preposição = como, parecido com</h2>
-    <ul>
-      <li>Living in São Paulo is like living in New York.</li>
-      <li>She sings like a professional.</li>
-    </ul>
-    <h3>LOOK × LOOK LIKE</h3>
-    <ul>
-      <li><b>look + adjetivo</b> = parecer: She looks tired.</li>
-      <li><b>look like + substantivo</b> = parecer com: You look like your mother.</li>
-      <li><b>look like + frase</b>: It looks like it's going to rain.</li>
-      <li><b>look alike</b> = ser parecidos: My sister and I look alike.</li>
-    </ul>
-    <h3>Três perguntas diferentes</h3>
-    <table>
-      <tr><th>Pergunta</th><th>Sobre</th><th>Resposta</th></tr>
-      <tr><td>What does he <b>like</b>?</td><td>gostos</td><td>He likes soccer.</td></tr>
-      <tr><td>What does he <b>look like</b>?</td><td>aparência</td><td>He's tall, with curly hair.</td></tr>
-      <tr><td>What is he <b>like</b>?</td><td>personalidade</td><td>He's funny and kind.</td></tr>
-    </table>
-    <h3>Os verbos dos sentidos</h3>
-    <table>
-      <tr><th>+ adjetivo</th><th>+ like + substantivo</th></tr>
-      <tr><td>It sounds great.</td><td>It sounds like a plan.</td></tr>
-      <tr><td>It tastes sweet.</td><td>It tastes like chicken.</td></tr>
-      <tr><td>It smells good.</td><td>It smells like coffee.</td></tr>
-      <tr><td>She seems happy.</td><td>It seems like a good idea.</td></tr>
-    </table>
-    <h3>FEEL LIKE = estar com vontade de</h3>
-    <p>I feel like pizza.<br>I don't feel like <b>going</b> out. (com -ING)</p>
-    <h3>LIKE × AS</h3>
-    <ul>
-      <li><b>like</b> = parecido com: She works like a machine. (não é máquina)</li>
-      <li><b>as</b> = na função de: She works as a nurse. (ela é enfermeira)</li>
-      <li><b>As</b> I said (formal)<br><b>Like</b> I said (informal)</li>
-    </ul>
-    <h3>A família de LIKE</h3>
-    <ul>
-      <li><b>unlike</b> = ao contrário de: Unlike Portuguese, English nouns have no gender.</li>
-      <li><b>likely</b> = provável (falso amigo!): It's likely to rain.</li>
-      <li><b>dislike</b> = não gostar</li>
-    </ul>`,
+<div class="kit">
+<h2>Like, Look Like, As</h2>
+<p class="gist"><b>like</b> = como, parecido com (comparação); <b>as</b> = como, na função de (o que a pessoa ou coisa é).<br><b>look</b> + adjetivo; <b>look like</b> + substantivo ou oração.</p>
+<div class="legend"><span class="r2">look, sound, seem…</span><span class="r4">like, as</span><span class="r1">adjetivo</span><span class="r3">substantivo ou oração</span></div>
+<div class="formula"><span class="r2">look</span><i>+</i><span class="r1">adjetivo</span></div>
+<div class="formula"><span class="r2">look</span><i>+</i><span class="r4">like</span><i>+</i><span class="r3">substantivo ou oração</span></div>
+
+<h3>Like como preposição — como, parecido com</h3>
+<ul class="ex">
+<li>She sings <span class="r4">like</span> <span class="r3">a professional</span>. <span class="pt">— não é profissional, mas canta como uma</span></li>
+<li>Living in São Paulo is <span class="r4">like</span> <span class="r3">living in New York</span>.</li>
+<li>I would never eat animals <span class="r4">like</span> <span class="r3">bats</span>. <span class="pt">— exemplos: como, tais como</span></li>
+<li>He's <span class="r4">like</span> <span class="r3">a brother</span> to me.</li>
+</ul>
+<p class="cond">Like this, like that — assim, desse jeito</p>
+<ul class="ex">
+<li>Do it <span class="r4">like this</span>. <span class="pt">= faça assim</span></li>
+<li>Don't talk to me <span class="r4">like that</span>!</li>
+</ul>
+<p class="cond">Just like, a lot like, nothing like</p>
+<ul class="ex">
+<li>You're <span class="r4">just like</span> your father. <span class="pt">= igualzinho</span></li>
+<li>The movie is <span class="r4">nothing like</span> the book. <span class="pt">= não tem nada a ver com</span></li>
+</ul>
+
+<h3>Look × look like</h3>
+<p class="cond">Look + adjetivo — parecer, ter cara de</p>
+<ul class="ex">
+<li>She <span class="r2">looks</span> <span class="r1">tired</span>.</li>
+<li>The movie <span class="r2">looks</span> <span class="r1">good</span>. <span class="pt">— pelo trailer</span></li>
+</ul>
+<p class="cond">Look like + substantivo — parecer com</p>
+<ul class="ex">
+<li>You <span class="r2">look</span> <span class="r4">like</span> <span class="r3">your mother</span>.</li>
+<li>That cloud <span class="r2">looks</span> <span class="r4">like</span> <span class="r3">a dog</span>.</li>
+</ul>
+<p class="cond">Look like + oração — parece que</p>
+<ul class="ex">
+<li>It <span class="r2">looks</span> <span class="r4">like</span> <span class="r3">it's going to rain</span>.</li>
+<li>She <span class="r2">looks</span> <span class="r4">like</span> <span class="r3">she hasn't slept</span>.</li>
+</ul>
+<p class="cond">Look as if, look as though — o mesmo, mais formal</p>
+<ul class="ex">
+<li>It <span class="r2">looks</span> <span class="r4">as if</span> <span class="r3">it's going to rain</span>.</li>
+</ul>
+<p class="cond">Look alike — ser parecidos (sem objeto)</p>
+<ul class="ex">
+<li>My sister and I <span class="r2">look</span> <span class="r4">alike</span>. <span class="pt">— não <s>look like</s> no fim</span></li>
+</ul>
+
+<h3>Os verbos dos sentidos</h3>
+<p>Como <i>look</i>, os verbos dos sentidos pedem adjetivo sozinhos e <i>like</i> antes de substantivo ou oração.</p>
+<table>
+<tr><th>+ adjetivo</th><th>+ like + substantivo</th></tr>
+<tr><td>It <span class="r2">sounds</span> <span class="r1">great</span>.</td><td>It <span class="r2">sounds</span> <span class="r4">like</span> <span class="r3">a plan</span>.</td></tr>
+<tr><td>It <span class="r2">tastes</span> <span class="r1">sweet</span>.</td><td>It <span class="r2">tastes</span> <span class="r4">like</span> <span class="r3">chicken</span>.</td></tr>
+<tr><td>It <span class="r2">smells</span> <span class="r1">good</span>.</td><td>It <span class="r2">smells</span> <span class="r4">like</span> <span class="r3">coffee</span>.</td></tr>
+<tr><td>It <span class="r2">feels</span> <span class="r1">soft</span>.</td><td>It <span class="r2">feels</span> <span class="r4">like</span> <span class="r3">silk</span>.</td></tr>
+</table>
+<ul class="ex">
+<li>It <span class="r2">sounds</span> <span class="r4">like</span> <span class="r3">you had a great time</span>. <span class="pt">= pelo que você conta…</span></li>
+</ul>
+<p>O verbo de sentido pede <b>adjetivo</b>, não advérbio: <i>It smells good</i>, não <s>It smells well</s>.</p>
+
+<h3>Seem — parecer, em geral</h3>
+<p><i>Look</i> fala da aparência; <i>seem</i> é impressão de modo geral.</p>
+<ul class="ex">
+<li>She <span class="r2">seems</span> <span class="r1">happy</span>.</li>
+<li>He <span class="r2">seems</span> to know the answer.</li>
+<li>It <span class="r2">seems</span> <span class="r4">like</span> <span class="r3">a good idea</span>.</li>
+<li>It <span class="r2">seems</span> (that) we're lost. <span class="pt">= parece que</span></li>
+</ul>
+<p class="cond">Appear — parecer, mais formal</p>
+<ul class="ex">
+<li>The system <span class="r2">appears</span> to be down.</li>
+</ul>
+
+<h3>Três perguntas diferentes</h3>
+<table>
+<tr><th>Pergunta</th><th>Sobre</th><th>Resposta</th></tr>
+<tr><td>What does he like?</td><td>gostos</td><td>He likes soccer.</td></tr>
+<tr><td>What does he look like?</td><td>aparência</td><td>He's tall, with curly hair.</td></tr>
+<tr><td>What is he like?</td><td>personalidade</td><td>He's funny and kind.</td></tr>
+</table>
+<p class="cond">What's … like? — como é, como está</p>
+<ul class="ex">
+<li>What's the weather <span class="r4">like</span>? <span class="pt">= como está o tempo?</span></li>
+<li>What's your new job <span class="r4">like</span>? <span class="pt">= como é o trabalho novo?</span></li>
+<li>What was the trip <span class="r4">like</span>?</li>
+</ul>
+<p class="cond">How is he? — saúde, estado</p>
+<ul class="ex">
+<li>How is your mother? — She's better, thanks. <span class="pt">= como ela está?</span></li>
+</ul>
+
+<h3>Like, o verbo — gostar</h3>
+<p class="cond">Like + substantivo, -⁠ING ou TO</p>
+<ul class="ex">
+<li>I <span class="r4">like</span> pizza.</li>
+<li>I <span class="r4">like</span> cooking. <span class="pt">— ou I like to cook; mais na lição Verb Patterns: To or -⁠ING? (A2)</span></li>
+<li>I <span class="r4">like</span> it very much. <span class="pt">— não <s>I like very much it</s></span></li>
+</ul>
+<p class="cond">Would like — querer, educado</p>
+<ul class="ex">
+<li>I'd <span class="r4">like</span> a coffee, please. <span class="pt">= eu queria um café</span></li>
+<li>Would you <span class="r4">like</span> to come? <span class="pt">— convite</span></li>
+</ul>
+<p class="cond">If you like — se quiser</p>
+<ul class="ex">
+<li>We can eat out, <span class="r4">if you like</span>.</li>
+</ul>
+
+<h3>Feel like</h3>
+<p class="cond">Feel like + substantivo ou -⁠ING — estar com vontade de</p>
+<ul class="ex">
+<li>I <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">pizza</span> tonight.</li>
+<li>I don't <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">going</span> out. <span class="pt">— com -⁠ING, não <s>feel like to go</s></span></li>
+</ul>
+<p class="cond">Feel like + substantivo — sentir-se como</p>
+<ul class="ex">
+<li>I <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">an idiot</span>.</li>
+</ul>
+<p class="cond">Feel like + oração — ter a impressão de que, achar que</p>
+<ul class="ex">
+<li>I <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">nobody listens to me</span>.</li>
+<li>It <span class="r2">feels</span> <span class="r4">like</span> <span class="r3">yesterday</span>. <span class="pt">= parece que foi ontem</span></li>
+</ul>
+
+<h3>Like × as</h3>
+<table>
+<tr><th>Like</th><th>As</th></tr>
+<tr><td>parecido com, do jeito de<br><span class="pt">She works like a machine.</span></td><td>na função de, sendo<br><span class="pt">She works as a nurse.</span></td></tr>
+<tr><td>não é aquilo</td><td>é aquilo</td></tr>
+</table>
+<ul class="ex">
+<li>He talks <span class="r4">like</span> a lawyer. <span class="pt">— não é advogado</span></li>
+<li>He works <span class="r4">as</span> a lawyer. <span class="pt">— é advogado</span></li>
+<li>I used my phone <span class="r4">as</span> a flashlight. <span class="pt">— função</span></li>
+<li>Ada Lovelace worked <span class="r4">as</span> a translator on an article about Babbage's machine, but she wrote <span class="r4">like</span> an inventor: her notes were about three times longer than the article.</li>
+</ul>
+<p class="cond">As a child — quando eu era criança</p>
+<ul class="ex">
+<li><span class="r4">As</span> a child, I lived in Bahia. <span class="pt">— não <s>like a child</s></span></li>
+<li>Stop acting <span class="r4">like</span> a child! <span class="pt">— comparação: como se fosse criança</span></li>
+</ul>
+<p class="cond">As + oração — como, do jeito que</p>
+<ul class="ex">
+<li><span class="r4">As</span> I said, the meeting is at ten.</li>
+<li>Do <span class="r4">as</span> I say. <span class="pt">= faça o que eu digo</span></li>
+<li><span class="r4">As</span> you know, …; <span class="r4">as</span> usual; <span class="r4">as</span> expected</li>
+</ul>
+<p>Na fala, <i>like</i> + oração é muito comum: <i>Like I said</i>, <i>It looks like it's going to rain</i>. Na escrita formal, prefira <i>as</i> e <i>as if</i>.</p>
+<p class="cond">As if, as though — como se</p>
+<ul class="ex">
+<li>He talks <span class="r4">as if</span> he knew everything. <span class="pt">— formal: past simple ou were para o irreal</span></li>
+<li>She acted <span class="r4">like</span> nothing happened. <span class="pt">— informal</span></li>
+</ul>
+<p class="cond">As … as, the same as — comparação</p>
+<ul class="ex">
+<li>She's <span class="r4">as</span> tall <span class="r4">as</span> her brother. <span class="pt">— mais na lição Comparatives and Superlatives (A2)</span></li>
+<li>My phone is <span class="r4">the same as</span> yours. <span class="pt">— não <s>the same like</s></span></li>
+</ul>
+<p class="cond">Such as × like — para exemplos</p>
+<ul class="ex">
+<li>fruits <span class="r4">such as</span> mango and papaya <span class="pt">— mais formal</span></li>
+<li>fruits <span class="r4">like</span> mango and papaya <span class="pt">— comum na fala</span></li>
+</ul>
+
+<h3>A família de like</h3>
+<table>
+<tr><th>Palavra</th><th>Sentido</th></tr>
+<tr><td>alike</td><td>parecidos (depois do verbo)<br><span class="pt">The twins look alike.</span></td></tr>
+<tr><td>unlike</td><td>ao contrário de, diferente de<br><span class="pt">Unlike Portuguese, English nouns have no gender.</span></td></tr>
+<tr><td>dislike</td><td>não gostar<br><span class="pt">I dislike crowds.</span></td></tr>
+<tr><td>likely</td><td>provável — falso amigo<br><span class="pt">It's likely to rain. = Provavelmente vai chover.</span></td></tr>
+<tr><td>likewise</td><td>igualmente, o mesmo<br><span class="pt">Nice to meet you. — Likewise.</span></td></tr>
+<tr><td>lookalike</td><td>sósia</td></tr>
+<tr><td>-like</td><td>que lembra, como<br><span class="pt">childlike, businesslike, lifelike</span></td></tr>
+<tr><td>a like, likes</td><td>curtida, curtidas<br><span class="pt">The post got 2,000 likes.</span></td></tr>
+</table>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. São comuns, mas informais: evite em situações profissionais.</p>
+<p class="cond">Like como muleta — tipo</p>
+<ul class="ex">
+<li>It was, <span class="r4">like</span>, really expensive.</li>
+</ul>
+<p class="cond">Like = mais ou menos, uns</p>
+<ul class="ex">
+<li>It took <span class="r4">like</span> two hours. <span class="pt">— padrão: about two hours</span></li>
+<li>There were <span class="r4">something like</span> 200 people. <span class="pt">— neutro, aceito em qualquer registro</span></li>
+</ul>
+<p class="cond">Be like — para citar alguém</p>
+<ul class="ex">
+<li>And she was <span class="r4">like</span>, "No way!" <span class="pt">= e ela disse, e ela reagiu assim</span></li>
+<li>I'm <span class="r4">like</span>, "Seriously?"</li>
+</ul>
+<p class="cond">It's not like, more like</p>
+<ul class="ex">
+<li><span class="r4">It's not like</span> I care. <span class="pt">= não que eu me importe</span></li>
+<li>Ten minutes? <span class="r4">More like</span> an hour! <span class="pt">= está mais para uma hora</span></li>
+</ul>
+<p class="cond">And stuff like that, or something like that</p>
+<ul class="ex">
+<li>We talked about music <span class="r4">and stuff like that</span>. <span class="pt">= e coisas do tipo</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Trabalhar como" (profissão) é AS.</b><br>✓ She works as a teacher.<br><span class="no">✗ <s>She works like a teacher.</s></span></li>
+<li><b>"Como ele é?" (personalidade) é WHAT IS HE LIKE?</b><br>✓ What is your boss like?<br><span class="no">✗ <s>How is your boss like?</s></span><br>How is your boss? = como ele está (saúde, humor).</li>
+<li><b>Look + adjetivo, sem LIKE.</b><br>✓ You look tired.<br><span class="no">✗ <s>You look like tired.</s></span></li>
+<li><b>"Parece que" é IT LOOKS LIKE ou IT SEEMS (THAT).</b><br>✓ It looks like it's going to rain.<br><span class="no">✗ <s>It looks that it's going to rain.</s> <s>It seems like going to rain.</s></span></li>
+<li><b>"Parecer com" é LOOK LIKE, sem WITH.</b><br>✓ She looks like her father.<br><span class="no">✗ <s>She looks with her father.</s> <s>She seems with her father.</s></span></li>
+<li><b>Feel like + -⁠ING.</b><br>✓ I feel like dancing.<br><span class="no">✗ <s>I feel like to dance.</s> <s>I feel like dance.</s></span></li>
+<li><b>Likely é provável, não "parecido".</b><br>✓ He's likely to win. = Ele provavelmente vai ganhar.</li>
+<li><b>"Igual a" é THE SAME AS.</b><br>✓ My bag is the same as yours.<br><span class="no">✗ <s>My bag is the same like yours.</s> <s>My bag is equal yours.</s></span></li>
+<li><b>Verbo de sentido + adjetivo.</b><br>✓ This soup tastes good.<br><span class="no">✗ <s>This soup tastes well.</s></span></li>
+<li><b>Look alike sem objeto; look like com objeto.</b><br>✓ We look alike.<br>✓ I look like my brother.<br><span class="no">✗ <s>We look like.</s> <s>I look alike my brother.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>LIKE as a preposition = similar to</h2>
-    <ul>
-      <li>Living in São Paulo is like living in New York.</li>
-      <li>She sings like a professional.</li>
-    </ul>
-    <h3>LOOK × LOOK LIKE</h3>
-    <ul>
-      <li><b>look + adjective</b>: She looks tired.</li>
-      <li><b>look like + noun</b>: You look like your mother.</li>
-      <li><b>look like + clause</b>: It looks like it's going to rain.</li>
-      <li><b>look alike</b> = look similar: My sister and I look alike.</li>
-    </ul>
-    <h3>Three different questions</h3>
-    <table>
-      <tr><th>Question</th><th>About</th><th>Answer</th></tr>
-      <tr><td>What does he <b>like</b>?</td><td>tastes</td><td>He likes soccer.</td></tr>
-      <tr><td>What does he <b>look like</b>?</td><td>appearance</td><td>He's tall, with curly hair.</td></tr>
-      <tr><td>What is he <b>like</b>?</td><td>personality</td><td>He's funny and kind.</td></tr>
-    </table>
-    <h3>Sense verbs</h3>
-    <table>
-      <tr><th>+ adjective</th><th>+ like + noun</th></tr>
-      <tr><td>It sounds great.</td><td>It sounds like a plan.</td></tr>
-      <tr><td>It tastes sweet.</td><td>It tastes like chicken.</td></tr>
-      <tr><td>It smells good.</td><td>It smells like coffee.</td></tr>
-      <tr><td>She seems happy.</td><td>It seems like a good idea.</td></tr>
-    </table>
-    <h3>FEEL LIKE = want</h3>
-    <p>I feel like pizza.<br>I don't feel like <b>going</b> out. (with -ING)</p>
-    <h3>LIKE × AS</h3>
-    <ul>
-      <li><b>like</b> = similar to: She works like a machine. (she isn't one)</li>
-      <li><b>as</b> = in the role of: She works as a nurse. (she is one)</li>
-      <li><b>As</b> I said (formal)<br><b>Like</b> I said (informal)</li>
-    </ul>
-    <h3>The LIKE family</h3>
-    <ul>
-      <li><b>unlike</b> = different from: Unlike Portuguese, English nouns have no gender.</li>
-      <li><b>likely</b> = probable (false friend!): It's likely to rain.</li>
-      <li><b>dislike</b> = not like</li>
-    </ul>`
+<div class="kit">
+<h2>Like, Look Like, As</h2>
+<p class="gist"><b>like</b> = similar to (comparison); <b>as</b> = in the role of (what the person or thing really is).<br><b>look</b> + adjective; <b>look like</b> + noun or clause.</p>
+<div class="legend"><span class="r2">look, sound, seem…</span><span class="r4">like, as</span><span class="r1">adjective</span><span class="r3">noun or clause</span></div>
+<div class="formula"><span class="r2">look</span><i>+</i><span class="r1">adjective</span></div>
+<div class="formula"><span class="r2">look</span><i>+</i><span class="r4">like</span><i>+</i><span class="r3">noun or clause</span></div>
+
+<h3>Like as a preposition — similar to</h3>
+<ul class="ex">
+<li>She sings <span class="r4">like</span> <span class="r3">a professional</span>. <span class="pt">— she isn't one, but she sings like one</span></li>
+<li>Living in São Paulo is <span class="r4">like</span> <span class="r3">living in New York</span>.</li>
+<li>I would never eat animals <span class="r4">like</span> <span class="r3">bats</span>. <span class="pt">— examples: such as</span></li>
+<li>He's <span class="r4">like</span> <span class="r3">a brother</span> to me.</li>
+</ul>
+<p class="cond">Like this, like that — in this way</p>
+<ul class="ex">
+<li>Do it <span class="r4">like this</span>.</li>
+<li>Don't talk to me <span class="r4">like that</span>!</li>
+</ul>
+<p class="cond">Just like, a lot like, nothing like</p>
+<ul class="ex">
+<li>You're <span class="r4">just like</span> your father. <span class="pt">= exactly like</span></li>
+<li>The movie is <span class="r4">nothing like</span> the book. <span class="pt">= completely different from</span></li>
+</ul>
+
+<h3>Look × look like</h3>
+<p class="cond">Look + adjective — appear, seem from the outside</p>
+<ul class="ex">
+<li>She <span class="r2">looks</span> <span class="r1">tired</span>.</li>
+<li>The movie <span class="r2">looks</span> <span class="r1">good</span>. <span class="pt">— from the trailer</span></li>
+</ul>
+<p class="cond">Look like + noun — resemble</p>
+<ul class="ex">
+<li>You <span class="r2">look</span> <span class="r4">like</span> <span class="r3">your mother</span>.</li>
+<li>That cloud <span class="r2">looks</span> <span class="r4">like</span> <span class="r3">a dog</span>.</li>
+</ul>
+<p class="cond">Look like + clause — it seems that</p>
+<ul class="ex">
+<li>It <span class="r2">looks</span> <span class="r4">like</span> <span class="r3">it's going to rain</span>.</li>
+<li>She <span class="r2">looks</span> <span class="r4">like</span> <span class="r3">she hasn't slept</span>.</li>
+</ul>
+<p class="cond">Look as if, look as though — the same, more formal</p>
+<ul class="ex">
+<li>It <span class="r2">looks</span> <span class="r4">as if</span> <span class="r3">it's going to rain</span>.</li>
+</ul>
+<p class="cond">Look alike — be similar (no object)</p>
+<ul class="ex">
+<li>My sister and I <span class="r2">look</span> <span class="r4">alike</span>. <span class="pt">— not <s>look like</s> at the end</span></li>
+</ul>
+
+<h3>Sense verbs</h3>
+<p>Like <i>look</i>, the sense verbs take an adjective on its own and <i>like</i> before a noun or clause.</p>
+<table>
+<tr><th>+ adjective</th><th>+ like + noun</th></tr>
+<tr><td>It <span class="r2">sounds</span> <span class="r1">great</span>.</td><td>It <span class="r2">sounds</span> <span class="r4">like</span> <span class="r3">a plan</span>.</td></tr>
+<tr><td>It <span class="r2">tastes</span> <span class="r1">sweet</span>.</td><td>It <span class="r2">tastes</span> <span class="r4">like</span> <span class="r3">chicken</span>.</td></tr>
+<tr><td>It <span class="r2">smells</span> <span class="r1">good</span>.</td><td>It <span class="r2">smells</span> <span class="r4">like</span> <span class="r3">coffee</span>.</td></tr>
+<tr><td>It <span class="r2">feels</span> <span class="r1">soft</span>.</td><td>It <span class="r2">feels</span> <span class="r4">like</span> <span class="r3">silk</span>.</td></tr>
+</table>
+<ul class="ex">
+<li>It <span class="r2">sounds</span> <span class="r4">like</span> <span class="r3">you had a great time</span>. <span class="pt">= from what you're telling me…</span></li>
+</ul>
+<p>A sense verb takes an <b>adjective</b>, not an adverb: <i>It smells good</i>, not <s>It smells well</s>.</p>
+
+<h3>Seem — appear, in general</h3>
+<p><i>Look</i> is about appearance; <i>seem</i> is a general impression.</p>
+<ul class="ex">
+<li>She <span class="r2">seems</span> <span class="r1">happy</span>.</li>
+<li>He <span class="r2">seems</span> to know the answer.</li>
+<li>It <span class="r2">seems</span> <span class="r4">like</span> <span class="r3">a good idea</span>.</li>
+<li>It <span class="r2">seems</span> (that) we're lost.</li>
+</ul>
+<p class="cond">Appear — more formal</p>
+<ul class="ex">
+<li>The system <span class="r2">appears</span> to be down.</li>
+</ul>
+
+<h3>Three different questions</h3>
+<table>
+<tr><th>Question</th><th>About</th><th>Answer</th></tr>
+<tr><td>What does he like?</td><td>tastes</td><td>He likes soccer.</td></tr>
+<tr><td>What does he look like?</td><td>appearance</td><td>He's tall, with curly hair.</td></tr>
+<tr><td>What is he like?</td><td>personality</td><td>He's funny and kind.</td></tr>
+</table>
+<p class="cond">What's … like? — describe it</p>
+<ul class="ex">
+<li>What's the weather <span class="r4">like</span>?</li>
+<li>What's your new job <span class="r4">like</span>?</li>
+<li>What was the trip <span class="r4">like</span>?</li>
+</ul>
+<p class="cond">How is he? — health, condition</p>
+<ul class="ex">
+<li>How is your mother? — She's better, thanks.</li>
+</ul>
+
+<h3>Like, the verb — enjoy</h3>
+<p class="cond">Like + noun, -⁠ING or TO</p>
+<ul class="ex">
+<li>I <span class="r4">like</span> pizza.</li>
+<li>I <span class="r4">like</span> cooking. <span class="pt">— or I like to cook; more in the lesson Verb Patterns: To or -⁠ING? (A2)</span></li>
+<li>I <span class="r4">like</span> it very much. <span class="pt">— not <s>I like very much it</s></span></li>
+</ul>
+<p class="cond">Would like — want, politely</p>
+<ul class="ex">
+<li>I'd <span class="r4">like</span> a coffee, please.</li>
+<li>Would you <span class="r4">like</span> to come? <span class="pt">— invitation</span></li>
+</ul>
+<p class="cond">If you like — if you want</p>
+<ul class="ex">
+<li>We can eat out, <span class="r4">if you like</span>.</li>
+</ul>
+
+<h3>Feel like</h3>
+<p class="cond">Feel like + noun or -⁠ING — want to</p>
+<ul class="ex">
+<li>I <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">pizza</span> tonight.</li>
+<li>I don't <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">going</span> out. <span class="pt">— with -⁠ING, not <s>feel like to go</s></span></li>
+</ul>
+<p class="cond">Feel like + noun — feel similar to</p>
+<ul class="ex">
+<li>I <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">an idiot</span>.</li>
+</ul>
+<p class="cond">Feel like + clause — have the impression that</p>
+<ul class="ex">
+<li>I <span class="r2">feel</span> <span class="r4">like</span> <span class="r3">nobody listens to me</span>.</li>
+<li>It <span class="r2">feels</span> <span class="r4">like</span> <span class="r3">yesterday</span>. <span class="pt">= it seems so recent</span></li>
+</ul>
+
+<h3>Like × as</h3>
+<table>
+<tr><th>Like</th><th>As</th></tr>
+<tr><td>similar to, in the way of<br><span class="pt">She works like a machine.</span></td><td>in the role of, being<br><span class="pt">She works as a nurse.</span></td></tr>
+<tr><td>isn't that thing</td><td>is that thing</td></tr>
+</table>
+<ul class="ex">
+<li>He talks <span class="r4">like</span> a lawyer. <span class="pt">— he isn't one</span></li>
+<li>He works <span class="r4">as</span> a lawyer. <span class="pt">— he is one</span></li>
+<li>I used my phone <span class="r4">as</span> a flashlight. <span class="pt">— function</span></li>
+<li>Ada Lovelace worked <span class="r4">as</span> a translator on an article about Babbage's machine, but she wrote <span class="r4">like</span> an inventor: her notes were about three times longer than the article.</li>
+</ul>
+<p class="cond">As a child — when I was a child</p>
+<ul class="ex">
+<li><span class="r4">As</span> a child, I lived in Bahia. <span class="pt">— not <s>like a child</s></span></li>
+<li>Stop acting <span class="r4">like</span> a child! <span class="pt">— comparison</span></li>
+</ul>
+<p class="cond">As + clause — in the way that</p>
+<ul class="ex">
+<li><span class="r4">As</span> I said, the meeting is at ten.</li>
+<li>Do <span class="r4">as</span> I say.</li>
+<li><span class="r4">As</span> you know, …; <span class="r4">as</span> usual; <span class="r4">as</span> expected</li>
+</ul>
+<p>In speech, <i>like</i> + clause is very common: <i>Like I said</i>, <i>It looks like it's going to rain</i>. In formal writing, prefer <i>as</i> and <i>as if</i>.</p>
+<p class="cond">As if, as though — in a way that suggests</p>
+<ul class="ex">
+<li>He talks <span class="r4">as if</span> he knew everything. <span class="pt">— formal: past simple or were for the unreal</span></li>
+<li>She acted <span class="r4">like</span> nothing happened. <span class="pt">— informal</span></li>
+</ul>
+<p class="cond">As … as, the same as — comparison</p>
+<ul class="ex">
+<li>She's <span class="r4">as</span> tall <span class="r4">as</span> her brother. <span class="pt">— more in the lesson Comparatives and Superlatives (A2)</span></li>
+<li>My phone is <span class="r4">the same as</span> yours. <span class="pt">— not <s>the same like</s></span></li>
+</ul>
+<p class="cond">Such as × like — for examples</p>
+<ul class="ex">
+<li>fruits <span class="r4">such as</span> mango and papaya <span class="pt">— more formal</span></li>
+<li>fruits <span class="r4">like</span> mango and papaya <span class="pt">— common in speech</span></li>
+</ul>
+
+<h3>The like family</h3>
+<table>
+<tr><th>Word</th><th>Meaning</th></tr>
+<tr><td>alike</td><td>similar (after the verb)<br><span class="pt">The twins look alike.</span></td></tr>
+<tr><td>unlike</td><td>different from, in contrast to<br><span class="pt">Unlike Portuguese, English nouns have no gender.</span></td></tr>
+<tr><td>dislike</td><td>not like<br><span class="pt">I dislike crowds.</span></td></tr>
+<tr><td>likely</td><td>probable — a false friend for Brazilians<br><span class="pt">It's likely to rain.</span></td></tr>
+<tr><td>likewise</td><td>the same, similarly<br><span class="pt">Nice to meet you. — Likewise.</span></td></tr>
+<tr><td>lookalike</td><td>a person who looks very similar to another</td></tr>
+<tr><td>-like</td><td>similar to<br><span class="pt">childlike, businesslike, lifelike</span></td></tr>
+<tr><td>a like, likes</td><td>on social media<br><span class="pt">The post got 2,000 likes.</span></td></tr>
+</table>
+
+<h3>In everyday speech</h3>
+<p>These forms appear in songs, movies and social media. They're common but informal: avoid them in professional situations.</p>
+<p class="cond">Like as a filler</p>
+<ul class="ex">
+<li>It was, <span class="r4">like</span>, really expensive.</li>
+</ul>
+<p class="cond">Like = about, approximately</p>
+<ul class="ex">
+<li>It took <span class="r4">like</span> two hours. <span class="pt">— standard: about two hours</span></li>
+<li>There were <span class="r4">something like</span> 200 people. <span class="pt">— neutral, fine in any register</span></li>
+</ul>
+<p class="cond">Be like — to quote someone</p>
+<ul class="ex">
+<li>And she was <span class="r4">like</span>, "No way!" <span class="pt">= and she said, and she reacted like this</span></li>
+<li>I'm <span class="r4">like</span>, "Seriously?"</li>
+</ul>
+<p class="cond">It's not like, more like</p>
+<ul class="ex">
+<li><span class="r4">It's not like</span> I care. <span class="pt">= it isn't true that I care</span></li>
+<li>Ten minutes? <span class="r4">More like</span> an hour! <span class="pt">= closer to an hour</span></li>
+</ul>
+<p class="cond">And stuff like that, or something like that</p>
+<ul class="ex">
+<li>We talked about music <span class="r4">and stuff like that</span>. <span class="pt">= and similar things</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>A job or role takes AS.</b><br>✓ She works as a teacher.<br><span class="no">✗ <s>She works like a teacher.</s></span></li>
+<li><b>Personality: WHAT IS HE LIKE?</b><br>✓ What is your boss like?<br><span class="no">✗ <s>How is your boss like?</s></span><br>How is your boss? = health, mood.</li>
+<li><b>Look + adjective, without LIKE.</b><br>✓ You look tired.<br><span class="no">✗ <s>You look like tired.</s></span></li>
+<li><b>"It seems that": IT LOOKS LIKE or IT SEEMS (THAT).</b><br>✓ It looks like it's going to rain.<br><span class="no">✗ <s>It looks that it's going to rain.</s> <s>It seems like going to rain.</s></span></li>
+<li><b>Resemble: LOOK LIKE, without WITH.</b><br>✓ She looks like her father.<br><span class="no">✗ <s>She looks with her father.</s> <s>She seems with her father.</s></span></li>
+<li><b>Feel like + -⁠ING.</b><br>✓ I feel like dancing.<br><span class="no">✗ <s>I feel like to dance.</s> <s>I feel like dance.</s></span></li>
+<li><b>Likely means probable, not "similar".</b><br>✓ He's likely to win. = He will probably win.</li>
+<li><b>THE SAME AS.</b><br>✓ My bag is the same as yours.<br><span class="no">✗ <s>My bag is the same like yours.</s> <s>My bag is equal yours.</s></span></li>
+<li><b>Sense verb + adjective.</b><br>✓ This soup tastes good.<br><span class="no">✗ <s>This soup tastes well.</s></span></li>
+<li><b>Look alike with no object; look like with an object.</b><br>✓ We look alike.<br>✓ I look like my brother.<br><span class="no">✗ <s>We look like.</s> <s>I look alike my brother.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

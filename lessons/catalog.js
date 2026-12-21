@@ -335,7 +335,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":11},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"like","title":"Like, Look Like, As","area":"Inglês Cotidiano","icon":"🪞","color":"#f4ebe6","level":"B1","part":10,"order":52,"tags":["like","look like","look alike","what is he like","seem","sounds like","feel like","like vs as","unlike","likely","family resemblance"],"kw":["LOOK × LOOK LIKE","Três perguntas diferentes","Os verbos dos sentidos","FEEL LIKE = estar com vontade de","LIKE × AS","A família de LIKE","Three different questions","Sense verbs","FEEL LIKE = want","The LIKE family"],"v":"5d031db0","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"like","title":"Like, Look Like, As","area":"Inglês Cotidiano","icon":"🪞","color":"#f4ebe6","level":"B1","part":10,"order":52,"tags":["like","look like","look alike","what is he like","seem","sounds like","feel like","like vs as","unlike","likely","family resemblance"],"kw":["Like como preposição — como, parecido com","Look × look like","Os verbos dos sentidos","Seem — parecer, em geral","Três perguntas diferentes","Like, o verbo — gostar","Feel like","Like × as","A família de like","Like as a preposition — similar to","Sense verbs","Seem — appear, in general","Three different questions","Like, the verb — enjoy","The like family"],"v":"95a1479b","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":9},
 {"id":"dialogue-hard","type":"gap","n":9},
