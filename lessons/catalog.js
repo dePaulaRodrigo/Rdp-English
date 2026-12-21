@@ -145,7 +145,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":9},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"past-perfect-continuous","title":"Past Perfect Continuous","area":"Inglês Cotidiano","icon":"⏳","color":"#ece6f2","level":"B2","part":4,"order":24.1,"tags":["past perfect continuous","had been","for","since","how long","travel problems"],"kw":["Past Perfect × Past Perfect Continuous"],"v":"5c0f9315","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"past-perfect-continuous","title":"Past Perfect Continuous","area":"Inglês Cotidiano","icon":"⏳","color":"#ece6f2","level":"B2","part":4,"order":24.1,"tags":["past perfect continuous","had been","for","since","how long","travel problems"],"kw":["A ideia","Expressões que costumam acompanhar","Past Perfect × Past Perfect Continuous","Past Continuous × Past Perfect Continuous","Verbos de estado: Past Perfect simples","Na fala","The idea","Common time expressions","State verbs: simple Past Perfect","In speech"],"v":"69f8d3f3","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":5},
 {"id":"type-gap","type":"gap","n":8},
