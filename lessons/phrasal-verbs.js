@@ -5,61 +5,541 @@ addLesson({
   tags:["phrasal verbs","particles","separable","turn it off","look for","run out of","come up with","take off","pick up","find out vs discover","everyday life"],
   explanation:{
 pt:`
-    <h2>Phrasal verbs</h2>
-    <p>Um phrasal verb é <b>um verbo só</b>, formado por um verbo e uma ou duas partículas. Às vezes o sentido é a soma das partes; às vezes é bem diferente.</p>
-    <h3>O sentido literal: a direção</h3><p>As partículas mais comuns indicam direção:</p>
-    <ul><li><b>up</b> — para cima</li><li><b>down</b> — para baixo</li><li><b>in</b> — para dentro</li><li><b>out</b> — para fora</li><li><b>by</b> — passando perto</li></ul>
-    <p>Junte a partícula a um verbo de movimento. <b>GO</b> = ir:</p>
-    <ul><li>go up = subir</li><li>go down = descer</li><li>go in = entrar</li><li>go out = sair</li><li>go by = passar</li></ul>
-    <p class="note"><i>Life goes by so fast.</i></p>
-    <p>O verbo diz <b>como</b> a pessoa se move:</p>
-    <ul><li>go by = passar</li><li>walk by = passar (andando)</li><li>run by = passar (correndo)</li><li>drive by = passar (dirigindo)</li><li>fly by = passar (voando)</li></ul>
-    <p class="note">O português costuma usar um verbo só (entrar, sair, passar). O inglês prefere movimento + direção.</p>
-    <h3>O sentido figurado</h3><p>Aqui o sentido não é a soma das partes, e é preciso aprender cada um:</p>
-    <ul><li>look for = procurar</li><li>run into = encontrar por acaso</li><li>give up = desistir</li><li>turn down = recusar</li></ul>
-    <h3>Separáveis e inseparáveis</h3>
-    <ul><li>Turn off the light. = Turn the light off.</li><li>Com pronome, sempre no meio — Turn <b>it</b> off. (<s>turn off it</s>)</li><li>Inseparável — Look <b>for</b> it. (<s>look it for</s>)</li><li>Inseparável — I ran <b>into</b> him.</li></ul>
-    <h3>A ideia de cada partícula</h3><p>Não é garantia, mas é uma boa pista:</p>
-    <table class="ptable"><tr><th>Partícula</th><th>Ideia</th><th>Exemplos</th></tr><tr><td><b>up</b></td><td>aumentar, completar</td><td>turn up<br>speak up<br>eat up<br>clean up</td></tr><tr><td><b>down</b></td><td>diminuir, registrar</td><td>slow down<br>calm down<br>write down</td></tr><tr><td><b>in</b></td><td>entrar, participar, preencher</td><td>check in<br>fill in<br>drop in<br>give in</td></tr><tr><td><b>out</b></td><td>até o fim, descobrir, sair</td><td>run out<br>sell out<br>find out<br>figure out</td></tr><tr><td><b>into</b></td><td>transformação, contato, investigação</td><td>turn into<br>run into<br>look into<br>talk into</td></tr><tr><td><b>by</b></td><td>passar perto, manter-se</td><td>stop by<br>drop by<br>get by<br>stand by</td></tr><tr><td><b>off</b></td><td>desligar, partir, cancelar</td><td>turn off<br>take off<br>set off<br>call off</td></tr><tr><td><b>on</b></td><td>ligar, continuar, contato</td><td>turn on<br>go on<br>put on<br>try on</td></tr><tr><td><b>back</b></td><td>volta, retorno</td><td>call back<br>give back<br>come back</td></tr><tr><td><b>over</b></td><td>de um lado ao outro, de novo</td><td>come over<br>think over<br>get over</td></tr><tr><td><b>away</b></td><td>afastar, sumir</td><td>go away<br>throw away<br>give away</td></tr><tr><td><b>around</b></td><td>em volta, sem rumo</td><td>look around<br>show around<br>hang around</td></tr></table>
-    <h3>De três palavras</h3>
-    <ul><li>look forward to = aguardar com expectativa</li><li>get along with = dar-se bem com</li><li>run out of = ficar sem</li><li>come up with = ter a ideia</li><li>put up with = aguentar</li><li>look up to = admirar</li></ul>
-    <h3>Um phrasal verb, vários sentidos</h3>
-    <ul><li><b>take off</b><ul><li>The plane took off at 7. — decolar</li><li>Take off your shoes. — tirar (roupa)</li></ul></li><li><b>pick up</b><ul><li>I'll pick you up at nine. — buscar</li><li>I picked up some Spanish in Chile. — aprender sem estudar</li><li>Nobody picked up. — atender o telefone</li></ul></li><li><b>work out</b><ul><li>I work out three times a week. — malhar</li><li>Don't worry, it'll work out. — dar certo</li><li>We worked out the problem. — resolver</li></ul></li><li><b>turn down</b><ul><li>Turn down the music. — abaixar o volume</li><li>She turned down the offer. — recusar</li></ul></li></ul>
-    <h3>Informal × formal: o verbo latino</h3>
-    <p>O inglês tem duas camadas de vocabulário: a germânica, do dia a dia, e a latina, mais formal. Quase todo phrasal verb tem um equivalente latino.</p>
-    <p class="note">O verbo latino é mais fácil para nós, porque parece português: <i>postpone</i>, <i>investigate</i>. Por isso, o brasileiro tende a usar só o verbo latino e soa formal demais numa conversa.</p>
-    <table><tr><th>Verbo latino (formal)</th><th>Phrasal verb (informal)</th></tr><tr><td>discover</td><td>find out</td></tr><tr><td>cancel</td><td>call off</td></tr><tr><td>investigate</td><td>look into</td></tr><tr><td>create, invent</td><td>come up with</td></tr><tr><td>establish</td><td>set up</td></tr><tr><td>execute, perform</td><td>carry out</td></tr><tr><td>indicate</td><td>point out</td></tr><tr><td>continue</td><td>go on</td></tr><tr><td>reject, decline</td><td>turn down</td></tr><tr><td>review</td><td>go over</td></tr></table>
-    <table><tr><th>Conversa</th><th>Formal</th></tr><tr><td>Can you look into it and get back to me?</td><td>Could you investigate the matter and contact me?</td></tr><tr><td>We need to put off the barbecue.</td><td>The event has been postponed.</td></tr><tr><td>Let's go over the report tomorrow.</td><td>We will review the report tomorrow.</td></tr></table>
-    <h3>Quando evitar</h3>
-    <ul><li>Ambiguidade — <i>He picked me up</i> pode ser buscar, levantar ou animar. Dê contexto.</li><li>Instruções — prefira <i>return it to its place</i> a <i>put it back</i>.</li><li>Repetição — <s>John called me to call off the meeting</s> → John called me to cancel the meeting.</li></ul>`,
+<div class="kit">
+<h2>Phrasal Verbs</h2>
+<p class="gist">Um phrasal verb é <b>um verbo só</b>, formado por um verbo e uma ou duas partículas (up, down, in, out, off…).<br>Às vezes o sentido é a soma das partes (<i>go out</i> = sair); às vezes é outro (<i>give up</i> = desistir).</p>
+<div class="legend"><span class="r2">verbo</span><span class="r3">partícula</span><span class="r1">objeto</span></div>
+<div class="formula"><span class="r2">verbo</span><i>+</i><span class="r3">partícula</span></div>
+<div class="formula"><span class="r2">verbo</span><i>+</i><span class="r3">partícula</span><i>+</i><span class="r1">objeto</span></div>
+
+<h3>O sentido literal: a direção</h3>
+<p>As partículas mais comuns indicam direção. Junte a partícula a um verbo de movimento.</p>
+<table>
+<tr><th>Partícula</th><th>Com GO</th></tr>
+<tr><td>up — para cima</td><td><span class="r2">go</span> <span class="r3">up</span> = subir</td></tr>
+<tr><td>down — para baixo</td><td><span class="r2">go</span> <span class="r3">down</span> = descer</td></tr>
+<tr><td>in — para dentro</td><td><span class="r2">go</span> <span class="r3">in</span> = entrar</td></tr>
+<tr><td>out — para fora</td><td><span class="r2">go</span> <span class="r3">out</span> = sair</td></tr>
+<tr><td>by — passando perto</td><td><span class="r2">go</span> <span class="r3">by</span> = passar</td></tr>
+<tr><td>back — de volta</td><td><span class="r2">go</span> <span class="r3">back</span> = voltar</td></tr>
+<tr><td>away — para longe</td><td><span class="r2">go</span> <span class="r3">away</span> = ir embora</td></tr>
+</table>
+<ul class="ex">
+<li>Life <span class="r2">goes</span> <span class="r3">by</span> so fast.</li>
+</ul>
+<p class="cond">O verbo diz como a pessoa se move; a partícula, para onde</p>
+<ul class="ex">
+<li><span class="r2">walk</span> <span class="r3">by</span> = passar andando</li>
+<li><span class="r2">run</span> <span class="r3">out</span> = sair correndo</li>
+<li><span class="r2">drive</span> <span class="r3">back</span> = voltar de carro</li>
+<li><span class="r2">swim</span> <span class="r3">across</span> = atravessar nadando</li>
+<li>A bird <span class="r2">flew</span> <span class="r3">in</span>. <span class="pt">= um passarinho entrou voando</span></li>
+</ul>
+<p>O português costuma usar um verbo só (entrar, sair, passar) e, se precisar, diz o modo depois: "entrou correndo". O inglês prefere movimento + direção: <i>ran in</i>.</p>
+
+<h3>O sentido figurado</h3>
+<p>Aqui o sentido não é a soma das partes, e é preciso aprender cada um.</p>
+<ul class="ex">
+<li><span class="r2">look</span> <span class="r3">for</span> = procurar</li>
+<li><span class="r2">run</span> <span class="r3">into</span> = encontrar por acaso</li>
+<li><span class="r2">give</span> <span class="r3">up</span> = desistir</li>
+<li><span class="r2">turn</span> <span class="r3">down</span> = recusar</li>
+<li><span class="r2">get</span> <span class="r3">over</span> = superar</li>
+<li><span class="r2">find</span> <span class="r3">out</span> = descobrir</li>
+</ul>
+
+<h3>Separáveis e inseparáveis</h3>
+<p class="cond">Separáveis — o objeto pode ficar no meio ou no fim</p>
+<ul class="ex">
+<li><span class="r2">Turn</span> <span class="r3">off</span> <span class="r1">the light</span>. = <span class="r2">Turn</span> <span class="r1">the light</span> <span class="r3">off</span>.</li>
+<li><span class="r2">Write</span> <span class="r3">down</span> <span class="r1">the address</span>. = <span class="r2">Write</span> <span class="r1">the address</span> <span class="r3">down</span>.</li>
+</ul>
+<p class="cond">Com pronome, o objeto fica obrigatoriamente no meio</p>
+<ul class="ex">
+<li><span class="r2">Turn</span> <span class="r1">it</span> <span class="r3">off</span>. <span class="pt">— não <s>turn off it</s></span></li>
+<li>I'll <span class="r2">pick</span> <span class="r1">you</span> <span class="r3">up</span> at nine. <span class="pt">— não <s>pick up you</s></span></li>
+</ul>
+<p class="cond">Objeto longo — no fim</p>
+<ul class="ex">
+<li><span class="r2">Turn</span> <span class="r3">off</span> <span class="r1">all the lights in the house</span>.</li>
+</ul>
+<p class="cond">Inseparáveis — o objeto sempre depois da partícula</p>
+<ul class="ex">
+<li><span class="r2">Look</span> <span class="r3">for</span> <span class="r1">it</span>. <span class="pt">— não <s>look it for</s></span></li>
+<li>I <span class="r2">ran</span> <span class="r3">into</span> <span class="r1">him</span>.</li>
+<li>She <span class="r2">got</span> <span class="r3">over</span> <span class="r1">it</span>.</li>
+<li><span class="r2">Take</span> <span class="r3">care of</span> <span class="r1">them</span>.</li>
+</ul>
+<p class="cond">Sem objeto — intransitivos</p>
+<ul class="ex">
+<li>The plane <span class="r2">took</span> <span class="r3">off</span>.</li>
+<li><span class="r2">Calm</span> <span class="r3">down</span>!</li>
+<li>What time did you <span class="r2">wake</span> <span class="r3">up</span>?</li>
+</ul>
+<p>Para saber se um phrasal verb se separa, olhe o dicionário: <i>turn sth off</i> (separável), <i>look for sth</i> (inseparável). Na dúvida, com substantivo, ponha o objeto no fim: funciona nos dois casos.</p>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Alguns ficam sempre separados: <i>talk <span class="r1">someone</span> into</i>, <i>tell <span class="r1">the twins</span> apart</i>, <i>get <span class="r1">someone</span> down</i> (deprimir). <i>Don't let it get you down.</i></li>
+</ol>
+
+<h3>Phrasal verbs de três palavras</h3>
+<p>São inseparáveis: o objeto vem depois da última partícula.</p>
+<table>
+<tr><th>Phrasal verb</th><th>Sentido</th></tr>
+<tr><td>look forward to</td><td>aguardar com expectativa</td></tr>
+<tr><td>get along with</td><td>dar-se bem com</td></tr>
+<tr><td>run out of</td><td>ficar sem<br><span class="pt">We ran out of milk.</span></td></tr>
+<tr><td>come up with</td><td>ter a ideia, inventar<br><span class="pt">She came up with a great solution.</span></td></tr>
+<tr><td>put up with</td><td>aguentar, tolerar<br><span class="pt">I can't put up with this noise.</span></td></tr>
+<tr><td>catch up with</td><td>alcançar; pôr o papo em dia</td></tr>
+<tr><td>look up to</td><td>admirar<br><span class="pt">I look up to my grandfather.</span></td></tr>
+<tr><td>look down on</td><td>desprezar, olhar de cima</td></tr>
+<tr><td>keep up with</td><td>acompanhar o ritmo</td></tr>
+<tr><td>get away with</td><td>sair impune</td></tr>
+</table>
+
+<h3>A ideia de cada partícula</h3>
+<p>A partícula não garante o sentido, mas dá uma boa pista.</p>
+<table>
+<tr><th>Partícula</th><th>Ideia</th><th>Exemplos</th></tr>
+<tr><td><b>up</b></td><td>aumentar, completar</td><td>turn up<br>speak up<br>eat up<br>clean up</td></tr>
+<tr><td><b>down</b></td><td>diminuir, registrar</td><td>slow down<br>calm down<br>write down</td></tr>
+<tr><td><b>in</b></td><td>entrar, participar, preencher</td><td>check in<br>fill in<br>drop in<br>give in</td></tr>
+<tr><td><b>out</b></td><td>até o fim, descobrir, sair</td><td>run out<br>sell out<br>find out<br>figure out</td></tr>
+<tr><td><b>into</b></td><td>transformação, contato, investigação</td><td>turn into<br>run into<br>look into<br>talk into</td></tr>
+<tr><td><b>by</b></td><td>passar perto, manter-se</td><td>stop by<br>drop by<br>get by<br>stand by</td></tr>
+<tr><td><b>off</b></td><td>desligar, partir, cancelar</td><td>turn off<br>take off<br>set off<br>call off</td></tr>
+<tr><td><b>on</b></td><td>ligar, continuar, vestir</td><td>turn on<br>go on<br>put on<br>try on</td></tr>
+<tr><td><b>back</b></td><td>volta, retorno</td><td>call back<br>give back<br>come back</td></tr>
+<tr><td><b>over</b></td><td>de um lado ao outro, de novo</td><td>come over<br>think over<br>get over</td></tr>
+<tr><td><b>away</b></td><td>afastar, sumir</td><td>go away<br>throw away<br>give away</td></tr>
+<tr><td><b>around</b></td><td>em volta, sem rumo</td><td>look around<br>show around<br>hang around</td></tr>
+</table>
+
+<h3>Um phrasal verb, vários sentidos</h3>
+<ul class="ex">
+<li><b>take off</b>
+<ul><li>The plane took off at 7. <span class="pt">— decolar</span></li>
+<li>Take off your shoes. <span class="pt">— tirar (roupa)</span></li>
+<li>Her career took off. <span class="pt">— decolar, fazer sucesso</span></li></ul></li>
+<li><b>pick up</b>
+<ul><li>I'll pick you up at nine. <span class="pt">— buscar</span></li>
+<li>Pick up your toys. <span class="pt">— pegar do chão</span></li>
+<li>I picked up some Spanish in Chile. <span class="pt">— aprender sem estudar</span></li>
+<li>Nobody picked up. <span class="pt">— atender o telefone</span></li></ul></li>
+<li><b>make up</b>
+<ul><li>He made up an excuse. <span class="pt">— inventar</span></li>
+<li>They argued, but they made up. <span class="pt">— fazer as pazes</span></li>
+<li>Women make up half the team. <span class="pt">— compor, formar</span></li></ul></li>
+<li><b>work out</b>
+<ul><li>I work out three times a week. <span class="pt">— malhar</span></li>
+<li>Don't worry, it'll work out. <span class="pt">— dar certo</span></li>
+<li>We worked out the problem. <span class="pt">— resolver</span></li></ul></li>
+<li><b>turn down</b>
+<ul><li>Turn down the music. <span class="pt">— abaixar o volume</span></li>
+<li>She turned down the job offer. <span class="pt">— recusar</span></li></ul></li>
+</ul>
+<ul class="ex">
+<li>On July 16, 1969, Apollo 11 <span class="r2">took</span> <span class="r3">off</span> from Florida. Four days later, two astronauts walked on the Moon.</li>
+</ul>
+
+<h3>Tempos, perguntas e passiva</h3>
+<p class="cond">Só o verbo muda; a partícula fica igual</p>
+<ul class="ex">
+<li>She <span class="r2">gave</span> <span class="r3">up</span>. <span class="pt">— give, gave, given</span></li>
+<li>I'm <span class="r2">looking</span> <span class="r3">for</span> my keys.</li>
+<li>He has <span class="r2">grown</span> <span class="r3">up</span>.</li>
+</ul>
+<p class="cond">Em perguntas, a partícula fica no fim</p>
+<ul class="ex">
+<li>What are you <span class="r2">looking</span> <span class="r3">for</span>? <span class="pt">— não <s>For what are you looking?</s></span></li>
+<li>Who do you <span class="r2">take</span> <span class="r3">after</span>? <span class="pt">= com quem você se parece na família?</span></li>
+</ul>
+<p class="cond">Na passiva, a partícula continua junto do verbo</p>
+<ul class="ex">
+<li>The meeting was <span class="r2">called</span> <span class="r3">off</span>.</li>
+<li>The kids are well <span class="r2">looked</span> <span class="r3">after</span>.</li>
+</ul>
+
+<h3>Phrasal verb × substantivo</h3>
+<p>Muitos phrasal verbs viram substantivo ou adjetivo, numa palavra só ou com hífen. O verbo fica separado.</p>
+<table>
+<tr><th>Verbo</th><th>Substantivo</th></tr>
+<tr><td>log in</td><td>a login</td></tr>
+<tr><td>set up</td><td>a setup</td></tr>
+<tr><td>back up</td><td>a backup</td></tr>
+<tr><td>work out</td><td>a workout</td></tr>
+<tr><td>break down</td><td>a breakdown</td></tr>
+<tr><td>check in</td><td>a check-in</td></tr>
+<tr><td>take out</td><td>takeout<br><span class="pt">britânico: takeaway</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r2">Log</span> <span class="r3">in</span> with your email. <span class="pt">— verbo, separado</span></li>
+<li>I forgot my login. <span class="pt">— substantivo, junto</span></li>
+</ul>
+<p>A pronúncia também muda: no verbo, a força vai na partícula (<i>check IN</i>); no substantivo, na primeira parte (<i>a CHECK-in</i>). Mais na lição One Word or Two? (B2).</p>
+
+<h3>Phrasal verb × verbo de origem latina</h3>
+<p>O inglês tem duas camadas de vocabulário: a germânica, do dia a dia, e a latina e francesa, mais formal. Os phrasal verbs pertencem à camada do dia a dia. Quase todos têm um equivalente latino, que soa mais formal, técnico ou distante.</p>
+<p>O verbo latino é mais fácil para nós, porque parece português: <i>postpone</i>, <i>investigate</i>. Por isso, o brasileiro tende a usar só o verbo latino e soa formal demais numa conversa.</p>
+<table>
+<tr><th>Latino — formal</th><th>Phrasal verb — informal</th></tr>
+<tr><td>discover</td><td>find out</td></tr>
+<tr><td>cancel</td><td>call off</td></tr>
+<tr><td>postpone</td><td>put off</td></tr>
+<tr><td>investigate</td><td>look into</td></tr>
+<tr><td>create, invent</td><td>come up with</td></tr>
+<tr><td>establish</td><td>set up</td></tr>
+<tr><td>execute, perform</td><td>carry out</td></tr>
+<tr><td>indicate</td><td>point out</td></tr>
+<tr><td>continue</td><td>go on</td></tr>
+<tr><td>reject, decline</td><td>turn down</td></tr>
+<tr><td>review</td><td>go over</td></tr>
+<tr><td>tolerate</td><td>put up with</td></tr>
+</table>
+<table>
+<tr><th>Conversa</th><th>Formal</th></tr>
+<tr><td>Can you look into it and get back to me?</td><td>Could you investigate the matter and contact me?</td></tr>
+<tr><td>We need to put off the barbecue.</td><td>The event has been postponed.</td></tr>
+<tr><td>Let's go over the report tomorrow.</td><td>We will review the report tomorrow.</td></tr>
+</table>
+
+<h3>Quando usar</h3>
+<p class="cond">Na conversa informal — use à vontade</p>
+<ul class="ex">
+<li>My wife always backs me up. <span class="pt">= me apoia</span></li>
+<li>I can't wait to hang out with my friends. <span class="pt">= passar um tempo com</span></li>
+</ul>
+<p class="cond">Quando não há alternativa fácil</p>
+<ul class="ex">
+<li>My dad ran into an old friend at the grocery store.</li>
+<li>The anesthesia might wear off. <span class="pt">= passar o efeito</span></li>
+<li>My friend talked me into going to the gym. <span class="pt">= me convenceu a</span></li>
+<li>Nobody can talk her out of it. <span class="pt">= convencê-la a não fazer</span></li>
+</ul>
+<p class="cond">Para dar direção, ênfase ou urgência</p>
+<ul class="ex">
+<li>The music is too loud. Turn it down a bit.</li>
+<li>Hurry up!</li>
+<li>Write it down.</li>
+</ul>
+
+<h3>Quando evitar</h3>
+<p class="cond">Ambiguidade — dê contexto ou troque a palavra</p>
+<ul class="ex">
+<li>My friend always picks me up. <span class="pt">— buscar? levantar? animar?</span></li>
+</ul>
+<p class="cond">Instruções e textos formais</p>
+<ul class="ex">
+<li>Return the tool to its proper place. <span class="pt">— mais claro que put it back</span></li>
+<li>Please give me a call. <span class="pt">— no lugar de Hit me up</span></li>
+</ul>
+<p class="cond">Repetição</p>
+<ul class="ex">
+<li>John called me to <s>call off</s> cancel the meeting.</li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estes aparecem o tempo todo em séries, músicas e redes sociais.</p>
+<table>
+<tr><th>Phrasal verb</th><th>Sentido</th></tr>
+<tr><td>hang out</td><td>passar um tempo juntos, sair</td></tr>
+<tr><td>chill out</td><td>relaxar, ficar de boa</td></tr>
+<tr><td>freak out</td><td>surtar, entrar em pânico</td></tr>
+<tr><td>show up</td><td>aparecer, chegar</td></tr>
+<tr><td>mess up</td><td>estragar, fazer besteira</td></tr>
+<tr><td>zone out</td><td>viajar, perder a concentração</td></tr>
+<tr><td>hit someone up</td><td>chamar, mandar mensagem<br><span class="pt">HMU = hit me up</span></td></tr>
+<tr><td>level up</td><td>subir de nível, evoluir</td></tr>
+</table>
+<p class="cond">Substantivos de redes sociais</p>
+<ul class="ex">
+<li>a glow-up <span class="pt">= transformação para melhor</span></li>
+<li>a shout-out <span class="pt">= menção, agradecimento público; também shoutout</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Pronome no meio dos separáveis.</b><br>✓ Turn it off.<br>✓ I'll pick you up.<br><span class="no">✗ <s>Turn off it.</s> <s>I'll pick up you.</s></span></li>
+<li><b>Não esqueça a partícula.</b><br>✓ I'm looking for my keys.<br><span class="no">✗ <s>I'm looking my keys.</s></span></li>
+<li><b>"Desistir de" é GIVE UP, sem OF.</b><br>✓ Don't give up your dreams.<br><span class="no">✗ <s>Don't give up of your dreams.</s></span></li>
+<li><b>"Crescer" (pessoa) é GROW UP.</b><br>✓ I grew up in Recife.<br><span class="no">✗ <s>I grew in Recife.</s></span></li>
+<li><b>"Ligar, desligar" aparelhos é TURN ON, TURN OFF.</b><br>✓ Turn on the TV.<br><span class="no">✗ <s>Connect the TV.</s> <s>Open the TV.</s></span></li>
+<li><b>Na pergunta, a partícula fica no fim.</b><br>✓ What are you waiting for?<br><span class="no">✗ <s>For what are you waiting?</s></span></li>
+<li><b>O verbo é separado; o substantivo, junto.</b><br>✓ You need to log in. — Enter your login.<br><span class="no">✗ <s>You need to login.</s></span><br>Comum na internet, mas fora da norma.</li>
+<li><b>Na conversa, prefira o phrasal verb.</b><br>✓ Let's put off the barbecue.<br>Let's postpone the barbecue — certo, mas formal demais entre amigos.</li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Phrasal verbs</h2>
-    <p>A phrasal verb is <b>one verb</b> made of a verb and one or two particles. Sometimes the meaning is the sum of the parts; sometimes it is quite different.</p>
-    <h3>The literal meaning: direction</h3><p>The most common particles show direction:</p>
-    <ul><li><b>up</b> — toward a higher place</li><li><b>down</b> — toward a lower place</li><li><b>in</b> — to the inside</li><li><b>out</b> — to the outside</li><li><b>by</b> — past something</li></ul>
-    <p>Add the particle to a verb of movement. <b>GO</b> = move:</p>
-    <ul><li>go up = move higher</li><li>go down = move lower</li><li>go in = enter</li><li>go out = leave</li><li>go by = pass</li></ul>
-    <p class="note"><i>Life goes by so fast.</i></p>
-    <p>The verb tells you <b>how</b> someone moves:</p>
-    <ul><li>go by = pass</li><li>walk by = pass on foot</li><li>run by = pass running</li><li>drive by = pass in a car</li><li>fly by = pass in the air</li></ul>
-    <p class="note">Portuguese usually has a single verb (entrar, sair, passar). English prefers movement + direction.</p>
-    <h3>The figurative meaning</h3><p>Here the meaning isn't the sum of the parts, so each one must be learned:</p>
-    <ul><li>look for = search</li><li>run into = meet by chance</li><li>give up = quit</li><li>turn down = refuse</li></ul>
-    <h3>Separable and inseparable</h3>
-    <ul><li>Turn off the light. = Turn the light off.</li><li>With a pronoun, always in the middle — Turn <b>it</b> off. (<s>turn off it</s>)</li><li>Inseparable — Look <b>for</b> it. (<s>look it for</s>)</li><li>Inseparable — I ran <b>into</b> him.</li></ul>
-    <h3>What each particle suggests</h3><p>Not a guarantee, but a good clue:</p>
-    <table class="ptable"><tr><th>Particle</th><th>Idea</th><th>Examples</th></tr><tr><td><b>up</b></td><td>increase, complete</td><td>turn up<br>speak up<br>eat up<br>clean up</td></tr><tr><td><b>down</b></td><td>reduce, record</td><td>slow down<br>calm down<br>write down</td></tr><tr><td><b>in</b></td><td>enter, join, fill</td><td>check in<br>fill in<br>drop in<br>give in</td></tr><tr><td><b>out</b></td><td>to the end, discover, exit</td><td>run out<br>sell out<br>find out<br>figure out</td></tr><tr><td><b>into</b></td><td>change, contact, investigation</td><td>turn into<br>run into<br>look into<br>talk into</td></tr><tr><td><b>by</b></td><td>pass near, keep going</td><td>stop by<br>drop by<br>get by<br>stand by</td></tr><tr><td><b>off</b></td><td>disconnect, leave, cancel</td><td>turn off<br>take off<br>set off<br>call off</td></tr><tr><td><b>on</b></td><td>connect, continue, contact</td><td>turn on<br>go on<br>put on<br>try on</td></tr><tr><td><b>back</b></td><td>return</td><td>call back<br>give back<br>come back</td></tr><tr><td><b>over</b></td><td>across, again</td><td>come over<br>think over<br>get over</td></tr><tr><td><b>away</b></td><td>distance, disappear</td><td>go away<br>throw away<br>give away</td></tr><tr><td><b>around</b></td><td>around, aimlessly</td><td>look around<br>show around<br>hang around</td></tr></table>
-    <h3>Three-word phrasal verbs</h3>
-    <ul><li>look forward to = wait eagerly for</li><li>get along with = have a good relationship with</li><li>run out of = have no more</li><li>come up with = think of</li><li>put up with = tolerate</li><li>look up to = admire</li></ul>
-    <h3>One phrasal verb, many meanings</h3>
-    <ul><li><b>take off</b><ul><li>The plane took off at 7. — leave the ground</li><li>Take off your shoes. — remove (clothes)</li></ul></li><li><b>pick up</b><ul><li>I'll pick you up at nine. — collect</li><li>I picked up some Spanish in Chile. — learn informally</li><li>Nobody picked up. — answer the phone</li></ul></li><li><b>work out</b><ul><li>I work out three times a week. — exercise</li><li>Don't worry, it'll work out. — be successful</li><li>We worked out the problem. — solve</li></ul></li><li><b>turn down</b><ul><li>Turn down the music. — lower the volume</li><li>She turned down the offer. — refuse</li></ul></li></ul>
-    <h3>Informal × formal: the Latin verb</h3>
-    <p>English has two layers of vocabulary: the Germanic one, for everyday use, and the Latin one, more formal. Almost every phrasal verb has a Latin equivalent.</p>
-    <p class="note">The Latin verb is easier for Portuguese speakers, because it looks like Portuguese: <i>postpone</i>, <i>investigate</i>. That's why Brazilians tend to use only the Latin verb and sound too formal in conversation.</p>
-    <table><tr><th>Latin verb (formal)</th><th>Phrasal verb (informal)</th></tr><tr><td>discover</td><td>find out</td></tr><tr><td>cancel</td><td>call off</td></tr><tr><td>investigate</td><td>look into</td></tr><tr><td>create, invent</td><td>come up with</td></tr><tr><td>establish</td><td>set up</td></tr><tr><td>execute, perform</td><td>carry out</td></tr><tr><td>indicate</td><td>point out</td></tr><tr><td>continue</td><td>go on</td></tr><tr><td>reject, decline</td><td>turn down</td></tr><tr><td>review</td><td>go over</td></tr></table>
-    <table><tr><th>Conversation</th><th>Formal</th></tr><tr><td>Can you look into it and get back to me?</td><td>Could you investigate the matter and contact me?</td></tr><tr><td>We need to put off the barbecue.</td><td>The event has been postponed.</td></tr><tr><td>Let's go over the report tomorrow.</td><td>We will review the report tomorrow.</td></tr></table>
-    <h3>When to avoid them</h3>
-    <ul><li>Ambiguity — <i>He picked me up</i> can mean collect, lift or cheer up. Give context.</li><li>Instructions — prefer <i>return it to its place</i> to <i>put it back</i>.</li><li>Repetition — <s>John called me to call off the meeting</s> → John called me to cancel the meeting.</li></ul>`
+<div class="kit">
+<h2>Phrasal Verbs</h2>
+<p class="gist">A phrasal verb is <b>one verb</b> made of a verb and one or two particles (up, down, in, out, off…).<br>Sometimes the meaning is the sum of the parts (<i>go out</i>); sometimes it's something else (<i>give up</i> = stop trying).</p>
+<div class="legend"><span class="r2">verb</span><span class="r3">particle</span><span class="r1">object</span></div>
+<div class="formula"><span class="r2">verb</span><i>+</i><span class="r3">particle</span></div>
+<div class="formula"><span class="r2">verb</span><i>+</i><span class="r3">particle</span><i>+</i><span class="r1">object</span></div>
+
+<h3>The literal meaning: direction</h3>
+<p>The most common particles show direction. Add the particle to a verb of movement.</p>
+<table>
+<tr><th>Particle</th><th>With GO</th></tr>
+<tr><td>up — higher</td><td><span class="r2">go</span> <span class="r3">up</span> = ascend</td></tr>
+<tr><td>down — lower</td><td><span class="r2">go</span> <span class="r3">down</span> = descend</td></tr>
+<tr><td>in — inside</td><td><span class="r2">go</span> <span class="r3">in</span> = enter</td></tr>
+<tr><td>out — outside</td><td><span class="r2">go</span> <span class="r3">out</span> = exit</td></tr>
+<tr><td>by — passing near</td><td><span class="r2">go</span> <span class="r3">by</span> = pass</td></tr>
+<tr><td>back — to the start</td><td><span class="r2">go</span> <span class="r3">back</span> = return</td></tr>
+<tr><td>away — far</td><td><span class="r2">go</span> <span class="r3">away</span> = leave</td></tr>
+</table>
+<ul class="ex">
+<li>Life <span class="r2">goes</span> <span class="r3">by</span> so fast.</li>
+</ul>
+<p class="cond">The verb says how you move; the particle, where</p>
+<ul class="ex">
+<li><span class="r2">walk</span> <span class="r3">by</span> = pass on foot</li>
+<li><span class="r2">run</span> <span class="r3">out</span> = leave running</li>
+<li><span class="r2">drive</span> <span class="r3">back</span> = return by car</li>
+<li><span class="r2">swim</span> <span class="r3">across</span> = cross by swimming</li>
+<li>A bird <span class="r2">flew</span> <span class="r3">in</span>.</li>
+</ul>
+<p>Portuguese usually uses one verb (entrar, sair, passar) and adds the manner after it if needed: "entrou correndo". English prefers movement + direction: <i>ran in</i>.</p>
+
+<h3>The figurative meaning</h3>
+<p>Here the meaning isn't the sum of the parts, and you need to learn each one.</p>
+<ul class="ex">
+<li><span class="r2">look</span> <span class="r3">for</span> = search for</li>
+<li><span class="r2">run</span> <span class="r3">into</span> = meet by chance</li>
+<li><span class="r2">give</span> <span class="r3">up</span> = stop trying</li>
+<li><span class="r2">turn</span> <span class="r3">down</span> = refuse</li>
+<li><span class="r2">get</span> <span class="r3">over</span> = recover from</li>
+<li><span class="r2">find</span> <span class="r3">out</span> = discover</li>
+</ul>
+
+<h3>Separable and inseparable</h3>
+<p class="cond">Separable — the object can go in the middle or at the end</p>
+<ul class="ex">
+<li><span class="r2">Turn</span> <span class="r3">off</span> <span class="r1">the light</span>. = <span class="r2">Turn</span> <span class="r1">the light</span> <span class="r3">off</span>.</li>
+<li><span class="r2">Write</span> <span class="r3">down</span> <span class="r1">the address</span>. = <span class="r2">Write</span> <span class="r1">the address</span> <span class="r3">down</span>.</li>
+</ul>
+<p class="cond">With a pronoun, the object must go in the middle</p>
+<ul class="ex">
+<li><span class="r2">Turn</span> <span class="r1">it</span> <span class="r3">off</span>. <span class="pt">— not <s>turn off it</s></span></li>
+<li>I'll <span class="r2">pick</span> <span class="r1">you</span> <span class="r3">up</span> at nine. <span class="pt">— not <s>pick up you</s></span></li>
+</ul>
+<p class="cond">A long object — at the end</p>
+<ul class="ex">
+<li><span class="r2">Turn</span> <span class="r3">off</span> <span class="r1">all the lights in the house</span>.</li>
+</ul>
+<p class="cond">Inseparable — the object always after the particle</p>
+<ul class="ex">
+<li><span class="r2">Look</span> <span class="r3">for</span> <span class="r1">it</span>. <span class="pt">— not <s>look it for</s></span></li>
+<li>I <span class="r2">ran</span> <span class="r3">into</span> <span class="r1">him</span>.</li>
+<li>She <span class="r2">got</span> <span class="r3">over</span> <span class="r1">it</span>.</li>
+<li><span class="r2">Take</span> <span class="r3">care of</span> <span class="r1">them</span>.</li>
+</ul>
+<p class="cond">No object — intransitive</p>
+<ul class="ex">
+<li>The plane <span class="r2">took</span> <span class="r3">off</span>.</li>
+<li><span class="r2">Calm</span> <span class="r3">down</span>!</li>
+<li>What time did you <span class="r2">wake</span> <span class="r3">up</span>?</li>
+</ul>
+<p>To know if a phrasal verb separates, check the dictionary: <i>turn sth off</i> (separable), <i>look for sth</i> (inseparable). When in doubt, with a noun, put the object at the end: it works in both cases.</p>
+<ol class="exc">
+<li><span class="tag">Exception</span> Some are always separated: <i>talk <span class="r1">someone</span> into</i>, <i>tell <span class="r1">the twins</span> apart</i>, <i>get <span class="r1">someone</span> down</i> (depress). <i>Don't let it get you down.</i></li>
+</ol>
+
+<h3>Three-word phrasal verbs</h3>
+<p>They're inseparable: the object goes after the last particle.</p>
+<table>
+<tr><th>Phrasal verb</th><th>Meaning</th></tr>
+<tr><td>look forward to</td><td>wait for with pleasure</td></tr>
+<tr><td>get along with</td><td>have a good relationship with</td></tr>
+<tr><td>run out of</td><td>have no more of<br><span class="pt">We ran out of milk.</span></td></tr>
+<tr><td>come up with</td><td>think of, invent<br><span class="pt">She came up with a great solution.</span></td></tr>
+<tr><td>put up with</td><td>tolerate<br><span class="pt">I can't put up with this noise.</span></td></tr>
+<tr><td>catch up with</td><td>reach; talk about recent news</td></tr>
+<tr><td>look up to</td><td>admire<br><span class="pt">I look up to my grandfather.</span></td></tr>
+<tr><td>look down on</td><td>feel superior to</td></tr>
+<tr><td>keep up with</td><td>stay at the same pace as</td></tr>
+<tr><td>get away with</td><td>escape punishment for</td></tr>
+</table>
+
+<h3>The idea of each particle</h3>
+<p>The particle doesn't guarantee the meaning, but it's a good clue.</p>
+<table>
+<tr><th>Particle</th><th>Idea</th><th>Examples</th></tr>
+<tr><td><b>up</b></td><td>increase, complete</td><td>turn up<br>speak up<br>eat up<br>clean up</td></tr>
+<tr><td><b>down</b></td><td>decrease, record</td><td>slow down<br>calm down<br>write down</td></tr>
+<tr><td><b>in</b></td><td>enter, take part, fill</td><td>check in<br>fill in<br>drop in<br>give in</td></tr>
+<tr><td><b>out</b></td><td>to the end, discover, leave</td><td>run out<br>sell out<br>find out<br>figure out</td></tr>
+<tr><td><b>into</b></td><td>change, contact, investigation</td><td>turn into<br>run into<br>look into<br>talk into</td></tr>
+<tr><td><b>by</b></td><td>pass near, keep going</td><td>stop by<br>drop by<br>get by<br>stand by</td></tr>
+<tr><td><b>off</b></td><td>switch off, depart, cancel</td><td>turn off<br>take off<br>set off<br>call off</td></tr>
+<tr><td><b>on</b></td><td>switch on, continue, wear</td><td>turn on<br>go on<br>put on<br>try on</td></tr>
+<tr><td><b>back</b></td><td>return</td><td>call back<br>give back<br>come back</td></tr>
+<tr><td><b>over</b></td><td>from one side to the other, again</td><td>come over<br>think over<br>get over</td></tr>
+<tr><td><b>away</b></td><td>distance, disappear</td><td>go away<br>throw away<br>give away</td></tr>
+<tr><td><b>around</b></td><td>in a circle, without a goal</td><td>look around<br>show around<br>hang around</td></tr>
+</table>
+
+<h3>One phrasal verb, several meanings</h3>
+<ul class="ex">
+<li><b>take off</b>
+<ul><li>The plane took off at 7. <span class="pt">— leave the ground</span></li>
+<li>Take off your shoes. <span class="pt">— remove (clothes)</span></li>
+<li>Her career took off. <span class="pt">— become successful</span></li></ul></li>
+<li><b>pick up</b>
+<ul><li>I'll pick you up at nine. <span class="pt">— collect someone</span></li>
+<li>Pick up your toys. <span class="pt">— lift from the floor</span></li>
+<li>I picked up some Spanish in Chile. <span class="pt">— learn without studying</span></li>
+<li>Nobody picked up. <span class="pt">— answer the phone</span></li></ul></li>
+<li><b>make up</b>
+<ul><li>He made up an excuse. <span class="pt">— invent</span></li>
+<li>They argued, but they made up. <span class="pt">— become friends again</span></li>
+<li>Women make up half the team. <span class="pt">— form, compose</span></li></ul></li>
+<li><b>work out</b>
+<ul><li>I work out three times a week. <span class="pt">— exercise</span></li>
+<li>Don't worry, it'll work out. <span class="pt">— end well</span></li>
+<li>We worked out the problem. <span class="pt">— solve</span></li></ul></li>
+<li><b>turn down</b>
+<ul><li>Turn down the music. <span class="pt">— lower the volume</span></li>
+<li>She turned down the job offer. <span class="pt">— refuse</span></li></ul></li>
+</ul>
+<ul class="ex">
+<li>On July 16, 1969, Apollo 11 <span class="r2">took</span> <span class="r3">off</span> from Florida. Four days later, two astronauts walked on the Moon.</li>
+</ul>
+
+<h3>Tenses, questions and the passive</h3>
+<p class="cond">Only the verb changes; the particle stays the same</p>
+<ul class="ex">
+<li>She <span class="r2">gave</span> <span class="r3">up</span>. <span class="pt">— give, gave, given</span></li>
+<li>I'm <span class="r2">looking</span> <span class="r3">for</span> my keys.</li>
+<li>He has <span class="r2">grown</span> <span class="r3">up</span>.</li>
+</ul>
+<p class="cond">In questions, the particle goes at the end</p>
+<ul class="ex">
+<li>What are you <span class="r2">looking</span> <span class="r3">for</span>? <span class="pt">— not <s>For what are you looking?</s></span></li>
+<li>Who do you <span class="r2">take</span> <span class="r3">after</span>? <span class="pt">= who in your family do you resemble?</span></li>
+</ul>
+<p class="cond">In the passive, the particle stays with the verb</p>
+<ul class="ex">
+<li>The meeting was <span class="r2">called</span> <span class="r3">off</span>.</li>
+<li>The kids are well <span class="r2">looked</span> <span class="r3">after</span>.</li>
+</ul>
+
+<h3>Phrasal verb × noun</h3>
+<p>Many phrasal verbs become nouns or adjectives, as one word or with a hyphen. The verb stays separate.</p>
+<table>
+<tr><th>Verb</th><th>Noun</th></tr>
+<tr><td>log in</td><td>a login</td></tr>
+<tr><td>set up</td><td>a setup</td></tr>
+<tr><td>back up</td><td>a backup</td></tr>
+<tr><td>work out</td><td>a workout</td></tr>
+<tr><td>break down</td><td>a breakdown</td></tr>
+<tr><td>check in</td><td>a check-in</td></tr>
+<tr><td>take out</td><td>takeout<br><span class="pt">British: takeaway</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r2">Log</span> <span class="r3">in</span> with your email. <span class="pt">— verb, two words</span></li>
+<li>I forgot my login. <span class="pt">— noun, one word</span></li>
+</ul>
+<p>Pronunciation changes too: in the verb, the stress is on the particle (<i>check IN</i>); in the noun, on the first part (<i>a CHECK-in</i>). More in the lesson One Word or Two? (B2).</p>
+
+<h3>Phrasal verb × verb of Latin origin</h3>
+<p>English has two layers of vocabulary: the Germanic one, for everyday life, and the Latin and French one, more formal. Phrasal verbs belong to the everyday layer. Almost all of them have a Latin equivalent that sounds more formal, technical or distant.</p>
+<p>The Latin verb is easier for Brazilians, because it looks like Portuguese: <i>postpone</i>, <i>investigate</i>. That's why Brazilians tend to use only the Latin verb and sound too formal in conversation.</p>
+<table>
+<tr><th>Latin — formal</th><th>Phrasal verb — informal</th></tr>
+<tr><td>discover</td><td>find out</td></tr>
+<tr><td>cancel</td><td>call off</td></tr>
+<tr><td>postpone</td><td>put off</td></tr>
+<tr><td>investigate</td><td>look into</td></tr>
+<tr><td>create, invent</td><td>come up with</td></tr>
+<tr><td>establish</td><td>set up</td></tr>
+<tr><td>execute, perform</td><td>carry out</td></tr>
+<tr><td>indicate</td><td>point out</td></tr>
+<tr><td>continue</td><td>go on</td></tr>
+<tr><td>reject, decline</td><td>turn down</td></tr>
+<tr><td>review</td><td>go over</td></tr>
+<tr><td>tolerate</td><td>put up with</td></tr>
+</table>
+<table>
+<tr><th>Conversation</th><th>Formal</th></tr>
+<tr><td>Can you look into it and get back to me?</td><td>Could you investigate the matter and contact me?</td></tr>
+<tr><td>We need to put off the barbecue.</td><td>The event has been postponed.</td></tr>
+<tr><td>Let's go over the report tomorrow.</td><td>We will review the report tomorrow.</td></tr>
+</table>
+
+<h3>When to use them</h3>
+<p class="cond">In informal conversation — freely</p>
+<ul class="ex">
+<li>My wife always backs me up. <span class="pt">= supports me</span></li>
+<li>I can't wait to hang out with my friends. <span class="pt">= spend time with</span></li>
+</ul>
+<p class="cond">When there's no easy alternative</p>
+<ul class="ex">
+<li>My dad ran into an old friend at the grocery store.</li>
+<li>The anesthesia might wear off. <span class="pt">= stop having an effect</span></li>
+<li>My friend talked me into going to the gym. <span class="pt">= persuaded me to</span></li>
+<li>Nobody can talk her out of it. <span class="pt">= persuade her not to</span></li>
+</ul>
+<p class="cond">To add direction, emphasis or urgency</p>
+<ul class="ex">
+<li>The music is too loud. Turn it down a bit.</li>
+<li>Hurry up!</li>
+<li>Write it down.</li>
+</ul>
+
+<h3>When to avoid them</h3>
+<p class="cond">Ambiguity — add context or change the word</p>
+<ul class="ex">
+<li>My friend always picks me up. <span class="pt">— collects me? lifts me? cheers me up?</span></li>
+</ul>
+<p class="cond">Instructions and formal texts</p>
+<ul class="ex">
+<li>Return the tool to its proper place. <span class="pt">— clearer than put it back</span></li>
+<li>Please give me a call. <span class="pt">— instead of Hit me up</span></li>
+</ul>
+<p class="cond">Repetition</p>
+<ul class="ex">
+<li>John called me to <s>call off</s> cancel the meeting.</li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p>These show up all the time in series, songs and social media.</p>
+<table>
+<tr><th>Phrasal verb</th><th>Meaning</th></tr>
+<tr><td>hang out</td><td>spend time together</td></tr>
+<tr><td>chill out</td><td>relax</td></tr>
+<tr><td>freak out</td><td>panic, lose control</td></tr>
+<tr><td>show up</td><td>appear, arrive</td></tr>
+<tr><td>mess up</td><td>ruin, make a mistake</td></tr>
+<tr><td>zone out</td><td>stop paying attention</td></tr>
+<tr><td>hit someone up</td><td>contact, send a message<br><span class="pt">HMU = hit me up</span></td></tr>
+<tr><td>level up</td><td>go to the next level, improve</td></tr>
+</table>
+<p class="cond">Social media nouns</p>
+<ul class="ex">
+<li>a glow-up <span class="pt">= a transformation for the better</span></li>
+<li>a shout-out <span class="pt">= a public mention or thanks; also shoutout</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>A pronoun goes in the middle of separable verbs.</b><br>✓ Turn it off.<br>✓ I'll pick you up.<br><span class="no">✗ <s>Turn off it.</s> <s>I'll pick up you.</s></span></li>
+<li><b>Don't forget the particle.</b><br>✓ I'm looking for my keys.<br><span class="no">✗ <s>I'm looking my keys.</s></span></li>
+<li><b>GIVE UP, without OF.</b><br>✓ Don't give up your dreams.<br><span class="no">✗ <s>Don't give up of your dreams.</s></span></li>
+<li><b>People GROW UP.</b><br>✓ I grew up in Recife.<br><span class="no">✗ <s>I grew in Recife.</s></span></li>
+<li><b>Devices: TURN ON, TURN OFF.</b><br>✓ Turn on the TV.<br><span class="no">✗ <s>Connect the TV.</s> <s>Open the TV.</s></span></li>
+<li><b>In questions, the particle goes at the end.</b><br>✓ What are you waiting for?<br><span class="no">✗ <s>For what are you waiting?</s></span></li>
+<li><b>The verb is two words; the noun, one.</b><br>✓ You need to log in. — Enter your login.<br><span class="no">✗ <s>You need to login.</s></span><br>Common online, but nonstandard.</li>
+<li><b>In conversation, prefer the phrasal verb.</b><br>✓ Let's put off the barbecue.<br>Let's postpone the barbecue — correct, but too formal among friends.</li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
