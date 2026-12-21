@@ -5,65 +5,295 @@ addLesson({
   tags:["future continuous","will be + -ing","future perfect","will have","this time next week","polite questions","planning a trip"],
   explanation:{
 pt:`
-    <h2>Future Continuous</h2>
-    <p><b>will be + verbo com -ING</b> — uma ação <b>em andamento</b> num momento do futuro.</p>
-    <ul>
-      <li>"Amanhã às 8, vou estar trabalhando." → Tomorrow at 8, I'll be working.</li>
-      <li>This time next week, I'll be traveling.</li>
-      <li>Don't call me at 7. I'll be driving.</li>
-      <li>In 2061, astronomers will be watching Halley's Comet again.</li>
-    </ul>
-    <p>Negativa: I won't be working on Sunday.<br>Pergunta: Will you be using the car tonight?</p>
-    <h3>Perguntas educadas</h3>
-    <p>Perguntar sobre os planos da pessoa soa menos direto que pedir: <i>Will you be using the car tonight?</i> é mais educado que <i>Can I use the car?</i><br>Will you be joining us for dinner?</p>
-    <p>Expressões típicas: this time next week<br>this time tomorrow<br>at 8 p.m. tomorrow<br>in ten years' time</p>
-    <h3>Cuidado com o gerundismo</h3>
-    <p>O "vou estar enviando" do telemarketing não vira Future Continuous. Para uma promessa ou ação simples, use o WILL:</p>
-    <ul>
-      <li><s>I will be sending the email.</s> → I'll send the email.</li>
-      <li><s>Vou estar transferindo a sua ligação.</s> → Let me transfer your call.</li>
-    </ul>
-    <h3>Future Perfect: WILL HAVE + particípio</h3>
-    <p>Uma ação que <b>já vai estar terminada</b> antes de um momento do futuro:</p>
-    <ul>
-      <li>By 2030, I'll have finished my degree.</li>
-      <li>By the time you get here, we'll have eaten.</li>
-    </ul>
-    <table>
-      <tr><th></th><th>Future Continuous</th><th>Future Perfect</th></tr>
-      <tr><td>Ideia</td><td>em andamento naquele momento</td><td>terminado antes dele</td></tr>
-      <tr><td>Exemplo</td><td>At 8, I'll be having dinner.</td><td>By 8, I'll have had dinner.</td></tr>
-    </table>`,
+<div class="kit">
+<h2>Future Continuous and Future Perfect</h2>
+<p class="gist">Future Continuous: em andamento num momento do futuro ("vou estar trabalhando").<br>Future Perfect: terminado antes de um momento do futuro ("vou ter terminado").</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">will be / will have</span><span class="r2">verbo -⁠ING / particípio</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">will be</span><i>+</i><span class="r2">verbo -⁠ING</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">will have</span><i>+</i><span class="r2">particípio</span></div>
+
+<h3>Future Continuous: quando usar</h3>
+<p class="cond">Em andamento num momento do futuro</p>
+<ul class="ex">
+<li>Tomorrow at 8, <span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">working</span>. <span class="pt">= Amanhã às 8, vou estar trabalhando.</span></li>
+<li>This time next week, <span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">traveling</span>.</li>
+<li>In 2061, <span class="r1">astronomers</span> <span class="r4">will be</span> <span class="r2">watching</span> Halley's Comet again.</li>
+</ul>
+<p class="cond">Uma ação longa interrompida por outra — when + presente</p>
+<ul class="ex">
+<li>Don't call me at 7. <span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">driving</span>.</li>
+<li>When you arrive, <span class="r1">we</span><span class="r4">'ll be</span> <span class="r2">having</span> dinner. <span class="pt">— <s>when you will arrive</s></span></li>
+</ul>
+<p class="cond">Algo que vai acontecer de qualquer jeito, pela rotina ou pelo plano</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">seeing</span> Ana tomorrow anyway, so I can give it to her.</li>
+<li><span class="r1">The train</span> <span class="r4">will be</span> <span class="r2">arriving</span> at platform 2 shortly. <span class="pt">— aviso</span></li>
+</ul>
+<p class="cond">Perguntas educadas sobre os planos de alguém</p>
+<ul class="ex">
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be</span> <span class="r2">using</span> the car tonight? <span class="pt">— soa menos direto que <i>Can I use the car?</i></span></li>
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be</span> <span class="r2">joining</span> us for dinner? <span class="pt">= Você vai jantar com a gente?</span></li>
+</ul>
+<p>Compare: <i>Will you join us?</i> é um convite ou pedido; <i>Will you be joining us?</i> só pergunta o plano.</p>
+<p class="cond">Suposição sobre o que está acontecendo agora</p>
+<ul class="ex">
+<li>Don't call them now. <span class="r1">They</span><span class="r4">'ll be</span> <span class="r2">having</span> dinner. <span class="pt">= Devem estar jantando.</span></li>
+</ul>
+
+<h3>Future Continuous: a forma</h3>
+<p class="cond">Afirmativa — will be → 'll be</p>
+<ul class="ex">
+<li><span class="r1">She</span><span class="r4">'ll be</span> <span class="r2">teaching</span> all morning.</li>
+<li><span class="r1">It</span><span class="r4">'ll be</span> <span class="r2">raining</span> all weekend.</li>
+</ul>
+<p class="cond">Negativa — will not be → won't be</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">won't be</span> <span class="r2">working</span> on Sunday.</li>
+<li><span class="r1">Pedro</span> <span class="r4">won't be</span> <span class="r2">coming</span> to dinner.</li>
+</ul>
+<p class="cond">Pergunta — will + sujeito + be + -⁠ING</p>
+<ul class="ex">
+<li><span class="r4">Will</span> <span class="r1">she</span> <span class="r4">be</span> <span class="r2">working</span> tomorrow?<ul class="ex"><li>Yes, she will.</li><li>No, she won't.</li></ul></li>
+<li>What <span class="r4">will</span> <span class="r1">you</span> <span class="r4">be</span> <span class="r2">doing</span> this time next year?</li>
+</ul>
+<p class="cond">Com going to — o mesmo sentido</p>
+<ul class="ex">
+<li><span class="r1">I</span>'m going to be <span class="r2">working</span> late tonight.</li>
+</ul>
+
+<h3>Future Perfect: quando usar</h3>
+<p class="cond">Terminado antes de um momento do futuro — by, by the time, before</p>
+<ul class="ex">
+<li>By 2030, <span class="r1">I</span><span class="r4">'ll have</span> <span class="r2">finished</span> my degree. <span class="pt">= Até 2030, vou ter terminado a faculdade.</span></li>
+<li>By the time you get here, <span class="r1">we</span><span class="r4">'ll have</span> <span class="r2">eaten</span>. <span class="pt">— <s>by the time you will get</s></span></li>
+</ul>
+<p class="cond">In + tempo — daqui a</p>
+<ul class="ex">
+<li>In two years, <span class="r1">she</span><span class="r4">'ll have</span> <span class="r2">graduated</span>.</li>
+</ul>
+<p class="cond">Duração até um momento do futuro — verbos de estado</p>
+<ul class="ex">
+<li>Next month, <span class="r1">we</span><span class="r4">'ll have</span> <span class="r2">been</span> married for 20 years.</li>
+<li>By June, <span class="r1">I</span><span class="r4">'ll have</span> <span class="r2">known</span> her for a decade.</li>
+</ul>
+<p class="cond">Suposição sobre o passado — mais comum no inglês britânico</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'ll have</span> <span class="r2">heard</span> the news, I'm sure. <span class="pt">= Você já deve ter ouvido a notícia.</span></li>
+</ul>
+
+<h3>Future Perfect: a forma</h3>
+<p class="cond">Afirmativa — will have → 'll have</p>
+<ul class="ex">
+<li><span class="r1">They</span><span class="r4">'ll have</span> <span class="r2">left</span> by then.</li>
+</ul>
+<p class="cond">Negativa — won't have</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">won't have</span> <span class="r2">finished</span> by Friday.</li>
+</ul>
+<p class="cond">Pergunta — will + sujeito + have + particípio</p>
+<ul class="ex">
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">have</span> <span class="r2">finished</span> by 6?<ul class="ex"><li>Yes, I will.</li><li>No, I won't.</li></ul></li>
+<li>How many countries <span class="r4">will</span> <span class="r1">you</span> <span class="r4">have</span> <span class="r2">visited</span> by the end of the trip?</li>
+</ul>
+<p class="cond">Na voz passiva — will have been + particípio</p>
+<ul class="ex">
+<li>The bridge <span class="r4">will have been</span> <span class="r2">finished</span> by 2028.</li>
+</ul>
+
+<h3>Future Perfect Continuous</h3>
+<p class="cond">Duração até um momento do futuro — verbos de ação</p>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">will have been</span><i>+</i><span class="r2">verbo -⁠ING</span></div>
+<ul class="ex">
+<li>In June, <span class="r1">I</span><span class="r4">'ll have been</span> <span class="r2">working</span> here for ten years. <span class="pt">= Em junho, vai fazer dez anos que trabalho aqui.</span></li>
+<li>By the time we land, <span class="r1">we</span><span class="r4">'ll have been</span> <span class="r2">flying</span> for twelve hours.</li>
+</ul>
+
+<h3>Comparando</h3>
+<table>
+<tr><th>Future Continuous</th><th>Future Perfect</th></tr>
+<tr><td>em andamento naquele momento</td><td>terminado antes daquele momento</td></tr>
+<tr><td>At 8, I'll be having dinner.<br><span class="pt">— às 8, estarei jantando</span></td><td>By 8, I'll have had dinner.<br><span class="pt">— às 8, já terei jantado</span></td></tr>
+<tr><td>When you call, I'll be writing the report.</td><td>When you call, I'll have written the report.</td></tr>
+</table>
+<p class="cond">By × until</p>
+<ul class="ex">
+<li>I'll have finished <b>by</b> Friday. <span class="pt">= até sexta, no máximo</span></li>
+<li>I'll be working <b>until</b> Friday. <span class="pt">= até sexta, sem parar</span></li>
+</ul>
+
+<h3>Na fala</h3>
+<p class="cond">'ll have → 'll've, em pronúncia rápida</p>
+<ul class="ex">
+<li>I'll've finished by then. <span class="pt">— só na fala; na escrita, I'll have</span></li>
+</ul>
+<p class="cond">Gonna be, I'ma be — informal</p>
+<ul class="ex">
+<li>I'm gonna be working late. <span class="pt">— padrão: I'm going to be working late.</span></li>
+<li>I'ma be busy tomorrow. <span class="pt">— gíria, músicas e redes sociais</span></li>
+</ul>
+<p class="cond">Shall — inglês britânico formal, com I e we</p>
+<ul class="ex">
+<li>We shall be arriving at noon. <span class="pt">= We'll be arriving at noon.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>O gerundismo do telemarketing não vira Future Continuous: para uma ação simples, WILL.</b><br>✓ I'll send the email.<br>✓ Let me transfer your call.<br><span class="no">✗ <s>I will be sending the email.</s></span></li>
+<li><b>Depois de when, by the time, before, until: presente, não will.</b><br>✓ By the time you get here, we'll have eaten.<br><span class="no">✗ <s>By the time you will get here…</s></span></li>
+<li><b>Future Perfect com o particípio.</b><br>✓ I'll have finished.<br><span class="no">✗ <s>I'll have finish.</s></span><br><span class="no">✗ <s>I'll have went.</s></span></li>
+<li><b>"Até" com prazo é BY; com duração, UNTIL.</b><br>✓ Send it by Friday.<br><span class="no">✗ <s>Send it until Friday.</s></span></li>
+<li><b>Verbo de estado não vai para o -⁠ING.</b><br>✓ This time tomorrow, I'll be in Rome.<br><span class="no">✗ <s>This time tomorrow, I'll be being in Rome.</s></span><br>✓ I'll know the results tomorrow.<br><span class="no">✗ <s>I'll be knowing the results tomorrow.</s></span></li>
+<li><b>O BE não sai.</b><br>✓ I'll be working.<br><span class="no">✗ <s>I'll working.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Future Continuous</h2>
-    <p><b>will be + verb + -ING</b> — an action <b>in progress</b> at a moment in the future.</p>
-    <ul>
-      <li>Tomorrow at 8, I'll be working.</li>
-      <li>This time next week, I'll be traveling.</li>
-      <li>Don't call me at 7. I'll be driving.</li>
-      <li>In 2061, astronomers will be watching Halley's Comet again.</li>
-    </ul>
-    <p>Negative: I won't be working on Sunday.<br>Question: Will you be using the car tonight?</p>
-    <h3>Polite questions</h3>
-    <p>Asking about someone's plans sounds less direct than a request: <i>Will you be using the car tonight?</i> is more polite than <i>Can I use the car?</i><br>Will you be joining us for dinner?</p>
-    <p>Typical expressions: this time next week<br>this time tomorrow<br>at 8 p.m. tomorrow<br>in ten years' time</p>
-    <h3>Careful with "gerundismo"</h3>
-    <p>For a simple promise or action, use WILL, not the Future Continuous:</p>
-    <ul>
-      <li><s>I will be sending the email.</s> → I'll send the email.</li>
-      <li><s>I'll be transferring your call.</s> → Let me transfer your call.</li>
-    </ul>
-    <h3>Future Perfect: WILL HAVE + past participle</h3>
-    <p>An action that <b>will be finished</b> before a moment in the future:</p>
-    <ul>
-      <li>By 2030, I'll have finished my degree.</li>
-      <li>By the time you get here, we'll have eaten.</li>
-    </ul>
-    <table>
-      <tr><th></th><th>Future Continuous</th><th>Future Perfect</th></tr>
-      <tr><td>Idea</td><td>in progress at that moment</td><td>finished before it</td></tr>
-      <tr><td>Example</td><td>At 8, I'll be having dinner.</td><td>By 8, I'll have had dinner.</td></tr>
-    </table>`
+<div class="kit">
+<h2>Future Continuous and Future Perfect</h2>
+<p class="gist">Future Continuous: in progress at a moment in the future ("I'll be working").<br>Future Perfect: finished before a moment in the future ("I'll have finished").</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">will be / will have</span><span class="r2">verb -⁠ING / past participle</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">will be</span><i>+</i><span class="r2">verb -⁠ING</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">will have</span><i>+</i><span class="r2">past participle</span></div>
+
+<h3>Future Continuous: when to use it</h3>
+<p class="cond">In progress at a moment in the future</p>
+<ul class="ex">
+<li>Tomorrow at 8, <span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">working</span>. <span class="pt">= Amanhã às 8, vou estar trabalhando.</span></li>
+<li>This time next week, <span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">traveling</span>.</li>
+<li>In 2061, <span class="r1">astronomers</span> <span class="r4">will be</span> <span class="r2">watching</span> Halley's Comet again.</li>
+</ul>
+<p class="cond">A long action interrupted by another — when + present</p>
+<ul class="ex">
+<li>Don't call me at 7. <span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">driving</span>.</li>
+<li>When you arrive, <span class="r1">we</span><span class="r4">'ll be</span> <span class="r2">having</span> dinner. <span class="pt">— <s>when you will arrive</s></span></li>
+</ul>
+<p class="cond">Something that will happen anyway, as part of a routine or plan</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ll be</span> <span class="r2">seeing</span> Ana tomorrow anyway, so I can give it to her.</li>
+<li><span class="r1">The train</span> <span class="r4">will be</span> <span class="r2">arriving</span> at platform 2 shortly. <span class="pt">— announcement</span></li>
+</ul>
+<p class="cond">Polite questions about someone's plans</p>
+<ul class="ex">
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be</span> <span class="r2">using</span> the car tonight? <span class="pt">— less direct than <i>Can I use the car?</i></span></li>
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be</span> <span class="r2">joining</span> us for dinner? <span class="pt">= Você vai jantar com a gente?</span></li>
+</ul>
+<p>Compare: <i>Will you join us?</i> is an invitation or request; <i>Will you be joining us?</i> only asks about the plan.</p>
+<p class="cond">A guess about what is happening now</p>
+<ul class="ex">
+<li>Don't call them now. <span class="r1">They</span><span class="r4">'ll be</span> <span class="r2">having</span> dinner. <span class="pt">= Devem estar jantando.</span></li>
+</ul>
+
+<h3>Future Continuous: the form</h3>
+<p class="cond">Affirmative — will be → 'll be</p>
+<ul class="ex">
+<li><span class="r1">She</span><span class="r4">'ll be</span> <span class="r2">teaching</span> all morning.</li>
+<li><span class="r1">It</span><span class="r4">'ll be</span> <span class="r2">raining</span> all weekend.</li>
+</ul>
+<p class="cond">Negative — will not be → won't be</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">won't be</span> <span class="r2">working</span> on Sunday.</li>
+<li><span class="r1">Pedro</span> <span class="r4">won't be</span> <span class="r2">coming</span> to dinner.</li>
+</ul>
+<p class="cond">Question — will + subject + be + -⁠ING</p>
+<ul class="ex">
+<li><span class="r4">Will</span> <span class="r1">she</span> <span class="r4">be</span> <span class="r2">working</span> tomorrow?<ul class="ex"><li>Yes, she will.</li><li>No, she won't.</li></ul></li>
+<li>What <span class="r4">will</span> <span class="r1">you</span> <span class="r4">be</span> <span class="r2">doing</span> this time next year?</li>
+</ul>
+<p class="cond">With going to — same meaning</p>
+<ul class="ex">
+<li><span class="r1">I</span>'m going to be <span class="r2">working</span> late tonight.</li>
+</ul>
+
+<h3>Future Perfect: when to use it</h3>
+<p class="cond">Finished before a moment in the future — by, by the time, before</p>
+<ul class="ex">
+<li>By 2030, <span class="r1">I</span><span class="r4">'ll have</span> <span class="r2">finished</span> my degree. <span class="pt">= Até 2030, vou ter terminado a faculdade.</span></li>
+<li>By the time you get here, <span class="r1">we</span><span class="r4">'ll have</span> <span class="r2">eaten</span>. <span class="pt">— <s>by the time you will get</s></span></li>
+</ul>
+<p class="cond">In + time — from now</p>
+<ul class="ex">
+<li>In two years, <span class="r1">she</span><span class="r4">'ll have</span> <span class="r2">graduated</span>.</li>
+</ul>
+<p class="cond">Duration up to a future moment — state verbs</p>
+<ul class="ex">
+<li>Next month, <span class="r1">we</span><span class="r4">'ll have</span> <span class="r2">been</span> married for 20 years.</li>
+<li>By June, <span class="r1">I</span><span class="r4">'ll have</span> <span class="r2">known</span> her for a decade.</li>
+</ul>
+<p class="cond">A guess about the past — more common in British English</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'ll have</span> <span class="r2">heard</span> the news, I'm sure. <span class="pt">= Você já deve ter ouvido a notícia.</span></li>
+</ul>
+
+<h3>Future Perfect: the form</h3>
+<p class="cond">Affirmative — will have → 'll have</p>
+<ul class="ex">
+<li><span class="r1">They</span><span class="r4">'ll have</span> <span class="r2">left</span> by then.</li>
+</ul>
+<p class="cond">Negative — won't have</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">won't have</span> <span class="r2">finished</span> by Friday.</li>
+</ul>
+<p class="cond">Question — will + subject + have + past participle</p>
+<ul class="ex">
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">have</span> <span class="r2">finished</span> by 6?<ul class="ex"><li>Yes, I will.</li><li>No, I won't.</li></ul></li>
+<li>How many countries <span class="r4">will</span> <span class="r1">you</span> <span class="r4">have</span> <span class="r2">visited</span> by the end of the trip?</li>
+</ul>
+<p class="cond">In the passive voice — will have been + past participle</p>
+<ul class="ex">
+<li>The bridge <span class="r4">will have been</span> <span class="r2">finished</span> by 2028.</li>
+</ul>
+
+<h3>Future Perfect Continuous</h3>
+<p class="cond">Duration up to a future moment — action verbs</p>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">will have been</span><i>+</i><span class="r2">verb -⁠ING</span></div>
+<ul class="ex">
+<li>In June, <span class="r1">I</span><span class="r4">'ll have been</span> <span class="r2">working</span> here for ten years. <span class="pt">= Em junho, vai fazer dez anos que trabalho aqui.</span></li>
+<li>By the time we land, <span class="r1">we</span><span class="r4">'ll have been</span> <span class="r2">flying</span> for twelve hours.</li>
+</ul>
+
+<h3>Comparing</h3>
+<table>
+<tr><th>Future Continuous</th><th>Future Perfect</th></tr>
+<tr><td>in progress at that moment</td><td>finished before that moment</td></tr>
+<tr><td>At 8, I'll be having dinner.<br><span class="pt">— at 8, I'll be eating</span></td><td>By 8, I'll have had dinner.<br><span class="pt">— at 8, I'll have already eaten</span></td></tr>
+<tr><td>When you call, I'll be writing the report.</td><td>When you call, I'll have written the report.</td></tr>
+</table>
+<p class="cond">By × until</p>
+<ul class="ex">
+<li>I'll have finished <b>by</b> Friday. <span class="pt">= no later than Friday</span></li>
+<li>I'll be working <b>until</b> Friday. <span class="pt">= all the time up to Friday</span></li>
+</ul>
+
+<h3>In speech</h3>
+<p class="cond">'ll have → 'll've, in fast speech</p>
+<ul class="ex">
+<li>I'll've finished by then. <span class="pt">— speech only; in writing, I'll have</span></li>
+</ul>
+<p class="cond">Gonna be, I'ma be — informal</p>
+<ul class="ex">
+<li>I'm gonna be working late. <span class="pt">— standard: I'm going to be working late.</span></li>
+<li>I'ma be busy tomorrow. <span class="pt">— slang, songs and social media</span></li>
+</ul>
+<p class="cond">Shall — formal British English, with I and we</p>
+<ul class="ex">
+<li>We shall be arriving at noon. <span class="pt">= We'll be arriving at noon.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Telemarketing "gerundismo" doesn't become the Future Continuous: for a simple action, WILL.</b><br>✓ I'll send the email.<br>✓ Let me transfer your call.<br><span class="no">✗ <s>I will be sending the email.</s></span></li>
+<li><b>After when, by the time, before, until: present, not will.</b><br>✓ By the time you get here, we'll have eaten.<br><span class="no">✗ <s>By the time you will get here…</s></span></li>
+<li><b>The Future Perfect takes the past participle.</b><br>✓ I'll have finished.<br><span class="no">✗ <s>I'll have finish.</s></span><br><span class="no">✗ <s>I'll have went.</s></span></li>
+<li><b>"Até" for a deadline is BY; for duration, UNTIL.</b><br>✓ Send it by Friday.<br><span class="no">✗ <s>Send it until Friday.</s></span></li>
+<li><b>State verbs don't take -⁠ING.</b><br>✓ This time tomorrow, I'll be in Rome.<br><span class="no">✗ <s>This time tomorrow, I'll be being in Rome.</s></span><br>✓ I'll know the results tomorrow.<br><span class="no">✗ <s>I'll be knowing the results tomorrow.</s></span></li>
+<li><b>Don't drop BE.</b><br>✓ I'll be working.<br><span class="no">✗ <s>I'll working.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

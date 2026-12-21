@@ -178,7 +178,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":12},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"future-continuous","title":"Future Continuous and Future Perfect","area":"Inglês Cotidiano","icon":"✈️","color":"#e8eef8","level":"B1","part":6,"order":30,"tags":["future continuous","will be + -ing","future perfect","will have","this time next week","polite questions","planning a trip"],"kw":["Perguntas educadas","Cuidado com o gerundismo","Future Perfect: WILL HAVE + particípio","Polite questions","Careful with \"gerundismo\"","Future Perfect: WILL HAVE + past participle"],"v":"52e91a3c","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"future-continuous","title":"Future Continuous and Future Perfect","area":"Inglês Cotidiano","icon":"✈️","color":"#e8eef8","level":"B1","part":6,"order":30,"tags":["future continuous","will be + -ing","future perfect","will have","this time next week","polite questions","planning a trip"],"kw":["Future Continuous: quando usar","Future Continuous: a forma","Future Perfect: quando usar","Future Perfect: a forma","Future Perfect Continuous","Comparando","Na fala","Future Continuous: when to use it","Future Continuous: the form","Future Perfect: when to use it","Future Perfect: the form","Comparing","In speech"],"v":"4b46f843","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":9},
 {"id":"dialogue-hard","type":"gap","n":11},
