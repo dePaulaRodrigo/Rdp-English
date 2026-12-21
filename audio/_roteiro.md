@@ -1440,6 +1440,44 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | listen-easy-9.mp3 |  | The party is on July fourth. |  |
 | listen-easy-10.mp3 |  | Twenty minus twelve equals eight. |  |
 
+## one-ones › dialogue-medium  (0/12)
+
+| Arquivo | Voz | Texto | Feito |
+| --- | --- | --- | --- |
+| dialogue-medium-1.mp3 | Lia | Good morning! How much is this lamp? |  |
+| dialogue-medium-2.mp3 | Seller | The green one? Twenty dollars. |  |
+| dialogue-medium-3.mp3 | Lia | Hmm, it's too big. Do you have a smaller one? |  |
+| dialogue-medium-4.mp3 | Seller | Yes, I have two small ones here. |  |
+| dialogue-medium-5.mp3 | Lia | Can I see them? |  |
+| dialogue-medium-6.mp3 | Seller | Sure. Which one do you like better, the metal lamp or the wooden lamp? |  |
+| dialogue-medium-7.mp3 | Lia | I prefer the one with the wooden base. |  |
+| dialogue-medium-8.mp3 | Seller | Good choice. It's from the 1960s. |  |
+| dialogue-medium-9.mp3 | Lia | My grandmother had a lamp like this. Hers was blue. |  |
+| dialogue-medium-10.mp3 | Seller | I also have some old plates. The ones on this table are from Portugal. |  |
+| dialogue-medium-11.mp3 | Lia | They're beautiful, but I don't need plates. I need a mirror. Do you have one? |  |
+| dialogue-medium-12.mp3 | Seller | I do! It's behind you. Be careful: it is very heavy. |  |
+
+## one-ones › dialogue-hard  (0/16)
+
+| Arquivo | Voz | Texto | Feito |
+| --- | --- | --- | --- |
+| dialogue-hard-1.mp3 | Nina | The truck comes at ten. Which boxes go first? |  |
+| dialogue-hard-2.mp3 | Otto | The ones by the door. They're the heaviest. |  |
+| dialogue-hard-3.mp3 | Nina | And this box? It has no label. |  |
+| dialogue-hard-4.mp3 | Otto | Let me see. Books! Put it near the window, please. |  |
+| dialogue-hard-5.mp3 | Nina | Is this blue suitcase yours? |  |
+| dialogue-hard-6.mp3 | Otto | No, mine is black. The blue one is Dad's. |  |
+| dialogue-hard-7.mp3 | Nina | There's no tape here. Can you buy some? |  |
+| dialogue-hard-8.mp3 | Otto | Sure. I also need a marker. Do you have one? |  |
+| dialogue-hard-9.mp3 | Nina | I have three: two old ones and a new one. |  |
+| dialogue-hard-10.mp3 | Otto | The new one, please. Where are the kitchen chairs? |  |
+| dialogue-hard-11.mp3 | Nina | I gave all four of them to Mrs. Alves, remember? |  |
+| dialogue-hard-12.mp3 | Otto | Right. And who has the keys to the new apartment? |  |
+| dialogue-hard-13.mp3 | Nina | You do! You're the one who went to the agency. |  |
+| dialogue-hard-14.mp3 | Otto | Oh, no. I put them in a box. |  |
+| dialogue-hard-15.mp3 | Nina | Which one? |  |
+| dialogue-hard-16.mp3 | Otto | The one under all the others. |  |
+
 ## one-word-or-two › dialogue-medium  (0/8)
 
 | Arquivo | Voz | Texto | Feito |

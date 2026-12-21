@@ -123,7 +123,9 @@ input.code:focus{outline:2px solid var(--focus);border-color:transparent}
 .blank.rev .v{color:var(--ok);border-color:var(--ok);border-bottom-style:dashed;font-style:italic}
 .revealbar{display:flex;justify-content:flex-end;margin-top:10px}
 /* resposta digitada */
-.blank.typed{cursor:text}
+.blank.typed{cursor:text;max-width:calc(100% - 4px)}
+.blank.typed .n{flex:none}
+.blank.typed .tin{min-width:0;flex:0 1 auto}
 .tin{font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:var(--field);border:0;border-bottom:2px solid var(--optline);border-radius:5px 5px 0 0;padding:1px 6px;min-width:6ch;max-width:min(100%, calc(100vw - 110px))}
 .tin:focus{outline:none;border-color:var(--sel);background:var(--sel-soft)}
 .hint{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted);margin-left:4px}

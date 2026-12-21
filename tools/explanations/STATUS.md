@@ -58,6 +58,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 67 | `relative-clauses` — Relative Clauses: Who, Which, That, Where | B1 | — | — |
 | 71 | `reported-speech` — Reported Speech | B1 | — | — |
 | 73 | `question-tags` — Question Tags | B1 | — | — |
+| 9A | `one-ones` — One and Ones | A2 | feito (lição nova, 21/12/2026) | feito |
 | 10 | `whose` — Whose | A2 | — | — |
 | 18 | `have-expressions` — Expressions with HAVE and TAKE | A2 | — | — |
 | 19 | `have-got` — Have × Have Got | A2 | — | — |
