@@ -441,7 +441,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"participle-clauses","title":"Participle Clauses","area":"Inglês Cotidiano","icon":"✂️","color":"#f0e9e4","level":"B2","part":14,"order":68.2,"tags":["participle clauses","reduced relative clauses","having done","-ing clause","-ed clause","cities and peoples"],"kw":[],"v":"f1e7c56b","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"participle-clauses","title":"Participle Clauses","area":"Inglês Cotidiano","icon":"✂️","color":"#f0e9e4","level":"B2","part":14,"order":68.2,"tags":["participle clauses","reduced relative clauses","having done","-ing clause","-ed clause","cities and peoples"],"kw":["As formas","O que a oração pode significar","Com conjunção ou preposição","Orações relativas reduzidas","Depois de THERE BE e de verbos de percepção","Com sujeito próprio (formal)","Expressões fixas","Na fala e na imprensa","The forms","What the clause can mean","With a conjunction or preposition","Reduced relative clauses","After THERE BE and verbs of perception","With its own subject (formal)","Set phrases","In speech and in the press"],"v":"f4e2d19c","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":6},
 {"id":"type-gap","type":"gap","n":8},
