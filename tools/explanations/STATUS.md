@@ -24,7 +24,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 36 | `modals-perfect` — Modals + Present Perfect | B2 | feito (a78faee) | feito |
 | 42 | `the-more-the-better` — The More…, The Better | B2 | feito (b2718fb) | feito |
 | 54 | `verb-patterns-meaning` — Verbs That Change Meaning: Stop, Remember, Try | B2 | feito (2f14c9d) | feito |
-| 58 | `causative` — Causative: Have / Get Something Done | B2 | em andamento (2026-12-21 18:07 UTC) | — |
+| 58 | `causative` — Causative: Have / Get Something Done | B2 | feito (11c0ca6) | feito |
 | 61 | `get-passive` — The Get Passive | B2 | em andamento (2026-12-21 18:07 UTC) | — |
 | 64 | `third-conditional` — Third Conditional | B2 | em andamento (2026-12-21 18:07 UTC) | — |
 | 66 | `wish` — Wish, If Only, I'd Rather | B2 | — | — |
