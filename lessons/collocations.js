@@ -69,6 +69,7 @@ pt:`
 <li><span class="r1">strong</span> coffee <span class="pt">= café forte; o oposto é <i>weak coffee</i></span></li>
 <li>a <span class="r1">heavy</span> smoker <span class="pt">= um fumante inveterado; o oposto é <i>a light smoker</i></span></li>
 <li>a <span class="r1">high</span> price <span class="pt">= um preço alto; o oposto é <i>a low price</i></span></li>
+<li>a <span class="r1">high-ranking</span> official <span class="pt">= um alto funcionário</span></li>
 <li>a <span class="r1">strong</span> accent <span class="pt">= um sotaque carregado</span>; também <i>heavy accent</i></li>
 <li>a <span class="r1">great</span> deal of time; a <span class="r1">large</span> number of people</li>
 <li>a <span class="r1">big</span> mistake; a <span class="r1">serious</span> problem</li>
@@ -254,6 +255,7 @@ en:`
 <li><span class="r1">strong</span> coffee <span class="pt">— the opposite is <i>weak coffee</i></span></li>
 <li>a <span class="r1">heavy</span> smoker <span class="pt">— the opposite is <i>a light smoker</i></span></li>
 <li>a <span class="r1">high</span> price <span class="pt">— the opposite is <i>a low price</i></span></li>
+<li>a <span class="r1">high-ranking</span> official <span class="pt">= um alto funcionário</span></li>
 <li>a <span class="r1">strong</span> accent; also <i>heavy accent</i></li>
 <li>a <span class="r1">great</span> deal of time; a <span class="r1">large</span> number of people</li>
 <li>a <span class="r1">big</span> mistake; a <span class="r1">serious</span> problem</li>
