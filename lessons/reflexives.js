@@ -5,91 +5,411 @@ addLesson({
   tags:["reflexive pronouns","myself","by myself","each other","possessive pronouns","mine","hobbies"],
   explanation:{
 pt:`
-    <h2>Pronomes reflexivos e possessivos</h2>
-    <table>
-      <tr><th>Sujeito</th><th>Pron. possessivo</th><th>Reflexivo</th></tr>
-      <tr><td>I</td><td>mine</td><td>myself</td></tr>
-      <tr><td>you</td><td>yours</td><td>yourself<br>yourselves</td></tr>
-      <tr><td>he</td><td>his</td><td>himself</td></tr>
-      <tr><td>she</td><td>hers</td><td>herself</td></tr>
-      <tr><td>it</td><td>—</td><td>itself</td></tr>
-      <tr><td>we</td><td>ours</td><td>ourselves</td></tr>
-      <tr><td>they</td><td>theirs</td><td>themselves</td></tr>
-    </table>
-    <h3>Quando usar o reflexivo</h3>
-    <p>Quando o sujeito e o objeto são a mesma pessoa: I love <b>myself</b> (<s>I love me</s>).<br>You need to know <b>yourself</b>.<br>The dishes won't wash <b>themselves</b>.</p>
-    <ul>
-      <li>Enjoy yourself! — Divirta-se!<br>Help yourself. — Sirva-se.</li>
-      <li>Don't hurt yourself.<br>I cut myself.<br>Let me introduce myself.</li>
-      <li>He taught himself to code. — Ele aprendeu a programar sozinho.</li>
-    </ul>
-    <h3>Verbos que NÃO são reflexivos em inglês</h3>
-    <p>É o erro mais comum do brasileiro: muitos verbos com "se" em português não levam reflexivo em inglês.</p>
-    <table>
-      <tr><th>Português</th><th>Inglês</th></tr>
-      <tr><td>levantar-se<br>sentar-se</td><td>get up<br>sit down</td></tr>
-      <tr><td>vestir-se<br>casar-se</td><td>get dressed<br>get married</td></tr>
-      <tr><td>lembrar-se<br>preocupar-se</td><td>remember<br>worry</td></tr>
-      <tr><td>sentir-se</td><td>feel: I feel tired. (<s>feel myself</s>)</td></tr>
-      <tr><td>mudar-se<br>atrasar-se</td><td>move<br>be late</td></tr>
-      <tr><td>arrepender-se<br>encontrar-se</td><td>regret<br>meet</td></tr>
-      <tr><td>concentrar-se<br>relaxar</td><td>concentrate<br>relax</td></tr>
-    </table>
-    <h3>Ênfase: "eu mesmo"</h3>
-    <p>I made this cake <b>myself</b>. — Eu mesmo fiz.<br>The director <b>herself</b> answered. — A própria diretora atendeu.</p>
-    <h3>BY + reflexivo = sozinho</h3>
-    <p>She lives <b>by herself</b>. = She lives <b>on her own</b>.</p>
-    <h3>Reflexivo × EACH OTHER</h3>
-    <ul>
-      <li>They looked at <b>themselves</b>. — cada um olhou para si</li>
-      <li>They looked at <b>each other</b>. — um olhou para o outro</li>
-    </ul>
-    <h3>Pronomes possessivos</h3>
-    <p>Substituem o adjetivo + substantivo: "Whose phone is this?" — "It's <b>mine</b>."<br>This isn't my umbrella. <b>Mine</b> is black.</p>
-    <p class="note">Nunca levam apóstrofo: yours, hers, ours, theirs (<s>your's, her's</s>). "Um amigo meu" → a friend <b>of mine</b>.</p>`,
+<div class="kit">
+<h2>Pronomes reflexivos e possessivos</h2>
+<p class="gist">O reflexivo (-⁠SELF, -⁠SELVES) volta para o sujeito: "a si mesmo". O pronome possessivo (MINE, YOURS…) substitui "meu + substantivo". <br><span class="r1">She</span> taught <span class="r2">herself</span> to code. This phone is <span class="r3">mine</span>.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r2">reflexivo</span><span class="r3">possessivo</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span>verbo</span><i>+</i><span class="r2">-self / -selves</span></div>
+
+<h3>As formas</h3>
+<table>
+<tr><th>Sujeito</th><th>Objeto</th><th>Reflexivo</th></tr>
+<tr><td><span class="r1">I</span></td><td>me</td><td><span class="r2">myself</span></td></tr>
+<tr><td><span class="r1">you</span></td><td>you</td><td><span class="r2">yourself</span><br><span class="pt">você</span></td></tr>
+<tr><td><span class="r1">he</span></td><td>him</td><td><span class="r2">himself</span></td></tr>
+<tr><td><span class="r1">she</span></td><td>her</td><td><span class="r2">herself</span></td></tr>
+<tr><td><span class="r1">it</span></td><td>it</td><td><span class="r2">itself</span></td></tr>
+<tr><td><span class="r1">we</span></td><td>us</td><td><span class="r2">ourselves</span></td></tr>
+<tr><td><span class="r1">you</span></td><td>you</td><td><span class="r2">yourselves</span><br><span class="pt">vocês</span></td></tr>
+<tr><td><span class="r1">they</span></td><td>them</td><td><span class="r2">themselves</span></td></tr>
+</table>
+<table>
+<tr><th>Adjetivo possessivo</th><th>Pronome possessivo</th></tr>
+<tr><td>my book</td><td><span class="r3">mine</span></td></tr>
+<tr><td>your book</td><td><span class="r3">yours</span></td></tr>
+<tr><td>his book</td><td><span class="r3">his</span></td></tr>
+<tr><td>her book</td><td><span class="r3">hers</span></td></tr>
+<tr><td>its</td><td>— <span class="pt">(quase não se usa)</span></td></tr>
+<tr><td>our book</td><td><span class="r3">ours</span></td></tr>
+<tr><td>their book</td><td><span class="r3">theirs</span></td></tr>
+</table>
+<p>No singular, o reflexivo termina em <b>-self</b>; no plural, em <b>-selves</b>. Repare: <i>my</i> e <i>your</i> + self, mas <i>him</i> e <i>them</i> + self.</p>
+
+<h3>Quando usar o reflexivo</h3>
+<p class="cond">O sujeito e o objeto são a mesma pessoa</p>
+<ul class="ex">
+<li><span class="r1">I</span> love <span class="r2">myself</span>. <span class="pt">— <s>I love me</s></span></li>
+<li><span class="r1">You</span> need to know <span class="r2">yourself</span>.</li>
+<li><span class="r1">She</span> doesn't like to hear <span class="r2">herself</span> on recordings.</li>
+<li><span class="r1">The dishes</span> won't wash <span class="r2">themselves</span>. <span class="pt">= A louça não vai se lavar sozinha.</span></li>
+</ul>
+<p class="cond">Depois de preposição, quando se refere ao sujeito</p>
+<ul class="ex">
+<li><span class="r1">She</span> is very hard on <span class="r2">herself</span>. <span class="pt">= …dura consigo mesma</span></li>
+<li><span class="r1">He</span> talks to <span class="r2">himself</span> when he's nervous.</li>
+<li>Take care of <span class="r2">yourself</span>!</li>
+</ul>
+<p class="cond">Exceção: preposição de lugar usa o pronome objeto</p>
+<ul class="ex">
+<li><span class="r1">She</span> put the bag next to her. <span class="pt">— <s>next to herself</s></span></li>
+<li><span class="r1">He</span> looked around him.</li>
+<li><span class="r1">We</span> have a long day ahead of us.</li>
+</ul>
+
+<h3>Verbos que aparecem muito com o reflexivo</h3>
+<ul class="ex">
+<li>Enjoy <span class="r2">yourself</span>! <span class="pt">= Divirta-se!</span></li>
+<li>Help <span class="r2">yourself</span>. <span class="pt">= Sirva-se. / Fique à vontade.</span></li>
+<li>Make <span class="r2">yourself</span> at home. <span class="pt">= Sinta-se em casa.</span></li>
+<li>Be careful, don't hurt <span class="r2">yourself</span>. I cut <span class="r2">myself</span>. She burned <span class="r2">herself</span>.</li>
+<li>Let me introduce <span class="r2">myself</span>. <span class="pt">= Deixe-me apresentar-me.</span></li>
+<li>Behave <span class="r2">yourselves</span>! <span class="pt">= Comportem-se!</span></li>
+<li><span class="r1">He</span> taught <span class="r2">himself</span> to code. <span class="pt">= Ele aprendeu a programar sozinho.</span></li>
+<li>Don't blame <span class="r2">yourself</span>. <span class="pt">= Não se culpe.</span></li>
+<li><span class="r1">I</span> found <span class="r2">myself</span> alone in a strange city. <span class="pt">= Eu me vi sozinho…</span></li>
+<li><span class="r1">She</span> prides <span class="r2">herself</span> on her punctuality. <span class="pt">= Ela se orgulha da…</span></li>
+</ul>
+<p class="cond">ENJOY precisa de objeto</p>
+<ul class="ex">
+<li><span class="r1">We</span> enjoyed <span class="r2">ourselves</span> at the party. <span class="pt">— ou: We enjoyed the party. <s>We enjoyed.</s></span></li>
+<li>Here's your pizza. Enjoy! <span class="pt">— exceção: ao servir ou entregar algo, Enjoy! sozinho é normal</span></li>
+</ul>
+
+<h3>Verbos que não são reflexivos em inglês</h3>
+<p>Este é o erro mais comum do brasileiro: muitos verbos com "se" em português não levam reflexivo em inglês.</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>levantar-se<br>sentar-se</td><td>get up<br>sit down</td></tr>
+<tr><td>vestir-se<br>casar-se</td><td>get dressed<br>get married</td></tr>
+<tr><td>lembrar-se<br>esquecer-se</td><td>remember<br>forget</td></tr>
+<tr><td>preocupar-se<br>sentir-se</td><td>worry<br>feel</td></tr>
+<tr><td>mudar-se<br>atrasar-se</td><td>move<br>be late</td></tr>
+<tr><td>arrepender-se<br>encontrar-se (com)</td><td>regret<br>meet</td></tr>
+<tr><td>chamar-se</td><td>be called<br><span class="pt">The town is called Paraty.</span></td></tr>
+<tr><td>concentrar-se<br>acalmar-se</td><td>concentrate<br>calm down</td></tr>
+<tr><td>queixar-se<br>divertir-se</td><td>complain<br>have fun</td></tr>
+</table>
+<ul class="ex">
+<li>Eu me levanto às seis. <span class="ar">→</span> I get up at six.</li>
+<li>Ela se sente melhor hoje. <span class="ar">→</span> She feels better today. <span class="pt">— <s>She feels herself better.</s></span></li>
+<li>Não se preocupe. <span class="ar">→</span> Don't worry.</li>
+<li>Nós nos mudamos para Recife. <span class="ar">→</span> We moved to Recife.</li>
+</ul>
+<p class="cond">wash, shave, dress — o reflexivo é opcional e dá ênfase</p>
+<ul class="ex">
+<li>I shaved and got dressed. <span class="pt">— o normal</span></li>
+<li>My son can dress <span class="r2">himself</span> now. <span class="pt">— a criança já consegue sozinha</span></li>
+</ul>
+
+<h3>Ênfase: "eu mesmo", "o próprio"</h3>
+<p class="cond">Reflexivo no fim da frase ou logo depois do substantivo</p>
+<ul class="ex">
+<li><span class="r1">I</span> made this cake <span class="r2">myself</span>. <span class="pt">= Eu mesmo fiz este bolo.</span></li>
+<li>The director <span class="r2">herself</span> answered the phone. <span class="pt">= A própria diretora atendeu.</span></li>
+<li>The town <span class="r2">itself</span> is small, but the beaches are huge. <span class="pt">= A cidade em si…</span></li>
+</ul>
+
+<h3>BY + reflexivo, ON MY OWN: sozinho</h3>
+<p class="cond">by myself = sozinho, sem companhia ou sem ajuda</p>
+<ul class="ex">
+<li><span class="r1">She</span> lives <span class="r2">by herself</span>. <span class="pt">= Ela mora sozinha.</span></li>
+<li>Did <span class="r1">you</span> build this shelf <span class="r2">by yourself</span>?</li>
+<li>In 1991, Linus Torvalds, a 21-year-old Finnish student, started writing Linux <span class="r2">by himself</span>, as a hobby.</li>
+</ul>
+<p class="cond">all by myself — ênfase: completamente sozinho</p>
+<ul class="ex">
+<li><span class="r1">I</span> painted the whole house <span class="r2">all by myself</span>.</li>
+</ul>
+<p class="cond">on my own, on your own… — o mesmo sentido</p>
+<ul class="ex">
+<li><span class="r1">I</span> traveled to Peru <span class="r3">on my own</span>.</li>
+</ul>
+
+<h3>Reflexivo × EACH OTHER</h3>
+<p class="cond">themselves — cada um para si; each other — um para o outro</p>
+<ul class="ex">
+<li><span class="r1">They</span> looked at <span class="r2">themselves</span> in the mirror. <span class="pt">— cada um se olhou</span></li>
+<li><span class="r1">They</span> looked at each other. <span class="pt">— um olhou para o outro</span></li>
+<li>Romeo and Juliet loved each other. <span class="pt">— <s>loved themselves</s></span></li>
+</ul>
+<p><i>One another</i> = <i>each other</i>, um pouco mais formal: <i>The members help one another.</i></p>
+
+<h3>ONESELF e o THEY singular</h3>
+<p class="cond">oneself — "a si mesmo" genérico; formal</p>
+<ul class="ex">
+<li>It's important to believe in <span class="r2">oneself</span>. <span class="pt">— no dia a dia: in yourself</span></li>
+</ul>
+<p class="cond">Pessoa indefinida — themselves</p>
+<ul class="ex">
+<li>If <span class="r1">someone</span> hurts <span class="r2">themselves</span>, call a nurse. <span class="pt">— evita "himself or herself"</span></li>
+</ul>
+<p>Para uma pessoa que prefere o pronome <i>they</i>, aparece também <i>themself</i>: <i>Alex did it themself.</i> É recente e ainda não é aceito por todos.</p>
+
+<h3>Pronomes possessivos</h3>
+<p class="cond">Substituem o adjetivo possessivo + substantivo</p>
+<ul class="ex">
+<li>"Whose phone is this?" — "It's <span class="r3">mine</span>."</li>
+<li>This isn't my umbrella. <span class="r3">Mine</span> is black.</li>
+<li>Your head works this way, but <span class="r3">mine</span> doesn't.</li>
+<li>Our house is bigger than <span class="r3">theirs</span>.</li>
+</ul>
+<p class="cond">a friend of mine — um amigo meu</p>
+<ul class="ex">
+<li>He's a friend <span class="r3">of mine</span>. <span class="pt">— <s>a friend of me</s></span></li>
+<li>Is she a cousin <span class="r3">of yours</span>?</li>
+</ul>
+<p class="cond">own — próprio; sempre depois do possessivo</p>
+<ul class="ex">
+<li>I have <span class="r3">my own</span> car. <span class="pt">— <s>an own car</s></span></li>
+<li>She wants a room <span class="r3">of her own</span>.</li>
+</ul>
+<p class="cond">Expressões fixas</p>
+<ul class="ex">
+<li>The choice is <span class="r3">yours</span>. <span class="pt">= A escolha é sua.</span></li>
+<li><span class="r3">Yours</span> sincerely, / <span class="r3">Yours</span> truly, <span class="pt">— despedida de carta</span></li>
+</ul>
+<p class="cond">Partes do corpo e objetos pessoais — adjetivo possessivo, não THE</p>
+<ul class="ex">
+<li>I washed <span class="r3">my</span> hands. <span class="pt">— "lavei as mãos"; <s>I washed the hands</s></span></li>
+<li>She broke <span class="r3">her</span> arm.</li>
+<li>He put on <span class="r3">his</span> jacket.</li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem na fala, em filmes e em letras de música. Entenda, mas não use em textos formais.</p>
+<p class="cond">myself no lugar de me ou I — para soar formal</p>
+<ul class="ex">
+<li>Please contact John or myself. <span class="pt">— padrão: John or me</span></li>
+<li>My wife and myself are happy to be here. <span class="pt">— padrão: My wife and I</span></li>
+</ul>
+<p class="cond">hisself, theirselves, meself — dialetais</p>
+<ul class="ex">
+<li>He did it hisself. <span class="pt">— padrão: himself</span></li>
+<li>I made it meself. <span class="pt">— britânico e irlandês informal; padrão: myself</span></li>
+</ul>
+<p class="cond">Apóstrofo nos possessivos</p>
+<ul class="ex">
+<li>Is this your's? <span class="pt">— padrão: yours</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Muitos verbos com "se" não são reflexivos em inglês.</b><br>✓ I get up at six. I feel tired. Don't worry.<br><span class="no">✗ <s>I get myself up at six.</s> <s>I feel myself tired.</s> <s>I remembered myself.</s></span></li>
+<li><b>ENJOY pede objeto: o reflexivo ou a coisa.</b><br>✓ Did you enjoy the movie? Enjoy yourself!<br><span class="no">✗ <s>Did you enjoy?</s> <s>I enjoyed a lot.</s></span></li>
+<li><b>"Um ao outro" é EACH OTHER, não o reflexivo.</b><br>✓ We help each other.<br><span class="no">✗ <s>We help ourselves.</s> (= cada um ajuda a si mesmo)</span></li>
+<li><b>Você = YOURSELF; vocês = YOURSELVES.</b><br>✓ Kids, behave yourselves!<br><span class="no">✗ <s>Kids, behave yourself!</s></span></li>
+<li><b>Possessivos nunca levam apóstrofo.</b><br>✓ yours, hers, ours, theirs, its<br><span class="no">✗ <s>your's</s> <s>her's</s> <s>it's</s> (= it is)</span></li>
+<li><b>"Um amigo meu" é A FRIEND OF MINE.</b><br>✓ She's a friend of mine.<br><span class="no">✗ <s>She's a friend of me.</s> <s>She's a my friend.</s></span></li>
+<li><b>Partes do corpo levam o possessivo.</b><br>✓ I brushed my teeth.<br><span class="no">✗ <s>I brushed the teeth.</s></span></li>
+<li><b>MYSELF não substitui ME nem I.</b><br>✓ He sent it to me. Ana and I went.<br><span class="no">✗ <s>He sent it to myself.</s> <s>Ana and myself went.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Reflexive and possessive pronouns</h2>
-    <table>
-      <tr><th>Subject</th><th>Possessive pronoun</th><th>Reflexive</th></tr>
-      <tr><td>I</td><td>mine</td><td>myself</td></tr>
-      <tr><td>you</td><td>yours</td><td>yourself<br>yourselves</td></tr>
-      <tr><td>he</td><td>his</td><td>himself</td></tr>
-      <tr><td>she</td><td>hers</td><td>herself</td></tr>
-      <tr><td>it</td><td>—</td><td>itself</td></tr>
-      <tr><td>we</td><td>ours</td><td>ourselves</td></tr>
-      <tr><td>they</td><td>theirs</td><td>themselves</td></tr>
-    </table>
-    <h3>When to use a reflexive</h3>
-    <p>When the subject and the object are the same person: I love <b>myself</b> (<s>I love me</s>).<br>You need to know <b>yourself</b>.<br>The dishes won't wash <b>themselves</b>.</p>
-    <ul>
-      <li>Enjoy yourself!<br>Help yourself.</li>
-      <li>Don't hurt yourself.<br>I cut myself.<br>Let me introduce myself.</li>
-      <li>He taught himself to code.</li>
-    </ul>
-    <h3>Verbs that are NOT reflexive in English</h3>
-    <p>This is the most common mistake for Brazilians: many Portuguese verbs with "se" take no reflexive in English.</p>
-    <table>
-      <tr><th>Portuguese</th><th>English</th></tr>
-      <tr><td>levantar-se<br>sentar-se</td><td>get up<br>sit down</td></tr>
-      <tr><td>vestir-se<br>casar-se</td><td>get dressed<br>get married</td></tr>
-      <tr><td>lembrar-se<br>preocupar-se</td><td>remember<br>worry</td></tr>
-      <tr><td>sentir-se</td><td>feel: I feel tired. (<s>feel myself</s>)</td></tr>
-      <tr><td>mudar-se<br>atrasar-se</td><td>move<br>be late</td></tr>
-      <tr><td>arrepender-se<br>encontrar-se</td><td>regret<br>meet</td></tr>
-      <tr><td>concentrar-se<br>relaxar</td><td>concentrate<br>relax</td></tr>
-    </table>
-    <h3>Emphasis</h3>
-    <p>I made this cake <b>myself</b>.<br>The director <b>herself</b> answered.</p>
-    <h3>BY + reflexive = alone</h3>
-    <p>She lives <b>by herself</b>. = She lives <b>on her own</b>.</p>
-    <h3>Reflexive × EACH OTHER</h3>
-    <ul>
-      <li>They looked at <b>themselves</b>. — each one at himself or herself</li>
-      <li>They looked at <b>each other</b>. — one at the other</li>
-    </ul>
-    <h3>Possessive pronouns</h3>
-    <p>They replace a possessive adjective + noun: "Whose phone is this?" — "It's <b>mine</b>."<br>This isn't my umbrella. <b>Mine</b> is black.</p>
-    <p class="note">They never take an apostrophe: yours, hers, ours, theirs (<s>your's, her's</s>). A friend <b>of mine</b>.</p>`
+<div class="kit">
+<h2>Reflexive and Possessive Pronouns</h2>
+<p class="gist">The reflexive (-⁠SELF, -⁠SELVES) points back to the subject. The possessive pronoun (MINE, YOURS…) replaces "my + noun". <br><span class="r1">She</span> taught <span class="r2">herself</span> to code. This phone is <span class="r3">mine</span>.</p>
+<div class="legend"><span class="r1">subject</span><span class="r2">reflexive</span><span class="r3">possessive</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span>verb</span><i>+</i><span class="r2">-self / -selves</span></div>
+
+<h3>The forms</h3>
+<table>
+<tr><th>Subject</th><th>Object</th><th>Reflexive</th></tr>
+<tr><td><span class="r1">I</span></td><td>me</td><td><span class="r2">myself</span></td></tr>
+<tr><td><span class="r1">you</span></td><td>you</td><td><span class="r2">yourself</span><br><span class="pt">one person</span></td></tr>
+<tr><td><span class="r1">he</span></td><td>him</td><td><span class="r2">himself</span></td></tr>
+<tr><td><span class="r1">she</span></td><td>her</td><td><span class="r2">herself</span></td></tr>
+<tr><td><span class="r1">it</span></td><td>it</td><td><span class="r2">itself</span></td></tr>
+<tr><td><span class="r1">we</span></td><td>us</td><td><span class="r2">ourselves</span></td></tr>
+<tr><td><span class="r1">you</span></td><td>you</td><td><span class="r2">yourselves</span><br><span class="pt">two or more people</span></td></tr>
+<tr><td><span class="r1">they</span></td><td>them</td><td><span class="r2">themselves</span></td></tr>
+</table>
+<table>
+<tr><th>Possessive adjective</th><th>Possessive pronoun</th></tr>
+<tr><td>my book</td><td><span class="r3">mine</span></td></tr>
+<tr><td>your book</td><td><span class="r3">yours</span></td></tr>
+<tr><td>his book</td><td><span class="r3">his</span></td></tr>
+<tr><td>her book</td><td><span class="r3">hers</span></td></tr>
+<tr><td>its</td><td>— <span class="pt">(hardly ever used)</span></td></tr>
+<tr><td>our book</td><td><span class="r3">ours</span></td></tr>
+<tr><td>their book</td><td><span class="r3">theirs</span></td></tr>
+</table>
+<p>In the singular, the reflexive ends in <b>-self</b>; in the plural, in <b>-selves</b>. Notice: <i>my</i> and <i>your</i> + self, but <i>him</i> and <i>them</i> + self.</p>
+
+<h3>When to use the reflexive</h3>
+<p class="cond">The subject and the object are the same person</p>
+<ul class="ex">
+<li><span class="r1">I</span> love <span class="r2">myself</span>. <span class="pt">— <s>I love me</s></span></li>
+<li><span class="r1">You</span> need to know <span class="r2">yourself</span>.</li>
+<li><span class="r1">She</span> doesn't like to hear <span class="r2">herself</span> on recordings.</li>
+<li><span class="r1">The dishes</span> won't wash <span class="r2">themselves</span>.</li>
+</ul>
+<p class="cond">After a preposition, when it refers to the subject</p>
+<ul class="ex">
+<li><span class="r1">She</span> is very hard on <span class="r2">herself</span>.</li>
+<li><span class="r1">He</span> talks to <span class="r2">himself</span> when he's nervous.</li>
+<li>Take care of <span class="r2">yourself</span>!</li>
+</ul>
+<p class="cond">Exception: a preposition of place takes the object pronoun</p>
+<ul class="ex">
+<li><span class="r1">She</span> put the bag next to her. <span class="pt">— <s>next to herself</s></span></li>
+<li><span class="r1">He</span> looked around him.</li>
+<li><span class="r1">We</span> have a long day ahead of us.</li>
+</ul>
+
+<h3>Verbs often used with a reflexive</h3>
+<ul class="ex">
+<li>Enjoy <span class="r2">yourself</span>! <span class="pt">= Have a good time!</span></li>
+<li>Help <span class="r2">yourself</span>. <span class="pt">= Take what you want.</span></li>
+<li>Make <span class="r2">yourself</span> at home.</li>
+<li>Be careful, don't hurt <span class="r2">yourself</span>. I cut <span class="r2">myself</span>. She burned <span class="r2">herself</span>.</li>
+<li>Let me introduce <span class="r2">myself</span>.</li>
+<li>Behave <span class="r2">yourselves</span>!</li>
+<li><span class="r1">He</span> taught <span class="r2">himself</span> to code. <span class="pt">= He learned without a teacher.</span></li>
+<li>Don't blame <span class="r2">yourself</span>.</li>
+<li><span class="r1">I</span> found <span class="r2">myself</span> alone in a strange city. <span class="pt">= I ended up in that situation.</span></li>
+<li><span class="r1">She</span> prides <span class="r2">herself</span> on her punctuality.</li>
+</ul>
+<p class="cond">ENJOY needs an object</p>
+<ul class="ex">
+<li><span class="r1">We</span> enjoyed <span class="r2">ourselves</span> at the party. <span class="pt">— or: We enjoyed the party. <s>We enjoyed.</s></span></li>
+<li>Here's your pizza. Enjoy! <span class="pt">— exception: when serving or handing over something, Enjoy! alone is normal</span></li>
+</ul>
+
+<h3>Verbs that are not reflexive in English</h3>
+<p>This is the most common mistake for Brazilians: many Portuguese verbs with "se" have no reflexive in English.</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>levantar-se<br>sentar-se</td><td>get up<br>sit down</td></tr>
+<tr><td>vestir-se<br>casar-se</td><td>get dressed<br>get married</td></tr>
+<tr><td>lembrar-se<br>esquecer-se</td><td>remember<br>forget</td></tr>
+<tr><td>preocupar-se<br>sentir-se</td><td>worry<br>feel</td></tr>
+<tr><td>mudar-se<br>atrasar-se</td><td>move<br>be late</td></tr>
+<tr><td>arrepender-se<br>encontrar-se (com)</td><td>regret<br>meet</td></tr>
+<tr><td>chamar-se</td><td>be called<br><span class="pt">The town is called Paraty.</span></td></tr>
+<tr><td>concentrar-se<br>acalmar-se</td><td>concentrate<br>calm down</td></tr>
+<tr><td>queixar-se<br>divertir-se</td><td>complain<br>have fun</td></tr>
+</table>
+<ul class="ex">
+<li>Eu me levanto às seis. <span class="ar">→</span> I get up at six.</li>
+<li>Ela se sente melhor hoje. <span class="ar">→</span> She feels better today. <span class="pt">— <s>She feels herself better.</s></span></li>
+<li>Não se preocupe. <span class="ar">→</span> Don't worry.</li>
+<li>Nós nos mudamos para Recife. <span class="ar">→</span> We moved to Recife.</li>
+</ul>
+<p class="cond">wash, shave, dress — the reflexive is optional and adds emphasis</p>
+<ul class="ex">
+<li>I shaved and got dressed. <span class="pt">— the normal way</span></li>
+<li>My son can dress <span class="r2">himself</span> now. <span class="pt">— the child can do it alone</span></li>
+</ul>
+
+<h3>Emphasis: "myself", "itself"</h3>
+<p class="cond">Reflexive at the end of the sentence or right after the noun</p>
+<ul class="ex">
+<li><span class="r1">I</span> made this cake <span class="r2">myself</span>. <span class="pt">— no one helped me</span></li>
+<li>The director <span class="r2">herself</span> answered the phone. <span class="pt">— not her assistant</span></li>
+<li>The town <span class="r2">itself</span> is small, but the beaches are huge.</li>
+</ul>
+
+<h3>BY + reflexive, ON MY OWN: alone</h3>
+<p class="cond">by myself = with no company or no help</p>
+<ul class="ex">
+<li><span class="r1">She</span> lives <span class="r2">by herself</span>.</li>
+<li>Did <span class="r1">you</span> build this shelf <span class="r2">by yourself</span>?</li>
+<li>In 1991, Linus Torvalds, a 21-year-old Finnish student, started writing Linux <span class="r2">by himself</span>, as a hobby.</li>
+</ul>
+<p class="cond">all by myself — emphatic: completely alone</p>
+<ul class="ex">
+<li><span class="r1">I</span> painted the whole house <span class="r2">all by myself</span>.</li>
+</ul>
+<p class="cond">on my own, on your own… — the same meaning</p>
+<ul class="ex">
+<li><span class="r1">I</span> traveled to Peru <span class="r3">on my own</span>.</li>
+</ul>
+
+<h3>Reflexive × EACH OTHER</h3>
+<p class="cond">themselves — each one to himself; each other — one to the other</p>
+<ul class="ex">
+<li><span class="r1">They</span> looked at <span class="r2">themselves</span> in the mirror. <span class="pt">— each one looked at his or her own face</span></li>
+<li><span class="r1">They</span> looked at each other. <span class="pt">— one looked at the other</span></li>
+<li>Romeo and Juliet loved each other. <span class="pt">— <s>loved themselves</s></span></li>
+</ul>
+<p><i>One another</i> = <i>each other</i>, a little more formal: <i>The members help one another.</i></p>
+
+<h3>ONESELF and singular THEY</h3>
+<p class="cond">oneself — generic; formal</p>
+<ul class="ex">
+<li>It's important to believe in <span class="r2">oneself</span>. <span class="pt">— in everyday English: in yourself</span></li>
+</ul>
+<p class="cond">An unknown person — themselves</p>
+<ul class="ex">
+<li>If <span class="r1">someone</span> hurts <span class="r2">themselves</span>, call a nurse. <span class="pt">— avoids "himself or herself"</span></li>
+</ul>
+<p>For a person who prefers the pronoun <i>they</i>, <i>themself</i> also appears: <i>Alex did it themself.</i> It is recent and not yet accepted by everyone.</p>
+
+<h3>Possessive pronouns</h3>
+<p class="cond">They replace the possessive adjective + noun</p>
+<ul class="ex">
+<li>"Whose phone is this?" — "It's <span class="r3">mine</span>."</li>
+<li>This isn't my umbrella. <span class="r3">Mine</span> is black.</li>
+<li>Your head works this way, but <span class="r3">mine</span> doesn't.</li>
+<li>Our house is bigger than <span class="r3">theirs</span>.</li>
+</ul>
+<p class="cond">a friend of mine</p>
+<ul class="ex">
+<li>He's a friend <span class="r3">of mine</span>. <span class="pt">— <s>a friend of me</s></span></li>
+<li>Is she a cousin <span class="r3">of yours</span>?</li>
+</ul>
+<p class="cond">own — always after the possessive</p>
+<ul class="ex">
+<li>I have <span class="r3">my own</span> car. <span class="pt">— <s>an own car</s></span></li>
+<li>She wants a room <span class="r3">of her own</span>.</li>
+</ul>
+<p class="cond">Fixed expressions</p>
+<ul class="ex">
+<li>The choice is <span class="r3">yours</span>.</li>
+<li><span class="r3">Yours</span> sincerely, / <span class="r3">Yours</span> truly, <span class="pt">— closing a letter</span></li>
+</ul>
+<p class="cond">Body parts and personal items — possessive adjective, not THE</p>
+<ul class="ex">
+<li>I washed <span class="r3">my</span> hands. <span class="pt">— <s>I washed the hands</s></span></li>
+<li>She broke <span class="r3">her</span> arm.</li>
+<li>He put on <span class="r3">his</span> jacket.</li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms appear in speech, movies and song lyrics. Understand them, but don't use them in formal writing.</p>
+<p class="cond">myself instead of me or I — to sound formal</p>
+<ul class="ex">
+<li>Please contact John or myself. <span class="pt">— standard: John or me</span></li>
+<li>My wife and myself are happy to be here. <span class="pt">— standard: My wife and I</span></li>
+</ul>
+<p class="cond">hisself, theirselves, meself — dialectal</p>
+<ul class="ex">
+<li>He did it hisself. <span class="pt">— standard: himself</span></li>
+<li>I made it meself. <span class="pt">— informal British and Irish; standard: myself</span></li>
+</ul>
+<p class="cond">An apostrophe in possessives</p>
+<ul class="ex">
+<li>Is this your's? <span class="pt">— standard: yours</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Many Portuguese verbs with "se" are not reflexive in English.</b><br>✓ I get up at six. I feel tired. Don't worry.<br><span class="no">✗ <s>I get myself up at six.</s> <s>I feel myself tired.</s> <s>I remembered myself.</s></span></li>
+<li><b>ENJOY needs an object: a reflexive or a thing.</b><br>✓ Did you enjoy the movie? Enjoy yourself!<br><span class="no">✗ <s>Did you enjoy?</s> <s>I enjoyed a lot.</s></span></li>
+<li><b>"One another" is EACH OTHER, not the reflexive.</b><br>✓ We help each other.<br><span class="no">✗ <s>We help ourselves.</s> (= each one helps himself)</span></li>
+<li><b>One person = YOURSELF; two or more = YOURSELVES.</b><br>✓ Kids, behave yourselves!<br><span class="no">✗ <s>Kids, behave yourself!</s></span></li>
+<li><b>Possessives never take an apostrophe.</b><br>✓ yours, hers, ours, theirs, its<br><span class="no">✗ <s>your's</s> <s>her's</s> <s>it's</s> (= it is)</span></li>
+<li><b>Use A FRIEND OF MINE.</b><br>✓ She's a friend of mine.<br><span class="no">✗ <s>She's a friend of me.</s> <s>She's a my friend.</s></span></li>
+<li><b>Body parts take the possessive.</b><br>✓ I brushed my teeth.<br><span class="no">✗ <s>I brushed the teeth.</s></span></li>
+<li><b>MYSELF doesn't replace ME or I.</b><br>✓ He sent it to me. Ana and I went.<br><span class="no">✗ <s>He sent it to myself.</s> <s>Ana and myself went.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
