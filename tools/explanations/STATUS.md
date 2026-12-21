@@ -47,7 +47,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 40 | `ed-ing-adjectives` — -ED and -ING Adjectives | B1 | feito (a32ba1e) | feito |
 | 43 | `so-such` — So, Such, Very, Too | B1 | feito (4eb4dfd) | feito |
 | 45 | `compounds` — Compound Nouns and Adjectives | B1 | feito (661fc50) | feito |
-| 48 | `either-neither-both` — Either, Neither, Both | B1 | em andamento (2026-12-21 22:12 UTC) | — |
+| 48 | `either-neither-both` — Either, Neither, Both | B1 | feito (37e452f) | feito |
 | 49 | `every-each-all` — Every, Each, All, Whole | B1 | — | — |
 | 52 | `like` — Like, Look Like, As | B1 | — | — |
 | 55 | `ing-after-prepositions` — -ING After Prepositions | B1 | — | — |
