@@ -5,75 +5,617 @@ addLesson({
   tags:["every","each","all","whole","every day vs all day","everyone is","every other day","all of us","the whole","everything","family routine"],
   explanation:{
 pt:`
-    <h2>Every, each, all, whole</h2>
-    <h3>EVERY = todo, cada (o grupo como conjunto)</h3>
-    <p>Com substantivo no <b>singular</b>: Every child <b>has</b> a backpack.<br>I go to the gym every day.</p>
-    <h3>EACH = cada (um por um)</h3>
-    <ul>
-      <li>Each child has a different backpack.</li>
-      <li>Para <b>dois</b>, só each: a ring on each hand (<s>every hand</s>).</li>
-      <li>Pode ficar sozinho: Each of them got a gift.<br>They cost five dollars <b>each</b>.</li>
-      <li>Com <i>almost</i>, só every: almost every day (<s>almost each</s>).</li>
-    </ul>
-    <h3>Intervalos</h3>
-    <p><b>every two weeks</b> = a cada duas semanas<br><b>every other day</b> = dia sim, dia não</p>
-    <h3>ALL = todos, tudo</h3>
-    <ul>
-      <li>Com plural ou incontável: All (of) the kids are asleep.<br>all (of) my money</li>
-      <li>Com pronome, o <i>of</i> é obrigatório: all of us<br>all of them</li>
-      <li>Com tempo, sem <i>the</i>: all day<br>all night<br>all my life</li>
-      <li>Posição: We are <b>all</b> ready.<br>They <b>all</b> live in Recife.</li>
-    </ul>
-    <h3>WHOLE = inteiro</h3>
-    <ul>
-      <li><b>the whole</b> + singular: the whole pizza<br>the whole family<br>my whole life</li>
-      <li>Não vai com incontável: all the money (<s>the whole money</s>)</li>
-    </ul>
-    <h3>EVERY DAY × ALL DAY</h3>
-    <p>I study <b>every day</b> (todos os dias).<br>I studied <b>all day</b> = <b>the whole day</b> (o dia todo).</p>
-    <h3>EVERYONE e EVERYTHING</h3>
-    <ul>
-      <li>Verbo no singular: Everyone <b>is</b> here. (<s>everyone are</s>)</li>
-      <li>Mas o pronome é <i>their</i>: Everyone has <b>their</b> own room.</li>
-      <li><b>Everything</b> = tudo: Everything is fine. (<s>All is fine</s> soa antiquado)</li>
-      <li><b>All</b> + oração = tudo o que: All I want is some sleep.</li>
-      <li><b>every one</b> (separado) = cada um: I ate every one of the cookies.</li>
-    </ul>`,
+<div class="kit">
+<h2>Every, Each, All, Whole</h2>
+<p class="gist"><b>every</b> = todo, cada (o grupo como conjunto); <b>each</b> = cada (um por um); <b>all</b> = todos, tudo; <b>whole</b> = inteiro.</p>
+<div class="legend"><span class="r4">every, each, all, whole</span><span class="r1">substantivo</span></div>
+<div class="formula"><span class="r4">every / each</span><i>+</i><span class="r1">singular</span></div>
+<div class="formula"><span class="r4">all</span><i>+</i><span class="r1">plural ou incontável</span></div>
+<div class="formula"><span>the / my</span><i>+</i><span class="r4">whole</span><i>+</i><span class="r1">singular</span></div>
+
+<h3>As quatro ideias</h3>
+<table>
+<tr><th>Palavra</th><th>Ideia</th></tr>
+<tr><td><b>every</b></td><td>todo, cada — o grupo inteiro, visto como conjunto<br><span class="pt">Every room has a TV.</span></td></tr>
+<tr><td><b>each</b></td><td>cada — um por um, separadamente<br><span class="pt">Each room has a different color.</span></td></tr>
+<tr><td><b>all</b></td><td>todos, tudo<br><span class="pt">All the rooms are clean.</span></td></tr>
+<tr><td><b>whole</b></td><td>inteiro, todo<br><span class="pt">I cleaned the whole house.</span></td></tr>
+</table>
+
+<h3>Every — todo, cada</h3>
+<p class="cond">Substantivo no singular e verbo no singular</p>
+<ul class="ex">
+<li><span class="r4">Every</span> <span class="r1">student</span> has a laptop. <span class="pt">— não <s>every students have</s></span></li>
+<li>I go to the gym <span class="r4">every</span> <span class="r1">day</span>.</li>
+<li><span class="r4">Every</span> <span class="r1">city</span> in the state has a hospital.</li>
+</ul>
+<p class="cond">Com números — a cada, de tantos em tantos</p>
+<ul class="ex">
+<li>The bus comes <span class="r4">every</span> 15 minutes. <span class="pt">= a cada 15 minutos</span></li>
+<li>I see my dentist <span class="r4">every</span> six months.</li>
+<li>The Olympic Games happen <span class="r4">every</span> four years. <span class="pt">— os primeiros modernos foram em Atenas, em 1896</span></li>
+</ul>
+<p>O ano bissexto também vem <i>every four years</i>, mas nem sempre: 1900 não foi bissexto, e 2000 foi.</p>
+<p class="cond">Every other, every few, every now and then</p>
+<ul class="ex">
+<li>I work out <span class="r4">every other</span> day. <span class="pt">= dia sim, dia não</span></li>
+<li>She checks her phone <span class="r4">every few</span> minutes. <span class="pt">= a cada poucos minutos</span></li>
+<li>We eat out <span class="r4">every now and then</span>. <span class="pt">= de vez em quando; também every so often, every once in a while</span></li>
+</ul>
+<p class="cond">Almost, nearly, practically, not — só com every</p>
+<ul class="ex">
+<li>It rains <span class="r4">almost every</span> day in April. <span class="pt">— não <s>almost each day</s></span></li>
+<li><span class="r4">Not every</span> hotel accepts pets. <span class="pt">= nem todo hotel</span></li>
+</ul>
+<p class="cond">Every single — ênfase: cada um, sem exceção</p>
+<ul class="ex">
+<li>He calls his mother <span class="r4">every single</span> day.</li>
+</ul>
+<p class="cond">Com substantivos abstratos — todo o … possível</p>
+<ul class="ex">
+<li>You have <span class="r4">every</span> reason to be happy. <span class="pt">= todos os motivos</span></li>
+<li>We wish you <span class="r4">every</span> success. <span class="pt">— formal</span></li>
+<li>There is <span class="r4">every</span> chance it will rain. <span class="pt">= é muito provável</span></li>
+</ul>
+<p class="cond">Every não fica sozinho — use every one</p>
+<ul class="ex">
+<li>I tried the cookies and liked <span class="r4">every one</span> (of them). <span class="pt">— não <s>I liked every</s></span></li>
+</ul>
+
+<h3>Each — cada, um por um</h3>
+<p class="cond">Substantivo no singular e verbo no singular</p>
+<ul class="ex">
+<li><span class="r4">Each</span> <span class="r1">student</span> has a different topic.</li>
+<li><span class="r4">Each</span> <span class="r1">room</span> is painted a different color.</li>
+</ul>
+<p class="cond">Each of + the, my, these, us, them — verbo no singular</p>
+<ul class="ex">
+<li><span class="r4">Each of</span> the rooms has a balcony.</li>
+<li><span class="r4">Each of</span> us has a story. <span class="pt">— no informal, também each of us have</span></li>
+</ul>
+<p class="cond">Sozinho, como pronome</p>
+<ul class="ex">
+<li>There are three bedrooms. <span class="r4">Each</span> has its own bathroom.</li>
+<li><span class="r4">Each one</span> is different. <span class="pt">— each one é comum na fala</span></li>
+</ul>
+<p class="cond">Depois do sujeito plural — o verbo fica no plural</p>
+<ul class="ex">
+<li>My brothers <span class="r4">each</span> have a car. <span class="pt">= cada um dos meus irmãos tem um carro</span></li>
+<li>We <span class="r4">each</span> paid twenty dollars.</li>
+<li>They have <span class="r4">each</span> finished the test. <span class="pt">— depois do auxiliar</span></li>
+</ul>
+<p class="cond">No fim — cada um, por unidade</p>
+<ul class="ex">
+<li>The tickets cost ten dollars <span class="r4">each</span>. <span class="pt">= dez dólares cada</span></li>
+<li>I gave the kids two candies <span class="r4">each</span>.</li>
+</ul>
+<p class="cond">Each other — um ao outro</p>
+<ul class="ex">
+<li>They love <span class="r4">each other</span>. <span class="pt">— mais na lição Reflexive and Possessive Pronouns (B1)</span></li>
+</ul>
+
+<h3>Every × each</h3>
+<table>
+<tr><th>Every</th><th>Each</th></tr>
+<tr><td>o grupo, em geral<br><span class="pt">Every child needs love.</span></td><td>um por um, separados<br><span class="pt">Each child got a gift.</span></td></tr>
+<tr><td>grupos de três ou mais</td><td>dois ou mais<br><span class="pt">a ring on each hand</span></td></tr>
+<tr><td>almost every, not every</td><td>—</td></tr>
+<tr><td>não fica sozinho</td><td>each, each of, each one</td></tr>
+</table>
+<p>Em muitas frases os dois servem, com pouca diferença: <i>every day</i> e <i>each day</i>. Para <b>dois</b>, só <i>each</i>: <i>on each side of the road</i>, não <s>on every side</s> (se a rua só tem dois lados).</p>
+<p class="cond">Each and every — ênfase máxima</p>
+<ul class="ex">
+<li>Thank you, <span class="r4">each and every</span> one of you.</li>
+</ul>
+
+<h3>Everyone, everybody, everything, everywhere</h3>
+<table>
+<tr><th>Palavra</th><th>Sentido</th></tr>
+<tr><td>everyone, everybody</td><td>todo mundo, todos<br><span class="pt">iguais; everyone é um pouco mais formal</span></td></tr>
+<tr><td>everything</td><td>tudo</td></tr>
+<tr><td>everywhere</td><td>em todo lugar, por toda parte</td></tr>
+</table>
+<p class="cond">Verbo no singular</p>
+<ul class="ex">
+<li><span class="r4">Everyone</span> is here. <span class="pt">— não <s>everyone are</s></span></li>
+<li><span class="r4">Everything</span> looks great.</li>
+</ul>
+<p class="cond">Mas o pronome que retoma everyone é they, their</p>
+<ul class="ex">
+<li><span class="r4">Everyone</span> has <span class="r4">their</span> own opinion.</li>
+<li><span class="r4">Everybody</span> knows the answer, don't they?</li>
+</ul>
+<p class="cond">Everyone × every one</p>
+<ul class="ex">
+<li><span class="r4">Everyone</span> loved the cake. <span class="pt">= todo mundo</span></li>
+<li>I ate <span class="r4">every one</span> of the cookies. <span class="pt">= cada um deles, sem exceção</span></li>
+</ul>
+<p class="cond">Not everyone — nem todo mundo</p>
+<ul class="ex">
+<li><span class="r4">Not everyone</span> likes spicy food.</li>
+</ul>
+
+<h3>All — todos, tudo</h3>
+<p class="cond">Com plural ou incontável, em geral</p>
+<ul class="ex">
+<li><span class="r4">All</span> <span class="r1">children</span> need sleep. <span class="pt">— todas as crianças do mundo</span></li>
+<li><span class="r4">All</span> <span class="r1">information</span> is confidential.</li>
+</ul>
+<p class="cond">All (of) the, all (of) my — um grupo específico; o OF é opcional</p>
+<ul class="ex">
+<li><span class="r4">All (of) the</span> <span class="r1">kids</span> are asleep.</li>
+<li>She spent <span class="r4">all (of) her</span> <span class="r1">money</span> on shoes.</li>
+<li><span class="r4">All</span> <span class="r1">my friends</span> came. <span class="pt">— ou All of my friends</span></li>
+</ul>
+<p class="cond">Com pronome, o OF é obrigatório</p>
+<ul class="ex">
+<li><span class="r4">all of</span> us, <span class="r4">all of</span> you, <span class="r4">all of</span> them <span class="pt">— não <s>all us</s></span></li>
+</ul>
+<p class="cond">Com singular — todo o, a … inteiro</p>
+<ul class="ex">
+<li><span class="r4">all</span> <span class="r1">day</span>, <span class="r4">all</span> <span class="r1">night</span>, <span class="r4">all</span> <span class="r1">week</span>, <span class="r4">all</span> <span class="r1">my life</span> <span class="pt">— com tempo, sem THE</span></li>
+<li>I cleaned <span class="r4">all the</span> <span class="r1">house</span>. <span class="pt">— mais comum: the whole house</span></li>
+</ul>
+<p class="cond">Sozinho — "tudo" só com uma oração depois</p>
+<ul class="ex">
+<li><span class="r4">All</span> I want is a vacation. <span class="pt">= tudo o que eu quero, a única coisa</span></li>
+<li>That's <span class="r4">all</span> I know.</li>
+<li>That's <span class="r4">all</span>. <span class="pt">= é só isso</span></li>
+</ul>
+<p>Sozinho, "tudo" é <i>everything</i>: <i>Everything is fine</i>. <i>All is fine</i> soa antiquado ou poético. Exceções fixas: <i>All is well</i>, <i>All is lost</i>.</p>
+
+<h3>A posição de all</h3>
+<p class="cond">Antes do verbo principal</p>
+<ul class="ex">
+<li>They <span class="r4">all</span> live in Recife.</li>
+</ul>
+<p class="cond">Depois do BE, de auxiliares e de modais</p>
+<ul class="ex">
+<li>We are <span class="r4">all</span> ready.</li>
+<li>They have <span class="r4">all</span> left.</li>
+<li>You can <span class="r4">all</span> come.</li>
+</ul>
+<p class="cond">Depois de pronome objeto</p>
+<ul class="ex">
+<li>I love you <span class="r4">all</span>. <span class="pt">= amo todos vocês</span></li>
+<li>I invited them <span class="r4">all</span>. <span class="pt">= I invited all of them.</span></li>
+</ul>
+
+<h3>Expressões com all</h3>
+<table>
+<tr><th>Expressão</th><th>Sentido</th></tr>
+<tr><td>all the time</td><td>o tempo todo, sempre</td></tr>
+<tr><td>all over (the world)</td><td>pelo mundo todo</td></tr>
+<tr><td>all alone</td><td>sozinho, completamente só</td></tr>
+<tr><td>all of a sudden</td><td>de repente</td></tr>
+<tr><td>after all</td><td>afinal, no fim das contas</td></tr>
+<tr><td>not at all</td><td>nem um pouco; de nada</td></tr>
+<tr><td>all right</td><td>tudo bem, certo</td></tr>
+<tr><td>above all</td><td>acima de tudo</td></tr>
+<tr><td>once and for all</td><td>de uma vez por todas</td></tr>
+<tr><td>all in all</td><td>no geral, pesando tudo</td></tr>
+</table>
+<p class="cond">All + adjetivo — completamente</p>
+<ul class="ex">
+<li>She was <span class="r4">all</span> wet. <span class="pt">— informal</span></li>
+</ul>
+<p class="cond">Placar empatado</p>
+<ul class="ex">
+<li>The score is two <span class="r4">all</span>. <span class="pt">= 2 a 2; britânico. Nos EUA: two to two, tied at two</span></li>
+</ul>
+
+<h3>Whole — inteiro</h3>
+<p class="cond">The, a, my + whole + singular contável</p>
+<ul class="ex">
+<li>I ate <span class="r4">the whole</span> <span class="r1">pizza</span>. <span class="pt">= a pizza inteira</span></li>
+<li><span class="r4">The whole</span> <span class="r1">country</span> watched the final.</li>
+<li>I've lived here <span class="r4">my whole</span> <span class="r1">life</span>. <span class="pt">— não <s>whole my life</s></span></li>
+<li>She ate <span class="r4">a whole</span> <span class="r1">cake</span>. <span class="pt">= um bolo inteiro</span></li>
+</ul>
+<p class="cond">Whole não vai com incontável — use all</p>
+<ul class="ex">
+<li><span class="r4">all the</span> <span class="r1">money</span> <span class="pt">— não <s>the whole money</s></span></li>
+</ul>
+<p class="cond">The whole of — antes de the, my, nomes próprios</p>
+<ul class="ex">
+<li><span class="r4">The whole of</span> Europe was affected. <span class="pt">— mais formal; também all of Europe</span></li>
+</ul>
+<p class="cond">Whole + plural — inteiros, completos</p>
+<ul class="ex">
+<li><span class="r4">Whole</span> <span class="r1">villages</span> were flooded. <span class="pt">= aldeias inteiras (não só partes)</span></li>
+</ul>
+<p class="cond">On the whole, as a whole</p>
+<ul class="ex">
+<li><span class="r4">On the whole</span>, the trip was great. <span class="pt">= de modo geral</span></li>
+<li>The country <span class="r4">as a whole</span> is growing. <span class="pt">= como um todo</span></li>
+</ul>
+<p class="cond">A whole lot, a whole new — ênfase informal</p>
+<ul class="ex">
+<li>That's <span class="r4">a whole new</span> level. <span class="pt">= um nível totalmente novo</span></li>
+<li>Thanks <span class="r4">a whole lot</span>!</li>
+</ul>
+
+<h3>Whole × all</h3>
+<table>
+<tr><th>Whole</th><th>All</th></tr>
+<tr><td>the whole day</td><td>all day</td></tr>
+<tr><td>the whole family</td><td>all the family</td></tr>
+<tr><td>my whole life</td><td>all my life</td></tr>
+<tr><td>—</td><td>all the money</td></tr>
+<tr><td>the whole time</td><td>all the time<br><span class="pt">sentido diferente: sempre</span></td></tr>
+</table>
+<p>A ordem muda: <i>the whole</i> (artigo antes) e <i>all the</i> (artigo depois).</p>
+
+<h3>Every day × all day × everyday</h3>
+<ul class="ex">
+<li>I study <span class="r4">every day</span>. <span class="pt">= todos os dias</span></li>
+<li>I studied <span class="r4">all day</span>. <span class="pt">= o dia todo (= the whole day)</span></li>
+<li>These are my <span class="r4">everyday</span> shoes. <span class="pt">— everyday, junto, é adjetivo: do dia a dia</span></li>
+</ul>
+
+<h3>Todos os dois, três…</h3>
+<p class="cond">Dois — both; três ou mais — all</p>
+<ul class="ex">
+<li><span class="r4">Both</span> my brothers are tall. <span class="pt">— não <s>all my two brothers</s></span></li>
+<li><span class="r4">All three</span> of my sisters live abroad.</li>
+</ul>
+<p>Mais na lição Either, Neither, Both (B1).</p>
+
+<h3>Negativa: not all × none</h3>
+<p class="cond">Not all, not every — uma parte não</p>
+<ul class="ex">
+<li><span class="r4">Not all</span> the students passed. <span class="pt">= nem todos passaram</span></li>
+</ul>
+<p class="cond">None, no one — nenhum</p>
+<ul class="ex">
+<li>None of the students passed. <span class="pt">= nenhum passou</span></li>
+<li>No one came. <span class="pt">— não <s>everyone didn't come</s></span></li>
+</ul>
+<p><i>All … not</i> é ambíguo: <i>All the students didn't pass</i> costuma significar "nem todos passaram", mas pode ser lido como "nenhum passou". Prefira <i>not all</i> ou <i>none</i>. O provérbio <i>All that glitters is not gold</i> quer dizer "nem tudo que reluz é ouro".</p>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais.</p>
+<p class="cond">You all, y'all, all y'all — vocês, todos vocês</p>
+<ul class="ex">
+<li>Thank y'all for coming! <span class="pt">— sul dos EUA; padrão: Thank you all for coming.</span></li>
+</ul>
+<p class="cond">All the things</p>
+<ul class="ex">
+<li>I want to eat all the things. <span class="pt">— meme; = quero comer tudo</span></li>
+</ul>
+<p class="cond">Literally everyone, every. single. time.</p>
+<ul class="ex">
+<li>Every. Single. Time. <span class="pt">— ênfase com pontos, típica de posts</span></li>
+</ul>
+<p class="cond">Be all like — citação informal</p>
+<ul class="ex">
+<li>And she was all like, "No way!" <span class="pt">— gíria; = e ela falou</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Todos os dias" é EVERY DAY.</b><br>✓ I run every day.<br><span class="no">✗ <s>I run all the days.</s> <s>I run every days.</s></span></li>
+<li><b>Every e each pedem singular.</b><br>✓ Every student has a book.<br><span class="no">✗ <s>Every students have a book.</s></span></li>
+<li><b>Everyone e everybody pedem verbo no singular.</b><br>✓ Everybody is happy.<br><span class="no">✗ <s>Everybody are happy.</s></span></li>
+<li><b>"Todo mundo" é EVERYBODY, não ALL THE WORLD.</b><br>✓ Everybody knows that.<br><span class="no">✗ <s>All the world knows that.</s></span></li>
+<li><b>"A família toda": THE WHOLE FAMILY ou ALL THE FAMILY.</b><br>✓ The whole family came.<br><span class="no">✗ <s>The all family came.</s> <s>Whole the family came.</s></span></li>
+<li><b>"Tudo" sozinho é EVERYTHING.</b><br>✓ Everything is ready.<br><span class="no">✗ <s>All is ready.</s></span></li>
+<li><b>Com pronome, ALL OF e EACH OF.</b><br>✓ All of us agree.<br>✓ We all agree.<br><span class="no">✗ <s>All us agree.</s></span></li>
+<li><b>Para dois, EACH ou BOTH.</b><br>✓ She has a tattoo on each arm.<br><span class="no">✗ <s>She has a tattoo on every arm.</s></span></li>
+<li><b>Whole não vai com incontável.</b><br>✓ He drank all the water.<br><span class="no">✗ <s>He drank the whole water.</s></span></li>
+<li><b>"Ninguém veio" não é EVERYONE DIDN'T.</b><br>✓ No one came.<br><span class="no">✗ <s>Everyone didn't come.</s></span></li>
+<li><b>All fica depois do BE e antes do verbo principal.</b><br>✓ They are all here.<br>✓ They all work here.<br><span class="no">✗ <s>They work all here.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Every, each, all, whole</h2>
-    <h3>EVERY (the group as a whole)</h3>
-    <p>With a <b>singular</b> noun: Every child <b>has</b> a backpack.<br>I go to the gym every day.</p>
-    <h3>EACH (one by one)</h3>
-    <ul>
-      <li>Each child has a different backpack.</li>
-      <li>For <b>two</b>, only each: a ring on each hand (<s>every hand</s>).</li>
-      <li>It can stand alone: Each of them got a gift.<br>They cost five dollars <b>each</b>.</li>
-      <li>With <i>almost</i>, only every: almost every day (<s>almost each</s>).</li>
-    </ul>
-    <h3>Intervals</h3>
-    <p><b>every two weeks</b><br><b>every other day</b> (one day yes, one day no)</p>
-    <h3>ALL</h3>
-    <ul>
-      <li>With plural or uncountable nouns: All (of) the kids are asleep.<br>all (of) my money</li>
-      <li>With pronouns, <i>of</i> is required: all of us<br>all of them</li>
-      <li>With time words, no <i>the</i>: all day<br>all night<br>all my life</li>
-      <li>Position: We are <b>all</b> ready.<br>They <b>all</b> live in Recife.</li>
-    </ul>
-    <h3>WHOLE</h3>
-    <ul>
-      <li><b>the whole</b> + singular: the whole pizza<br>the whole family<br>my whole life</li>
-      <li>Not with uncountables: all the money (<s>the whole money</s>)</li>
-    </ul>
-    <h3>EVERY DAY × ALL DAY</h3>
-    <p>I study <b>every day</b> (on each day).<br>I studied <b>all day</b> = <b>the whole day</b> (from morning to night).</p>
-    <h3>EVERYONE and EVERYTHING</h3>
-    <ul>
-      <li>Singular verb: Everyone <b>is</b> here. (<s>everyone are</s>)</li>
-      <li>But the pronoun is <i>their</i>: Everyone has <b>their</b> own room.</li>
-      <li><b>Everything</b>: Everything is fine. (<s>All is fine</s> sounds old-fashioned)</li>
-      <li><b>All</b> + clause = the only thing: All I want is some sleep.</li>
-      <li><b>every one</b> (two words) = each one: I ate every one of the cookies.</li>
-    </ul>`
+<div class="kit">
+<h2>Every, Each, All, Whole</h2>
+<p class="gist"><b>every</b> = all members of a group, seen together; <b>each</b> = one by one; <b>all</b> = the total; <b>whole</b> = complete, entire.</p>
+<div class="legend"><span class="r4">every, each, all, whole</span><span class="r1">noun</span></div>
+<div class="formula"><span class="r4">every / each</span><i>+</i><span class="r1">singular</span></div>
+<div class="formula"><span class="r4">all</span><i>+</i><span class="r1">plural or uncountable</span></div>
+<div class="formula"><span>the / my</span><i>+</i><span class="r4">whole</span><i>+</i><span class="r1">singular</span></div>
+
+<h3>The four ideas</h3>
+<table>
+<tr><th>Word</th><th>Idea</th></tr>
+<tr><td><b>every</b></td><td>all of a group, seen as a whole<br><span class="pt">Every room has a TV.</span></td></tr>
+<tr><td><b>each</b></td><td>one by one, separately<br><span class="pt">Each room has a different color.</span></td></tr>
+<tr><td><b>all</b></td><td>the total, everything, everyone<br><span class="pt">All the rooms are clean.</span></td></tr>
+<tr><td><b>whole</b></td><td>complete, entire<br><span class="pt">I cleaned the whole house.</span></td></tr>
+</table>
+
+<h3>Every</h3>
+<p class="cond">Singular noun and singular verb</p>
+<ul class="ex">
+<li><span class="r4">Every</span> <span class="r1">student</span> has a laptop. <span class="pt">— not <s>every students have</s></span></li>
+<li>I go to the gym <span class="r4">every</span> <span class="r1">day</span>.</li>
+<li><span class="r4">Every</span> <span class="r1">city</span> in the state has a hospital.</li>
+</ul>
+<p class="cond">With numbers — at regular intervals</p>
+<ul class="ex">
+<li>The bus comes <span class="r4">every</span> 15 minutes.</li>
+<li>I see my dentist <span class="r4">every</span> six months.</li>
+<li>The Olympic Games happen <span class="r4">every</span> four years. <span class="pt">— the first modern ones were in Athens, in 1896</span></li>
+</ul>
+<p>A leap year also comes <i>every four years</i>, but not always: 1900 was not a leap year, and 2000 was.</p>
+<p class="cond">Every other, every few, every now and then</p>
+<ul class="ex">
+<li>I work out <span class="r4">every other</span> day. <span class="pt">= one day yes, one day no</span></li>
+<li>She checks her phone <span class="r4">every few</span> minutes.</li>
+<li>We eat out <span class="r4">every now and then</span>. <span class="pt">= sometimes; also every so often, every once in a while</span></li>
+</ul>
+<p class="cond">Almost, nearly, practically, not — only with every</p>
+<ul class="ex">
+<li>It rains <span class="r4">almost every</span> day in April. <span class="pt">— not <s>almost each day</s></span></li>
+<li><span class="r4">Not every</span> hotel accepts pets.</li>
+</ul>
+<p class="cond">Every single — emphasis: with no exception</p>
+<ul class="ex">
+<li>He calls his mother <span class="r4">every single</span> day.</li>
+</ul>
+<p class="cond">With abstract nouns — all possible</p>
+<ul class="ex">
+<li>You have <span class="r4">every</span> reason to be happy.</li>
+<li>We wish you <span class="r4">every</span> success. <span class="pt">— formal</span></li>
+<li>There is <span class="r4">every</span> chance it will rain. <span class="pt">= it's very likely</span></li>
+</ul>
+<p class="cond">Every can't stand alone — use every one</p>
+<ul class="ex">
+<li>I tried the cookies and liked <span class="r4">every one</span> (of them). <span class="pt">— not <s>I liked every</s></span></li>
+</ul>
+
+<h3>Each</h3>
+<p class="cond">Singular noun and singular verb</p>
+<ul class="ex">
+<li><span class="r4">Each</span> <span class="r1">student</span> has a different topic.</li>
+<li><span class="r4">Each</span> <span class="r1">room</span> is painted a different color.</li>
+</ul>
+<p class="cond">Each of + the, my, these, us, them — singular verb</p>
+<ul class="ex">
+<li><span class="r4">Each of</span> the rooms has a balcony.</li>
+<li><span class="r4">Each of</span> us has a story. <span class="pt">— informally, also each of us have</span></li>
+</ul>
+<p class="cond">On its own, as a pronoun</p>
+<ul class="ex">
+<li>There are three bedrooms. <span class="r4">Each</span> has its own bathroom.</li>
+<li><span class="r4">Each one</span> is different. <span class="pt">— each one is common in speech</span></li>
+</ul>
+<p class="cond">After a plural subject — the verb stays plural</p>
+<ul class="ex">
+<li>My brothers <span class="r4">each</span> have a car.</li>
+<li>We <span class="r4">each</span> paid twenty dollars.</li>
+<li>They have <span class="r4">each</span> finished the test. <span class="pt">— after the auxiliary</span></li>
+</ul>
+<p class="cond">At the end — per item, per person</p>
+<ul class="ex">
+<li>The tickets cost ten dollars <span class="r4">each</span>.</li>
+<li>I gave the kids two candies <span class="r4">each</span>.</li>
+</ul>
+<p class="cond">Each other — one another</p>
+<ul class="ex">
+<li>They love <span class="r4">each other</span>. <span class="pt">— more in the lesson Reflexive and Possessive Pronouns (B1)</span></li>
+</ul>
+
+<h3>Every × each</h3>
+<table>
+<tr><th>Every</th><th>Each</th></tr>
+<tr><td>the group, in general<br><span class="pt">Every child needs love.</span></td><td>one by one, separately<br><span class="pt">Each child got a gift.</span></td></tr>
+<tr><td>groups of three or more</td><td>two or more<br><span class="pt">a ring on each hand</span></td></tr>
+<tr><td>almost every, not every</td><td>—</td></tr>
+<tr><td>can't stand alone</td><td>each, each of, each one</td></tr>
+</table>
+<p>In many sentences both work, with little difference: <i>every day</i> and <i>each day</i>. For <b>two</b>, only <i>each</i>: <i>on each side of the road</i>, not <s>on every side</s> (if the road only has two sides).</p>
+<p class="cond">Each and every — maximum emphasis</p>
+<ul class="ex">
+<li>Thank you, <span class="r4">each and every</span> one of you.</li>
+</ul>
+
+<h3>Everyone, everybody, everything, everywhere</h3>
+<table>
+<tr><th>Word</th><th>Meaning</th></tr>
+<tr><td>everyone, everybody</td><td>all people<br><span class="pt">the same; everyone is a little more formal</span></td></tr>
+<tr><td>everything</td><td>all things</td></tr>
+<tr><td>everywhere</td><td>in all places</td></tr>
+</table>
+<p class="cond">Singular verb</p>
+<ul class="ex">
+<li><span class="r4">Everyone</span> is here. <span class="pt">— not <s>everyone are</s></span></li>
+<li><span class="r4">Everything</span> looks great.</li>
+</ul>
+<p class="cond">But the pronoun that refers back to everyone is they, their</p>
+<ul class="ex">
+<li><span class="r4">Everyone</span> has <span class="r4">their</span> own opinion.</li>
+<li><span class="r4">Everybody</span> knows the answer, don't they?</li>
+</ul>
+<p class="cond">Everyone × every one</p>
+<ul class="ex">
+<li><span class="r4">Everyone</span> loved the cake. <span class="pt">= all the people</span></li>
+<li>I ate <span class="r4">every one</span> of the cookies. <span class="pt">= each of them, with no exception</span></li>
+</ul>
+<p class="cond">Not everyone</p>
+<ul class="ex">
+<li><span class="r4">Not everyone</span> likes spicy food.</li>
+</ul>
+
+<h3>All</h3>
+<p class="cond">With a plural or uncountable noun, in general</p>
+<ul class="ex">
+<li><span class="r4">All</span> <span class="r1">children</span> need sleep. <span class="pt">— all children in the world</span></li>
+<li><span class="r4">All</span> <span class="r1">information</span> is confidential.</li>
+</ul>
+<p class="cond">All (of) the, all (of) my — a specific group; OF is optional</p>
+<ul class="ex">
+<li><span class="r4">All (of) the</span> <span class="r1">kids</span> are asleep.</li>
+<li>She spent <span class="r4">all (of) her</span> <span class="r1">money</span> on shoes.</li>
+<li><span class="r4">All</span> <span class="r1">my friends</span> came. <span class="pt">— or All of my friends</span></li>
+</ul>
+<p class="cond">With a pronoun, OF is required</p>
+<ul class="ex">
+<li><span class="r4">all of</span> us, <span class="r4">all of</span> you, <span class="r4">all of</span> them <span class="pt">— not <s>all us</s></span></li>
+</ul>
+<p class="cond">With a singular noun — the whole</p>
+<ul class="ex">
+<li><span class="r4">all</span> <span class="r1">day</span>, <span class="r4">all</span> <span class="r1">night</span>, <span class="r4">all</span> <span class="r1">week</span>, <span class="r4">all</span> <span class="r1">my life</span> <span class="pt">— with time words, no THE</span></li>
+<li>I cleaned <span class="r4">all the</span> <span class="r1">house</span>. <span class="pt">— more common: the whole house</span></li>
+</ul>
+<p class="cond">On its own — "everything" only with a clause after it</p>
+<ul class="ex">
+<li><span class="r4">All</span> I want is a vacation. <span class="pt">= the only thing I want</span></li>
+<li>That's <span class="r4">all</span> I know.</li>
+<li>That's <span class="r4">all</span>. <span class="pt">= nothing more</span></li>
+</ul>
+<p>On its own, use <i>everything</i>: <i>Everything is fine</i>. <i>All is fine</i> sounds old-fashioned or poetic. Fixed exceptions: <i>All is well</i>, <i>All is lost</i>.</p>
+
+<h3>The position of all</h3>
+<p class="cond">Before the main verb</p>
+<ul class="ex">
+<li>They <span class="r4">all</span> live in Recife.</li>
+</ul>
+<p class="cond">After BE, auxiliaries and modals</p>
+<ul class="ex">
+<li>We are <span class="r4">all</span> ready.</li>
+<li>They have <span class="r4">all</span> left.</li>
+<li>You can <span class="r4">all</span> come.</li>
+</ul>
+<p class="cond">After an object pronoun</p>
+<ul class="ex">
+<li>I love you <span class="r4">all</span>.</li>
+<li>I invited them <span class="r4">all</span>. <span class="pt">= I invited all of them.</span></li>
+</ul>
+
+<h3>Expressions with all</h3>
+<table>
+<tr><th>Expression</th><th>Meaning</th></tr>
+<tr><td>all the time</td><td>always, constantly</td></tr>
+<tr><td>all over (the world)</td><td>everywhere (in the world)</td></tr>
+<tr><td>all alone</td><td>completely alone</td></tr>
+<tr><td>all of a sudden</td><td>suddenly</td></tr>
+<tr><td>after all</td><td>in the end; considering everything</td></tr>
+<tr><td>not at all</td><td>not in any way; you're welcome</td></tr>
+<tr><td>all right</td><td>OK, fine</td></tr>
+<tr><td>above all</td><td>most importantly</td></tr>
+<tr><td>once and for all</td><td>finally, for the last time</td></tr>
+<tr><td>all in all</td><td>overall, considering everything</td></tr>
+</table>
+<p class="cond">All + adjective — completely</p>
+<ul class="ex">
+<li>She was <span class="r4">all</span> wet. <span class="pt">— informal</span></li>
+</ul>
+<p class="cond">Tied scores</p>
+<ul class="ex">
+<li>The score is two <span class="r4">all</span>. <span class="pt">= 2–2; British. In the US: two to two, tied at two</span></li>
+</ul>
+
+<h3>Whole</h3>
+<p class="cond">The, a, my + whole + singular countable noun</p>
+<ul class="ex">
+<li>I ate <span class="r4">the whole</span> <span class="r1">pizza</span>.</li>
+<li><span class="r4">The whole</span> <span class="r1">country</span> watched the final.</li>
+<li>I've lived here <span class="r4">my whole</span> <span class="r1">life</span>. <span class="pt">— not <s>whole my life</s></span></li>
+<li>She ate <span class="r4">a whole</span> <span class="r1">cake</span>.</li>
+</ul>
+<p class="cond">Whole doesn't go with uncountable nouns — use all</p>
+<ul class="ex">
+<li><span class="r4">all the</span> <span class="r1">money</span> <span class="pt">— not <s>the whole money</s></span></li>
+</ul>
+<p class="cond">The whole of — before the, my, proper names</p>
+<ul class="ex">
+<li><span class="r4">The whole of</span> Europe was affected. <span class="pt">— more formal; also all of Europe</span></li>
+</ul>
+<p class="cond">Whole + plural — entire, complete</p>
+<ul class="ex">
+<li><span class="r4">Whole</span> <span class="r1">villages</span> were flooded. <span class="pt">= entire villages, not just parts</span></li>
+</ul>
+<p class="cond">On the whole, as a whole</p>
+<ul class="ex">
+<li><span class="r4">On the whole</span>, the trip was great. <span class="pt">= generally</span></li>
+<li>The country <span class="r4">as a whole</span> is growing. <span class="pt">= considered as one unit</span></li>
+</ul>
+<p class="cond">A whole lot, a whole new — informal emphasis</p>
+<ul class="ex">
+<li>That's <span class="r4">a whole new</span> level.</li>
+<li>Thanks <span class="r4">a whole lot</span>!</li>
+</ul>
+
+<h3>Whole × all</h3>
+<table>
+<tr><th>Whole</th><th>All</th></tr>
+<tr><td>the whole day</td><td>all day</td></tr>
+<tr><td>the whole family</td><td>all the family</td></tr>
+<tr><td>my whole life</td><td>all my life</td></tr>
+<tr><td>—</td><td>all the money</td></tr>
+<tr><td>the whole time</td><td>all the time<br><span class="pt">different meaning: always</span></td></tr>
+</table>
+<p>The order changes: <i>the whole</i> (article first) and <i>all the</i> (article after).</p>
+
+<h3>Every day × all day × everyday</h3>
+<ul class="ex">
+<li>I study <span class="r4">every day</span>. <span class="pt">= on all days</span></li>
+<li>I studied <span class="r4">all day</span>. <span class="pt">= from morning to night (= the whole day)</span></li>
+<li>These are my <span class="r4">everyday</span> shoes. <span class="pt">— everyday, one word, is an adjective: ordinary, daily</span></li>
+</ul>
+
+<h3>All two, all three…</h3>
+<p class="cond">Two — both; three or more — all</p>
+<ul class="ex">
+<li><span class="r4">Both</span> my brothers are tall. <span class="pt">— not <s>all my two brothers</s></span></li>
+<li><span class="r4">All three</span> of my sisters live abroad.</li>
+</ul>
+<p>More in the lesson Either, Neither, Both (B1).</p>
+
+<h3>Negatives: not all × none</h3>
+<p class="cond">Not all, not every — some are not</p>
+<ul class="ex">
+<li><span class="r4">Not all</span> the students passed.</li>
+</ul>
+<p class="cond">None, no one — zero</p>
+<ul class="ex">
+<li>None of the students passed.</li>
+<li>No one came. <span class="pt">— not <s>everyone didn't come</s></span></li>
+</ul>
+<p><i>All … not</i> is ambiguous: <i>All the students didn't pass</i> usually means "not all of them passed", but it can be read as "none passed". Prefer <i>not all</i> or <i>none</i>. The proverb <i>All that glitters is not gold</i> means "not everything that shines is gold".</p>
+
+<h3>In everyday speech</h3>
+<p>These forms appear in songs, movies and social media.</p>
+<p class="cond">You all, y'all, all y'all</p>
+<ul class="ex">
+<li>Thank y'all for coming! <span class="pt">— Southern US; standard: Thank you all for coming.</span></li>
+</ul>
+<p class="cond">All the things</p>
+<ul class="ex">
+<li>I want to eat all the things. <span class="pt">— meme; = I want to eat everything</span></li>
+</ul>
+<p class="cond">Literally everyone, every. single. time.</p>
+<ul class="ex">
+<li>Every. Single. Time. <span class="pt">— emphasis with periods, typical of posts</span></li>
+</ul>
+<p class="cond">Be all like — informal quoting</p>
+<ul class="ex">
+<li>And she was all like, "No way!" <span class="pt">— slang; = and she said</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Every day" for repeated days.</b><br>✓ I run every day.<br><span class="no">✗ <s>I run all the days.</s> <s>I run every days.</s></span></li>
+<li><b>Every and each take the singular.</b><br>✓ Every student has a book.<br><span class="no">✗ <s>Every students have a book.</s></span></li>
+<li><b>Everyone and everybody take a singular verb.</b><br>✓ Everybody is happy.<br><span class="no">✗ <s>Everybody are happy.</s></span></li>
+<li><b>"Everybody", not ALL THE WORLD.</b><br>✓ Everybody knows that.<br><span class="no">✗ <s>All the world knows that.</s></span></li>
+<li><b>THE WHOLE FAMILY or ALL THE FAMILY.</b><br>✓ The whole family came.<br><span class="no">✗ <s>The all family came.</s> <s>Whole the family came.</s></span></li>
+<li><b>"Everything" on its own.</b><br>✓ Everything is ready.<br><span class="no">✗ <s>All is ready.</s></span></li>
+<li><b>With a pronoun, ALL OF and EACH OF.</b><br>✓ All of us agree.<br>✓ We all agree.<br><span class="no">✗ <s>All us agree.</s></span></li>
+<li><b>For two, EACH or BOTH.</b><br>✓ She has a tattoo on each arm.<br><span class="no">✗ <s>She has a tattoo on every arm.</s></span></li>
+<li><b>Whole doesn't go with uncountable nouns.</b><br>✓ He drank all the water.<br><span class="no">✗ <s>He drank the whole water.</s></span></li>
+<li><b>"Nobody came" is not EVERYONE DIDN'T.</b><br>✓ No one came.<br><span class="no">✗ <s>Everyone didn't come.</s></span></li>
+<li><b>All goes after BE and before the main verb.</b><br>✓ They are all here.<br>✓ They all work here.<br><span class="no">✗ <s>They work all here.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
