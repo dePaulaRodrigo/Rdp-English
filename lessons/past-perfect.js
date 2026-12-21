@@ -5,95 +5,457 @@ addLesson({
   tags:["past perfect","had + past participle","by the time","already","'d had or would","travel problems"],
   explanation:{
 pt:`
-    <h2>Past Perfect</h2>
-    <p>O passado do passado: duas ações no passado, uma mais antiga que a outra. <b>had + particípio</b>.</p>
-    <ul>
-      <li>My apartment was a mess because we <b>had had</b> a party.</li>
-      <li>The laundry was wet. It <b>had rained</b> while I was out.</li>
-      <li>It <b>hadn't rained</b> all summer, so the grass was dead.</li>
-      <li>By the time the Republic was proclaimed, in November 1889, slavery <b>had</b> already <b>ended</b> in Brazil.</li>
-    </ul>
-    <p class="note">O particípio dos regulares é igual ao passado (worked, studied); o dos irregulares está na tabela do Past Simple (gone, eaten, written).</p>
-    <h3>Pergunta e resposta curta</h3>
-    <p><b>Had</b> you been there before? — Yes, I had. / No, I hadn't.<br>How long <b>had</b> she lived in London?</p>
-    <h3>Uma frase em todas as formas</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>The movie had started.<br>The movie'd started.</td></tr>
-      <tr><td>Negativa</td><td>The movie had not started.<br>The movie hadn't started.</td></tr>
-      <tr><td>Pergunta</td><td>Had the movie started?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Had the movie not started?<br>Hadn't the movie started?</td></tr>
-    </table>
-    <p>Na escrita, a contração <i>'d</i> aparece mais com pronomes: <i>I'd, she'd, they'd</i>.</p>
-    <h3>Palavras que acompanham</h3>
-    <ul>
-      <li><b>already</b> — When we arrived, the movie had already started.</li>
-      <li><b>just</b> — She had just left when I called.</li>
-      <li><b>never … before</b> — I had never seen snow before that trip.</li>
-      <li><b>by the time</b> — By the time we got there, the store had closed.</li>
-    </ul>
-    <h3>WHEN muda o sentido</h3>
-    <ul>
-      <li>When I arrived, she <b>left</b>. — ela saiu quando eu cheguei</li>
-      <li>When I arrived, she <b>had left</b>. — ela já tinha saído</li>
-    </ul>
-    <p>Com <i>before</i> e <i>after</i>, a ordem já está clara, e o Past Simple também serve: After I (had) finished, I left.</p>
-    <h3>'D: HAD ou WOULD?</h3>
-    <ul>
-      <li>'d + <b>particípio</b> → HAD: They'd left.<br>I didn't know you'd finished.</li>
-      <li>'d + <b>forma base</b> → WOULD: I'd call you more often.<br>He said he'd help us.</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Uma ação só, ou várias em ordem, é Past Simple.</b> O Past Perfect só aparece quando você volta a um momento anterior ao da história: Yesterday I <b>went</b> to the beach. (<s>Yesterday I had gone to the beach</s>)</li>
-      <li><b>"Tinha" + particípio = HAD + particípio</b>; "tinha" + coisa = HAD de posse: I <b>had finished</b> (tinha terminado) × I <b>had</b> a car (tinha um carro).</li>
-      <li><b>Use o particípio, não o passado</b>: She had <b>gone</b>. They had <b>eaten</b>. (<s>She had went</s>, <s>They had ate</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Past Perfect</h2>
+<p class="gist">O passado do passado: uma ação que já tinha acontecido antes de outro momento do passado.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">had</span><span class="r2">particípio</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">had</span><i>+</i><span class="r2">particípio</span><i>+</i><span>complemento</span></div>
+
+<h3>A ideia</h3>
+<p>A história está no passado (Past Simple). O Past Perfect volta a um ponto ainda mais antigo. Em português, é o "tinha / havia + particípio" ou o mais-que-perfeito simples ("saíra").</p>
+<ul class="ex">
+<li>When I arrived, <span class="r1">she</span> <span class="r4">had</span> already <span class="r2">left</span>. <span class="pt">= Quando cheguei, ela já tinha saído.</span></li>
+<li>My apartment was a mess because <span class="r1">we</span> <span class="r4">had</span> <span class="r2">had</span> a party. <span class="pt">— a festa foi antes da bagunça</span></li>
+</ul>
+<p>A ordem das orações é livre: o tempo verbal, e não a posição, mostra o que veio antes.</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">hadn't</span> <span class="r2">rained</span> all summer, so the grass was completely dead.</li>
+<li>The laundry was wet. <span class="r1">It</span> <span class="r4">had</span> <span class="r2">rained</span> while I was out.</li>
+</ul>
+
+<h3>Quando usar</h3>
+<p class="cond">Uma ação anterior a outra do passado</p>
+<ul class="ex">
+<li>By the time we got there, <span class="r1">the store</span> <span class="r4">had</span> <span class="r2">closed</span>.</li>
+<li>By the time the Republic was proclaimed, in November 1889, <span class="r1">slavery</span> <span class="r4">had</span> already <span class="r2">ended</span> in Brazil.</li>
+</ul>
+<p class="cond">A causa ou explicação de uma situação passada</p>
+<ul class="ex">
+<li>He wasn't talking to his wife because <span class="r1">they</span> <span class="r4">had</span> <span class="r2">had</span> a fight.</li>
+<li><span class="r1">I</span> <span class="r4">hadn't</span> <span class="r2">eaten</span> all day, so I was starving.</li>
+</ul>
+<p class="cond">Experiência até um momento do passado — ever, never, before</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> never <span class="r2">seen</span> snow before that trip.</li>
+<li>It was the first time <span class="r1">she</span> <span class="r4">had</span> <span class="r2">flown</span>. <span class="pt">— <s>was the first time she flew</s></span></li>
+<li>It was the best meal <span class="r1">I</span> <span class="r4">had</span> ever <span class="r2">eaten</span>.</li>
+</ul>
+<p class="cond">Duração até um momento do passado — verbos de estado, for, since</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> <span class="r2">known</span> her for ten years when we got married.</li>
+<li><span class="r1">They</span> <span class="r4">had</span> <span class="r2">been</span> married since 1990 when they moved to the coast.</li>
+</ul>
+<p>Com verbos de ação, a duração costuma ir para o Past Perfect Continuous: veja a lição Past Perfect Continuous (B2).</p>
+<p class="cond">Planos e desejos que não se realizaram — hope, mean, intend, want, expect</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> <span class="r2">hoped</span> to finish by Friday, but I got sick. <span class="pt">= Eu esperava terminar…</span></li>
+<li><span class="r1">We</span> <span class="r4">had</span> <span class="r2">meant</span> to call you, but we forgot.</li>
+</ul>
+<p class="cond">No discurso indireto — o tempo recua</p>
+<ul class="ex">
+<li>"I lost my keys." <span class="ar">→</span> She said <span class="r1">she</span> <span class="r4">had</span> <span class="r2">lost</span> her keys.</li>
+<li>"I've finished." <span class="ar">→</span> He told me <span class="r1">he</span> <span class="r4">had</span> <span class="r2">finished</span>.</li>
+</ul>
+<p>Mais na lição Reported Speech (B1).</p>
+<p class="cond">Passado irreal — if, wish, if only</p>
+<ul class="ex">
+<li>If <span class="r1">I</span> <span class="r4">had</span> <span class="r2">known</span>, I would have come. <span class="pt">= Se eu soubesse (na época)…</span></li>
+<li>I wish <span class="r1">I</span> <span class="r4">had</span> <span class="r2">studied</span> more. <span class="pt">= Queria ter estudado mais.</span></li>
+<li>If only <span class="r1">you</span> <span class="r4">had</span> <span class="r2">told</span> me!</li>
+</ul>
+<p>Mais nas lições Third Conditional (B2) e Wish, If Only, I'd Rather (B2).</p>
+<p class="cond">No sooner… than, hardly… when — inversão, estilo literário</p>
+<ul class="ex">
+<li>No sooner <span class="r4">had</span> <span class="r1">I</span> <span class="r2">sat</span> down than the phone rang. <span class="pt">= Mal me sentei, o telefone tocou.</span></li>
+<li>Hardly <span class="r4">had</span> <span class="r1">we</span> <span class="r2">arrived</span> when it started to rain.</li>
+</ul>
+<p>Mais na lição Inversion for Emphasis (C1).</p>
+
+<h3>O particípio</h3>
+<p class="cond">Regulares — igual ao passado, com -⁠ED</p>
+<ul class="ex">
+<li>work <span class="ar">→</span> <span class="r2">worked</span></li>
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studied</span></li>
+</ul>
+<p class="cond">Irregulares — terceira coluna da tabela</p>
+<table>
+<tr><th>Base</th><th>Passado</th><th>Particípio</th></tr>
+<tr><td>go</td><td>went</td><td>gone</td></tr>
+<tr><td>eat</td><td>ate</td><td>eaten</td></tr>
+<tr><td>see</td><td>saw</td><td>seen</td></tr>
+<tr><td>write</td><td>wrote</td><td>written</td></tr>
+<tr><td>have</td><td>had</td><td>had</td></tr>
+</table>
+<p>A tabela completa está na lição Past Simple (A2).</p>
+
+<h3>Afirmativa</h3>
+<p class="cond">Uma forma só para todas as pessoas — had → 'd</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">had</span> <span class="r2">finished</span> the report before the meeting.</li>
+<li><span class="r1">They</span><span class="r4">'d</span> <span class="r2">gone</span> to bed when I got home. <span class="pt">— na fala</span></li>
+</ul>
+<p class="cond">Had had — os dois são necessários</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r4">had</span> <span class="r2">had</span> a long day. <span class="pt">— auxiliar + particípio de have</span></li>
+<li><span class="r1">We</span><span class="r4">'d</span> <span class="r2">had</span> a long day.</li>
+</ul>
+
+<h3>Negativa</h3>
+<p class="cond">Had not → hadn't</p>
+<ul class="ex">
+<li><span class="r1">Pedro</span> <span class="r4">hadn't</span> <span class="r2">done</span> his homework.</li>
+<li><span class="r1">We</span> <span class="r4">had not</span> <span class="r2">heard</span> the news. <span class="pt">— formal ou enfático</span></li>
+</ul>
+<p class="cond">Never — no lugar de not, sem hadn't</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> never <span class="r2">been</span> abroad.</li>
+</ul>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r4">had</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">particípio</span><i>+</i><span>complemento</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r4">Had</span> <span class="r1">you</span> <span class="r2">been</span> there before?<ul class="ex"><li>Yes, I had.</li><li>No, I hadn't.</li></ul></li>
+<li><span class="r4">Had</span> <span class="r1">anything similar</span> ever <span class="r2">happened</span> before?</li>
+</ul>
+<p class="cond">Com palavra interrogativa</p>
+<ul class="ex">
+<li>Where <span class="r4">had</span> <span class="r1">you</span> <span class="r2">put</span> the keys?</li>
+<li>How long <span class="r4">had</span> <span class="r1">she</span> <span class="r2">been</span> in London?</li>
+<li>What <span class="r4">had</span> <span class="r2">happened</span>? <span class="pt">— pergunta sobre o sujeito: sem inversão</span></li>
+</ul>
+<p class="cond">Pergunta negativa — surpresa</p>
+<ul class="ex">
+<li><span class="r4">Hadn't</span> <span class="r1">you</span> <span class="r2">met</span> him before? <span class="pt">— formal: Had you not met him before?</span></li>
+</ul>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>The movie had started.<br>The movie'd started.</td></tr>
+<tr><td>Negativa</td><td>The movie had not started.<br>The movie hadn't started.</td></tr>
+<tr><td>Pergunta</td><td>Had the movie started?</td></tr>
+<tr><td>Pergunta negativa</td><td>Had the movie not started?<br>Hadn't the movie started?</td></tr>
+</table>
+<p>Na escrita, a contração <i>'d</i> aparece mais com pronomes: <i>I'd, she'd, they'd</i>.</p>
+
+<h3>Palavras que acompanham</h3>
+<table>
+<tr><td><b>already</b></td><td>When we arrived, the movie had already started.<br><span class="pt">já</span></td></tr>
+<tr><td><b>just</b></td><td>She had just left when I called.<br><span class="pt">tinha acabado de</span></td></tr>
+<tr><td><b>never … before</b></td><td>I had never seen snow before.<br><span class="pt">nunca antes</span></td></tr>
+<tr><td><b>by the time</b></td><td>By the time we got there, the store had closed.<br><span class="pt">quando, no momento em que</span></td></tr>
+<tr><td><b>until</b></td><td>I didn't leave until I had finished.<br><span class="pt">até, só depois que</span></td></tr>
+</table>
+
+<h3>WHEN muda o sentido</h3>
+<ul class="ex">
+<li>When I arrived, she left. <span class="pt">— ela saiu quando eu cheguei</span></li>
+<li>When I arrived, <span class="r1">she</span> <span class="r4">had</span> <span class="r2">left</span>. <span class="pt">— ela já tinha saído</span></li>
+</ul>
+<p class="cond">Before e after — o Past Perfect é opcional</p>
+<ul class="ex">
+<li>After I finished, I left. <span class="pt">= After I had finished, I left.</span></li>
+<li>She left before I <span class="r4">had</span> <span class="r2">finished</span>. <span class="pt">— e eu não terminei a tempo</span></li>
+</ul>
+<p class="cond">Várias ações em sequência — só Past Simple</p>
+<ul class="ex">
+<li>I got up, took a shower and left. <span class="pt">— a ordem do texto já é a ordem dos fatos</span></li>
+</ul>
+
+<h3>'D: HAD ou WOULD?</h3>
+<p class="cond">'d + particípio — HAD</p>
+<ul class="ex">
+<li>By the time we arrived, <span class="r1">they</span><span class="r4">'d</span> <span class="r2">left</span>.</li>
+<li>I didn't know <span class="r1">you</span><span class="r4">'d</span> <span class="r2">finished</span> the report already.</li>
+</ul>
+<p class="cond">'d + forma base — WOULD</p>
+<ul class="ex">
+<li>I'd call you more often, but I'm always busy.</li>
+<li>He said he'd help us.</li>
+</ul>
+<p class="cond">Os dois na mesma frase</p>
+<ul class="ex">
+<li>If <span class="r1">I</span><span class="r4">'d</span> <span class="r2">known</span> about the meeting, I'd have gone. <span class="pt">— HAD, depois WOULD</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Com verbos em que passado e particípio são iguais à base (put, cut, hit), o contexto decide.<ul class="ex"><li>I'd put it there. <span class="pt">— "eu tinha posto" ou "eu poria"</span></li></ul></li>
+</ol>
+
+<h3>Comparando</h3>
+<table>
+<tr><th>Tempo</th><th>Exemplo</th></tr>
+<tr><td>Present Perfect<br><span class="pt">até agora</span></td><td>I have lost my keys. <span class="pt">— ainda estou sem elas</span></td></tr>
+<tr><td>Past Simple<br><span class="pt">um ponto do passado</span></td><td>I lost my keys yesterday.</td></tr>
+<tr><td>Past Perfect<br><span class="pt">antes de outro ponto</span></td><td>I couldn't get in. I had lost my keys.</td></tr>
+<tr><td>Past Perfect Continuous<br><span class="pt">duração até um ponto</span></td><td>I had been looking for them for an hour.</td></tr>
+</table>
+
+<h3>Na voz passiva</h3>
+<p class="cond">Had been + particípio</p>
+<ul class="ex">
+<li>The road <span class="r4">had been</span> <span class="r2">closed</span> because of the storm.</li>
+</ul>
+<p>Mais na lição The Passive Voice (B1).</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Passado no lugar do particípio</p>
+<ul class="ex">
+<li>She had went home. <span class="pt">— padrão: She had gone home.</span></li>
+<li>I had ate already. <span class="pt">— padrão: I had already eaten.</span></li>
+</ul>
+<p class="cond">Would have no lugar de had, na condicional</p>
+<ul class="ex">
+<li>If I would have known… <span class="pt">— padrão: If I had known…</span></li>
+<li>If I'd have known… <span class="pt">— padrão: If I'd known…</span></li>
+</ul>
+<p class="cond">Past Simple no lugar do Past Perfect</p>
+<ul class="ex">
+<li>I didn't know you already left. <span class="pt">— padrão: you had already left</span></li>
+</ul>
+<p>Na conversa americana, isso é comum quando o contexto deixa a ordem clara. Na escrita, use o Past Perfect.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Muito tempo atrás" não pede Past Perfect: uma ação só, ou várias em ordem, é Past Simple.</b><br>✓ Yesterday I went to the beach.<br>✓ I lived in London in 2010.<br><span class="no">✗ <s>Yesterday I had gone to the beach.</s></span><br><span class="no">✗ <s>I had lived in London in 2010.</s></span></li>
+<li><b>Use o particípio, não o passado.</b><br>✓ She had gone. They had eaten.<br><span class="no">✗ <s>She had went.</s> <s>They had ate.</s></span></li>
+<li><b>"Tinha" + particípio = HAD + particípio; "tinha" + coisa = HAD de posse.</b><br>✓ I had finished. <span class="no">— tinha terminado</span><br>✓ I had a car. <span class="no">— tinha um carro</span><br><span class="no">✗ <s>I had finish.</s></span></li>
+<li><b>Num relato do passado, HAD, não have.</b><br>✓ When I met her, she had already graduated.<br><span class="no">✗ <s>When I met her, she has already graduated.</s></span></li>
+<li><b>"Era a primeira vez que…" pede Past Perfect.</b><br>✓ It was the first time I had seen the sea.<br><span class="no">✗ <s>It was the first time I saw the sea.</s></span></li>
+<li><b>Had had não é erro: o primeiro é o auxiliar.</b><br>✓ We had had dinner when she called. <span class="no">— já tínhamos jantado</span><br>We had dinner when she called. <span class="no">— outro sentido: jantamos quando ela ligou</span></li>
+<li><b>Never já é negativo.</b><br>✓ I had never seen it.<br><span class="no">✗ <s>I hadn't never seen it.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Past Perfect</h2>
-    <p>The past before the past: two past actions, one earlier than the other. <b>had + past participle</b>.</p>
-    <ul>
-      <li>My apartment was a mess because we <b>had had</b> a party.</li>
-      <li>The laundry was wet. It <b>had rained</b> while I was out.</li>
-      <li>It <b>hadn't rained</b> all summer, so the grass was dead.</li>
-      <li>By the time the Republic was proclaimed, in November 1889, slavery <b>had</b> already <b>ended</b> in Brazil.</li>
-    </ul>
-    <p class="note">Regular participles look like the past (worked, studied); irregular ones are in the Past Simple table (gone, eaten, written).</p>
-    <h3>Questions and short answers</h3>
-    <p><b>Had</b> you been there before? — Yes, I had. / No, I hadn't.<br>How long <b>had</b> she lived in London?</p>
-    <h3>One sentence in every form</h3>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>The movie had started.<br>The movie'd started.</td></tr>
-      <tr><td>Negative</td><td>The movie had not started.<br>The movie hadn't started.</td></tr>
-      <tr><td>Question</td><td>Had the movie started?</td></tr>
-      <tr><td>Negative question</td><td>Had the movie not started?<br>Hadn't the movie started?</td></tr>
-    </table>
-    <p>In writing, the contraction <i>'d</i> is more common with pronouns: <i>I'd, she'd, they'd</i>.</p>
-    <h3>Common time words</h3>
-    <ul>
-      <li><b>already</b> — When we arrived, the movie had already started.</li>
-      <li><b>just</b> — She had just left when I called.</li>
-      <li><b>never … before</b> — I had never seen snow before that trip.</li>
-      <li><b>by the time</b> — By the time we got there, the store had closed.</li>
-    </ul>
-    <h3>WHEN changes the meaning</h3>
-    <ul>
-      <li>When I arrived, she <b>left</b>. — she left at that moment</li>
-      <li>When I arrived, she <b>had left</b>. — she was already gone</li>
-    </ul>
-    <p>With <i>before</i> and <i>after</i>, the order is clear, so the Past Simple also works: After I (had) finished, I left.</p>
-    <h3>'D: HAD or WOULD?</h3>
-    <ul>
-      <li>'d + <b>past participle</b> → HAD: They'd left.<br>I didn't know you'd finished.</li>
-      <li>'d + <b>base form</b> → WOULD: I'd call you more often.<br>He said he'd help us.</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>One action, or several in order, is Past Simple.</b> The Past Perfect only appears when you go back to a time before the story: Yesterday I <b>went</b> to the beach. (<s>Yesterday I had gone to the beach</s>)</li>
-      <li><b>"Tinha" + participle = HAD + participle</b>; "tinha" + a thing = HAD for possession: I <b>had finished</b> × I <b>had</b> a car.</li>
-      <li><b>Use the participle, not the past</b>: She had <b>gone</b>. They had <b>eaten</b>. (<s>She had went</s>, <s>They had ate</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Past Perfect</h2>
+<p class="gist">The past of the past: an action that had already happened before another moment in the past.</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">had</span><span class="r2">past participle</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">had</span><i>+</i><span class="r2">past participle</span><i>+</i><span>complement</span></div>
+
+<h3>The idea</h3>
+<p>The story is in the past (Past Simple). The Past Perfect goes back to an even earlier point. In Portuguese, it is "tinha / havia + particípio" or the simple pluperfect ("saíra").</p>
+<ul class="ex">
+<li>When I arrived, <span class="r1">she</span> <span class="r4">had</span> already <span class="r2">left</span>. <span class="pt">= Quando cheguei, ela já tinha saído.</span></li>
+<li>My apartment was a mess because <span class="r1">we</span> <span class="r4">had</span> <span class="r2">had</span> a party. <span class="pt">— the party came before the mess</span></li>
+</ul>
+<p>The order of the clauses is free: the tense, not the position, shows what came first.</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">hadn't</span> <span class="r2">rained</span> all summer, so the grass was completely dead.</li>
+<li>The laundry was wet. <span class="r1">It</span> <span class="r4">had</span> <span class="r2">rained</span> while I was out.</li>
+</ul>
+
+<h3>When to use it</h3>
+<p class="cond">An action before another past action</p>
+<ul class="ex">
+<li>By the time we got there, <span class="r1">the store</span> <span class="r4">had</span> <span class="r2">closed</span>.</li>
+<li>By the time the Republic was proclaimed, in November 1889, <span class="r1">slavery</span> <span class="r4">had</span> already <span class="r2">ended</span> in Brazil.</li>
+</ul>
+<p class="cond">The cause or explanation of a past situation</p>
+<ul class="ex">
+<li>He wasn't talking to his wife because <span class="r1">they</span> <span class="r4">had</span> <span class="r2">had</span> a fight.</li>
+<li><span class="r1">I</span> <span class="r4">hadn't</span> <span class="r2">eaten</span> all day, so I was starving.</li>
+</ul>
+<p class="cond">Experience up to a past moment — ever, never, before</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> never <span class="r2">seen</span> snow before that trip.</li>
+<li>It was the first time <span class="r1">she</span> <span class="r4">had</span> <span class="r2">flown</span>. <span class="pt">— <s>was the first time she flew</s></span></li>
+<li>It was the best meal <span class="r1">I</span> <span class="r4">had</span> ever <span class="r2">eaten</span>.</li>
+</ul>
+<p class="cond">Duration up to a past moment — state verbs, for, since</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> <span class="r2">known</span> her for ten years when we got married.</li>
+<li><span class="r1">They</span> <span class="r4">had</span> <span class="r2">been</span> married since 1990 when they moved to the coast.</li>
+</ul>
+<p>With action verbs, duration usually goes into the Past Perfect Continuous: see the lesson Past Perfect Continuous (B2).</p>
+<p class="cond">Plans and wishes that didn't happen — hope, mean, intend, want, expect</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> <span class="r2">hoped</span> to finish by Friday, but I got sick. <span class="pt">= Eu esperava terminar…</span></li>
+<li><span class="r1">We</span> <span class="r4">had</span> <span class="r2">meant</span> to call you, but we forgot.</li>
+</ul>
+<p class="cond">In reported speech — the tense moves back</p>
+<ul class="ex">
+<li>"I lost my keys." <span class="ar">→</span> She said <span class="r1">she</span> <span class="r4">had</span> <span class="r2">lost</span> her keys.</li>
+<li>"I've finished." <span class="ar">→</span> He told me <span class="r1">he</span> <span class="r4">had</span> <span class="r2">finished</span>.</li>
+</ul>
+<p>More in the lesson Reported Speech (B1).</p>
+<p class="cond">Unreal past — if, wish, if only</p>
+<ul class="ex">
+<li>If <span class="r1">I</span> <span class="r4">had</span> <span class="r2">known</span>, I would have come. <span class="pt">= Se eu soubesse (na época)…</span></li>
+<li>I wish <span class="r1">I</span> <span class="r4">had</span> <span class="r2">studied</span> more. <span class="pt">= Queria ter estudado mais.</span></li>
+<li>If only <span class="r1">you</span> <span class="r4">had</span> <span class="r2">told</span> me!</li>
+</ul>
+<p>More in the lessons Third Conditional (B2) and Wish, If Only, I'd Rather (B2).</p>
+<p class="cond">No sooner… than, hardly… when — inversion, literary style</p>
+<ul class="ex">
+<li>No sooner <span class="r4">had</span> <span class="r1">I</span> <span class="r2">sat</span> down than the phone rang. <span class="pt">= Mal me sentei, o telefone tocou.</span></li>
+<li>Hardly <span class="r4">had</span> <span class="r1">we</span> <span class="r2">arrived</span> when it started to rain.</li>
+</ul>
+<p>More in the lesson Inversion for Emphasis (C1).</p>
+
+<h3>The past participle</h3>
+<p class="cond">Regular verbs — same as the past, with -⁠ED</p>
+<ul class="ex">
+<li>work <span class="ar">→</span> <span class="r2">worked</span></li>
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studied</span></li>
+</ul>
+<p class="cond">Irregular verbs — third column of the table</p>
+<table>
+<tr><th>Base</th><th>Past</th><th>Participle</th></tr>
+<tr><td>go</td><td>went</td><td>gone</td></tr>
+<tr><td>eat</td><td>ate</td><td>eaten</td></tr>
+<tr><td>see</td><td>saw</td><td>seen</td></tr>
+<tr><td>write</td><td>wrote</td><td>written</td></tr>
+<tr><td>have</td><td>had</td><td>had</td></tr>
+</table>
+<p>The full table is in the lesson Past Simple (A2).</p>
+
+<h3>Affirmative</h3>
+<p class="cond">One form for every person — had → 'd</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">had</span> <span class="r2">finished</span> the report before the meeting.</li>
+<li><span class="r1">They</span><span class="r4">'d</span> <span class="r2">gone</span> to bed when I got home. <span class="pt">— in speech</span></li>
+</ul>
+<p class="cond">Had had — both are needed</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r4">had</span> <span class="r2">had</span> a long day. <span class="pt">— auxiliary + participle of have</span></li>
+<li><span class="r1">We</span><span class="r4">'d</span> <span class="r2">had</span> a long day.</li>
+</ul>
+
+<h3>Negative</h3>
+<p class="cond">Had not → hadn't</p>
+<ul class="ex">
+<li><span class="r1">Pedro</span> <span class="r4">hadn't</span> <span class="r2">done</span> his homework.</li>
+<li><span class="r1">We</span> <span class="r4">had not</span> <span class="r2">heard</span> the news. <span class="pt">— formal or emphatic</span></li>
+</ul>
+<p class="cond">Never — instead of not, without hadn't</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">had</span> never <span class="r2">been</span> abroad.</li>
+</ul>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r4">had</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">past participle</span><i>+</i><span>complement</span><i>?</i></div>
+<p class="cond">Yes/no — with a short answer</p>
+<ul class="ex">
+<li><span class="r4">Had</span> <span class="r1">you</span> <span class="r2">been</span> there before?<ul class="ex"><li>Yes, I had.</li><li>No, I hadn't.</li></ul></li>
+<li><span class="r4">Had</span> <span class="r1">anything similar</span> ever <span class="r2">happened</span> before?</li>
+</ul>
+<p class="cond">With a question word</p>
+<ul class="ex">
+<li>Where <span class="r4">had</span> <span class="r1">you</span> <span class="r2">put</span> the keys?</li>
+<li>How long <span class="r4">had</span> <span class="r1">she</span> <span class="r2">been</span> in London?</li>
+<li>What <span class="r4">had</span> <span class="r2">happened</span>? <span class="pt">— question about the subject: no inversion</span></li>
+</ul>
+<p class="cond">Negative question — surprise</p>
+<ul class="ex">
+<li><span class="r4">Hadn't</span> <span class="r1">you</span> <span class="r2">met</span> him before? <span class="pt">— formal: Had you not met him before?</span></li>
+</ul>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>The movie had started.<br>The movie'd started.</td></tr>
+<tr><td>Negative</td><td>The movie had not started.<br>The movie hadn't started.</td></tr>
+<tr><td>Question</td><td>Had the movie started?</td></tr>
+<tr><td>Negative question</td><td>Had the movie not started?<br>Hadn't the movie started?</td></tr>
+</table>
+<p>In writing, the contraction <i>'d</i> is more common with pronouns: <i>I'd, she'd, they'd</i>.</p>
+
+<h3>Words that go with it</h3>
+<table>
+<tr><td><b>already</b></td><td>When we arrived, the movie had already started.<br><span class="pt">já</span></td></tr>
+<tr><td><b>just</b></td><td>She had just left when I called.<br><span class="pt">tinha acabado de</span></td></tr>
+<tr><td><b>never … before</b></td><td>I had never seen snow before.<br><span class="pt">nunca antes</span></td></tr>
+<tr><td><b>by the time</b></td><td>By the time we got there, the store had closed.<br><span class="pt">quando, no momento em que</span></td></tr>
+<tr><td><b>until</b></td><td>I didn't leave until I had finished.<br><span class="pt">até, só depois que</span></td></tr>
+</table>
+
+<h3>WHEN changes the meaning</h3>
+<ul class="ex">
+<li>When I arrived, she left. <span class="pt">— she left when I arrived</span></li>
+<li>When I arrived, <span class="r1">she</span> <span class="r4">had</span> <span class="r2">left</span>. <span class="pt">— she had already gone</span></li>
+</ul>
+<p class="cond">Before and after — the Past Perfect is optional</p>
+<ul class="ex">
+<li>After I finished, I left. <span class="pt">= After I had finished, I left.</span></li>
+<li>She left before I <span class="r4">had</span> <span class="r2">finished</span>. <span class="pt">— and I didn't finish in time</span></li>
+</ul>
+<p class="cond">Several actions in sequence — Past Simple only</p>
+<ul class="ex">
+<li>I got up, took a shower and left. <span class="pt">— the order of the text is the order of the events</span></li>
+</ul>
+
+<h3>'D: HAD or WOULD?</h3>
+<p class="cond">'d + past participle — HAD</p>
+<ul class="ex">
+<li>By the time we arrived, <span class="r1">they</span><span class="r4">'d</span> <span class="r2">left</span>.</li>
+<li>I didn't know <span class="r1">you</span><span class="r4">'d</span> <span class="r2">finished</span> the report already.</li>
+</ul>
+<p class="cond">'d + base form — WOULD</p>
+<ul class="ex">
+<li>I'd call you more often, but I'm always busy.</li>
+<li>He said he'd help us.</li>
+</ul>
+<p class="cond">Both in the same sentence</p>
+<ul class="ex">
+<li>If <span class="r1">I</span><span class="r4">'d</span> <span class="r2">known</span> about the meeting, I'd have gone. <span class="pt">— HAD, then WOULD</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> With verbs whose past and participle are the same as the base (put, cut, hit), the context decides.<ul class="ex"><li>I'd put it there. <span class="pt">— "I had put" or "I would put"</span></li></ul></li>
+</ol>
+
+<h3>Comparing</h3>
+<table>
+<tr><th>Tense</th><th>Example</th></tr>
+<tr><td>Present Perfect<br><span class="pt">up to now</span></td><td>I have lost my keys. <span class="pt">— I still don't have them</span></td></tr>
+<tr><td>Past Simple<br><span class="pt">a point in the past</span></td><td>I lost my keys yesterday.</td></tr>
+<tr><td>Past Perfect<br><span class="pt">before another point</span></td><td>I couldn't get in. I had lost my keys.</td></tr>
+<tr><td>Past Perfect Continuous<br><span class="pt">duration up to a point</span></td><td>I had been looking for them for an hour.</td></tr>
+</table>
+
+<h3>In the passive voice</h3>
+<p class="cond">Had been + past participle</p>
+<ul class="ex">
+<li>The road <span class="r4">had been</span> <span class="r2">closed</span> because of the storm.</li>
+</ul>
+<p>More in the lesson The Passive Voice (B1).</p>
+
+<h3>Non-standard forms</h3>
+<p>These forms appear in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Past instead of the participle</p>
+<ul class="ex">
+<li>She had went home. <span class="pt">— standard: She had gone home.</span></li>
+<li>I had ate already. <span class="pt">— standard: I had already eaten.</span></li>
+</ul>
+<p class="cond">Would have instead of had, in conditionals</p>
+<ul class="ex">
+<li>If I would have known… <span class="pt">— standard: If I had known…</span></li>
+<li>If I'd have known… <span class="pt">— standard: If I'd known…</span></li>
+</ul>
+<p class="cond">Past Simple instead of the Past Perfect</p>
+<ul class="ex">
+<li>I didn't know you already left. <span class="pt">— standard: you had already left</span></li>
+</ul>
+<p>In American conversation, this is common when the context makes the order clear. In writing, use the Past Perfect.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"A long time ago" doesn't call for the Past Perfect: one action, or several in order, is Past Simple.</b><br>✓ Yesterday I went to the beach.<br>✓ I lived in London in 2010.<br><span class="no">✗ <s>Yesterday I had gone to the beach.</s></span><br><span class="no">✗ <s>I had lived in London in 2010.</s></span></li>
+<li><b>Use the participle, not the past.</b><br>✓ She had gone. They had eaten.<br><span class="no">✗ <s>She had went.</s> <s>They had ate.</s></span></li>
+<li><b>"Tinha" + participle = HAD + participle; "tinha" + thing = HAD of possession.</b><br>✓ I had finished. <span class="no">— tinha terminado</span><br>✓ I had a car. <span class="no">— tinha um carro</span><br><span class="no">✗ <s>I had finish.</s></span></li>
+<li><b>In a story about the past, HAD, not have.</b><br>✓ When I met her, she had already graduated.<br><span class="no">✗ <s>When I met her, she has already graduated.</s></span></li>
+<li><b>"Era a primeira vez que…" takes the Past Perfect.</b><br>✓ It was the first time I had seen the sea.<br><span class="no">✗ <s>It was the first time I saw the sea.</s></span></li>
+<li><b>Had had is not a mistake: the first one is the auxiliary.</b><br>✓ We had had dinner when she called. <span class="no">— we had already eaten</span><br>We had dinner when she called. <span class="no">— different meaning: we ate when she called</span></li>
+<li><b>Never is already negative.</b><br>✓ I had never seen it.<br><span class="no">✗ <s>I hadn't never seen it.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
