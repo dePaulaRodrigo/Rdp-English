@@ -31,7 +31,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 68 | `relative-clauses-2` — Relative Clauses: Commas, Whom, Which | B2 | feito (4abd71d) | feito |
 | 68A | `whatever-no-matter` — Whatever, Whoever, No Matter | B2 | feito (933c788) | feito |
 | 68B | `participle-clauses` — Participle Clauses | B2 | feito (7c9cf4f) | feito |
-| 69 | `conjunctions` — Linking Words: Contrast and Addition | B2 | em andamento (2026-12-21 19:03 UTC) | — |
+| 69 | `conjunctions` — Linking Words: Contrast and Addition | B2 | feito (97d5120) | feito |
 | 70 | `purpose-cause-result` — Purpose, Cause and Result | B2 | — | — |
 | 72 | `reported-questions` — Reported and Indirect Questions | B2 | — | — |
 | 75 | `one-word-or-two` — One Word or Two? | B2 | — | — |
