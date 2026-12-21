@@ -509,7 +509,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"dialogue-hard","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8}]},
-{"id":"false-friends","title":"Advanced False Friends and Portuguese Patterns","area":"Inglês Cotidiano","icon":"🎭","color":"#f4e9e6","level":"C1","part":16,"order":79,"tags":["false friends","eventually","actually","attend","pretend","I'm 28","depend on","have you been","a new job"],"kw":["Falsos cognatos de vocabulário culto","Estruturas do português","False friends from formal vocabulary","Portuguese structures"],"v":"06f0bf7f","exercises":[{"id":"mc-easy","type":"mc","n":12},
+{"id":"false-friends","title":"Advanced False Friends and Portuguese Patterns","area":"Inglês Cotidiano","icon":"🎭","color":"#f4e9e6","level":"C1","part":16,"order":79,"tags":["false friends","eventually","actually","attend","pretend","I'm 28","depend on","have you been","a new job"],"kw":["Por que acontece","Trabalho e estudo","Pessoas, sentimentos e opiniões","Dia a dia","Palavras \"inglesas\" que o inglês não usa assim","Estruturas do português","Na internet","Why it happens","Work and study","People, feelings and opinions","Everyday life","\"English\" words that English doesn't use that way","Portuguese structures","Online"],"v":"b4445834","exercises":[{"id":"mc-easy","type":"mc","n":12},
 {"id":"mc-hard","type":"mc","reveal":"end","n":11},
 {"id":"dialogue-medium","type":"gap","n":8},
 {"id":"dialogue-hard","type":"gap","n":10},

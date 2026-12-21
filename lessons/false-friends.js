@@ -5,73 +5,371 @@ addLesson({
   tags:["false friends","eventually","actually","attend","pretend","I'm 28","depend on","have you been","a new job"],
   explanation:{
 pt:`
-    <h2>Falsos cognatos avançados e estruturas do português</h2>
-    <p>O aluno avançado já conhece os falsos cognatos famosos, como <i>pretend</i> e <i>push</i>. O que resta são dois grupos mais traiçoeiros: falsos cognatos de vocabulário culto e estruturas do português que sobrevivem mesmo no inglês fluente.</p>
-    <h3>Falsos cognatos de vocabulário culto</h3>
-    <table>
-      <tr><th>Inglês</th><th>Significa</th><th>Não é</th></tr>
-      <tr><td>eventually</td><td>com o tempo, por fim</td><td>eventualmente = occasionally</td></tr>
-      <tr><td>actually</td><td>na verdade</td><td>atualmente = currently</td></tr>
-      <tr><td>attend</td><td>comparecer, frequentar</td><td>atender = answer, serve</td></tr>
-      <tr><td>assist</td><td>ajudar</td><td>assistir = watch, attend</td></tr>
-      <tr><td>comprehensive</td><td>abrangente</td><td>compreensivo = understanding</td></tr>
-      <tr><td>exquisite</td><td>requintado</td><td>esquisito = weird</td></tr>
-      <tr><td>lecture</td><td>palestra, aula expositiva</td><td>leitura = reading</td></tr>
-      <tr><td>prejudice</td><td>preconceito</td><td>prejuízo = loss, damage</td></tr>
-      <tr><td>costume</td><td>fantasia</td><td>costume = custom, habit</td></tr>
-      <tr><td>sensible</td><td>sensato</td><td>sensível = sensitive</td></tr>
-      <tr><td>resume</td><td>retomar</td><td>resumir = summarize</td></tr>
-      <tr><td>pretend</td><td>fingir</td><td>pretender = intend</td></tr>
-      <tr><td>relatives</td><td>parentes</td><td>parents = pais</td></tr>
-    </table>
-    <h3>Estruturas do português</h3>
-    <ul>
-      <li><i>I have 28 years.</i> → <b>I'm 28.</b></li>
-      <li><i>I'm agree.</i> → <b>I agree.</b></li>
-      <li><i>Explain me the plan.</i> → <b>Explain the plan to me.</b></li>
-      <li><i>Do you know Paris?</i> (já foi?) → <b>Have you been to Paris?</b></li>
-      <li><i>I live here since 2019.</i> → <b>I've lived here since 2019.</b></li>
-      <li><i>We discussed about the budget.</i> → <b>We discussed the budget.</b></li>
-      <li><i>It depends of the weather.</i> → <b>It depends on the weather.</b></li>
-      <li><i>I have a doubt.</i> → <b>I have a question.</b></li>
-      <li><i>The people is happy.</i> → <b>People are happy.</b></li>
-      <li><i>in the weekend</i> → <b>on the weekend</b></li>
-    </ul>
-    <p class="note">Esses erros nascem do português, e por isso quase nenhum material estrangeiro trata deles. Mesmo alunos fluentes os cometem sob pressão, numa reunião ou numa entrevista.</p>`,
+<div class="kit">
+<h2>Falsos cognatos avançados e estruturas do português</h2>
+<p class="gist">Palavras parecidas com o português que significam outra coisa, e estruturas do português que sobrevivem mesmo no inglês fluente.</p>
+<div class="legend"><span class="r1">inglês</span><span class="r2">português</span></div>
+<div class="formula"><span class="r1">eventually</span><i>=</i><span>por fim</span></div>
+<div class="formula"><span class="r2">eventualmente</span><i>=</i><span>occasionally</span></div>
+
+<h3>Por que acontece</h3>
+<p>Inglês e português têm milhares de palavras latinas em comum, e a maioria significa o mesmo: <i>hospital</i>, <i>animal</i>, <i>possible</i>. Algumas, porém, mudaram de sentido em uma das línguas. O aluno avançado já conhece as famosas (<i>pretend</i>, <i>push</i>); as que ficam são as de vocabulário culto, justamente as que parecem seguras.</p>
+
+<h3>Trabalho e estudo</h3>
+<table>
+<tr><th>Em inglês</th><th>A palavra parecida</th></tr>
+<tr><td><span class="r1">eventually</span><br><span class="pt">por fim, com o tempo</span></td><td><span class="r2">eventualmente</span><br><span class="pt">= occasionally</span></td></tr>
+<tr><td><span class="r1">actually</span><br><span class="pt">na verdade</span></td><td><span class="r2">atualmente</span><br><span class="pt">= currently, nowadays</span></td></tr>
+<tr><td><span class="r1">attend</span><br><span class="pt">comparecer, frequentar</span></td><td><span class="r2">atender</span><br><span class="pt">= answer, serve, see</span></td></tr>
+<tr><td><span class="r1">assist</span><br><span class="pt">ajudar</span></td><td><span class="r2">assistir</span><br><span class="pt">= watch, attend</span></td></tr>
+<tr><td><span class="r1">lecture</span><br><span class="pt">palestra, aula expositiva</span></td><td><span class="r2">leitura</span><br><span class="pt">= reading</span></td></tr>
+<tr><td><span class="r1">college</span><br><span class="pt">faculdade</span></td><td><span class="r2">colégio</span><br><span class="pt">= school, high school</span></td></tr>
+<tr><td><span class="r1">résumé</span><br><span class="pt">currículo — americano</span></td><td><span class="r2">resumo</span><br><span class="pt">= summary</span></td></tr>
+<tr><td><span class="r1">resume</span><br><span class="pt">retomar</span></td><td><span class="r2">resumir</span><br><span class="pt">= summarize</span></td></tr>
+<tr><td><span class="r1">realize</span><br><span class="pt">perceber</span></td><td><span class="r2">realizar</span><br><span class="pt">= carry out, achieve</span></td></tr>
+<tr><td><span class="r1">agenda</span><br><span class="pt">pauta de reunião</span></td><td><span class="r2">agenda</span><br><span class="pt">= planner, calendar</span></td></tr>
+<tr><td><span class="r1">compromise</span><br><span class="pt">acordo com concessões</span></td><td><span class="r2">compromisso</span><br><span class="pt">= appointment, commitment</span></td></tr>
+<tr><td><span class="r1">anticipate</span><br><span class="pt">prever, esperar</span></td><td><span class="r2">antecipar</span><br><span class="pt">= move up, bring forward</span></td></tr>
+<tr><td><span class="r1">assume</span><br><span class="pt">supor</span></td><td><span class="r2">assumir</span><br><span class="pt">= take on, take over</span></td></tr>
+<tr><td><span class="r1">support</span><br><span class="pt">apoiar</span></td><td><span class="r2">suportar</span><br><span class="pt">= stand, bear</span></td></tr>
+<tr><td><span class="r1">expert</span><br><span class="pt">especialista</span></td><td><span class="r2">esperto</span><br><span class="pt">= smart, clever</span></td></tr>
+<tr><td><span class="r1">physician</span><br><span class="pt">médico</span></td><td><span class="r2">físico</span><br><span class="pt">= physicist</span></td></tr>
+<tr><td><span class="r1">fabric</span><br><span class="pt">tecido</span></td><td><span class="r2">fábrica</span><br><span class="pt">= factory</span></td></tr>
+<tr><td><span class="r1">retired</span><br><span class="pt">aposentado</span></td><td><span class="r2">retirado</span><br><span class="pt">= removed, secluded</span></td></tr>
+</table>
+
+<h3>Pessoas, sentimentos e opiniões</h3>
+<table>
+<tr><th>Em inglês</th><th>A palavra parecida</th></tr>
+<tr><td><span class="r1">sensible</span><br><span class="pt">sensato</span></td><td><span class="r2">sensível</span><br><span class="pt">= sensitive</span></td></tr>
+<tr><td><span class="r1">sympathetic</span><br><span class="pt">compreensivo, solidário</span></td><td><span class="r2">simpático</span><br><span class="pt">= nice, friendly</span></td></tr>
+<tr><td><span class="r1">comprehensive</span><br><span class="pt">abrangente</span></td><td><span class="r2">compreensivo</span><br><span class="pt">= understanding</span></td></tr>
+<tr><td><span class="r1">educated</span><br><span class="pt">instruído, com estudo</span></td><td><span class="r2">educado</span><br><span class="pt">= polite</span></td></tr>
+<tr><td><span class="r1">exquisite</span><br><span class="pt">requintado</span></td><td><span class="r2">esquisito</span><br><span class="pt">= weird, strange</span></td></tr>
+<tr><td><span class="r1">prejudice</span><br><span class="pt">preconceito</span></td><td><span class="r2">prejuízo</span><br><span class="pt">= loss, damage</span></td></tr>
+<tr><td><span class="r1">deception</span><br><span class="pt">engano, fraude</span></td><td><span class="r2">decepção</span><br><span class="pt">= disappointment</span></td></tr>
+<tr><td><span class="r1">apology</span><br><span class="pt">pedido de desculpas</span></td><td><span class="r2">apologia</span><br><span class="pt">= defense, advocacy</span></td></tr>
+<tr><td><span class="r1">pretend</span><br><span class="pt">fingir</span></td><td><span class="r2">pretender</span><br><span class="pt">= intend, plan</span></td></tr>
+<tr><td><span class="r1">ingenious</span><br><span class="pt">engenhoso</span></td><td><span class="r2">ingênuo</span><br><span class="pt">= naive</span></td></tr>
+<tr><td><span class="r1">terrific</span><br><span class="pt">ótimo</span></td><td><span class="r2">terrível</span><br><span class="pt">= terrible</span></td></tr>
+<tr><td><span class="r1">injury</span><br><span class="pt">lesão, ferimento</span></td><td><span class="r2">injúria</span><br><span class="pt">= insult, slander</span></td></tr>
+<tr><td><span class="r1">relatives</span><br><span class="pt">parentes</span></td><td><span class="r2">parents</span><br><span class="pt">= pais, só pai e mãe</span></td></tr>
+</table>
+
+<h3>Dia a dia</h3>
+<table>
+<tr><th>Em inglês</th><th>A palavra parecida</th></tr>
+<tr><td><span class="r1">costume</span><br><span class="pt">fantasia</span></td><td><span class="r2">costume</span><br><span class="pt">= custom, habit</span></td></tr>
+<tr><td><span class="r1">library</span><br><span class="pt">biblioteca</span></td><td><span class="r2">livraria</span><br><span class="pt">= bookstore</span></td></tr>
+<tr><td><span class="r1">novel</span><br><span class="pt">romance (livro)</span></td><td><span class="r2">novela</span><br><span class="pt">= soap opera</span></td></tr>
+<tr><td><span class="r1">magazine</span><br><span class="pt">revista</span></td><td><span class="r2">magazine</span><br><span class="pt">= department store</span></td></tr>
+<tr><td><span class="r1">notice</span><br><span class="pt">perceber; aviso</span></td><td><span class="r2">notícia</span><br><span class="pt">= news</span></td></tr>
+<tr><td><span class="r1">large</span><br><span class="pt">grande</span></td><td><span class="r2">largo</span><br><span class="pt">= wide</span></td></tr>
+<tr><td><span class="r1">balcony</span><br><span class="pt">sacada, varanda</span></td><td><span class="r2">balcão</span><br><span class="pt">= counter</span></td></tr>
+<tr><td><span class="r1">legend</span><br><span class="pt">lenda</span></td><td><span class="r2">legenda</span><br><span class="pt">= caption, subtitles</span></td></tr>
+<tr><td><span class="r1">mayor</span><br><span class="pt">prefeito</span></td><td><span class="r2">maior</span><br><span class="pt">= bigger, the biggest</span></td></tr>
+<tr><td><span class="r1">casualty</span><br><span class="pt">vítima, baixa</span></td><td><span class="r2">casualidade</span><br><span class="pt">= chance, coincidence</span></td></tr>
+<tr><td><span class="r1">exit</span><br><span class="pt">saída</span></td><td><span class="r2">êxito</span><br><span class="pt">= success</span></td></tr>
+<tr><td><span class="r1">push</span><br><span class="pt">empurrar</span></td><td><span class="r2">puxar</span><br><span class="pt">= pull</span></td></tr>
+</table>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Alguns são falsos só em parte.<ul class="ex">
+<li><span class="r1">actual</span> = real, verdadeiro <span class="pt">— the actual cost = o custo real</span></li>
+<li><span class="r1">argument</span> = discussão, briga; também argumento</li>
+<li><span class="r1">particular</span> = específico <span class="pt">— "particular" no sentido de privado é <i>private</i></span></li>
+<li><span class="r1">ordinary</span> = comum <span class="pt">— sem o sentido pejorativo de "ordinário"</span></li>
+</ul></li>
+</ol>
+
+<h3>Palavras "inglesas" que o inglês não usa assim</h3>
+<p>O português adotou palavras do inglês e deu a elas um sentido próprio. Num país de língua inglesa, não funcionam.</p>
+<table>
+<tr><th>No Brasil</th><th>Em inglês</th></tr>
+<tr><td><span class="r2">shopping</span></td><td><span class="r1">mall</span></td></tr>
+<tr><td><span class="r2">outdoor</span></td><td><span class="r1">billboard</span></td></tr>
+<tr><td><span class="r2">notebook</span></td><td><span class="r1">laptop</span></td></tr>
+<tr><td><span class="r2">home office</span></td><td><span class="r1">working from home</span></td></tr>
+<tr><td><span class="r2">smoking</span></td><td><span class="r1">tuxedo</span></td></tr>
+<tr><td><span class="r2">living</span></td><td><span class="r1">living room</span></td></tr>
+<tr><td><span class="r2">motoboy</span></td><td><span class="r1">courier, delivery driver</span></td></tr>
+<tr><td><span class="r2">celular</span></td><td><span class="r1">cell phone</span></td></tr>
+<tr><td><span class="r2">self-service</span><br><span class="pt">restaurante por quilo</span></td><td><span class="r1">buffet, pay-by-weight restaurant</span></td></tr>
+</table>
+<p>Em inglês, <i>shopping</i> é a atividade de fazer compras; <i>notebook</i> é um caderno; <i>home office</i> é o escritório dentro de casa (e, no Reino Unido, o ministério do Interior).</p>
+
+<h3>Estruturas do português</h3>
+<p>Mesmo alunos fluentes cometem estes erros sob pressão, numa reunião ou numa entrevista. Nascem do português, e por isso quase nenhum material estrangeiro trata deles.</p>
+<p class="cond">Idade e opinião — com o To Be</p>
+<ul class="ex">
+<li><span class="r1">I'm 28.</span> <span class="pt">— <s>I have 28 years.</s></span></li>
+<li><span class="r1">I agree.</span> <span class="pt">— <s>I'm agree.</s> Agree é verbo.</span></li>
+<li><span class="r1">I'm hungry. I'm right.</span> <span class="pt">— <s>I'm with hunger.</s> <s>I have reason.</s></span></li>
+</ul>
+<p class="cond">Sujeito obrigatório — it e there</p>
+<ul class="ex">
+<li><span class="r1">It's raining.</span> <span class="pt">— <s>Is raining.</s></span></li>
+<li><span class="r1">It's possible.</span> <span class="pt">— <s>Is possible.</s></span></li>
+<li><span class="r1">There are many people here.</span> <span class="pt">— <s>Have many people here.</s> "Tem gente" = there is / there are</span></li>
+</ul>
+<p class="cond">Verbos sem a preposição do português</p>
+<ul class="ex">
+<li><span class="r1">We discussed the budget.</span> <span class="pt">— <s>discussed about</s></span></li>
+<li><span class="r1">Call me.</span> <span class="r1">Ask him.</span> <span class="r1">Answer the email.</span> <span class="pt">— <s>call to me</s>, <s>ask to him</s></span></li>
+<li><span class="r1">She married a doctor.</span> <span class="r1">She's married to a doctor.</span> <span class="pt">— <s>married with</s></span></li>
+</ul>
+<p class="cond">Verbos com uma preposição diferente</p>
+<ul class="ex">
+<li><span class="r1">It depends on the weather.</span> <span class="pt">— <s>depends of</s></span></li>
+<li><span class="r1">Wait for me.</span> <span class="pt">— <s>Wait me.</s></span></li>
+<li><span class="r1">Explain the plan to me.</span> <span class="pt">— <s>Explain me the plan.</s></span></li>
+</ul>
+<p class="cond">Pares de verbos que o português junta</p>
+<ul class="ex">
+<li><span class="r1">Tell me.</span> <span class="pt">— <s>Say me.</s></span></li>
+<li><span class="r1">Remind me to call her.</span> <span class="pt">— <s>Remember me to call her.</s></span></li>
+<li><span class="r1">Can you lend me a pen?</span> <span class="pt">— <s>Can you borrow me…?</s></span></li>
+<li><span class="r1">She taught me English.</span> <span class="pt">— <s>She learned me English.</s></span></li>
+<li><span class="r1">I forgot my keys.</span> <span class="r1">I left my keys at home.</span> <span class="pt">— com o lugar, prefira leave</span></li>
+</ul>
+<p class="cond">Tempo verbal — o presente que vem do passado</p>
+<ul class="ex">
+<li><span class="r1">I've lived here since 2019.</span> <span class="pt">— <s>I live here since 2019.</s></span></li>
+<li><span class="r1">I've been working here for two years.</span> <span class="pt">— <s>It's two years that I work here.</s></span></li>
+<li><span class="r1">Have you been to Paris?</span> <span class="pt">— <s>Do you know Paris?</s> no sentido de "já foi"</span></li>
+</ul>
+<p class="cond">Contável e incontável</p>
+<ul class="ex">
+<li><span class="r1">some information, some advice</span> <span class="pt">— <s>informations</s>, <s>advices</s></span></li>
+<li><span class="r1">People are happy.</span> <span class="pt">— <s>The people is happy.</s></span></li>
+<li><span class="r1">Everybody is here.</span> <span class="pt">— <s>Everybody are here.</s></span></li>
+</ul>
+<p class="cond">Artigo e preposição de tempo e lugar</p>
+<ul class="ex">
+<li><span class="r1">next week, last month</span> <span class="pt">— <s>in the next week</s></span></li>
+<li><span class="r1">on the weekend</span> <span class="pt">— <s>in the weekend</s>; britânico: at the weekend</span></li>
+<li><span class="r1">on TV</span> <span class="pt">— <s>in the TV</s></span></li>
+<li><span class="r1">Most people agree.</span> <span class="pt">— <s>The most of people…</s></span></li>
+</ul>
+<p class="cond">Ordem das palavras</p>
+<ul class="ex">
+<li><span class="r1">I like football very much.</span> <span class="pt">— <s>I like very much football.</s></span></li>
+<li><span class="r1">I speak English well.</span> <span class="pt">— <s>I speak well English.</s></span></li>
+</ul>
+<p class="cond">"Dúvida" e "aproveitar"</p>
+<ul class="ex">
+<li><span class="r1">I have a question.</span> <span class="pt">— <s>I have a doubt.</s> para perguntar algo</span></li>
+<li><span class="r1">I have doubts about the plan.</span> <span class="pt">— doubt = desconfiança, incerteza</span></li>
+<li><span class="r1">I enjoyed it. I had fun.</span> <span class="pt">— <s>I enjoyed.</s> enjoy pede objeto</span></li>
+</ul>
+<p>Muitos destes casos têm lição própria: Present Perfect (A2), Collocations (C1), Most, Most Of, Almost (A2), Prepositions of Place and Movement (A2).</p>
+
+<h3>Na internet</h3>
+<p class="cond">A risada também tem idioma</p>
+<ul class="ex">
+<li><span class="r2">kkkk, rsrs</span> <span class="ar">→</span> <span class="r1">haha, lol, lmao</span></li>
+</ul>
+<p>Num chat em inglês, <i>kkkk</i> não é entendido como risada.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>eventually não é eventualmente.</b><br>✓ We eventually reached an agreement. = Por fim, chegamos a um acordo.<br><span class="no">✗ <s>I eventually go to the gym.</s> para "vou de vez em quando" — use <i>occasionally</i></span></li>
+<li><b>actually não é atualmente.</b><br>✓ Currently, I work in sales.<br><span class="no">✗ <s>Actually, I work in sales.</s> para "atualmente"</span></li>
+<li><b>Você attends uma reunião; não assists.</b><br>✓ About 200 people attended the conference.<br><span class="no">✗ <s>About 200 people assisted the conference.</s></span></li>
+<li><b>Idade é com o To Be.</b><br>✓ I'm 28.<br><span class="no">✗ <s>I have 28 years.</s></span></li>
+<li><b>agree é verbo.</b><br>✓ I agree with you.<br><span class="no">✗ <s>I'm agree with you.</s></span></li>
+<li><b>Explique algo A alguém.</b><br>✓ Explain the plan to me.<br><span class="no">✗ <s>Explain me the plan.</s></span></li>
+<li><b>"Já foi a…?" é Have you been to…?</b><br>✓ Have you been to Lisbon?<br><span class="no">✗ <s>Do you know Lisbon?</s></span></li>
+<li><b>since pede present perfect.</b><br>✓ I've lived here since 2019.<br><span class="no">✗ <s>I live here since 2019.</s></span></li>
+<li><b>discuss não leva about.</b><br>✓ We discussed the budget.<br><span class="no">✗ <s>We discussed about the budget.</s></span></li>
+<li><b>Pergunta não é doubt.</b><br>✓ I have a question.<br><span class="no">✗ <s>I have a doubt.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Advanced false friends and Portuguese patterns</h2>
-    <p>Advanced learners already know the famous false friends, like <i>pretend</i> and <i>push</i>. Two trickier groups remain: false friends from formal vocabulary, and Portuguese structures that survive even in fluent English.</p>
-    <h3>False friends from formal vocabulary</h3>
-    <table>
-      <tr><th>English</th><th>Means</th><th>Is not</th></tr>
-      <tr><td>eventually</td><td>in the end, after some time</td><td>eventualmente = occasionally</td></tr>
-      <tr><td>actually</td><td>in fact</td><td>atualmente = currently</td></tr>
-      <tr><td>attend</td><td>be present at</td><td>atender = answer, serve</td></tr>
-      <tr><td>assist</td><td>help</td><td>assistir = watch, attend</td></tr>
-      <tr><td>comprehensive</td><td>complete, wide</td><td>compreensivo = understanding</td></tr>
-      <tr><td>exquisite</td><td>refined, beautiful</td><td>esquisito = weird</td></tr>
-      <tr><td>lecture</td><td>a talk, a class</td><td>leitura = reading</td></tr>
-      <tr><td>prejudice</td><td>bias</td><td>prejuízo = loss, damage</td></tr>
-      <tr><td>costume</td><td>clothes for a party or play</td><td>costume = custom, habit</td></tr>
-      <tr><td>sensible</td><td>reasonable</td><td>sensível = sensitive</td></tr>
-      <tr><td>resume</td><td>start again</td><td>resumir = summarize</td></tr>
-      <tr><td>pretend</td><td>act as if</td><td>pretender = intend</td></tr>
-      <tr><td>relatives</td><td>family members</td><td>parents = mother and father</td></tr>
-    </table>
-    <h3>Portuguese structures</h3>
-    <ul>
-      <li><i>I have 28 years.</i> → <b>I'm 28.</b></li>
-      <li><i>I'm agree.</i> → <b>I agree.</b></li>
-      <li><i>Explain me the plan.</i> → <b>Explain the plan to me.</b></li>
-      <li><i>Do you know Paris?</i> (been there?) → <b>Have you been to Paris?</b></li>
-      <li><i>I live here since 2019.</i> → <b>I've lived here since 2019.</b></li>
-      <li><i>We discussed about the budget.</i> → <b>We discussed the budget.</b></li>
-      <li><i>It depends of the weather.</i> → <b>It depends on the weather.</b></li>
-      <li><i>I have a doubt.</i> → <b>I have a question.</b></li>
-      <li><i>The people is happy.</i> → <b>People are happy.</b></li>
-      <li><i>in the weekend</i> → <b>on the weekend</b></li>
-    </ul>
-    <p class="note">These mistakes come from Portuguese, so almost no international material covers them. Even fluent speakers make them under pressure, in a meeting or a job interview.</p>`
+<div class="kit">
+<h2>Advanced False Friends and Portuguese Patterns</h2>
+<p class="gist">Words that look like Portuguese but mean something else, and Portuguese structures that survive even in fluent English.</p>
+<div class="legend"><span class="r1">English</span><span class="r2">Portuguese</span></div>
+<div class="formula"><span class="r1">eventually</span><i>=</i><span>in the end</span></div>
+<div class="formula"><span class="r2">eventualmente</span><i>=</i><span>occasionally</span></div>
+
+<h3>Why it happens</h3>
+<p>English and Portuguese share thousands of Latin words, and most of them mean the same: <i>hospital</i>, <i>animal</i>, <i>possible</i>. Some, however, changed meaning in one of the languages. Advanced students already know the famous ones (<i>pretend</i>, <i>push</i>); the ones left are the learned words, precisely the ones that look safe.</p>
+
+<h3>Work and study</h3>
+<table>
+<tr><th>In English</th><th>The similar word</th></tr>
+<tr><td><span class="r1">eventually</span><br><span class="pt">in the end, over time</span></td><td><span class="r2">eventualmente</span><br><span class="pt">= occasionally</span></td></tr>
+<tr><td><span class="r1">actually</span><br><span class="pt">in fact</span></td><td><span class="r2">atualmente</span><br><span class="pt">= currently, nowadays</span></td></tr>
+<tr><td><span class="r1">attend</span><br><span class="pt">be present at, go to</span></td><td><span class="r2">atender</span><br><span class="pt">= answer, serve, see</span></td></tr>
+<tr><td><span class="r1">assist</span><br><span class="pt">help</span></td><td><span class="r2">assistir</span><br><span class="pt">= watch, attend</span></td></tr>
+<tr><td><span class="r1">lecture</span><br><span class="pt">talk, formal class</span></td><td><span class="r2">leitura</span><br><span class="pt">= reading</span></td></tr>
+<tr><td><span class="r1">college</span><br><span class="pt">university</span></td><td><span class="r2">colégio</span><br><span class="pt">= school, high school</span></td></tr>
+<tr><td><span class="r1">résumé</span><br><span class="pt">CV — American</span></td><td><span class="r2">resumo</span><br><span class="pt">= summary</span></td></tr>
+<tr><td><span class="r1">resume</span><br><span class="pt">start again</span></td><td><span class="r2">resumir</span><br><span class="pt">= summarize</span></td></tr>
+<tr><td><span class="r1">realize</span><br><span class="pt">notice, understand</span></td><td><span class="r2">realizar</span><br><span class="pt">= carry out, achieve</span></td></tr>
+<tr><td><span class="r1">agenda</span><br><span class="pt">list of topics for a meeting</span></td><td><span class="r2">agenda</span><br><span class="pt">= planner, calendar</span></td></tr>
+<tr><td><span class="r1">compromise</span><br><span class="pt">agreement with concessions</span></td><td><span class="r2">compromisso</span><br><span class="pt">= appointment, commitment</span></td></tr>
+<tr><td><span class="r1">anticipate</span><br><span class="pt">expect, foresee</span></td><td><span class="r2">antecipar</span><br><span class="pt">= move up, bring forward</span></td></tr>
+<tr><td><span class="r1">assume</span><br><span class="pt">suppose</span></td><td><span class="r2">assumir</span><br><span class="pt">= take on, take over</span></td></tr>
+<tr><td><span class="r1">support</span><br><span class="pt">back, help</span></td><td><span class="r2">suportar</span><br><span class="pt">= stand, bear</span></td></tr>
+<tr><td><span class="r1">expert</span><br><span class="pt">specialist</span></td><td><span class="r2">esperto</span><br><span class="pt">= smart, clever</span></td></tr>
+<tr><td><span class="r1">physician</span><br><span class="pt">doctor</span></td><td><span class="r2">físico</span><br><span class="pt">= physicist</span></td></tr>
+<tr><td><span class="r1">fabric</span><br><span class="pt">cloth</span></td><td><span class="r2">fábrica</span><br><span class="pt">= factory</span></td></tr>
+<tr><td><span class="r1">retired</span><br><span class="pt">no longer working</span></td><td><span class="r2">retirado</span><br><span class="pt">= removed, secluded</span></td></tr>
+</table>
+
+<h3>People, feelings and opinions</h3>
+<table>
+<tr><th>In English</th><th>The similar word</th></tr>
+<tr><td><span class="r1">sensible</span><br><span class="pt">reasonable</span></td><td><span class="r2">sensível</span><br><span class="pt">= sensitive</span></td></tr>
+<tr><td><span class="r1">sympathetic</span><br><span class="pt">understanding, supportive</span></td><td><span class="r2">simpático</span><br><span class="pt">= nice, friendly</span></td></tr>
+<tr><td><span class="r1">comprehensive</span><br><span class="pt">complete, thorough</span></td><td><span class="r2">compreensivo</span><br><span class="pt">= understanding</span></td></tr>
+<tr><td><span class="r1">educated</span><br><span class="pt">well-schooled</span></td><td><span class="r2">educado</span><br><span class="pt">= polite</span></td></tr>
+<tr><td><span class="r1">exquisite</span><br><span class="pt">refined, beautiful</span></td><td><span class="r2">esquisito</span><br><span class="pt">= weird, strange</span></td></tr>
+<tr><td><span class="r1">prejudice</span><br><span class="pt">bias</span></td><td><span class="r2">prejuízo</span><br><span class="pt">= loss, damage</span></td></tr>
+<tr><td><span class="r1">deception</span><br><span class="pt">deceit, fraud</span></td><td><span class="r2">decepção</span><br><span class="pt">= disappointment</span></td></tr>
+<tr><td><span class="r1">apology</span><br><span class="pt">saying sorry</span></td><td><span class="r2">apologia</span><br><span class="pt">= defense, advocacy</span></td></tr>
+<tr><td><span class="r1">pretend</span><br><span class="pt">fake, make believe</span></td><td><span class="r2">pretender</span><br><span class="pt">= intend, plan</span></td></tr>
+<tr><td><span class="r1">ingenious</span><br><span class="pt">clever, inventive</span></td><td><span class="r2">ingênuo</span><br><span class="pt">= naive</span></td></tr>
+<tr><td><span class="r1">terrific</span><br><span class="pt">great</span></td><td><span class="r2">terrível</span><br><span class="pt">= terrible</span></td></tr>
+<tr><td><span class="r1">injury</span><br><span class="pt">physical harm</span></td><td><span class="r2">injúria</span><br><span class="pt">= insult, slander</span></td></tr>
+<tr><td><span class="r1">relatives</span><br><span class="pt">family members</span></td><td><span class="r2">parents</span><br><span class="pt">= only mother and father</span></td></tr>
+</table>
+
+<h3>Everyday life</h3>
+<table>
+<tr><th>In English</th><th>The similar word</th></tr>
+<tr><td><span class="r1">costume</span><br><span class="pt">outfit for a party or play</span></td><td><span class="r2">costume</span><br><span class="pt">= custom, habit</span></td></tr>
+<tr><td><span class="r1">library</span><br><span class="pt">place to borrow books</span></td><td><span class="r2">livraria</span><br><span class="pt">= bookstore</span></td></tr>
+<tr><td><span class="r1">novel</span><br><span class="pt">long fiction book</span></td><td><span class="r2">novela</span><br><span class="pt">= soap opera</span></td></tr>
+<tr><td><span class="r1">magazine</span><br><span class="pt">periodical</span></td><td><span class="r2">magazine</span><br><span class="pt">= department store</span></td></tr>
+<tr><td><span class="r1">notice</span><br><span class="pt">see; a sign or warning</span></td><td><span class="r2">notícia</span><br><span class="pt">= news</span></td></tr>
+<tr><td><span class="r1">large</span><br><span class="pt">big</span></td><td><span class="r2">largo</span><br><span class="pt">= wide</span></td></tr>
+<tr><td><span class="r1">balcony</span><br><span class="pt">platform outside a window</span></td><td><span class="r2">balcão</span><br><span class="pt">= counter</span></td></tr>
+<tr><td><span class="r1">legend</span><br><span class="pt">traditional story</span></td><td><span class="r2">legenda</span><br><span class="pt">= caption, subtitles</span></td></tr>
+<tr><td><span class="r1">mayor</span><br><span class="pt">head of a city</span></td><td><span class="r2">maior</span><br><span class="pt">= bigger, the biggest</span></td></tr>
+<tr><td><span class="r1">casualty</span><br><span class="pt">victim of an accident</span></td><td><span class="r2">casualidade</span><br><span class="pt">= chance, coincidence</span></td></tr>
+<tr><td><span class="r1">exit</span><br><span class="pt">way out</span></td><td><span class="r2">êxito</span><br><span class="pt">= success</span></td></tr>
+<tr><td><span class="r1">push</span><br><span class="pt">move away from you</span></td><td><span class="r2">puxar</span><br><span class="pt">= pull</span></td></tr>
+</table>
+<ol class="exc">
+<li><span class="tag">Exception</span> Some are only partly false.<ul class="ex">
+<li><span class="r1">actual</span> = real <span class="pt">— the actual cost</span></li>
+<li><span class="r1">argument</span> = a fight; also an argument in a debate</li>
+<li><span class="r1">particular</span> = specific <span class="pt">— "particular" meaning private is <i>private</i></span></li>
+<li><span class="r1">ordinary</span> = common <span class="pt">— without the insulting sense of "ordinário"</span></li>
+</ul></li>
+</ol>
+
+<h3>"English" words that English doesn't use that way</h3>
+<p>Portuguese borrowed words from English and gave them a meaning of its own. In an English-speaking country, they don't work.</p>
+<table>
+<tr><th>In Brazil</th><th>In English</th></tr>
+<tr><td><span class="r2">shopping</span></td><td><span class="r1">mall</span></td></tr>
+<tr><td><span class="r2">outdoor</span></td><td><span class="r1">billboard</span></td></tr>
+<tr><td><span class="r2">notebook</span></td><td><span class="r1">laptop</span></td></tr>
+<tr><td><span class="r2">home office</span></td><td><span class="r1">working from home</span></td></tr>
+<tr><td><span class="r2">smoking</span></td><td><span class="r1">tuxedo</span></td></tr>
+<tr><td><span class="r2">living</span></td><td><span class="r1">living room</span></td></tr>
+<tr><td><span class="r2">motoboy</span></td><td><span class="r1">courier, delivery driver</span></td></tr>
+<tr><td><span class="r2">celular</span></td><td><span class="r1">cell phone</span></td></tr>
+<tr><td><span class="r2">self-service</span><br><span class="pt">as a restaurant</span></td><td><span class="r1">buffet, pay-by-weight restaurant</span></td></tr>
+</table>
+<p>In English, <i>shopping</i> is the activity of buying things; a <i>notebook</i> is a paper notebook; a <i>home office</i> is a room used as an office at home (and, in the UK, the Home Office is the interior ministry).</p>
+
+<h3>Portuguese structures</h3>
+<p>Even fluent students make these mistakes under pressure, in a meeting or an interview. They come from Portuguese, which is why almost no foreign material covers them.</p>
+<p class="cond">Age and opinion — with To Be</p>
+<ul class="ex">
+<li><span class="r1">I'm 28.</span> <span class="pt">— <s>I have 28 years.</s></span></li>
+<li><span class="r1">I agree.</span> <span class="pt">— <s>I'm agree.</s> Agree is a verb.</span></li>
+<li><span class="r1">I'm hungry. I'm right.</span> <span class="pt">— <s>I'm with hunger.</s> <s>I have reason.</s></span></li>
+</ul>
+<p class="cond">A required subject — it and there</p>
+<ul class="ex">
+<li><span class="r1">It's raining.</span> <span class="pt">— <s>Is raining.</s></span></li>
+<li><span class="r1">It's possible.</span> <span class="pt">— <s>Is possible.</s></span></li>
+<li><span class="r1">There are many people here.</span> <span class="pt">— <s>Have many people here.</s> "Tem gente" = there is / there are</span></li>
+</ul>
+<p class="cond">Verbs without the Portuguese preposition</p>
+<ul class="ex">
+<li><span class="r1">We discussed the budget.</span> <span class="pt">— <s>discussed about</s></span></li>
+<li><span class="r1">Call me.</span> <span class="r1">Ask him.</span> <span class="r1">Answer the email.</span> <span class="pt">— <s>call to me</s>, <s>ask to him</s></span></li>
+<li><span class="r1">She married a doctor.</span> <span class="r1">She's married to a doctor.</span> <span class="pt">— <s>married with</s></span></li>
+</ul>
+<p class="cond">Verbs with a different preposition</p>
+<ul class="ex">
+<li><span class="r1">It depends on the weather.</span> <span class="pt">— <s>depends of</s></span></li>
+<li><span class="r1">Wait for me.</span> <span class="pt">— <s>Wait me.</s></span></li>
+<li><span class="r1">Explain the plan to me.</span> <span class="pt">— <s>Explain me the plan.</s></span></li>
+</ul>
+<p class="cond">Verb pairs that Portuguese merges</p>
+<ul class="ex">
+<li><span class="r1">Tell me.</span> <span class="pt">— <s>Say me.</s></span></li>
+<li><span class="r1">Remind me to call her.</span> <span class="pt">— <s>Remember me to call her.</s></span></li>
+<li><span class="r1">Can you lend me a pen?</span> <span class="pt">— <s>Can you borrow me…?</s></span></li>
+<li><span class="r1">She taught me English.</span> <span class="pt">— <s>She learned me English.</s></span></li>
+<li><span class="r1">I forgot my keys.</span> <span class="r1">I left my keys at home.</span> <span class="pt">— with a place, prefer leave</span></li>
+</ul>
+<p class="cond">Tense — a present that started in the past</p>
+<ul class="ex">
+<li><span class="r1">I've lived here since 2019.</span> <span class="pt">— <s>I live here since 2019.</s></span></li>
+<li><span class="r1">I've been working here for two years.</span> <span class="pt">— <s>It's two years that I work here.</s></span></li>
+<li><span class="r1">Have you been to Paris?</span> <span class="pt">— <s>Do you know Paris?</s> meaning "have you ever gone"</span></li>
+</ul>
+<p class="cond">Countable and uncountable</p>
+<ul class="ex">
+<li><span class="r1">some information, some advice</span> <span class="pt">— <s>informations</s>, <s>advices</s></span></li>
+<li><span class="r1">People are happy.</span> <span class="pt">— <s>The people is happy.</s></span></li>
+<li><span class="r1">Everybody is here.</span> <span class="pt">— <s>Everybody are here.</s></span></li>
+</ul>
+<p class="cond">Articles and prepositions of time and place</p>
+<ul class="ex">
+<li><span class="r1">next week, last month</span> <span class="pt">— <s>in the next week</s></span></li>
+<li><span class="r1">on the weekend</span> <span class="pt">— <s>in the weekend</s>; British: at the weekend</span></li>
+<li><span class="r1">on TV</span> <span class="pt">— <s>in the TV</s></span></li>
+<li><span class="r1">Most people agree.</span> <span class="pt">— <s>The most of people…</s></span></li>
+</ul>
+<p class="cond">Word order</p>
+<ul class="ex">
+<li><span class="r1">I like football very much.</span> <span class="pt">— <s>I like very much football.</s></span></li>
+<li><span class="r1">I speak English well.</span> <span class="pt">— <s>I speak well English.</s></span></li>
+</ul>
+<p class="cond">"Dúvida" and "aproveitar"</p>
+<ul class="ex">
+<li><span class="r1">I have a question.</span> <span class="pt">— <s>I have a doubt.</s> when you want to ask something</span></li>
+<li><span class="r1">I have doubts about the plan.</span> <span class="pt">— doubt = uncertainty, distrust</span></li>
+<li><span class="r1">I enjoyed it. I had fun.</span> <span class="pt">— <s>I enjoyed.</s> enjoy needs an object</span></li>
+</ul>
+<p>Many of these cases have their own lesson: Present Perfect (A2), Collocations (C1), Most, Most Of, Almost (A2), Prepositions of Place and Movement (A2).</p>
+
+<h3>Online</h3>
+<p class="cond">Laughter has a language too</p>
+<ul class="ex">
+<li><span class="r2">kkkk, rsrs</span> <span class="ar">→</span> <span class="r1">haha, lol, lmao</span></li>
+</ul>
+<p>In an English chat, <i>kkkk</i> is not understood as laughter.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>eventually is not eventualmente.</b><br>✓ We eventually reached an agreement.<br><span class="no">✗ <s>I eventually go to the gym.</s> for "sometimes" — use <i>occasionally</i></span></li>
+<li><b>actually is not atualmente.</b><br>✓ Currently, I work in sales.<br><span class="no">✗ <s>Actually, I work in sales.</s> for "atualmente"</span></li>
+<li><b>You attend a meeting; you don't assist it.</b><br>✓ About 200 people attended the conference.<br><span class="no">✗ <s>About 200 people assisted the conference.</s></span></li>
+<li><b>Age takes To Be.</b><br>✓ I'm 28.<br><span class="no">✗ <s>I have 28 years.</s></span></li>
+<li><b>agree is a verb.</b><br>✓ I agree with you.<br><span class="no">✗ <s>I'm agree with you.</s></span></li>
+<li><b>Explain something TO someone.</b><br>✓ Explain the plan to me.<br><span class="no">✗ <s>Explain me the plan.</s></span></li>
+<li><b>"Já foi a…?" is Have you been to…?</b><br>✓ Have you been to Lisbon?<br><span class="no">✗ <s>Do you know Lisbon?</s></span></li>
+<li><b>since takes the present perfect.</b><br>✓ I've lived here since 2019.<br><span class="no">✗ <s>I live here since 2019.</s></span></li>
+<li><b>discuss takes no about.</b><br>✓ We discussed the budget.<br><span class="no">✗ <s>We discussed about the budget.</s></span></li>
+<li><b>A question is not a doubt.</b><br>✓ I have a question.<br><span class="no">✗ <s>I have a doubt.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", title:"Multiple choice — false friends", type:"mc",
