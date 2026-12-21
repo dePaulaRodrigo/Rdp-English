@@ -5,55 +5,287 @@ addLesson({
   tags:["mixed conditionals","if I had studied I would be","if I were taller I would have","past affects present","present affects past","time markers","life choices"],
   explanation:{
 pt:`
-    <h2>Condicionais mistas</h2>
-    <p>Toda condicional tem duas metades: a <b>condição</b> (a parte com <i>if</i>) e a <b>consequência</b>. Cada metade carrega o seu próprio tempo. Na condicional mista, a condição está num tempo e a consequência em outro.</p>
-    <h3>As peças</h3><p>Você já conhece as duas peças. Para falar de algo irreal <b>agora</b> (ou de uma característica de sempre), usa-se a estrutura da Second Conditional (B1). Para algo irreal <b>no passado</b>, a da Third Conditional (B2):</p>
-    <table><tr><th>Tempo</th><th>Condição</th><th>Consequência</th></tr><tr><td>agora / sempre</td><td>if + <b>past</b></td><td><b>would</b> + verbo</td></tr><tr><td>passado</td><td>if + <b>had</b> + particípio</td><td><b>would have</b> + particípio</td></tr></table>
-    <p>A condicional mista pega uma peça de cada linha. São só duas combinações possíveis.</p>
-    <h3>Passado que afeta o presente</h3><p><b>if + had + particípio</b>, <b>would + verbo</b>. Uma escolha que já aconteceu mudaria a vida de hoje.</p>
-    <ul><li><b>Fato:</b> Carla não aceitou a vaga em Lisboa em 2020. Hoje ela mora em Curitiba.<ul><li>If Carla <b>had taken</b> the job, she <b>would live</b> in Lisbon now.</li><li>If Carla <b>had taken</b> the job, she <b>wouldn't live</b> in Curitiba now.</li><li>If Carla <b>hadn't turned down</b> the job, she <b>would be</b> in Portugal today.</li><li>Where <b>would</b> Carla <b>live</b> now if she <b>had taken</b> the job?</li></ul></li><li><b>Fato:</b> Os Silva venderam a casa em 2019. Hoje eles pagam aluguel.<ul><li>If the Silvas <b>hadn't sold</b> their house, they <b>wouldn't pay</b> rent now.</li><li>If the Silvas <b>hadn't sold</b> their house, they <b>would still have</b> a garden.</li><li><b>Would</b> the Silvas <b>be</b> happier now if they <b>had kept</b> the house?</li></ul></li></ul>
-    <h3>Presente que afeta o passado</h3><p><b>if + past</b>, <b>would have + particípio</b>. Aqui a condição é uma característica de <b>sempre</b>, que explica algo que aconteceu (ou não) no passado.</p>
-    <ul><li><b>Fato:</b> Pedro tem medo de avião. Por isso, não foi ao Japão no ano passado.<ul><li>If Pedro <b>weren't</b> afraid of flying, he <b>would have gone</b> to Japan last year.</li><li>If Pedro <b>weren't</b> afraid of flying, he <b>wouldn't have taken</b> a 40-hour bus trip.</li><li><b>Would</b> Pedro <b>have gone</b> to Japan if he <b>weren't</b> afraid of flying?</li></ul></li><li><b>Fato:</b> Ana fala espanhol. Por isso, conseguiu a vaga em Madri.<ul><li>If Ana <b>didn't speak</b> Spanish, she <b>wouldn't have gotten</b> the job in Madrid.</li><li>If Ana <b>didn't speak</b> Spanish, the company <b>would have hired</b> someone else.</li></ul></li></ul>
-    <p class="note">Com <i>if</i>, use <b>were</b> para todas as pessoas: If Pedro <b>were</b>… <i>Was</i> aparece na fala informal, mas <i>were</i> é a forma padrão.</p>
-    <h3>O português já faz isso</h3><p>A mistura de tempos é natural em português. Basta trocar peça por peça:</p>
-    <table><tr><th>Português</th><th>Inglês</th></tr><tr><td>Se eu tivesse estudado mais, hoje eu teria um emprego melhor.</td><td>If I <b>had studied</b> more, I <b>would have</b> a better job today.</td></tr><tr><td>Se ela não tivesse perdido o voo, estaria aqui agora.</td><td>If she <b>hadn't missed</b> the flight, she <b>would be</b> here now.</td></tr><tr><td>Se a gente não tivesse se mudado, ainda moraria em Santos.</td><td>If we <b>hadn't moved</b>, we <b>would still live</b> in Santos.</td></tr><tr><td>Se eu não fosse tão tímido, teria falado com ela na festa.</td><td>If I <b>weren't</b> so shy, I <b>would have talked</b> to her at the party.</td></tr><tr><td>Se o Lucas fosse mais organizado, não teria perdido o prazo.</td><td>If Lucas <b>were</b> more organized, he <b>wouldn't have missed</b> the deadline.</td></tr></table>
-    <p class="note"><s>I would have lived in Lisbon now</s> — <i>would have</i> e <i>now</i> não combinam. Se a consequência é de hoje, use <b>would + verbo</b>: I <b>would live</b> in Lisbon now.</p>
-    <h3>Como escolher</h3><p>Pergunte a cada metade: <b>isso é de agora (ou de sempre), ou já passou?</b> As palavras de tempo costumam responder:</p>
-    <ul><li>now, today, still, these days — consequência com <b>would + verbo</b></li><li>yesterday, last year, in 2019, at the party — consequência com <b>would have + particípio</b></li></ul>
-    <p>A mesma condição pode levar às duas consequências:</p>
-    <table><tr><th>Condição</th><th>Consequência</th><th>Tipo</th></tr><tr><td>If I had studied medicine,</td><td>I <b>would have graduated</b> in 2018.</td><td>terceira</td></tr><tr><td>If I had studied medicine,</td><td>I <b>would be</b> a doctor now.</td><td>mista</td></tr></table>
-    <h3>Com outros modais</h3><p><i>Could</i> e <i>might</i> entram no lugar de <i>would</i>, com a mesma lógica:</p>
-    <ul><li>If I had learned English as a child, I <b>could be</b> fluent now.</li><li>If Bruno were more careful, he <b>might not have lost</b> his keys yesterday.</li></ul>
-    <h3>O 'd ambíguo</h3><p>Na fala, <b>'d</b> pode ser <i>had</i> ou <i>would</i>. Na condicional mista, os dois aparecem juntos:</p>
-    <ul><li>If I<b>'d</b> known, I<b>'d</b> be there now.</li><li>If I <b>had</b> known, I <b>would</b> be there now. — depois de <i>if</i>, 'd = had; na consequência, 'd = would</li></ul>
-    <h3>Sem if, na escrita formal</h3><p>Na escrita formal, a condição pode começar com <i>had</i> no lugar de <i>if</i>:</p>
-    <ul><li>If Carla had taken the job, she would live in Lisbon now. → <b>Had</b> Carla <b>taken</b> the job, she would live in Lisbon now.</li></ul>
-    <p class="note">Mais sobre essa inversão na lição Inversion for Emphasis (C1).</p>`,
+<div class="kit">
+<h2>Condicionais mistas</h2>
+<p class="gist">A condição está num tempo, e a consequência em outro: um passado irreal muda o presente, ou um presente irreal muda o passado.</p>
+<div class="legend"><span class="r1">condição (if)</span><span class="r2">consequência</span></div>
+<div class="formula"><span>if</span><i>+</i><span class="r1">had + particípio</span><i>,</i><span class="r2">would + verbo</span></div>
+<div class="formula"><span>if</span><i>+</i><span class="r1">passado</span><i>,</i><span class="r2">would have + particípio</span></div>
+
+<h3>As peças</h3>
+<p>Toda condicional tem duas metades, e cada metade carrega o seu próprio tempo. As peças vêm da segunda condicional (irreal agora) e da terceira (irreal no passado). A mista pega uma peça de cada linha.</p>
+<table>
+<tr><th></th><th>Condição</th><th>Consequência</th></tr>
+<tr><td>agora / sempre</td><td>if + <span class="r1">past</span></td><td><span class="r2">would</span> + verbo</td></tr>
+<tr><td>passado</td><td>if + <span class="r1">had</span> + particípio</td><td><span class="r2">would have</span> + particípio</td></tr>
+</table>
+
+<h3>Passado que afeta o presente</h3>
+<p class="cond">if + had + particípio, would + verbo — uma escolha que já aconteceu mudaria a vida de hoje</p>
+<ul class="ex">
+<li>Carla não aceitou a vaga em Lisboa. Hoje ela mora em Curitiba.<ul class="ex">
+<li>If Carla <span class="r1">had taken</span> the job, she <span class="r2">would live</span> in Lisbon now.</li>
+<li>If Carla <span class="r1">hadn't turned down</span> the job, she <span class="r2">wouldn't be</span> in Curitiba today.</li>
+<li>Where <span class="r2">would</span> Carla <span class="r2">live</span> now if she <span class="r1">had taken</span> the job?</li>
+</ul></li>
+<li>Os Silva venderam a casa. Hoje pagam aluguel.<ul class="ex">
+<li>If the Silvas <span class="r1">hadn't sold</span> their house, they <span class="r2">wouldn't pay</span> rent now.</li>
+<li>If the Silvas <span class="r1">hadn't sold</span> their house, they <span class="r2">would still have</span> a garden.</li>
+</ul></li>
+</ul>
+<p class="cond">Com a consequência em andamento — would be + -⁠ING</p>
+<ul class="ex">
+<li>If I <span class="r1">had saved</span> more money, I <span class="r2">would be traveling</span> now.</li>
+<li>If I <span class="r1">had studied</span> more, I <span class="r2">would be making</span> more money today.</li>
+</ul>
+<p class="cond">Nascimento e origem — o caso mais comum</p>
+<ul class="ex">
+<li>If I <span class="r1">had been born</span> in Mexico, I <span class="r2">would speak</span> Spanish.</li>
+<li>If my parents <span class="r1">hadn't moved</span> to São Paulo, I <span class="r2">wouldn't know</span> my wife.</li>
+</ul>
+
+<h3>Presente que afeta o passado</h3>
+<p class="cond">if + passado, would have + particípio — uma característica de sempre explica o que aconteceu</p>
+<ul class="ex">
+<li>Pedro tem medo de avião. Por isso, não foi ao Japão.<ul class="ex">
+<li>If Pedro <span class="r1">weren't</span> afraid of flying, he <span class="r2">would have gone</span> to Japan last year.</li>
+<li><span class="r2">Would</span> Pedro <span class="r2">have gone</span> to Japan if he <span class="r1">weren't</span> afraid of flying?</li>
+</ul></li>
+<li>Ana fala espanhol. Por isso, conseguiu a vaga em Madri.<ul class="ex">
+<li>If Ana <span class="r1">didn't speak</span> Spanish, she <span class="r2">wouldn't have gotten</span> the job in Madrid.</li>
+</ul></li>
+</ul>
+<p class="cond">Com a condição em andamento — were + -⁠ING</p>
+<ul class="ex">
+<li>If it <span class="r1">weren't raining</span>, we <span class="r2">would have left</span> an hour ago.</li>
+</ul>
+<p class="cond">Com um plano do presente — were going to</p>
+<ul class="ex">
+<li>If I <span class="r1">were going to</span> travel in January, I <span class="r2">would have bought</span> the tickets already.</li>
+</ul>
+<p>Com <i>if</i>, a forma padrão é <b>were</b> para todas as pessoas: If Pedro <b>were</b>… <i>Was</i> aparece na fala informal.</p>
+
+<h3>Como escolher</h3>
+<p>Pergunte a cada metade: isso é de agora (ou de sempre), ou já passou? As palavras de tempo costumam responder.</p>
+<p class="cond">now, today, still, these days — consequência com would + verbo</p>
+<ul class="ex">
+<li>If I <span class="r1">had studied</span> medicine, I <span class="r2">would be</span> a doctor now. <span class="pt">— mista</span></li>
+</ul>
+<p class="cond">yesterday, last year, in 2019, at the party — consequência com would have + particípio</p>
+<ul class="ex">
+<li>If I <span class="r1">had studied</span> medicine, I <span class="r2">would have graduated</span> in 2018. <span class="pt">— terceira</span></li>
+</ul>
+<p>A mesma condição pode levar às duas consequências. O que decide é o tempo da consequência, não o da condição.</p>
+
+<h3>O português já faz isso</h3>
+<ul class="ex">
+<li>Se eu tivesse estudado mais, hoje eu teria um emprego melhor.<ul class="ex"><li>If I <span class="r1">had studied</span> more, I <span class="r2">would have</span> a better job today.</li></ul></li>
+<li>Se ela não tivesse perdido o voo, estaria aqui agora.<ul class="ex"><li>If she <span class="r1">hadn't missed</span> the flight, she <span class="r2">would be</span> here now.</li></ul></li>
+<li>Se eu não fosse tão tímido, teria falado com ela na festa.<ul class="ex"><li>If I <span class="r1">weren't</span> so shy, I <span class="r2">would have talked</span> to her at the party.</li></ul></li>
+</ul>
+
+<h3>Com outros modais</h3>
+<p class="cond">could e might no lugar de would</p>
+<ul class="ex">
+<li>If I <span class="r1">had learned</span> English as a child, I <span class="r2">could be</span> fluent now. <span class="pt">— capacidade</span></li>
+<li>If Bruno <span class="r1">were</span> more careful, he <span class="r2">might not have lost</span> his keys. <span class="pt">— possibilidade</span></li>
+</ul>
+
+<h3>Sem if</h3>
+<p class="cond">If it weren't for / If it hadn't been for = se não fosse por</p>
+<ul class="ex">
+<li>If it <span class="r1">hadn't been for</span> your help, I <span class="r2">wouldn't be</span> here today.</li>
+<li>If it <span class="r1">weren't for</span> the traffic, we <span class="r2">would have arrived</span> on time.</li>
+</ul>
+<p class="cond">But for / Without + substantivo — mais formal</p>
+<ul class="ex">
+<li>But for your help, I <span class="r2">wouldn't be</span> here today.</li>
+<li>Without the scholarship, she <span class="r2">wouldn't have studied</span> abroad.</li>
+</ul>
+<p class="cond">Otherwise — a condição fica na frase anterior</p>
+<ul class="ex">
+<li>I took the job. Otherwise, I <span class="r2">would still be</span> unemployed.</li>
+</ul>
+<p class="cond">Inversão, na escrita formal — had ou were no lugar de if</p>
+<ul class="ex">
+<li>If Carla had taken the job… <span class="ar">→</span> <span class="r1">Had</span> Carla <span class="r1">taken</span> the job, she <span class="r2">would live</span> in Lisbon now.</li>
+<li>If he weren't so stubborn… <span class="ar">→</span> <span class="r1">Were</span> he not so stubborn, he <span class="r2">would have accepted</span> the offer.</li>
+</ul>
+<p>Na inversão negativa, o <i>not</i> fica depois do sujeito, sem contração: <i>Had she not called</i> (<s>Hadn't she called</s>). Mais na lição Inversion for Emphasis (C1).</p>
+
+<h3>O 'D ambíguo</h3>
+<p>Na fala, <b>'d</b> pode ser <i>had</i> ou <i>would</i>. Na condicional mista, os dois aparecem na mesma frase.</p>
+<ul class="ex">
+<li>If I<span class="r1">'d</span> known, I<span class="r2">'d</span> be there now.</li>
+<li>If I <span class="r1">had</span> known, I <span class="r2">would</span> be there now. <span class="pt">— depois de if, 'd = had; na consequência, 'd = would</span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas são muito comuns na fala americana e nas redes sociais. Entenda, mas não use em textos formais nem em provas.</p>
+<p class="cond">would have na condição</p>
+<ul class="ex">
+<li>If I <span class="r1">would have known</span>, I <span class="r2">would be</span> there now. <span class="pt">— padrão: If I had known</span></li>
+</ul>
+<p class="cond">Pronúncia reduzida — would've, woulda, I'da</p>
+<ul class="ex">
+<li>I would have <span class="ar">→</span> I would've <span class="ar">→</span> I woulda</li>
+<li>If I'da known… <span class="pt">— If I had known…</span></li>
+</ul>
+<p><i>Would've</i> soa como "would of", e por isso muitos nativos escrevem <s>would of</s>. É erro de escrita.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>would have não combina com now.</b><br>✓ I would live in Lisbon now.<br><span class="no">✗ <s>I would have lived in Lisbon now.</s></span></li>
+<li><b>Na condição, nunca would.</b><br>✓ If I had known, I would be there now.<br><span class="no">✗ <s>If I would have known…</s></span></li>
+<li><b>Were para todas as pessoas, no padrão.</b><br>✓ If he were taller, he would have played basketball.</li>
+<li><b>would of não existe.</b><br>✓ I would've gone.<br><span class="no">✗ <s>I would of gone.</s></span></li>
+<li><b>Na inversão negativa, sem contração.</b><br>✓ Had she not called…<br><span class="no">✗ <s>Hadn't she called…</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Mixed conditionals</h2>
-    <p>Every conditional has two halves: the <b>condition</b> (the <i>if</i> part) and the <b>result</b>. Each half carries its own time. In a mixed conditional, the condition is in one time and the result in another.</p>
-    <h3>The pieces</h3><p>You already know both pieces. For something unreal <b>now</b> (or a permanent trait), use the structure of the Second Conditional (B1). For something unreal <b>in the past</b>, use the Third Conditional (B2):</p>
-    <table><tr><th>Time</th><th>Condition</th><th>Result</th></tr><tr><td>now / always</td><td>if + <b>past</b></td><td><b>would</b> + verb</td></tr><tr><td>past</td><td>if + <b>had</b> + past participle</td><td><b>would have</b> + past participle</td></tr></table>
-    <p>A mixed conditional takes one piece from each row. There are only two possible combinations.</p>
-    <h3>Past affecting the present</h3><p><b>if + had + past participle</b>, <b>would + verb</b>. A choice that already happened would change life today.</p>
-    <ul><li><b>Fact:</b> Carla didn't take the job in Lisbon in 2020. Today she lives in Curitiba.<ul><li>If Carla <b>had taken</b> the job, she <b>would live</b> in Lisbon now.</li><li>If Carla <b>had taken</b> the job, she <b>wouldn't live</b> in Curitiba now.</li><li>If Carla <b>hadn't turned down</b> the job, she <b>would be</b> in Portugal today.</li><li>Where <b>would</b> Carla <b>live</b> now if she <b>had taken</b> the job?</li></ul></li><li><b>Fact:</b> The Silvas sold their house in 2019. Today they pay rent.<ul><li>If the Silvas <b>hadn't sold</b> their house, they <b>wouldn't pay</b> rent now.</li><li>If the Silvas <b>hadn't sold</b> their house, they <b>would still have</b> a garden.</li><li><b>Would</b> the Silvas <b>be</b> happier now if they <b>had kept</b> the house?</li></ul></li></ul>
-    <h3>Present affecting the past</h3><p><b>if + past</b>, <b>would have + past participle</b>. Here the condition is something <b>always</b> true, which explains something that happened (or didn't) in the past.</p>
-    <ul><li><b>Fact:</b> Pedro is afraid of flying. That's why he didn't go to Japan last year.<ul><li>If Pedro <b>weren't</b> afraid of flying, he <b>would have gone</b> to Japan last year.</li><li>If Pedro <b>weren't</b> afraid of flying, he <b>wouldn't have taken</b> a 40-hour bus trip.</li><li><b>Would</b> Pedro <b>have gone</b> to Japan if he <b>weren't</b> afraid of flying?</li></ul></li><li><b>Fact:</b> Ana speaks Spanish. That's why she got the job in Madrid.<ul><li>If Ana <b>didn't speak</b> Spanish, she <b>wouldn't have gotten</b> the job in Madrid.</li><li>If Ana <b>didn't speak</b> Spanish, the company <b>would have hired</b> someone else.</li></ul></li></ul>
-    <p class="note">After <i>if</i>, use <b>were</b> for every person: If Pedro <b>were</b>… <i>Was</i> shows up in informal speech, but <i>were</i> is the standard form.</p>
-    <h3>Portuguese already does this</h3><p>Mixing times is natural in Portuguese. Just swap piece by piece:</p>
-    <table><tr><th>Portuguese</th><th>English</th></tr><tr><td>Se eu tivesse estudado mais, hoje eu teria um emprego melhor.</td><td>If I <b>had studied</b> more, I <b>would have</b> a better job today.</td></tr><tr><td>Se ela não tivesse perdido o voo, estaria aqui agora.</td><td>If she <b>hadn't missed</b> the flight, she <b>would be</b> here now.</td></tr><tr><td>Se a gente não tivesse se mudado, ainda moraria em Santos.</td><td>If we <b>hadn't moved</b>, we <b>would still live</b> in Santos.</td></tr><tr><td>Se eu não fosse tão tímido, teria falado com ela na festa.</td><td>If I <b>weren't</b> so shy, I <b>would have talked</b> to her at the party.</td></tr><tr><td>Se o Lucas fosse mais organizado, não teria perdido o prazo.</td><td>If Lucas <b>were</b> more organized, he <b>wouldn't have missed</b> the deadline.</td></tr></table>
-    <p class="note"><s>I would have lived in Lisbon now</s> — <i>would have</i> and <i>now</i> don't go together. If the result is about today, use <b>would + verb</b>: I <b>would live</b> in Lisbon now.</p>
-    <h3>How to choose</h3><p>Ask each half: <b>is this about now (or always), or is it over?</b> Time words usually give the answer:</p>
-    <ul><li>now, today, still, these days — result with <b>would + verb</b></li><li>yesterday, last year, in 2019, at the party — result with <b>would have + past participle</b></li></ul>
-    <p>The same condition can lead to both results:</p>
-    <table><tr><th>Condition</th><th>Result</th><th>Type</th></tr><tr><td>If I had studied medicine,</td><td>I <b>would have graduated</b> in 2018.</td><td>third</td></tr><tr><td>If I had studied medicine,</td><td>I <b>would be</b> a doctor now.</td><td>mixed</td></tr></table>
-    <h3>With other modals</h3><p><i>Could</i> and <i>might</i> take the place of <i>would</i>, with the same logic:</p>
-    <ul><li>If I had learned English as a child, I <b>could be</b> fluent now.</li><li>If Bruno were more careful, he <b>might not have lost</b> his keys yesterday.</li></ul>
-    <h3>The ambiguous 'd</h3><p>In speech, <b>'d</b> can be <i>had</i> or <i>would</i>. In a mixed conditional, both show up together:</p>
-    <ul><li>If I<b>'d</b> known, I<b>'d</b> be there now.</li><li>If I <b>had</b> known, I <b>would</b> be there now. — after <i>if</i>, 'd = had; in the result, 'd = would</li></ul>
-    <h3>Without if, in formal writing</h3><p>In formal writing, the condition can start with <i>had</i> instead of <i>if</i>:</p>
-    <ul><li>If Carla had taken the job, she would live in Lisbon now. → <b>Had</b> Carla <b>taken</b> the job, she would live in Lisbon now.</li></ul>
-    <p class="note">More on this inversion in the lesson Inversion for Emphasis (C1).</p>`
+<div class="kit">
+<h2>Mixed Conditionals</h2>
+<p class="gist">The condition is in one time and the result in another: an unreal past changes the present, or an unreal present changes the past.</p>
+<div class="legend"><span class="r1">condition (if)</span><span class="r2">result</span></div>
+<div class="formula"><span>if</span><i>+</i><span class="r1">had + past participle</span><i>,</i><span class="r2">would + verb</span></div>
+<div class="formula"><span>if</span><i>+</i><span class="r1">past</span><i>,</i><span class="r2">would have + past participle</span></div>
+
+<h3>The pieces</h3>
+<p>Every conditional has two halves, and each half carries its own time. The pieces come from the second conditional (unreal now) and the third (unreal in the past). A mixed conditional takes one piece from each row.</p>
+<table>
+<tr><th></th><th>Condition</th><th>Result</th></tr>
+<tr><td>now / always</td><td>if + <span class="r1">past</span></td><td><span class="r2">would</span> + verb</td></tr>
+<tr><td>past</td><td>if + <span class="r1">had</span> + participle</td><td><span class="r2">would have</span> + participle</td></tr>
+</table>
+
+<h3>Past affecting the present</h3>
+<p class="cond">if + had + participle, would + verb — a choice already made would change life today</p>
+<ul class="ex">
+<li>Carla turned down the job in Lisbon. Today she lives in Curitiba.<ul class="ex">
+<li>If Carla <span class="r1">had taken</span> the job, she <span class="r2">would live</span> in Lisbon now.</li>
+<li>If Carla <span class="r1">hadn't turned down</span> the job, she <span class="r2">wouldn't be</span> in Curitiba today.</li>
+<li>Where <span class="r2">would</span> Carla <span class="r2">live</span> now if she <span class="r1">had taken</span> the job?</li>
+</ul></li>
+<li>The Silvas sold their house. Today they pay rent.<ul class="ex">
+<li>If the Silvas <span class="r1">hadn't sold</span> their house, they <span class="r2">wouldn't pay</span> rent now.</li>
+<li>If the Silvas <span class="r1">hadn't sold</span> their house, they <span class="r2">would still have</span> a garden.</li>
+</ul></li>
+</ul>
+<p class="cond">With a result in progress — would be + -⁠ING</p>
+<ul class="ex">
+<li>If I <span class="r1">had saved</span> more money, I <span class="r2">would be traveling</span> now.</li>
+<li>If I <span class="r1">had studied</span> more, I <span class="r2">would be making</span> more money today.</li>
+</ul>
+<p class="cond">Birth and origin — the most common case</p>
+<ul class="ex">
+<li>If I <span class="r1">had been born</span> in Mexico, I <span class="r2">would speak</span> Spanish.</li>
+<li>If my parents <span class="r1">hadn't moved</span> to São Paulo, I <span class="r2">wouldn't know</span> my wife.</li>
+</ul>
+
+<h3>Present affecting the past</h3>
+<p class="cond">if + past, would have + participle — a permanent trait explains what happened</p>
+<ul class="ex">
+<li>Pedro is afraid of flying. That is why he did not go to Japan.<ul class="ex">
+<li>If Pedro <span class="r1">weren't</span> afraid of flying, he <span class="r2">would have gone</span> to Japan last year.</li>
+<li><span class="r2">Would</span> Pedro <span class="r2">have gone</span> to Japan if he <span class="r1">weren't</span> afraid of flying?</li>
+</ul></li>
+<li>Ana speaks Spanish. That is why she got the job in Madrid.<ul class="ex">
+<li>If Ana <span class="r1">didn't speak</span> Spanish, she <span class="r2">wouldn't have gotten</span> the job in Madrid.</li>
+</ul></li>
+</ul>
+<p class="cond">With a condition in progress — were + -⁠ING</p>
+<ul class="ex">
+<li>If it <span class="r1">weren't raining</span>, we <span class="r2">would have left</span> an hour ago.</li>
+</ul>
+<p class="cond">With a present plan — were going to</p>
+<ul class="ex">
+<li>If I <span class="r1">were going to</span> travel in January, I <span class="r2">would have bought</span> the tickets already.</li>
+</ul>
+<p>After <i>if</i>, the standard form is <b>were</b> for every person: If Pedro <b>were</b>… <i>Was</i> appears in informal speech.</p>
+
+<h3>How to choose</h3>
+<p>Ask each half: is this about now (or always), or is it over? Time words usually answer.</p>
+<p class="cond">now, today, still, these days — result with would + verb</p>
+<ul class="ex">
+<li>If I <span class="r1">had studied</span> medicine, I <span class="r2">would be</span> a doctor now. <span class="pt">— mixed</span></li>
+</ul>
+<p class="cond">yesterday, last year, in 2019, at the party — result with would have + participle</p>
+<ul class="ex">
+<li>If I <span class="r1">had studied</span> medicine, I <span class="r2">would have graduated</span> in 2018. <span class="pt">— third</span></li>
+</ul>
+<p>The same condition can lead to either result. The time of the result decides, not the time of the condition.</p>
+
+<h3>Portuguese does the same</h3>
+<ul class="ex">
+<li>Se eu tivesse estudado mais, hoje eu teria um emprego melhor.<ul class="ex"><li>If I <span class="r1">had studied</span> more, I <span class="r2">would have</span> a better job today.</li></ul></li>
+<li>Se ela não tivesse perdido o voo, estaria aqui agora.<ul class="ex"><li>If she <span class="r1">hadn't missed</span> the flight, she <span class="r2">would be</span> here now.</li></ul></li>
+<li>Se eu não fosse tão tímido, teria falado com ela na festa.<ul class="ex"><li>If I <span class="r1">weren't</span> so shy, I <span class="r2">would have talked</span> to her at the party.</li></ul></li>
+</ul>
+
+<h3>With other modals</h3>
+<p class="cond">could and might instead of would</p>
+<ul class="ex">
+<li>If I <span class="r1">had learned</span> English as a child, I <span class="r2">could be</span> fluent now. <span class="pt">— ability</span></li>
+<li>If Bruno <span class="r1">were</span> more careful, he <span class="r2">might not have lost</span> his keys. <span class="pt">— possibility</span></li>
+</ul>
+
+<h3>Without if</h3>
+<p class="cond">If it weren't for / If it hadn't been for</p>
+<ul class="ex">
+<li>If it <span class="r1">hadn't been for</span> your help, I <span class="r2">wouldn't be</span> here today.</li>
+<li>If it <span class="r1">weren't for</span> the traffic, we <span class="r2">would have arrived</span> on time.</li>
+</ul>
+<p class="cond">But for / Without + noun — more formal</p>
+<ul class="ex">
+<li>But for your help, I <span class="r2">wouldn't be</span> here today.</li>
+<li>Without the scholarship, she <span class="r2">wouldn't have studied</span> abroad.</li>
+</ul>
+<p class="cond">Otherwise — the condition is in the previous sentence</p>
+<ul class="ex">
+<li>I took the job. Otherwise, I <span class="r2">would still be</span> unemployed.</li>
+</ul>
+<p class="cond">Inversion, in formal writing — had or were instead of if</p>
+<ul class="ex">
+<li>If Carla had taken the job… <span class="ar">→</span> <span class="r1">Had</span> Carla <span class="r1">taken</span> the job, she <span class="r2">would live</span> in Lisbon now.</li>
+<li>If he weren't so stubborn… <span class="ar">→</span> <span class="r1">Were</span> he not so stubborn, he <span class="r2">would have accepted</span> the offer.</li>
+</ul>
+<p>In a negative inversion, <i>not</i> comes after the subject, with no contraction: <i>Had she not called</i> (<s>Hadn't she called</s>). More in the lesson Inversion for Emphasis (C1).</p>
+
+<h3>The ambiguous 'D</h3>
+<p>In speech, <b>'d</b> can be <i>had</i> or <i>would</i>. In a mixed conditional, both appear in the same sentence.</p>
+<ul class="ex">
+<li>If I<span class="r1">'d</span> known, I<span class="r2">'d</span> be there now.</li>
+<li>If I <span class="r1">had</span> known, I <span class="r2">would</span> be there now. <span class="pt">— after if, 'd = had; in the result, 'd = would</span></li>
+</ul>
+
+<h3>Outside standard English</h3>
+<p>These forms are very common in American speech and on social media. Understand them, but do not use them in formal writing or in exams.</p>
+<p class="cond">would have in the condition</p>
+<ul class="ex">
+<li>If I <span class="r1">would have known</span>, I <span class="r2">would be</span> there now. <span class="pt">— standard: If I had known</span></li>
+</ul>
+<p class="cond">Reduced pronunciation — would've, woulda, I'da</p>
+<ul class="ex">
+<li>I would have <span class="ar">→</span> I would've <span class="ar">→</span> I woulda</li>
+<li>If I'da known… <span class="pt">— If I had known…</span></li>
+</ul>
+<p><i>Would've</i> sounds like "would of", so many native speakers write <s>would of</s>. It is a spelling mistake.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>would have does not go with now.</b><br>✓ I would live in Lisbon now.<br><span class="no">✗ <s>I would have lived in Lisbon now.</s></span></li>
+<li><b>Never would in the condition.</b><br>✓ If I had known, I would be there now.<br><span class="no">✗ <s>If I would have known…</s></span></li>
+<li><b>Were for every person, in standard English.</b><br>✓ If he were taller, he would have played basketball.</li>
+<li><b>would of does not exist.</b><br>✓ I would've gone.<br><span class="no">✗ <s>I would of gone.</s></span></li>
+<li><b>No contraction in a negative inversion.</b><br>✓ Had she not called…<br><span class="no">✗ <s>Hadn't she called…</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
