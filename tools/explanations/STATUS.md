@@ -38,7 +38,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 9 | `reflexives` — Reflexive and Possessive Pronouns | B1 | feito (d5a0e9f) | feito |
 | 15 | `exist-be-a-thing` — Exist × There Be × Be a Thing | B1 | feito (1c33955) | feito |
 | 24 | `past-perfect` — Past Perfect | B1 | feito (23532d3) | feito |
-| 27 | `present-perfect-continuous` — Present Perfect Continuous | B1 | em andamento (2026-12-21 21:04 UTC) | — |
+| 27 | `present-perfect-continuous` — Present Perfect Continuous | B1 | feito (696b334) | feito |
 | 30 | `future-continuous` — Future Continuous and Future Perfect | B1 | em andamento (2026-12-21 21:04 UTC) | — |
 | 33 | `be-able-to` — Can × Be Able To | B1 | em andamento (2026-12-21 21:04 UTC) | — |
 | 34A | `be-supposed-to` — Be Supposed To | B1 | em andamento (2026-12-21 21:04 UTC) | — |
