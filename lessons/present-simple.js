@@ -5,109 +5,603 @@ addLesson({
   tags:["present simple","do","does","third person -s","frequency adverbs","routine","commute"],
   explanation:{
 pt:`
-    <h2>Present Simple</h2>
-    <h3>Quando usar</h3>
-    <ul>
-      <li><b>Hábitos e rotinas</b>: I go to the gym every week.</li>
-      <li><b>Fatos</b>: Water boils at 100 °C.<br>The Earth goes around the Sun in about 365 days.</li>
-      <li><b>Situações permanentes</b>: She lives in Curitiba.<br>I work at a bank.</li>
-      <li><b>Horários fixos</b>: The train leaves at eight.</li>
-      <li><b>Verbos de estado</b>: I like jazz.<br>She knows the answer.</li>
-    </ul>
-    <p class="note">"Estou trabalhando num banco" (meu emprego) → I <b>work</b> at a bank. O "estou" do português não vira -ING quando a situação é permanente.</p>
-    <h3>Afirmativa: o S da terceira pessoa</h3>
-    <p>I, you, we, they → o verbo não muda. He, she, it → acrescenta-se <b>S</b>: She likes to run.<br>He works a lot.</p>
-    <ul>
-      <li>S, SH, CH, X, O → <b>ES</b>: fixes<br>watches<br>goes<br>does</li>
-      <li>Consoante + Y → <b>IES</b>: study → studies<br>try → tries</li>
-      <li>Vogal + Y → só S: play → plays<br>buy → buys</li>
-      <li>Exceção: have → <b>has</b></li>
-    </ul>
-    <p class="note">Pronúncia: /s/ em works, /z/ em plays, /ɪz/ em watches. <i>Does</i> /dʌz/ e <i>says</i> /sɛz/ mudam a vogal.</p>
-    <h3>Negativa e pergunta: DO e DOES</h3>
-    <ul>
-      <li>I, you, we, they → <b>don't</b><br>he, she, it → <b>doesn't</b></li>
-      <li>Quando o DOES aparece, o verbo volta à forma base: He doesn't <b>like</b> pizza (<s>doesn't likes</s>)<br>Brazil doesn't <b>have</b> a king (<s>doesn't has</s>).</li>
-      <li><b>Does</b> Lucy play the guitar? — Yes, she does.<br><b>Do</b> you work on weekends? — No, I don't.</li>
-      <li>Where <b>do</b> you <b>work</b>?<br>What time <b>does</b> the store <b>open</b>?</li>
-      <li>Pergunta sobre o sujeito, sem auxiliar: Who <b>lives</b> here?</li>
-      <li>O To Be não usa DO: You aren't from Minas.<br>Are you tired?</li>
-    </ul>
-    <h3>Uma frase em todas as formas</h3>
-    <table>
-      <tr><th>Forma</th><th>I, you, we, they</th><th>He, she, it</th></tr>
-      <tr><td>Afirmativa</td><td>My parents live in Santos.</td><td>My brother lives in Santos.</td></tr>
-      <tr><td>Negativa</td><td>My parents do not live in Santos.<br>My parents don't live in Santos.</td><td>My brother does not live in Santos.<br>My brother doesn't live in Santos.</td></tr>
-      <tr><td>Pergunta</td><td>Do my parents live in Santos?</td><td>Does my brother live in Santos?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Do my parents not live in Santos?<br>Don't my parents live in Santos?</td><td>Does my brother not live in Santos?<br>Doesn't my brother live in Santos?</td></tr>
-    </table>
-    <p>Repare: o S sai do verbo e vai para o DOES. Ele aparece uma vez só.</p>
-    <h3>Advérbios de frequência</h3>
-    <p>always<br>usually<br>often<br>sometimes<br>rarely<br>never</p>
-    <ul>
-      <li><b>Antes</b> do verbo principal: I <b>always</b> wake up early.</li>
-      <li><b>Depois</b> do To Be: He is <b>always</b> late.</li>
-      <li>Expressões no fim: every day<br>once a week<br>twice a month<br>on Mondays.</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Não esqueça o S de he, she, it</b>, nem com nomes: My sister <b>works</b> at a hospital. (<s>My sister work</s>)</li>
-      <li><b>O S aparece uma vez só</b>: <b>Does</b> she <b>work</b> here? She <b>doesn't work</b> here. (<s>Does she works</s>, <s>She doesn't works</s>)</li>
-      <li><b>Não junte To Be com outro verbo</b>: I <b>work</b> at a bank. (<s>I am work at a bank</s>) Do you <b>like</b> coffee? (<s>Are you like coffee?</s>)</li>
-      <li><b>Situação permanente não vai para o -ING</b>, mesmo com "estou" em português: "Estou morando em Curitiba" (moro lá) → I <b>live</b> in Curitiba.</li>
-    </ul>`,
+<div class="kit">
+<h2>Present Simple</h2>
+<p class="gist">O que é verdade hoje: hábitos, rotinas, fatos e situações permanentes.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r2">verbo</span><span class="r4">auxiliar (do, does)</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<h3>Quando usar</h3>
+<p class="cond">Hábitos e rotinas</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">go</span> to the gym every day.</li>
+<li><span class="r1">My mother</span> <span class="r2">drinks</span> coffee every morning.</li>
+</ul>
+<p class="cond">Fatos e verdades gerais</p>
+<ul class="ex">
+<li><span class="r1">Water</span> <span class="r2">boils</span> at 100 °C.</li>
+<li><span class="r1">The Earth</span> <span class="r2">goes</span> around the Sun.</li>
+</ul>
+<p class="cond">Situações permanentes</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r2">lives</span> in Curitiba.</li>
+<li><span class="r1">I</span> <span class="r2">work</span> at a bank.</li>
+</ul>
+<p class="cond">Verbos de estado — sentimentos, opiniões, posse, conhecimento</p>
+<table>
+<tr><td>like</td><td>want</td><td>believe</td></tr>
+<tr><td>love</td><td>need</td><td>understand</td></tr>
+<tr><td>hate</td><td>know</td><td>remember</td></tr>
+<tr><td>prefer</td><td>mean</td><td>belong</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">know</span> the answer.</li>
+<li><span class="r1">This bag</span> <span class="r2">belongs</span> to Ana.</li>
+<li><span class="r1">I</span> <span class="r2">want</span> a coffee now. <span class="pt">— mesmo acontecendo agora</span></li>
+</ul>
+<p class="cond">Horários fixos e programações — com sentido de futuro</p>
+<ul class="ex">
+<li><span class="r1">The train</span> <span class="r2">leaves</span> at 8:15.</li>
+<li><span class="r1">Classes</span> <span class="r2">start</span> next Monday.</li>
+</ul>
+<p class="cond">Instruções e direções</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r2">take</span> the second left and <span class="r2">go</span> straight.</li>
+<li>First, <span class="r1">you</span> <span class="r2">open</span> the app.</li>
+</ul>
+<p class="cond">Narração — manchetes, resumos, piadas, narração esportiva</p>
+<ul class="ex">
+<li><span class="r1">Earthquake</span> <span class="r2">hits</span> Japan. <span class="pt">— manchete</span></li>
+<li>In the movie, <span class="r1">a boy</span> <span class="r2">finds</span> a dragon. <span class="pt">— resumo</span></li>
+<li><span class="r1">A man</span> <span class="r2">walks</span> into a bar… <span class="pt">— piada</span></li>
+<li><span class="r1">Silva</span> <span class="r2">passes</span> to Santos, <span class="r1">Santos</span> <span class="r2">shoots</span>… <span class="pt">— narração</span></li>
+</ul>
+<p>Nas manchetes, o presente conta o que já aconteceu: <i>Earthquake hits Japan</i> = um terremoto atingiu o Japão.</p>
+<p class="cond">Verbos que realizam a ação no momento em que são ditos</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">promise</span>.</li>
+<li><span class="r1">I</span> <span class="r2">agree</span>.</li>
+<li><span class="r1">We</span> <span class="r2">apologize</span> for the delay.</li>
+</ul>
+
+<h3>Afirmativa</h3>
+<p class="cond">I, you, we, they — o verbo não muda</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car.</li>
+<li><span class="r1">Guilherme and I</span> <span class="r2">have</span> daily meetings.</li>
+<li><span class="r1">My parents</span> <span class="r2">live</span> in Santos.</li>
+</ul>
+<p class="cond">he, she, it — o verbo ganha S</p>
+<ul class="ex">
+<li><span class="r1">My father</span> <span class="r2">works</span> in many cities.</li>
+<li><span class="r1">My brother</span> <span class="r2">likes</span> video games.</li>
+<li><span class="r1">Brazil</span> <span class="r2">produces</span> a lot of coffee.</li>
+</ul>
+
+<h3>A ortografia do S</h3>
+<p class="cond">Regra geral — acrescenta-se S</p>
+<ul class="ex">
+<li>work <span class="ar">→</span> <span class="r2">works</span></li>
+<li>play <span class="ar">→</span> <span class="r2">plays</span></li>
+<li>buy <span class="ar">→</span> <span class="r2">buys</span> <span class="pt">— vogal + Y: só S</span></li>
+</ul>
+<p class="cond">Terminados em S, SS, SH, CH, X, Z ou O — acrescenta-se ES</p>
+<ul class="ex">
+<li>miss <span class="ar">→</span> <span class="r2">misses</span></li>
+<li>wash <span class="ar">→</span> <span class="r2">washes</span></li>
+<li>watch <span class="ar">→</span> <span class="r2">watches</span></li>
+<li>fix <span class="ar">→</span> <span class="r2">fixes</span></li>
+<li>buzz <span class="ar">→</span> <span class="r2">buzzes</span></li>
+<li>go <span class="ar">→</span> <span class="r2">goes</span></li>
+<li>do <span class="ar">→</span> <span class="r2">does</span></li>
+</ul>
+<p class="cond">Consoante + Y — o Y vira IES</p>
+<ul class="ex">
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studies</span></li>
+<li>tr<s>y</s> <span class="ar">→</span> <span class="r2">tries</span></li>
+<li>carr<s>y</s> <span class="ar">→</span> <span class="r2">carries</span></li>
+</ul>
+<p class="cond">Irregular — HAVE vira HAS</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car. <span class="ar">→</span> <span class="r1">She</span> <span class="r2">has</span> a car.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> quiz <span class="ar">→</span> <span class="r2">quizzes</span>: o Z dobra.</li>
+<li><span class="tag">Exceção</span> say <span class="ar">→</span> <span class="r2">says</span>: a escrita é regular, mas a vogal muda na pronúncia, /sɛz/.</li>
+</ol>
+
+<h3>A pronúncia do S</h3>
+<p class="cond">/s/ — depois de p, t, k, f</p>
+<ul class="ex">
+<li>stops</li>
+<li>works</li>
+<li>laughs</li>
+</ul>
+<p class="cond">/z/ — depois de vogal e dos outros sons</p>
+<ul class="ex">
+<li>plays</li>
+<li>lives</li>
+<li>runs</li>
+</ul>
+<p class="cond">/ɪz/ — depois de s, z, sh, ch, j, x: uma sílaba a mais</p>
+<ul class="ex">
+<li>misses</li>
+<li>washes</li>
+<li>changes</li>
+</ul>
+<p>Dois verbos mudam a vogal: <b>does</b> /dʌz/ e <b>says</b> /sɛz/.</p>
+
+<h3>Quem conta como he, she, it</h3>
+<p>Não só os pronomes. O verbo ganha S com qualquer sujeito no singular.</p>
+<p class="cond">Nomes e substantivos no singular</p>
+<ul class="ex">
+<li><span class="r1">Marcio</span> <span class="r2">works</span> in São Paulo.</li>
+<li><span class="r1">The company</span> <span class="r2">has</span> 20 employees.</li>
+</ul>
+<p class="cond">Incontáveis</p>
+<ul class="ex">
+<li><span class="r1">Coffee</span> <span class="r2">helps</span> me focus.</li>
+<li><span class="r1">Time</span> <span class="r2">flies</span>.</li>
+</ul>
+<p class="cond">Everybody, everyone, nobody, somebody, each, every</p>
+<ul class="ex">
+<li><span class="r1">Everybody</span> <span class="r2">knows</span> that.</li>
+<li><span class="r1">Nobody</span> <span class="r2">likes</span> Mondays.</li>
+<li><span class="r1">Every student</span> <span class="r2">gets</span> a code.</li>
+</ul>
+<p class="cond">One of + plural</p>
+<ul class="ex">
+<li><span class="r1">One of my friends</span> <span class="r2">lives</span> in Rio. <span class="pt">— o sujeito é <i>one</i></span></li>
+</ul>
+<p class="cond">Ações com -⁠ING como sujeito</p>
+<ul class="ex">
+<li><span class="r1">Running</span> <span class="r2">helps</span> me sleep.</li>
+</ul>
+<p class="cond">Family, team, company — singular no inglês americano</p>
+<ul class="ex">
+<li><span class="r1">My family</span> <span class="r2">lives</span> in Santos.</li>
+<li><span class="r1">The team</span> <span class="r2">plays</span> tonight.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>people</b> e <b>police</b> são plural.<ul class="ex"><li><span class="r1">People</span> <span class="r2">love</span> this song.</li><li><span class="r1">The police</span> <span class="r2">know</span> his name.</li></ul></li>
+<li><span class="tag">Exceção</span> <b>the news</b> é singular, apesar do S.<ul class="ex"><li><span class="r1">The news</span> <span class="r2">makes</span> me sad.</li></ul></li>
+<li><span class="tag">Exceção</span> <b>neither of</b> e <b>either of</b>: singular na norma formal, plural na fala.<ul class="ex"><li><span class="r1">Neither of them</span> <span class="r2">works</span> here.</li></ul></li>
+</ol>
+
+<h3>Negativa</h3>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">don't / doesn't</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+<p class="cond">I, you, we, they — DO NOT → DON'T</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car.<ul class="ex"><li><span class="r1">I</span> <span class="r4">do not</span> <span class="r2">have</span> a car. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">don't</span> <span class="r2">have</span> a car.</li></ul></li>
+<li><span class="r1">We</span> <span class="r2">overspend</span> money.<ul class="ex"><li><span class="r1">We</span> <span class="r4">don't</span> <span class="r2">overspend</span> money.</li></ul></li>
+</ul>
+<p class="cond">he, she, it — DOES NOT → DOESN'T</p>
+<p>O S sai do verbo e vai para o auxiliar. O verbo volta à forma base.</p>
+<ul class="ex">
+<li><span class="r1">My father</span> <span class="r2">works</span> at home.<ul class="ex"><li><span class="r1">My father</span> <span class="r4">doesn't</span> <span class="r2">work</span> at home. <span class="pt">— <s>doesn't works</s></span></li></ul></li>
+<li><span class="r1">My company</span> <span class="r2">has</span> 30 employees.<ul class="ex"><li><span class="r1">My company</span> <span class="r4">doesn't</span> <span class="r2">have</span> 30 employees. <span class="pt">— <s>doesn't has</s></span></li></ul></li>
+</ul>
+<p>Na fala, quase sempre se usa a contração. <i>Do not</i> e <i>does not</i> soam enfáticos ou formais.</p>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r4">do / does</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r4">Do</span> <span class="r1">you</span> <span class="r2">like</span> chocolate?<ul class="ex"><li>Yes, I do.</li><li>No, I don't.</li></ul></li>
+<li><span class="r4">Does</span> <span class="r1">your company</span> <span class="r2">have</span> more than 10 employees?<ul class="ex"><li>Yes, it does.</li><li>No, it doesn't.</li></ul></li>
+</ul>
+<p>A resposta curta repete o auxiliar, não o verbo: <s>Yes, I like.</s> Com o verbo, a frase precisa do complemento: <i>Yes, I like it.</i></p>
+<p class="cond">Com palavra interrogativa — antes do auxiliar</p>
+<ul class="ex">
+<li>Where <span class="r4">do</span> <span class="r1">you</span> <span class="r2">work</span>?</li>
+<li>What time <span class="r4">does</span> <span class="r1">the store</span> <span class="r2">open</span>?</li>
+<li>How often <span class="r4">do</span> <span class="r1">you</span> <span class="r2">go</span> to the gym?</li>
+</ul>
+<p class="cond">Preposição no fim da pergunta</p>
+<ul class="ex">
+<li>Who <span class="r4">do</span> <span class="r1">you</span> <span class="r2">work</span> with? <span class="pt">= Com quem você trabalha?</span></li>
+<li>What <span class="r4">does</span> <span class="r1">it</span> <span class="r2">depend</span> on? <span class="pt">= Depende de quê?</span></li>
+</ul>
+<p><i>With whom do you work?</i> existe, mas é formal e raro.</p>
+<p class="cond">Pergunta sobre o sujeito — sem DO, com S</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">lives</span> here?</li>
+<li><span class="r1">What</span> <span class="r2">happens</span> next?</li>
+<li><span class="r1">Which bus</span> <span class="r2">goes</span> downtown?</li>
+</ul>
+<p>Quando <i>who</i>, <i>what</i> ou <i>which</i> é o sujeito, não há auxiliar: <s>Who does live here?</s></p>
+<p class="cond">Pergunta negativa — surpresa ou confirmação</p>
+<ul class="ex">
+<li><span class="r4">Don't</span> <span class="r1">you</span> <span class="r2">like</span> coffee?<ul class="ex"><li>Yes, I do. <span class="pt">= Gosto.</span></li><li>No, I don't. <span class="pt">= Não gosto.</span></li></ul></li>
+</ul>
+<p>A resposta segue o fato, não a forma da pergunta: quem gosta responde <i>Yes, I do</i>; quem não gosta, <i>No, I don't</i>.</p>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th></th><th>I, you, we, they</th><th>He, she, it</th></tr>
+<tr><td>Afirmativa</td><td>My parents live in Santos.</td><td>My brother lives in Santos.</td></tr>
+<tr><td>Negativa</td><td>My parents do not live in Santos.<br>My parents don't live in Santos.</td><td>My brother does not live in Santos.<br>My brother doesn't live in Santos.</td></tr>
+<tr><td>Pergunta</td><td>Do my parents live in Santos?</td><td>Does my brother live in Santos?</td></tr>
+<tr><td>Pergunta negativa</td><td>Do my parents not live in Santos?<br>Don't my parents live in Santos?</td><td>Does my brother not live in Santos?<br>Doesn't my brother live in Santos?</td></tr>
+</table>
+
+<h3>DO enfático</h3>
+<p>Na afirmativa, <b>do</b> e <b>does</b> dão ênfase ou contrariam alguém, como "sim" ou "de fato" em português. O verbo fica na forma base.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">do</span> <span class="r2">like</span> your idea. <span class="pt">= Eu gosto, sim, da sua ideia.</span></li>
+<li><span class="r1">She</span> <span class="r4">does</span> <span class="r2">work</span> hard. <span class="pt">= Ela trabalha muito, de fato.</span></li>
+</ul>
+
+<h3>Advérbios de frequência</h3>
+<table>
+<tr><td><b>always</b></td><td>100%</td><td>sempre</td></tr>
+<tr><td><b>usually</b></td><td>≃ 90%</td><td>normalmente</td></tr>
+<tr><td><b>often</b></td><td>≃ 70%</td><td>com frequência</td></tr>
+<tr><td><b>sometimes</b></td><td>≃ 50%</td><td>às vezes</td></tr>
+<tr><td><b>rarely</b><br><b>seldom</b></td><td>≃ 10%</td><td>raramente</td></tr>
+<tr><td><b>never</b></td><td>0%</td><td>nunca</td></tr>
+</table>
+<p class="cond">Antes do verbo principal</p>
+<ul class="ex">
+<li><span class="r1">I</span> always <span class="r2">wake up</span> early.</li>
+<li><span class="r1">She</span> never <span class="r2">drinks</span> coffee.</li>
+</ul>
+<p class="cond">Depois do To Be</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r2">is</span> always late.</li>
+</ul>
+<p class="cond">Entre o auxiliar e o verbo</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">don't</span> usually <span class="r2">work</span> on Saturdays.</li>
+<li><span class="r4">Do</span> <span class="r1">you</span> often <span class="r2">travel</span>?</li>
+</ul>
+<p class="cond">Sometimes e usually também no começo</p>
+<ul class="ex">
+<li>Sometimes <span class="r1">I</span> <span class="r2">work</span> from home.</li>
+</ul>
+<p class="cond">Expressões — no fim da frase</p>
+<ul class="ex">
+<li>every day</li>
+<li>once a week</li>
+<li>twice a month</li>
+<li>three times a year</li>
+<li>on Mondays <span class="pt">= às segundas</span></li>
+</ul>
+<ul class="ex">
+<li>How often <span class="r4">do</span> <span class="r1">you</span> <span class="r2">go</span> there?<ul class="ex"><li>Twice a week.</li></ul></li>
+</ul>
+<p><b>every day</b> (duas palavras) = todo dia. <b>everyday</b> (uma palavra) é adjetivo: <i>everyday English</i> = o inglês do dia a dia.</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. São reais, mas informais ou dialetais: entenda, mas não use em textos formais.</p>
+<p class="cond">He don't</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">don't</span> <span class="r2">care</span>. <span class="pt">— padrão: He doesn't care.</span></li>
+</ul>
+<p class="cond">Pergunta sem DO, só com a entonação</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r2">like</span> it? <span class="pt">— padrão: Do you like it?</span></li>
+</ul>
+<p class="cond">Sujeito omitido em mensagens</p>
+<ul class="ex">
+<li><span class="r2">Sounds</span> good. <span class="pt">— It sounds good.</span></li>
+<li><span class="r2">Depends</span>. <span class="pt">— It depends.</span></li>
+<li><span class="r2">Love</span> it! <span class="pt">— I love it!</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Não esqueça o S de he, she, it, nem com nomes.</b><br>✓ My sister works at a hospital.<br><span class="no">✗ <s>My sister work at a hospital.</s></span></li>
+<li><b>O S aparece uma vez só.</b><br>✓ Does she work here?<br>✓ She doesn't work here.<br><span class="no">✗ <s>Does she works here?</s></span></li>
+<li><b>Não junte o To Be com outro verbo.</b><br>✓ I work at a bank.<br><span class="no">✗ <s>I am work at a bank.</s></span><br>✓ Do you like coffee?<br><span class="no">✗ <s>Are you like coffee?</s></span></li>
+<li><b>"Estou morando" (situação permanente) não vira -⁠ING.</b><br>✓ I live in Curitiba. <span class="no">— moro lá</span><br>I'm living in Curitiba. <span class="no">— por um tempo</span></li>
+<li><b>Verbos de estado não vão para o -⁠ING.</b><br>✓ I want a coffee.<br><span class="no">✗ <s>I'm wanting a coffee.</s></span></li>
+<li><b>Resposta curta com o auxiliar.</b><br>✓ Yes, I do.<br><span class="no">✗ <s>Yes, I like.</s></span></li>
+<li><b>Never já é negativo.</b><br>✓ I never eat meat.<br><span class="no">✗ <s>I don't never eat meat.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Present Simple</h2>
-    <h3>When to use it</h3>
-    <ul>
-      <li><b>Habits and routines</b>: I go to the gym every week.</li>
-      <li><b>Facts</b>: Water boils at 100 °C.<br>The Earth goes around the Sun in about 365 days.</li>
-      <li><b>Permanent situations</b>: She lives in Curitiba.<br>I work at a bank.</li>
-      <li><b>Timetables</b>: The train leaves at eight.</li>
-      <li><b>Stative verbs</b>: I like jazz.<br>She knows the answer.</li>
-    </ul>
-    <p class="note">For a permanent job: I <b>work</b> at a bank. The Portuguese "estou trabalhando" does not become -ING when the situation is permanent.</p>
-    <h3>Affirmative: third person S</h3>
-    <p>I, you, we, they → the verb does not change. He, she, it → add <b>S</b>: She likes to run.<br>He works a lot.</p>
-    <ul>
-      <li>S, SH, CH, X, O → <b>ES</b>: fixes<br>watches<br>goes<br>does</li>
-      <li>Consonant + Y → <b>IES</b>: study → studies<br>try → tries</li>
-      <li>Vowel + Y → just S: play → plays<br>buy → buys</li>
-      <li>Exception: have → <b>has</b></li>
-    </ul>
-    <p class="note">Pronunciation: /s/ in works, /z/ in plays, /ɪz/ in watches. <i>Does</i> /dʌz/ and <i>says</i> /sɛz/ change the vowel.</p>
-    <h3>Negatives and questions: DO and DOES</h3>
-    <ul>
-      <li>I, you, we, they → <b>don't</b><br>he, she, it → <b>doesn't</b></li>
-      <li>After DOES, the verb goes back to the base form: He doesn't <b>like</b> pizza (<s>doesn't likes</s>)<br>Brazil doesn't <b>have</b> a king (<s>doesn't has</s>).</li>
-      <li><b>Does</b> Lucy play the guitar? — Yes, she does.<br><b>Do</b> you work on weekends? — No, I don't.</li>
-      <li>Where <b>do</b> you <b>work</b>?<br>What time <b>does</b> the store <b>open</b>?</li>
-      <li>Subject questions, no auxiliary: Who <b>lives</b> here?</li>
-      <li>To Be does not use DO: You aren't from Minas.<br>Are you tired?</li>
-    </ul>
-    <h3>One sentence in every form</h3>
-    <table>
-      <tr><th>Form</th><th>I, you, we, they</th><th>He, she, it</th></tr>
-      <tr><td>Affirmative</td><td>My parents live in Santos.</td><td>My brother lives in Santos.</td></tr>
-      <tr><td>Negative</td><td>My parents do not live in Santos.<br>My parents don't live in Santos.</td><td>My brother does not live in Santos.<br>My brother doesn't live in Santos.</td></tr>
-      <tr><td>Question</td><td>Do my parents live in Santos?</td><td>Does my brother live in Santos?</td></tr>
-      <tr><td>Negative question</td><td>Do my parents not live in Santos?<br>Don't my parents live in Santos?</td><td>Does my brother not live in Santos?<br>Doesn't my brother live in Santos?</td></tr>
-    </table>
-    <p>Note: the S leaves the verb and goes to DOES. It appears only once.</p>
-    <h3>Frequency adverbs</h3>
-    <p>always<br>usually<br>often<br>sometimes<br>rarely<br>never</p>
-    <ul>
-      <li><b>Before</b> the main verb: I <b>always</b> wake up early.</li>
-      <li><b>After</b> To Be: He is <b>always</b> late.</li>
-      <li>Expressions at the end: every day<br>once a week<br>twice a month<br>on Mondays.</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>Don't forget the S with he, she, it</b>, also with names: My sister <b>works</b> at a hospital. (<s>My sister work</s>)</li>
-      <li><b>The S appears only once</b>: <b>Does</b> she <b>work</b> here? She <b>doesn't work</b> here. (<s>Does she works</s>, <s>She doesn't works</s>)</li>
-      <li><b>Don't combine To Be with another verb</b>: I <b>work</b> at a bank. (<s>I am work at a bank</s>) Do you <b>like</b> coffee? (<s>Are you like coffee?</s>)</li>
-      <li><b>A permanent situation doesn't take -ING</b>: I <b>live</b> in Curitiba (it's my home).</li>
-    </ul>`
+<div class="kit">
+<h2>Present Simple</h2>
+<p class="gist">What is true today: habits, routines, facts and permanent situations.</p>
+<div class="legend"><span class="r1">subject</span><span class="r2">verb</span><span class="r4">auxiliary (do, does)</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<h3>When to use it</h3>
+<p class="cond">Habits and routines</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">go</span> to the gym every day.</li>
+<li><span class="r1">My mother</span> <span class="r2">drinks</span> coffee every morning.</li>
+</ul>
+<p class="cond">Facts and general truths</p>
+<ul class="ex">
+<li><span class="r1">Water</span> <span class="r2">boils</span> at 100 °C.</li>
+<li><span class="r1">The Earth</span> <span class="r2">goes</span> around the Sun.</li>
+</ul>
+<p class="cond">Permanent situations</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r2">lives</span> in Curitiba.</li>
+<li><span class="r1">I</span> <span class="r2">work</span> at a bank.</li>
+</ul>
+<p class="cond">State verbs — feelings, opinions, possession, knowledge</p>
+<table>
+<tr><td>like</td><td>want</td><td>believe</td></tr>
+<tr><td>love</td><td>need</td><td>understand</td></tr>
+<tr><td>hate</td><td>know</td><td>remember</td></tr>
+<tr><td>prefer</td><td>mean</td><td>belong</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">know</span> the answer.</li>
+<li><span class="r1">This bag</span> <span class="r2">belongs</span> to Ana.</li>
+<li><span class="r1">I</span> <span class="r2">want</span> a coffee now. <span class="pt">— even when it is happening now</span></li>
+</ul>
+<p class="cond">Timetables and schedules — with a future meaning</p>
+<ul class="ex">
+<li><span class="r1">The train</span> <span class="r2">leaves</span> at 8:15.</li>
+<li><span class="r1">Classes</span> <span class="r2">start</span> next Monday.</li>
+</ul>
+<p class="cond">Instructions and directions</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r2">take</span> the second left and <span class="r2">go</span> straight.</li>
+<li>First, <span class="r1">you</span> <span class="r2">open</span> the app.</li>
+</ul>
+<p class="cond">Narration — headlines, summaries, jokes, sports commentary</p>
+<ul class="ex">
+<li><span class="r1">Earthquake</span> <span class="r2">hits</span> Japan. <span class="pt">— headline</span></li>
+<li>In the movie, <span class="r1">a boy</span> <span class="r2">finds</span> a dragon. <span class="pt">— summary</span></li>
+<li><span class="r1">A man</span> <span class="r2">walks</span> into a bar… <span class="pt">— joke</span></li>
+<li><span class="r1">Silva</span> <span class="r2">passes</span> to Santos, <span class="r1">Santos</span> <span class="r2">shoots</span>… <span class="pt">— commentary</span></li>
+</ul>
+<p>In headlines, the present tells what has already happened: <i>Earthquake hits Japan</i> = an earthquake hit Japan.</p>
+<p class="cond">Verbs that perform the action as they are said</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">promise</span>.</li>
+<li><span class="r1">I</span> <span class="r2">agree</span>.</li>
+<li><span class="r1">We</span> <span class="r2">apologize</span> for the delay.</li>
+</ul>
+
+<h3>Affirmative</h3>
+<p class="cond">I, you, we, they — the verb does not change</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car.</li>
+<li><span class="r1">Guilherme and I</span> <span class="r2">have</span> daily meetings.</li>
+<li><span class="r1">My parents</span> <span class="r2">live</span> in Santos.</li>
+</ul>
+<p class="cond">he, she, it — the verb takes an S</p>
+<ul class="ex">
+<li><span class="r1">My father</span> <span class="r2">works</span> in many cities.</li>
+<li><span class="r1">My brother</span> <span class="r2">likes</span> video games.</li>
+<li><span class="r1">Brazil</span> <span class="r2">produces</span> a lot of coffee.</li>
+</ul>
+
+<h3>Spelling the S</h3>
+<p class="cond">General rule — add S</p>
+<ul class="ex">
+<li>work <span class="ar">→</span> <span class="r2">works</span></li>
+<li>play <span class="ar">→</span> <span class="r2">plays</span></li>
+<li>buy <span class="ar">→</span> <span class="r2">buys</span> <span class="pt">— vowel + Y: just S</span></li>
+</ul>
+<p class="cond">Ending in S, SS, SH, CH, X, Z or O — add ES</p>
+<ul class="ex">
+<li>miss <span class="ar">→</span> <span class="r2">misses</span></li>
+<li>wash <span class="ar">→</span> <span class="r2">washes</span></li>
+<li>watch <span class="ar">→</span> <span class="r2">watches</span></li>
+<li>fix <span class="ar">→</span> <span class="r2">fixes</span></li>
+<li>buzz <span class="ar">→</span> <span class="r2">buzzes</span></li>
+<li>go <span class="ar">→</span> <span class="r2">goes</span></li>
+<li>do <span class="ar">→</span> <span class="r2">does</span></li>
+</ul>
+<p class="cond">Consonant + Y — Y becomes IES</p>
+<ul class="ex">
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studies</span></li>
+<li>tr<s>y</s> <span class="ar">→</span> <span class="r2">tries</span></li>
+<li>carr<s>y</s> <span class="ar">→</span> <span class="r2">carries</span></li>
+</ul>
+<p class="cond">Irregular — HAVE becomes HAS</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car. <span class="ar">→</span> <span class="r1">She</span> <span class="r2">has</span> a car.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> quiz <span class="ar">→</span> <span class="r2">quizzes</span>: the Z doubles.</li>
+<li><span class="tag">Exception</span> say <span class="ar">→</span> <span class="r2">says</span>: regular spelling, but the vowel changes in pronunciation, /sɛz/.</li>
+</ol>
+
+<h3>Pronouncing the S</h3>
+<p class="cond">/s/ — after p, t, k, f</p>
+<ul class="ex">
+<li>stops</li>
+<li>works</li>
+<li>laughs</li>
+</ul>
+<p class="cond">/z/ — after vowels and the other sounds</p>
+<ul class="ex">
+<li>plays</li>
+<li>lives</li>
+<li>runs</li>
+</ul>
+<p class="cond">/ɪz/ — after s, z, sh, ch, j, x: one extra syllable</p>
+<ul class="ex">
+<li>misses</li>
+<li>washes</li>
+<li>changes</li>
+</ul>
+<p>Two verbs change the vowel: <b>does</b> /dʌz/ and <b>says</b> /sɛz/.</p>
+
+<h3>What counts as he, she, it</h3>
+<p>Not only the pronouns. The verb takes an S with any singular subject.</p>
+<p class="cond">Names and singular nouns</p>
+<ul class="ex">
+<li><span class="r1">Marcio</span> <span class="r2">works</span> in São Paulo.</li>
+<li><span class="r1">The company</span> <span class="r2">has</span> 20 employees.</li>
+</ul>
+<p class="cond">Uncountable nouns</p>
+<ul class="ex">
+<li><span class="r1">Coffee</span> <span class="r2">helps</span> me focus.</li>
+<li><span class="r1">Time</span> <span class="r2">flies</span>.</li>
+</ul>
+<p class="cond">Everybody, everyone, nobody, somebody, each, every</p>
+<ul class="ex">
+<li><span class="r1">Everybody</span> <span class="r2">knows</span> that.</li>
+<li><span class="r1">Nobody</span> <span class="r2">likes</span> Mondays.</li>
+<li><span class="r1">Every student</span> <span class="r2">gets</span> a code.</li>
+</ul>
+<p class="cond">One of + plural</p>
+<ul class="ex">
+<li><span class="r1">One of my friends</span> <span class="r2">lives</span> in Rio. <span class="pt">— the subject is <i>one</i></span></li>
+</ul>
+<p class="cond">-⁠ING actions as the subject</p>
+<ul class="ex">
+<li><span class="r1">Running</span> <span class="r2">helps</span> me sleep.</li>
+</ul>
+<p class="cond">Family, team, company — singular in American English</p>
+<ul class="ex">
+<li><span class="r1">My family</span> <span class="r2">lives</span> in Santos.</li>
+<li><span class="r1">The team</span> <span class="r2">plays</span> tonight.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>people</b> and <b>police</b> are plural.<ul class="ex"><li><span class="r1">People</span> <span class="r2">love</span> this song.</li><li><span class="r1">The police</span> <span class="r2">know</span> his name.</li></ul></li>
+<li><span class="tag">Exception</span> <b>the news</b> is singular, despite the S.<ul class="ex"><li><span class="r1">The news</span> <span class="r2">makes</span> me sad.</li></ul></li>
+<li><span class="tag">Exception</span> <b>neither of</b> and <b>either of</b>: singular in formal English, plural in speech.<ul class="ex"><li><span class="r1">Neither of them</span> <span class="r2">works</span> here.</li></ul></li>
+</ol>
+
+<h3>Negative</h3>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">don't / doesn't</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+<p class="cond">I, you, we, they — DO NOT → DON'T</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car.<ul class="ex"><li><span class="r1">I</span> <span class="r4">do not</span> <span class="r2">have</span> a car. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">don't</span> <span class="r2">have</span> a car.</li></ul></li>
+<li><span class="r1">We</span> <span class="r2">overspend</span> money.<ul class="ex"><li><span class="r1">We</span> <span class="r4">don't</span> <span class="r2">overspend</span> money.</li></ul></li>
+</ul>
+<p class="cond">he, she, it — DOES NOT → DOESN'T</p>
+<p>The S leaves the verb and goes to the auxiliary. The verb returns to its base form.</p>
+<ul class="ex">
+<li><span class="r1">My father</span> <span class="r2">works</span> at home.<ul class="ex"><li><span class="r1">My father</span> <span class="r4">doesn't</span> <span class="r2">work</span> at home. <span class="pt">— <s>doesn't works</s></span></li></ul></li>
+<li><span class="r1">My company</span> <span class="r2">has</span> 30 employees.<ul class="ex"><li><span class="r1">My company</span> <span class="r4">doesn't</span> <span class="r2">have</span> 30 employees. <span class="pt">— <s>doesn't has</s></span></li></ul></li>
+</ul>
+<p>In speech, the contraction is almost always used. <i>Do not</i> and <i>does not</i> sound emphatic or formal.</p>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r4">do / does</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span><i>?</i></div>
+<p class="cond">Yes or no — with a short answer</p>
+<ul class="ex">
+<li><span class="r4">Do</span> <span class="r1">you</span> <span class="r2">like</span> chocolate?<ul class="ex"><li>Yes, I do.</li><li>No, I don't.</li></ul></li>
+<li><span class="r4">Does</span> <span class="r1">your company</span> <span class="r2">have</span> more than 10 employees?<ul class="ex"><li>Yes, it does.</li><li>No, it doesn't.</li></ul></li>
+</ul>
+<p>The short answer repeats the auxiliary, not the verb: <s>Yes, I like.</s> With the verb, the sentence needs its complement: <i>Yes, I like it.</i></p>
+<p class="cond">With a question word — before the auxiliary</p>
+<ul class="ex">
+<li>Where <span class="r4">do</span> <span class="r1">you</span> <span class="r2">work</span>?</li>
+<li>What time <span class="r4">does</span> <span class="r1">the store</span> <span class="r2">open</span>?</li>
+<li>How often <span class="r4">do</span> <span class="r1">you</span> <span class="r2">go</span> to the gym?</li>
+</ul>
+<p class="cond">Preposition at the end of the question</p>
+<ul class="ex">
+<li>Who <span class="r4">do</span> <span class="r1">you</span> <span class="r2">work</span> with?</li>
+<li>What <span class="r4">does</span> <span class="r1">it</span> <span class="r2">depend</span> on?</li>
+</ul>
+<p><i>With whom do you work?</i> exists, but it is formal and rare.</p>
+<p class="cond">Questions about the subject — no DO, with S</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">lives</span> here?</li>
+<li><span class="r1">What</span> <span class="r2">happens</span> next?</li>
+<li><span class="r1">Which bus</span> <span class="r2">goes</span> downtown?</li>
+</ul>
+<p>When <i>who</i>, <i>what</i> or <i>which</i> is the subject, there is no auxiliary: <s>Who does live here?</s></p>
+<p class="cond">Negative questions — surprise or confirmation</p>
+<ul class="ex">
+<li><span class="r4">Don't</span> <span class="r1">you</span> <span class="r2">like</span> coffee?<ul class="ex"><li>Yes, I do. <span class="pt">— I like it.</span></li><li>No, I don't. <span class="pt">— I don't like it.</span></li></ul></li>
+</ul>
+<p>The answer follows the fact, not the form of the question: if you like it, <i>Yes, I do</i>; if you do not, <i>No, I don't</i>.</p>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th></th><th>I, you, we, they</th><th>He, she, it</th></tr>
+<tr><td>Affirmative</td><td>My parents live in Santos.</td><td>My brother lives in Santos.</td></tr>
+<tr><td>Negative</td><td>My parents do not live in Santos.<br>My parents don't live in Santos.</td><td>My brother does not live in Santos.<br>My brother doesn't live in Santos.</td></tr>
+<tr><td>Question</td><td>Do my parents live in Santos?</td><td>Does my brother live in Santos?</td></tr>
+<tr><td>Negative question</td><td>Do my parents not live in Santos?<br>Don't my parents live in Santos?</td><td>Does my brother not live in Santos?<br>Doesn't my brother live in Santos?</td></tr>
+</table>
+
+<h3>Emphatic DO</h3>
+<p>In the affirmative, <b>do</b> and <b>does</b> add emphasis or contradict someone. The verb stays in its base form.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">do</span> <span class="r2">like</span> your idea.</li>
+<li><span class="r1">She</span> <span class="r4">does</span> <span class="r2">work</span> hard.</li>
+</ul>
+
+<h3>Adverbs of frequency</h3>
+<table>
+<tr><td><b>always</b></td><td>100%</td></tr>
+<tr><td><b>usually</b></td><td>≃ 90%</td></tr>
+<tr><td><b>often</b></td><td>≃ 70%</td></tr>
+<tr><td><b>sometimes</b></td><td>≃ 50%</td></tr>
+<tr><td><b>rarely</b><br><b>seldom</b></td><td>≃ 10%</td></tr>
+<tr><td><b>never</b></td><td>0%</td></tr>
+</table>
+<p class="cond">Before the main verb</p>
+<ul class="ex">
+<li><span class="r1">I</span> always <span class="r2">wake up</span> early.</li>
+<li><span class="r1">She</span> never <span class="r2">drinks</span> coffee.</li>
+</ul>
+<p class="cond">After To Be</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r2">is</span> always late.</li>
+</ul>
+<p class="cond">Between the auxiliary and the verb</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">don't</span> usually <span class="r2">work</span> on Saturdays.</li>
+<li><span class="r4">Do</span> <span class="r1">you</span> often <span class="r2">travel</span>?</li>
+</ul>
+<p class="cond">Sometimes and usually can also open the sentence</p>
+<ul class="ex">
+<li>Sometimes <span class="r1">I</span> <span class="r2">work</span> from home.</li>
+</ul>
+<p class="cond">Expressions — at the end of the sentence</p>
+<ul class="ex">
+<li>every day</li>
+<li>once a week</li>
+<li>twice a month</li>
+<li>three times a year</li>
+<li>on Mondays</li>
+</ul>
+<ul class="ex">
+<li>How often <span class="r4">do</span> <span class="r1">you</span> <span class="r2">go</span> there?<ul class="ex"><li>Twice a week.</li></ul></li>
+</ul>
+<p><b>every day</b> (two words) — each day. <b>everyday</b> (one word) is an adjective: <i>everyday English</i>.</p>
+
+<h3>Outside standard English</h3>
+<p>These forms appear in songs, movies and social media. They are real, but informal or dialectal: understand them, but do not use them in formal writing.</p>
+<p class="cond">He don't</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">don't</span> <span class="r2">care</span>. <span class="pt">— standard: He doesn't care.</span></li>
+</ul>
+<p class="cond">Questions without DO, marked only by intonation</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r2">like</span> it? <span class="pt">— standard: Do you like it?</span></li>
+</ul>
+<p class="cond">Subject left out in messages</p>
+<ul class="ex">
+<li><span class="r2">Sounds</span> good. <span class="pt">— It sounds good.</span></li>
+<li><span class="r2">Depends</span>. <span class="pt">— It depends.</span></li>
+<li><span class="r2">Love</span> it! <span class="pt">— I love it!</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Do not forget the S for he, she, it, even with names.</b><br>✓ My sister works at a hospital.<br><span class="no">✗ <s>My sister work at a hospital.</s></span></li>
+<li><b>The S appears only once.</b><br>✓ Does she work here?<br>✓ She doesn't work here.<br><span class="no">✗ <s>Does she works here?</s></span></li>
+<li><b>Do not combine To Be with another verb.</b><br>✓ I work at a bank.<br><span class="no">✗ <s>I am work at a bank.</s></span><br>✓ Do you like coffee?<br><span class="no">✗ <s>Are you like coffee?</s></span></li>
+<li><b>"Estou morando" (a permanent situation) does not become -⁠ING.</b><br>✓ I live in Curitiba. <span class="no">— I live there</span><br>I'm living in Curitiba. <span class="no">— for a while</span></li>
+<li><b>State verbs do not take -⁠ING.</b><br>✓ I want a coffee.<br><span class="no">✗ <s>I'm wanting a coffee.</s></span></li>
+<li><b>Short answers use the auxiliary.</b><br>✓ Yes, I do.<br><span class="no">✗ <s>Yes, I like.</s></span></li>
+<li><b>Never is already negative.</b><br>✓ I never eat meat.<br><span class="no">✗ <s>I don't never eat meat.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

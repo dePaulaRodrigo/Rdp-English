@@ -6,7 +6,7 @@
   --soft:#f4f1ef; --chip:#ece7e3; --field:#fbfaf9; --optline:#c9c1bb;
   --primary:#000000; --on-primary:#ffffff; --brand:#985734; --on-brand:#ffffff; --focus:#2b6a94;
   --sel:#70b3de; --sel-soft:#d4e8f5;
-  --ok:#2f6f45; --ok-soft:#e4efe6; --bad:#b42318; --bad-soft:#f7e3e0; --on-bad:#ffffff; --warn-soft:#f6ecd2;
+  --ok:#2f6f45; --ok-soft:#e4efe6; --bad:#b42318; --bad-soft:#f7e3e0; --on-bad:#ffffff; --warn-soft:#f6ecd2; --r1:#b93c0a; --r2:#0e7268; --r3:#7a35c9; --r4:#8f6400;
   --top:#000000; --on-top:#ffffff; --shadow:rgba(0,0,0,.10); --art-dim:transparent;
   --r:14px;
 }
@@ -15,7 +15,7 @@
   --soft:#272523; --chip:#2e2b29; --field:#191817; --optline:#4a4643;
   --primary:#eae5e2; --on-primary:#000000; --brand:#c98a5e; --on-brand:#000000; --focus:#70b3de;
   --sel:#70b3de; --sel-soft:#1e3442;
-  --ok:#7bc795; --ok-soft:#1c3324; --bad:#f0938a; --bad-soft:#3b1d1a; --on-bad:#000000; --warn-soft:#3a3120;
+  --ok:#7bc795; --ok-soft:#1c3324; --bad:#f0938a; --bad-soft:#3b1d1a; --on-bad:#000000; --warn-soft:#3a3120; --r1:#fb8f5a; --r2:#4fc4b5; --r3:#bf9cf5; --r4:#e8b62c;
   --top:#1f1f1f; --on-top:#eae5e2; --shadow:rgba(0,0,0,.5); --art-dim:rgba(20,19,18,.72);
 }
 *{box-sizing:border-box}
@@ -294,6 +294,41 @@ pre.prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:15p
 .prow .pt{flex:1;display:flex;flex-direction:column;min-width:0}
 .behind{margin-top:14px}
 .behind summary{cursor:pointer;font-weight:600;font-size:15px}
+
+/* Componentes das explicações (21/12/2026) */
+.expl .kit{line-height:1.6;font-size:16px}
+.expl .kit h2{margin:0 0 14px}
+.expl .kit h3{margin:40px 0 14px;padding-top:22px;border-top:1px solid var(--line)}
+.expl .kit h3:first-of-type{border-top:0;padding-top:0}
+.expl .kit p{margin:0 0 14px}
+.expl .kit>p:not(.cond):not(.gist){background:var(--chip);border-radius:10px;padding:12px 16px;margin:14px 0 18px}
+.expl .gist{font-size:18px;line-height:1.5;margin:0 0 24px;padding:14px 18px;border-left:4px solid var(--brand);background:var(--soft);border-radius:0 12px 12px 0}
+.expl .legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;font-size:15px}
+.expl .legend span{font-weight:600}
+.expl .legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:currentColor;margin-right:6px;vertical-align:1px}
+.expl .formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 22px;font-weight:600;font-size:15px}
+.expl .formula span{border:1.5px solid currentColor;border-radius:8px;padding:4px 10px;line-height:1.3}
+.expl .formula i{font-style:normal;color:var(--muted);font-weight:400}
+.expl .r1{color:var(--r1)}.expl .r2{color:var(--r2)}.expl .r3{color:var(--r3)}.expl .r4{color:var(--r4)}
+.expl .r1,.expl .r2,.expl .r3,.expl .r4{font-weight:600}
+.expl .cond{font-weight:600;margin:26px 0 8px}
+.expl ul.ex{list-style:none;margin:0 0 8px;padding:2px 0 2px 16px;border-left:2px solid var(--line)}
+.expl ul.ex li{padding:5px 0}
+.expl ul.ex ul.ex{margin:6px 0 6px 2px}
+.expl ul.ex .pt,.expl td .pt{color:var(--muted)}
+.expl td .pt{font-size:14px}
+.expl .ar{color:var(--muted);padding:0 4px}
+.expl ol.exc{margin:12px 0 18px;padding-left:22px}
+.expl ol.exc>li{padding:6px 0}
+.expl .tag{background:none;border:0;padding:0;border-radius:0;font-weight:600;font-size:13px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.expl .care{background:var(--warn-soft);border-radius:14px;padding:18px 20px;margin:24px 0}
+.expl .care h3{margin:0 0 12px;padding:0;border:0}
+.expl .care>ul{list-style:none;padding:0;margin:0}
+.expl .care>ul>li{padding:12px 0;border-top:1px solid var(--line)}
+.expl .care>ul>li:first-child{border-top:0;padding-top:4px}
+.expl .care .no{color:var(--muted)}
+.expl u.st{text-decoration-thickness:2px;text-underline-offset:3px}
+.expl .kit table{margin:12px 0 22px}
 @media (max-width:520px){.expl table{font-size:14px}.expl th,.expl td{padding:6px 7px}}
 @media (max-width:380px){.expl table{font-size:13px}.expl th,.expl td{padding:5px 5px}}
 @media (max-width:520px){.tabs{gap:4px}.tab{padding:9px 11px;font-size:15px}}

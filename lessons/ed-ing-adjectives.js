@@ -5,75 +5,467 @@ addLesson({
   tags:["-ed adjectives","-ing adjectives","bored vs boring","interested in","excited about","tired of","pronunciation of -ed","movies books music"],
   explanation:{
 pt:`
-    <h2>-ED × -ING</h2>
-    <ul>
-      <li><b>-ED</b> = como a pessoa <b>se sente</b>: I'm <b>bored</b>. (estou entediado)</li>
-      <li><b>-ING</b> = o que <b>causa</b> o sentimento: The movie is <b>boring</b>. (o filme é chato)</li>
-    </ul>
-    <p class="note">O erro clássico: <i>I'm boring</i> = eu sou chato. <i>I'm bored</i> = estou entediado. Com pessoas, -ING descreve o efeito delas nos outros: He's confusing (ele confunde os outros)<br>He's confused (ele está confuso).</p>
-    <h3>Os pares mais comuns</h3>
-    <table>
-      <tr><th>-ED (sinto)</th><th>-ING (causa)</th></tr>
-      <tr><td>bored</td><td>boring</td></tr>
-      <tr><td>interested</td><td>interesting</td></tr>
-      <tr><td>excited</td><td>exciting</td></tr>
-      <tr><td>tired<br>exhausted</td><td>tiring<br>exhausting</td></tr>
-      <tr><td>surprised<br>amazed<br>shocked</td><td>surprising<br>amazing<br>shocking</td></tr>
-      <tr><td>confused</td><td>confusing</td></tr>
-      <tr><td>embarrassed</td><td>embarrassing</td></tr>
-      <tr><td>disappointed</td><td>disappointing</td></tr>
-      <tr><td>frightened<br>terrified</td><td>frightening<br>terrifying</td></tr>
-      <tr><td>annoyed<br>worried<br>relaxed</td><td>annoying<br>worrying<br>relaxing</td></tr>
-      <tr><td>fascinated<br>amused<br>satisfied</td><td>fascinating<br>amusing<br>satisfying</td></tr>
-    </table>
-    <h3>As preposições do -ED</h3>
-    <ul>
-      <li>interested <b>in</b><br>excited <b>about</b><br>worried <b>about</b></li>
-      <li>bored <b>with</b><br>disappointed <b>with / in</b><br>surprised <b>at / by</b></li>
-      <li>tired <b>of</b> (farto de)<br>scared <b>of</b></li>
-    </ul>
-    <h3>Pronúncia do -ED</h3>
-    <ul>
-      <li>/t/: relaxed, shocked, amused (\"reláxt\")</li>
-      <li>/d/: bored, worried, annoyed</li>
-      <li>/ɪd/: interested, excited, disappointed (depois de T ou D)</li>
-    </ul>
-    <p class="note"><i>Embarrassed</i> não é \"embaraçado\" no sentido de confuso: é <b>envergonhado</b>.</p>`,
+<div class="kit">
+<h2>Adjetivos com -⁠ED e -⁠ING</h2>
+<p class="gist">-⁠ED — como a pessoa se sente.<br>-⁠ING — o que causa esse sentimento.</p>
+<div class="legend"><span class="r1">-⁠ED — quem sente</span><span class="r3">-⁠ING — o que causa</span></div>
+<div class="formula"><span>pessoa</span><i>+</i><span>be / feel / get</span><i>+</i><span class="r1">adjetivo -⁠ED</span></div>
+<div class="formula"><span>coisa ou pessoa</span><i>+</i><span>be</span><i>+</i><span class="r3">adjetivo -⁠ING</span></div>
+
+<h3>Como funciona</h3>
+<p>Os dois adjetivos vêm do mesmo verbo: <b>to bore</b> = entediar. O -⁠ED é quem recebe o efeito; o -⁠ING é quem o provoca.</p>
+<p class="cond">-⁠ED — o sentimento de quem sente</p>
+<ul class="ex">
+<li>I'm <span class="r1">bored</span>. <span class="pt">= Estou entediado.</span></li>
+<li>The students are <span class="r1">tired</span>.</li>
+</ul>
+<p class="cond">-⁠ING — a causa do sentimento</p>
+<ul class="ex">
+<li>The movie is <span class="r3">boring</span>. <span class="pt">= O filme é chato.</span></li>
+<li>The trip was <span class="r3">tiring</span>.</li>
+</ul>
+<p class="cond">Os dois na mesma frase</p>
+<ul class="ex">
+<li>The class was <span class="r3">boring</span>, so I was <span class="r1">bored</span>.</li>
+<li>The news was <span class="r3">shocking</span>. Everybody was <span class="r1">shocked</span>.</li>
+</ul>
+
+<h3>Pessoas com -⁠ING</h3>
+<p>Pessoas também causam sentimentos. Com pessoas, o -⁠ING descreve o efeito delas nos outros.</p>
+<ul class="ex">
+<li>He's <span class="r1">confused</span>. <span class="pt">= Ele está confuso.</span></li>
+<li>He's <span class="r3">confusing</span>. <span class="pt">= Ele confunde os outros.</span></li>
+</ul>
+<ul class="ex">
+<li>She's <span class="r1">interested</span>. <span class="pt">= Ela está interessada.</span></li>
+<li>She's <span class="r3">interesting</span>. <span class="pt">= Ela é interessante.</span></li>
+</ul>
+<ul class="ex">
+<li>I'm <span class="r1">bored</span>. <span class="pt">= Estou entediado.</span></li>
+<li>I'm <span class="r3">boring</span>. <span class="pt">= Eu sou chato.</span></li>
+</ul>
+<p>Coisas quase nunca levam -⁠ED, porque não sentem nada: <s>The movie was bored.</s></p>
+
+<h3>Os pares mais comuns</h3>
+<table>
+<tr><th>-⁠ED (sinto)</th><th>-⁠ING (causa)</th></tr>
+<tr><td><span class="r1">bored</span><br><span class="pt">entediado</span></td><td><span class="r3">boring</span><br><span class="pt">chato</span></td></tr>
+<tr><td><span class="r1">interested</span><br><span class="pt">interessado</span></td><td><span class="r3">interesting</span><br><span class="pt">interessante</span></td></tr>
+<tr><td><span class="r1">excited</span><br><span class="pt">animado</span></td><td><span class="r3">exciting</span><br><span class="pt">empolgante</span></td></tr>
+<tr><td><span class="r1">tired</span><br><span class="pt">cansado</span></td><td><span class="r3">tiring</span><br><span class="pt">cansativo</span></td></tr>
+<tr><td><span class="r1">exhausted</span><br><span class="pt">exausto</span></td><td><span class="r3">exhausting</span><br><span class="pt">exaustivo</span></td></tr>
+<tr><td><span class="r1">surprised</span><br><span class="pt">surpreso</span></td><td><span class="r3">surprising</span><br><span class="pt">surpreendente</span></td></tr>
+<tr><td><span class="r1">amazed</span><br><span class="pt">maravilhado</span></td><td><span class="r3">amazing</span><br><span class="pt">incrível</span></td></tr>
+<tr><td><span class="r1">shocked</span><br><span class="pt">chocado</span></td><td><span class="r3">shocking</span><br><span class="pt">chocante</span></td></tr>
+<tr><td><span class="r1">confused</span><br><span class="pt">confuso</span></td><td><span class="r3">confusing</span><br><span class="pt">que confunde</span></td></tr>
+<tr><td><span class="r1">embarrassed</span><br><span class="pt">envergonhado</span></td><td><span class="r3">embarrassing</span><br><span class="pt">constrangedor</span></td></tr>
+<tr><td><span class="r1">disappointed</span><br><span class="pt">decepcionado</span></td><td><span class="r3">disappointing</span><br><span class="pt">decepcionante</span></td></tr>
+<tr><td><span class="r1">frightened</span><br><span class="pt">assustado</span></td><td><span class="r3">frightening</span><br><span class="pt">assustador</span></td></tr>
+<tr><td><span class="r1">terrified</span><br><span class="pt">apavorado</span></td><td><span class="r3">terrifying</span><br><span class="pt">aterrorizante</span></td></tr>
+<tr><td><span class="r1">annoyed</span><br><span class="pt">irritado</span></td><td><span class="r3">annoying</span><br><span class="pt">irritante</span></td></tr>
+<tr><td><span class="r1">worried</span><br><span class="pt">preocupado</span></td><td><span class="r3">worrying</span><br><span class="pt">preocupante</span></td></tr>
+<tr><td><span class="r1">relaxed</span><br><span class="pt">relaxado</span></td><td><span class="r3">relaxing</span><br><span class="pt">relaxante</span></td></tr>
+<tr><td><span class="r1">fascinated</span><br><span class="pt">fascinado</span></td><td><span class="r3">fascinating</span><br><span class="pt">fascinante</span></td></tr>
+<tr><td><span class="r1">amused</span><br><span class="pt">achando graça</span></td><td><span class="r3">amusing</span><br><span class="pt">divertido</span></td></tr>
+<tr><td><span class="r1">satisfied</span><br><span class="pt">satisfeito</span></td><td><span class="r3">satisfying</span><br><span class="pt">satisfatório</span></td></tr>
+<tr><td><span class="r1">depressed</span><br><span class="pt">deprimido</span></td><td><span class="r3">depressing</span><br><span class="pt">deprimente</span></td></tr>
+<tr><td><span class="r1">frustrated</span><br><span class="pt">frustrado</span></td><td><span class="r3">frustrating</span><br><span class="pt">frustrante</span></td></tr>
+<tr><td><span class="r1">overwhelmed</span><br><span class="pt">sobrecarregado</span></td><td><span class="r3">overwhelming</span><br><span class="pt">avassalador</span></td></tr>
+<tr><td><span class="r1">welcomed</span><br><span class="pt">acolhido</span></td><td><span class="r3">welcoming</span><br><span class="pt">acolhedor</span></td></tr>
+</table>
+
+<h3>A ortografia</h3>
+<p class="cond">Verbo terminado em E — o E cai</p>
+<ul class="ex">
+<li>excit<s>e</s> <span class="ar">→</span> <span class="r1">excited</span>, <span class="r3">exciting</span></li>
+<li>amus<s>e</s> <span class="ar">→</span> <span class="r1">amused</span>, <span class="r3">amusing</span></li>
+</ul>
+<p class="cond">Consoante + Y — o Y vira I no -⁠ED e fica no -⁠ING</p>
+<ul class="ex">
+<li>terrif<s>y</s> <span class="ar">→</span> <span class="r1">terrified</span>, <span class="r3">terrifying</span></li>
+<li>worr<s>y</s> <span class="ar">→</span> <span class="r1">worried</span>, <span class="r3">worrying</span></li>
+</ul>
+<p class="cond">Vogal + Y — nada muda</p>
+<ul class="ex">
+<li>annoy <span class="ar">→</span> <span class="r1">annoyed</span>, <span class="r3">annoying</span></li>
+</ul>
+
+<h3>Pares que fogem da regra</h3>
+<p>Alguns sentimentos têm a causa em outra forma, sem -⁠ING.</p>
+<ul class="ex">
+<li><span class="r1">scared</span> — <span class="r3">scary</span> <span class="pt">— <s>a scaring movie</s></span></li>
+<li><span class="r1">pleased</span> — <span class="r3">pleasant</span></li>
+<li><span class="r1">impressed</span> — <span class="r3">impressive</span></li>
+<li><span class="r1">offended</span> — <span class="r3">offensive</span></li>
+<li><span class="r1">stressed</span> — <span class="r3">stressful</span></li>
+<li><span class="r1">delighted</span> — <span class="r3">delightful</span></li>
+<li><span class="r1">upset</span> — <span class="r3">upsetting</span> <span class="pt">— upset não leva -⁠ED</span></li>
+</ul>
+<ul class="ex">
+<li>I was <span class="r1">scared</span>. The movie was <span class="r3">scary</span>.</li>
+<li>We were <span class="r1">impressed</span>. Her work is <span class="r3">impressive</span>.</li>
+</ul>
+
+<h3>Com que verbos</h3>
+<p class="cond">be, feel, get, look, seem — com -⁠ED</p>
+<ul class="ex">
+<li>I feel <span class="r1">relaxed</span>.</li>
+<li>I get <span class="r1">bored</span> easily. <span class="pt">= Fico entediado fácil.</span></li>
+<li>You look <span class="r1">tired</span>.</li>
+<li>She seems <span class="r1">worried</span>.</li>
+</ul>
+<p class="cond">find + algo + -⁠ING — a opinião</p>
+<ul class="ex">
+<li>I find this book <span class="r3">fascinating</span>. <span class="pt">= Acho este livro fascinante.</span></li>
+<li>Do you find it <span class="r3">confusing</span>?</li>
+</ul>
+<p class="cond">Antes do substantivo — os dois</p>
+<ul class="ex">
+<li>a <span class="r3">boring</span> meeting</li>
+<li>an <span class="r3">exciting</span> game</li>
+<li>a <span class="r1">worried</span> mother</li>
+<li>a <span class="r1">satisfied</span> customer</li>
+</ul>
+
+<h3>As preposições do -⁠ED</h3>
+<ul class="ex">
+<li><span class="r1">interested</span> <b>in</b></li>
+<li><span class="r1">excited</span> <b>about</b></li>
+<li><span class="r1">worried</span> <b>about</b></li>
+<li><span class="r1">confused</span> <b>about</b></li>
+<li><span class="r1">bored</span> <b>with</b> <span class="pt">— bored of, informal</span></li>
+<li><span class="r1">satisfied</span> <b>with</b></li>
+<li><span class="r1">annoyed</span> <b>with</b> alguém / <b>about</b> algo</li>
+<li><span class="r1">disappointed</span> <b>with</b> algo / <b>in</b> alguém</li>
+<li><span class="r1">surprised</span> <b>at</b> / <b>by</b></li>
+<li><span class="r1">shocked</span> <b>by</b> / <b>at</b></li>
+<li><span class="r1">fascinated</span> <b>by</b></li>
+<li><span class="r1">embarrassed</span> <b>about</b> / <b>by</b></li>
+<li><span class="r1">scared</span> <b>of</b></li>
+<li><span class="r1">tired</span> <b>of</b> <span class="pt">= farto de</span></li>
+<li><span class="r1">tired</span> <b>from</b> <span class="pt">= cansado por causa de</span></li>
+</ul>
+<ul class="ex">
+<li>I'm <span class="r1">tired</span> of this job. <span class="pt">= Estou farto deste emprego.</span></li>
+<li>I'm <span class="r1">tired</span> from the trip. <span class="pt">= Estou cansado da viagem.</span></li>
+</ul>
+<p>Depois da preposição, o verbo vai para o -⁠ING.</p>
+<ul class="ex">
+<li>I'm <span class="r1">interested</span> in <b>learning</b> Japanese. <span class="pt">— <s>in learn</s></span></li>
+</ul>
+
+<h3>Intensidade</h3>
+<p class="cond">Adjetivos comuns — very, really, so, a bit</p>
+<ul class="ex">
+<li>very <span class="r1">tired</span></li>
+<li>really <span class="r3">interesting</span></li>
+<li>a bit <span class="r1">confused</span></li>
+</ul>
+<p class="cond">Adjetivos extremos — absolutely, really, totally</p>
+<ul class="ex">
+<li>absolutely <span class="r1">exhausted</span></li>
+<li>really <span class="r3">amazing</span></li>
+<li>totally <span class="r1">terrified</span></li>
+<li>absolutely <span class="r3">fascinating</span></li>
+</ul>
+<p>Exhausted, amazed, terrified, fascinated e delighted já são o grau máximo. <i>Very exhausted</i> se ouve, mas soa estranho para muitos falantes: prefira <i>absolutely</i> ou <i>really</i>.</p>
+
+<h3>A pronúncia do -⁠ED</h3>
+<p class="cond">/t/ — depois de p, k, s, sh, ch, f</p>
+<ul class="ex">
+<li>relaxed</li>
+<li>shocked</li>
+<li>stressed</li>
+</ul>
+<p class="cond">/d/ — depois de vogal e dos outros sons</p>
+<ul class="ex">
+<li>bored</li>
+<li>worried</li>
+<li>annoyed</li>
+<li>amused <span class="pt">— o S soa /z/</span></li>
+</ul>
+<p class="cond">/ɪd/ — só depois de T ou D: uma sílaba a mais</p>
+<ul class="ex">
+<li>interested</li>
+<li>excited</li>
+<li>disappointed</li>
+</ul>
+<p>Fora do T e do D, o -⁠ED não cria sílaba: <i>bored</i> tem uma sílaba só (<s>bo-red</s>).</p>
+
+<h3>-⁠ED que não vem de verbo</h3>
+<p>Alguns adjetivos em -⁠ED vêm de um substantivo e descrevem uma característica, não um sentimento. Eles não têm par em -⁠ING.</p>
+<p class="cond">número ou cor + parte do corpo + -⁠ED</p>
+<ul class="ex">
+<li>blue-eyed <span class="pt">= de olhos azuis</span></li>
+<li>long-haired <span class="pt">= de cabelo comprido</span></li>
+<li>left-handed <span class="pt">= canhoto</span></li>
+<li>four-legged <span class="pt">= de quatro patas</span></li>
+</ul>
+<p class="cond">substantivo + -⁠ED</p>
+<ul class="ex">
+<li>talented <span class="pt">= talentoso</span></li>
+<li>skilled <span class="pt">= habilidoso</span></li>
+</ul>
+<ul class="ex">
+<li>She's a talented, left-handed guitarist.</li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p class="cond">Interesting — às vezes, ironia</p>
+<ul class="ex">
+<li>"<i>Interesting…</i>", dito sem entusiasmo <span class="pt">— não concordo, mas não vou discutir</span></li>
+</ul>
+<p class="cond">So + adjetivo — ênfase</p>
+<ul class="ex">
+<li>I'm so <span class="r1">excited</span>!</li>
+<li>This is so <span class="r3">annoying</span>.</li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>I'm boring ≠ I'm bored.</b><br>✓ I'm bored. <span class="no">— estou entediado</span><br><span class="no">✗ <s>I'm boring.</s> — eu sou chato</span></li>
+<li><b>Coisas não sentem.</b><br>✓ The movie was boring.<br><span class="no">✗ <s>The movie was bored.</s></span></li>
+<li><b>"Chato" tem dois sentidos.</b><br>✓ The lecture is boring. <span class="no">— tedioso</span><br>✓ My neighbor is annoying. <span class="no">— irritante</span></li>
+<li><b>Excited = animado, sem conotação sexual.</b><br>✓ I'm so excited about the trip!</li>
+<li><b>Embarrassed não é "embaraçado" no sentido de confuso: é envergonhado.</b><br>✓ I was embarrassed. <span class="no">— fiquei com vergonha</span><br>✓ It was embarrassing. <span class="no">— foi constrangedor</span></li>
+<li><b>Scary, não scaring.</b><br>✓ a scary movie<br><span class="no">✗ <s>a scaring movie</s></span></li>
+<li><b>O -⁠ED não ganha sílaba depois de som que não seja T ou D.</b><br>✓ bored /bɔrd/<br><span class="no">✗ <s>bo-red</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>-ED × -ING</h2>
-    <ul>
-      <li><b>-ED</b> = how a person <b>feels</b>: I'm <b>bored</b>.</li>
-      <li><b>-ING</b> = what <b>causes</b> the feeling: The movie is <b>boring</b>.</li>
-    </ul>
-    <p class="note">The classic mistake: <i>I'm boring</i> = people find me dull. <i>I'm bored</i> = I feel bored. With people, -ING describes their effect on others: He's confusing (he confuses people)<br>He's confused (he doesn't understand).</p>
-    <h3>The most common pairs</h3>
-    <table>
-      <tr><th>-ED (feeling)</th><th>-ING (cause)</th></tr>
-      <tr><td>bored</td><td>boring</td></tr>
-      <tr><td>interested</td><td>interesting</td></tr>
-      <tr><td>excited</td><td>exciting</td></tr>
-      <tr><td>tired<br>exhausted</td><td>tiring<br>exhausting</td></tr>
-      <tr><td>surprised<br>amazed<br>shocked</td><td>surprising<br>amazing<br>shocking</td></tr>
-      <tr><td>confused</td><td>confusing</td></tr>
-      <tr><td>embarrassed</td><td>embarrassing</td></tr>
-      <tr><td>disappointed</td><td>disappointing</td></tr>
-      <tr><td>frightened<br>terrified</td><td>frightening<br>terrifying</td></tr>
-      <tr><td>annoyed<br>worried<br>relaxed</td><td>annoying<br>worrying<br>relaxing</td></tr>
-      <tr><td>fascinated<br>amused<br>satisfied</td><td>fascinating<br>amusing<br>satisfying</td></tr>
-    </table>
-    <h3>Prepositions after -ED</h3>
-    <ul>
-      <li>interested <b>in</b><br>excited <b>about</b><br>worried <b>about</b></li>
-      <li>bored <b>with</b><br>disappointed <b>with / in</b><br>surprised <b>at / by</b></li>
-      <li>tired <b>of</b> (fed up with)<br>scared <b>of</b></li>
-    </ul>
-    <h3>Pronouncing -ED</h3>
-    <ul>
-      <li>/t/: relaxed, shocked, amused</li>
-      <li>/d/: bored, worried, annoyed</li>
-      <li>/ɪd/: interested, excited, disappointed (after T or D)</li>
-    </ul>
-    <p class="note"><i>Embarrassed</i> means <b>envergonhado</b>, not \"embaraçado\" in the sense of confused.</p>`
+<div class="kit">
+<h2>-⁠ED and -⁠ING Adjectives</h2>
+<p class="gist">-⁠ED — how a person feels.<br>-⁠ING — what causes that feeling.</p>
+<div class="legend"><span class="r1">-⁠ED — who feels</span><span class="r3">-⁠ING — what causes it</span></div>
+<div class="formula"><span>person</span><i>+</i><span>be / feel / get</span><i>+</i><span class="r1">-⁠ED adjective</span></div>
+<div class="formula"><span>thing or person</span><i>+</i><span>be</span><i>+</i><span class="r3">-⁠ING adjective</span></div>
+
+<h3>How it works</h3>
+<p>Both adjectives come from the same verb: <b>to bore</b>. The -⁠ED form receives the effect; the -⁠ING form produces it.</p>
+<p class="cond">-⁠ED — the feeling of the person who feels it</p>
+<ul class="ex">
+<li>I'm <span class="r1">bored</span>.</li>
+<li>The students are <span class="r1">tired</span>.</li>
+</ul>
+<p class="cond">-⁠ING — the cause of the feeling</p>
+<ul class="ex">
+<li>The movie is <span class="r3">boring</span>.</li>
+<li>The trip was <span class="r3">tiring</span>.</li>
+</ul>
+<p class="cond">Both in the same sentence</p>
+<ul class="ex">
+<li>The class was <span class="r3">boring</span>, so I was <span class="r1">bored</span>.</li>
+<li>The news was <span class="r3">shocking</span>. Everybody was <span class="r1">shocked</span>.</li>
+</ul>
+
+<h3>People with -⁠ING</h3>
+<p>People cause feelings too. With people, -⁠ING describes their effect on others.</p>
+<ul class="ex">
+<li>He's <span class="r1">confused</span>. <span class="pt">— he does not understand</span></li>
+<li>He's <span class="r3">confusing</span>. <span class="pt">— others do not understand him</span></li>
+</ul>
+<ul class="ex">
+<li>She's <span class="r1">interested</span>. <span class="pt">— she wants to know more</span></li>
+<li>She's <span class="r3">interesting</span>. <span class="pt">— others want to know more about her</span></li>
+</ul>
+<ul class="ex">
+<li>I'm <span class="r1">bored</span>. <span class="pt">— I have nothing interesting to do</span></li>
+<li>I'm <span class="r3">boring</span>. <span class="pt">— other people find me dull</span></li>
+</ul>
+<p>Things almost never take -⁠ED, because they feel nothing: <s>The movie was bored.</s></p>
+
+<h3>The most common pairs</h3>
+<table>
+<tr><th>-⁠ED (I feel)</th><th>-⁠ING (it causes)</th></tr>
+<tr><td><span class="r1">bored</span></td><td><span class="r3">boring</span></td></tr>
+<tr><td><span class="r1">interested</span></td><td><span class="r3">interesting</span></td></tr>
+<tr><td><span class="r1">excited</span></td><td><span class="r3">exciting</span></td></tr>
+<tr><td><span class="r1">tired</span></td><td><span class="r3">tiring</span></td></tr>
+<tr><td><span class="r1">exhausted</span></td><td><span class="r3">exhausting</span></td></tr>
+<tr><td><span class="r1">surprised</span></td><td><span class="r3">surprising</span></td></tr>
+<tr><td><span class="r1">amazed</span></td><td><span class="r3">amazing</span></td></tr>
+<tr><td><span class="r1">shocked</span></td><td><span class="r3">shocking</span></td></tr>
+<tr><td><span class="r1">confused</span></td><td><span class="r3">confusing</span></td></tr>
+<tr><td><span class="r1">embarrassed</span></td><td><span class="r3">embarrassing</span></td></tr>
+<tr><td><span class="r1">disappointed</span></td><td><span class="r3">disappointing</span></td></tr>
+<tr><td><span class="r1">frightened</span></td><td><span class="r3">frightening</span></td></tr>
+<tr><td><span class="r1">terrified</span></td><td><span class="r3">terrifying</span></td></tr>
+<tr><td><span class="r1">annoyed</span></td><td><span class="r3">annoying</span></td></tr>
+<tr><td><span class="r1">worried</span></td><td><span class="r3">worrying</span></td></tr>
+<tr><td><span class="r1">relaxed</span></td><td><span class="r3">relaxing</span></td></tr>
+<tr><td><span class="r1">fascinated</span></td><td><span class="r3">fascinating</span></td></tr>
+<tr><td><span class="r1">amused</span></td><td><span class="r3">amusing</span></td></tr>
+<tr><td><span class="r1">satisfied</span></td><td><span class="r3">satisfying</span></td></tr>
+<tr><td><span class="r1">depressed</span></td><td><span class="r3">depressing</span></td></tr>
+<tr><td><span class="r1">frustrated</span></td><td><span class="r3">frustrating</span></td></tr>
+<tr><td><span class="r1">overwhelmed</span></td><td><span class="r3">overwhelming</span></td></tr>
+<tr><td><span class="r1">welcomed</span></td><td><span class="r3">welcoming</span></td></tr>
+</table>
+
+<h3>Spelling</h3>
+<p class="cond">Verb ending in E — the E drops</p>
+<ul class="ex">
+<li>excit<s>e</s> <span class="ar">→</span> <span class="r1">excited</span>, <span class="r3">exciting</span></li>
+<li>amus<s>e</s> <span class="ar">→</span> <span class="r1">amused</span>, <span class="r3">amusing</span></li>
+</ul>
+<p class="cond">Consonant + Y — Y becomes I in -⁠ED and stays in -⁠ING</p>
+<ul class="ex">
+<li>terrif<s>y</s> <span class="ar">→</span> <span class="r1">terrified</span>, <span class="r3">terrifying</span></li>
+<li>worr<s>y</s> <span class="ar">→</span> <span class="r1">worried</span>, <span class="r3">worrying</span></li>
+</ul>
+<p class="cond">Vowel + Y — nothing changes</p>
+<ul class="ex">
+<li>annoy <span class="ar">→</span> <span class="r1">annoyed</span>, <span class="r3">annoying</span></li>
+</ul>
+
+<h3>Pairs that break the pattern</h3>
+<p>Some feelings have their cause in another form, without -⁠ING.</p>
+<ul class="ex">
+<li><span class="r1">scared</span> — <span class="r3">scary</span> <span class="pt">— <s>a scaring movie</s></span></li>
+<li><span class="r1">pleased</span> — <span class="r3">pleasant</span></li>
+<li><span class="r1">impressed</span> — <span class="r3">impressive</span></li>
+<li><span class="r1">offended</span> — <span class="r3">offensive</span></li>
+<li><span class="r1">stressed</span> — <span class="r3">stressful</span></li>
+<li><span class="r1">delighted</span> — <span class="r3">delightful</span></li>
+<li><span class="r1">upset</span> — <span class="r3">upsetting</span> <span class="pt">— upset takes no -⁠ED</span></li>
+</ul>
+<ul class="ex">
+<li>I was <span class="r1">scared</span>. The movie was <span class="r3">scary</span>.</li>
+<li>We were <span class="r1">impressed</span>. Her work is <span class="r3">impressive</span>.</li>
+</ul>
+
+<h3>Which verbs go with them</h3>
+<p class="cond">be, feel, get, look, seem — with -⁠ED</p>
+<ul class="ex">
+<li>I feel <span class="r1">relaxed</span>.</li>
+<li>I get <span class="r1">bored</span> easily.</li>
+<li>You look <span class="r1">tired</span>.</li>
+<li>She seems <span class="r1">worried</span>.</li>
+</ul>
+<p class="cond">find + something + -⁠ING — an opinion</p>
+<ul class="ex">
+<li>I find this book <span class="r3">fascinating</span>.</li>
+<li>Do you find it <span class="r3">confusing</span>?</li>
+</ul>
+<p class="cond">Before a noun — both</p>
+<ul class="ex">
+<li>a <span class="r3">boring</span> meeting</li>
+<li>an <span class="r3">exciting</span> game</li>
+<li>a <span class="r1">worried</span> mother</li>
+<li>a <span class="r1">satisfied</span> customer</li>
+</ul>
+
+<h3>Prepositions after -⁠ED</h3>
+<ul class="ex">
+<li><span class="r1">interested</span> <b>in</b></li>
+<li><span class="r1">excited</span> <b>about</b></li>
+<li><span class="r1">worried</span> <b>about</b></li>
+<li><span class="r1">confused</span> <b>about</b></li>
+<li><span class="r1">bored</span> <b>with</b> <span class="pt">— bored of, informal</span></li>
+<li><span class="r1">satisfied</span> <b>with</b></li>
+<li><span class="r1">annoyed</span> <b>with</b> someone / <b>about</b> something</li>
+<li><span class="r1">disappointed</span> <b>with</b> something / <b>in</b> someone</li>
+<li><span class="r1">surprised</span> <b>at</b> / <b>by</b></li>
+<li><span class="r1">shocked</span> <b>by</b> / <b>at</b></li>
+<li><span class="r1">fascinated</span> <b>by</b></li>
+<li><span class="r1">embarrassed</span> <b>about</b> / <b>by</b></li>
+<li><span class="r1">scared</span> <b>of</b></li>
+<li><span class="r1">tired</span> <b>of</b> <span class="pt">— fed up with</span></li>
+<li><span class="r1">tired</span> <b>from</b> <span class="pt">— tired because of</span></li>
+</ul>
+<ul class="ex">
+<li>I'm <span class="r1">tired</span> of this job.</li>
+<li>I'm <span class="r1">tired</span> from the trip.</li>
+</ul>
+<p>After a preposition, the verb takes -⁠ING.</p>
+<ul class="ex">
+<li>I'm <span class="r1">interested</span> in <b>learning</b> Japanese. <span class="pt">— <s>in learn</s></span></li>
+</ul>
+
+<h3>Intensity</h3>
+<p class="cond">Ordinary adjectives — very, really, so, a bit</p>
+<ul class="ex">
+<li>very <span class="r1">tired</span></li>
+<li>really <span class="r3">interesting</span></li>
+<li>a bit <span class="r1">confused</span></li>
+</ul>
+<p class="cond">Extreme adjectives — absolutely, really, totally</p>
+<ul class="ex">
+<li>absolutely <span class="r1">exhausted</span></li>
+<li>really <span class="r3">amazing</span></li>
+<li>totally <span class="r1">terrified</span></li>
+<li>absolutely <span class="r3">fascinating</span></li>
+</ul>
+<p>Exhausted, amazed, terrified, fascinated and delighted are already the maximum degree. <i>Very exhausted</i> is heard, but it sounds odd to many speakers: prefer <i>absolutely</i> or <i>really</i>.</p>
+
+<h3>Pronouncing -⁠ED</h3>
+<p class="cond">/t/ — after p, k, s, sh, ch, f</p>
+<ul class="ex">
+<li>relaxed</li>
+<li>shocked</li>
+<li>stressed</li>
+</ul>
+<p class="cond">/d/ — after vowels and the other sounds</p>
+<ul class="ex">
+<li>bored</li>
+<li>worried</li>
+<li>annoyed</li>
+<li>amused <span class="pt">— the S sounds like /z/</span></li>
+</ul>
+<p class="cond">/ɪd/ — only after T or D: one extra syllable</p>
+<ul class="ex">
+<li>interested</li>
+<li>excited</li>
+<li>disappointed</li>
+</ul>
+<p>Except after T and D, -⁠ED adds no syllable: <i>bored</i> has one syllable (<s>bo-red</s>).</p>
+
+<h3>-⁠ED that does not come from a verb</h3>
+<p>Some -⁠ED adjectives come from a noun and describe a characteristic, not a feeling. They have no -⁠ING partner.</p>
+<p class="cond">number or color + body part + -⁠ED</p>
+<ul class="ex">
+<li>blue-eyed</li>
+<li>long-haired</li>
+<li>left-handed</li>
+<li>four-legged</li>
+</ul>
+<p class="cond">noun + -⁠ED</p>
+<ul class="ex">
+<li>talented</li>
+<li>skilled</li>
+</ul>
+<ul class="ex">
+<li>She's a talented, left-handed guitarist.</li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p class="cond">Interesting — sometimes ironic</p>
+<ul class="ex">
+<li>"<i>Interesting…</i>", said flatly <span class="pt">— I disagree, but I will not argue</span></li>
+</ul>
+<p class="cond">So + adjective — emphasis</p>
+<ul class="ex">
+<li>I'm so <span class="r1">excited</span>!</li>
+<li>This is so <span class="r3">annoying</span>.</li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>I'm boring ≠ I'm bored.</b><br>✓ I'm bored. <span class="no">— I feel bored</span><br><span class="no">✗ <s>I'm boring.</s> — I make others bored</span></li>
+<li><b>Things do not feel.</b><br>✓ The movie was boring.<br><span class="no">✗ <s>The movie was bored.</s></span></li>
+<li><b>"Chato" has two meanings in English.</b><br>✓ The lecture is boring. <span class="no">— tedious</span><br>✓ My neighbor is annoying. <span class="no">— irritating</span></li>
+<li><b>Excited = enthusiastic, with no sexual meaning.</b><br>✓ I'm so excited about the trip!</li>
+<li><b>Embarrassed is not "embaraçado" in the sense of confused: it means ashamed.</b><br>✓ I was embarrassed.<br>✓ It was embarrassing.</li>
+<li><b>Scary, not scaring.</b><br>✓ a scary movie<br><span class="no">✗ <s>a scaring movie</s></span></li>
+<li><b>-⁠ED adds no syllable except after T or D.</b><br>✓ bored /bɔrd/<br><span class="no">✗ <s>bo-red</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
