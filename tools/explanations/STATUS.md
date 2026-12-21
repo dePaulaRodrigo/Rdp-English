@@ -33,7 +33,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 68B | `participle-clauses` — Participle Clauses | B2 | feito (7c9cf4f) | feito |
 | 69 | `conjunctions` — Linking Words: Contrast and Addition | B2 | feito (97d5120) | feito |
 | 70 | `purpose-cause-result` — Purpose, Cause and Result | B2 | feito (e94857e) | feito |
-| 72 | `reported-questions` — Reported and Indirect Questions | B2 | em andamento (2026-12-21 20:03 UTC) | — |
+| 72 | `reported-questions` — Reported and Indirect Questions | B2 | feito (5ecfd59) | feito |
 | 75 | `one-word-or-two` — One Word or Two? | B2 | em andamento (2026-12-21 20:03 UTC) | — |
 | 9 | `reflexives` — Reflexive and Possessive Pronouns | B1 | em andamento (2026-12-21 20:03 UTC) | — |
 | 15 | `exist-be-a-thing` — Exist × There Be × Be a Thing | B1 | em andamento (2026-12-21 20:03 UTC) | — |
