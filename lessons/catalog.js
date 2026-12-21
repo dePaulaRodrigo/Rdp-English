@@ -482,7 +482,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"cleft-sentences","title":"Cleft Sentences and Emphasis","area":"Inglês Cotidiano","icon":"🔦","color":"#f2ece4","level":"C1","part":14,"order":74.1,"tags":["cleft sentences","it was … who","what I need is","all I want is","emphatic do","the reason why","memorable stories"],"kw":[],"v":"d984040b","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"cleft-sentences","title":"Cleft Sentences and Emphasis","area":"Inglês Cotidiano","icon":"🔦","color":"#f2ece4","level":"C1","part":14,"order":74.1,"tags":["cleft sentences","it was … who","what I need is","all I want is","emphatic do","the reason why","memorable stories"],"kw":["It-cleft — It is / It was… that","A concordância no it-cleft","Wh-cleft — What… is","Outras molduras","DO enfático","Outras formas de dar ênfase","Na fala do dia a dia","Agreement in the it-cleft","Other frames","Emphatic DO","Other ways to add emphasis","In everyday speech"],"v":"f06e00d5","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
