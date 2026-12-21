@@ -36,7 +36,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 72 | `reported-questions` — Reported and Indirect Questions | B2 | feito (5ecfd59) | feito |
 | 75 | `one-word-or-two` — One Word or Two? | B2 | feito (1c2c2cb) | feito |
 | 9 | `reflexives` — Reflexive and Possessive Pronouns | B1 | feito (d5a0e9f) | feito |
-| 15 | `exist-be-a-thing` — Exist × There Be × Be a Thing | B1 | em andamento (2026-12-21 20:03 UTC) | — |
+| 15 | `exist-be-a-thing` — Exist × There Be × Be a Thing | B1 | feito (1c33955) | feito |
 | 24 | `past-perfect` — Past Perfect | B1 | — | — |
 | 27 | `present-perfect-continuous` — Present Perfect Continuous | B1 | — | — |
 | 30 | `future-continuous` — Future Continuous and Future Perfect | B1 | — | — |
