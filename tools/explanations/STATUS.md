@@ -15,7 +15,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 74 | `inversion` — Inversion for Emphasis | C1 | feito (04415a3) | feito |
 | 74A | `cleft-sentences` — Cleft Sentences and Emphasis | C1 | feito (97beaaa) | feito |
 | C1–C2 | `collocations` — Collocations | C1 | feito (ecf8ea5) | feito |
-| C1–C2 | `register` — Register: Informal, Neutral and Formal | C1 | — | — |
+| C1–C2 | `register` — Register: Informal, Neutral and Formal | C1 | feito (5c311ab) | feito |
 | C1–C2 | `near-synonyms` — Near-Synonyms and Connotation | C2 | — | — |
 | C1–C2 | `false-friends` — Advanced False Friends and Portuguese Patterns | C1 | — | — |
 | C1–C2 | `discourse-markers` — Linking Words and Hedging | C1 | — | — |
