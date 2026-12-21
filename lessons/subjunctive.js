@@ -5,63 +5,303 @@ addLesson({
   tags:["subjunctive","suggest that","insist that","it is essential that","formal English","rules and recommendations"],
   explanation:{
 pt:`
-    <h2>O subjuntivo</h2>
-    <h3>Quando usar</h3>
-    <p>Depois de verbos e expressões de <b>sugestão, exigência ou necessidade</b>, o inglês formal usa o subjuntivo: o verbo na <b>forma base</b>, igual para todas as pessoas. É o mesmo lugar em que o português usa o presente do subjuntivo (\"sugiro que ele <i>vá</i>\").</p>
-    <ul>
-      <li>The doctor <b>suggested that</b> he <b>rest</b> for a week. (que ele descansasse)</li>
-      <li>It's <b>essential that</b> every passenger <b>be</b> on board by 9:40.</li>
-      <li>The judge <b>insisted that</b> the witness <b>answer</b> the question.</li>
-    </ul>
-    <p>Verbos: <i>suggest, recommend, insist, demand, request, propose, ask, require, urge</i>.<br>Expressões: <i>it is essential / important / vital / necessary / crucial that</i>.</p>
-    <h3>A forma</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>I suggest that my brother <b>take</b> the job.</td></tr>
-      <tr><td>Negativa</td><td>I suggest that my brother <b>not take</b> the job.</td></tr>
-      <tr><td>Com To Be</td><td>It's important that my brother <b>be</b> there. / <b>not be</b> late.</td></tr>
-      <tr><td>Passiva</td><td>They demanded that the contract <b>be signed</b> today.</td></tr>
-    </table>
-    <p>O tempo da frase principal não muda o subjuntivo: We <b>insisted</b> that he <b>leave</b>. (não <i>left</i>)</p>
-    <p>No inglês britânico, é comum usar <i>should</i>: I suggest that he <b>should take</b> the job. No americano formal, a forma base é o padrão.</p>
-    <h3>Expressões fixas</h3>
-    <p>O subjuntivo sobrevive em fórmulas antigas: <b>God bless</b> you. <b>Long live</b> the King. <b>So be it.</b> <b>Be that as it may</b> (seja como for). <b>Come what may</b> (aconteça o que acontecer). <b>If need be</b> (se for preciso).</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Sem o S da terceira pessoa</b>: It's vital that she <b>arrive</b> early. (<s>that she arrives</s>, no registro formal americano)</li>
-      <li><b>A negativa é NOT + verbo</b>, sem DO: I recommend that he <b>not sign</b> it. (<s>that he doesn't sign</s>)</li>
-      <li><b>SUGGEST e RECOMMEND não levam pessoa + TO</b>: I suggest <b>that you call</b> her. (<s>I suggest you to call her</s>) Também serve <i>I suggest calling her.</i></li>
-      <li><b>O verbo não vai para o passado</b>: She asked that we <b>be</b> quiet. (<s>that we were quiet</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>O subjuntivo</h2>
+<p class="gist">Depois de sugestão, exigência ou necessidade, o inglês formal usa o verbo na forma base, igual para todas as pessoas.</p>
+<div class="legend"><span class="r1">gatilho</span><span class="r2">verbo no subjuntivo</span></div>
+<div class="formula"><span class="r1">suggest / demand / essential…</span><i>+</i><span>that</span><i>+</i><span>sujeito</span><i>+</i><span class="r2">forma base</span></div>
+
+<h3>Quando usar</h3>
+<p>É o mesmo lugar em que o português usa o presente do subjuntivo: "sugiro que ele <i>vá</i>", "é essencial que todos <i>estejam</i>".</p>
+<p class="cond">Verbos de sugestão e exigência</p>
+<table>
+<tr><td>suggest</td><td>recommend</td><td>propose</td></tr>
+<tr><td>insist</td><td>demand</td><td>request</td></tr>
+<tr><td>ask</td><td>require</td><td>urge</td></tr>
+<tr><td>order</td><td>advise</td><td>move <span class="pt">(em reunião)</span></td></tr>
+</table>
+<ul class="ex">
+<li>The doctor <span class="r1">suggested</span> that he <span class="r2">rest</span> for a week.</li>
+<li>The judge <span class="r1">insisted</span> that the witness <span class="r2">answer</span> the question.</li>
+<li>I <span class="r1">move</span> that the meeting <span class="r2">be</span> adjourned. <span class="pt">= proponho que a reunião seja encerrada</span></li>
+</ul>
+<p class="cond">It is + adjetivo + that</p>
+<table>
+<tr><td>essential</td><td>important</td><td>vital</td></tr>
+<tr><td>necessary</td><td>crucial</td><td>imperative</td></tr>
+<tr><td>advisable</td><td>desirable</td><td>urgent</td></tr>
+</table>
+<ul class="ex">
+<li>It's <span class="r1">essential</span> that every passenger <span class="r2">be</span> on board by 9:40.</li>
+<li>It's <span class="r1">imperative</span> that the patient <span class="r2">not eat</span> before the surgery.</li>
+</ul>
+<p class="cond">Substantivo + that</p>
+<ul class="ex">
+<li>the <span class="r1">suggestion</span> that</li>
+<li>the <span class="r1">recommendation</span> that</li>
+<li>the <span class="r1">requirement</span> that</li>
+<li>the <span class="r1">insistence</span> that</li>
+</ul>
+<ul class="ex">
+<li>We followed his <span class="r1">recommendation</span> that the company <span class="r2">hire</span> more staff.</li>
+</ul>
+
+<h3>A forma</h3>
+<p class="cond">Afirmativa — forma base, sem S</p>
+<ul class="ex">
+<li>I suggest that my brother <span class="r2">take</span> the job.</li>
+</ul>
+<p class="cond">Negativa — NOT antes do verbo, sem DO</p>
+<ul class="ex">
+<li>I suggest that my brother <span class="r2">not take</span> the job.</li>
+</ul>
+<p class="cond">To Be — be para todas as pessoas</p>
+<ul class="ex">
+<li>It's important that my brother <span class="r2">be</span> there.</li>
+<li>It's important that you <span class="r2">not be</span> late.</li>
+</ul>
+<p class="cond">Passiva — be + particípio</p>
+<ul class="ex">
+<li>They demanded that the contract <span class="r2">be signed</span> today.</li>
+</ul>
+<p class="cond">O tempo da frase principal não muda o subjuntivo</p>
+<ul class="ex">
+<li>We <span class="r1">insist</span> that he <span class="r2">leave</span>.</li>
+<li>We <span class="r1">insisted</span> that he <span class="r2">leave</span>. <span class="pt">— <s>left</s></span></li>
+</ul>
+<p class="cond">O that pode cair</p>
+<ul class="ex">
+<li>I suggest that you <span class="r2">call</span> her. <span class="ar">→</span> I suggest you <span class="r2">call</span> her.</li>
+</ul>
+
+<h3>Outras formas de dizer o mesmo</h3>
+<p class="cond">should + verbo — comum no inglês britânico</p>
+<ul class="ex">
+<li>I suggest that he <span class="r2">should take</span> the job.</li>
+</ul>
+<p class="cond">Indicativo — na fala informal</p>
+<ul class="ex">
+<li>I suggest that he <span class="r2">takes</span> the job. <span class="pt">— comum no Reino Unido e na fala; evite no texto formal americano</span></li>
+</ul>
+<p class="cond">suggest + -⁠ING, recommend + -⁠ING — sem sujeito</p>
+<ul class="ex">
+<li>I suggest <span class="r2">calling</span> her.</li>
+<li>I recommend <span class="r2">booking</span> in advance.</li>
+</ul>
+
+<h3>O subjuntivo com WERE</h3>
+<p>Uma segunda forma do subjuntivo: <b>were</b> para todas as pessoas, em situações irreais ou imaginárias.</p>
+<p class="cond">if — condição irreal</p>
+<ul class="ex">
+<li>If I <span class="r2">were</span> you, I'd accept.</li>
+<li>If she <span class="r2">were</span> here, she would know what to do.</li>
+</ul>
+<p class="cond">wish e if only</p>
+<ul class="ex">
+<li>I wish it <span class="r2">were</span> Friday.</li>
+<li>If only he <span class="r2">were</span> more patient.</li>
+</ul>
+<p class="cond">as if e as though</p>
+<ul class="ex">
+<li>He talks as if he <span class="r2">were</span> the boss.</li>
+</ul>
+<p class="cond">suppose e imagine</p>
+<ul class="ex">
+<li>Suppose he <span class="r2">were</span> wrong. What then?</li>
+</ul>
+<p class="cond">Inversão, na escrita formal</p>
+<ul class="ex">
+<li>If I were in your position… <span class="ar">→</span> <span class="r2">Were</span> I in your position, I would wait.</li>
+</ul>
+<p>Na fala informal, <i>was</i> aparece no lugar de <i>were</i>: <i>If I was you…</i> É comum, mas <i>were</i> é o padrão. A expressão fixa <b>If I were you</b> quase sempre mantém o <i>were</i>.</p>
+
+<h3>Expressões fixas</h3>
+<p>O subjuntivo sobrevive em fórmulas antigas. Não se analisam: aprendem-se inteiras.</p>
+<ul class="ex">
+<li><b>God bless</b> you. <span class="pt">= Deus te abençoe.</span></li>
+<li><b>Long live</b> the King. <span class="pt">= Vida longa ao rei.</span></li>
+<li><b>God save</b> the King.</li>
+<li><b>So be it.</b> <span class="pt">= Que assim seja.</span></li>
+<li><b>Be that as it may</b>, … <span class="pt">= Seja como for, …</span></li>
+<li><b>Come what may</b>, … <span class="pt">= Aconteça o que acontecer, …</span></li>
+<li><b>If need be</b>, … <span class="pt">= Se for preciso, …</span></li>
+<li><b>Suffice it to say</b> that… <span class="pt">= Basta dizer que…</span></li>
+<li><b>Heaven forbid</b>! <span class="pt">= Deus me livre!</span></li>
+<li><b>Far be it from me</b> to criticize, but… <span class="pt">= Longe de mim criticar, mas…</span></li>
+<li><b>As it were</b> <span class="pt">≃ por assim dizer</span></li>
+<li><b>Come</b> Monday, we'll know. <span class="pt">= Quando chegar a segunda, saberemos.</span></li>
+</ul>
+<p class="cond">be X or Y — whether it be, be they</p>
+<ul class="ex">
+<li>Every student, <b>whether it be</b> a child or an adult, needs practice.</li>
+<li>All visitors, <b>be they</b> tourists or residents, must show ID.</li>
+</ul>
+<p class="cond">lest — muito formal ou literário</p>
+<ul class="ex">
+<li>Write it down, lest you <span class="r2">forget</span>. <span class="pt">= para que você não esqueça</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Sem o S da terceira pessoa.</b><br>✓ It's vital that she arrive early.<br><span class="no">✗ <s>It's vital that she arrives early.</s> — no registro formal americano</span></li>
+<li><b>A negativa é NOT + verbo, sem DO.</b><br>✓ I recommend that he not sign it.<br><span class="no">✗ <s>I recommend that he doesn't sign it.</s></span></li>
+<li><b>suggest e recommend não levam pessoa + TO.</b><br>✓ I suggest that you call her.<br>✓ I suggest calling her.<br><span class="no">✗ <s>I suggest you to call her.</s></span></li>
+<li><b>O verbo não vai para o passado.</b><br>✓ She asked that we be quiet.<br><span class="no">✗ <s>She asked that we were quiet.</s></span></li>
+<li><b>Na negativa, NOT vem antes do verbo, não depois.</b><br>✓ that he not be late<br><span class="no">✗ <s>that he be not late</s> — arcaico</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>The Subjunctive</h2>
-    <h3>When to use it</h3>
-    <p>After verbs and expressions of <b>suggestion, demand or necessity</b>, formal English uses the subjunctive: the verb in the <b>base form</b>, the same for every person.</p>
-    <ul>
-      <li>The doctor <b>suggested that</b> he <b>rest</b> for a week.</li>
-      <li>It's <b>essential that</b> every passenger <b>be</b> on board by 9:40.</li>
-      <li>The judge <b>insisted that</b> the witness <b>answer</b> the question.</li>
-    </ul>
-    <p>Verbs: <i>suggest, recommend, insist, demand, request, propose, ask, require, urge</i>.<br>Expressions: <i>it is essential / important / vital / necessary / crucial that</i>.</p>
-    <h3>The form</h3>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>I suggest that my brother <b>take</b> the job.</td></tr>
-      <tr><td>Negative</td><td>I suggest that my brother <b>not take</b> the job.</td></tr>
-      <tr><td>With To Be</td><td>It's important that my brother <b>be</b> there. / <b>not be</b> late.</td></tr>
-      <tr><td>Passive</td><td>They demanded that the contract <b>be signed</b> today.</td></tr>
-    </table>
-    <p>The tense of the main clause doesn't change the subjunctive: We <b>insisted</b> that he <b>leave</b>. (not <i>left</i>)</p>
-    <p>In British English, <i>should</i> is common: I suggest that he <b>should take</b> the job. In formal American English, the base form is standard.</p>
-    <h3>Fixed expressions</h3>
-    <p>The subjunctive survives in old formulas: <b>God bless</b> you. <b>Long live</b> the King. <b>So be it.</b> <b>Be that as it may.</b> <b>Come what may.</b> <b>If need be.</b></p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>No third-person S</b>: It's vital that she <b>arrive</b> early. (<s>that she arrives</s>, in formal American English)</li>
-      <li><b>The negative is NOT + verb</b>, with no DO: I recommend that he <b>not sign</b> it. (<s>that he doesn't sign</s>)</li>
-      <li><b>SUGGEST and RECOMMEND don't take person + TO</b>: I suggest <b>that you call</b> her. (<s>I suggest you to call her</s>) Also possible: <i>I suggest calling her.</i></li>
-      <li><b>The verb doesn't go into the past</b>: She asked that we <b>be</b> quiet. (<s>that we were quiet</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>The Subjunctive</h2>
+<p class="gist">After suggestions, demands and necessity, formal English uses the verb in its base form, the same for every person.</p>
+<div class="legend"><span class="r1">trigger</span><span class="r2">subjunctive verb</span></div>
+<div class="formula"><span class="r1">suggest / demand / essential…</span><i>+</i><span>that</span><i>+</i><span>subject</span><i>+</i><span class="r2">base form</span></div>
+
+<h3>When to use it</h3>
+<p>It appears where Portuguese uses the present subjunctive: "sugiro que ele <i>vá</i>", "é essencial que todos <i>estejam</i>".</p>
+<p class="cond">Verbs of suggestion and demand</p>
+<table>
+<tr><td>suggest</td><td>recommend</td><td>propose</td></tr>
+<tr><td>insist</td><td>demand</td><td>request</td></tr>
+<tr><td>ask</td><td>require</td><td>urge</td></tr>
+<tr><td>order</td><td>advise</td><td>move <span class="pt">(in a meeting)</span></td></tr>
+</table>
+<ul class="ex">
+<li>The doctor <span class="r1">suggested</span> that he <span class="r2">rest</span> for a week.</li>
+<li>The judge <span class="r1">insisted</span> that the witness <span class="r2">answer</span> the question.</li>
+<li>I <span class="r1">move</span> that the meeting <span class="r2">be</span> adjourned.</li>
+</ul>
+<p class="cond">It is + adjective + that</p>
+<table>
+<tr><td>essential</td><td>important</td><td>vital</td></tr>
+<tr><td>necessary</td><td>crucial</td><td>imperative</td></tr>
+<tr><td>advisable</td><td>desirable</td><td>urgent</td></tr>
+</table>
+<ul class="ex">
+<li>It's <span class="r1">essential</span> that every passenger <span class="r2">be</span> on board by 9:40.</li>
+<li>It's <span class="r1">imperative</span> that the patient <span class="r2">not eat</span> before the surgery.</li>
+</ul>
+<p class="cond">Noun + that</p>
+<ul class="ex">
+<li>the <span class="r1">suggestion</span> that</li>
+<li>the <span class="r1">recommendation</span> that</li>
+<li>the <span class="r1">requirement</span> that</li>
+<li>the <span class="r1">insistence</span> that</li>
+</ul>
+<ul class="ex">
+<li>We followed his <span class="r1">recommendation</span> that the company <span class="r2">hire</span> more staff.</li>
+</ul>
+
+<h3>Form</h3>
+<p class="cond">Affirmative — base form, no S</p>
+<ul class="ex">
+<li>I suggest that my brother <span class="r2">take</span> the job.</li>
+</ul>
+<p class="cond">Negative — NOT before the verb, no DO</p>
+<ul class="ex">
+<li>I suggest that my brother <span class="r2">not take</span> the job.</li>
+</ul>
+<p class="cond">To Be — be for every person</p>
+<ul class="ex">
+<li>It's important that my brother <span class="r2">be</span> there.</li>
+<li>It's important that you <span class="r2">not be</span> late.</li>
+</ul>
+<p class="cond">Passive — be + past participle</p>
+<ul class="ex">
+<li>They demanded that the contract <span class="r2">be signed</span> today.</li>
+</ul>
+<p class="cond">The tense of the main clause does not change the subjunctive</p>
+<ul class="ex">
+<li>We <span class="r1">insist</span> that he <span class="r2">leave</span>.</li>
+<li>We <span class="r1">insisted</span> that he <span class="r2">leave</span>. <span class="pt">— <s>left</s></span></li>
+</ul>
+<p class="cond">That can be dropped</p>
+<ul class="ex">
+<li>I suggest that you <span class="r2">call</span> her. <span class="ar">→</span> I suggest you <span class="r2">call</span> her.</li>
+</ul>
+
+<h3>Other ways to say the same</h3>
+<p class="cond">should + verb — common in British English</p>
+<ul class="ex">
+<li>I suggest that he <span class="r2">should take</span> the job.</li>
+</ul>
+<p class="cond">Indicative — in informal speech</p>
+<ul class="ex">
+<li>I suggest that he <span class="r2">takes</span> the job. <span class="pt">— common in the UK and in speech; avoid it in formal American writing</span></li>
+</ul>
+<p class="cond">suggest + -⁠ING, recommend + -⁠ING — no subject</p>
+<ul class="ex">
+<li>I suggest <span class="r2">calling</span> her.</li>
+<li>I recommend <span class="r2">booking</span> in advance.</li>
+</ul>
+
+<h3>The subjunctive with WERE</h3>
+<p>A second form of the subjunctive: <b>were</b> for every person, in unreal or imaginary situations.</p>
+<p class="cond">if — an unreal condition</p>
+<ul class="ex">
+<li>If I <span class="r2">were</span> you, I'd accept.</li>
+<li>If she <span class="r2">were</span> here, she would know what to do.</li>
+</ul>
+<p class="cond">wish and if only</p>
+<ul class="ex">
+<li>I wish it <span class="r2">were</span> Friday.</li>
+<li>If only he <span class="r2">were</span> more patient.</li>
+</ul>
+<p class="cond">as if and as though</p>
+<ul class="ex">
+<li>He talks as if he <span class="r2">were</span> the boss.</li>
+</ul>
+<p class="cond">suppose and imagine</p>
+<ul class="ex">
+<li>Suppose he <span class="r2">were</span> wrong. What then?</li>
+</ul>
+<p class="cond">Inversion, in formal writing</p>
+<ul class="ex">
+<li>If I were in your position… <span class="ar">→</span> <span class="r2">Were</span> I in your position, I would wait.</li>
+</ul>
+<p>In informal speech, <i>was</i> replaces <i>were</i>: <i>If I was you…</i> It is common, but <i>were</i> is the standard. The fixed expression <b>If I were you</b> almost always keeps <i>were</i>.</p>
+
+<h3>Fixed expressions</h3>
+<p>The subjunctive survives in old formulas. Do not analyze them: learn them whole.</p>
+<ul class="ex">
+<li><b>God bless</b> you.</li>
+<li><b>Long live</b> the King.</li>
+<li><b>God save</b> the King.</li>
+<li><b>So be it.</b></li>
+<li><b>Be that as it may</b>, … <span class="pt">— however that may be</span></li>
+<li><b>Come what may</b>, … <span class="pt">— whatever happens</span></li>
+<li><b>If need be</b>, … <span class="pt">— if necessary</span></li>
+<li><b>Suffice it to say</b> that… <span class="pt">— it is enough to say that</span></li>
+<li><b>Heaven forbid</b>!</li>
+<li><b>Far be it from me</b> to criticize, but…</li>
+<li><b>As it were</b> <span class="pt">— so to speak</span></li>
+<li><b>Come</b> Monday, we'll know. <span class="pt">— when Monday comes</span></li>
+</ul>
+<p class="cond">be X or Y — whether it be, be they</p>
+<ul class="ex">
+<li>Every student, <b>whether it be</b> a child or an adult, needs practice.</li>
+<li>All visitors, <b>be they</b> tourists or residents, must show ID.</li>
+</ul>
+<p class="cond">lest — very formal or literary</p>
+<ul class="ex">
+<li>Write it down, lest you <span class="r2">forget</span>. <span class="pt">— so that you do not forget</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>No third-person S.</b><br>✓ It's vital that she arrive early.<br><span class="no">✗ <s>It's vital that she arrives early.</s> — in formal American English</span></li>
+<li><b>The negative is NOT + verb, with no DO.</b><br>✓ I recommend that he not sign it.<br><span class="no">✗ <s>I recommend that he doesn't sign it.</s></span></li>
+<li><b>suggest and recommend do not take person + TO.</b><br>✓ I suggest that you call her.<br>✓ I suggest calling her.<br><span class="no">✗ <s>I suggest you to call her.</s></span></li>
+<li><b>The verb does not go into the past.</b><br>✓ She asked that we be quiet.<br><span class="no">✗ <s>She asked that we were quiet.</s></span></li>
+<li><b>NOT comes before the verb, not after.</b><br>✓ that he not be late<br><span class="no">✗ <s>that he be not late</s> — archaic</span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", title:"Multiple choice — the subjunctive", type:"mc",
