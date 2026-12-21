@@ -5,67 +5,521 @@ addLesson({
   tags:["inversion","never have I","rarely do I","not only did","no sooner had","little did I know","had I known","were I you","should you need","here comes","memorable stories"],
   explanation:{
 pt:`
-    <h2>Inversão: dar ênfase</h2>
-    <p>Em registro formal ou para dar ênfase, algumas expressões negativas ou restritivas vão para o começo, e a frase inverte como uma pergunta: <b>expressão + auxiliar + sujeito + verbo</b>.</p>
-    <ul>
-      <li><b>Never have I seen</b> such a beautiful place.</li>
-      <li><b>Rarely do I</b> eat meat. (sem auxiliar → entra DO / DOES / DID)</li>
-      <li><b>Not only did he</b> lie, but he also stole the money.</li>
-      <li><b>No sooner had I</b> arrived than it started raining.</li>
-      <li><b>Only then did I</b> understand.</li>
-    </ul>
-    <h3>Mais expressões</h3>
-    <table>
-      <tr><th>Expressão</th><th>Exemplo</th></tr>
-      <tr><td>Seldom</td><td>Seldom have I been so tired.</td></tr>
-      <tr><td>Hardly … when</td><td>Hardly had I sat down when the phone rang.</td></tr>
-      <tr><td>Under no circumstances</td><td>Under no circumstances should you open this door.</td></tr>
-      <tr><td>Little</td><td>Little did I know that she was my cousin.</td></tr>
-      <tr><td>Not until</td><td>Not until I moved abroad did I value my family.</td></tr>
-      <tr><td>Only when / Only after</td><td>Only when I saw the bill did I understand.</td></tr>
-    </table>
-    <h3>Nas condicionais (sem IF)</h3>
-    <ul>
-      <li>Primeira: <b>Should you need</b> help, call me. (= If you need)</li>
-      <li>Segunda: <b>Were I</b> you, I'd think twice. (= If I were)</li>
-      <li>Terceira: <b>Had I known</b>, I would have helped. (= If I had known)</li>
-    </ul>
-    <h3>SO e SUCH no começo</h3>
-    <p><b>So beautiful was</b> the view that we stayed for hours.<br><b>Such was</b> the noise that nobody could sleep.</p>
-    <h3>Inversão de lugar (fala, sem DO)</h3>
-    <p><b>Here comes</b> the bus!<br><b>There goes</b> my money.<br>Com pronome, não inverte: Here <b>it comes</b>.</p>
-    <p class="note">Little did Columbus know, in 1492, that he had reached a continent unknown to Europeans.</p>`,
+<div class="kit">
+<h2>Inversão para dar ênfase</h2>
+<p class="gist">Uma expressão negativa ou restritiva vai para o começo da frase, e o resto segue a ordem da pergunta: auxiliar antes do sujeito.</p>
+<div class="legend"><span class="r1">expressão que inverte</span><span class="r4">auxiliar ou be</span><span class="r3">sujeito</span></div>
+<div class="formula"><span class="r1">expressão</span><i>+</i><span class="r4">auxiliar</span><i>+</i><span class="r3">sujeito</span><i>+</i><span>verbo principal</span></div>
+
+<h3>Como funciona</h3>
+<p>É a mesma ordem da pergunta: <i>Have you seen…?</i> A diferença é que a frase não pergunta nada; a inversão só dá peso à expressão do começo. O português não faz isso: "Nunca vi nada igual" mantém a ordem normal.</p>
+<p class="cond">Ordem normal e ordem invertida</p>
+<ul class="ex">
+<li>I have never seen such a beautiful place.<ul class="ex"><li><span class="r1">Never</span> <span class="r4">have</span> <span class="r3">I</span> seen such a beautiful place.</li></ul></li>
+<li>She is rarely late.<ul class="ex"><li><span class="r1">Rarely</span> <span class="r4">is</span> <span class="r3">she</span> late.</li></ul></li>
+<li>You should not open this door under any circumstances.<ul class="ex"><li><span class="r1">Under no circumstances</span> <span class="r4">should</span> <span class="r3">you</span> open this door.</li></ul></li>
+</ul>
+<p class="cond">Sem auxiliar na frase — entra DO, DOES ou DID</p>
+<ul class="ex">
+<li>I rarely eat meat. <span class="ar">→</span> <span class="r1">Rarely</span> <span class="r4">do</span> <span class="r3">I</span> eat meat.</li>
+<li>He seldom calls. <span class="ar">→</span> <span class="r1">Seldom</span> <span class="r4">does</span> <span class="r3">he</span> call.</li>
+<li>I understood only then. <span class="ar">→</span> <span class="r1">Only then</span> <span class="r4">did</span> <span class="r3">I</span> understand.</li>
+</ul>
+<p>Com DO, DOES e DID, o verbo principal volta à forma base, como na pergunta: <s>did I understood</s>.</p>
+<p class="cond">Com o To Be — o próprio be inverte</p>
+<ul class="ex">
+<li><span class="r1">Never</span> <span class="r4">was</span> <span class="r3">she</span> so happy.</li>
+<li><span class="r1">Not only</span> <span class="r4">is</span> <span class="r3">the hotel</span> cheap, but it is also central.</li>
+</ul>
+
+<h3>Expressões de frequência e tempo</h3>
+<p class="cond">never, never before, never again — nunca</p>
+<ul class="ex">
+<li><span class="r1">Never</span> <span class="r4">have</span> <span class="r3">I</span> heard such nonsense.</li>
+<li><span class="r1">Never before</span> <span class="r4">had</span> <span class="r3">the town</span> seen so much rain.</li>
+<li><span class="r1">Never again</span> <span class="r4">will</span> <span class="r3">I</span> trust him. <span class="pt">= Nunca mais vou confiar nele.</span></li>
+</ul>
+<p class="cond">rarely, seldom — raramente</p>
+<ul class="ex">
+<li><span class="r1">Seldom</span> <span class="r4">have</span> <span class="r3">I</span> been so tired.</li>
+<li><span class="r1">Rarely</span> <span class="r4">does</span> <span class="r3">the bus</span> arrive on time.</li>
+</ul>
+<p class="cond">not once, at no time — nem uma vez, em momento algum</p>
+<ul class="ex">
+<li><span class="r1">Not once</span> <span class="r4">did</span> <span class="r3">he</span> say thank you.</li>
+<li><span class="r1">At no time</span> <span class="r4">did</span> <span class="r3">I</span> say that.</li>
+</ul>
+<p class="cond">no longer — não mais</p>
+<ul class="ex">
+<li><span class="r1">No longer</span> <span class="r4">do</span> <span class="r3">we</span> accept checks.</li>
+</ul>
+<p class="cond">not since — desde… não</p>
+<ul class="ex">
+<li><span class="r1">Not since</span> college <span class="r4">have</span> <span class="r3">I</span> had so much fun.</li>
+</ul>
+
+<h3>Uma coisa logo depois da outra</h3>
+<p>As duas estruturas dizem "mal…, e já…". Usam o past perfect na primeira parte e o past simple na segunda.</p>
+<p class="cond">No sooner… than</p>
+<ul class="ex">
+<li><span class="r1">No sooner</span> <span class="r4">had</span> <span class="r3">I</span> arrived than it started raining. <span class="pt">= Mal cheguei, começou a chover.</span></li>
+</ul>
+<p class="cond">Hardly, scarcely, barely… when ou before</p>
+<ul class="ex">
+<li><span class="r1">Hardly</span> <span class="r4">had</span> <span class="r3">I</span> sat down when the phone rang.</li>
+<li><span class="r1">Scarcely</span> <span class="r4">had</span> <span class="r3">the show</span> begun before the lights went out.</li>
+<li><span class="r1">Barely</span> <span class="r4">had</span> <span class="r3">we</span> left when it started to snow.</li>
+</ul>
+<p>As duplas são fixas: <b>no sooner… than</b>; <b>hardly… when</b> (ou <i>before</i>). Não as misture: <s>No sooner had I arrived when…</s></p>
+
+<h3>Expressões com ONLY</h3>
+<p class="cond">only then, only later, only recently</p>
+<ul class="ex">
+<li><span class="r1">Only then</span> <span class="r4">did</span> <span class="r3">I</span> realize my mistake.</li>
+<li><span class="r1">Only recently</span> <span class="r4">have</span> <span class="r3">scientists</span> begun to understand sleep.</li>
+</ul>
+<p class="cond">only when, only after, only if — a inversão vai na segunda oração</p>
+<ul class="ex">
+<li><span class="r1">Only when</span> I saw the bill <span class="r4">did</span> <span class="r3">I</span> understand.</li>
+<li><span class="r1">Only after</span> the meeting <span class="r4">did</span> <span class="r3">she</span> tell us the truth.</li>
+<li><span class="r1">Only if</span> you agree <span class="r4">will</span> <span class="r3">we</span> continue.</li>
+</ul>
+<p class="cond">only by + -⁠ING, only in + lugar ou situação</p>
+<ul class="ex">
+<li><span class="r1">Only by</span> practicing every day <span class="r4">can</span> <span class="r3">you</span> become fluent.</li>
+<li><span class="r1">Only in</span> Japan <span class="r4">have</span> <span class="r3">I</span> seen trains this punctual.</li>
+</ul>
+
+<h3>Not until</h3>
+<p class="cond">Not until… — só quando, só depois</p>
+<ul class="ex">
+<li>I didn't value my family until I moved abroad.<ul class="ex"><li><span class="r1">Not until</span> I moved abroad <span class="r4">did</span> <span class="r3">I</span> value my family.</li></ul></li>
+<li><span class="r1">Not until</span> 2 a.m. <span class="r4">did</span> <span class="r3">the party</span> end.</li>
+</ul>
+<p>Como em <i>only when</i>, a oração do <i>until</i> fica na ordem normal; inverte-se a oração principal.</p>
+
+<h3>Proibições e negações fortes</h3>
+<p class="cond">under no circumstances, on no account, in no case — de jeito nenhum</p>
+<ul class="ex">
+<li><span class="r1">Under no circumstances</span> <span class="r4">are</span> <span class="r3">you</span> allowed to leave.</li>
+<li><span class="r1">On no account</span> <span class="r4">must</span> <span class="r3">this door</span> be left open. <span class="pt">— mais comum no inglês britânico</span></li>
+</ul>
+<p class="cond">in no way — de modo algum</p>
+<ul class="ex">
+<li><span class="r1">In no way</span> <span class="r4">does</span> <span class="r3">this</span> mean that you were wrong.</li>
+</ul>
+<p class="cond">nowhere — em lugar nenhum</p>
+<ul class="ex">
+<li><span class="r1">Nowhere else</span> <span class="r4">will</span> <span class="r3">you</span> find such good coffee.</li>
+</ul>
+<p class="cond">not a + substantivo — nem um</p>
+<ul class="ex">
+<li><span class="r1">Not a single word</span> <span class="r4">did</span> <span class="r3">she</span> say. <span class="pt">= Ela não disse uma palavra.</span></li>
+</ul>
+
+<h3>Little e not only</h3>
+<p class="cond">Little — "nem imaginava", "mal sabia"</p>
+<ul class="ex">
+<li><span class="r1">Little</span> <span class="r4">did</span> <span class="r3">I</span> know that she was my cousin.</li>
+<li><span class="r1">Little</span> <span class="r4">did</span> <span class="r3">Columbus</span> know that he had not reached Asia.</li>
+<li><span class="r1">Little</span> <span class="r4">does</span> <span class="r3">he</span> know that we're planning a party for him.</li>
+</ul>
+<p class="cond">Not only… but also — só a primeira parte inverte</p>
+<ul class="ex">
+<li><span class="r1">Not only</span> <span class="r4">did</span> <span class="r3">he</span> lie, but he also stole the money.</li>
+<li><span class="r1">Not only</span> <span class="r4">is</span> <span class="r3">she</span> talented, but she is also very kind.</li>
+</ul>
+
+<h3>Nas condicionais, sem IF</h3>
+<p>Três auxiliares podem tomar o lugar do <i>if</i>: <b>should</b>, <b>were</b> e <b>had</b>. Nenhum outro: <s>Could I help…</s> não é condicional.</p>
+<p class="cond">Should — primeira condicional, comum em e-mails formais</p>
+<ul class="ex">
+<li>If you need help, call me. <span class="ar">→</span> <span class="r4">Should</span> <span class="r3">you</span> need help, call me.</li>
+<li><span class="r4">Should</span> <span class="r3">you</span> have any questions, please contact us.</li>
+</ul>
+<p class="cond">Were — segunda condicional</p>
+<ul class="ex">
+<li>If I were you… <span class="ar">→</span> <span class="r4">Were</span> <span class="r3">I</span> you, I'd think twice.</li>
+<li>If we were to cancel now… <span class="ar">→</span> <span class="r4">Were</span> <span class="r3">we</span> to cancel now, we would lose the deposit.</li>
+</ul>
+<p class="cond">Had — terceira condicional</p>
+<ul class="ex">
+<li>If I had known… <span class="ar">→</span> <span class="r4">Had</span> <span class="r3">I</span> known, I would have helped.</li>
+<li>If I had bought a car… <span class="ar">→</span> <span class="r4">Had</span> <span class="r3">I</span> bought a car, I would've spent a lot of money.</li>
+</ul>
+<p class="cond">Na negativa — NOT depois do sujeito, sem contração</p>
+<ul class="ex">
+<li><span class="r4">Had</span> <span class="r3">she</span> not interrupted me, I wouldn't have yelled.</li>
+<li><span class="r4">Should</span> <span class="r3">you</span> not receive the email, call us.</li>
+<li><span class="r4">Were</span> <span class="r3">it</span> not for your help, I would give up. <span class="pt">= Se não fosse a sua ajuda</span></li>
+<li><span class="r4">Had</span> <span class="r3">it</span> not been for the rain, we would have won.</li>
+</ul>
+<p>Mais sobre isso nas lições Mixed Conditionals (C1) e The Subjunctive (C1).</p>
+
+<h3>So e such no começo</h3>
+<p class="cond">So + adjetivo ou advérbio + auxiliar + sujeito + that</p>
+<ul class="ex">
+<li>The view was so beautiful that we stayed for hours.<ul class="ex"><li><span class="r1">So beautiful</span> <span class="r4">was</span> <span class="r3">the view</span> that we stayed for hours.</li></ul></li>
+<li><span class="r1">So quickly</span> <span class="r4">did</span> <span class="r3">he</span> run that nobody could catch him.</li>
+</ul>
+<p class="cond">Such + be + sujeito + that</p>
+<ul class="ex">
+<li><span class="r1">Such</span> <span class="r4">was</span> <span class="r3">the noise</span> that nobody could sleep. <span class="pt">= Era tanto o barulho que…</span></li>
+</ul>
+
+<h3>So, neither e nor — também e também não</h3>
+<p>Esta é a inversão do dia a dia, nada formal. Mais na lição Either, Neither, Both (B1).</p>
+<ul class="ex">
+<li>I love jazz. — <span class="r1">So</span> <span class="r4">do</span> <span class="r3">I</span>. <span class="pt">= Eu também.</span></li>
+<li>I can't swim. — <span class="r1">Neither</span> <span class="r4">can</span> <span class="r3">I</span>. <span class="pt">= Eu também não.</span></li>
+<li>He didn't call, <span class="r1">nor</span> <span class="r4">did</span> <span class="r3">he</span> write.</li>
+</ul>
+<p class="cond">as e than, na escrita formal</p>
+<ul class="ex">
+<li>Ana loves jazz, <span class="r1">as</span> <span class="r4">does</span> <span class="r3">her husband</span>.</li>
+<li>Brazil produces more coffee <span class="r1">than</span> <span class="r4">does</span> <span class="r3">any other country</span>.</li>
+</ul>
+
+<h3>Inversão do verbo principal, sem auxiliar</h3>
+<p>Com expressões de lugar ou movimento, o próprio verbo vem antes do sujeito, sem DO. Os verbos são poucos: <i>be, come, go, stand, sit, lie, walk, run</i>.</p>
+<p class="cond">Here e there — comum na fala</p>
+<ul class="ex">
+<li>Here comes <span class="r3">the bus</span>!</li>
+<li>There goes <span class="r3">my money</span>. <span class="pt">= Lá se vai o meu dinheiro.</span></li>
+<li>Here is <span class="r3">your coffee</span>.</li>
+</ul>
+<p class="cond">Lugar ou direção no começo — narração e descrição</p>
+<ul class="ex">
+<li>On the hill stands <span class="r3">an old church</span>.</li>
+<li>In the corner sat <span class="r3">a little boy</span>.</li>
+<li>Into the room walked <span class="r3">the director</span>.</li>
+<li>Down came <span class="r3">the rain</span>.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Com pronome, não há inversão.<ul class="ex"><li>Here <span class="r3">it</span> comes. <span class="pt">— <s>Here comes it</s></span></li><li>Off <span class="r3">he</span> went.</li><li>There <span class="r3">she</span> is!</li></ul></li>
+</ol>
+
+<h3>Outros casos na escrita</h3>
+<p class="cond">Adjetivo ou particípio no começo + be</p>
+<ul class="ex">
+<li>Gone are <span class="r3">the days</span> when phones had cords. <span class="pt">= Já se foi o tempo em que…</span></li>
+<li>Attached is <span class="r3">the invoice</span>. <span class="pt">— em e-mails</span></li>
+<li>Equally important is <span class="r3">the cost</span>.</li>
+<li>Blessed are <span class="r3">the meek</span>. <span class="pt">= Bem-aventurados os mansos.</span></li>
+</ul>
+<p class="cond">Verbo de fala depois de uma citação — ficção</p>
+<ul class="ex">
+<li>"Sit down," said <span class="r3">the teacher</span>.</li>
+<li>"Sit down," <span class="r3">she</span> said. <span class="pt">— com pronome, ordem normal; <i>said she</i> é arcaico</span></li>
+</ul>
+<p class="cond">May — votos</p>
+<ul class="ex">
+<li><span class="r4">May</span> <span class="r3">all your dreams</span> come true. <span class="pt">= Que todos os seus sonhos se realizem.</span></li>
+</ul>
+
+<h3>Quando não inverte</h3>
+<ol class="exc">
+<li><span class="tag">Exceção</span> A expressão fica no meio da frase.<ul class="ex"><li>I have never seen it. <span class="pt">— ordem normal</span></li></ul></li>
+<li><span class="tag">Exceção</span> A negação ou o ONLY faz parte do sujeito.<ul class="ex"><li><span class="r1">Only Ana</span> knew the answer. <span class="pt">— <s>Only did Ana know</s></span></li><li><span class="r1">Not many people</span> came.</li><li><span class="r1">Hardly anyone</span> noticed.</li></ul></li>
+<li><span class="tag">Exceção</span> A expressão não é negativa de verdade.<ul class="ex"><li>In no time, he finished the job. <span class="pt">= rapidinho</span></li><li>Not long ago, I met her. <span class="pt">= há pouco tempo</span></li></ul></li>
+<li><span class="tag">Exceção</span> No imperativo, never não provoca inversão.<ul class="ex"><li>Never touch that again!</li></ul></li>
+</ol>
+
+<h3>Registro</h3>
+<p>Quase todas as inversões são formais ou literárias: discursos, livros, notícias, e-mails formais. Ficam no dia a dia <i>So do I</i>, <i>Neither can I</i>, <i>Here comes…</i>, <i>There goes…</i> e, numa história contada, <i>Little did I know…</i></p>
+
+<h3>Na fala do dia a dia</h3>
+<p class="cond">Exclamação com a ordem da pergunta — informal, americano</p>
+<ul class="ex">
+<li>Boy, <span class="r4">was</span> <span class="r3">I</span> wrong! <span class="pt">= Nossa, como eu estava errado!</span></li>
+<li>Wow, <span class="r4">is</span> <span class="r3">it</span> hot today!</li>
+</ul>
+<p class="cond">Never have I ever — nome de um jogo</p>
+<ul class="ex">
+<li>Never have I ever been to Paris. <span class="pt">— o <i>ever</i> é a marca do jogo; fora dele, <i>Never have I been…</i></span></li>
+</ul>
+<p class="cond">Here's com plural</p>
+<ul class="ex">
+<li>Here's your keys. <span class="pt">— comum na fala; padrão: Here are your keys.</span></li>
+</ul>
+<p class="cond">Sem a inversão — comum nas redes, mas fora do padrão</p>
+<ul class="ex">
+<li>Only then I realized… <span class="pt">— padrão: Only then did I realize…</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Depois da expressão, inverta.</b><br>✓ Never have I seen anything like it.<br><span class="no">✗ <s>Never I have seen anything like it.</s> — decalque de "Nunca vi"</span></li>
+<li><b>Sem auxiliar, entra DO, DOES ou DID.</b><br>✓ Only then did I understand.<br><span class="no">✗ <s>Only then I understood.</s></span></li>
+<li><b>Depois do DO, a forma base.</b><br>✓ Rarely does she eat meat.<br><span class="no">✗ <s>Rarely does she eats meat.</s></span><br><span class="no">✗ <s>Little did I knew…</s></span></li>
+<li><b>No sooner pede than; hardly pede when.</b><br>✓ No sooner had I left than it rained.<br>✓ Hardly had I left when it rained.<br><span class="no">✗ <s>No sooner had I left when it rained.</s></span></li>
+<li><b>Com only when e not until, inverte a segunda oração.</b><br>✓ Only when I saw her did I understand.<br><span class="no">✗ <s>Only when did I see her I understood.</s></span></li>
+<li><b>Sem contração na condicional negativa.</b><br>✓ Had I not known…<br><span class="no">✗ <s>Hadn't I known…</s></span></li>
+<li><b>Com pronome, here e there não invertem.</b><br>✓ Here it comes.<br><span class="no">✗ <s>Here comes it.</s></span></li>
+<li><b>Não inverta quando a negação está no sujeito.</b><br>✓ Only my brother knew.<br><span class="no">✗ <s>Only did my brother know.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Inversion for emphasis</h2>
-    <p>In formal language or for emphasis, some negative or restrictive expressions move to the front, and the sentence inverts like a question: <b>expression + auxiliary + subject + verb</b>.</p>
-    <ul>
-      <li><b>Never have I seen</b> such a beautiful place.</li>
-      <li><b>Rarely do I</b> eat meat. (no auxiliary → add DO / DOES / DID)</li>
-      <li><b>Not only did he</b> lie, but he also stole the money.</li>
-      <li><b>No sooner had I</b> arrived than it started raining.</li>
-      <li><b>Only then did I</b> understand.</li>
-    </ul>
-    <h3>More expressions</h3>
-    <table>
-      <tr><th>Expression</th><th>Example</th></tr>
-      <tr><td>Seldom</td><td>Seldom have I been so tired.</td></tr>
-      <tr><td>Hardly … when</td><td>Hardly had I sat down when the phone rang.</td></tr>
-      <tr><td>Under no circumstances</td><td>Under no circumstances should you open this door.</td></tr>
-      <tr><td>Little</td><td>Little did I know that she was my cousin.</td></tr>
-      <tr><td>Not until</td><td>Not until I moved abroad did I value my family.</td></tr>
-      <tr><td>Only when / Only after</td><td>Only when I saw the bill did I understand.</td></tr>
-    </table>
-    <h3>In conditionals (without IF)</h3>
-    <ul>
-      <li>First: <b>Should you need</b> help, call me. (= If you need)</li>
-      <li>Second: <b>Were I</b> you, I'd think twice. (= If I were)</li>
-      <li>Third: <b>Had I known</b>, I would have helped. (= If I had known)</li>
-    </ul>
-    <h3>SO and SUCH at the start</h3>
-    <p><b>So beautiful was</b> the view that we stayed for hours.<br><b>Such was</b> the noise that nobody could sleep.</p>
-    <h3>Place inversion (speech, no DO)</h3>
-    <p><b>Here comes</b> the bus!<br><b>There goes</b> my money.<br>With a pronoun, no inversion: Here <b>it comes</b>.</p>
-    <p class="note">Little did Columbus know, in 1492, that he had reached a continent unknown to Europeans.</p>`
+<div class="kit">
+<h2>Inversion for Emphasis</h2>
+<p class="gist">A negative or restrictive expression moves to the start of the sentence, and the rest follows question order: auxiliary before subject.</p>
+<div class="legend"><span class="r1">expression that triggers inversion</span><span class="r4">auxiliary or be</span><span class="r3">subject</span></div>
+<div class="formula"><span class="r1">expression</span><i>+</i><span class="r4">auxiliary</span><i>+</i><span class="r3">subject</span><i>+</i><span>main verb</span></div>
+
+<h3>How it works</h3>
+<p>It is the same order as a question: <i>Have you seen…?</i> The difference is that the sentence asks nothing; the inversion only gives weight to the expression at the start. Portuguese does not do this: "Nunca vi nada igual" keeps normal order.</p>
+<p class="cond">Normal order and inverted order</p>
+<ul class="ex">
+<li>I have never seen such a beautiful place.<ul class="ex"><li><span class="r1">Never</span> <span class="r4">have</span> <span class="r3">I</span> seen such a beautiful place.</li></ul></li>
+<li>She is rarely late.<ul class="ex"><li><span class="r1">Rarely</span> <span class="r4">is</span> <span class="r3">she</span> late.</li></ul></li>
+<li>You should not open this door under any circumstances.<ul class="ex"><li><span class="r1">Under no circumstances</span> <span class="r4">should</span> <span class="r3">you</span> open this door.</li></ul></li>
+</ul>
+<p class="cond">No auxiliary in the sentence — add DO, DOES or DID</p>
+<ul class="ex">
+<li>I rarely eat meat. <span class="ar">→</span> <span class="r1">Rarely</span> <span class="r4">do</span> <span class="r3">I</span> eat meat.</li>
+<li>He seldom calls. <span class="ar">→</span> <span class="r1">Seldom</span> <span class="r4">does</span> <span class="r3">he</span> call.</li>
+<li>I understood only then. <span class="ar">→</span> <span class="r1">Only then</span> <span class="r4">did</span> <span class="r3">I</span> understand.</li>
+</ul>
+<p>With DO, DOES and DID, the main verb goes back to the base form, as in a question: <s>did I understood</s>.</p>
+<p class="cond">With To Be — be itself inverts</p>
+<ul class="ex">
+<li><span class="r1">Never</span> <span class="r4">was</span> <span class="r3">she</span> so happy.</li>
+<li><span class="r1">Not only</span> <span class="r4">is</span> <span class="r3">the hotel</span> cheap, but it is also central.</li>
+</ul>
+
+<h3>Frequency and time expressions</h3>
+<p class="cond">never, never before, never again</p>
+<ul class="ex">
+<li><span class="r1">Never</span> <span class="r4">have</span> <span class="r3">I</span> heard such nonsense.</li>
+<li><span class="r1">Never before</span> <span class="r4">had</span> <span class="r3">the town</span> seen so much rain.</li>
+<li><span class="r1">Never again</span> <span class="r4">will</span> <span class="r3">I</span> trust him.</li>
+</ul>
+<p class="cond">rarely, seldom</p>
+<ul class="ex">
+<li><span class="r1">Seldom</span> <span class="r4">have</span> <span class="r3">I</span> been so tired.</li>
+<li><span class="r1">Rarely</span> <span class="r4">does</span> <span class="r3">the bus</span> arrive on time.</li>
+</ul>
+<p class="cond">not once, at no time</p>
+<ul class="ex">
+<li><span class="r1">Not once</span> <span class="r4">did</span> <span class="r3">he</span> say thank you.</li>
+<li><span class="r1">At no time</span> <span class="r4">did</span> <span class="r3">I</span> say that.</li>
+</ul>
+<p class="cond">no longer</p>
+<ul class="ex">
+<li><span class="r1">No longer</span> <span class="r4">do</span> <span class="r3">we</span> accept checks.</li>
+</ul>
+<p class="cond">not since</p>
+<ul class="ex">
+<li><span class="r1">Not since</span> college <span class="r4">have</span> <span class="r3">I</span> had so much fun.</li>
+</ul>
+
+<h3>One thing right after another</h3>
+<p>Both structures mean "as soon as…, then…". They use the past perfect in the first part and the past simple in the second.</p>
+<p class="cond">No sooner… than</p>
+<ul class="ex">
+<li><span class="r1">No sooner</span> <span class="r4">had</span> <span class="r3">I</span> arrived than it started raining.</li>
+</ul>
+<p class="cond">Hardly, scarcely, barely… when or before</p>
+<ul class="ex">
+<li><span class="r1">Hardly</span> <span class="r4">had</span> <span class="r3">I</span> sat down when the phone rang.</li>
+<li><span class="r1">Scarcely</span> <span class="r4">had</span> <span class="r3">the show</span> begun before the lights went out.</li>
+<li><span class="r1">Barely</span> <span class="r4">had</span> <span class="r3">we</span> left when it started to snow.</li>
+</ul>
+<p>The pairs are fixed: <b>no sooner… than</b>; <b>hardly… when</b> (or <i>before</i>). Do not mix them: <s>No sooner had I arrived when…</s></p>
+
+<h3>Expressions with ONLY</h3>
+<p class="cond">only then, only later, only recently</p>
+<ul class="ex">
+<li><span class="r1">Only then</span> <span class="r4">did</span> <span class="r3">I</span> realize my mistake.</li>
+<li><span class="r1">Only recently</span> <span class="r4">have</span> <span class="r3">scientists</span> begun to understand sleep.</li>
+</ul>
+<p class="cond">only when, only after, only if — the inversion goes in the second clause</p>
+<ul class="ex">
+<li><span class="r1">Only when</span> I saw the bill <span class="r4">did</span> <span class="r3">I</span> understand.</li>
+<li><span class="r1">Only after</span> the meeting <span class="r4">did</span> <span class="r3">she</span> tell us the truth.</li>
+<li><span class="r1">Only if</span> you agree <span class="r4">will</span> <span class="r3">we</span> continue.</li>
+</ul>
+<p class="cond">only by + -⁠ING, only in + place or situation</p>
+<ul class="ex">
+<li><span class="r1">Only by</span> practicing every day <span class="r4">can</span> <span class="r3">you</span> become fluent.</li>
+<li><span class="r1">Only in</span> Japan <span class="r4">have</span> <span class="r3">I</span> seen trains this punctual.</li>
+</ul>
+
+<h3>Not until</h3>
+<p class="cond">Not until… — only when, only after</p>
+<ul class="ex">
+<li>I didn't value my family until I moved abroad.<ul class="ex"><li><span class="r1">Not until</span> I moved abroad <span class="r4">did</span> <span class="r3">I</span> value my family.</li></ul></li>
+<li><span class="r1">Not until</span> 2 a.m. <span class="r4">did</span> <span class="r3">the party</span> end.</li>
+</ul>
+<p>As with <i>only when</i>, the <i>until</i> clause keeps normal order; the main clause inverts.</p>
+
+<h3>Prohibitions and strong negatives</h3>
+<p class="cond">under no circumstances, on no account, in no case</p>
+<ul class="ex">
+<li><span class="r1">Under no circumstances</span> <span class="r4">are</span> <span class="r3">you</span> allowed to leave.</li>
+<li><span class="r1">On no account</span> <span class="r4">must</span> <span class="r3">this door</span> be left open. <span class="pt">— more common in British English</span></li>
+</ul>
+<p class="cond">in no way</p>
+<ul class="ex">
+<li><span class="r1">In no way</span> <span class="r4">does</span> <span class="r3">this</span> mean that you were wrong.</li>
+</ul>
+<p class="cond">nowhere</p>
+<ul class="ex">
+<li><span class="r1">Nowhere else</span> <span class="r4">will</span> <span class="r3">you</span> find such good coffee.</li>
+</ul>
+<p class="cond">not a + noun</p>
+<ul class="ex">
+<li><span class="r1">Not a single word</span> <span class="r4">did</span> <span class="r3">she</span> say.</li>
+</ul>
+
+<h3>Little and not only</h3>
+<p class="cond">Little — "had no idea"</p>
+<ul class="ex">
+<li><span class="r1">Little</span> <span class="r4">did</span> <span class="r3">I</span> know that she was my cousin.</li>
+<li><span class="r1">Little</span> <span class="r4">did</span> <span class="r3">Columbus</span> know that he had not reached Asia.</li>
+<li><span class="r1">Little</span> <span class="r4">does</span> <span class="r3">he</span> know that we're planning a party for him.</li>
+</ul>
+<p class="cond">Not only… but also — only the first part inverts</p>
+<ul class="ex">
+<li><span class="r1">Not only</span> <span class="r4">did</span> <span class="r3">he</span> lie, but he also stole the money.</li>
+<li><span class="r1">Not only</span> <span class="r4">is</span> <span class="r3">she</span> talented, but she is also very kind.</li>
+</ul>
+
+<h3>In conditionals, without IF</h3>
+<p>Three auxiliaries can replace <i>if</i>: <b>should</b>, <b>were</b> and <b>had</b>. No others: <s>Could I help…</s> is not a conditional.</p>
+<p class="cond">Should — first conditional, common in formal emails</p>
+<ul class="ex">
+<li>If you need help, call me. <span class="ar">→</span> <span class="r4">Should</span> <span class="r3">you</span> need help, call me.</li>
+<li><span class="r4">Should</span> <span class="r3">you</span> have any questions, please contact us.</li>
+</ul>
+<p class="cond">Were — second conditional</p>
+<ul class="ex">
+<li>If I were you… <span class="ar">→</span> <span class="r4">Were</span> <span class="r3">I</span> you, I'd think twice.</li>
+<li>If we were to cancel now… <span class="ar">→</span> <span class="r4">Were</span> <span class="r3">we</span> to cancel now, we would lose the deposit.</li>
+</ul>
+<p class="cond">Had — third conditional</p>
+<ul class="ex">
+<li>If I had known… <span class="ar">→</span> <span class="r4">Had</span> <span class="r3">I</span> known, I would have helped.</li>
+<li>If I had bought a car… <span class="ar">→</span> <span class="r4">Had</span> <span class="r3">I</span> bought a car, I would've spent a lot of money.</li>
+</ul>
+<p class="cond">In the negative — NOT after the subject, no contraction</p>
+<ul class="ex">
+<li><span class="r4">Had</span> <span class="r3">she</span> not interrupted me, I wouldn't have yelled.</li>
+<li><span class="r4">Should</span> <span class="r3">you</span> not receive the email, call us.</li>
+<li><span class="r4">Were</span> <span class="r3">it</span> not for your help, I would give up.</li>
+<li><span class="r4">Had</span> <span class="r3">it</span> not been for the rain, we would have won.</li>
+</ul>
+<p>More in the lessons Mixed Conditionals (C1) and The Subjunctive (C1).</p>
+
+<h3>So and such at the start</h3>
+<p class="cond">So + adjective or adverb + auxiliary + subject + that</p>
+<ul class="ex">
+<li>The view was so beautiful that we stayed for hours.<ul class="ex"><li><span class="r1">So beautiful</span> <span class="r4">was</span> <span class="r3">the view</span> that we stayed for hours.</li></ul></li>
+<li><span class="r1">So quickly</span> <span class="r4">did</span> <span class="r3">he</span> run that nobody could catch him.</li>
+</ul>
+<p class="cond">Such + be + subject + that</p>
+<ul class="ex">
+<li><span class="r1">Such</span> <span class="r4">was</span> <span class="r3">the noise</span> that nobody could sleep.</li>
+</ul>
+
+<h3>So, neither and nor — me too and me neither</h3>
+<p>This is everyday inversion, not formal at all. More in the lesson Either, Neither, Both (B1).</p>
+<ul class="ex">
+<li>I love jazz. — <span class="r1">So</span> <span class="r4">do</span> <span class="r3">I</span>.</li>
+<li>I can't swim. — <span class="r1">Neither</span> <span class="r4">can</span> <span class="r3">I</span>.</li>
+<li>He didn't call, <span class="r1">nor</span> <span class="r4">did</span> <span class="r3">he</span> write.</li>
+</ul>
+<p class="cond">as and than, in formal writing</p>
+<ul class="ex">
+<li>Ana loves jazz, <span class="r1">as</span> <span class="r4">does</span> <span class="r3">her husband</span>.</li>
+<li>Brazil produces more coffee <span class="r1">than</span> <span class="r4">does</span> <span class="r3">any other country</span>.</li>
+</ul>
+
+<h3>Main-verb inversion, without an auxiliary</h3>
+<p>With expressions of place or movement, the verb itself comes before the subject, with no DO. Only a few verbs do this: <i>be, come, go, stand, sit, lie, walk, run</i>.</p>
+<p class="cond">Here and there — common in speech</p>
+<ul class="ex">
+<li>Here comes <span class="r3">the bus</span>!</li>
+<li>There goes <span class="r3">my money</span>.</li>
+<li>Here is <span class="r3">your coffee</span>.</li>
+</ul>
+<p class="cond">Place or direction at the start — narration and description</p>
+<ul class="ex">
+<li>On the hill stands <span class="r3">an old church</span>.</li>
+<li>In the corner sat <span class="r3">a little boy</span>.</li>
+<li>Into the room walked <span class="r3">the director</span>.</li>
+<li>Down came <span class="r3">the rain</span>.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> With a pronoun, there is no inversion.<ul class="ex"><li>Here <span class="r3">it</span> comes. <span class="pt">— <s>Here comes it</s></span></li><li>Off <span class="r3">he</span> went.</li><li>There <span class="r3">she</span> is!</li></ul></li>
+</ol>
+
+<h3>Other cases in writing</h3>
+<p class="cond">Adjective or participle at the start + be</p>
+<ul class="ex">
+<li>Gone are <span class="r3">the days</span> when phones had cords.</li>
+<li>Attached is <span class="r3">the invoice</span>. <span class="pt">— in emails</span></li>
+<li>Equally important is <span class="r3">the cost</span>.</li>
+<li>Blessed are <span class="r3">the meek</span>.</li>
+</ul>
+<p class="cond">Reporting verb after a quotation — fiction</p>
+<ul class="ex">
+<li>"Sit down," said <span class="r3">the teacher</span>.</li>
+<li>"Sit down," <span class="r3">she</span> said. <span class="pt">— with a pronoun, normal order; <i>said she</i> is archaic</span></li>
+</ul>
+<p class="cond">May — wishes</p>
+<ul class="ex">
+<li><span class="r4">May</span> <span class="r3">all your dreams</span> come true.</li>
+</ul>
+
+<h3>When there is no inversion</h3>
+<ol class="exc">
+<li><span class="tag">Exception</span> The expression is in the middle of the sentence.<ul class="ex"><li>I have never seen it. <span class="pt">— normal order</span></li></ul></li>
+<li><span class="tag">Exception</span> The negative or ONLY is part of the subject.<ul class="ex"><li><span class="r1">Only Ana</span> knew the answer. <span class="pt">— <s>Only did Ana know</s></span></li><li><span class="r1">Not many people</span> came.</li><li><span class="r1">Hardly anyone</span> noticed.</li></ul></li>
+<li><span class="tag">Exception</span> The expression is not really negative.<ul class="ex"><li>In no time, he finished the job. <span class="pt">= very quickly</span></li><li>Not long ago, I met her. <span class="pt">= recently</span></li></ul></li>
+<li><span class="tag">Exception</span> In the imperative, never does not trigger inversion.<ul class="ex"><li>Never touch that again!</li></ul></li>
+</ol>
+
+<h3>Register</h3>
+<p>Almost all inversions are formal or literary: speeches, books, news, formal emails. The everyday ones are <i>So do I</i>, <i>Neither can I</i>, <i>Here comes…</i>, <i>There goes…</i> and, when telling a story, <i>Little did I know…</i></p>
+
+<h3>In everyday speech</h3>
+<p class="cond">Exclamation in question order — informal, American</p>
+<ul class="ex">
+<li>Boy, <span class="r4">was</span> <span class="r3">I</span> wrong!</li>
+<li>Wow, <span class="r4">is</span> <span class="r3">it</span> hot today!</li>
+</ul>
+<p class="cond">Never have I ever — the name of a game</p>
+<ul class="ex">
+<li>Never have I ever been to Paris. <span class="pt">— the <i>ever</i> marks the game; outside it, <i>Never have I been…</i></span></li>
+</ul>
+<p class="cond">Here's with a plural</p>
+<ul class="ex">
+<li>Here's your keys. <span class="pt">— common in speech; standard: Here are your keys.</span></li>
+</ul>
+<p class="cond">No inversion — common online, but nonstandard</p>
+<ul class="ex">
+<li>Only then I realized… <span class="pt">— standard: Only then did I realize…</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>After the expression, invert.</b><br>✓ Never have I seen anything like it.<br><span class="no">✗ <s>Never I have seen anything like it.</s> — a calque of "Nunca vi"</span></li>
+<li><b>No auxiliary? Add DO, DOES or DID.</b><br>✓ Only then did I understand.<br><span class="no">✗ <s>Only then I understood.</s></span></li>
+<li><b>After DO, the base form.</b><br>✓ Rarely does she eat meat.<br><span class="no">✗ <s>Rarely does she eats meat.</s></span><br><span class="no">✗ <s>Little did I knew…</s></span></li>
+<li><b>No sooner takes than; hardly takes when.</b><br>✓ No sooner had I left than it rained.<br>✓ Hardly had I left when it rained.<br><span class="no">✗ <s>No sooner had I left when it rained.</s></span></li>
+<li><b>With only when and not until, the second clause inverts.</b><br>✓ Only when I saw her did I understand.<br><span class="no">✗ <s>Only when did I see her I understood.</s></span></li>
+<li><b>No contraction in a negative conditional.</b><br>✓ Had I not known…<br><span class="no">✗ <s>Hadn't I known…</s></span></li>
+<li><b>With a pronoun, here and there do not invert.</b><br>✓ Here it comes.<br><span class="no">✗ <s>Here comes it.</s></span></li>
+<li><b>Do not invert when the negative is in the subject.</b><br>✓ Only my brother knew.<br><span class="no">✗ <s>Only did my brother know.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
