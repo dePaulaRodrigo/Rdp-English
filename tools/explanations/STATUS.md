@@ -25,7 +25,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 42 | `the-more-the-better` — The More…, The Better | B2 | feito (b2718fb) | feito |
 | 54 | `verb-patterns-meaning` — Verbs That Change Meaning: Stop, Remember, Try | B2 | feito (2f14c9d) | feito |
 | 58 | `causative` — Causative: Have / Get Something Done | B2 | feito (11c0ca6) | feito |
-| 61 | `get-passive` — The Get Passive | B2 | em andamento (2026-12-21 18:07 UTC) | — |
+| 61 | `get-passive` — The Get Passive | B2 | feito (49c8682) | feito |
 | 64 | `third-conditional` — Third Conditional | B2 | em andamento (2026-12-21 18:07 UTC) | — |
 | 66 | `wish` — Wish, If Only, I'd Rather | B2 | — | — |
 | 68 | `relative-clauses-2` — Relative Clauses: Commas, Whom, Which | B2 | — | — |
