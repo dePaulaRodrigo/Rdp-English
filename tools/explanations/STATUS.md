@@ -18,7 +18,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | C1–C2 | `register` — Register: Informal, Neutral and Formal | C1 | feito (5c311ab) | feito |
 | C1–C2 | `near-synonyms` — Near-Synonyms and Connotation | C2 | feito (1d6bc54) | feito |
 | C1–C2 | `false-friends` — Advanced False Friends and Portuguese Patterns | C1 | feito (a92a0a1) | feito |
-| C1–C2 | `discourse-markers` — Linking Words and Hedging | C1 | — | — |
+| C1–C2 | `discourse-markers` — Linking Words and Hedging | C1 | feito (20ba9dd) | feito |
 | 23 | `be-used-to` — Be Used To and Get Used To | B2 | — | — |
 | 24A | `past-perfect-continuous` — Past Perfect Continuous | B2 | — | — |
 | 36 | `modals-perfect` — Modals + Present Perfect | B2 | — | — |
