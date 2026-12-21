@@ -5,77 +5,393 @@ addLesson({
   tags:["compound nouns","compound adjectives","bus stop","living room","two-hour drive","well-known","mother-in-law","log in vs login","house and city"],
   explanation:{
 pt:`
-    <h2>Substantivos compostos</h2>
-    <p>Dois substantivos juntos formam um novo. O primeiro funciona como adjetivo do segundo, e a ordem é invertida em relação ao português: ponto de ônibus → <b>bus stop</b>.</p>
-    <h3>Junto, separado ou com hífen</h3>
-    <p>Não há regra fixa: é preciso decorar.</p>
-    <ul>
-      <li><b>junto</b>: bedroom, toothbrush, haircut, password, keyboard</li>
-      <li><b>separado</b>: bus stop, credit card, living room, traffic light</li>
-      <li><b>com hífen</b>: mother-in-law, check-in</li>
-    </ul>
-    <h3>O plural vai na palavra principal</h3>
-    <p>bus stop → bus <b>stops</b><br>mother-in-law → <b>mothers</b>-in-law<br>passer-by → <b>passers</b>-by</p>
-    <h3>-ING + substantivo = finalidade</h3>
-    <p>swimming pool<br>washing machine<br>parking lot<br>sleeping bag<br>dining room</p>
-    <h3>Verbo separado, substantivo junto</h3>
-    <ul>
-      <li>I need to <b>log in</b>. (verbo)<br>Enter your <b>login</b>. (substantivo)</li>
-      <li>The car <b>broke down</b>.<br>We had a <b>breakdown</b>.</li>
-      <li>What time do we <b>check in</b>?<br>The <b>check-in</b> is at 2 p.m.</li>
-    </ul>
-    <h2>Adjetivos compostos</h2>
-    <h3>Número + substantivo: hífen e sem plural</h3>
-    <ul>
-      <li>The drive takes <b>two hours</b>. → a <b>two-hour</b> drive (<s>two-hours</s>)</li>
-      <li>She is <b>20 years old</b>. → a <b>20-year-old</b> woman</li>
-      <li>a <b>ten-dollar</b> bill<br>a <b>five-star</b> hotel<br>a <b>30-square-meter</b> studio</li>
-    </ul>
-    <h3>Outros tipos</h3>
-    <ul>
-      <li>well-known<br>well-paid<br>old-fashioned<br>homemade</li>
-      <li>blue-eyed<br>left-handed<br>open-minded</li>
-      <li>good-looking<br>hard-working<br>time-consuming</li>
-      <li>world-famous<br>sugar-free<br>user-friendly</li>
-    </ul>
-    <p class="note">O hífen aparece quando o adjetivo vem <b>antes</b> do substantivo: She is a <b>well-known</b> singer.<br>The singer is <b>well known</b>.</p>
-    <p class="note">Nos compostos, a tônica costuma cair na primeira palavra: GREENhouse (estufa) × green HOUSE (casa verde).</p>`,
+<div class="kit">
+<h2>Compound Nouns and Adjectives</h2>
+<p class="gist">Duas ou mais palavras que funcionam como uma só. A palavra principal fica no fim; a que descreve vem antes, ao contrário do português.<br>ponto de ônibus = bus stop</p>
+<div class="legend"><span class="r1">a que descreve</span><span class="r3">a palavra principal</span></div>
+<div class="formula"><span class="r1">substantivo</span><i>+</i><span class="r3">substantivo</span></div>
+
+<h3>Substantivos compostos — a ordem</h3>
+<p class="cond">O primeiro substantivo funciona como adjetivo do segundo</p>
+<ul class="ex">
+<li><span class="r1">bus</span> <span class="r3">stop</span> <span class="pt">= ponto de ônibus</span></li>
+<li><span class="r1">credit</span> <span class="r3">card</span> <span class="pt">= cartão de crédito</span></li>
+<li><span class="r1">kitchen</span> <span class="r3">table</span> <span class="pt">= mesa da cozinha</span></li>
+<li><span class="r1">winter</span> <span class="r3">jacket</span> <span class="pt">= jaqueta de inverno</span></li>
+</ul>
+<p>Leia de trás para a frente: <i>bus stop</i> é um tipo de <i>stop</i>. Trocar a ordem muda a coisa: <i>a flower garden</i> = um jardim de flores; <i>a garden flower</i> = uma flor de jardim.</p>
+<p class="cond">O que o primeiro substantivo pode indicar</p>
+<ul class="ex">
+<li><span class="r1">plastic</span> <span class="r3">bag</span> <span class="pt">— material</span></li>
+<li><span class="r1">coffee</span> <span class="r3">shop</span> <span class="pt">— o que se vende ou se faz ali</span></li>
+<li><span class="r1">summer</span> <span class="r3">vacation</span> <span class="pt">— época</span></li>
+<li><span class="r1">office</span> <span class="r3">chair</span> <span class="pt">— lugar</span></li>
+<li><span class="r1">tooth</span><span class="r3">brush</span> <span class="pt">— finalidade</span></li>
+</ul>
+<p class="cond">Três ou mais substantivos — também de trás para a frente</p>
+<ul class="ex">
+<li><span class="r1">city bus</span> <span class="r3">driver</span> <span class="pt">= motorista de ônibus urbano</span></li>
+<li><span class="r1">customer service</span> <span class="r3">manager</span> <span class="pt">= gerente de atendimento ao cliente</span></li>
+</ul>
+
+<h3>O primeiro substantivo fica no singular</h3>
+<ul class="ex">
+<li>a <span class="r1">tooth</span><span class="r3">brush</span> <span class="pt">— escova para os dentes, mas não <s>teethbrush</s></span></li>
+<li>a <span class="r1">shoe</span> <span class="r3">store</span> <span class="pt">— loja de sapatos</span></li>
+<li>a <span class="r1">ten-page</span> <span class="r3">report</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Palavras que só existem no plural ou mudam de sentido no singular: <i>clothes store, sports car, sales manager, savings account, glasses case</i>.</li>
+<li><span class="tag">Exceção</span> <b>man</b> e <b>woman</b> concordam no plural: <i>a woman doctor</i> <span class="ar">→</span> <i>women doctors</i>.</li>
+</ol>
+
+<h3>Junto, separado ou com hífen</h3>
+<p>Não há regra fixa: é preciso decorar, e os dicionários às vezes discordam. A tendência é juntar com o tempo: <i>e-mail</i> <span class="ar">→</span> <i>email</i>, <i>web site</i> <span class="ar">→</span> <i>website</i>.</p>
+<table>
+<tr><th>Escrita</th><th>Exemplos</th></tr>
+<tr><td>junto</td><td>bedroom, toothbrush, haircut, password, keyboard, smartphone</td></tr>
+<tr><td>separado</td><td>bus stop, credit card, living room, traffic light, coffee shop</td></tr>
+<tr><td>com hífen</td><td>mother-in-law, check-in, passer-by, grown-up</td></tr>
+</table>
+
+<h3>Tipos de substantivo composto</h3>
+<table>
+<tr><th>Forma</th><th>Exemplos</th></tr>
+<tr><td>substantivo + substantivo</td><td>smartphone, password, keyboard, traffic light</td></tr>
+<tr><td>-⁠ING + substantivo: finalidade</td><td>swimming pool, washing machine, parking lot, sleeping bag, dining room</td></tr>
+<tr><td>adjetivo + substantivo</td><td>blackboard, software, greenhouse, hot dog</td></tr>
+<tr><td>verbo + partícula</td><td>breakdown, checkout, takeoff, setup, login</td></tr>
+</table>
+<p class="cond">-⁠ING de finalidade × -⁠ING de ação</p>
+<ul class="ex">
+<li>a <span class="r1">sleeping</span> <span class="r3">bag</span> <span class="pt">— saco para dormir; o saco não dorme</span></li>
+<li>a sleeping baby <span class="pt">— um bebê que está dormindo: adjetivo comum</span></li>
+</ul>
+
+<h3>A pronúncia: a força na primeira palavra</h3>
+<ul class="ex">
+<li>a GREENhouse <span class="pt">= uma estufa</span></li>
+<li>a green HOUSE <span class="pt">= uma casa verde</span></li>
+<li>a BLACKboard <span class="pt">= uma lousa</span> <span class="ar">→</span> a black BOARD <span class="pt">= uma tábua preta</span></li>
+<li>a SWIMming pool, a BUS stop, a CREDit card</li>
+</ul>
+
+<h3>O plural — na palavra principal</h3>
+<ul class="ex">
+<li>bus stop <span class="ar">→</span> bus <span class="r3">stops</span></li>
+<li>mother-in-law <span class="ar">→</span> <span class="r3">mothers</span>-in-law</li>
+<li>passer-by <span class="ar">→</span> <span class="r3">passers</span>-by</li>
+<li>attorney general <span class="ar">→</span> <span class="r3">attorneys</span> general</li>
+</ul>
+<p class="cond">Verbo + partícula — o S vai no fim</p>
+<ul class="ex">
+<li>takeoff <span class="ar">→</span> takeoffs</li>
+<li>grown-up <span class="ar">→</span> grown-ups</li>
+</ul>
+<p>Na fala, muitos nativos dizem <i>mother-in-laws</i>. No texto formal, use <i>mothers-in-law</i>.</p>
+
+<h3>Verbo separado, substantivo junto</h3>
+<p>Vários phrasal verbs viram substantivo; aí se escrevem juntos ou com hífen, e a força vai para a primeira parte.</p>
+<ul class="ex">
+<li>I need to log IN. <span class="pt">— verbo</span><ul class="ex"><li>Enter your LOGin. <span class="pt">— substantivo</span></li></ul></li>
+<li>Let's set up the router.<ul class="ex"><li>The setup is easy.</li></ul></li>
+<li>What time do we check in?<ul class="ex"><li>The check-in is at 2 p.m.</li></ul></li>
+<li>The car broke down.<ul class="ex"><li>We had a breakdown on the highway.</li></ul></li>
+</ul>
+
+<h3>Composto ou possessivo?</h3>
+<p class="cond">Composto — tipo ou finalidade</p>
+<ul class="ex">
+<li>a <span class="r1">coffee</span> <span class="r3">cup</span> <span class="pt">= uma xícara de café, para café (pode estar vazia)</span></li>
+<li>the <span class="r1">car</span> <span class="r3">door</span> <span class="pt">— não <s>the car's door</s></span></li>
+</ul>
+<p class="cond">Of — o conteúdo</p>
+<ul class="ex">
+<li>a cup of coffee <span class="pt">= uma xícara com café</span></li>
+</ul>
+<p class="cond">'S — de quem é, ou feito para pessoas e animais</p>
+<ul class="ex">
+<li>my brother's car</li>
+<li>a women's magazine, a children's book, cow's milk</li>
+</ul>
+<p class="cond">O 'S de posse vai no fim do composto inteiro</p>
+<ul class="ex">
+<li>my mother-in-law's house</li>
+<li>the Secretary of State's office</li>
+</ul>
+<p>Mais na lição Possessive 's (A1).</p>
+
+<h3>Adjetivos compostos</h3>
+<div class="formula"><span class="r1">adjetivo composto</span><i>+</i><span class="r3">substantivo</span></div>
+<p class="cond">Número + substantivo — com hífen e sem plural</p>
+<ul class="ex">
+<li>The drive takes two hours. <span class="ar">→</span> a <span class="r1">two-hour</span> <span class="r3">drive</span> <span class="pt">— não <s>two-hours</s></span></li>
+<li>She is 20 years old. <span class="ar">→</span> a <span class="r1">20-year-old</span> <span class="r3">woman</span></li>
+<li>a <span class="r1">ten-dollar</span> <span class="r3">bill</span></li>
+<li>a <span class="r1">five-star</span> <span class="r3">hotel</span></li>
+<li>a <span class="r1">30-square-meter</span> <span class="r3">apartment</span></li>
+<li>The Wright brothers' first flight, in 1903, was a <span class="r1">twelve-second</span> <span class="r3">trip</span>.</li>
+</ul>
+<p class="cond">X-year-old também é substantivo</p>
+<ul class="ex">
+<li>My five-year-old loves dinosaurs. <span class="pt">= Meu filho de cinco anos…</span></li>
+</ul>
+<p class="cond">Tipos de adjetivo composto</p>
+<table>
+<tr><th>Forma</th><th>Exemplos</th></tr>
+<tr><td>adjetivo + substantivo + -⁠ED</td><td>blue-eyed, long-haired, left-handed, open-minded</td></tr>
+<tr><td>advérbio + particípio</td><td>well-known, well-paid, badly paid</td></tr>
+<tr><td>adjetivo + particípio</td><td>old-fashioned, ready-made, short-lived</td></tr>
+<tr><td>substantivo + particípio</td><td>homemade, handmade, solar-powered, man-made</td></tr>
+<tr><td>adjetivo + -⁠ING</td><td>good-looking, easygoing, hard-working, long-lasting</td></tr>
+<tr><td>substantivo + -⁠ING</td><td>record-breaking, time-consuming, English-speaking</td></tr>
+<tr><td>substantivo + adjetivo</td><td>world-famous, sugar-free, user-friendly, waterproof</td></tr>
+<tr><td>adjetivo + substantivo</td><td>long-term, full-time, last-minute, high-quality</td></tr>
+</table>
+<p class="cond">Frases inteiras como adjetivo</p>
+<ul class="ex">
+<li>a <span class="r1">once-in-a-lifetime</span> <span class="r3">opportunity</span></li>
+<li>an <span class="r1">up-to-date</span> <span class="r3">list</span></li>
+<li>a <span class="r1">never-ending</span> <span class="r3">story</span></li>
+</ul>
+
+<h3>Quando o hífen aparece</h3>
+<p class="cond">Antes do substantivo — com hífen; depois do verbo — em geral sem</p>
+<ul class="ex">
+<li>She is a <span class="r1">well-known</span> <span class="r3">singer</span>.<ul class="ex"><li>The singer is well known.</li></ul></li>
+<li>an <span class="r1">up-to-date</span> <span class="r3">list</span><ul class="ex"><li>The list is up to date.</li></ul></li>
+<li>a <span class="r1">full-time</span> <span class="r3">job</span><ul class="ex"><li>I work full time.</li></ul></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Depois de advérbio em -⁠LY, não há hífen: <i>a newly built house, a badly paid job</i>.</li>
+<li><span class="tag">Exceção</span> Compostos com <b>self-</b>, <b>ex-</b> e <b>all-</b> têm hífen sempre: <i>She's very self-confident.</i></li>
+<li><span class="tag">Exceção</span> Os que o dicionário registra com hífen o mantêm depois do verbo: <i>He's left-handed. She's good-looking.</i></li>
+</ol>
+<p class="cond">Comparativo e superlativo</p>
+<ul class="ex">
+<li>better-known, best-known <span class="pt">— ou more well-known, também usado</span></li>
+<li>the most time-consuming task</li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em textos informais e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Sem hífen</p>
+<ul class="ex">
+<li>a 10 minute walk <span class="pt">— padrão: a 10-minute walk</span></li>
+</ul>
+<p class="cond">Compostos criados na hora, para fazer graça</p>
+<ul class="ex">
+<li>I'm a don't-talk-to-me-before-coffee kind of person. <span class="pt">= Sou do tipo "não fale comigo antes do café".</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>A palavra principal vai no fim.</b><br>✓ a bus stop<br><span class="no">✗ <s>a stop bus</s> <s>a stop of bus</s></span></li>
+<li><b>No adjetivo composto, sem plural.</b><br>✓ a 20-year-old student<br><span class="no">✗ <s>a 20-years-old student</s></span></li>
+<li><b>Sem substantivo depois, sem hífen e com plural.</b><br>✓ She's 20 years old.<br><span class="no">✗ <s>She's 20-year-old.</s></span></li>
+<li><b>O primeiro substantivo fica no singular.</b><br>✓ a toothbrush, a shoe store<br><span class="no">✗ <s>a teethbrush</s> <s>a shoes store</s></span></li>
+<li><b>Para objetos, composto; não 'S.</b><br>✓ the car door, the table leg<br><span class="no">✗ <s>the car's door</s> <s>the table's leg</s></span></li>
+<li><b>"Garrafa de vidro" (material) é composto.</b><br>✓ a glass bottle<br><span class="no">✗ <s>a bottle of glass</s></span></li>
+<li><b>Coffee cup ≠ cup of coffee.</b><br>✓ Can I have a cup of coffee? <span class="no">— com café</span><br>✓ I broke a coffee cup. <span class="no">— a xícara</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Compound nouns</h2>
-    <p>Two nouns together make a new one. The first works like an adjective for the second, and the order is the reverse of Portuguese: ponto de ônibus → <b>bus stop</b>.</p>
-    <h3>One word, two words or hyphen</h3>
-    <p>There is no fixed rule: you have to memorize them.</p>
-    <ul>
-      <li><b>one word</b>: bedroom, toothbrush, haircut, password, keyboard</li>
-      <li><b>two words</b>: bus stop, credit card, living room, traffic light</li>
-      <li><b>hyphen</b>: mother-in-law, check-in</li>
-    </ul>
-    <h3>The plural goes on the main word</h3>
-    <p>bus stop → bus <b>stops</b><br>mother-in-law → <b>mothers</b>-in-law<br>passer-by → <b>passers</b>-by</p>
-    <h3>-ING + noun = purpose</h3>
-    <p>swimming pool<br>washing machine<br>parking lot<br>sleeping bag<br>dining room</p>
-    <h3>Verb apart, noun together</h3>
-    <ul>
-      <li>I need to <b>log in</b>. (verb)<br>Enter your <b>login</b>. (noun)</li>
-      <li>The car <b>broke down</b>.<br>We had a <b>breakdown</b>.</li>
-      <li>What time do we <b>check in</b>?<br>The <b>check-in</b> is at 2 p.m.</li>
-    </ul>
-    <h2>Compound adjectives</h2>
-    <h3>Number + noun: hyphen and no plural</h3>
-    <ul>
-      <li>The drive takes <b>two hours</b>. → a <b>two-hour</b> drive (<s>two-hours</s>)</li>
-      <li>She is <b>20 years old</b>. → a <b>20-year-old</b> woman</li>
-      <li>a <b>ten-dollar</b> bill<br>a <b>five-star</b> hotel<br>a <b>30-square-meter</b> studio</li>
-    </ul>
-    <h3>Other types</h3>
-    <ul>
-      <li>well-known<br>well-paid<br>old-fashioned<br>homemade</li>
-      <li>blue-eyed<br>left-handed<br>open-minded</li>
-      <li>good-looking<br>hard-working<br>time-consuming</li>
-      <li>world-famous<br>sugar-free<br>user-friendly</li>
-    </ul>
-    <p class="note">The hyphen appears when the adjective comes <b>before</b> the noun: She is a <b>well-known</b> singer.<br>The singer is <b>well known</b>.</p>
-    <p class="note">In compounds, the stress usually falls on the first word: GREENhouse × green HOUSE (a house that is green).</p>`
+<div class="kit">
+<h2>Compound Nouns and Adjectives</h2>
+<p class="gist">Two or more words that work as one. The main word comes last; the word that describes it comes first, the opposite of Portuguese.<br>ponto de ônibus = bus stop</p>
+<div class="legend"><span class="r1">the describing word</span><span class="r3">the main word</span></div>
+<div class="formula"><span class="r1">noun</span><i>+</i><span class="r3">noun</span></div>
+
+<h3>Compound nouns — the order</h3>
+<p class="cond">The first noun works as an adjective for the second</p>
+<ul class="ex">
+<li><span class="r1">bus</span> <span class="r3">stop</span> <span class="pt">= ponto de ônibus</span></li>
+<li><span class="r1">credit</span> <span class="r3">card</span> <span class="pt">= cartão de crédito</span></li>
+<li><span class="r1">kitchen</span> <span class="r3">table</span> <span class="pt">= mesa da cozinha</span></li>
+<li><span class="r1">winter</span> <span class="r3">jacket</span> <span class="pt">= jaqueta de inverno</span></li>
+</ul>
+<p>Read it from the end: a <i>bus stop</i> is a kind of <i>stop</i>. Switching the order changes the thing: <i>a flower garden</i> = a garden of flowers; <i>a garden flower</i> = a flower that grows in gardens.</p>
+<p class="cond">What the first noun can show</p>
+<ul class="ex">
+<li><span class="r1">plastic</span> <span class="r3">bag</span> <span class="pt">— material</span></li>
+<li><span class="r1">coffee</span> <span class="r3">shop</span> <span class="pt">— what is sold or done there</span></li>
+<li><span class="r1">summer</span> <span class="r3">vacation</span> <span class="pt">— time</span></li>
+<li><span class="r1">office</span> <span class="r3">chair</span> <span class="pt">— place</span></li>
+<li><span class="r1">tooth</span><span class="r3">brush</span> <span class="pt">— purpose</span></li>
+</ul>
+<p class="cond">Three or more nouns — also read from the end</p>
+<ul class="ex">
+<li><span class="r1">city bus</span> <span class="r3">driver</span> <span class="pt">= motorista de ônibus urbano</span></li>
+<li><span class="r1">customer service</span> <span class="r3">manager</span> <span class="pt">= gerente de atendimento ao cliente</span></li>
+</ul>
+
+<h3>The first noun stays singular</h3>
+<ul class="ex">
+<li>a <span class="r1">tooth</span><span class="r3">brush</span> <span class="pt">— a brush for your teeth, but not <s>teethbrush</s></span></li>
+<li>a <span class="r1">shoe</span> <span class="r3">store</span> <span class="pt">— a store that sells shoes</span></li>
+<li>a <span class="r1">ten-page</span> <span class="r3">report</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> Words that only exist in the plural or change meaning in the singular: <i>clothes store, sports car, sales manager, savings account, glasses case</i>.</li>
+<li><span class="tag">Exception</span> <b>man</b> and <b>woman</b> agree in the plural: <i>a woman doctor</i> <span class="ar">→</span> <i>women doctors</i>.</li>
+</ol>
+
+<h3>One word, two words or a hyphen</h3>
+<p>There's no fixed rule: you have to memorize them, and dictionaries sometimes disagree. Over time, compounds tend to close up: <i>e-mail</i> <span class="ar">→</span> <i>email</i>, <i>web site</i> <span class="ar">→</span> <i>website</i>.</p>
+<table>
+<tr><th>Spelling</th><th>Examples</th></tr>
+<tr><td>one word</td><td>bedroom, toothbrush, haircut, password, keyboard, smartphone</td></tr>
+<tr><td>two words</td><td>bus stop, credit card, living room, traffic light, coffee shop</td></tr>
+<tr><td>hyphen</td><td>mother-in-law, check-in, passer-by, grown-up</td></tr>
+</table>
+
+<h3>Kinds of compound nouns</h3>
+<table>
+<tr><th>Form</th><th>Examples</th></tr>
+<tr><td>noun + noun</td><td>smartphone, password, keyboard, traffic light</td></tr>
+<tr><td>-⁠ING + noun: purpose</td><td>swimming pool, washing machine, parking lot, sleeping bag, dining room</td></tr>
+<tr><td>adjective + noun</td><td>blackboard, software, greenhouse, hot dog</td></tr>
+<tr><td>verb + particle</td><td>breakdown, checkout, takeoff, setup, login</td></tr>
+</table>
+<p class="cond">-⁠ING for purpose × -⁠ING for an action</p>
+<ul class="ex">
+<li>a <span class="r1">sleeping</span> <span class="r3">bag</span> <span class="pt">— a bag for sleeping in; the bag doesn't sleep</span></li>
+<li>a sleeping baby <span class="pt">— a baby who is sleeping: an ordinary adjective</span></li>
+</ul>
+
+<h3>Pronunciation: stress on the first word</h3>
+<ul class="ex">
+<li>a GREENhouse <span class="pt">= uma estufa</span></li>
+<li>a green HOUSE <span class="pt">= uma casa verde</span></li>
+<li>a BLACKboard <span class="pt">= uma lousa</span> <span class="ar">→</span> a black BOARD <span class="pt">= uma tábua preta</span></li>
+<li>a SWIMming pool, a BUS stop, a CREDit card</li>
+</ul>
+
+<h3>The plural — on the main word</h3>
+<ul class="ex">
+<li>bus stop <span class="ar">→</span> bus <span class="r3">stops</span></li>
+<li>mother-in-law <span class="ar">→</span> <span class="r3">mothers</span>-in-law</li>
+<li>passer-by <span class="ar">→</span> <span class="r3">passers</span>-by</li>
+<li>attorney general <span class="ar">→</span> <span class="r3">attorneys</span> general</li>
+</ul>
+<p class="cond">Verb + particle — the S goes at the end</p>
+<ul class="ex">
+<li>takeoff <span class="ar">→</span> takeoffs</li>
+<li>grown-up <span class="ar">→</span> grown-ups</li>
+</ul>
+<p>In speech, many native speakers say <i>mother-in-laws</i>. In formal writing, use <i>mothers-in-law</i>.</p>
+
+<h3>Verb in two words, noun in one</h3>
+<p>Many phrasal verbs become nouns; then they're written as one word or with a hyphen, and the stress moves to the first part.</p>
+<ul class="ex">
+<li>I need to log IN. <span class="pt">— verb</span><ul class="ex"><li>Enter your LOGin. <span class="pt">— noun</span></li></ul></li>
+<li>Let's set up the router.<ul class="ex"><li>The setup is easy.</li></ul></li>
+<li>What time do we check in?<ul class="ex"><li>The check-in is at 2 p.m.</li></ul></li>
+<li>The car broke down.<ul class="ex"><li>We had a breakdown on the highway.</li></ul></li>
+</ul>
+
+<h3>Compound or possessive?</h3>
+<p class="cond">Compound — type or purpose</p>
+<ul class="ex">
+<li>a <span class="r1">coffee</span> <span class="r3">cup</span> <span class="pt">= a cup for coffee (it can be empty)</span></li>
+<li>the <span class="r1">car</span> <span class="r3">door</span> <span class="pt">— not <s>the car's door</s></span></li>
+</ul>
+<p class="cond">Of — the contents</p>
+<ul class="ex">
+<li>a cup of coffee <span class="pt">= a cup with coffee in it</span></li>
+</ul>
+<p class="cond">'S — whose it is, or made for people and animals</p>
+<ul class="ex">
+<li>my brother's car</li>
+<li>a women's magazine, a children's book, cow's milk</li>
+</ul>
+<p class="cond">The possessive 'S goes at the end of the whole compound</p>
+<ul class="ex">
+<li>my mother-in-law's house</li>
+<li>the Secretary of State's office</li>
+</ul>
+<p>More in the lesson Possessive 's (A1).</p>
+
+<h3>Compound adjectives</h3>
+<div class="formula"><span class="r1">compound adjective</span><i>+</i><span class="r3">noun</span></div>
+<p class="cond">Number + noun — hyphen and no plural</p>
+<ul class="ex">
+<li>The drive takes two hours. <span class="ar">→</span> a <span class="r1">two-hour</span> <span class="r3">drive</span> <span class="pt">— not <s>two-hours</s></span></li>
+<li>She is 20 years old. <span class="ar">→</span> a <span class="r1">20-year-old</span> <span class="r3">woman</span></li>
+<li>a <span class="r1">ten-dollar</span> <span class="r3">bill</span></li>
+<li>a <span class="r1">five-star</span> <span class="r3">hotel</span></li>
+<li>a <span class="r1">30-square-meter</span> <span class="r3">apartment</span></li>
+<li>The Wright brothers' first flight, in 1903, was a <span class="r1">twelve-second</span> <span class="r3">trip</span>.</li>
+</ul>
+<p class="cond">X-year-old is also a noun</p>
+<ul class="ex">
+<li>My five-year-old loves dinosaurs. <span class="pt">= Meu filho de cinco anos…</span></li>
+</ul>
+<p class="cond">Kinds of compound adjectives</p>
+<table>
+<tr><th>Form</th><th>Examples</th></tr>
+<tr><td>adjective + noun + -⁠ED</td><td>blue-eyed, long-haired, left-handed, open-minded</td></tr>
+<tr><td>adverb + participle</td><td>well-known, well-paid, badly paid</td></tr>
+<tr><td>adjective + participle</td><td>old-fashioned, ready-made, short-lived</td></tr>
+<tr><td>noun + participle</td><td>homemade, handmade, solar-powered, man-made</td></tr>
+<tr><td>adjective + -⁠ING</td><td>good-looking, easygoing, hard-working, long-lasting</td></tr>
+<tr><td>noun + -⁠ING</td><td>record-breaking, time-consuming, English-speaking</td></tr>
+<tr><td>noun + adjective</td><td>world-famous, sugar-free, user-friendly, waterproof</td></tr>
+<tr><td>adjective + noun</td><td>long-term, full-time, last-minute, high-quality</td></tr>
+</table>
+<p class="cond">Whole phrases as adjectives</p>
+<ul class="ex">
+<li>a <span class="r1">once-in-a-lifetime</span> <span class="r3">opportunity</span></li>
+<li>an <span class="r1">up-to-date</span> <span class="r3">list</span></li>
+<li>a <span class="r1">never-ending</span> <span class="r3">story</span></li>
+</ul>
+
+<h3>When the hyphen appears</h3>
+<p class="cond">Before the noun — hyphen; after the verb — usually none</p>
+<ul class="ex">
+<li>She is a <span class="r1">well-known</span> <span class="r3">singer</span>.<ul class="ex"><li>The singer is well known.</li></ul></li>
+<li>an <span class="r1">up-to-date</span> <span class="r3">list</span><ul class="ex"><li>The list is up to date.</li></ul></li>
+<li>a <span class="r1">full-time</span> <span class="r3">job</span><ul class="ex"><li>I work full time.</li></ul></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> After an -⁠LY adverb, there's no hyphen: <i>a newly built house, a badly paid job</i>.</li>
+<li><span class="tag">Exception</span> Compounds with <b>self-</b>, <b>ex-</b> and <b>all-</b> always have a hyphen: <i>She's very self-confident.</i></li>
+<li><span class="tag">Exception</span> Those the dictionary lists with a hyphen keep it after the verb: <i>He's left-handed. She's good-looking.</i></li>
+</ol>
+<p class="cond">Comparative and superlative</p>
+<ul class="ex">
+<li>better-known, best-known <span class="pt">— more well-known is also used</span></li>
+<li>the most time-consuming task</li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in informal writing and on social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">No hyphen</p>
+<ul class="ex">
+<li>a 10 minute walk <span class="pt">— standard: a 10-minute walk</span></li>
+</ul>
+<p class="cond">Compounds made up on the spot, for fun</p>
+<ul class="ex">
+<li>I'm a don't-talk-to-me-before-coffee kind of person. <span class="pt">= Sou do tipo "não fale comigo antes do café".</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>The main word goes last.</b><br>✓ a bus stop<br><span class="no">✗ <s>a stop bus</s> <s>a stop of bus</s></span></li>
+<li><b>No plural in a compound adjective.</b><br>✓ a 20-year-old student<br><span class="no">✗ <s>a 20-years-old student</s></span></li>
+<li><b>With no noun after it, no hyphen and a plural.</b><br>✓ She's 20 years old.<br><span class="no">✗ <s>She's 20-year-old.</s></span></li>
+<li><b>The first noun stays singular.</b><br>✓ a toothbrush, a shoe store<br><span class="no">✗ <s>a teethbrush</s> <s>a shoes store</s></span></li>
+<li><b>For objects, a compound, not 'S.</b><br>✓ the car door, the table leg<br><span class="no">✗ <s>the car's door</s> <s>the table's leg</s></span></li>
+<li><b>"Garrafa de vidro" (material) is a compound.</b><br>✓ a glass bottle<br><span class="no">✗ <s>a bottle of glass</s></span></li>
+<li><b>Coffee cup ≠ cup of coffee.</b><br>✓ Can I have a cup of coffee? <span class="no">— with coffee</span><br>✓ I broke a coffee cup. <span class="no">— the cup</span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
