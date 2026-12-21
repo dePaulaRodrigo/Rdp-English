@@ -401,7 +401,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"third-conditional","title":"Third Conditional","area":"Inglês Cotidiano","icon":"⏪","color":"#f2e6e6","level":"B2","part":13,"order":64,"tags":["third conditional","if I had known","would have","could have","might have","had I known","without","otherwise","would've","regrets"],"kw":["Com outros modais","As contrações","Nunca WOULD HAVE depois do IF","A inversão sem IF (formal)","Sem o IF","IF × WHETHER","With other modals","Contractions","Never WOULD HAVE after IF","Inversion without IF (formal)","Without IF"],"v":"b01acb05","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"third-conditional","title":"Third Conditional","area":"Inglês Cotidiano","icon":"⏪","color":"#f2e6e6","level":"B2","part":13,"order":64,"tags":["third conditional","if I had known","would have","could have","might have","had I known","without","otherwise","would've","regrets"],"kw":["A ordem das partes","Para que serve","Com outros modais","Contínuo e passiva","As contrações","Inversão sem IF (formal)","Sem o IF","Lições vizinhas","IF × WHETHER","O nosso \"se eu soubesse\"","Clause order","What it's for","With other modals","Continuous and passive","Contractions","Inversion without IF (formal)","Without IF","Related lessons","Portuguese \"se eu soubesse\""],"v":"8d4b8385","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":6},
 {"id":"dialogue-hard","type":"gap","n":8},

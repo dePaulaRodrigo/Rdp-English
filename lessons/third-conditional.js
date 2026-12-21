@@ -5,69 +5,383 @@ addLesson({
   tags:["third conditional","if I had known","would have","could have","might have","had I known","without","otherwise","would've","regrets"],
   explanation:{
 pt:`
-    <h2>Mudando o passado: a terceira condicional</h2>
-    <p>Fala de coisas <b>impossíveis</b>, porque altera o passado. Serve muito para arrependimentos.</p>
-    <p><b>if + had + particípio, would have + particípio</b></p>
-    <ul>
-      <li>If I had saved money, I wouldn't have needed a loan.</li>
-      <li>If I had left earlier, I would have arrived on time.</li>
-      <li>I would have called you if I had known.</li>
-    </ul>
-    <h3>Com outros modais</h3>
-    <ul>
-      <li><b>could have</b> = poderia ter: If I had studied, I could have passed.</li>
-      <li><b>might have</b> = talvez tivesse: If Napoleon hadn't invaded Russia in 1812, he might have kept his empire.</li>
-    </ul>
-    <h3>As contrações</h3>
-    <p>If I<b>'d</b> known, I<b>'d have</b> come. ('d = had na condição; 'd = would na consequência)<br>would've /ˈwʊdəv/. O certo é sempre <b>have</b>, nunca <s>would of</s>.</p>
-    <h3>Nunca WOULD HAVE depois do IF</h3>
-    <p><b>If I had known</b> (<s>If I would have known</s>). A forma riscada aparece na fala americana, mas é considerada erro na norma padrão.</p>
-    <h3>A inversão sem IF (formal)</h3>
-    <ul>
-      <li><b>Had I</b> known, I would have helped. = If I had known…</li>
-      <li><b>Had she not</b> interrupted me, I wouldn't have yelled.</li>
-    </ul>
-    <h3>Sem o IF</h3>
-    <ul>
-      <li><b>Without</b> your help, I would have failed.</li>
-      <li><b>But for</b> the rain, we would have won. (formal)</li>
-      <li>I left early. <b>Otherwise</b>, I would have missed the train. (senão)</li>
-    </ul>
-    <h3>IF × WHETHER</h3>
-    <p><b>whether</b> = se (entre duas opções): I don't know whether you're joking or serious.</p>
-    <p class="note">If Bell had arrived at the patent office a few hours later, in 1876, Elisha Gray might have gotten the patent for the telephone.</p>`,
+<div class="kit">
+<h2>Mudando o passado: a terceira condicional</h2>
+<p class="gist">If + had + particípio, would have + particípio: um passado que não aconteceu. <br>If I had known, I would have come. = Se eu tivesse sabido, teria vindo.</p>
+<div class="legend"><span class="r1">condição</span><span class="r2">consequência</span></div>
+<div class="formula"><span class="r1">if + had + particípio</span><i>,</i><span class="r2">would have + particípio</span></div>
+
+<h3>A forma</h3>
+<p>A condição vai no past perfect (<i>had</i> + particípio). A consequência usa <i>would have</i> + particípio. O passado é imaginário: o fato real foi o contrário.</p>
+<p class="cond">Afirmativa</p>
+<ul class="ex">
+<li><span class="r1">If I had left earlier</span>, <span class="r2">I would have arrived on time</span>. <span class="pt">— não saí cedo e cheguei atrasado</span></li>
+<li><span class="r1">If I had worked harder</span>, <span class="r2">I would have gotten a better position</span>.</li>
+</ul>
+<p class="cond">Negativa — hadn't, wouldn't have</p>
+<ul class="ex">
+<li><span class="r1">If I had saved money</span>, <span class="r2">I wouldn't have needed a loan</span>.</li>
+<li><span class="r1">If I hadn't listened to my mom</span>, <span class="r2">I would have quit college</span>.</li>
+</ul>
+<p class="cond">Pergunta — would antes do sujeito</p>
+<ul class="ex">
+<li>What <span class="r2">would you have done</span> <span class="r1">if you had lost your passport</span>?</li>
+<li><span class="r2">Would you have bought the car</span> <span class="r1">if you had seen the price</span>?</li>
+</ul>
+<p class="cond">Had + had — quando o verbo principal é have</p>
+<ul class="ex">
+<li><span class="r1">If I had had more time</span>, <span class="r2">I would have called you</span>. <span class="pt">— o primeiro had é auxiliar; o segundo, o verbo "ter"</span></li>
+</ul>
+
+<h3>A ordem das partes</h3>
+<p class="cond">Condição primeiro — com vírgula</p>
+<ul class="ex">
+<li><span class="r1">If I had known</span>, <span class="r2">I would have helped</span>.</li>
+</ul>
+<p class="cond">Consequência primeiro — sem vírgula</p>
+<ul class="ex">
+<li><span class="r2">I would have called you</span> <span class="r1">if I had known</span>.</li>
+</ul>
+
+<h3>Para que serve</h3>
+<p class="cond">Arrependimento</p>
+<ul class="ex">
+<li><span class="r1">If I had studied</span>, <span class="r2">I would have passed</span>.</li>
+</ul>
+<p class="cond">Crítica</p>
+<ul class="ex">
+<li><span class="r1">If you had told me</span>, <span class="r2">I would have helped you</span>. <span class="pt">— por que você não me contou?</span></li>
+</ul>
+<p class="cond">Alívio — o pior não aconteceu</p>
+<ul class="ex">
+<li><span class="r1">If I hadn't seen the car</span>, <span class="r2">it would have hit me</span>.</li>
+</ul>
+<p class="cond">Especulação sobre a história</p>
+<ul class="ex">
+<li><span class="r1">If Napoleon hadn't invaded Russia in 1812</span>, <span class="r2">he might have kept his empire much longer</span>.</li>
+<li><span class="r1">If Alexander Graham Bell had arrived at the patent office a few hours later</span>, <span class="r2">Elisha Gray might have gotten the patent for the telephone</span>. <span class="pt">— os dois registraram pedidos no mesmo dia, 14 de fevereiro de 1876</span></li>
+</ul>
+
+<h3>Com outros modais</h3>
+<p class="cond">could have — poderia ter (capacidade ou possibilidade)</p>
+<ul class="ex">
+<li><span class="r1">If I had studied</span>, <span class="r2">I could have passed the test</span>.</li>
+</ul>
+<p class="cond">might have, may have — talvez tivesse</p>
+<ul class="ex">
+<li><span class="r1">If we had taken a taxi</span>, <span class="r2">we might have caught the flight</span>.</li>
+</ul>
+<p class="cond">couldn't have — não teria conseguido</p>
+<ul class="ex">
+<li><span class="r1">If you hadn't helped me</span>, <span class="r2">I couldn't have finished</span>.</li>
+</ul>
+<p>Para esses modais sozinhos, sem <i>if</i>, veja a lição Modals + Present Perfect (B2).</p>
+
+<h3>Contínuo e passiva</h3>
+<p class="cond">had been + -⁠ING, would have been + -⁠ING — ação em andamento</p>
+<ul class="ex">
+<li><span class="r1">If I hadn't been driving so fast</span>, <span class="r2">I wouldn't have gotten a ticket</span>.</li>
+<li><span class="r1">If you had called at midnight</span>, <span class="r2">I would have been sleeping</span>.</li>
+</ul>
+<p class="cond">had been + particípio, would have been + particípio — passiva</p>
+<ul class="ex">
+<li><span class="r1">If the bridge had been built properly</span>, <span class="r2">it wouldn't have collapsed</span>.</li>
+<li><span class="r1">If he had applied</span>, <span class="r2">he would have been hired</span>.</li>
+</ul>
+
+<h3>As contrações</h3>
+<p class="cond">'d = had na condição; 'd = would na consequência</p>
+<ul class="ex">
+<li><span class="r1">If I'd known</span>, <span class="r2">I'd have come</span>. <span class="pt">= If I had known, I would have come.</span></li>
+</ul>
+<p class="cond">would've, could've, might've — o have fica fraco</p>
+<ul class="ex">
+<li><span class="r2">I would've helped</span>. <span class="pt">— pronúncia: /ˈwʊdəv/</span></li>
+</ul>
+<p>Na escrita, o <i>have</i> é sempre <b>have</b>: nunca <s>would of</s>.</p>
+
+<h3>Inversão sem IF (formal)</h3>
+<p class="cond">Had + sujeito + particípio = if + sujeito + had + particípio</p>
+<ul class="ex">
+<li><span class="r1">Had I known</span>, <span class="r2">I would have helped</span>. <span class="pt">= If I had known…</span></li>
+<li><span class="r1">Had I bought a car</span>, <span class="r2">I would've spent a lot of money</span>.</li>
+<li><span class="r2">Would you have bought it</span> <span class="r1">had you seen the price</span>?</li>
+</ul>
+<p class="cond">Negativa — had + sujeito + not, sem contração</p>
+<ul class="ex">
+<li><span class="r1">Had she not interrupted me</span>, <span class="r2">I wouldn't have had to yell</span>. <span class="pt">— <s>Hadn't she interrupted me</s></span></li>
+</ul>
+<p>Para mais inversões, veja a lição Inversion for Emphasis (C1).</p>
+
+<h3>Sem o IF</h3>
+<p class="cond">if it hadn't been for, had it not been for — se não fosse</p>
+<ul class="ex">
+<li><span class="r1">If it hadn't been for you</span>, <span class="r2">I would have failed</span>. <span class="pt">= Se não fosse você, eu teria sido reprovado.</span></li>
+<li><span class="r1">Had it not been for the rain</span>, <span class="r2">we would have won</span>. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">without, but for — sem</p>
+<ul class="ex">
+<li><span class="r1">Without your help</span>, <span class="r2">I would have failed</span>. <span class="pt">= If you hadn't helped me…</span></li>
+<li><span class="r1">But for the rain</span>, <span class="r2">we would have won</span>. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">otherwise — senão</p>
+<ul class="ex">
+<li>I left early. <span class="r1">Otherwise</span>, <span class="r2">I would have missed the train</span>.</li>
+</ul>
+<p class="cond">what if, suppose, imagine — e se…?</p>
+<ul class="ex">
+<li><span class="r1">What if I had said no</span>? <span class="pt">= E se eu tivesse dito não?</span></li>
+<li><span class="r1">Suppose you had missed the flight</span>. <span class="r2">What would you have done</span>?</li>
+</ul>
+
+<h3>Lições vizinhas</h3>
+<p class="cond">Passado na condição, presente no resultado — condicional mista</p>
+<ul class="ex">
+<li><span class="r1">If I had taken that job</span>, <span class="r2">I would be rich now</span>.</li>
+</ul>
+<p>Veja a lição Mixed Conditionals (C1).</p>
+<p class="cond">Só o arrependimento — wish, if only</p>
+<ul class="ex">
+<li>I wish I had studied more. If only I had listened!</li>
+</ul>
+<p>Veja a lição Wish, If Only, I'd Rather (B2).</p>
+
+<h3>IF × WHETHER</h3>
+<p class="cond">if — condição: se x, então y</p>
+<ul class="ex">
+<li><span class="r1">If I had known</span>, <span class="r2">I would have told you</span>.</li>
+</ul>
+<p class="cond">whether — "se" entre duas opções</p>
+<ul class="ex">
+<li>I don't know whether you're joking or being serious.</li>
+</ul>
+
+<h3>O nosso "se eu soubesse"</h3>
+<p>Na fala, o português usa o mesmo tempo para o presente e para o passado: "se eu soubesse, tinha ido". Em inglês, o passado imaginário pede a terceira condicional.</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>Se eu soubesse (agora), iria.</td><td>If I knew, I would go.<br><span class="pt">segunda condicional</span></td></tr>
+<tr><td>Se eu soubesse (ontem), tinha ido.</td><td><span class="r1">If I had known</span>, <span class="r2">I would have gone</span>.<br><span class="pt">terceira condicional</span></td></tr>
+</table>
+
+<h3>Na fala do dia a dia</h3>
+<p class="cond">If I would have — comum na fala americana</p>
+<ul class="ex">
+<li>If I would have known, I would have come. <span class="pt">— padrão: If I had known…</span></li>
+</ul>
+<p class="cond">If I'd have, if I had have — comum na fala britânica e americana</p>
+<ul class="ex">
+<li>If I'd have known… <span class="pt">— padrão: If I'd known…</span></li>
+</ul>
+<p class="cond">woulda, coulda — escrita informal</p>
+<ul class="ex">
+<li>I woulda helped. <span class="pt">— padrão: I would've helped.</span></li>
+</ul>
+<p>São formas reais, mas fora da norma padrão. Em prova, texto e entrevista, use <i>if + had + particípio</i>.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Passado imaginário é terceira condicional, não segunda.</b><br>✓ If I had known, I would have come.<br><span class="no">✗ <s>If I knew, I would come.</s> falando de ontem</span></li>
+<li><b>Nunca WOULD depois do IF.</b><br>✓ If I had known…<br><span class="no">✗ <s>If I would have known…</s> <s>If I would know…</s></span></li>
+<li><b>Particípio depois de have, nos dois lados.</b><br>✓ If I had gone, I would have seen her.<br><span class="no">✗ <s>If I had went…</s> <s>I would have saw her.</s></span></li>
+<li><b>Não existe would of.</b><br>✓ I would've helped.<br><span class="no">✗ <s>I would of helped.</s></span></li>
+<li><b>Na consequência, não falta o HAVE.</b><br>✓ I would have called you.<br><span class="no">✗ <s>I would called you.</s> <s>I would had called you.</s></span></li>
+<li><b>Na inversão negativa, sem contração.</b><br>✓ Had she not called…<br><span class="no">✗ <s>Hadn't she called…</s></span></li>
+<li><b>Depois de preposição ou antes de TO, só whether.</b><br>✓ It depends on whether he comes. I can't decide whether to go.<br><span class="no">✗ <s>It depends on if he comes.</s> <s>I can't decide if to go.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Changing the past: the third conditional</h2>
-    <p>It talks about <b>impossible</b> things, because it changes the past. It's very useful for regrets.</p>
-    <p><b>if + had + past participle, would have + past participle</b></p>
-    <ul>
-      <li>If I had saved money, I wouldn't have needed a loan.</li>
-      <li>If I had left earlier, I would have arrived on time.</li>
-      <li>I would have called you if I had known.</li>
-    </ul>
-    <h3>With other modals</h3>
-    <ul>
-      <li><b>could have</b>: If I had studied, I could have passed.</li>
-      <li><b>might have</b>: If Napoleon hadn't invaded Russia in 1812, he might have kept his empire.</li>
-    </ul>
-    <h3>Contractions</h3>
-    <p>If I<b>'d</b> known, I<b>'d have</b> come. ('d = had in the condition; 'd = would in the result)<br>would've /ˈwʊdəv/. It's always <b>have</b>, never <s>would of</s>.</p>
-    <h3>Never WOULD HAVE after IF</h3>
-    <p><b>If I had known</b> (<s>If I would have known</s>). The crossed-out form is heard in American speech, but it's considered an error in standard English.</p>
-    <h3>Inversion without IF (formal)</h3>
-    <ul>
-      <li><b>Had I</b> known, I would have helped. = If I had known…</li>
-      <li><b>Had she not</b> interrupted me, I wouldn't have yelled.</li>
-    </ul>
-    <h3>Without IF</h3>
-    <ul>
-      <li><b>Without</b> your help, I would have failed.</li>
-      <li><b>But for</b> the rain, we would have won. (formal)</li>
-      <li>I left early. <b>Otherwise</b>, I would have missed the train.</li>
-    </ul>
-    <h3>IF × WHETHER</h3>
-    <p><b>whether</b> = if (between two options): I don't know whether you're joking or serious.</p>
-    <p class="note">If Bell had arrived at the patent office a few hours later, in 1876, Elisha Gray might have gotten the patent for the telephone.</p>`
+<div class="kit">
+<h2>Changing the Past: the Third Conditional</h2>
+<p class="gist">If + had + past participle, would have + past participle: a past that didn't happen. <br>If I had known, I would have come.</p>
+<div class="legend"><span class="r1">condition</span><span class="r2">result</span></div>
+<div class="formula"><span class="r1">if + had + past participle</span><i>,</i><span class="r2">would have + past participle</span></div>
+
+<h3>The form</h3>
+<p>The condition is in the past perfect (<i>had</i> + past participle). The result uses <i>would have</i> + past participle. The past is imaginary: what really happened was the opposite.</p>
+<p class="cond">Affirmative</p>
+<ul class="ex">
+<li><span class="r1">If I had left earlier</span>, <span class="r2">I would have arrived on time</span>. <span class="pt">— I didn't leave early, and I was late</span></li>
+<li><span class="r1">If I had worked harder</span>, <span class="r2">I would have gotten a better position</span>.</li>
+</ul>
+<p class="cond">Negative — hadn't, wouldn't have</p>
+<ul class="ex">
+<li><span class="r1">If I had saved money</span>, <span class="r2">I wouldn't have needed a loan</span>.</li>
+<li><span class="r1">If I hadn't listened to my mom</span>, <span class="r2">I would have quit college</span>.</li>
+</ul>
+<p class="cond">Question — would before the subject</p>
+<ul class="ex">
+<li>What <span class="r2">would you have done</span> <span class="r1">if you had lost your passport</span>?</li>
+<li><span class="r2">Would you have bought the car</span> <span class="r1">if you had seen the price</span>?</li>
+</ul>
+<p class="cond">Had + had — when the main verb is have</p>
+<ul class="ex">
+<li><span class="r1">If I had had more time</span>, <span class="r2">I would have called you</span>. <span class="pt">— the first had is the auxiliary; the second is the verb "have"</span></li>
+</ul>
+
+<h3>Clause order</h3>
+<p class="cond">Condition first — with a comma</p>
+<ul class="ex">
+<li><span class="r1">If I had known</span>, <span class="r2">I would have helped</span>.</li>
+</ul>
+<p class="cond">Result first — no comma</p>
+<ul class="ex">
+<li><span class="r2">I would have called you</span> <span class="r1">if I had known</span>.</li>
+</ul>
+
+<h3>What it's for</h3>
+<p class="cond">Regret</p>
+<ul class="ex">
+<li><span class="r1">If I had studied</span>, <span class="r2">I would have passed</span>.</li>
+</ul>
+<p class="cond">Criticism</p>
+<ul class="ex">
+<li><span class="r1">If you had told me</span>, <span class="r2">I would have helped you</span>. <span class="pt">— why didn't you tell me?</span></li>
+</ul>
+<p class="cond">Relief — the worst didn't happen</p>
+<ul class="ex">
+<li><span class="r1">If I hadn't seen the car</span>, <span class="r2">it would have hit me</span>.</li>
+</ul>
+<p class="cond">Speculating about history</p>
+<ul class="ex">
+<li><span class="r1">If Napoleon hadn't invaded Russia in 1812</span>, <span class="r2">he might have kept his empire much longer</span>.</li>
+<li><span class="r1">If Alexander Graham Bell had arrived at the patent office a few hours later</span>, <span class="r2">Elisha Gray might have gotten the patent for the telephone</span>. <span class="pt">— both filed on the same day, February 14, 1876</span></li>
+</ul>
+
+<h3>With other modals</h3>
+<p class="cond">could have — ability or possibility</p>
+<ul class="ex">
+<li><span class="r1">If I had studied</span>, <span class="r2">I could have passed the test</span>.</li>
+</ul>
+<p class="cond">might have, may have — maybe</p>
+<ul class="ex">
+<li><span class="r1">If we had taken a taxi</span>, <span class="r2">we might have caught the flight</span>.</li>
+</ul>
+<p class="cond">couldn't have — wouldn't have been able to</p>
+<ul class="ex">
+<li><span class="r1">If you hadn't helped me</span>, <span class="r2">I couldn't have finished</span>.</li>
+</ul>
+<p>For these modals on their own, without <i>if</i>, see the lesson Modals + Present Perfect (B2).</p>
+
+<h3>Continuous and passive</h3>
+<p class="cond">had been + -⁠ING, would have been + -⁠ING — an action in progress</p>
+<ul class="ex">
+<li><span class="r1">If I hadn't been driving so fast</span>, <span class="r2">I wouldn't have gotten a ticket</span>.</li>
+<li><span class="r1">If you had called at midnight</span>, <span class="r2">I would have been sleeping</span>.</li>
+</ul>
+<p class="cond">had been + past participle, would have been + past participle — passive</p>
+<ul class="ex">
+<li><span class="r1">If the bridge had been built properly</span>, <span class="r2">it wouldn't have collapsed</span>.</li>
+<li><span class="r1">If he had applied</span>, <span class="r2">he would have been hired</span>.</li>
+</ul>
+
+<h3>Contractions</h3>
+<p class="cond">'d = had in the condition; 'd = would in the result</p>
+<ul class="ex">
+<li><span class="r1">If I'd known</span>, <span class="r2">I'd have come</span>. <span class="pt">= If I had known, I would have come.</span></li>
+</ul>
+<p class="cond">would've, could've, might've — have becomes weak</p>
+<ul class="ex">
+<li><span class="r2">I would've helped</span>. <span class="pt">— pronunciation: /ˈwʊdəv/</span></li>
+</ul>
+<p>In writing, <i>have</i> is always <b>have</b>: never <s>would of</s>.</p>
+
+<h3>Inversion without IF (formal)</h3>
+<p class="cond">Had + subject + past participle = if + subject + had + past participle</p>
+<ul class="ex">
+<li><span class="r1">Had I known</span>, <span class="r2">I would have helped</span>. <span class="pt">= If I had known…</span></li>
+<li><span class="r1">Had I bought a car</span>, <span class="r2">I would've spent a lot of money</span>.</li>
+<li><span class="r2">Would you have bought it</span> <span class="r1">had you seen the price</span>?</li>
+</ul>
+<p class="cond">Negative — had + subject + not, no contraction</p>
+<ul class="ex">
+<li><span class="r1">Had she not interrupted me</span>, <span class="r2">I wouldn't have had to yell</span>. <span class="pt">— <s>Hadn't she interrupted me</s></span></li>
+</ul>
+<p>For more inversion, see the lesson Inversion for Emphasis (C1).</p>
+
+<h3>Without IF</h3>
+<p class="cond">if it hadn't been for, had it not been for — without</p>
+<ul class="ex">
+<li><span class="r1">If it hadn't been for you</span>, <span class="r2">I would have failed</span>.</li>
+<li><span class="r1">Had it not been for the rain</span>, <span class="r2">we would have won</span>. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">without, but for</p>
+<ul class="ex">
+<li><span class="r1">Without your help</span>, <span class="r2">I would have failed</span>. <span class="pt">= If you hadn't helped me…</span></li>
+<li><span class="r1">But for the rain</span>, <span class="r2">we would have won</span>. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">otherwise — if not</p>
+<ul class="ex">
+<li>I left early. <span class="r1">Otherwise</span>, <span class="r2">I would have missed the train</span>.</li>
+</ul>
+<p class="cond">what if, suppose, imagine</p>
+<ul class="ex">
+<li><span class="r1">What if I had said no</span>?</li>
+<li><span class="r1">Suppose you had missed the flight</span>. <span class="r2">What would you have done</span>?</li>
+</ul>
+
+<h3>Related lessons</h3>
+<p class="cond">Past condition, present result — mixed conditional</p>
+<ul class="ex">
+<li><span class="r1">If I had taken that job</span>, <span class="r2">I would be rich now</span>.</li>
+</ul>
+<p>See the lesson Mixed Conditionals (C1).</p>
+<p class="cond">Regret alone — wish, if only</p>
+<ul class="ex">
+<li>I wish I had studied more. If only I had listened!</li>
+</ul>
+<p>See the lesson Wish, If Only, I'd Rather (B2).</p>
+
+<h3>IF × WHETHER</h3>
+<p class="cond">if — a condition: if x, then y</p>
+<ul class="ex">
+<li><span class="r1">If I had known</span>, <span class="r2">I would have told you</span>.</li>
+</ul>
+<p class="cond">whether — choosing between two options</p>
+<ul class="ex">
+<li>I don't know whether you're joking or being serious.</li>
+</ul>
+
+<h3>Portuguese "se eu soubesse"</h3>
+<p>In speech, Portuguese uses the same tense for the present and the past: "se eu soubesse, tinha ido". In English, an imaginary past needs the third conditional.</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>Se eu soubesse (agora), iria.</td><td>If I knew, I would go.<br><span class="pt">second conditional</span></td></tr>
+<tr><td>Se eu soubesse (ontem), tinha ido.</td><td><span class="r1">If I had known</span>, <span class="r2">I would have gone</span>.<br><span class="pt">third conditional</span></td></tr>
+</table>
+
+<h3>In everyday speech</h3>
+<p class="cond">If I would have — common in American speech</p>
+<ul class="ex">
+<li>If I would have known, I would have come. <span class="pt">— standard: If I had known…</span></li>
+</ul>
+<p class="cond">If I'd have, if I had have — common in British and American speech</p>
+<ul class="ex">
+<li>If I'd have known… <span class="pt">— standard: If I'd known…</span></li>
+</ul>
+<p class="cond">woulda, coulda — informal writing</p>
+<ul class="ex">
+<li>I woulda helped. <span class="pt">— standard: I would've helped.</span></li>
+</ul>
+<p>These forms are real, but they are not standard. In tests, writing and interviews, use <i>if + had + past participle</i>.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>An imaginary past is the third conditional, not the second.</b><br>✓ If I had known, I would have come.<br><span class="no">✗ <s>If I knew, I would come.</s> talking about yesterday</span></li>
+<li><b>Never WOULD after IF.</b><br>✓ If I had known…<br><span class="no">✗ <s>If I would have known…</s> <s>If I would know…</s></span></li>
+<li><b>A past participle after have, in both clauses.</b><br>✓ If I had gone, I would have seen her.<br><span class="no">✗ <s>If I had went…</s> <s>I would have saw her.</s></span></li>
+<li><b>There is no would of.</b><br>✓ I would've helped.<br><span class="no">✗ <s>I would of helped.</s></span></li>
+<li><b>Don't drop HAVE in the result.</b><br>✓ I would have called you.<br><span class="no">✗ <s>I would called you.</s> <s>I would had called you.</s></span></li>
+<li><b>No contraction in negative inversion.</b><br>✓ Had she not called…<br><span class="no">✗ <s>Hadn't she called…</s></span></li>
+<li><b>After a preposition or before TO, only whether.</b><br>✓ It depends on whether he comes. I can't decide whether to go.<br><span class="no">✗ <s>It depends on if he comes.</s> <s>I can't decide if to go.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
