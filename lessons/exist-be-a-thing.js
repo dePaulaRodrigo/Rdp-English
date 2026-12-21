@@ -5,57 +5,305 @@ addLesson({
   tags:["exist","there be","be a thing","such a thing","existence","customs","curiosities"],
   explanation:{
 pt:`
-    <h2>Exist × There Be + Be a Thing</h2>
-    <h3>EXIST × THERE BE</h3>
-    <ul>
-      <li><b>there be</b> — o "tem", "há" do dia a dia: algo existe <b>num lugar</b>, numa quantidade. There is a bakery near my house.</li>
-      <li><b>exist</b> — a existência em si, em debates, ciência e filosofia. Does God exist?<br>Dinosaurs don't exist anymore.</li>
-    </ul>
-    <p class="note">"Tem uma padaria perto de casa" com <i>exist</i> soa estranho: <s>A bakery exists near my house.</s> → There is a bakery near my house.</p>
-    <p><i>Exist</i> é verbo de estado: não vai para o <i>-ing</i>. Unicorns don't exist (<s>aren't existing</s>).<br>Dodos existed until the 17th century.</p>
-    <table>
-      <tr><th>Palavra</th><th>Sentido</th></tr>
-      <tr><td>existence</td><td>existência</td></tr>
-      <tr><td>existing</td><td>existente</td></tr>
-      <tr><td>nonexistent</td><td>inexistente</td></tr>
-    </table>
-    <h3>There is no such thing as…</h3>
-    <p>= não existe isso de…: There's no such thing as a free lunch.<br>Is there such a thing as a perfect language?</p>
-    <h3>BE A THING — "isso existe?"</h3>
-    <p>No inglês informal, <b>be a thing</b> é existir como costume, tendência ou coisa comum.</p>
-    <ul>
-      <li>Is that a thing? — Isso existe? / Isso é comum?</li>
-      <li>Tipping is a thing in the US. — Dar gorjeta é costume nos EUA.</li>
-      <li>That's not a thing. — Isso não existe (ninguém faz isso).</li>
-      <li>It's becoming a thing. — Está virando moda.</li>
-    </ul>
-    <p class="note"><i>The thing is…</i> é outra expressão: "o problema é…". I'd love to go. The thing is, I don't have time.</p>`,
+<div class="kit">
+<h2>Exist × There Be × Be a Thing</h2>
+<p class="gist">"Tem uma padaria aqui" é THERE IS. EXIST fala da existência em si. BE A THING é "isso existe?" no sentido de costume ou moda. <br><span class="r1">There's</span> a bakery near my house. Do ghosts <span class="r2">exist</span>? Is brunch <span class="r3">a thing</span> in Brazil?</p>
+<div class="legend"><span class="r1">there be</span><span class="r2">exist</span><span class="r3">be a thing</span></div>
+<div class="formula"><span class="r1">there is / there are</span><i>+</i><span>algo</span><i>+</i><span>lugar ou quantidade</span></div>
+
+<h3>THERE BE: o "tem", o "há" do dia a dia</h3>
+<p class="cond">Algo existe num lugar, num momento, numa quantidade</p>
+<ul class="ex">
+<li><span class="r1">There is</span> a bakery near my house. <span class="pt">= Tem uma padaria perto de casa.</span></li>
+<li><span class="r1">There are</span> two people in the waiting room.</li>
+<li><span class="r1">There was</span> a problem with the payment.</li>
+<li><span class="r1">Are there</span> any questions?</li>
+</ul>
+<p>Todas as formas (<i>there was</i>, <i>there will be</i>, <i>there has been</i>…) estão na lição There Be (A1).</p>
+
+<h3>EXIST: a existência em si</h3>
+<p class="cond">Em debates, ciência, filosofia — existe ou não existe?</p>
+<ul class="ex">
+<li>Does God <span class="r2">exist</span>?</li>
+<li>Do ghosts <span class="r2">exist</span>?</li>
+<li>Dinosaurs don't <span class="r2">exist</span> anymore.</li>
+<li>Fossils show that most of the species that have ever <span class="r2">existed</span> on Earth no longer <span class="r2">exist</span>.</li>
+</ul>
+<p class="cond">"Tem X aqui" com EXIST soa estranho</p>
+<ul class="ex">
+<li><span class="r1">There is</span> a bakery near my house. <span class="pt">— <s>A bakery exists near my house.</s></span></li>
+</ul>
+<p class="cond">A mesma pergunta com os dois — o registro muda</p>
+<ul class="ex">
+<li><span class="r1">Is there</span> life on Mars? <span class="pt">— mais comum</span></li>
+<li>Does life <span class="r2">exist</span> on Mars? <span class="pt">— mais científico</span></li>
+</ul>
+<p class="cond">EXIST é verbo de estado: não vai para o -⁠ING contínuo</p>
+<ul class="ex">
+<li>Unicorns don't <span class="r2">exist</span>. <span class="pt">— <s>aren't existing</s></span></li>
+<li>Dodos <span class="r2">existed</span> until the 17th century.</li>
+<li>The company <span class="r2">has existed</span> for a hundred years.</li>
+</ul>
+<p class="cond">EXIST precisa de sujeito — nunca começa a frase sozinho</p>
+<ul class="ex">
+<li>Many problems <span class="r2">exist</span>. <span class="pt">— ou, melhor: There are many problems.</span></li>
+</ul>
+
+<h3>Formas e expressões com EXIST</h3>
+<table>
+<tr><th>Palavra</th><th>Sentido</th></tr>
+<tr><td>existence</td><td>existência<br><span class="pt">the existence of life on other planets</span></td></tr>
+<tr><td>existing</td><td>existente, atual<br><span class="pt">the existing rules</span></td></tr>
+<tr><td>nonexistent</td><td>inexistente<br><span class="pt">Public transportation is almost nonexistent here.</span></td></tr>
+<tr><td>coexist</td><td>coexistir<br><span class="pt">Cats and dogs can coexist peacefully.</span></td></tr>
+</table>
+<p class="cond">come into existence, cease to exist — passar a existir, deixar de existir</p>
+<ul class="ex">
+<li>The town <span class="r2">came into existence</span> in the 1850s.</li>
+<li>The company <span class="r2">ceased to exist</span> in 2001.</li>
+</ul>
+<p class="cond">exist on — sobreviver com pouco</p>
+<ul class="ex">
+<li>They <span class="r2">existed on</span> rice and beans for months. <span class="pt">= viveram só de arroz e feijão</span></li>
+</ul>
+<p class="cond">there exists — formal; matemática e ciência</p>
+<ul class="ex">
+<li><span class="r1">There exists</span> a number greater than every number on this list. <span class="pt">= existe um número…</span></li>
+</ul>
+
+<h3>THERE IS NO SUCH THING AS: "não existe isso de"</h3>
+<p class="cond">there's no such thing as + substantivo</p>
+<ul class="ex">
+<li><span class="r1">There's no such thing as</span> a free lunch. <span class="pt">= Não existe almoço grátis.</span></li>
+<li><span class="r1">There's no such thing as</span> a stupid question.</li>
+</ul>
+<p class="cond">Na pergunta: is there such a thing as…?</p>
+<ul class="ex">
+<li><span class="r1">Is there such a thing as</span> a perfect language?</li>
+</ul>
+<p class="cond">no such + substantivo — "esse… não existe"</p>
+<ul class="ex">
+<li><span class="r1">There's no such</span> word in English. <span class="pt">= Essa palavra não existe em inglês.</span></li>
+</ul>
+
+<h3>BE A THING: "isso existe?", "isso é comum?"</h3>
+<p>No inglês informal, <b>be a thing</b> é existir como costume, tendência ou coisa comum.</p>
+<p class="cond">Is that a thing? — isso existe? isso é comum?</p>
+<ul class="ex">
+<li>Sushi pizza? <span class="r3">Is that a thing</span>?</li>
+<li><span class="r3">Is</span> brunch <span class="r3">a thing</span> in Brazil? <ul class="ex"><li>Yes, it's becoming <span class="r3">a thing</span>. <span class="pt">= Está virando moda.</span></li></ul></li>
+<li><span class="r3">Is that even a thing</span>? <span class="pt">— even: surpresa ou dúvida</span></li>
+</ul>
+<p class="cond">It's a thing — é costume, existe mesmo</p>
+<ul class="ex">
+<li>Tipping <span class="r3">is a thing</span> in the US: people usually tip 15 to 20 percent in restaurants.</li>
+<li>Pineapple on pizza <span class="r3">is a thing</span> in Brazil.</li>
+</ul>
+<p class="cond">That's not a thing — isso não existe, ninguém faz isso</p>
+<ul class="ex">
+<li>"Do you celebrate Thanksgiving in Brazil?" — "No, <span class="r3">that's not a thing</span> here."</li>
+</ul>
+<p class="cond">become a thing — virar moda</p>
+<ul class="ex">
+<li>Working from home <span class="r3">became a thing</span> for many companies.</li>
+</ul>
+
+<h3>Outras expressões com THING</h3>
+<p class="cond">the thing is — o problema é, a questão é</p>
+<ul class="ex">
+<li>I'd love to go. <span class="r3">The thing is</span>, I don't have time.</li>
+</ul>
+<p class="cond">not my thing — não é a minha praia</p>
+<ul class="ex">
+<li>Jazz isn't really <span class="r3">my thing</span>.</li>
+</ul>
+<p class="cond">have a thing for — ter queda por, adorar</p>
+<ul class="ex">
+<li>She <span class="r3">has a thing for</span> old cars.</li>
+</ul>
+<p class="cond">a whole thing — uma confusão, uma história comprida</p>
+<ul class="ex">
+<li>Don't ask about the wedding. It was <span class="r3">a whole thing</span>.</li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem na fala e nas redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">There's + plural — muito comum na fala</p>
+<ul class="ex">
+<li><span class="r1">There's</span> two people at the door. <span class="pt">— padrão: There are two people…</span></li>
+</ul>
+<p class="cond">Pergunta sem verbo, só com THING</p>
+<ul class="ex">
+<li>Sushi pizza... a thing? <span class="pt">— padrão: Is sushi pizza a thing?</span></li>
+</ul>
+<p class="cond">That's so not a thing — ênfase da fala jovem</p>
+<ul class="ex">
+<li>That's so not a thing. <span class="pt">— padrão: That's definitely not a thing.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Tem" de existência é THERE IS, não HAVE.</b><br>✓ There is a pharmacy on this street.<br><span class="no">✗ <s>Have a pharmacy on this street.</s> <s>It has a pharmacy on this street.</s></span></li>
+<li><b>"Existe" no começo da frase não vira EXISTS.</b><br>✓ There are many ways to learn.<br><span class="no">✗ <s>Exist many ways to learn.</s> <s>Exists a solution.</s></span></li>
+<li><b>EXIST não vai para o -⁠ING contínuo.</b><br>✓ This problem exists.<br><span class="no">✗ <s>This problem is existing.</s></span></li>
+<li><b>"Não existe isso de…" é THERE'S NO SUCH THING AS.</b><br>✓ There's no such thing as luck.<br><span class="no">✗ <s>Doesn't exist luck.</s> <s>Not exist such thing.</s></span></li>
+<li><b>Existence se escreve com -⁠ENCE.</b><br>✓ existence<br><span class="no">✗ <s>existance</s></span></li>
+<li><b>"Isso existe?" (é comum?) é IS THAT A THING?</b><br>✓ Is that a thing in Japan?<br><span class="no">✗ <s>Exists that in Japan?</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Exist × There Be + Be a Thing</h2>
-    <h3>EXIST × THERE BE</h3>
-    <ul>
-      <li><b>there be</b> — everyday existence: something exists <b>in a place</b>, in a quantity. There is a bakery near my house.</li>
-      <li><b>exist</b> — existence itself, in debates, science and philosophy. Does God exist?<br>Dinosaurs don't exist anymore.</li>
-    </ul>
-    <p class="note">Using <i>exist</i> for everyday places sounds odd: <s>A bakery exists near my house.</s> → There is a bakery near my house.</p>
-    <p><i>Exist</i> is a stative verb: no <i>-ing</i>. Unicorns don't exist (<s>aren't existing</s>).<br>Dodos existed until the 17th century.</p>
-    <table>
-      <tr><th>Word</th><th>Meaning</th></tr>
-      <tr><td>existence</td><td>the fact of existing</td></tr>
-      <tr><td>existing</td><td>that exists now</td></tr>
-      <tr><td>nonexistent</td><td>that does not exist</td></tr>
-    </table>
-    <h3>There is no such thing as…</h3>
-    <p>There's no such thing as a free lunch.<br>Is there such a thing as a perfect language?</p>
-    <h3>BE A THING</h3>
-    <p>In informal English, <b>be a thing</b> means to exist as a custom, trend or common practice.</p>
-    <ul>
-      <li>Is that a thing? — Does that exist? Do people do that?</li>
-      <li>Tipping is a thing in the US.</li>
-      <li>That's not a thing. — Nobody does that.</li>
-      <li>It's becoming a thing. — It's becoming popular.</li>
-    </ul>
-    <p class="note"><i>The thing is…</i> is a different expression: "the problem is…". I'd love to go. The thing is, I don't have time.</p>`
+<div class="kit">
+<h2>Exist × There Be × Be a Thing</h2>
+<p class="gist">"There's a bakery here" uses THERE IS. EXIST talks about existence itself. BE A THING asks whether something is a custom or a trend. <br><span class="r1">There's</span> a bakery near my house. Do ghosts <span class="r2">exist</span>? Is brunch <span class="r3">a thing</span> in Brazil?</p>
+<div class="legend"><span class="r1">there be</span><span class="r2">exist</span><span class="r3">be a thing</span></div>
+<div class="formula"><span class="r1">there is / there are</span><i>+</i><span>something</span><i>+</i><span>place or quantity</span></div>
+
+<h3>THERE BE: the everyday way</h3>
+<p class="cond">Something exists in a place, at a time, in a quantity</p>
+<ul class="ex">
+<li><span class="r1">There is</span> a bakery near my house.</li>
+<li><span class="r1">There are</span> two people in the waiting room.</li>
+<li><span class="r1">There was</span> a problem with the payment.</li>
+<li><span class="r1">Are there</span> any questions?</li>
+</ul>
+<p>All the forms (<i>there was</i>, <i>there will be</i>, <i>there has been</i>…) are in the lesson There Be (A1).</p>
+
+<h3>EXIST: existence itself</h3>
+<p class="cond">In debates, science, philosophy — does it exist or not?</p>
+<ul class="ex">
+<li>Does God <span class="r2">exist</span>?</li>
+<li>Do ghosts <span class="r2">exist</span>?</li>
+<li>Dinosaurs don't <span class="r2">exist</span> anymore.</li>
+<li>Fossils show that most of the species that have ever <span class="r2">existed</span> on Earth no longer <span class="r2">exist</span>.</li>
+</ul>
+<p class="cond">"There's X here" with EXIST sounds strange</p>
+<ul class="ex">
+<li><span class="r1">There is</span> a bakery near my house. <span class="pt">— <s>A bakery exists near my house.</s></span></li>
+</ul>
+<p class="cond">The same question with both — the register changes</p>
+<ul class="ex">
+<li><span class="r1">Is there</span> life on Mars? <span class="pt">— more common</span></li>
+<li>Does life <span class="r2">exist</span> on Mars? <span class="pt">— more scientific</span></li>
+</ul>
+<p class="cond">EXIST is a state verb: no continuous -⁠ING</p>
+<ul class="ex">
+<li>Unicorns don't <span class="r2">exist</span>. <span class="pt">— <s>aren't existing</s></span></li>
+<li>Dodos <span class="r2">existed</span> until the 17th century.</li>
+<li>The company <span class="r2">has existed</span> for a hundred years.</li>
+</ul>
+<p class="cond">EXIST needs a subject — it never starts the sentence alone</p>
+<ul class="ex">
+<li>Many problems <span class="r2">exist</span>. <span class="pt">— or, better: There are many problems.</span></li>
+</ul>
+
+<h3>Forms and expressions with EXIST</h3>
+<table>
+<tr><th>Word</th><th>Meaning</th></tr>
+<tr><td>existence</td><td>the fact of existing<br><span class="pt">the existence of life on other planets</span></td></tr>
+<tr><td>existing</td><td>current, already there<br><span class="pt">the existing rules</span></td></tr>
+<tr><td>nonexistent</td><td>not existing<br><span class="pt">Public transportation is almost nonexistent here.</span></td></tr>
+<tr><td>coexist</td><td>exist together<br><span class="pt">Cats and dogs can coexist peacefully.</span></td></tr>
+</table>
+<p class="cond">come into existence, cease to exist</p>
+<ul class="ex">
+<li>The town <span class="r2">came into existence</span> in the 1850s.</li>
+<li>The company <span class="r2">ceased to exist</span> in 2001.</li>
+</ul>
+<p class="cond">exist on — survive on very little</p>
+<ul class="ex">
+<li>They <span class="r2">existed on</span> rice and beans for months.</li>
+</ul>
+<p class="cond">there exists — formal; math and science</p>
+<ul class="ex">
+<li><span class="r1">There exists</span> a number greater than every number on this list.</li>
+</ul>
+
+<h3>THERE IS NO SUCH THING AS</h3>
+<p class="cond">there's no such thing as + noun</p>
+<ul class="ex">
+<li><span class="r1">There's no such thing as</span> a free lunch.</li>
+<li><span class="r1">There's no such thing as</span> a stupid question.</li>
+</ul>
+<p class="cond">In questions: is there such a thing as…?</p>
+<ul class="ex">
+<li><span class="r1">Is there such a thing as</span> a perfect language?</li>
+</ul>
+<p class="cond">no such + noun — "that… doesn't exist"</p>
+<ul class="ex">
+<li><span class="r1">There's no such</span> word in English.</li>
+</ul>
+
+<h3>BE A THING: "is that common?"</h3>
+<p>In informal English, <b>be a thing</b> means to exist as a custom, a trend or something common.</p>
+<p class="cond">Is that a thing? — does that exist? do people do that?</p>
+<ul class="ex">
+<li>Sushi pizza? <span class="r3">Is that a thing</span>?</li>
+<li><span class="r3">Is</span> brunch <span class="r3">a thing</span> in Brazil? <ul class="ex"><li>Yes, it's becoming <span class="r3">a thing</span>. <span class="pt">— it's becoming popular</span></li></ul></li>
+<li><span class="r3">Is that even a thing</span>? <span class="pt">— even: surprise or doubt</span></li>
+</ul>
+<p class="cond">It's a thing — it's a custom, it really exists</p>
+<ul class="ex">
+<li>Tipping <span class="r3">is a thing</span> in the US: people usually tip 15 to 20 percent in restaurants.</li>
+<li>Pineapple on pizza <span class="r3">is a thing</span> in Brazil.</li>
+</ul>
+<p class="cond">That's not a thing — nobody does that</p>
+<ul class="ex">
+<li>"Do you celebrate Thanksgiving in Brazil?" — "No, <span class="r3">that's not a thing</span> here."</li>
+</ul>
+<p class="cond">become a thing — become popular</p>
+<ul class="ex">
+<li>Working from home <span class="r3">became a thing</span> for many companies.</li>
+</ul>
+
+<h3>Other expressions with THING</h3>
+<p class="cond">the thing is — the problem is</p>
+<ul class="ex">
+<li>I'd love to go. <span class="r3">The thing is</span>, I don't have time.</li>
+</ul>
+<p class="cond">not my thing — not something I enjoy</p>
+<ul class="ex">
+<li>Jazz isn't really <span class="r3">my thing</span>.</li>
+</ul>
+<p class="cond">have a thing for — be attracted to, love</p>
+<ul class="ex">
+<li>She <span class="r3">has a thing for</span> old cars.</li>
+</ul>
+<p class="cond">a whole thing — a complicated situation, a long story</p>
+<ul class="ex">
+<li>Don't ask about the wedding. It was <span class="r3">a whole thing</span>.</li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms appear in speech and on social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">There's + plural — very common in speech</p>
+<ul class="ex">
+<li><span class="r1">There's</span> two people at the door. <span class="pt">— standard: There are two people…</span></li>
+</ul>
+<p class="cond">A question with no verb, just THING</p>
+<ul class="ex">
+<li>Sushi pizza... a thing? <span class="pt">— standard: Is sushi pizza a thing?</span></li>
+</ul>
+<p class="cond">That's so not a thing — emphasis in young people's speech</p>
+<ul class="ex">
+<li>That's so not a thing. <span class="pt">— standard: That's definitely not a thing.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"There is" for existence, not HAVE.</b><br>✓ There is a pharmacy on this street.<br><span class="no">✗ <s>Have a pharmacy on this street.</s> <s>It has a pharmacy on this street.</s></span></li>
+<li><b>Don't start a sentence with EXISTS.</b><br>✓ There are many ways to learn.<br><span class="no">✗ <s>Exist many ways to learn.</s> <s>Exists a solution.</s></span></li>
+<li><b>EXIST takes no continuous -⁠ING.</b><br>✓ This problem exists.<br><span class="no">✗ <s>This problem is existing.</s></span></li>
+<li><b>Use THERE'S NO SUCH THING AS.</b><br>✓ There's no such thing as luck.<br><span class="no">✗ <s>Doesn't exist luck.</s> <s>Not exist such thing.</s></span></li>
+<li><b>Existence is spelled with -⁠ENCE.</b><br>✓ existence<br><span class="no">✗ <s>existance</s></span></li>
+<li><b>"Is it common?" is IS THAT A THING?</b><br>✓ Is that a thing in Japan?<br><span class="no">✗ <s>Exists that in Japan?</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

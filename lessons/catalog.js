@@ -80,7 +80,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":12},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"exist-be-a-thing","title":"Exist × There Be × Be a Thing","area":"Inglês Cotidiano","icon":"🌍","color":"#e5f2f6","level":"B1","part":2,"order":15,"tags":["exist","there be","be a thing","such a thing","existence","customs","curiosities"],"kw":["EXIST × THERE BE","There is no such thing as…","BE A THING — \"isso existe?\"","BE A THING"],"v":"4eb92aa8","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"exist-be-a-thing","title":"Exist × There Be × Be a Thing","area":"Inglês Cotidiano","icon":"🌍","color":"#e5f2f6","level":"B1","part":2,"order":15,"tags":["exist","there be","be a thing","such a thing","existence","customs","curiosities"],"kw":["THERE BE: o \"tem\", o \"há\" do dia a dia","EXIST: a existência em si","Formas e expressões com EXIST","THERE IS NO SUCH THING AS: \"não existe isso de\"","BE A THING: \"isso existe?\", \"isso é comum?\"","Outras expressões com THING","THERE BE: the everyday way","EXIST: existence itself","Forms and expressions with EXIST","THERE IS NO SUCH THING AS","BE A THING: \"is that common?\"","Other expressions with THING"],"v":"804ad82a","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":11},
 {"id":"dialogue-hard","type":"gap","n":11},
