@@ -436,7 +436,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"whatever-no-matter","title":"Whatever, Whoever, No Matter","area":"Inglês Cotidiano","icon":"🎲","color":"#e4eef0","level":"B2","part":14,"order":68.1,"tags":["whatever","whoever","whichever","wherever","whenever","however","no matter","cities and travel"],"kw":["NO MATTER + WH-word"],"v":"93997a2f","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"whatever-no-matter","title":"Whatever, Whoever, No Matter","area":"Inglês Cotidiano","icon":"🎲","color":"#e4eef0","level":"B2","part":14,"order":68.1,"tags":["whatever","whoever","whichever","wherever","whenever","however","no matter","cities and travel"],"kw":["As palavras","\"Qualquer… que\": as palavras uma a uma","\"Não importa…\": a forma","NO MATTER + WH-word","HOWEVER = por mais que","O tempo verbal","Outros usos","WHOEVER × WHOMEVER","The words","\"Any… that\": the words one by one","\"It doesn't matter…\": the form","HOWEVER = no matter how","Verb tense","Other uses"],"v":"b88fa285","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
