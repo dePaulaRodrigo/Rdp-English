@@ -5,91 +5,381 @@ addLesson({
   tags:["should have","must have","might have","could have","can't have","didn't need to","needn't have","past deduction","regrets"],
   explanation:{
 pt:`
-    <h2>Modal + have + particípio</h2>
-    <p>Para falar do passado com um modal: <b>modal + have + particípio</b>. O <i>have</i> nunca muda (<s>should has</s>, <s>should had</s>).</p>
-    <h3>Arrependimento e crítica</h3>
-    <ul>
-      <li><b>should have</b> = deveria ter: I should have studied more. (não estudei)</li>
-      <li><b>shouldn't have</b> = não deveria ter: You shouldn't have said that. (você disse)</li>
-      <li><b>could have</b> = poderia ter (era possível, não aconteceu): We could have won the game!</li>
-    </ul>
-    <h3>Dedução sobre o passado</h3>
-    <table>
-      <tr><th>Modal</th><th>Certeza</th><th>Exemplo</th></tr>
-      <tr><td>must have</td><td>quase certeza de que sim</td><td>She must have left early. The lights are off.</td></tr>
-      <tr><td>may<br>might<br>could have</td><td>talvez</td><td>An asteroid may have caused the extinction of the dinosaurs.</td></tr>
-      <tr><td>can't<br>couldn't have</td><td>quase certeza de que não</td><td>He can't have finished already. He started ten minutes ago.</td></tr>
-    </table>
-    <p class="note">Assim como no presente, o oposto de <i>must have</i> é <i>can't have</i>, não <i>mustn't have</i>.</p>
-    <h3>Os dois sentidos de COULD HAVE</h3>
-    <ul>
-      <li>Possibilidade que não se realizou: You could have called me! (mas não ligou)</li>
-      <li>Dedução: talvez tenha acontecido: The keys could have fallen in the car.</li>
-    </ul>
-    <h3>SHOULD HAVE × MUST HAVE</h3>
-    <p>She <b>should have</b> arrived by now. (era o esperado; talvez não tenha chegado)<br>She <b>must have</b> arrived. (tenho quase certeza de que chegou)</p>
-    <h3>DIDN'T NEED TO × NEEDN'T HAVE</h3>
-    <ul>
-      <li><b>didn't need to</b> = não era necessário (normalmente, não fiz): I didn't need to take a taxi, so I walked.</li>
-      <li><b>needn't have</b> = não era necessário, mas fiz: You needn't have brought a gift! (forma mais britânica; no inglês americano: You didn't have to bring a gift!)</li>
-    </ul>
-    <h3>Na fala</h3>
-    <p>should've, could've, must've (/ˈʃʊdəv/, /ˈkʊdəv/, /ˈmʌstəv/). Por isso, nativos às vezes escrevem errado <s>should of</s>: o certo é sempre <b>have</b>.</p>
-    <p class="note"><i>Would have</i> (teria) é a terceira condicional (lição Third Conditional, B2).</p>
-    <h3>Cuidado: o nosso "devia ter"</h3>
-    <p>"Ele devia ter saído" tem dois sentidos em português. Em inglês, são dois modais:</p>
-    <table>
-      <tr><th>Português</th><th>Sentido</th><th>Inglês</th></tr>
-      <tr><td>Ele devia ter saído mais cedo. Perdeu o voo.</td><td>crítica (não saiu)</td><td>He <b>should have</b> left earlier.</td></tr>
-      <tr><td>Ele deve ter saído. O carro não está aqui.</td><td>dedução (acho que saiu)</td><td>He <b>must have</b> left.</td></tr>
-    </table>
-    <ul>
-      <li><b>O HAVE nunca muda e o verbo vai no particípio</b>: She should <b>have gone</b>. (<s>should has gone</s>, <s>should have went</s>, <s>should had gone</s>)</li>
-      <li><b>Sem TO</b>: I <b>should have</b> called. (<s>I should to have called</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Modais + have + particípio</h2>
+<p class="gist">Modal + have + particípio fala do passado: uma dedução, um arrependimento, uma crítica ou uma possibilidade que não se realizou.</p>
+<div class="legend"><span class="r4">modal</span><span class="r2">have + particípio</span></div>
+<div class="formula"><span>sujeito</span><i>+</i><span class="r4">must / should / could…</span><i>+</i><span class="r2">have + particípio</span></div>
+
+<h3>A forma</h3>
+<p>O <b>have</b> nunca muda, para nenhuma pessoa, e o verbo vai no particípio.</p>
+<p class="cond">Afirmativa</p>
+<ul class="ex">
+<li>She <span class="r4">should</span> <span class="r2">have gone</span>. <span class="pt">— <s>should has gone</s>, <s>should had gone</s>, <s>should have went</s></span></li>
+</ul>
+<p class="cond">Negativa — NOT depois do modal</p>
+<ul class="ex">
+<li>You <span class="r4">shouldn't</span> <span class="r2">have said</span> that.</li>
+<li>He <span class="r4">might not</span> <span class="r2">have seen</span> the message.</li>
+</ul>
+<p class="cond">Pergunta — o modal antes do sujeito</p>
+<ul class="ex">
+<li><span class="r4">Should</span> I <span class="r2">have called</span> first?</li>
+<li>Where <span class="r4">could</span> she <span class="r2">have gone</span>?</li>
+</ul>
+<p class="cond">Resposta curta — modal + have</p>
+<ul class="ex">
+<li>Did he take the keys?<ul class="ex"><li>He <span class="r4">must</span> <span class="r2">have</span>.</li><li>He <span class="r4">might</span> <span class="r2">have</span>.</li></ul></li>
+</ul>
+<p class="cond">Contínuo — have been + -⁠ING</p>
+<ul class="ex">
+<li>She didn't answer. She <span class="r4">must</span> <span class="r2">have been sleeping</span>.</li>
+</ul>
+<p class="cond">Passiva — have been + particípio</p>
+<ul class="ex">
+<li>My bike isn't here. It <span class="r4">must</span> <span class="r2">have been stolen</span>.</li>
+</ul>
+
+<h3>Dedução: quase certeza de que sim</h3>
+<p class="cond">must have — deve ter</p>
+<ul class="ex">
+<li>The lights are off. She <span class="r4">must</span> <span class="r2">have left</span> early.</li>
+<li>She <span class="r4">must</span> <span class="r2">have forgotten</span> about the class.</li>
+<li>Hmm, it <span class="r4">must</span> <span class="r2">have been</span> the wind.</li>
+</ul>
+
+<h3>Dedução: talvez</h3>
+<p class="cond">may have, might have, could have — pode ter</p>
+<ul class="ex">
+<li>I <span class="r4">might</span> <span class="r2">have made</span> a mistake.</li>
+<li>The keys <span class="r4">could</span> <span class="r2">have fallen</span> in the car.</li>
+<li>Many scientists think a giant asteroid <span class="r4">may</span> <span class="r2">have caused</span> the extinction of the dinosaurs.</li>
+</ul>
+<p class="cond">may not have, might not have — pode não ter</p>
+<ul class="ex">
+<li>He <span class="r4">may not</span> <span class="r2">have received</span> the email. <span class="pt">— talvez não tenha recebido</span></li>
+</ul>
+
+<h3>Dedução: quase certeza de que não</h3>
+<p class="cond">can't have, couldn't have — não pode ter</p>
+<ul class="ex">
+<li>She <span class="r4">can't</span> <span class="r2">have seen</span> me. She was in Rome.</li>
+<li>He <span class="r4">couldn't</span> <span class="r2">have known</span> about the party. Nobody told him.</li>
+<li>He <span class="r4">can't</span> <span class="r2">have finished</span> already. He started ten minutes ago.</li>
+</ul>
+<p class="cond">must not have — no inglês americano, sem contração</p>
+<ul class="ex">
+<li>He <span class="r4">must not</span> <span class="r2">have heard</span> me. <span class="pt">= Ele não deve ter me ouvido.</span></li>
+</ul>
+<p>Para negar uma dedução, use <b>can't have</b> ou <b>couldn't have</b>. No inglês americano, <b>must not have</b> também funciona; a forma contraída <i>mustn't have</i> é rara.</p>
+<table>
+<tr><th>Certeza</th><th>Modal</th></tr>
+<tr><td>quase certeza de que sim</td><td><span class="r4">must</span> have</td></tr>
+<tr><td>talvez</td><td><span class="r4">may / might / could</span> have</td></tr>
+<tr><td>talvez não</td><td><span class="r4">may not / might not</span> have</td></tr>
+<tr><td>quase certeza de que não</td><td><span class="r4">can't / couldn't</span> have</td></tr>
+</table>
+
+<h3>Arrependimento e crítica</h3>
+<p class="cond">should have — deveria ter (e não fez)</p>
+<ul class="ex">
+<li>I <span class="r4">should</span> <span class="r2">have studied</span> more. <span class="pt">— não estudei</span></li>
+<li>She <span class="r4">should</span> <span class="r2">have tried</span> harder.</li>
+<li>I <span class="r4">should</span> <span class="r2">have seen</span> it coming. <span class="pt">= Eu devia ter previsto.</span></li>
+</ul>
+<p class="cond">shouldn't have — não deveria ter (e fez)</p>
+<ul class="ex">
+<li>You <span class="r4">shouldn't</span> <span class="r2">have said</span> that. <span class="pt">— você disse</span></li>
+<li>We <span class="r4">shouldn't</span> <span class="r2">have sold</span> the house.</li>
+<li>Oh, you <span class="r4">shouldn't</span> <span class="r2">have</span>! <span class="pt">= Não precisava! — ao receber um presente</span></li>
+</ul>
+<p class="cond">ought to have — o mesmo que should have, mais formal</p>
+<ul class="ex">
+<li>They <span class="r4">ought to</span> <span class="r2">have warned</span> us.</li>
+</ul>
+<p class="cond">should have + by now — o esperado</p>
+<ul class="ex">
+<li>She <span class="r4">should</span> <span class="r2">have arrived</span> by now. <span class="pt">— era o esperado; talvez não tenha chegado</span></li>
+</ul>
+
+<h3>Possibilidade que não se realizou</h3>
+<p class="cond">could have — poderia ter</p>
+<ul class="ex">
+<li>We <span class="r4">could</span> <span class="r2">have won</span> the game!</li>
+<li>I <span class="r4">could</span> <span class="r2">have been</span> a doctor, but I chose law.</li>
+</ul>
+<p class="cond">could have como reclamação — podia ter</p>
+<ul class="ex">
+<li>You <span class="r4">could</span> <span class="r2">have told</span> me! <span class="pt">= Você podia ter me contado!</span></li>
+<li>You <span class="r4">might</span> <span class="r2">have told</span> me! <span class="pt">— mesmo sentido, mais britânico</span></li>
+</ul>
+<p class="cond">couldn't have — teria sido impossível</p>
+<ul class="ex">
+<li>I <span class="r4">couldn't</span> <span class="r2">have done</span> it without you. <span class="pt">= Eu não teria conseguido sem você.</span></li>
+</ul>
+<p class="cond">would have — teria</p>
+<ul class="ex">
+<li>I <span class="r4">would</span> <span class="r2">have helped</span>, but nobody asked me.</li>
+<li>I <span class="r4">would</span> <span class="r2">have liked</span> to see the show.</li>
+</ul>
+<p>Com <i>if</i>, <i>would have</i> é a terceira condicional: veja a lição Third Conditional (B2).</p>
+
+<h3>Os dois sentidos de COULD HAVE</h3>
+<p class="cond">Possibilidade que não aconteceu</p>
+<ul class="ex">
+<li>You <span class="r4">could</span> <span class="r2">have called</span> me! <span class="pt">— mas não ligou</span></li>
+</ul>
+<p class="cond">Dedução — talvez tenha acontecido</p>
+<ul class="ex">
+<li>The keys <span class="r4">could</span> <span class="r2">have fallen</span> in the car. <span class="pt">— não sabemos</span></li>
+</ul>
+<p>O contexto decide. Na dúvida, <i>might have</i> deixa claro que é dedução.</p>
+
+<h3>Didn't need to × needn't have</h3>
+<p class="cond">didn't need to, didn't have to — não era necessário (em geral, não fez)</p>
+<ul class="ex">
+<li>I didn't need to take a taxi, so I walked.</li>
+<li>I didn't have to pay; it was free.</li>
+</ul>
+<p class="cond">needn't have — não era necessário, mas fez</p>
+<ul class="ex">
+<li>You <span class="r4">needn't</span> <span class="r2">have brought</span> a gift! <span class="pt">— mais britânico; americano: You didn't have to bring a gift!</span></li>
+</ul>
+
+<h3>O nosso "devia ter"</h3>
+<p>"Ele devia ter saído" tem dois sentidos em português. Em inglês, são dois modais.</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>Ele devia ter saído mais cedo. Perdeu o voo.<br><span class="pt">crítica: não saiu</span></td><td>He <span class="r4">should</span> <span class="r2">have left</span> earlier.</td></tr>
+<tr><td>Ele deve ter saído. O carro não está aqui.<br><span class="pt">dedução: acho que saiu</span></td><td>He <span class="r4">must</span> <span class="r2">have left</span>.</td></tr>
+</table>
+<p class="cond">Should have × must have</p>
+<ul class="ex">
+<li>You <span class="r4">should</span> <span class="r2">have called</span>. <span class="pt">= Você deveria ter ligado. — crítica: não ligou</span></li>
+<li>You <span class="r4">must</span> <span class="r2">have called</span> when I was out. <span class="pt">= Você deve ter ligado quando eu saí. — dedução</span></li>
+</ul>
+
+<h3>Na fala</h3>
+<p>O <i>have</i> fica fraco e vira <i>'ve</i>. Na fala rápida e nas redes, aparece até como <i>-a</i>.</p>
+<table>
+<tr><th>Escrito</th><th>Contraído</th><th>Falado</th></tr>
+<tr><td>could have</td><td>could've</td><td>coulda</td></tr>
+<tr><td>should have</td><td>should've</td><td>shoulda</td></tr>
+<tr><td>would have</td><td>would've</td><td>woulda</td></tr>
+<tr><td>must have</td><td>must've</td><td>musta</td></tr>
+<tr><td>might have</td><td>might've</td><td>mighta</td></tr>
+</table>
+<p class="cond">Shoulda, coulda, woulda — expressão fixa</p>
+<ul class="ex">
+<li>Shoulda, coulda, woulda. <span class="pt">≃ Agora não adianta lamentar.</span></li>
+</ul>
+<p class="cond">would of, should of — erro de escrita comum entre nativos</p>
+<ul class="ex">
+<li>I should of called. <span class="pt">— padrão: I should have called.</span></li>
+</ul>
+<p><i>Should've</i> soa como "should of", por isso muitos nativos escrevem errado. O certo é sempre <b>have</b>.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Devia ter" crítico é should have; "deve ter" dedutivo é must have.</b><br>✓ He should have left earlier. He must have left already.<br><span class="no">✗ <s>He must have left earlier.</s> para criticar</span></li>
+<li><b>O HAVE nunca muda e o verbo vai no particípio.</b><br>✓ She should have gone.<br><span class="no">✗ <s>She should has gone.</s> <s>She should have went.</s> <s>She should had gone.</s></span></li>
+<li><b>Sem TO depois do modal.</b><br>✓ I should have called.<br><span class="no">✗ <s>I should to have called.</s></span></li>
+<li><b>A dedução negativa é can't have.</b><br>✓ She can't have seen me.<br><span class="no">✗ <s>She mustn't have seen me.</s> — evite a forma contraída</span></li>
+<li><b>Não existe should of.</b><br>✓ I should've called.<br><span class="no">✗ <s>I should of called.</s></span></li>
+<li><b>Não use o passado do modal sozinho para o passado.</b><br>✓ He must have been tired.<br><span class="no">✗ <s>He must was tired.</s> <s>He musted be tired.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Modal + have + past participle</h2>
-    <p>To talk about the past with a modal: <b>modal + have + past participle</b>. <i>Have</i> never changes (<s>should has</s>, <s>should had</s>).</p>
-    <h3>Regrets and criticism</h3>
-    <ul>
-      <li><b>should have</b>: I should have studied more. (I didn't)</li>
-      <li><b>shouldn't have</b>: You shouldn't have said that. (you did)</li>
-      <li><b>could have</b> (it was possible, but it didn't happen): We could have won the game!</li>
-    </ul>
-    <h3>Deduction about the past</h3>
-    <table>
-      <tr><th>Modal</th><th>Certainty</th><th>Example</th></tr>
-      <tr><td>must have</td><td>almost sure it happened</td><td>She must have left early. The lights are off.</td></tr>
-      <tr><td>may<br>might<br>could have</td><td>perhaps</td><td>An asteroid may have caused the extinction of the dinosaurs.</td></tr>
-      <tr><td>can't<br>couldn't have</td><td>almost sure it didn't happen</td><td>He can't have finished already. He started ten minutes ago.</td></tr>
-    </table>
-    <p class="note">As in the present, the opposite of <i>must have</i> is <i>can't have</i>, not <i>mustn't have</i>.</p>
-    <h3>The two meanings of COULD HAVE</h3>
-    <ul>
-      <li>A possibility that didn't happen: You could have called me! (but you didn't)</li>
-      <li>Deduction: perhaps it happened: The keys could have fallen in the car.</li>
-    </ul>
-    <h3>SHOULD HAVE × MUST HAVE</h3>
-    <p>She <b>should have</b> arrived by now. (that was expected; maybe she hasn't)<br>She <b>must have</b> arrived. (I'm almost sure she has)</p>
-    <h3>DIDN'T NEED TO × NEEDN'T HAVE</h3>
-    <ul>
-      <li><b>didn't need to</b>: it wasn't necessary (usually, I didn't do it): I didn't need to take a taxi, so I walked.</li>
-      <li><b>needn't have</b>: it wasn't necessary, but I did it: You needn't have brought a gift! (more British; in American English: You didn't have to bring a gift!)</li>
-    </ul>
-    <h3>In speech</h3>
-    <p>should've, could've, must've (/ˈʃʊdəv/, /ˈkʊdəv/, /ˈmʌstəv/). That's why native speakers sometimes misspell it as <s>should of</s>: the correct form is always <b>have</b>.</p>
-    <p class="note"><i>Would have</i> is the third conditional, (lesson Third Conditional, B2).</p>
-    <h3>Careful: Portuguese "devia ter"</h3>
-    <p>"Ele devia ter saído" has two meanings in Portuguese. In English, they are two different modals:</p>
-    <table>
-      <tr><th>Portuguese</th><th>Meaning</th><th>English</th></tr>
-      <tr><td>Ele devia ter saído mais cedo. Perdeu o voo.</td><td>criticism (he didn't leave)</td><td>He <b>should have</b> left earlier.</td></tr>
-      <tr><td>Ele deve ter saído. O carro não está aqui.</td><td>deduction (I think he left)</td><td>He <b>must have</b> left.</td></tr>
-    </table>
-    <ul>
-      <li><b>HAVE never changes, and the verb is a participle</b>: She should <b>have gone</b>. (<s>should has gone</s>, <s>should have went</s>, <s>should had gone</s>)</li>
-      <li><b>No TO</b>: I <b>should have</b> called. (<s>I should to have called</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Modals + Have + Past Participle</h2>
+<p class="gist">Modal + have + past participle talks about the past: a deduction, a regret, a criticism or a possibility that did not happen.</p>
+<div class="legend"><span class="r4">modal</span><span class="r2">have + past participle</span></div>
+<div class="formula"><span>subject</span><i>+</i><span class="r4">must / should / could…</span><i>+</i><span class="r2">have + past participle</span></div>
+
+<h3>The form</h3>
+<p><b>Have</b> never changes, for any person, and the verb is in the past participle.</p>
+<p class="cond">Affirmative</p>
+<ul class="ex">
+<li>She <span class="r4">should</span> <span class="r2">have gone</span>. <span class="pt">— <s>should has gone</s>, <s>should had gone</s>, <s>should have went</s></span></li>
+</ul>
+<p class="cond">Negative — NOT after the modal</p>
+<ul class="ex">
+<li>You <span class="r4">shouldn't</span> <span class="r2">have said</span> that.</li>
+<li>He <span class="r4">might not</span> <span class="r2">have seen</span> the message.</li>
+</ul>
+<p class="cond">Question — the modal before the subject</p>
+<ul class="ex">
+<li><span class="r4">Should</span> I <span class="r2">have called</span> first?</li>
+<li>Where <span class="r4">could</span> she <span class="r2">have gone</span>?</li>
+</ul>
+<p class="cond">Short answer — modal + have</p>
+<ul class="ex">
+<li>Did he take the keys?<ul class="ex"><li>He <span class="r4">must</span> <span class="r2">have</span>.</li><li>He <span class="r4">might</span> <span class="r2">have</span>.</li></ul></li>
+</ul>
+<p class="cond">Continuous — have been + -⁠ING</p>
+<ul class="ex">
+<li>She didn't answer. She <span class="r4">must</span> <span class="r2">have been sleeping</span>.</li>
+</ul>
+<p class="cond">Passive — have been + past participle</p>
+<ul class="ex">
+<li>My bike isn't here. It <span class="r4">must</span> <span class="r2">have been stolen</span>.</li>
+</ul>
+
+<h3>Deduction: almost certainly yes</h3>
+<p class="cond">must have</p>
+<ul class="ex">
+<li>The lights are off. She <span class="r4">must</span> <span class="r2">have left</span> early.</li>
+<li>She <span class="r4">must</span> <span class="r2">have forgotten</span> about the class.</li>
+<li>Hmm, it <span class="r4">must</span> <span class="r2">have been</span> the wind.</li>
+</ul>
+
+<h3>Deduction: maybe</h3>
+<p class="cond">may have, might have, could have</p>
+<ul class="ex">
+<li>I <span class="r4">might</span> <span class="r2">have made</span> a mistake.</li>
+<li>The keys <span class="r4">could</span> <span class="r2">have fallen</span> in the car.</li>
+<li>Many scientists think a giant asteroid <span class="r4">may</span> <span class="r2">have caused</span> the extinction of the dinosaurs.</li>
+</ul>
+<p class="cond">may not have, might not have — maybe not</p>
+<ul class="ex">
+<li>He <span class="r4">may not</span> <span class="r2">have received</span> the email.</li>
+</ul>
+
+<h3>Deduction: almost certainly not</h3>
+<p class="cond">can't have, couldn't have</p>
+<ul class="ex">
+<li>She <span class="r4">can't</span> <span class="r2">have seen</span> me. She was in Rome.</li>
+<li>He <span class="r4">couldn't</span> <span class="r2">have known</span> about the party. Nobody told him.</li>
+<li>He <span class="r4">can't</span> <span class="r2">have finished</span> already. He started ten minutes ago.</li>
+</ul>
+<p class="cond">must not have — American English, uncontracted</p>
+<ul class="ex">
+<li>He <span class="r4">must not</span> <span class="r2">have heard</span> me.</li>
+</ul>
+<p>To deny a deduction, use <b>can't have</b> or <b>couldn't have</b>. In American English, <b>must not have</b> also works; the contracted form <i>mustn't have</i> is rare.</p>
+<table>
+<tr><th>Certainty</th><th>Modal</th></tr>
+<tr><td>almost certainly yes</td><td><span class="r4">must</span> have</td></tr>
+<tr><td>maybe</td><td><span class="r4">may / might / could</span> have</td></tr>
+<tr><td>maybe not</td><td><span class="r4">may not / might not</span> have</td></tr>
+<tr><td>almost certainly not</td><td><span class="r4">can't / couldn't</span> have</td></tr>
+</table>
+
+<h3>Regret and criticism</h3>
+<p class="cond">should have — it was the right thing, and it didn't happen</p>
+<ul class="ex">
+<li>I <span class="r4">should</span> <span class="r2">have studied</span> more.</li>
+<li>She <span class="r4">should</span> <span class="r2">have tried</span> harder.</li>
+<li>I <span class="r4">should</span> <span class="r2">have seen</span> it coming. <span class="pt">— see it coming = predict it</span></li>
+</ul>
+<p class="cond">shouldn't have — it was wrong, and it happened</p>
+<ul class="ex">
+<li>You <span class="r4">shouldn't</span> <span class="r2">have said</span> that.</li>
+<li>We <span class="r4">shouldn't</span> <span class="r2">have sold</span> the house.</li>
+<li>Oh, you <span class="r4">shouldn't</span> <span class="r2">have</span>! <span class="pt">— when receiving a gift</span></li>
+</ul>
+<p class="cond">ought to have — same as should have, more formal</p>
+<ul class="ex">
+<li>They <span class="r4">ought to</span> <span class="r2">have warned</span> us.</li>
+</ul>
+<p class="cond">should have + by now — what was expected</p>
+<ul class="ex">
+<li>She <span class="r4">should</span> <span class="r2">have arrived</span> by now. <span class="pt">— expected; maybe she hasn't</span></li>
+</ul>
+
+<h3>A possibility that did not happen</h3>
+<p class="cond">could have</p>
+<ul class="ex">
+<li>We <span class="r4">could</span> <span class="r2">have won</span> the game!</li>
+<li>I <span class="r4">could</span> <span class="r2">have been</span> a doctor, but I chose law.</li>
+</ul>
+<p class="cond">could have as a complaint</p>
+<ul class="ex">
+<li>You <span class="r4">could</span> <span class="r2">have told</span> me!</li>
+<li>You <span class="r4">might</span> <span class="r2">have told</span> me! <span class="pt">— same meaning, more British</span></li>
+</ul>
+<p class="cond">couldn't have — it would have been impossible</p>
+<ul class="ex">
+<li>I <span class="r4">couldn't</span> <span class="r2">have done</span> it without you.</li>
+</ul>
+<p class="cond">would have</p>
+<ul class="ex">
+<li>I <span class="r4">would</span> <span class="r2">have helped</span>, but nobody asked me.</li>
+<li>I <span class="r4">would</span> <span class="r2">have liked</span> to see the show.</li>
+</ul>
+<p>With <i>if</i>, <i>would have</i> is the third conditional: see the lesson Third Conditional (B2).</p>
+
+<h3>The two meanings of COULD HAVE</h3>
+<p class="cond">A possibility that didn't happen</p>
+<ul class="ex">
+<li>You <span class="r4">could</span> <span class="r2">have called</span> me! <span class="pt">— but you didn't</span></li>
+</ul>
+<p class="cond">Deduction — maybe it happened</p>
+<ul class="ex">
+<li>The keys <span class="r4">could</span> <span class="r2">have fallen</span> in the car. <span class="pt">— we don't know</span></li>
+</ul>
+<p>Context decides. If in doubt, <i>might have</i> makes the deduction clear.</p>
+
+<h3>Didn't need to × needn't have</h3>
+<p class="cond">didn't need to, didn't have to — it wasn't necessary (usually, you didn't do it)</p>
+<ul class="ex">
+<li>I didn't need to take a taxi, so I walked.</li>
+<li>I didn't have to pay; it was free.</li>
+</ul>
+<p class="cond">needn't have — it wasn't necessary, but you did it</p>
+<ul class="ex">
+<li>You <span class="r4">needn't</span> <span class="r2">have brought</span> a gift! <span class="pt">— more British; American: You didn't have to bring a gift!</span></li>
+</ul>
+
+<h3>Our "devia ter"</h3>
+<p>"Ele devia ter saído" has two meanings in Portuguese. In English, they are two modals.</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>Ele devia ter saído mais cedo. Perdeu o voo.<br><span class="pt">criticism: he didn't leave</span></td><td>He <span class="r4">should</span> <span class="r2">have left</span> earlier.</td></tr>
+<tr><td>Ele deve ter saído. O carro não está aqui.<br><span class="pt">deduction: I think he left</span></td><td>He <span class="r4">must</span> <span class="r2">have left</span>.</td></tr>
+</table>
+<p class="cond">Should have × must have</p>
+<ul class="ex">
+<li>You <span class="r4">should</span> <span class="r2">have called</span>. <span class="pt">— criticism: you didn't call</span></li>
+<li>You <span class="r4">must</span> <span class="r2">have called</span> when I was out. <span class="pt">— deduction</span></li>
+</ul>
+
+<h3>In speech</h3>
+<p><i>Have</i> is weak and becomes <i>'ve</i>. In fast speech and online, it even appears as <i>-a</i>.</p>
+<table>
+<tr><th>Written</th><th>Contracted</th><th>Spoken</th></tr>
+<tr><td>could have</td><td>could've</td><td>coulda</td></tr>
+<tr><td>should have</td><td>should've</td><td>shoulda</td></tr>
+<tr><td>would have</td><td>would've</td><td>woulda</td></tr>
+<tr><td>must have</td><td>must've</td><td>musta</td></tr>
+<tr><td>might have</td><td>might've</td><td>mighta</td></tr>
+</table>
+<p class="cond">Shoulda, coulda, woulda — a fixed expression</p>
+<ul class="ex">
+<li>Shoulda, coulda, woulda. <span class="pt">≃ There's no use regretting it now.</span></li>
+</ul>
+<p class="cond">would of, should of — a common spelling mistake among native speakers</p>
+<ul class="ex">
+<li>I should of called. <span class="pt">— standard: I should have called.</span></li>
+</ul>
+<p><i>Should've</i> sounds like "should of", so many native speakers misspell it. The correct form is always <b>have</b>.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Critical "devia ter" is should have; deductive "deve ter" is must have.</b><br>✓ He should have left earlier. He must have left already.<br><span class="no">✗ <s>He must have left earlier.</s> to criticize</span></li>
+<li><b>HAVE never changes, and the verb is a past participle.</b><br>✓ She should have gone.<br><span class="no">✗ <s>She should has gone.</s> <s>She should have went.</s> <s>She should had gone.</s></span></li>
+<li><b>No TO after the modal.</b><br>✓ I should have called.<br><span class="no">✗ <s>I should to have called.</s></span></li>
+<li><b>A negative deduction is can't have.</b><br>✓ She can't have seen me.<br><span class="no">✗ <s>She mustn't have seen me.</s> — avoid the contracted form</span></li>
+<li><b>should of does not exist.</b><br>✓ I should've called.<br><span class="no">✗ <s>I should of called.</s></span></li>
+<li><b>Don't put the modal in the past on its own.</b><br>✓ He must have been tired.<br><span class="no">✗ <s>He must was tired.</s> <s>He musted be tired.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
