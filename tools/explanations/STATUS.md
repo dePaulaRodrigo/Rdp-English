@@ -22,11 +22,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 23 | `be-used-to` — Be Used To and Get Used To | B2 | feito (7eb43b0) | feito |
 | 24A | `past-perfect-continuous` — Past Perfect Continuous | B2 | feito (d4f8ca1) | feito |
 | 36 | `modals-perfect` — Modals + Present Perfect | B2 | feito (a78faee) | feito |
-| 42 | `the-more-the-better` — The More…, The Better | B2 | — | — |
-| 54 | `verb-patterns-meaning` — Verbs That Change Meaning: Stop, Remember, Try | B2 | — | — |
-| 58 | `causative` — Causative: Have / Get Something Done | B2 | — | — |
-| 61 | `get-passive` — The Get Passive | B2 | — | — |
-| 64 | `third-conditional` — Third Conditional | B2 | — | — |
+| 42 | `the-more-the-better` — The More…, The Better | B2 | em andamento (2026-12-21 18:07 UTC) | — |
+| 54 | `verb-patterns-meaning` — Verbs That Change Meaning: Stop, Remember, Try | B2 | em andamento (2026-12-21 18:07 UTC) | — |
+| 58 | `causative` — Causative: Have / Get Something Done | B2 | em andamento (2026-12-21 18:07 UTC) | — |
+| 61 | `get-passive` — The Get Passive | B2 | em andamento (2026-12-21 18:07 UTC) | — |
+| 64 | `third-conditional` — Third Conditional | B2 | em andamento (2026-12-21 18:07 UTC) | — |
 | 66 | `wish` — Wish, If Only, I'd Rather | B2 | — | — |
 | 68 | `relative-clauses-2` — Relative Clauses: Commas, Whom, Which | B2 | — | — |
 | 68A | `whatever-no-matter` — Whatever, Whoever, No Matter | B2 | — | — |
