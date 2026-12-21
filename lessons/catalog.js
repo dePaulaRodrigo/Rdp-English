@@ -504,7 +504,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":17},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"near-synonyms","title":"Near-Synonyms and Connotation","area":"Inglês Cotidiano","icon":"⚖️","color":"#eef0e6","level":"C2","part":16,"order":78,"tags":["connotation","frugal vs stingy","imply vs infer","economic vs economical","historic vs historical","continual vs continuous","books and biographies"],"kw":["Positivo × negativo","Pares que o próprio nativo confunde","Positive × negative","Pairs that even native speakers confuse"],"v":"a0173f6f","exercises":[{"id":"mc-easy","type":"mc","n":8},
+{"id":"near-synonyms","title":"Near-Synonyms and Connotation","area":"Inglês Cotidiano","icon":"⚖️","color":"#eef0e6","level":"C2","part":16,"order":78,"tags":["connotation","frugal vs stingy","imply vs infer","economic vs economical","historic vs historical","continual vs continuous","books and biographies"],"kw":["Denotação e conotação","Positivo, neutro e negativo","Intensidade","Eufemismos — a palavra mais suave","Pares que o próprio nativo confunde","Sinônimos com usos diferentes","Na fala e nas redes","Denotation and connotation","Positive, neutral and negative","Intensity","Euphemisms — the softer word","Pairs that native speakers confuse","Synonyms with different uses","In speech and online"],"v":"a2e02507","exercises":[{"id":"mc-easy","type":"mc","n":8},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"dialogue-hard","type":"gap","n":8},

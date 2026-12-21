@@ -5,57 +5,377 @@ addLesson({
   tags:["connotation","frugal vs stingy","imply vs infer","economic vs economical","historic vs historical","continual vs continuous","books and biographies"],
   explanation:{
 pt:`
-    <h2>Sinônimos com nuance</h2>
-    <p>Muitos pares de palavras descrevem o mesmo fato, mas um deles carrega um julgamento. Escolher o errado não gera erro gramatical: gera um elogio que soa como crítica, ou o contrário.</p>
-    <h3>Positivo × negativo</h3>
-    <table>
-      <tr><th>Elogio</th><th>Crítica</th><th>Ideia comum</th></tr>
-      <tr><td>frugal</td><td>stingy</td><td>gasta pouco</td></tr>
-      <tr><td>slim</td><td>skinny</td><td>magro</td></tr>
-      <tr><td>assertive</td><td>aggressive</td><td>firme</td></tr>
-      <tr><td>childlike</td><td>childish</td><td>como criança</td></tr>
-      <tr><td>renowned</td><td>notorious</td><td>famoso</td></tr>
-    </table>
-    <h3>Pares que o próprio nativo confunde</h3>
-    <ul>
-      <li><b>imply</b> — sugerir, insinuar (quem fala)</li>
-      <li><b>infer</b> — deduzir (quem ouve)</li>
-      <li><b>economic</b> — da economia: economic growth</li>
-      <li><b>economical</b> — que poupa: an economical car</li>
-      <li><b>historic</b> — que marca a história: a historic flight</li>
-      <li><b>historical</b> — relativo à história: historical records</li>
-      <li><b>continual</b> — repetido, com pausas: continual interruptions</li>
-      <li><b>continuous</b> — sem parar: continuous noise</li>
-      <li><b>affect</b> — verbo, afetar: The rules affect everyone.</li>
-      <li><b>effect</b> — substantivo, efeito: The rules had no effect.</li>
-    </ul>
-    <p class="note">Erro típico do brasileiro: usar <i>notorious</i> como elogio, por causa de "notório". <i>A notorious scientist</i> sugere um escândalo. Para elogiar, use <b>renowned</b> ou <b>well-known</b>.</p>`,
+<div class="kit">
+<h2>Sinônimos com nuance</h2>
+<p class="gist">Muitas palavras descrevem o mesmo fato, mas carregam um julgamento diferente. Escolher a errada não gera erro gramatical: gera um elogio que soa como crítica, ou o contrário.</p>
+<div class="legend"><span class="r1">positivo</span><span>neutro</span><span class="r3">negativo</span></div>
+<div class="formula"><span class="r1">slim</span><i>,</i><span>thin</span><i>,</i><span class="r3">skinny</span></div>
+
+<h3>Denotação e conotação</h3>
+<p>A <b>denotação</b> é o fato: a pessoa pesa pouco. A <b>conotação</b> é o julgamento que vem junto: <i>slim</i> elogia, <i>skinny</i> critica. O dicionário bilíngue costuma dar a mesma tradução para as três, e é aí que o brasileiro escorrega.</p>
+<ul class="ex">
+<li>She's <span class="r1">slim</span>. <span class="pt">= Ela é esbelta. — elogio</span></li>
+<li>She's thin. <span class="pt">= Ela é magra. — neutro</span></li>
+<li>She's <span class="r3">skinny</span>. <span class="pt">= Ela é magricela. — crítica</span></li>
+</ul>
+
+<h3>Positivo, neutro e negativo</h3>
+<table>
+<tr><th>Positivo</th><th>Neutro</th><th>Negativo</th></tr>
+<tr><td><span class="r1">slim</span><br><span class="pt">esbelto</span></td><td>thin<br><span class="pt">magro</span></td><td><span class="r3">skinny</span><br><span class="pt">magricela</span></td></tr>
+<tr><td><span class="r1">frugal, thrifty</span><br><span class="pt">econômico</span></td><td>careful with money</td><td><span class="r3">stingy, cheap</span><br><span class="pt">pão-duro</span></td></tr>
+<tr><td><span class="r1">assertive</span><br><span class="pt">firme, seguro</span></td><td>direct<br><span class="pt">direto</span></td><td><span class="r3">aggressive, pushy</span><br><span class="pt">agressivo, insistente</span></td></tr>
+<tr><td><span class="r1">determined</span><br><span class="pt">determinado</span></td><td>persistent</td><td><span class="r3">stubborn</span><br><span class="pt">teimoso</span></td></tr>
+<tr><td><span class="r1">curious</span><br><span class="pt">curioso</span></td><td>inquisitive</td><td><span class="r3">nosy</span><br><span class="pt">intrometido</span></td></tr>
+<tr><td><span class="r1">confident</span><br><span class="pt">confiante</span></td><td>sure of himself</td><td><span class="r3">arrogant, cocky</span><br><span class="pt">arrogante</span></td></tr>
+<tr><td><span class="r1">renowned</span><br><span class="pt">renomado</span></td><td>well-known, famous</td><td><span class="r3">notorious, infamous</span><br><span class="pt">famoso por algo ruim</span></td></tr>
+<tr><td><span class="r1">childlike</span><br><span class="pt">com a pureza de criança</span></td><td>—</td><td><span class="r3">childish</span><br><span class="pt">infantil, imaturo</span></td></tr>
+<tr><td><span class="r1">youthful</span><br><span class="pt">jovial</span></td><td>young</td><td><span class="r3">immature</span><br><span class="pt">imaturo</span></td></tr>
+<tr><td><span class="r1">unique, distinctive</span><br><span class="pt">único, marcante</span></td><td>unusual</td><td><span class="r3">weird, odd</span><br><span class="pt">esquisito</span></td></tr>
+<tr><td><span class="r1">affordable, inexpensive</span><br><span class="pt">acessível</span></td><td>low-cost</td><td><span class="r3">cheap</span><br><span class="pt">barato, às vezes de má qualidade</span></td></tr>
+<tr><td><span class="r1">fragrance, scent</span><br><span class="pt">perfume, aroma</span></td><td>smell</td><td><span class="r3">odor, stench</span><br><span class="pt">mau cheiro</span></td></tr>
+</table>
+<p class="cond">O contexto pode inverter a conotação</p>
+<ul class="ex">
+<li><span class="r1">aggressive</span> marketing, an <span class="r1">aggressive</span> growth plan <span class="pt">— nos negócios, pode ser elogio: ousado</span></li>
+<li>skinny jeans, a skinny latte <span class="pt">— na moda e no café, só descreve: justo, desnatado</span></li>
+<li>cheap flights, cheap tickets <span class="pt">— com passagens, é neutro ou positivo: baratas</span></li>
+</ul>
+
+<h3>Intensidade</h3>
+<p>Alguns sinônimos diferem em força, não em julgamento. Os adjetivos extremos já contêm o "muito" e não aceitam <i>very</i>.</p>
+<table>
+<tr><th>Comum</th><th>Extremo</th></tr>
+<tr><td>good</td><td>excellent, outstanding</td></tr>
+<tr><td>bad</td><td>terrible, awful</td></tr>
+<tr><td>tired</td><td>exhausted</td></tr>
+<tr><td>hungry</td><td>starving</td></tr>
+<tr><td>angry</td><td>furious</td></tr>
+<tr><td>big</td><td>huge, enormous</td></tr>
+<tr><td>small</td><td>tiny</td></tr>
+<tr><td>cold</td><td>freezing</td></tr>
+<tr><td>interesting</td><td>fascinating</td></tr>
+</table>
+<p class="cond">very + comum; absolutely + extremo; really com os dois</p>
+<ul class="ex">
+<li>I'm very tired. <span class="ar">→</span> I'm absolutely exhausted. <span class="pt">— <s>very exhausted</s></span></li>
+<li>It's really cold. It's really freezing.</li>
+</ul>
+
+<h3>Eufemismos — a palavra mais suave</h3>
+<ul class="ex">
+<li>pass away <span class="pt">= falecer — mais delicado que <i>die</i></span></li>
+<li>lay off, let go <span class="pt">= demitir por corte — mais brando que <i>fire</i></span></li>
+<li>between jobs <span class="pt">= entre um emprego e outro — em vez de <i>unemployed</i></span></li>
+<li>older people, seniors <span class="pt">— mais respeitoso que <i>the old</i></span></li>
+<li>restroom <span class="pt">= banheiro público, nos Estados Unidos — mais discreto que <i>toilet</i></span></li>
+<li>pre-owned <span class="pt">= seminovo — linguagem de venda para <i>used</i></span></li>
+</ul>
+
+<h3>Pares que o próprio nativo confunde</h3>
+<p class="cond">imply × infer</p>
+<ul class="ex">
+<li>Are you <b>implying</b> that I lied? <span class="pt">= insinuar — quem fala</span></li>
+<li>I <b>inferred</b> from her tone that she was upset. <span class="pt">= deduzir — quem ouve</span></li>
+</ul>
+<p class="cond">economic × economical</p>
+<ul class="ex">
+<li><b>economic</b> growth <span class="pt">= da economia</span></li>
+<li>an <b>economical</b> car <span class="pt">= que poupa</span></li>
+</ul>
+<p class="cond">historic × historical</p>
+<ul class="ex">
+<li>a <b>historic</b> flight, a <b>historic</b> victory <span class="pt">= que marca a história</span></li>
+<li><b>historical</b> records, a <b>historical</b> novel <span class="pt">= relativo à história</span></li>
+</ul>
+<p class="cond">continual × continuous</p>
+<ul class="ex">
+<li><b>continual</b> interruptions <span class="pt">= repetidas, com pausas</span></li>
+<li><b>continuous</b> noise <span class="pt">= sem parar</span></li>
+</ul>
+<p class="cond">affect × effect</p>
+<ul class="ex">
+<li>The rules <b>affect</b> everyone. <span class="pt">= verbo: afetar</span></li>
+<li>The rules had no <b>effect</b>. <span class="pt">= substantivo: efeito</span></li>
+</ul>
+<p class="cond">classic × classical</p>
+<ul class="ex">
+<li>a <b>classic</b> movie, a <b>classic</b> mistake <span class="pt">= clássico, típico</span></li>
+<li><b>classical</b> music <span class="pt">= música erudita</span></li>
+</ul>
+<p class="cond">compliment × complement</p>
+<ul class="ex">
+<li>She paid me a <b>compliment</b>. <span class="pt">= elogio</span></li>
+<li>The wine <b>complements</b> the fish. <span class="pt">= complementa</span></li>
+</ul>
+<p class="cond">disinterested × uninterested</p>
+<ul class="ex">
+<li>a <b>disinterested</b> judge <span class="pt">= imparcial</span></li>
+<li>He seemed <b>uninterested</b>. <span class="pt">= sem interesse</span></li>
+</ul>
+<p>Na fala, muitos nativos usam <i>disinterested</i> = sem interesse. Na escrita cuidada, mantenha a distinção.</p>
+
+<h3>Sinônimos com usos diferentes</h3>
+<p class="cond">trip, travel, journey, voyage</p>
+<ul class="ex">
+<li>a business <b>trip</b> <span class="pt">— viagem com ida e volta</span></li>
+<li>I love to <b>travel</b>. <span class="pt">— em geral verbo; como substantivo, a atividade</span></li>
+<li>a long <b>journey</b> <span class="pt">— o percurso, muitas vezes longo</span></li>
+<li>a <b>voyage</b> across the Atlantic <span class="pt">— longa, por mar ou espaço</span></li>
+</ul>
+<p class="cond">job, work, career</p>
+<ul class="ex">
+<li>I got a new <b>job</b>. <span class="pt">— contável: o emprego</span></li>
+<li>I have a lot of <b>work</b>. <span class="pt">— incontável: o trabalho</span></li>
+<li>a long <b>career</b> in medicine <span class="pt">= trajetória profissional</span></li>
+</ul>
+<p class="cond">mistake, error, fault</p>
+<ul class="ex">
+<li>I made a <b>mistake</b>. <span class="pt">— o mais comum</span></li>
+<li>a system <b>error</b> <span class="pt">— técnico ou formal</span></li>
+<li>It's my <b>fault</b>. <span class="pt">= a culpa é minha</span></li>
+</ul>
+<p class="cond">damage, injury, harm</p>
+<ul class="ex">
+<li><b>damage</b> to the car <span class="pt">— coisas</span></li>
+<li>a knee <b>injury</b> <span class="pt">— corpo</span></li>
+<li>It won't do any <b>harm</b>. <span class="pt">— mal em geral</span></li>
+</ul>
+<p class="cond">chance, opportunity, possibility</p>
+<ul class="ex">
+<li>a great <b>opportunity</b> <span class="pt">— ocasião favorável</span></li>
+<li>There's a <b>chance</b> of rain. <span class="pt">— probabilidade</span></li>
+<li>the <b>possibility</b> of a delay <span class="pt">— algo que pode acontecer</span></li>
+</ul>
+<p class="cond">salary, wage, income</p>
+<ul class="ex">
+<li>a monthly <b>salary</b> <span class="pt">— fixo, profissional</span></li>
+<li>an hourly <b>wage</b> <span class="pt">— por hora ou semana</span></li>
+<li>family <b>income</b> <span class="pt">— toda a renda</span></li>
+</ul>
+<p class="cond">customer, client, guest</p>
+<ul class="ex">
+<li>a store <b>customer</b> <span class="pt">— compra produtos</span></li>
+<li>a lawyer's <b>client</b> <span class="pt">— contrata serviços</span></li>
+<li>a hotel <b>guest</b> <span class="pt">— hóspede</span></li>
+</ul>
+<p class="cond">alone × lonely</p>
+<ul class="ex">
+<li>I live <b>alone</b>. <span class="pt">= sozinho — fato</span></li>
+<li>I feel <b>lonely</b>. <span class="pt">= solitário — sentimento</span></li>
+</ul>
+<p>Sobre registro (<i>buy</i> × <i>purchase</i>), veja a lição Register: Informal, Neutral and Formal (C1).</p>
+
+<h3>Na fala e nas redes</h3>
+<p>Na gíria, palavras negativas viram elogio. O tom e o contexto decidem.</p>
+<ul class="ex">
+<li>That's <span class="r1">sick</span>! <span class="pt">= Que demais!</span></li>
+<li><span class="r1">wicked</span> good <span class="pt">= bom demais — Nova Inglaterra e Reino Unido</span></li>
+<li>She's so <span class="r3">extra</span>. <span class="pt">= exagerada, dramática</span></li>
+<li>That's so <span class="r3">basic</span>. <span class="pt">= sem graça, comum demais</span></li>
+<li>He's <span class="r3">salty</span> about losing. <span class="pt">= ressentido, irritado</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>notorious não é elogio.</b><br>✓ Marie Curie was a renowned scientist.<br><span class="no">✗ <s>Marie Curie was a notorious scientist.</s> — sugere escândalo</span></li>
+<li><b>"Gordinho" carinhoso não tem tradução literal.</b><br>✓ He's a bit heavy.<br><span class="no">✗ <s>He's fat.</s> — dito sobre alguém, soa ofensivo</span></li>
+<li><b>ambitious é elogio em inglês.</b><br>✓ She's very ambitious. <span class="no">— positivo</span><br><span class="no">"Ambicioso" pode ser crítica em português; no inglês, a crítica é <i>greedy</i> (ganancioso).</span></li>
+<li><b>ordinary = comum, sem nada de pejorativo.</b><br>✓ an ordinary day = um dia comum<br><span class="no">✗ <s>He's ordinary</s> para dizer "ele é ordinário" — use <i>He's a jerk</i></span></li>
+<li><b>Adjetivo extremo não aceita very.</b><br>✓ absolutely exhausted, really starving<br><span class="no">✗ <s>very exhausted</s> <s>very starving</s></span></li>
+<li><b>Preço barato é low; produto barato é cheap ou affordable.</b><br>✓ The price is low. The tickets are affordable.<br><span class="no">✗ <s>The price is cheap.</s></span></li>
+<li><b>Para elogiar a economia de alguém, frugal ou thrifty.</b><br>✓ My grandmother was frugal.<br><span class="no">✗ <s>My grandmother was stingy.</s> — se a intenção é elogiar</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Near-synonyms and connotation</h2>
-    <p>Many pairs of words describe the same fact, but one of them carries a judgment. Choosing the wrong one is not a grammar mistake: it turns praise into criticism, or the other way around.</p>
-    <h3>Positive × negative</h3>
-    <table>
-      <tr><th>Praise</th><th>Criticism</th><th>Shared idea</th></tr>
-      <tr><td>frugal</td><td>stingy</td><td>spends little</td></tr>
-      <tr><td>slim</td><td>skinny</td><td>thin</td></tr>
-      <tr><td>assertive</td><td>aggressive</td><td>firm</td></tr>
-      <tr><td>childlike</td><td>childish</td><td>like a child</td></tr>
-      <tr><td>renowned</td><td>notorious</td><td>famous</td></tr>
-    </table>
-    <h3>Pairs that even native speakers confuse</h3>
-    <ul>
-      <li><b>imply</b> — suggest (the speaker)</li>
-      <li><b>infer</b> — conclude (the listener)</li>
-      <li><b>economic</b> — about the economy: economic growth</li>
-      <li><b>economical</b> — saving money: an economical car</li>
-      <li><b>historic</b> — important in history: a historic flight</li>
-      <li><b>historical</b> — about history: historical records</li>
-      <li><b>continual</b> — repeated, with breaks: continual interruptions</li>
-      <li><b>continuous</b> — without stopping: continuous noise</li>
-      <li><b>affect</b> — verb: The rules affect everyone.</li>
-      <li><b>effect</b> — noun: The rules had no effect.</li>
-    </ul>
-    <p class="note">Typical mistake for Brazilians: using <i>notorious</i> as praise, because of Portuguese "notório". <i>A notorious scientist</i> suggests a scandal. To praise someone, use <b>renowned</b> or <b>well-known</b>.</p>`
+<div class="kit">
+<h2>Near-Synonyms and Connotation</h2>
+<p class="gist">Many words describe the same fact but carry a different judgment. Choosing the wrong one is not a grammar mistake: it turns a compliment into a criticism, or the other way around.</p>
+<div class="legend"><span class="r1">positive</span><span>neutral</span><span class="r3">negative</span></div>
+<div class="formula"><span class="r1">slim</span><i>,</i><span>thin</span><i>,</i><span class="r3">skinny</span></div>
+
+<h3>Denotation and connotation</h3>
+<p><b>Denotation</b> is the fact: the person weighs little. <b>Connotation</b> is the judgment that comes with it: <i>slim</i> praises, <i>skinny</i> criticizes. A bilingual dictionary often gives the same translation for all three, and that is where Brazilians slip.</p>
+<ul class="ex">
+<li>She's <span class="r1">slim</span>. <span class="pt">— a compliment</span></li>
+<li>She's thin. <span class="pt">— neutral</span></li>
+<li>She's <span class="r3">skinny</span>. <span class="pt">— a criticism</span></li>
+</ul>
+
+<h3>Positive, neutral and negative</h3>
+<table>
+<tr><th>Positive</th><th>Neutral</th><th>Negative</th></tr>
+<tr><td><span class="r1">slim</span><br><span class="pt">esbelto</span></td><td>thin<br><span class="pt">magro</span></td><td><span class="r3">skinny</span><br><span class="pt">magricela</span></td></tr>
+<tr><td><span class="r1">frugal, thrifty</span><br><span class="pt">econômico</span></td><td>careful with money</td><td><span class="r3">stingy, cheap</span><br><span class="pt">pão-duro</span></td></tr>
+<tr><td><span class="r1">assertive</span><br><span class="pt">firme, seguro</span></td><td>direct<br><span class="pt">direto</span></td><td><span class="r3">aggressive, pushy</span><br><span class="pt">agressivo, insistente</span></td></tr>
+<tr><td><span class="r1">determined</span><br><span class="pt">determinado</span></td><td>persistent</td><td><span class="r3">stubborn</span><br><span class="pt">teimoso</span></td></tr>
+<tr><td><span class="r1">curious</span><br><span class="pt">curioso</span></td><td>inquisitive</td><td><span class="r3">nosy</span><br><span class="pt">intrometido</span></td></tr>
+<tr><td><span class="r1">confident</span><br><span class="pt">confiante</span></td><td>sure of himself</td><td><span class="r3">arrogant, cocky</span><br><span class="pt">arrogante</span></td></tr>
+<tr><td><span class="r1">renowned</span><br><span class="pt">renomado</span></td><td>well-known, famous</td><td><span class="r3">notorious, infamous</span><br><span class="pt">famoso por algo ruim</span></td></tr>
+<tr><td><span class="r1">childlike</span><br><span class="pt">com a pureza de criança</span></td><td>—</td><td><span class="r3">childish</span><br><span class="pt">infantil, imaturo</span></td></tr>
+<tr><td><span class="r1">youthful</span><br><span class="pt">jovial</span></td><td>young</td><td><span class="r3">immature</span><br><span class="pt">imaturo</span></td></tr>
+<tr><td><span class="r1">unique, distinctive</span><br><span class="pt">único, marcante</span></td><td>unusual</td><td><span class="r3">weird, odd</span><br><span class="pt">esquisito</span></td></tr>
+<tr><td><span class="r1">affordable, inexpensive</span><br><span class="pt">acessível</span></td><td>low-cost</td><td><span class="r3">cheap</span><br><span class="pt">barato, às vezes de má qualidade</span></td></tr>
+<tr><td><span class="r1">fragrance, scent</span><br><span class="pt">perfume, aroma</span></td><td>smell</td><td><span class="r3">odor, stench</span><br><span class="pt">mau cheiro</span></td></tr>
+</table>
+<p class="cond">Context can flip the connotation</p>
+<ul class="ex">
+<li><span class="r1">aggressive</span> marketing, an <span class="r1">aggressive</span> growth plan <span class="pt">— in business, it can be praise: bold</span></li>
+<li>skinny jeans, a skinny latte <span class="pt">— in fashion and coffee, it only describes: tight, nonfat</span></li>
+<li>cheap flights, cheap tickets <span class="pt">— with fares, it is neutral or positive</span></li>
+</ul>
+
+<h3>Intensity</h3>
+<p>Some synonyms differ in strength, not in judgment. Extreme adjectives already contain "very" and do not take <i>very</i>.</p>
+<table>
+<tr><th>Ordinary</th><th>Extreme</th></tr>
+<tr><td>good</td><td>excellent, outstanding</td></tr>
+<tr><td>bad</td><td>terrible, awful</td></tr>
+<tr><td>tired</td><td>exhausted</td></tr>
+<tr><td>hungry</td><td>starving</td></tr>
+<tr><td>angry</td><td>furious</td></tr>
+<tr><td>big</td><td>huge, enormous</td></tr>
+<tr><td>small</td><td>tiny</td></tr>
+<tr><td>cold</td><td>freezing</td></tr>
+<tr><td>interesting</td><td>fascinating</td></tr>
+</table>
+<p class="cond">very + ordinary; absolutely + extreme; really with both</p>
+<ul class="ex">
+<li>I'm very tired. <span class="ar">→</span> I'm absolutely exhausted. <span class="pt">— <s>very exhausted</s></span></li>
+<li>It's really cold. It's really freezing.</li>
+</ul>
+
+<h3>Euphemisms — the softer word</h3>
+<ul class="ex">
+<li>pass away <span class="pt">— gentler than <i>die</i></span></li>
+<li>lay off, let go <span class="pt">— milder than <i>fire</i>, for job cuts</span></li>
+<li>between jobs <span class="pt">— instead of <i>unemployed</i></span></li>
+<li>older people, seniors <span class="pt">— more respectful than <i>the old</i></span></li>
+<li>restroom <span class="pt">— a public bathroom in the US; more discreet than <i>toilet</i></span></li>
+<li>pre-owned <span class="pt">— sales language for <i>used</i></span></li>
+</ul>
+
+<h3>Pairs that native speakers confuse</h3>
+<p class="cond">imply × infer</p>
+<ul class="ex">
+<li>Are you <b>implying</b> that I lied? <span class="pt">— the speaker suggests</span></li>
+<li>I <b>inferred</b> from her tone that she was upset. <span class="pt">— the listener concludes</span></li>
+</ul>
+<p class="cond">economic × economical</p>
+<ul class="ex">
+<li><b>economic</b> growth <span class="pt">— about the economy</span></li>
+<li>an <b>economical</b> car <span class="pt">— that saves money</span></li>
+</ul>
+<p class="cond">historic × historical</p>
+<ul class="ex">
+<li>a <b>historic</b> flight, a <b>historic</b> victory <span class="pt">— important in history</span></li>
+<li><b>historical</b> records, a <b>historical</b> novel <span class="pt">— about history</span></li>
+</ul>
+<p class="cond">continual × continuous</p>
+<ul class="ex">
+<li><b>continual</b> interruptions <span class="pt">— repeated, with breaks</span></li>
+<li><b>continuous</b> noise <span class="pt">— without stopping</span></li>
+</ul>
+<p class="cond">affect × effect</p>
+<ul class="ex">
+<li>The rules <b>affect</b> everyone. <span class="pt">— verb</span></li>
+<li>The rules had no <b>effect</b>. <span class="pt">— noun</span></li>
+</ul>
+<p class="cond">classic × classical</p>
+<ul class="ex">
+<li>a <b>classic</b> movie, a <b>classic</b> mistake <span class="pt">— excellent or typical</span></li>
+<li><b>classical</b> music <span class="pt">— concert music, the tradition of Bach and Mozart</span></li>
+</ul>
+<p class="cond">compliment × complement</p>
+<ul class="ex">
+<li>She paid me a <b>compliment</b>. <span class="pt">— praise</span></li>
+<li>The wine <b>complements</b> the fish. <span class="pt">— goes well with</span></li>
+</ul>
+<p class="cond">disinterested × uninterested</p>
+<ul class="ex">
+<li>a <b>disinterested</b> judge <span class="pt">— impartial</span></li>
+<li>He seemed <b>uninterested</b>. <span class="pt">— not interested</span></li>
+</ul>
+<p>In speech, many native speakers use <i>disinterested</i> = not interested. In careful writing, keep the distinction.</p>
+
+<h3>Synonyms with different uses</h3>
+<p class="cond">trip, travel, journey, voyage</p>
+<ul class="ex">
+<li>a business <b>trip</b> <span class="pt">— there and back</span></li>
+<li>I love to <b>travel</b>. <span class="pt">— usually a verb; as a noun, the activity</span></li>
+<li>a long <b>journey</b> <span class="pt">— the route, often long</span></li>
+<li>a <b>voyage</b> across the Atlantic <span class="pt">— long, by sea or in space</span></li>
+</ul>
+<p class="cond">job, work, career</p>
+<ul class="ex">
+<li>I got a new <b>job</b>. <span class="pt">— countable</span></li>
+<li>I have a lot of <b>work</b>. <span class="pt">— uncountable</span></li>
+<li>a long <b>career</b> in medicine <span class="pt">— a professional path</span></li>
+</ul>
+<p class="cond">mistake, error, fault</p>
+<ul class="ex">
+<li>I made a <b>mistake</b>. <span class="pt">— the most common</span></li>
+<li>a system <b>error</b> <span class="pt">— technical or formal</span></li>
+<li>It's my <b>fault</b>. <span class="pt">— blame</span></li>
+</ul>
+<p class="cond">damage, injury, harm</p>
+<ul class="ex">
+<li><b>damage</b> to the car <span class="pt">— things</span></li>
+<li>a knee <b>injury</b> <span class="pt">— the body</span></li>
+<li>It won't do any <b>harm</b>. <span class="pt">— bad effects in general</span></li>
+</ul>
+<p class="cond">chance, opportunity, possibility</p>
+<ul class="ex">
+<li>a great <b>opportunity</b> <span class="pt">— a favorable occasion</span></li>
+<li>There's a <b>chance</b> of rain. <span class="pt">— probability</span></li>
+<li>the <b>possibility</b> of a delay <span class="pt">— something that may happen</span></li>
+</ul>
+<p class="cond">salary, wage, income</p>
+<ul class="ex">
+<li>a monthly <b>salary</b> <span class="pt">— fixed, professional</span></li>
+<li>an hourly <b>wage</b> <span class="pt">— per hour or week</span></li>
+<li>family <b>income</b> <span class="pt">— all the money that comes in</span></li>
+</ul>
+<p class="cond">customer, client, guest</p>
+<ul class="ex">
+<li>a store <b>customer</b> <span class="pt">— buys products</span></li>
+<li>a lawyer's <b>client</b> <span class="pt">— hires services</span></li>
+<li>a hotel <b>guest</b></li>
+</ul>
+<p class="cond">alone × lonely</p>
+<ul class="ex">
+<li>I live <b>alone</b>. <span class="pt">— a fact</span></li>
+<li>I feel <b>lonely</b>. <span class="pt">— a feeling</span></li>
+</ul>
+<p>On register (<i>buy</i> × <i>purchase</i>), see the lesson Register: Informal, Neutral and Formal (C1).</p>
+
+<h3>In speech and online</h3>
+<p>In slang, negative words become praise. Tone and context decide.</p>
+<ul class="ex">
+<li>That's <span class="r1">sick</span>! <span class="pt">= That's amazing!</span></li>
+<li><span class="r1">wicked</span> good <span class="pt">= really good — New England and the UK</span></li>
+<li>She's so <span class="r3">extra</span>. <span class="pt">= over the top, dramatic</span></li>
+<li>That's so <span class="r3">basic</span>. <span class="pt">= dull, too ordinary</span></li>
+<li>He's <span class="r3">salty</span> about losing. <span class="pt">= bitter, annoyed</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>notorious is not a compliment.</b><br>✓ Marie Curie was a renowned scientist.<br><span class="no">✗ <s>Marie Curie was a notorious scientist.</s> — suggests a scandal</span></li>
+<li><b>An affectionate "gordinho" has no literal translation.</b><br>✓ He's a bit heavy.<br><span class="no">✗ <s>He's fat.</s> — said about someone, it sounds offensive</span></li>
+<li><b>ambitious is a compliment in English.</b><br>✓ She's very ambitious. <span class="no">— positive</span><br><span class="no">"Ambicioso" can be a criticism in Portuguese; in English, the criticism is <i>greedy</i>.</span></li>
+<li><b>ordinary = common, with nothing negative.</b><br>✓ an ordinary day<br><span class="no">✗ <s>He's ordinary</s> to mean "ele é ordinário" — use <i>He's a jerk</i></span></li>
+<li><b>Extreme adjectives don't take very.</b><br>✓ absolutely exhausted, really starving<br><span class="no">✗ <s>very exhausted</s> <s>very starving</s></span></li>
+<li><b>A price is low; a product is cheap or affordable.</b><br>✓ The price is low. The tickets are affordable.<br><span class="no">✗ <s>The price is cheap.</s></span></li>
+<li><b>To praise someone's thrift, frugal or thrifty.</b><br>✓ My grandmother was frugal.<br><span class="no">✗ <s>My grandmother was stingy.</s> — if you mean to praise her</span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", title:"Multiple choice — praise or criticism?", type:"mc",
