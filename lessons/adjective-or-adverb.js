@@ -5,63 +5,437 @@ addLesson({
   tags:["adjective vs adverb","linking verbs","tastes good","feel bad","I'm well","word families","suffixes","reviews"],
   explanation:{
 pt:`
-    <h2>Adjetivo ou advérbio?</h2>
-    <ul>
-      <li><b>Adjetivo</b> descreve um substantivo: She is a <b>careful</b> driver.</li>
-      <li><b>Advérbio</b> descreve um verbo, um adjetivo ou outro advérbio: She drives <b>carefully</b>.</li>
-    </ul>
-    <h3>Verbos de ligação pedem adjetivo</h3>
-    <p>Depois de <b>be, look, seem, feel, sound, taste, smell, get, become</b>, o adjetivo descreve o sujeito:</p>
-    <ul>
-      <li>The soup tastes <b>good</b>. (<s>tastes well</s>)</li>
-      <li>That sounds <b>great</b>!<br>You look <b>tired</b>.<br>I feel <b>bad</b> about it.</li>
-    </ul>
-    <p>Mas quando o verbo indica uma ação, vai advérbio:</p>
-    <table>
-      <tr><th>Estado → adjetivo</th><th>Ação → advérbio</th></tr>
-      <tr><td>She looks <b>angry</b>. (parece brava)</td><td>She looked <b>angrily</b> at me. (olhou com raiva)</td></tr>
-      <tr><td>The milk smells <b>bad</b>.</td><td>The dog smelled the food <b>carefully</b>.</td></tr>
-    </table>
-    <h3>WELL também é adjetivo</h3>
-    <p>\"How are you?\" — \"I'm <b>well</b>.\" (bem de saúde). <i>I'm good</i> também é comum no inglês americano informal.</p>
-    <h3>Famílias de palavras</h3>
-    <table>
-      <tr><th>Classe</th><th>Sufixos</th><th>Exemplos</th></tr>
-      <tr><td>substantivo</td><td>-tion, -ment, -ness, -ity, -er</td><td>invention, enjoyment, happiness, creativity, singer</td></tr>
-      <tr><td>adjetivo</td><td>-ful, -less, -ous, -al, -able, -ive</td><td>useful, useless, famous, original, enjoyable, creative</td></tr>
-      <tr><td>verbo</td><td>-ize, -en, -ify</td><td>organize, shorten, simplify</td></tr>
-      <tr><td>advérbio</td><td>-ly</td><td>originally, creatively</td></tr>
-    </table>
-    <p class="note">Algumas palavras mudam de classe sem mudar a forma: a <b>fast</b> car (adj.)<br>He drives <b>fast</b> (adv.)<br>Email me (verbo)<br>an email (subst.).</p>`,
+<div class="kit">
+<h2>Adjective or Adverb?</h2>
+<p class="gist">O adjetivo descreve uma pessoa ou coisa; o advérbio descreve uma ação, um adjetivo ou outro advérbio.<br>A careful driver drives carefully.</p>
+<div class="legend"><span class="r1">adjetivo</span><span class="r2">advérbio</span><span class="r4">verbo de ligação</span></div>
+<div class="formula"><span class="r1">adjetivo</span><i>+</i><span>substantivo</span></div>
+<div class="formula"><span>verbo</span><i>+</i><span class="r2">advérbio</span></div>
+
+<h3>Qual dos dois?</h3>
+<p class="cond">Adjetivo — antes do substantivo ou depois de BE</p>
+<ul class="ex">
+<li>She is a <span class="r1">careful</span> driver.</li>
+<li>The test was <span class="r1">easy</span>.</li>
+<li>I need the <span class="r1">exact</span> number.</li>
+</ul>
+<p class="cond">Advérbio — descreve o verbo: como a ação acontece</p>
+<ul class="ex">
+<li>She drives <span class="r2">carefully</span>.</li>
+<li>I passed the test <span class="r2">easily</span>.</li>
+<li>You did it <span class="r2">exactly</span> the way I asked.</li>
+</ul>
+<p class="cond">Advérbio — antes de adjetivo ou de outro advérbio</p>
+<ul class="ex">
+<li>an <span class="r2">incredibly</span> <span class="r1">cheap</span> flight</li>
+<li>This work is <span class="r2">beautifully</span> done.</li>
+<li>He speaks <span class="r2">really</span> <span class="r2">fast</span>.</li>
+</ul>
+<p class="cond">A diferença muda o sentido</p>
+<ul class="ex">
+<li>a <span class="r1">terrible</span> expensive car <span class="pt">— terrível e caro</span></li>
+<li>a <span class="r2">terribly</span> <span class="r1">expensive</span> car <span class="pt">— caríssimo</span></li>
+</ul>
+<p>Pergunte: a palavra diz como alguém ou algo <b>é</b>? Adjetivo. Diz como alguém <b>faz</b>? Advérbio. A ortografia do -⁠LY (happy <span class="ar">→</span> happily, basic <span class="ar">→</span> basically) está na lição Adverbs (A2).</p>
+
+<h3>Verbos de ligação pedem adjetivo</h3>
+<p>Depois destes verbos, a palavra descreve o sujeito, não a ação. Por isso vem o adjetivo.</p>
+<table>
+<tr><td>be</td><td>seem</td><td>appear</td></tr>
+<tr><td>look</td><td>sound</td><td>feel</td></tr>
+<tr><td>taste</td><td>smell</td><td>stay</td></tr>
+<tr><td>remain</td><td>get</td><td>become</td></tr>
+<tr><td>turn</td><td>go</td><td>grow</td></tr>
+</table>
+<p class="cond">Sentidos e impressões</p>
+<ul class="ex">
+<li>The soup <span class="r4">tastes</span> <span class="r1">good</span>. <span class="pt">— não <s>tastes well</s></span></li>
+<li>That <span class="r4">sounds</span> <span class="r1">great</span>!</li>
+<li>You <span class="r4">look</span> <span class="r1">tired</span>.</li>
+<li>I <span class="r4">feel</span> <span class="r1">bad</span> about it. <span class="pt">= Eu me sinto mal com isso.</span></li>
+</ul>
+<p class="cond">Mudança de estado — get, become, turn, go, grow</p>
+<ul class="ex">
+<li>It's <span class="r4">getting</span> <span class="r1">dark</span>.</li>
+<li>Her face <span class="r4">turned</span> <span class="r1">red</span>.</li>
+<li>The milk <span class="r4">went</span> <span class="r1">bad</span>. <span class="pt">= O leite estragou.</span></li>
+<li>He <span class="r4">grew</span> <span class="r1">old</span>.</li>
+</ul>
+<p class="cond">Permanência — stay, remain, keep</p>
+<ul class="ex">
+<li><span class="r4">Stay</span> <span class="r1">calm</span>.</li>
+<li>Prices <span class="r4">remained</span> <span class="r1">high</span>.</li>
+<li><span class="r4">Keep</span> <span class="r1">quiet</span>, please.</li>
+</ul>
+<p class="cond">O mesmo verbo como ação — advérbio</p>
+<table>
+<tr><th>Estado: adjetivo</th><th>Ação: advérbio</th></tr>
+<tr><td>She looks angry.<br><span class="pt">= Ela parece brava.</span></td><td>She looked angrily at me.<br><span class="pt">= Ela me olhou com raiva.</span></td></tr>
+<tr><td>The soup smells good.</td><td>The dog smelled the food carefully.</td></tr>
+<tr><td>The fabric feels soft.</td><td>The doctor felt my arm gently.</td></tr>
+<tr><td>He grew tall.<br><span class="pt">= Ele ficou alto.</span></td><td>The company grew quickly.</td></tr>
+</table>
+
+<h3>Objeto + adjetivo — make, keep, find, leave</h3>
+<p class="cond">O adjetivo descreve o objeto</p>
+<ul class="ex">
+<li>This song makes me <span class="r1">happy</span>. <span class="pt">— não <s>happily</s></span></li>
+<li>Keep the room <span class="r1">clean</span>.</li>
+<li>Leave the door <span class="r1">open</span>.</li>
+</ul>
+<p class="cond">Find + objeto + adjetivo × find + advérbio</p>
+<ul class="ex">
+<li>I found the test <span class="r1">easy</span>. <span class="pt">= Achei a prova fácil.</span></li>
+<li>I found the house <span class="r2">easily</span>. <span class="pt">= Encontrei a casa com facilidade.</span></li>
+</ul>
+
+<h3>Good e well</h3>
+<p class="cond">Good — adjetivo; well — advérbio</p>
+<ul class="ex">
+<li>He is a <span class="r1">good</span> player. He plays <span class="r2">well</span>.</li>
+<li>You did a <span class="r1">good</span> job. You did it <span class="r2">well</span>.</li>
+</ul>
+<p class="cond">Well também é adjetivo — bem de saúde</p>
+<ul class="ex">
+<li>How are you? — I'm <span class="r1">well</span>, thanks. <span class="pt">= Estou bem.</span></li>
+<li>I don't feel <span class="r1">well</span>. <span class="pt">= Não estou me sentindo bem.</span></li>
+</ul>
+<p><i>I'm good</i> é a resposta mais comum no inglês americano informal. <i>I feel good</i> fala de ânimo; <i>I feel well</i>, de saúde.</p>
+<p class="cond">Well + particípio — adjetivos compostos</p>
+<ul class="ex">
+<li>a <span class="r1">well-known</span> singer</li>
+<li>a <span class="r1">well-paid</span> job</li>
+</ul>
+
+<h3>Mesma forma para adjetivo e advérbio</h3>
+<p class="cond">fast, hard, late, early, high, low, far, near, straight, wrong, daily</p>
+<ul class="ex">
+<li>a <span class="r1">fast</span> car <span class="ar">→</span> He drives <span class="r2">fast</span>. <span class="pt">— não <s>fastly</s></span></li>
+<li>a <span class="r1">hard</span> job <span class="ar">→</span> She works <span class="r2">hard</span>.</li>
+<li>an <span class="r1">early</span> flight <span class="ar">→</span> We left <span class="r2">early</span>.</li>
+<li>a <span class="r1">daily</span> meeting <span class="ar">→</span> We meet <span class="r2">daily</span>. <span class="pt">— também weekly, monthly, yearly</span></li>
+<li>the <span class="r1">wrong</span> answer <span class="ar">→</span> You spelled it <span class="r2">wrong</span>. <span class="pt">— ou wrongly, mais formal</span></li>
+</ul>
+<p class="cond">Com -⁠LY, o sentido muda</p>
+<table>
+<tr><th>Sem -⁠LY</th><th>Com -⁠LY</th></tr>
+<tr><td>She works <b>hard</b>.<br><span class="pt">= muito, com esforço</span></td><td>She <b>hardly</b> works.<br><span class="pt">= quase não trabalha</span></td></tr>
+<tr><td>I got home <b>late</b>.<br><span class="pt">= tarde</span></td><td>I've been tired <b>lately</b>.<br><span class="pt">= ultimamente</span></td></tr>
+<tr><td>It flew <b>high</b>.<br><span class="pt">= alto</span></td><td><b>highly</b> recommended<br><span class="pt">= muito</span></td></tr>
+<tr><td>Come <b>near</b>.<br><span class="pt">= perto</span></td><td>I <b>nearly</b> fell.<br><span class="pt">= quase</span></td></tr>
+<tr><td>Dig <b>deep</b>.<br><span class="pt">= fundo</span></td><td><b>deeply</b> sorry<br><span class="pt">= profundamente</span></td></tr>
+<tr><td>Kids eat <b>free</b>.<br><span class="pt">= de graça</span></td><td>Speak <b>freely</b>.<br><span class="pt">= à vontade</span></td></tr>
+<tr><td><b>pretty</b> good<br><span class="pt">= bem, bastante</span></td><td>dressed <b>prettily</b><br><span class="pt">= com graça</span></td></tr>
+<tr><td>the <b>most</b> important<br><span class="pt">= o mais</span></td><td><b>mostly</b> students<br><span class="pt">= na maioria</span></td></tr>
+</table>
+
+<h3>Adjetivos terminados em -⁠LY</h3>
+<p class="cond">friendly, lovely, lonely, silly, ugly, lively, costly, likely, elderly</p>
+<ul class="ex">
+<li>She's very <span class="r1">friendly</span>.</li>
+<li>a <span class="r1">lonely</span> child</li>
+</ul>
+<p class="cond">Como advérbio — in a … way / manner</p>
+<ul class="ex">
+<li>She smiled <span class="r2">in a friendly way</span>. <span class="pt">— não <s>friendlily</s></span></li>
+<li>He behaved <span class="r2">in a silly way</span>.</li>
+</ul>
+
+<h3>Famílias de palavras</h3>
+<p>Uma raiz pode ter versões em várias classes. A posição na frase pede uma delas.</p>
+<table>
+<tr><th>Classe</th><th>Exemplo</th></tr>
+<tr><td>verbo</td><td>bore — That movie bores me.</td></tr>
+<tr><td>substantivo</td><td>boredom — I can't stand boredom.</td></tr>
+<tr><td>adjetivo</td><td>boring, bored — a boring movie; I'm bored.</td></tr>
+<tr><td>advérbio</td><td>boringly — a boringly long speech</td></tr>
+</table>
+<ul class="ex">
+<li>predict, prediction, predictable, predictably</li>
+<li>advise, advice, advisable</li>
+<li>organize, organization, organizational</li>
+<li>invent, invention, inventor, inventive, inventively</li>
+</ul>
+<ul class="ex">
+<li>Thomas Edison was an <span class="r1">inventive</span> man. His most famous invention was the practical light bulb, in 1879.</li>
+</ul>
+<p>A diferença entre <i>bored</i> e <i>boring</i> está na lição -⁠ED and -⁠ING Adjectives (B1).</p>
+
+<h3>Sufixos que indicam a classe</h3>
+<table>
+<tr><th>Classe</th><th>Sufixos e exemplos</th></tr>
+<tr><td>substantivo</td><td>-tion, -ment, -ness, -ity, -er, -ism<br><span class="pt">invention, development, happiness, electricity, driver, tourism</span></td></tr>
+<tr><td>adjetivo</td><td>-ful, -less, -ous, -al, -able, -ive, -ic<br><span class="pt">useful, useless, dangerous, digital, readable, creative, electric</span></td></tr>
+<tr><td>verbo</td><td>-ize, -en, -ify<br><span class="pt">organize, shorten, simplify</span></td></tr>
+<tr><td>advérbio</td><td>-ly<br><span class="pt">quickly, digitally</span></td></tr>
+</table>
+<p>No inglês americano, a grafia é <b>-ize</b> (organize, realize); no britânico, aparece também <b>-ise</b> (organise).</p>
+
+<h3>Mesma palavra, classes diferentes</h3>
+<p>Muitas palavras mudam de classe sem mudar a forma. Só a posição na frase mostra qual é.</p>
+<p class="cond">fast</p>
+<ul class="ex">
+<li>a fast car <span class="pt">— adjetivo</span></li>
+<li>He drives fast. <span class="pt">— advérbio</span></li>
+<li>You have to fast before the blood test. <span class="pt">— verbo: jejuar</span></li>
+<li>a one-day fast <span class="pt">— substantivo: jejum</span></li>
+</ul>
+<p class="cond">email, text, google</p>
+<ul class="ex">
+<li>I got an email. <span class="ar">→</span> Email me tomorrow.</li>
+<li>Send me a text. <span class="ar">→</span> Text me when you arrive.</li>
+<li>Just google it. <span class="pt">— a marca virou verbo, com minúscula</span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes, placas e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Adjetivo no lugar do advérbio</p>
+<ul class="ex">
+<li>She sings real good. <span class="pt">— padrão: She sings really well.</span></li>
+<li>I did good on the test. <span class="pt">— padrão: I did well on the test.</span></li>
+<li>Come quick! <span class="pt">— padrão: Come quickly!</span></li>
+</ul>
+<p class="cond">Advérbios curtos sem -⁠LY — aceitos em placas e frases feitas</p>
+<ul class="ex">
+<li>Drive slow. Drive safe. <span class="pt">— comuns e aceitos na fala; no texto formal: slowly, safely</span></li>
+<li>Go slow. Think big.</li>
+</ul>
+<p class="cond">Feel badly</p>
+<ul class="ex">
+<li>I feel badly about it. <span class="pt">— muitos nativos dizem; padrão: I feel bad about it.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Depois de verbo de ligação, adjetivo.</b><br>✓ The food tastes good.<br>✓ You look great.<br><span class="no">✗ <s>The food tastes well.</s> <s>You look greatly.</s></span></li>
+<li><b>Advérbio antes de adjetivo, não adjetivo.</b><br>✓ It's really expensive.<br><span class="no">✗ <s>It's real expensive.</s></span></li>
+<li><b>O advérbio de modo não fica entre o verbo e o objeto.</b><br>✓ She speaks English fluently.<br><span class="no">✗ <s>She speaks fluently English.</s></span></li>
+<li><b>Hard é "muito"; hardly é "quase não".</b><br>✓ I studied hard for the test.<br><span class="no">✗ <s>I studied hardly for the test.</s></span></li>
+<li><b>Fast, hard, late não ganham -⁠LY.</b><br>✓ He runs fast.<br><span class="no">✗ <s>He runs fastly.</s></span></li>
+<li><b>"Me deixa feliz" é MAKE + objeto + adjetivo.</b><br>✓ It makes me happy.<br><span class="no">✗ <s>It makes me happily.</s> <s>It lets me happy.</s></span></li>
+<li><b>Friendly é adjetivo.</b><br>✓ He answered in a friendly way.<br><span class="no">✗ <s>He answered friendly.</s></span></li>
+<li><b>"Fala inglês muito bem": GOOD antes do substantivo, WELL depois do verbo.</b><br>✓ He speaks very good English.<br>✓ He speaks English very well.<br><span class="no">✗ <s>He speaks English very good.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Adjective or adverb?</h2>
-    <ul>
-      <li>An <b>adjective</b> describes a noun: She is a <b>careful</b> driver.</li>
-      <li>An <b>adverb</b> describes a verb, an adjective or another adverb: She drives <b>carefully</b>.</li>
-    </ul>
-    <h3>Linking verbs take adjectives</h3>
-    <p>After <b>be, look, seem, feel, sound, taste, smell, get, become</b>, the adjective describes the subject:</p>
-    <ul>
-      <li>The soup tastes <b>good</b>. (<s>tastes well</s>)</li>
-      <li>That sounds <b>great</b>!<br>You look <b>tired</b>.<br>I feel <b>bad</b> about it.</li>
-    </ul>
-    <p>But when the verb describes an action, use an adverb:</p>
-    <table>
-      <tr><th>State → adjective</th><th>Action → adverb</th></tr>
-      <tr><td>She looks <b>angry</b>.</td><td>She looked <b>angrily</b> at me.</td></tr>
-      <tr><td>The milk smells <b>bad</b>.</td><td>The dog smelled the food <b>carefully</b>.</td></tr>
-    </table>
-    <h3>WELL is also an adjective</h3>
-    <p>\"How are you?\" — \"I'm <b>well</b>.\" (healthy). <i>I'm good</i> is also common in informal American English.</p>
-    <h3>Word families</h3>
-    <table>
-      <tr><th>Class</th><th>Suffixes</th><th>Examples</th></tr>
-      <tr><td>noun</td><td>-tion, -ment, -ness, -ity, -er</td><td>invention, enjoyment, happiness, creativity, singer</td></tr>
-      <tr><td>adjective</td><td>-ful, -less, -ous, -al, -able, -ive</td><td>useful, useless, famous, original, enjoyable, creative</td></tr>
-      <tr><td>verb</td><td>-ize, -en, -ify</td><td>organize, shorten, simplify</td></tr>
-      <tr><td>adverb</td><td>-ly</td><td>originally, creatively</td></tr>
-    </table>
-    <p class="note">Some words change class without changing form: a <b>fast</b> car (adj.)<br>He drives <b>fast</b> (adv.)<br>Email me (verb)<br>an email (noun).</p>`
+<div class="kit">
+<h2>Adjective or Adverb?</h2>
+<p class="gist">An adjective describes a person or thing; an adverb describes an action, an adjective or another adverb.<br>A careful driver drives carefully.</p>
+<div class="legend"><span class="r1">adjective</span><span class="r2">adverb</span><span class="r4">linking verb</span></div>
+<div class="formula"><span class="r1">adjective</span><i>+</i><span>noun</span></div>
+<div class="formula"><span>verb</span><i>+</i><span class="r2">adverb</span></div>
+
+<h3>Which one?</h3>
+<p class="cond">Adjective — before a noun or after BE</p>
+<ul class="ex">
+<li>She is a <span class="r1">careful</span> driver.</li>
+<li>The test was <span class="r1">easy</span>.</li>
+<li>I need the <span class="r1">exact</span> number.</li>
+</ul>
+<p class="cond">Adverb — describes the verb: how the action happens</p>
+<ul class="ex">
+<li>She drives <span class="r2">carefully</span>.</li>
+<li>I passed the test <span class="r2">easily</span>.</li>
+<li>You did it <span class="r2">exactly</span> the way I asked.</li>
+</ul>
+<p class="cond">Adverb — before an adjective or another adverb</p>
+<ul class="ex">
+<li>an <span class="r2">incredibly</span> <span class="r1">cheap</span> flight</li>
+<li>This work is <span class="r2">beautifully</span> done.</li>
+<li>He speaks <span class="r2">really</span> <span class="r2">fast</span>.</li>
+</ul>
+<p class="cond">The difference changes the meaning</p>
+<ul class="ex">
+<li>a <span class="r1">terrible</span> expensive car <span class="pt">— terrible and expensive</span></li>
+<li>a <span class="r2">terribly</span> <span class="r1">expensive</span> car <span class="pt">— very, very expensive</span></li>
+</ul>
+<p>Ask: does the word say what someone or something <b>is like</b>? Adjective. Does it say how someone <b>does</b> something? Adverb. The spelling of -⁠LY (happy <span class="ar">→</span> happily, basic <span class="ar">→</span> basically) is in the lesson Adverbs (A2).</p>
+
+<h3>Linking verbs take adjectives</h3>
+<p>After these verbs, the word describes the subject, not the action. That's why the adjective comes in.</p>
+<table>
+<tr><td>be</td><td>seem</td><td>appear</td></tr>
+<tr><td>look</td><td>sound</td><td>feel</td></tr>
+<tr><td>taste</td><td>smell</td><td>stay</td></tr>
+<tr><td>remain</td><td>get</td><td>become</td></tr>
+<tr><td>turn</td><td>go</td><td>grow</td></tr>
+</table>
+<p class="cond">Senses and impressions</p>
+<ul class="ex">
+<li>The soup <span class="r4">tastes</span> <span class="r1">good</span>. <span class="pt">— not <s>tastes well</s></span></li>
+<li>That <span class="r4">sounds</span> <span class="r1">great</span>!</li>
+<li>You <span class="r4">look</span> <span class="r1">tired</span>.</li>
+<li>I <span class="r4">feel</span> <span class="r1">bad</span> about it. <span class="pt">= Eu me sinto mal com isso.</span></li>
+</ul>
+<p class="cond">Change of state — get, become, turn, go, grow</p>
+<ul class="ex">
+<li>It's <span class="r4">getting</span> <span class="r1">dark</span>.</li>
+<li>Her face <span class="r4">turned</span> <span class="r1">red</span>.</li>
+<li>The milk <span class="r4">went</span> <span class="r1">bad</span>. <span class="pt">= O leite estragou.</span></li>
+<li>He <span class="r4">grew</span> <span class="r1">old</span>.</li>
+</ul>
+<p class="cond">Staying the same — stay, remain, keep</p>
+<ul class="ex">
+<li><span class="r4">Stay</span> <span class="r1">calm</span>.</li>
+<li>Prices <span class="r4">remained</span> <span class="r1">high</span>.</li>
+<li><span class="r4">Keep</span> <span class="r1">quiet</span>, please.</li>
+</ul>
+<p class="cond">The same verb as an action — adverb</p>
+<table>
+<tr><th>State: adjective</th><th>Action: adverb</th></tr>
+<tr><td>She looks angry.<br><span class="pt">= Ela parece brava.</span></td><td>She looked angrily at me.<br><span class="pt">= Ela me olhou com raiva.</span></td></tr>
+<tr><td>The soup smells good.</td><td>The dog smelled the food carefully.</td></tr>
+<tr><td>The fabric feels soft.</td><td>The doctor felt my arm gently.</td></tr>
+<tr><td>He grew tall.<br><span class="pt">= Ele ficou alto.</span></td><td>The company grew quickly.</td></tr>
+</table>
+
+<h3>Object + adjective — make, keep, find, leave</h3>
+<p class="cond">The adjective describes the object</p>
+<ul class="ex">
+<li>This song makes me <span class="r1">happy</span>. <span class="pt">— not <s>happily</s></span></li>
+<li>Keep the room <span class="r1">clean</span>.</li>
+<li>Leave the door <span class="r1">open</span>.</li>
+</ul>
+<p class="cond">Find + object + adjective × find + adverb</p>
+<ul class="ex">
+<li>I found the test <span class="r1">easy</span>. <span class="pt">= Achei a prova fácil.</span></li>
+<li>I found the house <span class="r2">easily</span>. <span class="pt">= Encontrei a casa com facilidade.</span></li>
+</ul>
+
+<h3>Good and well</h3>
+<p class="cond">Good — adjective; well — adverb</p>
+<ul class="ex">
+<li>He is a <span class="r1">good</span> player. He plays <span class="r2">well</span>.</li>
+<li>You did a <span class="r1">good</span> job. You did it <span class="r2">well</span>.</li>
+</ul>
+<p class="cond">Well is also an adjective — in good health</p>
+<ul class="ex">
+<li>How are you? — I'm <span class="r1">well</span>, thanks. <span class="pt">= Estou bem.</span></li>
+<li>I don't feel <span class="r1">well</span>. <span class="pt">= Não estou me sentindo bem.</span></li>
+</ul>
+<p><i>I'm good</i> is the most common answer in informal American English. <i>I feel good</i> is about mood; <i>I feel well</i>, about health.</p>
+<p class="cond">Well + participle — compound adjectives</p>
+<ul class="ex">
+<li>a <span class="r1">well-known</span> singer</li>
+<li>a <span class="r1">well-paid</span> job</li>
+</ul>
+
+<h3>Same form for adjective and adverb</h3>
+<p class="cond">fast, hard, late, early, high, low, far, near, straight, wrong, daily</p>
+<ul class="ex">
+<li>a <span class="r1">fast</span> car <span class="ar">→</span> He drives <span class="r2">fast</span>. <span class="pt">— not <s>fastly</s></span></li>
+<li>a <span class="r1">hard</span> job <span class="ar">→</span> She works <span class="r2">hard</span>.</li>
+<li>an <span class="r1">early</span> flight <span class="ar">→</span> We left <span class="r2">early</span>.</li>
+<li>a <span class="r1">daily</span> meeting <span class="ar">→</span> We meet <span class="r2">daily</span>. <span class="pt">— also weekly, monthly, yearly</span></li>
+<li>the <span class="r1">wrong</span> answer <span class="ar">→</span> You spelled it <span class="r2">wrong</span>. <span class="pt">— or wrongly, more formal</span></li>
+</ul>
+<p class="cond">With -⁠LY, the meaning changes</p>
+<table>
+<tr><th>Without -⁠LY</th><th>With -⁠LY</th></tr>
+<tr><td>She works <b>hard</b>.<br><span class="pt">= muito, com esforço</span></td><td>She <b>hardly</b> works.<br><span class="pt">= quase não trabalha</span></td></tr>
+<tr><td>I got home <b>late</b>.<br><span class="pt">= tarde</span></td><td>I've been tired <b>lately</b>.<br><span class="pt">= ultimamente</span></td></tr>
+<tr><td>It flew <b>high</b>.<br><span class="pt">= alto</span></td><td><b>highly</b> recommended<br><span class="pt">= muito</span></td></tr>
+<tr><td>Come <b>near</b>.<br><span class="pt">= perto</span></td><td>I <b>nearly</b> fell.<br><span class="pt">= quase</span></td></tr>
+<tr><td>Dig <b>deep</b>.<br><span class="pt">= fundo</span></td><td><b>deeply</b> sorry<br><span class="pt">= profundamente</span></td></tr>
+<tr><td>Kids eat <b>free</b>.<br><span class="pt">= de graça</span></td><td>Speak <b>freely</b>.<br><span class="pt">= à vontade</span></td></tr>
+<tr><td><b>pretty</b> good<br><span class="pt">= bem, bastante</span></td><td>dressed <b>prettily</b><br><span class="pt">= com graça</span></td></tr>
+<tr><td>the <b>most</b> important<br><span class="pt">= o mais</span></td><td><b>mostly</b> students<br><span class="pt">= na maioria</span></td></tr>
+</table>
+
+<h3>Adjectives ending in -⁠LY</h3>
+<p class="cond">friendly, lovely, lonely, silly, ugly, lively, costly, likely, elderly</p>
+<ul class="ex">
+<li>She's very <span class="r1">friendly</span>.</li>
+<li>a <span class="r1">lonely</span> child</li>
+</ul>
+<p class="cond">As an adverb — in a … way / manner</p>
+<ul class="ex">
+<li>She smiled <span class="r2">in a friendly way</span>. <span class="pt">— not <s>friendlily</s></span></li>
+<li>He behaved <span class="r2">in a silly way</span>.</li>
+</ul>
+
+<h3>Word families</h3>
+<p>One root can have versions in several word classes. The position in the sentence calls for one of them.</p>
+<table>
+<tr><th>Class</th><th>Example</th></tr>
+<tr><td>verb</td><td>bore — That movie bores me.</td></tr>
+<tr><td>noun</td><td>boredom — I can't stand boredom.</td></tr>
+<tr><td>adjective</td><td>boring, bored — a boring movie; I'm bored.</td></tr>
+<tr><td>adverb</td><td>boringly — a boringly long speech</td></tr>
+</table>
+<ul class="ex">
+<li>predict, prediction, predictable, predictably</li>
+<li>advise, advice, advisable</li>
+<li>organize, organization, organizational</li>
+<li>invent, invention, inventor, inventive, inventively</li>
+</ul>
+<ul class="ex">
+<li>Thomas Edison was an <span class="r1">inventive</span> man. His most famous invention was the practical light bulb, in 1879.</li>
+</ul>
+<p>The difference between <i>bored</i> and <i>boring</i> is in the lesson -⁠ED and -⁠ING Adjectives (B1).</p>
+
+<h3>Suffixes that show the class</h3>
+<table>
+<tr><th>Class</th><th>Suffixes and examples</th></tr>
+<tr><td>noun</td><td>-tion, -ment, -ness, -ity, -er, -ism<br><span class="pt">invention, development, happiness, electricity, driver, tourism</span></td></tr>
+<tr><td>adjective</td><td>-ful, -less, -ous, -al, -able, -ive, -ic<br><span class="pt">useful, useless, dangerous, digital, readable, creative, electric</span></td></tr>
+<tr><td>verb</td><td>-ize, -en, -ify<br><span class="pt">organize, shorten, simplify</span></td></tr>
+<tr><td>adverb</td><td>-ly<br><span class="pt">quickly, digitally</span></td></tr>
+</table>
+<p>American English spells it <b>-ize</b> (organize, realize); British English also uses <b>-ise</b> (organise).</p>
+
+<h3>Same word, different classes</h3>
+<p>Many words change class without changing form. Only the position in the sentence shows which one it is.</p>
+<p class="cond">fast</p>
+<ul class="ex">
+<li>a fast car <span class="pt">— adjective</span></li>
+<li>He drives fast. <span class="pt">— adverb</span></li>
+<li>You have to fast before the blood test. <span class="pt">— verb: jejuar</span></li>
+<li>a one-day fast <span class="pt">— noun: jejum</span></li>
+</ul>
+<p class="cond">email, text, google</p>
+<ul class="ex">
+<li>I got an email. <span class="ar">→</span> Email me tomorrow.</li>
+<li>Send me a text. <span class="ar">→</span> Text me when you arrive.</li>
+<li>Just google it. <span class="pt">— the brand became a verb, lowercase</span></li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies, signs and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Adjective instead of adverb</p>
+<ul class="ex">
+<li>She sings real good. <span class="pt">— standard: She sings really well.</span></li>
+<li>I did good on the test. <span class="pt">— standard: I did well on the test.</span></li>
+<li>Come quick! <span class="pt">— standard: Come quickly!</span></li>
+</ul>
+<p class="cond">Short adverbs without -⁠LY — accepted on signs and in set phrases</p>
+<ul class="ex">
+<li>Drive slow. Drive safe. <span class="pt">— common and accepted in speech; in formal writing: slowly, safely</span></li>
+<li>Go slow. Think big.</li>
+</ul>
+<p class="cond">Feel badly</p>
+<ul class="ex">
+<li>I feel badly about it. <span class="pt">— many native speakers say it; standard: I feel bad about it.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>After a linking verb, use an adjective.</b><br>✓ The food tastes good.<br>✓ You look great.<br><span class="no">✗ <s>The food tastes well.</s> <s>You look greatly.</s></span></li>
+<li><b>Use an adverb before an adjective, not an adjective.</b><br>✓ It's really expensive.<br><span class="no">✗ <s>It's real expensive.</s></span></li>
+<li><b>A manner adverb doesn't go between the verb and the object.</b><br>✓ She speaks English fluently.<br><span class="no">✗ <s>She speaks fluently English.</s></span></li>
+<li><b>Hard means "a lot"; hardly means "almost not".</b><br>✓ I studied hard for the test.<br><span class="no">✗ <s>I studied hardly for the test.</s></span></li>
+<li><b>Fast, hard, late don't take -⁠LY.</b><br>✓ He runs fast.<br><span class="no">✗ <s>He runs fastly.</s></span></li>
+<li><b>"Me deixa feliz" is MAKE + object + adjective.</b><br>✓ It makes me happy.<br><span class="no">✗ <s>It makes me happily.</s> <s>It lets me happy.</s></span></li>
+<li><b>Friendly is an adjective.</b><br>✓ He answered in a friendly way.<br><span class="no">✗ <s>He answered friendly.</s></span></li>
+<li><b>"Fala inglês muito bem": GOOD before the noun, WELL after the verb.</b><br>✓ He speaks very good English.<br>✓ He speaks English very well.<br><span class="no">✗ <s>He speaks English very good.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

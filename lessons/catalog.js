@@ -242,7 +242,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":9},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"adjective-or-adverb","title":"Adjective or Adverb?","area":"Inglês Cotidiano","icon":"⭐","color":"#f4efe2","level":"B1","part":8,"order":39,"tags":["adjective vs adverb","linking verbs","tastes good","feel bad","I'm well","word families","suffixes","reviews"],"kw":["Verbos de ligação pedem adjetivo","WELL também é adjetivo","Famílias de palavras","Linking verbs take adjectives","WELL is also an adjective","Word families"],"v":"4669a3e4","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"adjective-or-adverb","title":"Adjective or Adverb?","area":"Inglês Cotidiano","icon":"⭐","color":"#f4efe2","level":"B1","part":8,"order":39,"tags":["adjective vs adverb","linking verbs","tastes good","feel bad","I'm well","word families","suffixes","reviews"],"kw":["Qual dos dois?","Verbos de ligação pedem adjetivo","Objeto + adjetivo — make, keep, find, leave","Good e well","Mesma forma para adjetivo e advérbio","Adjetivos terminados em -⁠LY","Famílias de palavras","Sufixos que indicam a classe","Mesma palavra, classes diferentes","Which one?","Linking verbs take adjectives","Object + adjective — make, keep, find, leave","Good and well","Same form for adjective and adverb","Adjectives ending in -⁠LY","Word families","Suffixes that show the class","Same word, different classes"],"v":"686a9482","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":10},
 {"id":"dialogue-hard","type":"gap","n":9},
