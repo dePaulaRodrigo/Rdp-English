@@ -166,7 +166,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"present-perfect-continuous","title":"Present Perfect Continuous","area":"Inglês Cotidiano","icon":"🎹","color":"#eef1fa","level":"B1","part":5,"order":27,"tags":["present perfect continuous","have been + -ing","duration","lately","how long","hobbies","projects"],"kw":["Usos","Present Perfect × Present Perfect Continuous","Cuidado: \"estou … há\"","Uses","Careful: \"estou … há\""],"v":"b9b74ff9","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"present-perfect-continuous","title":"Present Perfect Continuous","area":"Inglês Cotidiano","icon":"🎹","color":"#eef1fa","level":"B1","part":5,"order":27,"tags":["present perfect continuous","have been + -ing","duration","lately","how long","hobbies","projects"],"kw":["A ideia","Expressões que costumam acompanhar","Present Perfect × Present Perfect Continuous","Verbos de estado: Present Perfect simples","The idea","Common time expressions","State verbs: simple Present Perfect"],"v":"0bf3db95","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":11},
 {"id":"dialogue-hard","type":"gap","n":11},

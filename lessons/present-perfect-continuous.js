@@ -5,85 +5,279 @@ addLesson({
   tags:["present perfect continuous","have been + -ing","duration","lately","how long","hobbies","projects"],
   explanation:{
 pt:`
-    <h2>Present Perfect Continuous</h2>
-    <p><b>have / has + been + verbo com -ING</b> — uma ação que começou no passado e continua, com foco na <b>duração</b>.</p>
-    <ul>
-      <li>I've been working on this project for three hours.</li>
-      <li>Negativa: I <b>haven't been</b> sleeping well lately.</li>
-      <li>Pergunta: <b>Have</b> you <b>been</b> waiting long?<br>How long have you been studying English?</li>
-      <li>It's been raining since Monday.</li>
-    </ul>
-    <h3>Usos</h3>
-    <ul>
-      <li><b>Algo que começou e continua</b>: I've been learning Japanese for a year.</li>
-      <li><b>Atividade recente, com efeito visível</b>: You're all wet! Have you been swimming?<br>I'm tired because I've been working all day.</li>
-      <li><b>Ações repetidas num período recente</b>: I've been going to the gym a lot lately.</li>
-    </ul>
-    <h3>Uma frase em todas as formas</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>My neighbor has been playing the drums.<br>My neighbor's been playing the drums.</td></tr>
-      <tr><td>Negativa</td><td>My neighbor has not been playing the drums.<br>My neighbor hasn't been playing the drums.</td></tr>
-      <tr><td>Pergunta</td><td>Has my neighbor been playing the drums?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Has my neighbor not been playing the drums?<br>Hasn't my neighbor been playing the drums?</td></tr>
-    </table>
-    <h3>Present Perfect × Present Perfect Continuous</h3>
-    <table>
-      <tr><th>Present Perfect</th><th>Present Perfect Continuous</th></tr>
-      <tr><td>resultado, quantidade</td><td>duração, atividade</td></tr>
-      <tr><td>I've read three books this month.</td><td>I've been reading this book for two weeks.</td></tr>
-      <tr><td>I've written ten emails.</td><td>I've been writing emails all morning.</td></tr>
-      <tr><td>She's painted the kitchen. (terminou)</td><td>She's been painting the kitchen. (tinta na roupa)</td></tr>
-    </table>
-    <p class="note">Com <i>live, work, study</i> e <i>teach</i>, as duas formas quase se equivalem: I've lived here for ten years = I've been living here for ten years. Verbos de estado ficam no Present Perfect: I've known her for years (<s>I've been knowing</s>).</p>
-    <h3>Cuidado: "estou … há"</h3>
-    <p>Em português, o presente basta: "Estou esperando há uma hora." Em inglês, se a ação começou no passado e continua, o presente não serve:</p>
-    <ul>
-      <li>"Estou esperando há uma hora." → I<b>'ve been waiting</b> for an hour. (<s>I'm waiting for an hour</s>)</li>
-      <li>"Estudo inglês há dois anos." → I<b>'ve been studying</b> English for two years. (<s>I study English for two years</s>)</li>
-      <li>"Há quanto tempo você está aqui?" → How long <b>have you been</b> here? (<s>How long are you here?</s>)</li>
-    </ul>
-    <p>Com verbos de estado (<i>be, know, have</i> de posse), use o Present Perfect simples: I<b>'ve known</b> her for years.</p>`,
+<div class="kit">
+<h2>Present Perfect Continuous</h2>
+<p class="gist">Uma atividade que começou no passado e continua até agora, ou que acabou de parar: o foco é a duração.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">have / has been</span><span class="r2">verbo -⁠ING</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">have / has been</span><i>+</i><span class="r2">verbo -⁠ING</span><i>+</i><span>complemento</span></div>
+
+<h3>A ideia</h3>
+<p>Liga o passado ao agora. O português diz isso com o presente + "há" ("estou esperando há uma hora"), com "tenho + particípio" ("tenho trabalhado muito") ou com "venho + gerúndio". O inglês não usa o presente nesses casos.</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">waiting</span> for an hour. <span class="pt">= Estou esperando há uma hora.</span></li>
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">working</span> a lot lately. <span class="pt">= Tenho trabalhado muito.</span></li>
+</ul>
+
+<h3>Quando usar</h3>
+<p class="cond">Começou no passado e continua — for, since, how long</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">learning</span> Japanese for a year.</li>
+<li><span class="r1">It</span><span class="r4">'s been</span> <span class="r2">raining</span> since Monday.</li>
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">working</span> on this project all morning.</li>
+</ul>
+<p class="cond">Atividade recente, que acabou de parar — o efeito está visível</p>
+<ul class="ex">
+<li>You're all wet! <span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">swimming</span>?</li>
+<li>I'm tired because <span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">working</span> all day.</li>
+<li>Your eyes are red. <span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">crying</span>?</li>
+</ul>
+<p class="cond">Ação repetida num período recente — lately, recently</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">going</span> to the gym a lot lately.</li>
+<li><span class="r1">She</span><span class="r4">'s been</span> <span class="r2">calling</span> me every night this week.</li>
+</ul>
+<p class="cond">Situação temporária</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">staying</span> with friends until I find an apartment.</li>
+</ul>
+<p class="cond">Queixa ou desconfiança — alguém fez algo sem permissão</p>
+<ul class="ex">
+<li>Who<span class="r4">'s been</span> <span class="r2">using</span> my laptop?</li>
+<li>Someone<span class="r4">'s been</span> <span class="r2">sleeping</span> in my bed! <span class="pt">— do conto <i>Cachinhos Dourados</i></span></li>
+</ul>
+
+<h3>A forma</h3>
+<p class="cond">Afirmativa — have been → 've been; has been → 's been</p>
+<ul class="ex">
+<li><span class="r1">We</span><span class="r4">'ve been</span> <span class="r2">living</span> here since 2020.</li>
+<li><span class="r1">My neighbor</span><span class="r4">'s been</span> <span class="r2">playing</span> the drums all night.</li>
+</ul>
+<p>O <i>'s</i> antes de <i>been</i> é sempre <b>has</b>, nunca <i>is</i>.</p>
+<p class="cond">Negativa — haven't been, hasn't been</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">haven't been</span> <span class="r2">sleeping</span> well lately.</li>
+<li><span class="r1">She</span> <span class="r4">hasn't been</span> <span class="r2">feeling</span> well.</li>
+</ul>
+<p class="cond">Pergunta — have / has + sujeito + been + -⁠ING</p>
+<ul class="ex">
+<li><span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">waiting</span> long?<ul class="ex"><li>Yes, I have.</li><li>No, I haven't.</li></ul></li>
+<li><span class="r4">Has</span> <span class="r1">he</span> <span class="r4">been</span> <span class="r2">working</span> here long?<ul class="ex"><li>Yes, he has.</li></ul></li>
+<li><span class="r4">Hasn't</span> <span class="r1">she</span> <span class="r4">been</span> <span class="r2">studying</span>? <span class="pt">— pergunta negativa</span></li>
+</ul>
+<p class="cond">How long — a pergunta mais comum</p>
+<ul class="ex">
+<li>How long <span class="r4">have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">studying</span> English?<ul class="ex"><li>Since 2020.</li><li>For two years.</li></ul></li>
+</ul>
+<p>A ortografia do -⁠ING é a mesma do Present Continuous: veja a lição Present Continuous (A1).</p>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>My neighbor has been playing the drums.<br>My neighbor's been playing the drums.</td></tr>
+<tr><td>Negativa</td><td>My neighbor has not been playing the drums.<br>My neighbor hasn't been playing the drums.</td></tr>
+<tr><td>Pergunta</td><td>Has my neighbor been playing the drums?</td></tr>
+<tr><td>Pergunta negativa</td><td>Has my neighbor not been playing the drums?<br>Hasn't my neighbor been playing the drums?</td></tr>
+</table>
+
+<h3>Expressões que costumam acompanhar</h3>
+<table>
+<tr><td><b>for</b> + período</td><td>for two hours, for years</td></tr>
+<tr><td><b>since</b> + ponto de partida</td><td>since Monday, since 2020, since I was a child</td></tr>
+<tr><td><b>all</b> + período</td><td>all day, all morning, all week</td></tr>
+<tr><td><b>lately</b>, <b>recently</b></td><td>ultimamente, recentemente</td></tr>
+<tr><td><b>How long…?</b></td><td>Há quanto tempo…?</td></tr>
+</table>
+
+<h3>Present Perfect × Present Perfect Continuous</h3>
+<table>
+<tr><th>Present Perfect</th><th>Present Perfect Continuous</th></tr>
+<tr><td>resultado, quantidade</td><td>duração, atividade</td></tr>
+<tr><td>I've read three books this month.</td><td>I've been reading this book for two weeks.</td></tr>
+<tr><td>I've written ten emails.</td><td>I've been writing emails all morning.</td></tr>
+<tr><td>She's painted the kitchen. <span class="pt">— terminou</span></td><td>She's been painting the kitchen. <span class="pt">— talvez não tenha terminado; há tinta na roupa dela</span></td></tr>
+<tr><td>I've lived here all my life. <span class="pt">— permanente</span></td><td>I've been living here since March. <span class="pt">— temporário</span></td></tr>
+</table>
+<p class="cond">Live, work, study, teach — as duas formas quase se equivalem</p>
+<ul class="ex">
+<li>I've lived here for ten years. <span class="pt">= I've been living here for ten years.</span></li>
+</ul>
+
+<h3>Verbos de estado: Present Perfect simples</h3>
+<p>Verbos de estado (know, be, have no sentido de possuir, like, believe, own, understand) não vão para o -⁠ING. Com eles, a duração fica no Present Perfect simples.</p>
+<ul class="ex">
+<li>I've known her for years. <span class="pt">— <s>I've been knowing</s></span></li>
+<li>How long have you been here? <span class="pt">— <s>have you been being</s></span></li>
+<li>We've had this car since 2018. <span class="pt">— have = possuir</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Com sentido de ação, o -⁠ING é possível.<ul class="ex"><li>We<span class="r4">'ve been</span> <span class="r2">having</span> problems with the internet. <span class="pt">— have problems = enfrentar</span></li><li>I<span class="r4">'ve been</span> <span class="r2">thinking</span> about your offer. <span class="pt">— think = pensar, refletir</span></li></ul></li>
+<li><span class="tag">Exceção</span> <b>I've been wanting to…</b> e <b>I've been meaning to…</b> são idiomáticos: algo que se queria fazer havia tempo.<ul class="ex"><li>I've been meaning to call you. <span class="pt">= Faz tempo que quero te ligar.</span></li></ul></li>
+<li><span class="tag">Exceção</span> A passiva existe, mas quase não se usa.<ul class="ex"><li>The road has been being repaired for months. <span class="pt">— prefira: has been under repair</span></li></ul></li>
+</ol>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Sem have / has</p>
+<ul class="ex">
+<li>I been waiting all day. <span class="pt">— padrão: I've been waiting all day.</span></li>
+</ul>
+<p class="cond">Sem sujeito, em mensagens</p>
+<ul class="ex">
+<li>Been meaning to ask you. <span class="pt">— I've been meaning to ask you.</span></li>
+<li>Been there, done that. <span class="pt">— expressão fixa: já passei por isso</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Estou… há" e "faço… há": nada de presente.</b><br>✓ I've been waiting for an hour.<br><span class="no">✗ <s>I'm waiting for an hour.</s></span><br>✓ I've been studying English for two years.<br><span class="no">✗ <s>I study English for two years.</s></span></li>
+<li><b>"Há quanto tempo…?" = How long have / has…?</b><br>✓ How long have you been working here?<br><span class="no">✗ <s>How long are you working here?</s></span></li>
+<li><b>Período é FOR; ponto de partida é SINCE.</b><br>✓ for two years, since 2020<br><span class="no">✗ <s>since two years</s></span></li>
+<li><b>Verbo de estado fica no Present Perfect simples.</b><br>✓ I've known her for years.<br><span class="no">✗ <s>I've been knowing her for years.</s></span></li>
+<li><b>Com número de vezes ou quantidade, Present Perfect simples.</b><br>✓ I've called her three times.<br><span class="no">✗ <s>I've been calling her three times.</s></span></li>
+<li><b>Com tempo terminado (yesterday, last week), Past.</b><br>✓ I was working yesterday.<br><span class="no">✗ <s>I've been working yesterday.</s></span></li>
+<li><b>O BEEN não sai.</b><br>✓ She's been crying for an hour.<br><span class="no">✗ <s>She's crying for an hour.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Present Perfect Continuous</h2>
-    <p><b>have / has + been + verb + -ING</b> — an action that started in the past and continues, focusing on <b>duration</b>.</p>
-    <ul>
-      <li>I've been working on this project for three hours.</li>
-      <li>Negative: I <b>haven't been</b> sleeping well lately.</li>
-      <li>Question: <b>Have</b> you <b>been</b> waiting long?<br>How long have you been studying English?</li>
-      <li>It's been raining since Monday.</li>
-    </ul>
-    <h3>Uses</h3>
-    <ul>
-      <li><b>Something that started and continues</b>: I've been learning Japanese for a year.</li>
-      <li><b>Recent activity with a visible effect</b>: You're all wet! Have you been swimming?<br>I'm tired because I've been working all day.</li>
-      <li><b>Repeated actions over a recent period</b>: I've been going to the gym a lot lately.</li>
-    </ul>
-    <h3>One sentence in every form</h3>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>My neighbor has been playing the drums.<br>My neighbor's been playing the drums.</td></tr>
-      <tr><td>Negative</td><td>My neighbor has not been playing the drums.<br>My neighbor hasn't been playing the drums.</td></tr>
-      <tr><td>Question</td><td>Has my neighbor been playing the drums?</td></tr>
-      <tr><td>Negative question</td><td>Has my neighbor not been playing the drums?<br>Hasn't my neighbor been playing the drums?</td></tr>
-    </table>
-    <h3>Present Perfect × Present Perfect Continuous</h3>
-    <table>
-      <tr><th>Present Perfect</th><th>Present Perfect Continuous</th></tr>
-      <tr><td>result, quantity</td><td>duration, activity</td></tr>
-      <tr><td>I've read three books this month.</td><td>I've been reading this book for two weeks.</td></tr>
-      <tr><td>I've written ten emails.</td><td>I've been writing emails all morning.</td></tr>
-      <tr><td>She's painted the kitchen. (finished)</td><td>She's been painting the kitchen. (paint on her clothes)</td></tr>
-    </table>
-    <p class="note">With <i>live, work, study</i> and <i>teach</i>, both forms mean almost the same: I've lived here for ten years = I've been living here for ten years. Stative verbs stay in the Present Perfect: I've known her for years (<s>I've been knowing</s>).</p>
-    <h3>Careful: "estou … há"</h3>
-    <p>Portuguese uses the present here. In English, if the action started in the past and continues, the present doesn't work:</p>
-    <ul>
-      <li>I<b>'ve been waiting</b> for an hour. (<s>I'm waiting for an hour</s>)</li>
-      <li>I<b>'ve been studying</b> English for two years. (<s>I study English for two years</s>)</li>
-      <li>How long <b>have you been</b> here? (<s>How long are you here?</s>)</li>
-    </ul>
-    <p>With stative verbs (<i>be, know, have</i> for possession), use the simple Present Perfect: I<b>'ve known</b> her for years.</p>`
+<div class="kit">
+<h2>Present Perfect Continuous</h2>
+<p class="gist">An activity that started in the past and continues up to now, or that has just stopped: the focus is on duration.</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">have / has been</span><span class="r2">verb -⁠ING</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">have / has been</span><i>+</i><span class="r2">verb -⁠ING</span><i>+</i><span>complement</span></div>
+
+<h3>The idea</h3>
+<p>It links the past to now. Portuguese says this with the present + "há" ("estou esperando há uma hora"), with "tenho + particípio" ("tenho trabalhado muito") or with "venho + gerúndio". English doesn't use the present in these cases.</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">waiting</span> for an hour. <span class="pt">= Estou esperando há uma hora.</span></li>
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">working</span> a lot lately. <span class="pt">= Tenho trabalhado muito.</span></li>
+</ul>
+
+<h3>When to use it</h3>
+<p class="cond">Started in the past and continues — for, since, how long</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">learning</span> Japanese for a year.</li>
+<li><span class="r1">It</span><span class="r4">'s been</span> <span class="r2">raining</span> since Monday.</li>
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">working</span> on this project all morning.</li>
+</ul>
+<p class="cond">A recent activity that has just stopped — the effect is visible</p>
+<ul class="ex">
+<li>You're all wet! <span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">swimming</span>?</li>
+<li>I'm tired because <span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">working</span> all day.</li>
+<li>Your eyes are red. <span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">crying</span>?</li>
+</ul>
+<p class="cond">A repeated action over a recent period — lately, recently</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">going</span> to the gym a lot lately.</li>
+<li><span class="r1">She</span><span class="r4">'s been</span> <span class="r2">calling</span> me every night this week.</li>
+</ul>
+<p class="cond">A temporary situation</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve been</span> <span class="r2">staying</span> with friends until I find an apartment.</li>
+</ul>
+<p class="cond">Complaint or suspicion — someone did something without permission</p>
+<ul class="ex">
+<li>Who<span class="r4">'s been</span> <span class="r2">using</span> my laptop?</li>
+<li>Someone<span class="r4">'s been</span> <span class="r2">sleeping</span> in my bed! <span class="pt">— from the tale <i>Goldilocks and the Three Bears</i></span></li>
+</ul>
+
+<h3>The form</h3>
+<p class="cond">Affirmative — have been → 've been; has been → 's been</p>
+<ul class="ex">
+<li><span class="r1">We</span><span class="r4">'ve been</span> <span class="r2">living</span> here since 2020.</li>
+<li><span class="r1">My neighbor</span><span class="r4">'s been</span> <span class="r2">playing</span> the drums all night.</li>
+</ul>
+<p>The <i>'s</i> before <i>been</i> is always <b>has</b>, never <i>is</i>.</p>
+<p class="cond">Negative — haven't been, hasn't been</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">haven't been</span> <span class="r2">sleeping</span> well lately.</li>
+<li><span class="r1">She</span> <span class="r4">hasn't been</span> <span class="r2">feeling</span> well.</li>
+</ul>
+<p class="cond">Question — have / has + subject + been + -⁠ING</p>
+<ul class="ex">
+<li><span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">waiting</span> long?<ul class="ex"><li>Yes, I have.</li><li>No, I haven't.</li></ul></li>
+<li><span class="r4">Has</span> <span class="r1">he</span> <span class="r4">been</span> <span class="r2">working</span> here long?<ul class="ex"><li>Yes, he has.</li></ul></li>
+<li><span class="r4">Hasn't</span> <span class="r1">she</span> <span class="r4">been</span> <span class="r2">studying</span>? <span class="pt">— negative question</span></li>
+</ul>
+<p class="cond">How long — the most common question</p>
+<ul class="ex">
+<li>How long <span class="r4">have</span> <span class="r1">you</span> <span class="r4">been</span> <span class="r2">studying</span> English?<ul class="ex"><li>Since 2020.</li><li>For two years.</li></ul></li>
+</ul>
+<p>The -⁠ING spelling is the same as in the Present Continuous: see the lesson Present Continuous (A1).</p>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>My neighbor has been playing the drums.<br>My neighbor's been playing the drums.</td></tr>
+<tr><td>Negative</td><td>My neighbor has not been playing the drums.<br>My neighbor hasn't been playing the drums.</td></tr>
+<tr><td>Question</td><td>Has my neighbor been playing the drums?</td></tr>
+<tr><td>Negative question</td><td>Has my neighbor not been playing the drums?<br>Hasn't my neighbor been playing the drums?</td></tr>
+</table>
+
+<h3>Common time expressions</h3>
+<table>
+<tr><td><b>for</b> + period</td><td>for two hours, for years</td></tr>
+<tr><td><b>since</b> + starting point</td><td>since Monday, since 2020, since I was a child</td></tr>
+<tr><td><b>all</b> + period</td><td>all day, all morning, all week</td></tr>
+<tr><td><b>lately</b>, <b>recently</b></td><td>ultimamente, recentemente</td></tr>
+<tr><td><b>How long…?</b></td><td>Há quanto tempo…?</td></tr>
+</table>
+
+<h3>Present Perfect × Present Perfect Continuous</h3>
+<table>
+<tr><th>Present Perfect</th><th>Present Perfect Continuous</th></tr>
+<tr><td>result, quantity</td><td>duration, activity</td></tr>
+<tr><td>I've read three books this month.</td><td>I've been reading this book for two weeks.</td></tr>
+<tr><td>I've written ten emails.</td><td>I've been writing emails all morning.</td></tr>
+<tr><td>She's painted the kitchen. <span class="pt">— it's finished</span></td><td>She's been painting the kitchen. <span class="pt">— maybe not finished; there's paint on her clothes</span></td></tr>
+<tr><td>I've lived here all my life. <span class="pt">— permanent</span></td><td>I've been living here since March. <span class="pt">— temporary</span></td></tr>
+</table>
+<p class="cond">Live, work, study, teach — the two forms mean almost the same</p>
+<ul class="ex">
+<li>I've lived here for ten years. <span class="pt">= I've been living here for ten years.</span></li>
+</ul>
+
+<h3>State verbs: simple Present Perfect</h3>
+<p>State verbs (know, be, have meaning possess, like, believe, own, understand) don't take -⁠ING. With them, duration stays in the simple Present Perfect.</p>
+<ul class="ex">
+<li>I've known her for years. <span class="pt">— <s>I've been knowing</s></span></li>
+<li>How long have you been here? <span class="pt">— <s>have you been being</s></span></li>
+<li>We've had this car since 2018. <span class="pt">— have = possess</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> With an action meaning, -⁠ING is possible.<ul class="ex"><li>We<span class="r4">'ve been</span> <span class="r2">having</span> problems with the internet. <span class="pt">— have problems = face</span></li><li>I<span class="r4">'ve been</span> <span class="r2">thinking</span> about your offer. <span class="pt">— think = consider</span></li></ul></li>
+<li><span class="tag">Exception</span> <b>I've been wanting to…</b> and <b>I've been meaning to…</b> are idiomatic: something you have wanted to do for a while.<ul class="ex"><li>I've been meaning to call you. <span class="pt">= Faz tempo que quero te ligar.</span></li></ul></li>
+<li><span class="tag">Exception</span> The passive exists but is hardly used.<ul class="ex"><li>The road has been being repaired for months. <span class="pt">— prefer: has been under repair</span></li></ul></li>
+</ol>
+
+<h3>Non-standard forms</h3>
+<p>These forms appear in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Without have / has</p>
+<ul class="ex">
+<li>I been waiting all day. <span class="pt">— standard: I've been waiting all day.</span></li>
+</ul>
+<p class="cond">Without a subject, in messages</p>
+<ul class="ex">
+<li>Been meaning to ask you. <span class="pt">— I've been meaning to ask you.</span></li>
+<li>Been there, done that. <span class="pt">— fixed expression: I've been through that</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Estou… há" and "faço… há": no present tense.</b><br>✓ I've been waiting for an hour.<br><span class="no">✗ <s>I'm waiting for an hour.</s></span><br>✓ I've been studying English for two years.<br><span class="no">✗ <s>I study English for two years.</s></span></li>
+<li><b>"Há quanto tempo…?" = How long have / has…?</b><br>✓ How long have you been working here?<br><span class="no">✗ <s>How long are you working here?</s></span></li>
+<li><b>A period takes FOR; a starting point takes SINCE.</b><br>✓ for two years, since 2020<br><span class="no">✗ <s>since two years</s></span></li>
+<li><b>State verbs stay in the simple Present Perfect.</b><br>✓ I've known her for years.<br><span class="no">✗ <s>I've been knowing her for years.</s></span></li>
+<li><b>With a number of times or a quantity, simple Present Perfect.</b><br>✓ I've called her three times.<br><span class="no">✗ <s>I've been calling her three times.</s></span></li>
+<li><b>With finished time (yesterday, last week), use the past.</b><br>✓ I was working yesterday.<br><span class="no">✗ <s>I've been working yesterday.</s></span></li>
+<li><b>Don't drop BEEN.</b><br>✓ She's been crying for an hour.<br><span class="no">✗ <s>She's crying for an hour.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
