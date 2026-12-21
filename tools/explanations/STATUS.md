@@ -13,7 +13,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 65 | `mixed-conditionals` — Mixed Conditionals | C1 | feito (f307eb2) | feito |
 | 66A | `subjunctive` — The Subjunctive | C1 | feito (890be8e) | feito |
 | 74 | `inversion` — Inversion for Emphasis | C1 | feito (04415a3) | feito |
-| 74A | `cleft-sentences` — Cleft Sentences and Emphasis | C1 | — | — |
+| 74A | `cleft-sentences` — Cleft Sentences and Emphasis | C1 | feito (97beaaa) | feito |
 | C1–C2 | `collocations` — Collocations | C1 | — | — |
 | C1–C2 | `register` — Register: Informal, Neutral and Formal | C1 | — | — |
 | C1–C2 | `near-synonyms` — Near-Synonyms and Connotation | C2 | — | — |
