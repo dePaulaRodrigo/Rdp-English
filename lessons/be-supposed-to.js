@@ -5,65 +5,261 @@ addLesson({
   tags:["be supposed to","was supposed to","not supposed to","supposedly","travel rules","plans"],
   explanation:{
 pt:`
-    <h2>Be Supposed To</h2>
-    <h3>Quando usar</h3>
-    <p><b>Be supposed to</b> fala do que é esperado: por uma regra, por um combinado ou pelo que as pessoas dizem. Tem quatro usos:</p>
-    <table>
-      <tr><th>Uso</th><th>Exemplo</th><th>Em português</th></tr>
-      <tr><td>Regra, costume</td><td>You<b>'re supposed to</b> check in two hours before the flight.</td><td>tem que, é para</td></tr>
-      <tr><td>Plano, previsão</td><td>The train <b>is supposed to</b> arrive at five.</td><td>deveria, é para</td></tr>
-      <tr><td>Plano que não aconteceu</td><td>I <b>was supposed to</b> call her yesterday, but I forgot.</td><td>era para, eu ia</td></tr>
-      <tr><td>Reputação</td><td>This restaurant <b>is supposed to</b> be great.</td><td>dizem que</td></tr>
-    </table>
-    <p>Na negativa, é uma proibição mais suave que <i>can't</i>: You<b>'re not supposed to</b> use your phone here. (não pode, não é para)</p>
-    <h3>A forma</h3>
-    <p>BE + supposed to + verbo. O BE carrega o tempo e a pessoa.</p>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>My brother is supposed to be here at eight.<br>My brother's supposed to be here at eight.</td></tr>
-      <tr><td>Negativa</td><td>My brother is not supposed to be here at eight.<br>My brother isn't supposed to be here at eight.</td></tr>
-      <tr><td>Pergunta</td><td>Is my brother supposed to be here at eight?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Is my brother not supposed to be here at eight?<br>Isn't my brother supposed to be here at eight?</td></tr>
-      <tr><td>Passado</td><td>My brother was supposed to be here at eight.</td></tr>
-    </table>
-    <p>Uma pergunta muito útil: <b>What am I supposed to do?</b> — O que eu devo fazer? / O que eu faço?</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>O BE nunca sai</b>: You <b>are</b> supposed to wait here. (<s>You supposed to wait here</s>)</li>
-      <li><b>Na fala, o D desaparece</b>: /səˈpoʊstə/, \"sapôusta\". Na escrita, o D continua: <i>supposed</i>. (<s>suppose to</s>)</li>
-      <li><b>\"Era para eu…\" é WAS SUPPOSED TO</b>: <b>I was supposed to</b> pay the bill today. (<s>It was for me to pay</s>)</li>
-      <li><b>SUPPOSE sem o BE é outro verbo</b>: supor, achar. I <b>suppose</b> you're right. I <b>suppose</b> so. E <i>supposedly</i> = supostamente.</li>
-    </ul>`,
+<div class="kit">
+<h2>Be Supposed To</h2>
+<p class="gist">O que é esperado — por uma regra, por um combinado ou pelo que as pessoas dizem: "é para", "era para", "deveria", "dizem que".</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">be supposed to</span><span class="r2">verbo</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">be supposed to</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<h3>Quando usar</h3>
+<p class="cond">Regra, costume, instrução — "é para", "tem que"</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'re supposed to</span> <span class="r2">check in</span> two hours before the flight.</li>
+<li>In Japan, <span class="r1">you</span><span class="r4">'re supposed to</span> <span class="r2">take off</span> your shoes indoors.</li>
+</ul>
+<p class="cond">Plano, horário, previsão — "é para", "deveria"</p>
+<ul class="ex">
+<li><span class="r1">The train</span> <span class="r4">is supposed to</span> <span class="r2">arrive</span> at five.</li>
+<li><span class="r1">It</span><span class="r4">'s supposed to</span> <span class="r2">rain</span> tomorrow. <span class="pt">= A previsão é de chuva.</span></li>
+</ul>
+<p class="cond">Plano que não aconteceu — "era para", "eu ia"</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was supposed to</span> <span class="r2">call</span> her yesterday, but I forgot.</li>
+<li><span class="r1">We</span> <span class="r4">were supposed to</span> <span class="r2">leave</span> at 6, but the car broke down.</li>
+</ul>
+<p class="cond">Reputação, o que se diz — "dizem que"</p>
+<ul class="ex">
+<li><span class="r1">This restaurant</span> <span class="r4">is supposed to</span> <span class="r2">be</span> great.</li>
+<li><span class="r1">Garlic</span> <span class="r4">is supposed to</span> <span class="r2">be</span> good for the heart.</li>
+</ul>
+<p class="cond">Função de um objeto — "serve para", "deveria"</p>
+<ul class="ex">
+<li><span class="r1">This button</span> <span class="r4">is supposed to</span> <span class="r2">turn</span> it off, but nothing happens.</li>
+</ul>
+<p class="cond">Na negativa — proibição mais suave que can't</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'re not supposed to</span> <span class="r2">use</span> your phone here. <span class="pt">= Não é para usar o celular aqui.</span></li>
+<li><span class="r1">I</span> <span class="r4">wasn't supposed to</span> <span class="r2">tell</span> you this. <span class="pt">= Eu não devia te contar isso.</span></li>
+</ul>
+
+<h3>Perguntas muito usadas</h3>
+<p class="cond">Pedido de instrução</p>
+<ul class="ex">
+<li>What <span class="r4">am</span> <span class="r1">I</span> <span class="r4">supposed to</span> <span class="r2">do</span>? <span class="pt">= O que eu devo fazer? O que eu faço?</span></li>
+<li>Where <span class="r4">are</span> <span class="r1">we</span> <span class="r4">supposed to</span> <span class="r2">park</span>?</li>
+</ul>
+<p class="cond">Irritação ou indignação</p>
+<ul class="ex">
+<li>How <span class="r4">am</span> <span class="r1">I</span> <span class="r4">supposed to</span> <span class="r2">know</span>? <span class="pt">= Como é que eu vou saber?</span></li>
+<li>What<span class="r4">'s</span> <span class="r1">that</span> <span class="r4">supposed to</span> <span class="r2">mean</span>? <span class="pt">= O que você quer dizer com isso?</span></li>
+<li>Who<span class="r4">'s</span> <span class="r1">that</span> <span class="r4">supposed to</span> <span class="r2">be</span>? <span class="pt">— diante de um desenho ou foto</span></li>
+</ul>
+
+<h3>A forma</h3>
+<p>O BE carrega o tempo e a pessoa; <i>supposed to</i> não muda; o verbo fica na forma base.</p>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>My brother is supposed to be here at eight.<br>My brother's supposed to be here at eight.</td></tr>
+<tr><td>Negativa</td><td>My brother is not supposed to be here at eight.<br>My brother isn't supposed to be here at eight.</td></tr>
+<tr><td>Pergunta</td><td>Is my brother supposed to be here at eight?</td></tr>
+<tr><td>Pergunta negativa</td><td>Is my brother not supposed to be here at eight?<br>Isn't my brother supposed to be here at eight?</td></tr>
+<tr><td>Passado</td><td>My brother was supposed to be here at eight.</td></tr>
+</table>
+<p class="cond">Resposta curta — com o BE</p>
+<ul class="ex">
+<li><span class="r4">Are</span> <span class="r1">we</span> <span class="r4">supposed to</span> <span class="r2">bring</span> anything?<ul class="ex"><li>Yes, you are.</li><li>No, you aren't.</li></ul></li>
+</ul>
+<p class="cond">Com o infinitivo perfeito — have + particípio</p>
+<ul class="ex">
+<li><span class="r1">He</span><span class="r4">'s supposed to</span> <span class="r2">have left</span> already. <span class="pt">= Era para ele já ter saído. / Dizem que ele já saiu.</span></li>
+<li><span class="r1">You</span> <span class="r4">were supposed to</span> <span class="r2">have finished</span> by now. <span class="pt">— prazo vencido</span></li>
+</ul>
+
+<h3>Supposed to × should × have to</h3>
+<table>
+<tr><th>Forma</th><th>Ideia</th></tr>
+<tr><td><b>be supposed to</b></td><td>expectativa de fora — regra, plano, o que se diz; muitas vezes não se cumpre<br><span class="pt">You're supposed to rest, but you never do.</span></td></tr>
+<tr><td><b>should</b></td><td>conselho, opinião de quem fala<br><span class="pt">You should rest.</span></td></tr>
+<tr><td><b>have to</b></td><td>obrigação real, sem escolha<br><span class="pt">You have to rest. Doctor's orders.</span></td></tr>
+</table>
+<p>Mais nas lições Have To, Need, Must (A2) e Modal Verbs: Advice and Possibility (A2).</p>
+<p class="cond">Be meant to — sinônimo, mais britânico</p>
+<ul class="ex">
+<li>You're meant to sign here. <span class="pt">= You're supposed to sign here.</span></li>
+</ul>
+
+<h3>Pronúncia</h3>
+<p>O D desaparece na fala: /səˈpoʊstə/, algo como "sapôusta". Na escrita, o D continua: <i>supposed</i>.</p>
+
+<h3>Suppose sem o BE: outra palavra</h3>
+<p class="cond">Suppose — supor, achar</p>
+<ul class="ex">
+<li>I suppose you're right. <span class="pt">= Acho que você tem razão.</span></li>
+<li>I suppose so. <span class="pt">= Acho que sim.</span> I suppose not. <span class="pt">= Acho que não.</span></li>
+</ul>
+<p class="cond">Suppose, supposing — e se…?</p>
+<ul class="ex">
+<li>Suppose you won the lottery. What would you do? <span class="pt">= Imagine que…</span></li>
+</ul>
+<p class="cond">Supposed antes de substantivo; supposedly</p>
+<ul class="ex">
+<li>the supposed cure <span class="pt">= a suposta cura</span></li>
+<li>He was supposedly sick. <span class="pt">= Ele estava supostamente doente.</span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Sem o BE</p>
+<ul class="ex">
+<li>You supposed to be here. <span class="pt">— padrão: You're supposed to be here.</span></li>
+</ul>
+<p class="cond">Sem o D na escrita</p>
+<ul class="ex">
+<li>We're suppose to wait. <span class="pt">— padrão: We're supposed to wait.</span></li>
+<li>I was spose to call. <span class="pt">— grafia da fala; padrão: supposed</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>O BE nunca sai.</b><br>✓ You are supposed to wait here.<br><span class="no">✗ <s>You supposed to wait here.</s></span></li>
+<li><b>Na escrita, o D continua.</b><br>✓ I'm supposed to go.<br><span class="no">✗ <s>I'm suppose to go.</s></span></li>
+<li><b>"Era para eu…" é WAS SUPPOSED TO.</b><br>✓ I was supposed to pay the bill today.<br><span class="no">✗ <s>It was for me to pay the bill today.</s></span></li>
+<li><b>"Não é para…" é NOT SUPPOSED TO.</b><br>✓ You're not supposed to touch it.<br><span class="no">✗ <s>It's not to touch it.</s></span></li>
+<li><b>Depois de TO, verbo na forma base.</b><br>✓ She's supposed to arrive at 5.<br><span class="no">✗ <s>She's supposed to arrives at 5.</s></span><br><span class="no">✗ <s>She's supposed to arriving at 5.</s></span></li>
+<li><b>No passado, só o BE muda.</b><br>✓ They were supposed to come.<br><span class="no">✗ <s>They are supposed to came.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Be Supposed To</h2>
-    <h3>When to use it</h3>
-    <p><b>Be supposed to</b> talks about what is expected: by a rule, by an arrangement, or by what people say. It has four uses:</p>
-    <table>
-      <tr><th>Use</th><th>Example</th></tr>
-      <tr><td>Rule, custom</td><td>You<b>'re supposed to</b> check in two hours before the flight.</td></tr>
-      <tr><td>Plan, expectation</td><td>The train <b>is supposed to</b> arrive at five.</td></tr>
-      <tr><td>A plan that didn't happen</td><td>I <b>was supposed to</b> call her yesterday, but I forgot.</td></tr>
-      <tr><td>Reputation</td><td>This restaurant <b>is supposed to</b> be great.</td></tr>
-    </table>
-    <p>In the negative, it's a softer prohibition than <i>can't</i>: You<b>'re not supposed to</b> use your phone here.</p>
-    <h3>The form</h3>
-    <p>BE + supposed to + verb. BE carries the tense and the person.</p>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>My brother is supposed to be here at eight.<br>My brother's supposed to be here at eight.</td></tr>
-      <tr><td>Negative</td><td>My brother is not supposed to be here at eight.<br>My brother isn't supposed to be here at eight.</td></tr>
-      <tr><td>Question</td><td>Is my brother supposed to be here at eight?</td></tr>
-      <tr><td>Negative question</td><td>Is my brother not supposed to be here at eight?<br>Isn't my brother supposed to be here at eight?</td></tr>
-      <tr><td>Past</td><td>My brother was supposed to be here at eight.</td></tr>
-    </table>
-    <p>A very useful question: <b>What am I supposed to do?</b></p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>Never drop BE</b>: You <b>are</b> supposed to wait here. (<s>You supposed to wait here</s>)</li>
-      <li><b>In speech, the D disappears</b>: /səˈpoʊstə/. In writing, the D stays: <i>supposed</i>. (<s>suppose to</s>)</li>
-      <li><b>\"Era para eu…\" is WAS SUPPOSED TO</b>: <b>I was supposed to</b> pay the bill today. (<s>It was for me to pay</s>)</li>
-      <li><b>SUPPOSE without BE is a different verb</b>: to think, to guess. I <b>suppose</b> you're right. I <b>suppose</b> so. And <i>supposedly</i> = it is said that.</li>
-    </ul>`
+<div class="kit">
+<h2>Be Supposed To</h2>
+<p class="gist">What is expected — by a rule, by an arrangement or by what people say: "é para", "era para", "deveria", "dizem que".</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">be supposed to</span><span class="r2">verb</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">be supposed to</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<h3>When to use it</h3>
+<p class="cond">Rule, custom, instruction — "é para", "tem que"</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'re supposed to</span> <span class="r2">check in</span> two hours before the flight.</li>
+<li>In Japan, <span class="r1">you</span><span class="r4">'re supposed to</span> <span class="r2">take off</span> your shoes indoors.</li>
+</ul>
+<p class="cond">Plan, schedule, forecast — "é para", "deveria"</p>
+<ul class="ex">
+<li><span class="r1">The train</span> <span class="r4">is supposed to</span> <span class="r2">arrive</span> at five.</li>
+<li><span class="r1">It</span><span class="r4">'s supposed to</span> <span class="r2">rain</span> tomorrow. <span class="pt">= A previsão é de chuva.</span></li>
+</ul>
+<p class="cond">A plan that didn't happen — "era para", "eu ia"</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was supposed to</span> <span class="r2">call</span> her yesterday, but I forgot.</li>
+<li><span class="r1">We</span> <span class="r4">were supposed to</span> <span class="r2">leave</span> at 6, but the car broke down.</li>
+</ul>
+<p class="cond">Reputation, what people say — "dizem que"</p>
+<ul class="ex">
+<li><span class="r1">This restaurant</span> <span class="r4">is supposed to</span> <span class="r2">be</span> great.</li>
+<li><span class="r1">Garlic</span> <span class="r4">is supposed to</span> <span class="r2">be</span> good for the heart.</li>
+</ul>
+<p class="cond">The function of an object — "serve para", "deveria"</p>
+<ul class="ex">
+<li><span class="r1">This button</span> <span class="r4">is supposed to</span> <span class="r2">turn</span> it off, but nothing happens.</li>
+</ul>
+<p class="cond">In the negative — a softer prohibition than can't</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'re not supposed to</span> <span class="r2">use</span> your phone here. <span class="pt">= Não é para usar o celular aqui.</span></li>
+<li><span class="r1">I</span> <span class="r4">wasn't supposed to</span> <span class="r2">tell</span> you this. <span class="pt">= Eu não devia te contar isso.</span></li>
+</ul>
+
+<h3>Very common questions</h3>
+<p class="cond">Asking for instructions</p>
+<ul class="ex">
+<li>What <span class="r4">am</span> <span class="r1">I</span> <span class="r4">supposed to</span> <span class="r2">do</span>? <span class="pt">= O que eu devo fazer? O que eu faço?</span></li>
+<li>Where <span class="r4">are</span> <span class="r1">we</span> <span class="r4">supposed to</span> <span class="r2">park</span>?</li>
+</ul>
+<p class="cond">Irritation or indignation</p>
+<ul class="ex">
+<li>How <span class="r4">am</span> <span class="r1">I</span> <span class="r4">supposed to</span> <span class="r2">know</span>? <span class="pt">= Como é que eu vou saber?</span></li>
+<li>What<span class="r4">'s</span> <span class="r1">that</span> <span class="r4">supposed to</span> <span class="r2">mean</span>? <span class="pt">= O que você quer dizer com isso?</span></li>
+<li>Who<span class="r4">'s</span> <span class="r1">that</span> <span class="r4">supposed to</span> <span class="r2">be</span>? <span class="pt">— looking at a drawing or photo</span></li>
+</ul>
+
+<h3>The form</h3>
+<p>BE carries the tense and the person; <i>supposed to</i> doesn't change; the verb stays in the base form.</p>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>My brother is supposed to be here at eight.<br>My brother's supposed to be here at eight.</td></tr>
+<tr><td>Negative</td><td>My brother is not supposed to be here at eight.<br>My brother isn't supposed to be here at eight.</td></tr>
+<tr><td>Question</td><td>Is my brother supposed to be here at eight?</td></tr>
+<tr><td>Negative question</td><td>Is my brother not supposed to be here at eight?<br>Isn't my brother supposed to be here at eight?</td></tr>
+<tr><td>Past</td><td>My brother was supposed to be here at eight.</td></tr>
+</table>
+<p class="cond">Short answer — with BE</p>
+<ul class="ex">
+<li><span class="r4">Are</span> <span class="r1">we</span> <span class="r4">supposed to</span> <span class="r2">bring</span> anything?<ul class="ex"><li>Yes, you are.</li><li>No, you aren't.</li></ul></li>
+</ul>
+<p class="cond">With the perfect infinitive — have + past participle</p>
+<ul class="ex">
+<li><span class="r1">He</span><span class="r4">'s supposed to</span> <span class="r2">have left</span> already. <span class="pt">= Era para ele já ter saído. / Dizem que ele já saiu.</span></li>
+<li><span class="r1">You</span> <span class="r4">were supposed to</span> <span class="r2">have finished</span> by now. <span class="pt">— deadline missed</span></li>
+</ul>
+
+<h3>Supposed to × should × have to</h3>
+<table>
+<tr><th>Form</th><th>Idea</th></tr>
+<tr><td><b>be supposed to</b></td><td>an outside expectation — rule, plan, what people say; often not met<br><span class="pt">You're supposed to rest, but you never do.</span></td></tr>
+<tr><td><b>should</b></td><td>advice, the speaker's opinion<br><span class="pt">You should rest.</span></td></tr>
+<tr><td><b>have to</b></td><td>real obligation, no choice<br><span class="pt">You have to rest. Doctor's orders.</span></td></tr>
+</table>
+<p>More in the lessons Have To, Need, Must (A2) and Modal Verbs: Advice and Possibility (A2).</p>
+<p class="cond">Be meant to — a synonym, more British</p>
+<ul class="ex">
+<li>You're meant to sign here. <span class="pt">= You're supposed to sign here.</span></li>
+</ul>
+
+<h3>Pronunciation</h3>
+<p>The D disappears in speech: /səˈpoʊstə/, something like "sapôusta". In writing, the D stays: <i>supposed</i>.</p>
+
+<h3>Suppose without BE: a different word</h3>
+<p class="cond">Suppose — to assume, to think</p>
+<ul class="ex">
+<li>I suppose you're right. <span class="pt">= Acho que você tem razão.</span></li>
+<li>I suppose so. <span class="pt">= Acho que sim.</span> I suppose not. <span class="pt">= Acho que não.</span></li>
+</ul>
+<p class="cond">Suppose, supposing — what if…?</p>
+<ul class="ex">
+<li>Suppose you won the lottery. What would you do? <span class="pt">= Imagine que…</span></li>
+</ul>
+<p class="cond">Supposed before a noun; supposedly</p>
+<ul class="ex">
+<li>the supposed cure <span class="pt">= a suposta cura</span></li>
+<li>He was supposedly sick. <span class="pt">= Ele estava supostamente doente.</span></li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms appear in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Without BE</p>
+<ul class="ex">
+<li>You supposed to be here. <span class="pt">— standard: You're supposed to be here.</span></li>
+</ul>
+<p class="cond">Without the D in writing</p>
+<ul class="ex">
+<li>We're suppose to wait. <span class="pt">— standard: We're supposed to wait.</span></li>
+<li>I was spose to call. <span class="pt">— spelled as spoken; standard: supposed</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>BE never drops.</b><br>✓ You are supposed to wait here.<br><span class="no">✗ <s>You supposed to wait here.</s></span></li>
+<li><b>In writing, the D stays.</b><br>✓ I'm supposed to go.<br><span class="no">✗ <s>I'm suppose to go.</s></span></li>
+<li><b>"Era para eu…" is WAS SUPPOSED TO.</b><br>✓ I was supposed to pay the bill today.<br><span class="no">✗ <s>It was for me to pay the bill today.</s></span></li>
+<li><b>"Não é para…" is NOT SUPPOSED TO.</b><br>✓ You're not supposed to touch it.<br><span class="no">✗ <s>It's not to touch it.</s></span></li>
+<li><b>After TO, the base form.</b><br>✓ She's supposed to arrive at 5.<br><span class="no">✗ <s>She's supposed to arrives at 5.</s></span><br><span class="no">✗ <s>She's supposed to arriving at 5.</s></span></li>
+<li><b>In the past, only BE changes.</b><br>✓ They were supposed to come.<br><span class="no">✗ <s>They are supposed to came.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", title:"Multiple choice — be supposed to", type:"mc",

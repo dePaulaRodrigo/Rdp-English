@@ -208,7 +208,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"be-supposed-to","title":"Be Supposed To","area":"Inglês Cotidiano","icon":"📋","color":"#e6eef0","level":"B1","part":7,"order":34.1,"tags":["be supposed to","was supposed to","not supposed to","supposedly","travel rules","plans"],"kw":[],"v":"ad6ecb67","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"be-supposed-to","title":"Be Supposed To","area":"Inglês Cotidiano","icon":"📋","color":"#e6eef0","level":"B1","part":7,"order":34.1,"tags":["be supposed to","was supposed to","not supposed to","supposedly","travel rules","plans"],"kw":["Perguntas muito usadas","Supposed to × should × have to","Pronúncia","Suppose sem o BE: outra palavra","Very common questions","Pronunciation","Suppose without BE: a different word"],"v":"29176dd1","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
