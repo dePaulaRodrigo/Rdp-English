@@ -48,11 +48,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 43 | `so-such` — So, Such, Very, Too | B1 | feito (4eb4dfd) | feito |
 | 45 | `compounds` — Compound Nouns and Adjectives | B1 | feito (661fc50) | feito |
 | 48 | `either-neither-both` — Either, Neither, Both | B1 | feito (37e452f) | feito |
-| 49 | `every-each-all` — Every, Each, All, Whole | B1 | — | — |
-| 52 | `like` — Like, Look Like, As | B1 | — | — |
-| 55 | `ing-after-prepositions` — -ING After Prepositions | B1 | — | — |
-| 57 | `make-let-allow` — Make, Let, Allow (and Make × Do) | B1 | — | — |
-| 59 | `phrasal-verbs` — Phrasal Verbs | B1 | — | — |
+| 49 | `every-each-all` — Every, Each, All, Whole | B1 | em andamento (2026-12-21T23:03Z) | — |
+| 52 | `like` — Like, Look Like, As | B1 | em andamento (2026-12-21T23:03Z) | — |
+| 55 | `ing-after-prepositions` — -ING After Prepositions | B1 | em andamento (2026-12-21T23:03Z) | — |
+| 57 | `make-let-allow` — Make, Let, Allow (and Make × Do) | B1 | em andamento (2026-12-21T23:03Z) | — |
+| 59 | `phrasal-verbs` — Phrasal Verbs | B1 | em andamento (2026-12-21T23:03Z) | — |
 | 60 | `passive-voice` — The Passive Voice | B1 | — | — |
 | 63 | `second-conditional` — Second Conditional | B1 | — | — |
 | 67 | `relative-clauses` — Relative Clauses: Who, Which, That, Where | B1 | — | — |
