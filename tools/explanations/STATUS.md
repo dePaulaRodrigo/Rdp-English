@@ -35,7 +35,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 70 | `purpose-cause-result` — Purpose, Cause and Result | B2 | feito (e94857e) | feito |
 | 72 | `reported-questions` — Reported and Indirect Questions | B2 | feito (5ecfd59) | feito |
 | 75 | `one-word-or-two` — One Word or Two? | B2 | feito (1c2c2cb) | feito |
-| 9 | `reflexives` — Reflexive and Possessive Pronouns | B1 | em andamento (2026-12-21 20:03 UTC) | — |
+| 9 | `reflexives` — Reflexive and Possessive Pronouns | B1 | feito (d5a0e9f) | feito |
 | 15 | `exist-be-a-thing` — Exist × There Be × Be a Thing | B1 | em andamento (2026-12-21 20:03 UTC) | — |
 | 24 | `past-perfect` — Past Perfect | B1 | — | — |
 | 27 | `present-perfect-continuous` — Present Perfect Continuous | B1 | — | — |
