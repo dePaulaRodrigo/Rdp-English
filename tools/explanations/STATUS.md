@@ -27,11 +27,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 58 | `causative` — Causative: Have / Get Something Done | B2 | feito (11c0ca6) | feito |
 | 61 | `get-passive` — The Get Passive | B2 | feito (49c8682) | feito |
 | 64 | `third-conditional` — Third Conditional | B2 | feito (8cd3287) | feito |
-| 66 | `wish` — Wish, If Only, I'd Rather | B2 | — | — |
-| 68 | `relative-clauses-2` — Relative Clauses: Commas, Whom, Which | B2 | — | — |
-| 68A | `whatever-no-matter` — Whatever, Whoever, No Matter | B2 | — | — |
-| 68B | `participle-clauses` — Participle Clauses | B2 | — | — |
-| 69 | `conjunctions` — Linking Words: Contrast and Addition | B2 | — | — |
+| 66 | `wish` — Wish, If Only, I'd Rather | B2 | em andamento (2026-12-21 19:03 UTC) | — |
+| 68 | `relative-clauses-2` — Relative Clauses: Commas, Whom, Which | B2 | em andamento (2026-12-21 19:03 UTC) | — |
+| 68A | `whatever-no-matter` — Whatever, Whoever, No Matter | B2 | em andamento (2026-12-21 19:03 UTC) | — |
+| 68B | `participle-clauses` — Participle Clauses | B2 | em andamento (2026-12-21 19:03 UTC) | — |
+| 69 | `conjunctions` — Linking Words: Contrast and Addition | B2 | em andamento (2026-12-21 19:03 UTC) | — |
 | 70 | `purpose-cause-result` — Purpose, Cause and Result | B2 | — | — |
 | 72 | `reported-questions` — Reported and Indirect Questions | B2 | — | — |
 | 75 | `one-word-or-two` — One Word or Two? | B2 | — | — |
