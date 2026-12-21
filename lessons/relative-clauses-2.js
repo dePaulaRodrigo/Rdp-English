@@ -5,67 +5,473 @@ addLesson({
   tags:["non-defining relative clauses","commas","whom","which for a whole clause","both of whom","none of which","reduced relative clauses","the first to","cities and peoples"],
   explanation:{
 pt:`
-    <h2>Com vírgula × sem vírgula</h2>
-    <ul>
-      <li><b>Sem vírgula</b> = essencial, diz <b>qual</b>: My brother who lives in Rio is a doctor. (tenho mais de um irmão)</li>
-      <li><b>Com vírgula</b> = informação extra: My brother, who lives in Rio, is a doctor. (tenho um só)</li>
-    </ul>
-    <h3>As regras da oração com vírgula</h3>
-    <ul>
-      <li>Nunca <b>that</b>: São Paulo, <b>which</b> is huge, … (<s>São Paulo, that is huge</s>)</li>
-      <li>O pronome não sai, nem como objeto: Dom Casmurro, <b>which</b> I read last year, is great.</li>
-      <li>Com nomes próprios, quase sempre com vírgula: Machado de Assis, who wrote Dom Casmurro, was born in Rio in 1839.</li>
-    </ul>
-    <h3>WHICH para a frase inteira</h3>
-    <p>He didn't call me, <b>which</b> made me sad. (o fato de ele não ligar)</p>
-    <h3>WHO × WHOM</h3>
-    <ul>
-      <li><b>whom</b> = objeto, formal: the man whom I met<br>na fala: the man (who) I met</li>
-      <li>Depois de preposição, só <b>whom</b>: the person to whom I spoke (<s>to who</s>)</li>
-      <li>Informal, preposição no fim: the person I spoke to</li>
-    </ul>
-    <h3>Quantidade + OF WHOM / OF WHICH</h3>
-    <p>I have two brothers, <b>both of whom</b> live in Rio.<br>She bought five books, <b>none of which</b> she has read.</p>
-    <h3>Orações reduzidas</h3>
-    <ul>
-      <li>-ING (ativo): The man <b>sitting</b> next to me is my uncle. (= who is sitting)</li>
-      <li>Particípio (passivo): The book <b>written</b> by Machado is a classic. (= which was written)</li>
-      <li>the first / last / only + TO: She was the first person <b>to arrive</b>.</li>
-    </ul>
-    <h3>WHOSE para coisas / WHERE e WHEN com vírgula</h3>
-    <p>São Paulo is a city <b>whose</b> history goes back to 1554.<br>Recife, <b>where</b> my parents live, is very hot.</p>
-    <p class="note">Ada Lovelace, who is considered the first computer programmer, was the daughter of the poet Lord Byron.</p>`,
+<div class="kit">
+<h2>Orações relativas: com vírgula, whom, which</h2>
+<p class="gist">Sem vírgula, a oração diz <b>qual</b>; com vírgula, só acrescenta uma informação. <br>My brother, who lives in Rio, is a doctor. = Meu irmão, que mora no Rio, é médico.</p>
+<div class="legend"><span class="r1">a quem a oração se refere</span><span class="r2">pronome relativo</span></div>
+<div class="formula"><span class="r1">substantivo</span><i>,</i><span class="r2">who / which / whose / where / when</span><i>+</i><span>informação extra</span><i>,</i></div>
+
+<h3>Com vírgula × sem vírgula</h3>
+<p class="cond">Sem vírgula — a informação é essencial: diz qual</p>
+<ul class="ex">
+<li><span class="r1">My brother</span> <span class="r2">who</span> lives in Rio is a doctor. <span class="pt">— tenho mais de um irmão; falo do que mora no Rio</span></li>
+<li><span class="r1">The students</span> <span class="r2">who</span> studied passed the test. <span class="pt">— só os que estudaram</span></li>
+</ul>
+<p class="cond">Com vírgula — a informação é extra: dá para tirar</p>
+<ul class="ex">
+<li><span class="r1">My brother</span>, <span class="r2">who</span> lives in Rio, is a doctor. <span class="pt">— tenho um irmão só</span></li>
+<li><span class="r1">The students</span>, <span class="r2">who</span> studied, passed the test. <span class="pt">— todos estudaram e todos passaram</span></li>
+</ul>
+<p>A vírgula muda o sentido. Na fala, ela vira uma pausa, com a voz mais baixa na oração extra.</p>
+
+<h3>Quando a vírgula é obrigatória</h3>
+<p class="cond">Nomes próprios — o nome já diz quem é</p>
+<ul class="ex">
+<li><span class="r1">Machado de Assis</span>, <span class="r2">who</span> wrote Dom Casmurro, was born in Rio in 1839.</li>
+<li><span class="r1">Ada Lovelace</span>, <span class="r2">who</span> is considered the first computer programmer, was the daughter of the poet Lord Byron.</li>
+</ul>
+<p class="cond">Algo único — my mother, the sun, my hometown</p>
+<ul class="ex">
+<li><span class="r1">My mother</span>, <span class="r2">who</span> is 70, still works every day.</li>
+<li><span class="r1">The Amazon</span>, <span class="r2">which</span> flows into the Atlantic, carries more water than any other river.</li>
+</ul>
+<p class="cond">No meio da frase, vírgula dos dois lados</p>
+<ul class="ex">
+<li><span class="r1">Recife</span>, <span class="r2">where</span> my parents live, is very hot. <span class="pt">— <s>Recife, where my parents live is very hot.</s></span></li>
+</ul>
+<p class="cond">Travessões ou parênteses — o mesmo, com mais destaque</p>
+<ul class="ex">
+<li><span class="r1">My boss</span> — <span class="r2">who</span> never takes a day off — went on vacation.</li>
+</ul>
+
+<h3>As regras da oração com vírgula</h3>
+<p class="cond">Nunca THAT</p>
+<ul class="ex">
+<li><span class="r1">São Paulo</span>, <span class="r2">which</span> is huge, has great restaurants. <span class="pt">— <s>São Paulo, that is huge…</s></span></li>
+</ul>
+<p class="cond">O pronome não sai, nem como objeto</p>
+<ul class="ex">
+<li><span class="r1">Dom Casmurro</span>, <span class="r2">which</span> I read last year, is great. <span class="pt">— <s>Dom Casmurro, I read last year, …</s></span></li>
+</ul>
+<p class="cond">Sem vírgula, o pronome objeto pode sair</p>
+<ul class="ex">
+<li>The book (that) I read last year was great.</li>
+<li>The woman (who) I met yesterday is a lawyer.</li>
+</ul>
+<table>
+<tr><th></th><th>Sem vírgula</th><th>Com vírgula</th></tr>
+<tr><td>pessoas</td><td>who, that</td><td>who</td></tr>
+<tr><td>coisas</td><td>which, that</td><td>which</td></tr>
+<tr><td>objeto</td><td>pode sair</td><td>não sai</td></tr>
+<tr><td>that</td><td>sim</td><td>nunca</td></tr>
+</table>
+
+<h3>WHICH para a frase inteira</h3>
+<p class="cond">, which = o que (referindo-se a tudo o que veio antes)</p>
+<ul class="ex">
+<li>He didn't call me, <span class="r2">which</span> made me sad. <span class="pt">= …o que me deixou triste.</span></li>
+<li>The flight was canceled, <span class="r2">which</span> meant we had to stay another night.</li>
+<li>She said she'd help, <span class="r2">which</span> was nice of her.</li>
+</ul>
+<p>Sempre com vírgula, sempre <i>which</i>: nunca <s>what</s> nem <s>that</s>.</p>
+
+<h3>WHO × WHOM</h3>
+<p class="cond">whom — objeto, formal</p>
+<ul class="ex">
+<li><span class="r1">The candidate</span> <span class="r2">whom</span> we interviewed was excellent. <span class="pt">— we interviewed him</span></li>
+<li><span class="r1">My grandfather</span>, <span class="r2">whom</span> I never met, was a sailor.</li>
+</ul>
+<p class="cond">who ou nada — objeto, na fala</p>
+<ul class="ex">
+<li><span class="r1">The candidate</span> (<span class="r2">who</span>) we interviewed was excellent.</li>
+</ul>
+<p class="cond">who — sujeito, sempre</p>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> called you is my uncle. <span class="pt">— <s>whom called you</s>: he called you</span></li>
+</ul>
+<p>Teste: se a resposta for <i>he</i> ou <i>she</i>, use <b>who</b>; se for <i>him</i> ou <i>her</i>, pode usar <b>whom</b>.</p>
+
+<h3>A preposição: no começo ou no fim</h3>
+<p class="cond">Formal — preposição + whom / which</p>
+<ul class="ex">
+<li><span class="r1">The person</span> to <span class="r2">whom</span> I spoke was very helpful.</li>
+<li><span class="r1">The house</span> in <span class="r2">which</span> I grew up was sold.</li>
+<li><span class="r1">Mr. Lima</span>, with <span class="r2">whom</span> I worked for ten years, has retired.</li>
+</ul>
+<p class="cond">Informal — preposição no fim</p>
+<ul class="ex">
+<li><span class="r1">The person</span> (<span class="r2">who</span>) I spoke to was very helpful.</li>
+<li><span class="r1">The house</span> I grew up in was sold.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Depois de preposição, só whom e which: to <span class="r2">whom</span>, in <span class="r2">which</span>. <span class="pt">— <s>to who</s>, <s>in that</s></span></li>
+<li><span class="tag">Exceção</span> Em phrasal verbs, a partícula fica com o verbo: the problem <span class="r2">which</span> I came across. <span class="pt">— <s>across which I came</s></span></li>
+</ol>
+
+<h3>Quantidade + OF WHOM, OF WHICH</h3>
+<p class="cond">all, both, some, many, most, none, neither, either, half, one, two… + of whom / of which</p>
+<ul class="ex">
+<li>I have two brothers, both <span class="r2">of whom</span> live in Rio. <span class="pt">= …e os dois moram no Rio.</span></li>
+<li>She bought five books, none <span class="r2">of which</span> she has read.</li>
+<li>We visited many cities, most <span class="r2">of which</span> were in the south.</li>
+<li>The team has twenty players, three <span class="r2">of whom</span> are injured.</li>
+</ul>
+<p class="cond">Superlativos e outras palavras — the best of which, the last of whom</p>
+<ul class="ex">
+<li>He wrote six novels, the best <span class="r2">of which</span> is his last one.</li>
+</ul>
+<p class="cond">Sem relativo, é outra frase — and both of them</p>
+<ul class="ex">
+<li>I have two brothers, and both of them live in Rio. <span class="pt">— <s>I have two brothers, both of them live in Rio.</s></span></li>
+</ul>
+
+<h3>WHOSE — de quem, cujo</h3>
+<p class="cond">Para pessoas</p>
+<ul class="ex">
+<li><span class="r1">Clarice Lispector</span>, <span class="r2">whose</span> family left Ukraine when she was a baby, grew up in Recife.</li>
+<li>That's <span class="r1">the woman</span> <span class="r2">whose</span> car was stolen.</li>
+</ul>
+<p class="cond">Para coisas — também whose</p>
+<ul class="ex">
+<li>São Paulo is <span class="r1">a city</span> <span class="r2">whose</span> history goes back to 1554.</li>
+<li>I bought <span class="r1">a book</span> <span class="r2">whose</span> cover was torn.</li>
+</ul>
+<p class="cond">Para coisas, formal — the… of which</p>
+<ul class="ex">
+<li><span class="r1">A city</span> the history <span class="r2">of which</span> goes back to 1554. <span class="pt">— raro; whose é mais natural</span></li>
+</ul>
+<p>Para whose nas perguntas, veja a lição Whose (A2).</p>
+
+<h3>WHERE, WHEN, WHY</h3>
+<p class="cond">where — lugar; = in which, at which</p>
+<ul class="ex">
+<li><span class="r1">Recife</span>, <span class="r2">where</span> my parents live, is very hot.</li>
+<li><span class="r1">The hotel</span> <span class="r2">where</span> we stayed was near the beach. <span class="pt">= the hotel at which we stayed</span></li>
+</ul>
+<p class="cond">when — tempo; = on which, in which</p>
+<ul class="ex">
+<li>In 1500, <span class="r2">when</span> the Portuguese arrived, millions of indigenous people lived here.</li>
+<li>I remember <span class="r1">the day</span> (<span class="r2">when</span>) we met. <span class="pt">— ou the day that we met</span></li>
+</ul>
+<p class="cond">why — motivo, só depois de reason</p>
+<ul class="ex">
+<li>That's <span class="r1">the reason</span> (<span class="r2">why</span>) I called. <span class="pt">— ou the reason that I called</span></li>
+</ul>
+<p class="cond">where para situações — informal; in which, formal</p>
+<ul class="ex">
+<li>It's <span class="r1">a situation</span> <span class="r2">where</span> nobody wins. <span class="pt">— formal: in which</span></li>
+</ul>
+
+<h3>WHICH + substantivo</h3>
+<p class="cond">in which case, by which time, at which point — formal</p>
+<ul class="ex">
+<li>He may be late, <span class="r2">in which case</span> we'll start without him. <span class="pt">= e, nesse caso…</span></li>
+<li>We got to the station at ten, <span class="r2">by which time</span> the train had left.</li>
+<li>She started shouting, <span class="r2">at which point</span> I left.</li>
+</ul>
+
+<h3>Orações reduzidas</h3>
+<p>O pronome e o <i>be</i> podem sair, com ou sem vírgula.</p>
+<p class="cond">-⁠ING — ativo</p>
+<ul class="ex">
+<li><span class="r1">The man</span> (who is) sitting next to me is my uncle.</li>
+<li><span class="r1">People</span> living near the airport complain about the noise. <span class="pt">= people who live… — sem be, o verbo vira -⁠ING</span></li>
+</ul>
+<p class="cond">Particípio — passivo</p>
+<ul class="ex">
+<li><span class="r1">The book</span> (which was) written by Machado is a classic.</li>
+<li><span class="r1">The Brooklyn Bridge</span>, (which was) opened in 1883, links Manhattan and Brooklyn.</li>
+</ul>
+<p class="cond">the first, the last, the only, superlativo + TO + verbo</p>
+<ul class="ex">
+<li>Santos-Dumont was <span class="r1">the first person</span> to fly a plane in public in Paris. <span class="pt">= …who flew…</span></li>
+<li>She was <span class="r1">the only one</span> to answer. <span class="pt">— <s>the only one who answer</s></span></li>
+</ul>
+<p class="cond">Substantivo + TO + verbo — algo para fazer</p>
+<ul class="ex">
+<li>I need <span class="r1">someone</span> to talk to. <span class="pt">= alguém com quem conversar</span></li>
+</ul>
+<p>Veja a lição Participle Clauses (B2).</p>
+
+<h3>THAT depois de all, everything, nothing, superlativo</h3>
+<p class="cond">Sem vírgula, depois dessas palavras, prefira that (ou nada)</p>
+<ul class="ex">
+<li><span class="r1">Everything</span> (<span class="r2">that</span>) he said was true.</li>
+<li><span class="r1">All</span> (<span class="r2">that</span>) I want is a vacation. <span class="pt">— <s>All what I want</s></span></li>
+<li>It's <span class="r1">the best movie</span> (<span class="r2">that</span>) I've ever seen.</li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p class="cond">That com vírgula — aparece, mas é erro na escrita</p>
+<ul class="ex">
+<li>My car, that I bought last year, … <span class="pt">— padrão: My car, which I bought…</span></li>
+</ul>
+<p class="cond">Whom quase sumiu da fala</p>
+<ul class="ex">
+<li>Who did you talk to? The guy I talked to… <span class="pt">— natural; whom soa formal</span></li>
+</ul>
+<p class="cond">Whom no lugar de who — hipercorreção</p>
+<ul class="ex">
+<li>The man whom I think is the owner… <span class="pt">— padrão: who I think is: ele é o sujeito</span></li>
+</ul>
+<p class="cond">What como relativo — dialetal britânico</p>
+<ul class="ex">
+<li>The man what I saw… <span class="pt">— padrão: The man (who) I saw…</span></li>
+</ul>
+<p class="cond">Who para animais de estimação — comum e aceito</p>
+<ul class="ex">
+<li>Our dog, who is twelve, still loves the beach. <span class="pt">— para animais em geral, which</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"O que" referindo-se à frase é WHICH.</b><br>✓ He didn't come, which surprised me.<br><span class="no">✗ <s>He didn't come, what surprised me.</s></span></li>
+<li><b>Com vírgula, nunca THAT.</b><br>✓ My sister, who lives in Lisbon, …<br><span class="no">✗ <s>My sister, that lives in Lisbon, …</s></span></li>
+<li><b>WHICH é para coisas; WHO, para pessoas.</b><br>✓ The doctor who treated me…<br><span class="no">✗ <s>The doctor which treated me…</s></span></li>
+<li><b>Não repita o objeto: o pronome relativo já é ele.</b><br>✓ The book which I read was great.<br><span class="no">✗ <s>The book which I read it was great.</s></span></li>
+<li><b>Depois de preposição, WHOM.</b><br>✓ two brothers, both of whom… the person to whom…<br><span class="no">✗ <s>both of who</s> <s>to who</s></span></li>
+<li><b>WHOSE é "cujo"; WHO'S é "who is".</b><br>✓ The woman whose son…<br><span class="no">✗ <s>The woman who's son…</s> <s>The woman that her son…</s></span></li>
+<li><b>"O motivo pelo qual" é THE REASON WHY.</b><br>✓ The reason why I left…<br><span class="no">✗ <s>The reason because I left…</s></span></li>
+<li><b>"Tudo o que" é EVERYTHING (THAT) ou WHAT.</b><br>✓ Everything I know… What I know…<br><span class="no">✗ <s>Everything what I know…</s> <s>All what I know…</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>With commas × without commas</h2>
-    <ul>
-      <li><b>No commas</b> = essential, tells you <b>which one</b>: My brother who lives in Rio is a doctor. (I have more than one brother)</li>
-      <li><b>Commas</b> = extra information: My brother, who lives in Rio, is a doctor. (I have only one)</li>
-    </ul>
-    <h3>Rules for clauses with commas</h3>
-    <ul>
-      <li>Never <b>that</b>: São Paulo, <b>which</b> is huge, … (<s>São Paulo, that is huge</s>)</li>
-      <li>The pronoun can't be dropped, even as an object: Dom Casmurro, <b>which</b> I read last year, is great.</li>
-      <li>With proper names, almost always commas: Machado de Assis, who wrote Dom Casmurro, was born in Rio in 1839.</li>
-    </ul>
-    <h3>WHICH for a whole clause</h3>
-    <p>He didn't call me, <b>which</b> made me sad. (the fact that he didn't call)</p>
-    <h3>WHO × WHOM</h3>
-    <ul>
-      <li><b>whom</b> = object, formal: the man whom I met<br>in speech: the man (who) I met</li>
-      <li>After a preposition, only <b>whom</b>: the person to whom I spoke (<s>to who</s>)</li>
-      <li>Informal, preposition at the end: the person I spoke to</li>
-    </ul>
-    <h3>Quantity + OF WHOM / OF WHICH</h3>
-    <p>I have two brothers, <b>both of whom</b> live in Rio.<br>She bought five books, <b>none of which</b> she has read.</p>
-    <h3>Reduced clauses</h3>
-    <ul>
-      <li>-ING (active): The man <b>sitting</b> next to me is my uncle. (= who is sitting)</li>
-      <li>Participle (passive): The book <b>written</b> by Machado is a classic. (= which was written)</li>
-      <li>the first / last / only + TO: She was the first person <b>to arrive</b>.</li>
-    </ul>
-    <h3>WHOSE for things / WHERE and WHEN with commas</h3>
-    <p>São Paulo is a city <b>whose</b> history goes back to 1554.<br>Recife, <b>where</b> my parents live, is very hot.</p>
-    <p class="note">Ada Lovelace, who is considered the first computer programmer, was the daughter of the poet Lord Byron.</p>`
+<div class="kit">
+<h2>Relative Clauses: Commas, Whom, Which</h2>
+<p class="gist">Without commas, the clause says <b>which one</b>; with commas, it just adds information. <br>My brother, who lives in Rio, is a doctor.</p>
+<div class="legend"><span class="r1">what the clause refers to</span><span class="r2">relative pronoun</span></div>
+<div class="formula"><span class="r1">noun</span><i>,</i><span class="r2">who / which / whose / where / when</span><i>+</i><span>extra information</span><i>,</i></div>
+
+<h3>With commas × without commas</h3>
+<p class="cond">No commas — the information is essential: it says which one</p>
+<ul class="ex">
+<li><span class="r1">My brother</span> <span class="r2">who</span> lives in Rio is a doctor. <span class="pt">— I have more than one brother; I mean the one in Rio</span></li>
+<li><span class="r1">The students</span> <span class="r2">who</span> studied passed the test. <span class="pt">— only the ones who studied</span></li>
+</ul>
+<p class="cond">Commas — the information is extra: you can remove it</p>
+<ul class="ex">
+<li><span class="r1">My brother</span>, <span class="r2">who</span> lives in Rio, is a doctor. <span class="pt">— I have only one brother</span></li>
+<li><span class="r1">The students</span>, <span class="r2">who</span> studied, passed the test. <span class="pt">— they all studied, and they all passed</span></li>
+</ul>
+<p>The comma changes the meaning. In speech, it becomes a pause, with a lower voice in the extra clause.</p>
+
+<h3>When the commas are required</h3>
+<p class="cond">Proper names — the name already says who</p>
+<ul class="ex">
+<li><span class="r1">Machado de Assis</span>, <span class="r2">who</span> wrote Dom Casmurro, was born in Rio in 1839.</li>
+<li><span class="r1">Ada Lovelace</span>, <span class="r2">who</span> is considered the first computer programmer, was the daughter of the poet Lord Byron.</li>
+</ul>
+<p class="cond">Something unique — my mother, the sun, my hometown</p>
+<ul class="ex">
+<li><span class="r1">My mother</span>, <span class="r2">who</span> is 70, still works every day.</li>
+<li><span class="r1">The Amazon</span>, <span class="r2">which</span> flows into the Atlantic, carries more water than any other river.</li>
+</ul>
+<p class="cond">In the middle of the sentence, commas on both sides</p>
+<ul class="ex">
+<li><span class="r1">Recife</span>, <span class="r2">where</span> my parents live, is very hot. <span class="pt">— <s>Recife, where my parents live is very hot.</s></span></li>
+</ul>
+<p class="cond">Dashes or parentheses — the same, with more emphasis</p>
+<ul class="ex">
+<li><span class="r1">My boss</span> — <span class="r2">who</span> never takes a day off — went on vacation.</li>
+</ul>
+
+<h3>The rules of the comma clause</h3>
+<p class="cond">Never THAT</p>
+<ul class="ex">
+<li><span class="r1">São Paulo</span>, <span class="r2">which</span> is huge, has great restaurants. <span class="pt">— <s>São Paulo, that is huge…</s></span></li>
+</ul>
+<p class="cond">The pronoun can't be dropped, not even as an object</p>
+<ul class="ex">
+<li><span class="r1">Dom Casmurro</span>, <span class="r2">which</span> I read last year, is great. <span class="pt">— <s>Dom Casmurro, I read last year, …</s></span></li>
+</ul>
+<p class="cond">Without commas, an object pronoun can be dropped</p>
+<ul class="ex">
+<li>The book (that) I read last year was great.</li>
+<li>The woman (who) I met yesterday is a lawyer.</li>
+</ul>
+<table>
+<tr><th></th><th>No commas</th><th>Commas</th></tr>
+<tr><td>people</td><td>who, that</td><td>who</td></tr>
+<tr><td>things</td><td>which, that</td><td>which</td></tr>
+<tr><td>object</td><td>can drop</td><td>can't drop</td></tr>
+<tr><td>that</td><td>yes</td><td>never</td></tr>
+</table>
+
+<h3>WHICH for the whole sentence</h3>
+<p class="cond">, which — referring to everything that came before</p>
+<ul class="ex">
+<li>He didn't call me, <span class="r2">which</span> made me sad.</li>
+<li>The flight was canceled, <span class="r2">which</span> meant we had to stay another night.</li>
+<li>She said she'd help, <span class="r2">which</span> was nice of her.</li>
+</ul>
+<p>Always with a comma, always <i>which</i>: never <s>what</s> or <s>that</s>.</p>
+
+<h3>WHO × WHOM</h3>
+<p class="cond">whom — object, formal</p>
+<ul class="ex">
+<li><span class="r1">The candidate</span> <span class="r2">whom</span> we interviewed was excellent. <span class="pt">— we interviewed him</span></li>
+<li><span class="r1">My grandfather</span>, <span class="r2">whom</span> I never met, was a sailor.</li>
+</ul>
+<p class="cond">who or nothing — object, in speech</p>
+<ul class="ex">
+<li><span class="r1">The candidate</span> (<span class="r2">who</span>) we interviewed was excellent.</li>
+</ul>
+<p class="cond">who — subject, always</p>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> called you is my uncle. <span class="pt">— <s>whom called you</s>: he called you</span></li>
+</ul>
+<p>Test: if the answer is <i>he</i> or <i>she</i>, use <b>who</b>; if it's <i>him</i> or <i>her</i>, you can use <b>whom</b>.</p>
+
+<h3>The preposition: at the start or at the end</h3>
+<p class="cond">Formal — preposition + whom / which</p>
+<ul class="ex">
+<li><span class="r1">The person</span> to <span class="r2">whom</span> I spoke was very helpful.</li>
+<li><span class="r1">The house</span> in <span class="r2">which</span> I grew up was sold.</li>
+<li><span class="r1">Mr. Lima</span>, with <span class="r2">whom</span> I worked for ten years, has retired.</li>
+</ul>
+<p class="cond">Informal — preposition at the end</p>
+<ul class="ex">
+<li><span class="r1">The person</span> (<span class="r2">who</span>) I spoke to was very helpful.</li>
+<li><span class="r1">The house</span> I grew up in was sold.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> After a preposition, only whom and which: to <span class="r2">whom</span>, in <span class="r2">which</span>. <span class="pt">— <s>to who</s>, <s>in that</s></span></li>
+<li><span class="tag">Exception</span> In phrasal verbs, the particle stays with the verb: the problem <span class="r2">which</span> I came across. <span class="pt">— <s>across which I came</s></span></li>
+</ol>
+
+<h3>Quantity + OF WHOM, OF WHICH</h3>
+<p class="cond">all, both, some, many, most, none, neither, either, half, one, two… + of whom / of which</p>
+<ul class="ex">
+<li>I have two brothers, both <span class="r2">of whom</span> live in Rio.</li>
+<li>She bought five books, none <span class="r2">of which</span> she has read.</li>
+<li>We visited many cities, most <span class="r2">of which</span> were in the south.</li>
+<li>The team has twenty players, three <span class="r2">of whom</span> are injured.</li>
+</ul>
+<p class="cond">Superlatives and other words — the best of which, the last of whom</p>
+<ul class="ex">
+<li>He wrote six novels, the best <span class="r2">of which</span> is his last one.</li>
+</ul>
+<p class="cond">Without a relative, it's a new clause — and both of them</p>
+<ul class="ex">
+<li>I have two brothers, and both of them live in Rio. <span class="pt">— <s>I have two brothers, both of them live in Rio.</s></span></li>
+</ul>
+
+<h3>WHOSE</h3>
+<p class="cond">For people</p>
+<ul class="ex">
+<li><span class="r1">Clarice Lispector</span>, <span class="r2">whose</span> family left Ukraine when she was a baby, grew up in Recife.</li>
+<li>That's <span class="r1">the woman</span> <span class="r2">whose</span> car was stolen.</li>
+</ul>
+<p class="cond">For things — also whose</p>
+<ul class="ex">
+<li>São Paulo is <span class="r1">a city</span> <span class="r2">whose</span> history goes back to 1554.</li>
+<li>I bought <span class="r1">a book</span> <span class="r2">whose</span> cover was torn.</li>
+</ul>
+<p class="cond">For things, formal — the… of which</p>
+<ul class="ex">
+<li><span class="r1">A city</span> the history <span class="r2">of which</span> goes back to 1554. <span class="pt">— rare; whose is more natural</span></li>
+</ul>
+<p>For whose in questions, see the lesson Whose (A2).</p>
+
+<h3>WHERE, WHEN, WHY</h3>
+<p class="cond">where — place; = in which, at which</p>
+<ul class="ex">
+<li><span class="r1">Recife</span>, <span class="r2">where</span> my parents live, is very hot.</li>
+<li><span class="r1">The hotel</span> <span class="r2">where</span> we stayed was near the beach. <span class="pt">= the hotel at which we stayed</span></li>
+</ul>
+<p class="cond">when — time; = on which, in which</p>
+<ul class="ex">
+<li>In 1500, <span class="r2">when</span> the Portuguese arrived, millions of indigenous people lived here.</li>
+<li>I remember <span class="r1">the day</span> (<span class="r2">when</span>) we met. <span class="pt">— or the day that we met</span></li>
+</ul>
+<p class="cond">why — reason, only after reason</p>
+<ul class="ex">
+<li>That's <span class="r1">the reason</span> (<span class="r2">why</span>) I called. <span class="pt">— or the reason that I called</span></li>
+</ul>
+<p class="cond">where for situations — informal; in which, formal</p>
+<ul class="ex">
+<li>It's <span class="r1">a situation</span> <span class="r2">where</span> nobody wins. <span class="pt">— formal: in which</span></li>
+</ul>
+
+<h3>WHICH + noun</h3>
+<p class="cond">in which case, by which time, at which point — formal</p>
+<ul class="ex">
+<li>He may be late, <span class="r2">in which case</span> we'll start without him.</li>
+<li>We got to the station at ten, <span class="r2">by which time</span> the train had left.</li>
+<li>She started shouting, <span class="r2">at which point</span> I left.</li>
+</ul>
+
+<h3>Reduced clauses</h3>
+<p>The pronoun and <i>be</i> can be dropped, with or without commas.</p>
+<p class="cond">-⁠ING — active</p>
+<ul class="ex">
+<li><span class="r1">The man</span> (who is) sitting next to me is my uncle.</li>
+<li><span class="r1">People</span> living near the airport complain about the noise. <span class="pt">= people who live… — without be, the verb becomes -⁠ING</span></li>
+</ul>
+<p class="cond">Past participle — passive</p>
+<ul class="ex">
+<li><span class="r1">The book</span> (which was) written by Machado is a classic.</li>
+<li><span class="r1">The Brooklyn Bridge</span>, (which was) opened in 1883, links Manhattan and Brooklyn.</li>
+</ul>
+<p class="cond">the first, the last, the only, superlative + TO + verb</p>
+<ul class="ex">
+<li>Santos-Dumont was <span class="r1">the first person</span> to fly a plane in public in Paris. <span class="pt">= …who flew…</span></li>
+<li>She was <span class="r1">the only one</span> to answer. <span class="pt">— <s>the only one who answer</s></span></li>
+</ul>
+<p class="cond">Noun + TO + verb — something to do</p>
+<ul class="ex">
+<li>I need <span class="r1">someone</span> to talk to.</li>
+</ul>
+<p>See the lesson Participle Clauses (B2).</p>
+
+<h3>THAT after all, everything, nothing, superlatives</h3>
+<p class="cond">Without commas, after these words, prefer that (or nothing)</p>
+<ul class="ex">
+<li><span class="r1">Everything</span> (<span class="r2">that</span>) he said was true.</li>
+<li><span class="r1">All</span> (<span class="r2">that</span>) I want is a vacation. <span class="pt">— <s>All what I want</s></span></li>
+<li>It's <span class="r1">the best movie</span> (<span class="r2">that</span>) I've ever seen.</li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p class="cond">That with commas — you'll see it, but it's an error in writing</p>
+<ul class="ex">
+<li>My car, that I bought last year, … <span class="pt">— standard: My car, which I bought…</span></li>
+</ul>
+<p class="cond">Whom has almost disappeared from speech</p>
+<ul class="ex">
+<li>Who did you talk to? The guy I talked to… <span class="pt">— natural; whom sounds formal</span></li>
+</ul>
+<p class="cond">Whom instead of who — hypercorrection</p>
+<ul class="ex">
+<li>The man whom I think is the owner… <span class="pt">— standard: who I think is: he is the subject</span></li>
+</ul>
+<p class="cond">What as a relative — British dialect</p>
+<ul class="ex">
+<li>The man what I saw… <span class="pt">— standard: The man (who) I saw…</span></li>
+</ul>
+<p class="cond">Who for pets — common and accepted</p>
+<ul class="ex">
+<li>Our dog, who is twelve, still loves the beach. <span class="pt">— for animals in general, which</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"O que" referring to the sentence is WHICH.</b><br>✓ He didn't come, which surprised me.<br><span class="no">✗ <s>He didn't come, what surprised me.</s></span></li>
+<li><b>With commas, never THAT.</b><br>✓ My sister, who lives in Lisbon, …<br><span class="no">✗ <s>My sister, that lives in Lisbon, …</s></span></li>
+<li><b>WHICH is for things; WHO is for people.</b><br>✓ The doctor who treated me…<br><span class="no">✗ <s>The doctor which treated me…</s></span></li>
+<li><b>Don't repeat the object: the relative pronoun already is the object.</b><br>✓ The book which I read was great.<br><span class="no">✗ <s>The book which I read it was great.</s></span></li>
+<li><b>After a preposition, WHOM.</b><br>✓ two brothers, both of whom… the person to whom…<br><span class="no">✗ <s>both of who</s> <s>to who</s></span></li>
+<li><b>WHOSE shows possession; WHO'S is "who is".</b><br>✓ The woman whose son…<br><span class="no">✗ <s>The woman who's son…</s> <s>The woman that her son…</s></span></li>
+<li><b>"O motivo pelo qual" is THE REASON WHY.</b><br>✓ The reason why I left…<br><span class="no">✗ <s>The reason because I left…</s></span></li>
+<li><b>"Tudo o que" is EVERYTHING (THAT) or WHAT.</b><br>✓ Everything I know… What I know…<br><span class="no">✗ <s>Everything what I know…</s> <s>All what I know…</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
