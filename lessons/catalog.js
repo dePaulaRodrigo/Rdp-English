@@ -133,7 +133,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"be-used-to","title":"Be Used To and Get Used To","area":"Inglês Cotidiano","icon":"🧭","color":"#e8f2ec","level":"B2","part":4,"order":23,"tags":["be used to","get used to","used to","-ing after prepositions","moving abroad","adaptation"],"kw":["BE USED TO = estar acostumado","GET USED TO = se acostumar","Não confunda","Cuidado: BE USED TO + verbo normal","BE USED TO = be accustomed to","GET USED TO = become accustomed to","Don't mix them up","Careful: BE USED TO + base verb"],"v":"211e6d1e","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"be-used-to","title":"Be Used To and Get Used To","area":"Inglês Cotidiano","icon":"🧭","color":"#e8f2ec","level":"B2","part":4,"order":23,"tags":["be used to","get used to","used to","-ing after prepositions","moving abroad","adaptation"],"kw":["BE USED TO — estar acostumado","GET USED TO — acostumar-se","Por que -⁠ING","Casos menos comuns","Não confunda","BE USED TO + verbo base: outra estrutura","Fora da norma padrão","BE USED TO — to be accustomed","GET USED TO — to become accustomed","Why -⁠ING","Less common cases","Don't confuse them","BE USED TO + base verb: a different structure","Outside standard English"],"v":"cb291ea5","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":10},
 {"id":"dialogue-hard","type":"gap","n":11},

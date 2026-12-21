@@ -5,61 +5,225 @@ addLesson({
   tags:["be used to","get used to","used to","-ing after prepositions","moving abroad","adaptation"],
   explanation:{
 pt:`
-    <h2>Be Used To e Get Used To</h2>
-    <h3>BE USED TO = estar acostumado</h3>
-    <ul>
-      <li>My mom wasn't used to living in an apartment, but now she likes it.</li>
-      <li>My friend isn't used to the temperature in São Paulo.</li>
-    </ul>
-    <h3>GET USED TO = se acostumar</h3>
-    <ul>
-      <li>You need to get used to English.<br>I'm getting used to my new laptop.</li>
-      <li>How long did it take you to get used to it?</li>
-    </ul>
-    <p class="note">O TO aqui é <b>preposição</b>. Depois dele vem substantivo, pronome ou <b>-ING</b>: I'm used to <b>the noise</b><br>I'm used to <b>it</b><br>I'm used to <b>waking</b> up early (<s>I'm used to wake up</s>).</p>
-    <p>O BE e o GET mudam de tempo normalmente: I <b>was</b> used to<br>I'll <b>be</b> used to<br>I <b>got</b> used to<br>I'm <b>getting</b> used to (o processo).</p>
-    <h3>Não confunda</h3>
-    <table>
-      <tr><th>Expressão</th><th>Sentido</th><th>Depois dele</th></tr>
-      <tr><td>used to</td><td>costumava</td><td>verbo normal: I used to <b>play</b></td></tr>
-      <tr><td>be used to</td><td>estar acostumado</td><td>-ING ou substantivo: I'm used to <b>playing</b></td></tr>
-      <tr><td>get used to</td><td>se acostumar</td><td>-ING ou substantivo: I got used to <b>playing</b></td></tr>
-    </table>
-    <h3>Cuidado: BE USED TO + verbo normal</h3>
-    <p>É outra estrutura: a voz passiva de <i>use</i> (usar) + finalidade.</p>
-    <ul>
-      <li>This knife <b>is used to cut</b> bread. — Esta faca é usada para cortar pão.</li>
-      <li>I'm used to <b>cutting</b> bread. — Estou acostumado a cortar pão.</li>
-    </ul>
-    <p>O sujeito costuma resolver: uma coisa "é usada para"; uma pessoa "está acostumada a".</p>`,
+<div class="kit">
+<h2>Be Used To e Get Used To</h2>
+<p class="gist">BE USED TO = estar acostumado.<br>GET USED TO = acostumar-se.<br>Depois dos dois vem substantivo, pronome ou verbo com -⁠ING.</p>
+<div class="legend"><span class="r1">be used to</span><span class="r2">get used to</span><span class="r3">o que vem depois</span></div>
+<div class="formula"><span class="r1">be used to</span><i>+</i><span class="r3">substantivo / -⁠ING</span></div>
+<div class="formula"><span class="r2">get used to</span><i>+</i><span class="r3">substantivo / -⁠ING</span></div>
+
+<h3>BE USED TO — estar acostumado</h3>
+<p>Descreve um estado: a situação já é normal para a pessoa.</p>
+<p class="cond">Com substantivo ou pronome</p>
+<ul class="ex">
+<li>My friend <span class="r1">isn't used to</span> <span class="r3">the temperature</span> in São Paulo.</li>
+<li>Don't worry about the noise. I'm <span class="r1">used to</span> <span class="r3">it</span>.</li>
+</ul>
+<p class="cond">Com verbo — sempre -⁠ING</p>
+<ul class="ex">
+<li>I'm <span class="r1">used to</span> <span class="r3">waking</span> up early. <span class="pt">— <s>used to wake up</s></span></li>
+<li>My mom <span class="r1">wasn't used to</span> <span class="r3">living</span> in an apartment, but now she likes it.</li>
+<li>My father <span class="r1">isn't used to</span> <span class="r3">sleeping</span> so late.</li>
+</ul>
+<p class="cond">O BE muda de tempo normalmente</p>
+<ul class="ex">
+<li>I <span class="r1">was used to</span> it. <span class="pt">— passado</span></li>
+<li>After two months of practice, you <span class="r1">will be used to</span> it. <span class="pt">— futuro</span></li>
+<li>I'm <span class="r1">not used to</span> it. <span class="pt">— negativa</span></li>
+<li><span class="r1">Are</span> you <span class="r1">used to</span> <span class="r3">driving</span> on the left? <span class="pt">— pergunta</span></li>
+</ul>
+
+<h3>GET USED TO — acostumar-se</h3>
+<p>Descreve o processo: a situação está deixando de ser estranha.</p>
+<ul class="ex">
+<li>You need to <span class="r2">get used to</span> <span class="r3">English</span>.</li>
+<li>I'm <span class="r2">getting used to</span> <span class="r3">my new laptop</span>. <span class="pt">— o processo está acontecendo</span></li>
+<li>I <span class="r2">got used to</span> <span class="r3">it</span> quickly. <span class="pt">— passado</span></li>
+<li>Don't worry. You'll <span class="r2">get used to</span> <span class="r3">it</span>. <span class="pt">= Você vai se acostumar.</span></li>
+<li>I still <span class="r2">haven't gotten used to</span> <span class="r3">speaking</span> Italian. <span class="pt">— britânico: haven't got used to</span></li>
+<li>How long did it take you to <span class="r2">get used to</span> <span class="r3">it</span>?</li>
+<li>I <span class="r2">can't get used to</span> <span class="r3">the cold</span>. <span class="pt">= Não consigo me acostumar com o frio.</span></li>
+</ul>
+
+<h3>Por que -⁠ING</h3>
+<p>Aqui o TO é preposição, não parte do infinitivo. Depois de preposição, o verbo vai para o -⁠ING, como em <i>interested in learning</i>. O mesmo acontece em <i>look forward to</i>, <i>object to</i> e <i>when it comes to</i>: veja a lição -⁠ING After Prepositions (B1).</p>
+<ul class="ex">
+<li>I'm used to <span class="r3">the noise</span>. <span class="pt">— substantivo</span></li>
+<li>I'm used to <span class="r3">it</span>. <span class="pt">— pronome</span></li>
+<li>I'm used to <span class="r3">working</span> at night. <span class="pt">— -⁠ING</span></li>
+</ul>
+
+<h3>Casos menos comuns</h3>
+<p class="cond">Com outra pessoa fazendo a ação — objeto + -⁠ING</p>
+<ul class="ex">
+<li>I'm not used to <span class="r3">people calling me</span> "sir". <span class="pt">= Não estou acostumado a me chamarem de "senhor".</span></li>
+</ul>
+<p class="cond">Na passiva — being + particípio</p>
+<ul class="ex">
+<li>She isn't used to <span class="r3">being told</span> what to do.</li>
+</ul>
+<p class="cond">Com a ideia — get used to the idea</p>
+<ul class="ex">
+<li>I'm still <span class="r2">getting used to</span> <span class="r3">the idea of</span> living alone.</li>
+</ul>
+<p class="cond">Formas formais — become used to, be accustomed to</p>
+<ul class="ex">
+<li>Over time, the staff <span class="r2">became used to</span> the new system.</li>
+<li>She <span class="r1">is accustomed to</span> <span class="r3">working</span> long hours. <span class="pt">— formal</span></li>
+</ul>
+
+<h3>Não confunda</h3>
+<table>
+<tr><th>Expressão</th><th>Sentido</th><th>Depois</th></tr>
+<tr><td>used to</td><td>costumava</td><td>verbo base: I used to <b>play</b></td></tr>
+<tr><td><span class="r1">be used to</span></td><td>estar acostumado</td><td>-⁠ING: I'm used to <b>playing</b></td></tr>
+<tr><td><span class="r2">get used to</span></td><td>acostumar-se</td><td>-⁠ING: I got used to <b>playing</b></td></tr>
+</table>
+<ul class="ex">
+<li>I used to live in Rio, so I'm used to hot weather.</li>
+<li>She used to work at night. Now she's getting used to waking up early.</li>
+<li>I didn't use to cook, but now I'm used to cooking every day.</li>
+</ul>
+<p>Os três se pronunciam com S: /ˈjuːstə/. Mais sobre o hábito passado na lição Used To (A2).</p>
+
+<h3>BE USED TO + verbo base: outra estrutura</h3>
+<p>É a voz passiva de <i>use</i> (usar) + TO de finalidade. O sujeito costuma resolver: uma coisa "é usada para"; uma pessoa "está acostumada a".</p>
+<ul class="ex">
+<li>This knife is used to <b>cut</b> bread. <span class="pt">= Esta faca é usada para cortar pão.</span></li>
+<li>I'm used to <b>cutting</b> bread. <span class="pt">= Estou acostumado a cortar pão.</span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p class="cond">use to sem o D — erro de escrita comum entre nativos</p>
+<ul class="ex">
+<li>I'm use to it. <span class="pt">— padrão: I'm used to it.</span></li>
+<li>You'll get use to it. <span class="pt">— padrão: You'll get used to it.</span></li>
+</ul>
+<p>O D não se ouve antes do TO, por isso muitos nativos escrevem <i>use to</i> nas redes. Na escrita, o D é obrigatório.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Depois de be used to, -⁠ING.</b><br>✓ I'm used to waking up early.<br><span class="no">✗ <s>I'm used to wake up early.</s></span></li>
+<li><b>Estar acostumado precisa do BE.</b><br>✓ I'm used to it.<br><span class="no">✗ <s>I used to it.</s></span></li>
+<li><b>Acostumado COM é used TO.</b><br>✓ I'm used to the cold.<br><span class="no">✗ <s>I'm used with the cold.</s> <s>I'm accustomed with the cold.</s></span></li>
+<li><b>"Vou me acostumar" é get used to, não be.</b><br>✓ I'll get used to it.<br><span class="no">✗ <s>I'll used to it.</s></span></li>
+<li><b>Hábito passado não leva BE.</b><br>✓ I used to play soccer. = Eu jogava futebol.<br><span class="no">✗ <s>I was used to play soccer.</s></span></li>
+<li><b>Não esqueça o D na escrita.</b><br>✓ I'm used to it.<br><span class="no">✗ <s>I'm use to it.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Be Used To and Get Used To</h2>
-    <h3>BE USED TO = be accustomed to</h3>
-    <ul>
-      <li>My mom wasn't used to living in an apartment, but now she likes it.</li>
-      <li>My friend isn't used to the temperature in São Paulo.</li>
-    </ul>
-    <h3>GET USED TO = become accustomed to</h3>
-    <ul>
-      <li>You need to get used to English.<br>I'm getting used to my new laptop.</li>
-      <li>How long did it take you to get used to it?</li>
-    </ul>
-    <p class="note">Here, TO is a <b>preposition</b>. It is followed by a noun, a pronoun or <b>-ING</b>: I'm used to <b>the noise</b><br>I'm used to <b>it</b><br>I'm used to <b>waking</b> up early (<s>I'm used to wake up</s>).</p>
-    <p>BE and GET change tense normally: I <b>was</b> used to<br>I'll <b>be</b> used to<br>I <b>got</b> used to<br>I'm <b>getting</b> used to (the process).</p>
-    <h3>Don't mix them up</h3>
-    <table>
-      <tr><th>Expression</th><th>Meaning</th><th>Followed by</th></tr>
-      <tr><td>used to</td><td>past habit</td><td>base verb: I used to <b>play</b></td></tr>
-      <tr><td>be used to</td><td>be accustomed</td><td>-ING or noun: I'm used to <b>playing</b></td></tr>
-      <tr><td>get used to</td><td>become accustomed</td><td>-ING or noun: I got used to <b>playing</b></td></tr>
-    </table>
-    <h3>Careful: BE USED TO + base verb</h3>
-    <p>This is a different structure: the passive of <i>use</i> + purpose.</p>
-    <ul>
-      <li>This knife <b>is used to cut</b> bread. — The knife is used for cutting bread.</li>
-      <li>I'm used to <b>cutting</b> bread. — I'm accustomed to it.</li>
-    </ul>
-    <p>The subject usually decides: a thing "is used to do something"; a person "is used to doing something".</p>`
+<div class="kit">
+<h2>Be Used To and Get Used To</h2>
+<p class="gist">BE USED TO = to be accustomed.<br>GET USED TO = to become accustomed.<br>Both are followed by a noun, a pronoun or a verb with -⁠ING.</p>
+<div class="legend"><span class="r1">be used to</span><span class="r2">get used to</span><span class="r3">what follows</span></div>
+<div class="formula"><span class="r1">be used to</span><i>+</i><span class="r3">noun / -⁠ING</span></div>
+<div class="formula"><span class="r2">get used to</span><i>+</i><span class="r3">noun / -⁠ING</span></div>
+
+<h3>BE USED TO — to be accustomed</h3>
+<p>It describes a state: the situation already feels normal.</p>
+<p class="cond">With a noun or pronoun</p>
+<ul class="ex">
+<li>My friend <span class="r1">isn't used to</span> <span class="r3">the temperature</span> in São Paulo.</li>
+<li>Don't worry about the noise. I'm <span class="r1">used to</span> <span class="r3">it</span>.</li>
+</ul>
+<p class="cond">With a verb — always -⁠ING</p>
+<ul class="ex">
+<li>I'm <span class="r1">used to</span> <span class="r3">waking</span> up early. <span class="pt">— <s>used to wake up</s></span></li>
+<li>My mom <span class="r1">wasn't used to</span> <span class="r3">living</span> in an apartment, but now she likes it.</li>
+<li>My father <span class="r1">isn't used to</span> <span class="r3">sleeping</span> so late.</li>
+</ul>
+<p class="cond">BE changes tense normally</p>
+<ul class="ex">
+<li>I <span class="r1">was used to</span> it. <span class="pt">— past</span></li>
+<li>After two months of practice, you <span class="r1">will be used to</span> it. <span class="pt">— future</span></li>
+<li>I'm <span class="r1">not used to</span> it. <span class="pt">— negative</span></li>
+<li><span class="r1">Are</span> you <span class="r1">used to</span> <span class="r3">driving</span> on the left? <span class="pt">— question</span></li>
+</ul>
+
+<h3>GET USED TO — to become accustomed</h3>
+<p>It describes the process: the situation is becoming less strange.</p>
+<ul class="ex">
+<li>You need to <span class="r2">get used to</span> <span class="r3">English</span>.</li>
+<li>I'm <span class="r2">getting used to</span> <span class="r3">my new laptop</span>. <span class="pt">— the process is happening</span></li>
+<li>I <span class="r2">got used to</span> <span class="r3">it</span> quickly. <span class="pt">— past</span></li>
+<li>Don't worry. You'll <span class="r2">get used to</span> <span class="r3">it</span>.</li>
+<li>I still <span class="r2">haven't gotten used to</span> <span class="r3">speaking</span> Italian. <span class="pt">— British: haven't got used to</span></li>
+<li>How long did it take you to <span class="r2">get used to</span> <span class="r3">it</span>?</li>
+<li>I <span class="r2">can't get used to</span> <span class="r3">the cold</span>.</li>
+</ul>
+
+<h3>Why -⁠ING</h3>
+<p>Here TO is a preposition, not part of the infinitive. After a preposition, a verb takes -⁠ING, as in <i>interested in learning</i>. The same happens with <i>look forward to</i>, <i>object to</i> and <i>when it comes to</i>: see the lesson -⁠ING After Prepositions (B1).</p>
+<ul class="ex">
+<li>I'm used to <span class="r3">the noise</span>. <span class="pt">— noun</span></li>
+<li>I'm used to <span class="r3">it</span>. <span class="pt">— pronoun</span></li>
+<li>I'm used to <span class="r3">working</span> at night. <span class="pt">— -⁠ING</span></li>
+</ul>
+
+<h3>Less common cases</h3>
+<p class="cond">Someone else does the action — object + -⁠ING</p>
+<ul class="ex">
+<li>I'm not used to <span class="r3">people calling me</span> "sir".</li>
+</ul>
+<p class="cond">In the passive — being + participle</p>
+<ul class="ex">
+<li>She isn't used to <span class="r3">being told</span> what to do.</li>
+</ul>
+<p class="cond">With an idea — get used to the idea</p>
+<ul class="ex">
+<li>I'm still <span class="r2">getting used to</span> <span class="r3">the idea of</span> living alone.</li>
+</ul>
+<p class="cond">Formal forms — become used to, be accustomed to</p>
+<ul class="ex">
+<li>Over time, the staff <span class="r2">became used to</span> the new system.</li>
+<li>She <span class="r1">is accustomed to</span> <span class="r3">working</span> long hours. <span class="pt">— formal</span></li>
+</ul>
+
+<h3>Don't confuse them</h3>
+<table>
+<tr><th>Expression</th><th>Meaning</th><th>Followed by</th></tr>
+<tr><td>used to</td><td>past habit</td><td>base verb: I used to <b>play</b></td></tr>
+<tr><td><span class="r1">be used to</span></td><td>be accustomed</td><td>-⁠ING: I'm used to <b>playing</b></td></tr>
+<tr><td><span class="r2">get used to</span></td><td>become accustomed</td><td>-⁠ING: I got used to <b>playing</b></td></tr>
+</table>
+<ul class="ex">
+<li>I used to live in Rio, so I'm used to hot weather.</li>
+<li>She used to work at night. Now she's getting used to waking up early.</li>
+<li>I didn't use to cook, but now I'm used to cooking every day.</li>
+</ul>
+<p>All three are pronounced with an S sound: /ˈjuːstə/. More on past habits in the lesson Used To (A2).</p>
+
+<h3>BE USED TO + base verb: a different structure</h3>
+<p>This is the passive of <i>use</i> + TO of purpose. The subject usually decides: a thing "is used for"; a person "is accustomed to".</p>
+<ul class="ex">
+<li>This knife is used to <b>cut</b> bread. <span class="pt">— its purpose</span></li>
+<li>I'm used to <b>cutting</b> bread. <span class="pt">— my habit</span></li>
+</ul>
+
+<h3>Outside standard English</h3>
+<p class="cond">use to without the D — a common spelling mistake among native speakers</p>
+<ul class="ex">
+<li>I'm use to it. <span class="pt">— standard: I'm used to it.</span></li>
+<li>You'll get use to it. <span class="pt">— standard: You'll get used to it.</span></li>
+</ul>
+<p>The D is not heard before TO, so many native speakers write <i>use to</i> online. In writing, the D is required.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>After be used to, -⁠ING.</b><br>✓ I'm used to waking up early.<br><span class="no">✗ <s>I'm used to wake up early.</s></span></li>
+<li><b>Being accustomed needs BE.</b><br>✓ I'm used to it.<br><span class="no">✗ <s>I used to it.</s></span></li>
+<li><b>"Acostumado com" is used TO.</b><br>✓ I'm used to the cold.<br><span class="no">✗ <s>I'm used with the cold.</s> <s>I'm accustomed with the cold.</s></span></li>
+<li><b>"I'll get accustomed" is get used to, not be.</b><br>✓ I'll get used to it.<br><span class="no">✗ <s>I'll used to it.</s></span></li>
+<li><b>A past habit takes no BE.</b><br>✓ I used to play soccer.<br><span class="no">✗ <s>I was used to play soccer.</s></span></li>
+<li><b>Don't drop the D in writing.</b><br>✓ I'm used to it.<br><span class="no">✗ <s>I'm use to it.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
