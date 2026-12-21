@@ -52,7 +52,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 52 | `like` — Like, Look Like, As | B1 | feito (1c3f336) | feito |
 | 55 | `ing-after-prepositions` — -ING After Prepositions | B1 | feito (752c8f5) | feito |
 | 57 | `make-let-allow` — Make, Let, Allow (and Make × Do) | B1 | feito (87a4eb9) | feito |
-| 59 | `phrasal-verbs` — Phrasal Verbs | B1 | em andamento (2026-12-21T23:03Z) | — |
+| 59 | `phrasal-verbs` — Phrasal Verbs | B1 | feito (af04922) | feito |
 | 60 | `passive-voice` — The Passive Voice | B1 | — | — |
 | 63 | `second-conditional` — Second Conditional | B1 | — | — |
 | 67 | `relative-clauses` — Relative Clauses: Who, Which, That, Where | B1 | — | — |
