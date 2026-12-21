@@ -5,63 +5,365 @@ addLesson({
   tags:["causative","have something done","get something done","had my hair cut","had my wallet stolen","have someone do","get someone to do","services"],
   explanation:{
 pt:`
-    <h2>Mandar fazer: o causativo</h2>
-    <p><b>have / get + objeto + particípio</b>: você não fez; alguém fez por você.</p>
-    <ul>
-      <li>I cut my hair. (eu mesmo cortei) × I <b>had</b> my hair <b>cut</b>. (o cabeleireiro cortou)</li>
-      <li>She <b>got</b> her phone <b>repaired</b>. (<i>get</i> é mais informal)</li>
-    </ul>
-    <h3>Em todos os tempos</h3>
-    <p>O <i>have</i> carrega o tempo; o particípio não muda:</p>
-    <table>
-      <tr><th>Tempo</th><th>Exemplo</th></tr>
-      <tr><td>Present Simple</td><td>I have my car washed every month.</td></tr>
-      <tr><td>Present Continuous</td><td>I'm having my kitchen renovated.</td></tr>
-      <tr><td>Past Simple</td><td>She had her eyes tested last week.</td></tr>
-      <tr><td>Present Perfect</td><td>We've had the windows replaced.</td></tr>
-      <tr><td>Going to</td><td>I'm going to get my hair cut.</td></tr>
-      <tr><td>Modal</td><td>You should have your teeth cleaned.</td></tr>
-    </table>
-    <p>Perguntas e negativas com DO: Where do you <b>have</b> your hair cut?<br>I didn't have it done.</p>
-    <h3>Coisas ruins que acontecem</h3>
-    <p>A mesma estrutura serve para algo que alguém fez com você, sem você querer: I <b>had</b> my wallet <b>stolen</b>. (Roubaram minha carteira.)</p>
-    <h3>Com a pessoa que faz</h3>
-    <ul>
-      <li><b>have + pessoa + verbo</b> (sem TO): I had the mechanic check the brakes.</li>
-      <li><b>get + pessoa + TO + verbo</b> (convencer): I got my brother to help me move.</li>
-    </ul>
-    <h3>GET … DONE = terminar</h3>
-    <p>How long does it take you to get a proposal done?<br>I need to get this done by Friday.</p>
-    <p class="note">Por volta de 2560 a.C., o faraó Quéops <i>had</i> a Grande Pirâmide <i>built</i>: ele não carregou nenhuma pedra.</p>`,
+<div class="kit">
+<h2>Mandar fazer: o causativo</h2>
+<p class="gist">Have / get + objeto + particípio: você não fez; alguém fez por você. <br>I had my hair cut. = Cortei o cabelo (no cabeleireiro).</p>
+<div class="legend"><span class="r1">have / get</span><span class="r3">objeto</span><span class="r2">particípio</span></div>
+<div class="formula"><span>sujeito</span><i>+</i><span class="r1">have / get</span><i>+</i><span class="r3">objeto</span><i>+</i><span class="r2">particípio</span></div>
+
+<h3>Fazer × mandar fazer</h3>
+<p>Em português, "cortei o cabelo" serve para os dois casos. Em inglês, se outra pessoa fez, use o causativo.</p>
+<p class="cond">Você mesmo fez</p>
+<ul class="ex">
+<li>I cut my hair. <span class="pt">— eu mesmo cortei, com a tesoura na mão</span></li>
+<li>I painted my house.</li>
+</ul>
+<p class="cond">Alguém fez para você — have + objeto + particípio</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">my hair</span> <span class="r2">cut</span> yesterday. <span class="pt">— o cabeleireiro cortou</span></li>
+<li>I <span class="r1">had</span> <span class="r3">my house</span> <span class="r2">painted</span> recently.</li>
+<li>She <span class="r1">had</span> <span class="r3">her phone</span> <span class="r2">repaired</span> last week.</li>
+<li>I <span class="r1">had</span> <span class="r3">my nails</span> <span class="r2">done</span>. <span class="pt">= Fiz as unhas (com a manicure).</span></li>
+</ul>
+<p class="cond">A mesma ideia, de outro jeito</p>
+<ul class="ex">
+<li>I'll take my car to be washed. <span class="pt">= I'll <span class="r1">have</span> <span class="r3">my car</span> <span class="r2">washed</span>.</span></li>
+<li>Will you assemble the furniture yourself, or will you <span class="r1">have</span> <span class="r3">it</span> <span class="r2">assembled</span>?</li>
+</ul>
+
+<h3>GET no lugar de HAVE</h3>
+<p class="cond">get + objeto + particípio — mesmo sentido, mais informal e mais comum na fala</p>
+<ul class="ex">
+<li>I need to <span class="r1">get</span> <span class="r3">my car</span> <span class="r2">serviced</span>.</li>
+<li>She <span class="r1">got</span> <span class="r3">her phone</span> <span class="r2">repaired</span>.</li>
+<li>I'm going to <span class="r1">get</span> <span class="r3">my hair</span> <span class="r2">cut</span> tomorrow.</li>
+</ul>
+<p class="cond">get — às vezes com ideia de esforço ou de resolver logo</p>
+<ul class="ex">
+<li>I finally <span class="r1">got</span> <span class="r3">the roof</span> <span class="r2">fixed</span>. <span class="pt">— depois de muito adiar</span></li>
+</ul>
+
+<h3>Em todos os tempos</h3>
+<p>O <i>have</i> (ou <i>get</i>) carrega o tempo; o particípio não muda.</p>
+<table>
+<tr><th>Tempo</th><th>Exemplo</th></tr>
+<tr><td>Present Simple</td><td>I <span class="r1">have</span> <span class="r3">my car</span> <span class="r2">washed</span> every month.</td></tr>
+<tr><td>Present Continuous</td><td>I'm <span class="r1">having</span> <span class="r3">my kitchen</span> <span class="r2">renovated</span>.</td></tr>
+<tr><td>Past Simple</td><td>She <span class="r1">had</span> <span class="r3">her eyes</span> <span class="r2">tested</span> last week.</td></tr>
+<tr><td>Past Continuous</td><td>We were <span class="r1">having</span> <span class="r3">the house</span> <span class="r2">painted</span>.</td></tr>
+<tr><td>Present Perfect</td><td>We've <span class="r1">had</span> <span class="r3">the windows</span> <span class="r2">replaced</span>.</td></tr>
+<tr><td>Going to</td><td>I'm going to <span class="r1">get</span> <span class="r3">my hair</span> <span class="r2">cut</span>.</td></tr>
+<tr><td>Will</td><td>I'll <span class="r1">have</span> <span class="r3">it</span> <span class="r2">delivered</span>.</td></tr>
+<tr><td>Modal</td><td>You should <span class="r1">have</span> <span class="r3">your teeth</span> <span class="r2">cleaned</span>.</td></tr>
+<tr><td>Infinitivo e -⁠ING</td><td>I want to <span class="r1">get</span> <span class="r3">my bike</span> <span class="r2">fixed</span>.<br>I hate <span class="r1">having</span> <span class="r3">my photo</span> <span class="r2">taken</span>.</td></tr>
+</table>
+
+<h3>Negativa e pergunta</h3>
+<p><i>Have</i> aqui é verbo principal: negativas e perguntas usam DO, DOES, DID.</p>
+<p class="cond">Negativa</p>
+<ul class="ex">
+<li>I <span class="r1">didn't have</span> <span class="r3">it</span> <span class="r2">done</span>.</li>
+<li>She <span class="r1">doesn't get</span> <span class="r3">her nails</span> <span class="r2">done</span>.</li>
+</ul>
+<p class="cond">Pergunta</p>
+<ul class="ex">
+<li>Where do you <span class="r1">have</span> <span class="r3">your hair</span> <span class="r2">cut</span>? <span class="pt">— <s>Where have you your hair cut?</s></span></li>
+<li>Did you <span class="r1">get</span> <span class="r3">the car</span> <span class="r2">fixed</span>?</li>
+</ul>
+
+<h3>A ordem muda tudo</h3>
+<p class="cond">have + objeto + particípio — causativo</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">my hair</span> <span class="r2">cut</span>. <span class="pt">= Cortei o cabelo (alguém cortou).</span></li>
+</ul>
+<p class="cond">had + particípio + objeto — past perfect, outra coisa</p>
+<ul class="ex">
+<li>I had cut my hair. <span class="pt">= Eu tinha cortado o cabelo (eu mesmo, antes de outro fato).</span></li>
+</ul>
+
+<h3>Coisas ruins que acontecem</h3>
+<p>A mesma estrutura serve para algo que alguém fez com você, sem você querer. Em português, usamos o sujeito indeterminado: "roubaram minha carteira".</p>
+<p class="cond">have + objeto + particípio — experiência ruim</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">my wallet</span> <span class="r2">stolen</span>. <span class="pt">= Roubaram minha carteira.</span></li>
+<li>She <span class="r1">had</span> <span class="r3">her flight</span> <span class="r2">canceled</span>. <span class="pt">= Cancelaram o voo dela.</span></li>
+<li>He <span class="r1">had</span> <span class="r3">his car</span> <span class="r2">towed</span>. <span class="pt">= Guincharam o carro dele.</span></li>
+</ul>
+<p class="cond">get também aparece, mais informal</p>
+<ul class="ex">
+<li>I <span class="r1">got</span> <span class="r3">my phone</span> <span class="r2">stolen</span> on the bus.</li>
+</ul>
+
+<h3>Com quem faz</h3>
+<p class="cond">have + pessoa + verbo sem TO — pedir ou mandar alguém fazer (comum no inglês americano)</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> the mechanic check the brakes.</li>
+<li>I'll <span class="r1">have</span> my assistant call you. <span class="pt">= Vou pedir para a minha assistente ligar para você.</span></li>
+</ul>
+<p class="cond">get + pessoa + TO + verbo — convencer alguém a fazer</p>
+<ul class="ex">
+<li>I <span class="r1">got</span> my brother to help me move. <span class="pt">= Consegui que meu irmão me ajudasse na mudança.</span></li>
+<li>Can you <span class="r1">get</span> him to sign the form?</li>
+</ul>
+<p class="cond">have + objeto + particípio + by + pessoa</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">the contract</span> <span class="r2">checked</span> by a lawyer.</li>
+</ul>
+<p>Para <i>make</i> (obrigar) e <i>let</i> (deixar), veja a lição Make, Let, Allow (and Make × Do) (B1).</p>
+
+<h3>Outros padrões</h3>
+<p class="cond">have + pessoa + -⁠ING — fazer alguém ficar fazendo algo</p>
+<ul class="ex">
+<li>He <span class="r1">had</span> us laughing all night. <span class="pt">= Ele fez a gente rir a noite toda.</span></li>
+<li>I'll <span class="r1">have</span> you speaking English in no time.</li>
+</ul>
+<p class="cond">won't have + pessoa + -⁠ING — não admitir</p>
+<ul class="ex">
+<li>I <span class="r1">won't have</span> you talking to me like that. <span class="pt">= Não admito que você fale assim comigo.</span></li>
+</ul>
+<p class="cond">get + objeto + -⁠ING — fazer algo começar a funcionar</p>
+<ul class="ex">
+<li>I couldn't <span class="r1">get</span> <span class="r3">the engine</span> going. <span class="pt">— também: get the engine started</span></li>
+</ul>
+<p class="cond">get + objeto + adjetivo — deixar algo de um jeito</p>
+<ul class="ex">
+<li>I need to <span class="r1">get</span> <span class="r3">the kids</span> ready for school.</li>
+</ul>
+
+<h3>GET … DONE — terminar</h3>
+<p class="cond">get + objeto + done — dar conta, concluir</p>
+<ul class="ex">
+<li>How long does it take you to <span class="r1">get</span> <span class="r3">a proposal</span> <span class="r2">done</span>?</li>
+<li>I need to <span class="r1">get</span> <span class="r3">this</span> <span class="r2">done</span> by Friday.</li>
+<li>Let's <span class="r1">get</span> <span class="r3">it</span> <span class="r2">done</span>. <span class="pt">= Vamos resolver isso.</span></li>
+</ul>
+
+<h3>Serviços do dia a dia</h3>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td>get a haircut<br>get my hair cut</td><td>cortar o cabelo</td></tr>
+<tr><td>have my teeth cleaned</td><td>fazer limpeza nos dentes</td></tr>
+<tr><td>get my car serviced</td><td>fazer a revisão do carro</td></tr>
+<tr><td>have my eyes tested</td><td>fazer exame de vista</td></tr>
+<tr><td>get my nails done</td><td>fazer as unhas</td></tr>
+<tr><td>have the groceries delivered</td><td>receber as compras em casa</td></tr>
+<tr><td>have my suit dry-cleaned</td><td>lavar o terno a seco</td></tr>
+<tr><td>get a tattoo</td><td>fazer uma tatuagem</td></tr>
+<tr><td>get my ears pierced</td><td>furar as orelhas</td></tr>
+</table>
+
+<h3>Na história</h3>
+<p class="cond">Quem manda fazer não põe a mão na massa</p>
+<ul class="ex">
+<li>Around 2560 BC, the pharaoh Khufu <span class="r1">had</span> <span class="r3">the Great Pyramid of Giza</span> <span class="r2">built</span>. <span class="pt">— ele não carregou nenhuma pedra</span></li>
+<li>Louis XIV <span class="r1">had</span> <span class="r3">the Palace of Versailles</span> <span class="r2">expanded</span> in the 1600s.</li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p class="cond">nails did, hair did — gíria americana, muito vista nas redes</p>
+<ul class="ex">
+<li>Got my nails did. <span class="pt">— padrão: I got my nails done.</span></li>
+</ul>
+<p class="cond">haircut × hair cut — erro de escrita comum</p>
+<ul class="ex">
+<li>I got my haircut. <span class="pt">— padrão: I got my hair cut. / I got a haircut.</span></li>
+</ul>
+<p><i>Haircut</i> (junto) é o substantivo: <i>a haircut</i>. No causativo, são duas palavras: <i>my hair</i> + <i>cut</i>.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Cortei o cabelo" no salão é causativo.</b><br>✓ I had my hair cut. I got a haircut.<br><span class="no">✗ <s>I cut my hair.</s> — quer dizer que você mesmo cortou</span></li>
+<li><b>"Mandar fazer" não é send.</b><br>✓ I had a suit made.<br><span class="no">✗ <s>I sent make a suit.</s> <s>I sent to make a suit.</s></span></li>
+<li><b>Objeto antes do particípio.</b><br>✓ I had my car washed.<br><span class="no">✗ <s>I had washed my car.</s> — isso é past perfect</span></li>
+<li><b>O verbo vai no particípio.</b><br>✓ I had my car washed. I got my bike fixed.<br><span class="no">✗ <s>I had my car wash.</s> <s>I got my bike fix.</s></span></li>
+<li><b>Get + pessoa leva TO; have + pessoa, não.</b><br>✓ I got him to help. I had him help.<br><span class="no">✗ <s>I got him help.</s> <s>I had him to help.</s></span></li>
+<li><b>Pergunta e negativa com DO.</b><br>✓ Where do you have your hair cut? I didn't have it done.<br><span class="no">✗ <s>Where have you your hair cut?</s> <s>I hadn't it done.</s></span></li>
+<li><b>"Fazer uma tatuagem" é get.</b><br>✓ I got a tattoo.<br><span class="no">✗ <s>I made a tattoo.</s> <s>I did a tattoo.</s> — a não ser que você seja o tatuador</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>The causative</h2>
-    <p><b>have / get + object + past participle</b>: you didn't do it; someone did it for you.</p>
-    <ul>
-      <li>I cut my hair. (myself) × I <b>had</b> my hair <b>cut</b>. (the hairdresser did it)</li>
-      <li>She <b>got</b> her phone <b>repaired</b>. (<i>get</i> is more informal)</li>
-    </ul>
-    <h3>In every tense</h3>
-    <p><i>Have</i> carries the tense; the participle doesn't change:</p>
-    <table>
-      <tr><th>Tense</th><th>Example</th></tr>
-      <tr><td>Present Simple</td><td>I have my car washed every month.</td></tr>
-      <tr><td>Present Continuous</td><td>I'm having my kitchen renovated.</td></tr>
-      <tr><td>Past Simple</td><td>She had her eyes tested last week.</td></tr>
-      <tr><td>Present Perfect</td><td>We've had the windows replaced.</td></tr>
-      <tr><td>Going to</td><td>I'm going to get my hair cut.</td></tr>
-      <tr><td>Modal</td><td>You should have your teeth cleaned.</td></tr>
-    </table>
-    <p>Questions and negatives with DO: Where do you <b>have</b> your hair cut?<br>I didn't have it done.</p>
-    <h3>Bad things that happen</h3>
-    <p>The same structure works for something someone did to you: I <b>had</b> my wallet <b>stolen</b>.</p>
-    <h3>With the person who does it</h3>
-    <ul>
-      <li><b>have + person + verb</b> (no TO): I had the mechanic check the brakes.</li>
-      <li><b>get + person + TO + verb</b> (persuade): I got my brother to help me move.</li>
-    </ul>
-    <h3>GET … DONE = finish</h3>
-    <p>How long does it take you to get a proposal done?<br>I need to get this done by Friday.</p>
-    <p class="note">Around 2560 BC, the pharaoh Khufu <i>had</i> the Great Pyramid <i>built</i>: he didn't carry a single stone.</p>`
+<div class="kit">
+<h2>The Causative: Have / Get Something Done</h2>
+<p class="gist">Have / get + object + past participle: you didn't do it; someone did it for you. <br>I had my hair cut. = A hairdresser cut it.</p>
+<div class="legend"><span class="r1">have / get</span><span class="r3">object</span><span class="r2">past participle</span></div>
+<div class="formula"><span>subject</span><i>+</i><span class="r1">have / get</span><i>+</i><span class="r3">object</span><i>+</i><span class="r2">past participle</span></div>
+
+<h3>Doing it × having it done</h3>
+<p>In Portuguese, "cortei o cabelo" works for both cases. In English, if someone else did it, use the causative.</p>
+<p class="cond">You did it yourself</p>
+<ul class="ex">
+<li>I cut my hair. <span class="pt">— I did it myself, scissors in hand</span></li>
+<li>I painted my house.</li>
+</ul>
+<p class="cond">Someone did it for you — have + object + past participle</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">my hair</span> <span class="r2">cut</span> yesterday. <span class="pt">— the hairdresser cut it</span></li>
+<li>I <span class="r1">had</span> <span class="r3">my house</span> <span class="r2">painted</span> recently.</li>
+<li>She <span class="r1">had</span> <span class="r3">her phone</span> <span class="r2">repaired</span> last week.</li>
+<li>I <span class="r1">had</span> <span class="r3">my nails</span> <span class="r2">done</span>. <span class="pt">— at the nail salon</span></li>
+</ul>
+<p class="cond">The same idea, said another way</p>
+<ul class="ex">
+<li>I'll take my car to be washed. <span class="pt">= I'll <span class="r1">have</span> <span class="r3">my car</span> <span class="r2">washed</span>.</span></li>
+<li>Will you assemble the furniture yourself, or will you <span class="r1">have</span> <span class="r3">it</span> <span class="r2">assembled</span>?</li>
+</ul>
+
+<h3>GET instead of HAVE</h3>
+<p class="cond">get + object + past participle — same meaning, more informal and more common in speech</p>
+<ul class="ex">
+<li>I need to <span class="r1">get</span> <span class="r3">my car</span> <span class="r2">serviced</span>.</li>
+<li>She <span class="r1">got</span> <span class="r3">her phone</span> <span class="r2">repaired</span>.</li>
+<li>I'm going to <span class="r1">get</span> <span class="r3">my hair</span> <span class="r2">cut</span> tomorrow.</li>
+</ul>
+<p class="cond">get — sometimes with a sense of effort or getting it out of the way</p>
+<ul class="ex">
+<li>I finally <span class="r1">got</span> <span class="r3">the roof</span> <span class="r2">fixed</span>. <span class="pt">— after putting it off for a long time</span></li>
+</ul>
+
+<h3>In every tense</h3>
+<p><i>Have</i> (or <i>get</i>) carries the tense; the past participle doesn't change.</p>
+<table>
+<tr><th>Tense</th><th>Example</th></tr>
+<tr><td>Present Simple</td><td>I <span class="r1">have</span> <span class="r3">my car</span> <span class="r2">washed</span> every month.</td></tr>
+<tr><td>Present Continuous</td><td>I'm <span class="r1">having</span> <span class="r3">my kitchen</span> <span class="r2">renovated</span>.</td></tr>
+<tr><td>Past Simple</td><td>She <span class="r1">had</span> <span class="r3">her eyes</span> <span class="r2">tested</span> last week.</td></tr>
+<tr><td>Past Continuous</td><td>We were <span class="r1">having</span> <span class="r3">the house</span> <span class="r2">painted</span>.</td></tr>
+<tr><td>Present Perfect</td><td>We've <span class="r1">had</span> <span class="r3">the windows</span> <span class="r2">replaced</span>.</td></tr>
+<tr><td>Going to</td><td>I'm going to <span class="r1">get</span> <span class="r3">my hair</span> <span class="r2">cut</span>.</td></tr>
+<tr><td>Will</td><td>I'll <span class="r1">have</span> <span class="r3">it</span> <span class="r2">delivered</span>.</td></tr>
+<tr><td>Modal</td><td>You should <span class="r1">have</span> <span class="r3">your teeth</span> <span class="r2">cleaned</span>.</td></tr>
+<tr><td>Infinitive and -⁠ING</td><td>I want to <span class="r1">get</span> <span class="r3">my bike</span> <span class="r2">fixed</span>.<br>I hate <span class="r1">having</span> <span class="r3">my photo</span> <span class="r2">taken</span>.</td></tr>
+</table>
+
+<h3>Negatives and questions</h3>
+<p>Here <i>have</i> is a main verb: negatives and questions use DO, DOES, DID.</p>
+<p class="cond">Negative</p>
+<ul class="ex">
+<li>I <span class="r1">didn't have</span> <span class="r3">it</span> <span class="r2">done</span>.</li>
+<li>She <span class="r1">doesn't get</span> <span class="r3">her nails</span> <span class="r2">done</span>.</li>
+</ul>
+<p class="cond">Question</p>
+<ul class="ex">
+<li>Where do you <span class="r1">have</span> <span class="r3">your hair</span> <span class="r2">cut</span>? <span class="pt">— <s>Where have you your hair cut?</s></span></li>
+<li>Did you <span class="r1">get</span> <span class="r3">the car</span> <span class="r2">fixed</span>?</li>
+</ul>
+
+<h3>Word order changes everything</h3>
+<p class="cond">have + object + past participle — causative</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">my hair</span> <span class="r2">cut</span>. <span class="pt">— someone cut it</span></li>
+</ul>
+<p class="cond">had + past participle + object — past perfect, something else</p>
+<ul class="ex">
+<li>I had cut my hair. <span class="pt">— I had cut it myself, before something else happened</span></li>
+</ul>
+
+<h3>Bad things that happen</h3>
+<p>The same structure works for something someone did to you, against your will. Portuguese uses an unspecified subject: "roubaram minha carteira".</p>
+<p class="cond">have + object + past participle — a bad experience</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">my wallet</span> <span class="r2">stolen</span>. <span class="pt">— someone stole it</span></li>
+<li>She <span class="r1">had</span> <span class="r3">her flight</span> <span class="r2">canceled</span>.</li>
+<li>He <span class="r1">had</span> <span class="r3">his car</span> <span class="r2">towed</span>.</li>
+</ul>
+<p class="cond">get also appears, more informal</p>
+<ul class="ex">
+<li>I <span class="r1">got</span> <span class="r3">my phone</span> <span class="r2">stolen</span> on the bus.</li>
+</ul>
+
+<h3>With the person who does it</h3>
+<p class="cond">have + person + verb without TO — ask or tell someone to do it (common in American English)</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> the mechanic check the brakes.</li>
+<li>I'll <span class="r1">have</span> my assistant call you.</li>
+</ul>
+<p class="cond">get + person + TO + verb — persuade someone to do it</p>
+<ul class="ex">
+<li>I <span class="r1">got</span> my brother to help me move.</li>
+<li>Can you <span class="r1">get</span> him to sign the form?</li>
+</ul>
+<p class="cond">have + object + past participle + by + person</p>
+<ul class="ex">
+<li>I <span class="r1">had</span> <span class="r3">the contract</span> <span class="r2">checked</span> by a lawyer.</li>
+</ul>
+<p>For <i>make</i> (force) and <i>let</i> (permit), see the lesson Make, Let, Allow (and Make × Do) (B1).</p>
+
+<h3>Other patterns</h3>
+<p class="cond">have + person + -⁠ING — cause someone to be doing something</p>
+<ul class="ex">
+<li>He <span class="r1">had</span> us laughing all night.</li>
+<li>I'll <span class="r1">have</span> you speaking English in no time.</li>
+</ul>
+<p class="cond">won't have + person + -⁠ING — not allow, not tolerate</p>
+<ul class="ex">
+<li>I <span class="r1">won't have</span> you talking to me like that.</li>
+</ul>
+<p class="cond">get + object + -⁠ING — make something start working</p>
+<ul class="ex">
+<li>I couldn't <span class="r1">get</span> <span class="r3">the engine</span> going. <span class="pt">— also: get the engine started</span></li>
+</ul>
+<p class="cond">get + object + adjective — put something in a certain state</p>
+<ul class="ex">
+<li>I need to <span class="r1">get</span> <span class="r3">the kids</span> ready for school.</li>
+</ul>
+
+<h3>GET … DONE — finish</h3>
+<p class="cond">get + object + done — complete, deal with</p>
+<ul class="ex">
+<li>How long does it take you to <span class="r1">get</span> <span class="r3">a proposal</span> <span class="r2">done</span>?</li>
+<li>I need to <span class="r1">get</span> <span class="r3">this</span> <span class="r2">done</span> by Friday.</li>
+<li>Let's <span class="r1">get</span> <span class="r3">it</span> <span class="r2">done</span>.</li>
+</ul>
+
+<h3>Everyday services</h3>
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td>get a haircut<br>get my hair cut</td><td>cortar o cabelo</td></tr>
+<tr><td>have my teeth cleaned</td><td>fazer limpeza nos dentes</td></tr>
+<tr><td>get my car serviced</td><td>fazer a revisão do carro</td></tr>
+<tr><td>have my eyes tested</td><td>fazer exame de vista</td></tr>
+<tr><td>get my nails done</td><td>fazer as unhas</td></tr>
+<tr><td>have the groceries delivered</td><td>receber as compras em casa</td></tr>
+<tr><td>have my suit dry-cleaned</td><td>lavar o terno a seco</td></tr>
+<tr><td>get a tattoo</td><td>fazer uma tatuagem</td></tr>
+<tr><td>get my ears pierced</td><td>furar as orelhas</td></tr>
+</table>
+
+<h3>In history</h3>
+<p class="cond">Those who have things done don't do the heavy lifting</p>
+<ul class="ex">
+<li>Around 2560 BC, the pharaoh Khufu <span class="r1">had</span> <span class="r3">the Great Pyramid of Giza</span> <span class="r2">built</span>. <span class="pt">— he didn't carry a single stone</span></li>
+<li>Louis XIV <span class="r1">had</span> <span class="r3">the Palace of Versailles</span> <span class="r2">expanded</span> in the 1600s.</li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p class="cond">nails did, hair did — American slang, very common on social media</p>
+<ul class="ex">
+<li>Got my nails did. <span class="pt">— standard: I got my nails done.</span></li>
+</ul>
+<p class="cond">haircut × hair cut — a common spelling mistake</p>
+<ul class="ex">
+<li>I got my haircut. <span class="pt">— standard: I got my hair cut. / I got a haircut.</span></li>
+</ul>
+<p><i>Haircut</i> (one word) is the noun: <i>a haircut</i>. In the causative, it's two words: <i>my hair</i> + <i>cut</i>.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Cortei o cabelo" at a salon is causative.</b><br>✓ I had my hair cut. I got a haircut.<br><span class="no">✗ <s>I cut my hair.</s> — means you cut it yourself</span></li>
+<li><b>"Mandar fazer" is not send.</b><br>✓ I had a suit made.<br><span class="no">✗ <s>I sent make a suit.</s> <s>I sent to make a suit.</s></span></li>
+<li><b>Object before the past participle.</b><br>✓ I had my car washed.<br><span class="no">✗ <s>I had washed my car.</s> — that's the past perfect</span></li>
+<li><b>The verb is a past participle.</b><br>✓ I had my car washed. I got my bike fixed.<br><span class="no">✗ <s>I had my car wash.</s> <s>I got my bike fix.</s></span></li>
+<li><b>Get + person takes TO; have + person doesn't.</b><br>✓ I got him to help. I had him help.<br><span class="no">✗ <s>I got him help.</s> <s>I had him to help.</s></span></li>
+<li><b>Questions and negatives with DO.</b><br>✓ Where do you have your hair cut? I didn't have it done.<br><span class="no">✗ <s>Where have you your hair cut?</s> <s>I hadn't it done.</s></span></li>
+<li><b>"Fazer uma tatuagem" is get.</b><br>✓ I got a tattoo.<br><span class="no">✗ <s>I made a tattoo.</s> <s>I did a tattoo.</s> — unless you are the tattoo artist</span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
