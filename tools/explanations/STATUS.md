@@ -40,7 +40,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 24 | `past-perfect` — Past Perfect | B1 | feito (23532d3) | feito |
 | 27 | `present-perfect-continuous` — Present Perfect Continuous | B1 | feito (696b334) | feito |
 | 30 | `future-continuous` — Future Continuous and Future Perfect | B1 | feito (508854c) | feito |
-| 33 | `be-able-to` — Can × Be Able To | B1 | em andamento (2026-12-21 21:04 UTC) | — |
+| 33 | `be-able-to` — Can × Be Able To | B1 | feito (4fedea8) | feito |
 | 34A | `be-supposed-to` — Be Supposed To | B1 | em andamento (2026-12-21 21:04 UTC) | — |
 | 35A | `would-rather` — Would Rather, Prefer, Had Better | B1 | — | — |
 | 39 | `adjective-or-adverb` — Adjective or Adverb? | B1 | — | — |
