@@ -365,7 +365,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":9},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"make-let-allow","title":"Make, Let, Allow (and Make × Do)","area":"Inglês Cotidiano","icon":"🚸","color":"#f4ede4","level":"B1","part":11,"order":57,"tags":["make","let","allow","be allowed to","was made to","let's vs let us","make vs do","make a mistake","do homework","childhood rules"],"kw":["Na passiva","MAKE + objeto + adjetivo","LET'S × LET US","In the passive","MAKE + object + adjective"],"v":"36de27ad","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"make-let-allow","title":"Make, Let, Allow (and Make × Do)","area":"Inglês Cotidiano","icon":"🚸","color":"#f4ede4","level":"B1","part":11,"order":57,"tags":["make","let","allow","be allowed to","was made to","let's vs let us","make vs do","make a mistake","do homework","childhood rules"],"kw":["Os três verbos","Let — deixar","Expressões com let","Make — obrigar, fazer (alguém) fazer","Allow — permitir","Outras formas de permitir e proibir","Make, have, get — obrigar, mandar, convencer","Na passiva","Make × do","Quando \"fazer\" não é make nem do","The three verbs","Let","Expressions with let","Make","Allow","Other ways to permit and forbid","Make, have, get","In the passive","When Portuguese \"fazer\" is neither make nor do"],"v":"d5c8262a","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":9},
 {"id":"dialogue-hard","type":"gap","n":10},
