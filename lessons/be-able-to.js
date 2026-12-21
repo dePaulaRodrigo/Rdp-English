@@ -5,63 +5,301 @@ addLesson({
   tags:["be able to","can","could","managed to","was able to","personal goals"],
   explanation:{
 pt:`
-    <h2>Can × Be Able To</h2>
-    <p><b>Be able to</b> ≈ can: ser capaz de, conseguir. O <i>be</i> se conjuga em qualquer tempo, inclusive onde o CAN não entra.</p>
-    <ul>
-      <li>Will you be able to watch the game on Sunday?</li>
-      <li>Were you able to be there?</li>
-      <li>not being able to = não conseguir</li>
-    </ul>
-    <h3>Quando o BE ABLE TO é obrigatório</h3>
-    <p>O CAN só tem duas formas: <i>can</i> e <i>could</i>. Onde ele não entra, entra o <i>be able to</i>:</p>
-    <ul>
-      <li><b>Depois de outro modal</b>: You might be able to help me (<s>might can</s>).</li>
-      <li><b>No futuro</b>: I'll be able to travel next year (<s>will can</s>).</li>
-      <li><b>No Present Perfect</b>: I haven't been able to sleep well (<s>haven't could</s>).</li>
-      <li><b>Depois de TO</b>: I want to be able to travel more.</li>
-      <li><b>Depois de preposição, com -ING</b>: I hate not being able to help.</li>
-    </ul>
-    <h3>Conquista numa ocasião: WAS ABLE TO / MANAGED TO</h3>
-    <ul>
-      <li>After three hours, I was able to fix the computer.</li>
-      <li>After many attempts, Santos-Dumont was able to fly the 14-bis in Paris, in 1906.</li>
-      <li><i>Managed to</i> acrescenta a ideia de esforço: I managed to finish before midnight.</li>
-    </ul>
-    <table>
-      <tr><th></th><th>Habilidade geral</th><th>Conquista numa ocasião</th></tr>
-      <tr><td>Afirmativa</td><td>could</td><td>was able to<br>managed to</td></tr>
-      <tr><td>Negativa</td><td>couldn't</td><td>couldn't<br>wasn't able to<br>didn't manage to</td></tr>
-    </table>
-    <p class="note">No presente, <i>be able to</i> é mais formal que <i>can</i>: The patient is able to walk again.</p>`,
+<div class="kit">
+<h2>Can × Be Able To</h2>
+<p class="gist"><b>Be able to</b> ≃ can: ser capaz de, conseguir.<br>O CAN só tem duas formas (can, could); o <i>be</i> de <i>be able to</i> vai para qualquer tempo.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">can / be able to</span><span class="r2">verbo</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">be able to</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<h3>A ideia</h3>
+<p>No presente, os dois dizem a mesma coisa; <i>can</i> é o normal, <i>be able to</i> soa mais formal (relatórios, notícias, textos médicos).</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">swim</span>. <span class="pt">— o normal</span></li>
+<li><span class="r1">The patient</span> <span class="r4">is able to</span> <span class="r2">walk</span> again. <span class="pt">— formal</span></li>
+</ul>
+
+<h3>Quando o BE ABLE TO é obrigatório</h3>
+<p>Onde o CAN não entra, entra o <i>be able to</i>.</p>
+<p class="cond">No futuro, com will</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ll be able to</span> <span class="r2">travel</span> next year. <span class="pt">— <s>will can</s></span></li>
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be able to</span> <span class="r2">watch</span> the game on Sunday?</li>
+</ul>
+<p class="cond">Depois de outro modal</p>
+<ul class="ex">
+<li><span class="r1">You</span> might <span class="r4">be able to</span> <span class="r2">help</span> me. <span class="pt">— <s>might can</s></span></li>
+<li><span class="r1">You</span> should <span class="r4">be able to</span> <span class="r2">see</span> it from here.</li>
+<li><span class="r1">I</span>'d like to <span class="r4">be able to</span> <span class="r2">speak</span> Italian.</li>
+</ul>
+<p class="cond">No Present Perfect e no Past Perfect</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">haven't been able to</span> <span class="r2">sleep</span> well. <span class="pt">— <s>haven't could</s></span></li>
+<li><span class="r1">She</span> <span class="r4">had never been able to</span> <span class="r2">afford</span> a car before.</li>
+</ul>
+<p class="cond">Depois de TO</p>
+<ul class="ex">
+<li><span class="r1">I</span> want to <span class="r4">be able to</span> <span class="r2">travel</span> more.</li>
+<li><span class="r1">We</span> hope to <span class="r4">be able to</span> <span class="r2">help</span>.</li>
+</ul>
+<p class="cond">Com -⁠ING — depois de preposição ou como sujeito</p>
+<ul class="ex">
+<li><span class="r1">I</span> hate not <span class="r4">being able to</span> <span class="r2">help</span>. <span class="pt">= odeio não conseguir ajudar</span></li>
+<li><span class="r4">Being able to</span> <span class="r2">speak</span> English opens doors.</li>
+</ul>
+
+<h3>No passado: could × was able to</h3>
+<p class="cond">Habilidade geral — could ou was able to</p>
+<ul class="ex">
+<li>When I was young, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">run</span> very fast.</li>
+<li><span class="r1">She</span> <span class="r4">could</span> <span class="r2">read</span> when she was four.</li>
+</ul>
+<p class="cond">Conquista numa ocasião específica — was able to ou managed to, não could</p>
+<ul class="ex">
+<li>After three hours, <span class="r1">I</span> <span class="r4">was able to</span> <span class="r2">fix</span> the computer. <span class="pt">— <s>I could fix</s></span></li>
+<li>After many attempts, <span class="r1">Santos-Dumont</span> <span class="r4">was able to</span> <span class="r2">fly</span> the 14-bis in Paris, in 1906.</li>
+<li><span class="r1">I</span> <span class="r4">managed to</span> <span class="r2">finish</span> the report before midnight. <span class="pt">— consegui, com esforço</span></li>
+</ul>
+<p class="cond">Na negativa — couldn't serve para os dois</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">open</span> the door. <span class="pt">= I wasn't able to open the door.</span></li>
+<li><span class="r1">We</span> <span class="r4">didn't manage to</span> <span class="r2">find</span> a taxi.</li>
+</ul>
+<table>
+<tr><th></th><th>Habilidade geral</th><th>Uma ocasião</th></tr>
+<tr><td>Afirmativa</td><td>could<br>was able to</td><td>was able to<br>managed to</td></tr>
+<tr><td>Negativa</td><td>couldn't<br>wasn't able to</td><td>couldn't<br>wasn't able to<br>didn't manage to</td></tr>
+</table>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Com verbos de percepção e de mente (see, hear, smell, taste, feel, understand, remember), <i>could</i> serve até numa ocasião específica.<ul class="ex"><li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">see</span> the mountains from the window.</li><li><span class="r1">We</span> <span class="r4">could</span> <span class="r2">hear</span> the music from the street.</li></ul></li>
+<li><span class="tag">Exceção</span> Com <i>only</i>, <i>hardly</i>, <i>almost</i> (sentido quase negativo), <i>could</i> também serve.<ul class="ex"><li><span class="r1">I</span> <span class="r4">could</span> only <span class="r2">find</span> one shoe.</li></ul></li>
+</ol>
+<p class="cond">Could have — capacidade que não se usou</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">could have</span> <span class="r2">won</span>, but I gave up. <span class="pt">= eu poderia ter ganhado</span></li>
+</ul>
+<p>Mais na lição Modals + Present Perfect (B2).</p>
+
+<h3>No futuro: can × will be able to</h3>
+<p class="cond">Habilidade futura, que ainda não existe — will be able to</p>
+<ul class="ex">
+<li>After the course, <span class="r1">you</span><span class="r4">'ll be able to</span> <span class="r2">read</span> contracts in English.</li>
+</ul>
+<p class="cond">Decisão ou combinação feita agora — can</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">meet</span> you tomorrow at 3. <span class="pt">= I'll be able to meet you…</span></li>
+</ul>
+
+<h3>Permissão é só CAN</h3>
+<p><i>Be able to</i> fala de capacidade ou possibilidade, não de permissão.</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">can</span> <span class="r2">leave</span> now. <span class="pt">= Pode ir. — <s>You are able to leave now.</s></span></li>
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">use</span> your phone? <span class="pt">— pedido</span></li>
+</ul>
+
+<h3>A forma</h3>
+<p class="cond">Afirmativa — o BE concorda com o sujeito</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">am able to</span> <span class="r2">help</span>.</li>
+<li><span class="r1">She</span> <span class="r4">is able to</span> <span class="r2">work</span> from home.</li>
+<li><span class="r1">They</span> <span class="r4">were able to</span> <span class="r2">leave</span> early.</li>
+</ul>
+<p class="cond">Negativa — not able to, unable to (formal)</p>
+<ul class="ex">
+<li><span class="r1">I</span>'m <span class="r4">not able to</span> <span class="r2">come</span> today.</li>
+<li><span class="r1">The company</span> <span class="r4">was unable to</span> <span class="r2">deliver</span> on time. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">Pergunta — o BE vai antes do sujeito</p>
+<ul class="ex">
+<li><span class="r4">Were</span> <span class="r1">you</span> <span class="r4">able to</span> <span class="r2">be</span> there?<ul class="ex"><li>Yes, I was.</li><li>No, I wasn't.</li></ul></li>
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be able to</span> <span class="r2">come</span>?<ul class="ex"><li>Yes, I will.</li></ul></li>
+<li><span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been able to</span> <span class="r2">reach</span> her?</li>
+</ul>
+
+<h3>Todos os tempos</h3>
+<table>
+<tr><th>Tempo</th><th>Exemplo</th></tr>
+<tr><td>Presente</td><td>I can swim.<br>I am able to swim.</td></tr>
+<tr><td>Passado</td><td>I could swim.<br>I was able to swim.</td></tr>
+<tr><td>Futuro</td><td>I will be able to swim.</td></tr>
+<tr><td>Present Perfect</td><td>I have been able to swim.</td></tr>
+<tr><td>Past Perfect</td><td>I had been able to swim.</td></tr>
+<tr><td>Com modal</td><td>I might be able to swim.</td></tr>
+<tr><td>Infinitivo e -⁠ING</td><td>to be able to swim<br>being able to swim</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Might could — dialeto do sul dos Estados Unidos</p>
+<ul class="ex">
+<li>I might could help you. <span class="pt">— padrão: I might be able to help you.</span></li>
+</ul>
+<p class="cond">Expressões das redes sociais</p>
+<ul class="ex">
+<li>I can't even. <span class="pt">— não tenho palavras; não aguento</span></li>
+<li>Can't wait! <span class="pt">— I can't wait! = mal posso esperar</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Dois modais não se juntam.</b><br>✓ I'll be able to help.<br><span class="no">✗ <s>I will can help.</s></span><br>✓ I'd like to be able to drive.<br><span class="no">✗ <s>I would like to can drive.</s></span></li>
+<li><b>"Consegui" numa ocasião: was able to ou managed to.</b><br>✓ I was able to fix it yesterday.<br><span class="no">✗ <s>I could fix it yesterday.</s></span></li>
+<li><b>"Não tenho conseguido" pede Present Perfect.</b><br>✓ I haven't been able to sleep.<br><span class="no">✗ <s>I can't sleep since Monday.</s></span></li>
+<li><b>Can sem TO; be able com TO.</b><br>✓ I can swim. I'm able to swim.<br><span class="no">✗ <s>I can to swim.</s></span><br><span class="no">✗ <s>I'm able swim.</s></span></li>
+<li><b>"Conseguir" + coisa é GET, não manage nem be able.</b><br>✓ I got a new job.<br><span class="no">✗ <s>I managed a new job.</s></span></li>
+<li><b>Permissão é CAN.</b><br>✓ You can park here.<br><span class="no">✗ <s>You are able to park here.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Can × Be Able To</h2>
-    <p><b>Be able to</b> ≈ can. The verb <i>be</i> works in any tense, including those where CAN cannot go.</p>
-    <ul>
-      <li>Will you be able to watch the game on Sunday?</li>
-      <li>Were you able to be there?</li>
-      <li>not being able to = failing to, being unable to</li>
-    </ul>
-    <h3>When BE ABLE TO is required</h3>
-    <p>CAN only has two forms: <i>can</i> and <i>could</i>. Elsewhere, use <i>be able to</i>:</p>
-    <ul>
-      <li><b>After another modal</b>: You might be able to help me (<s>might can</s>).</li>
-      <li><b>In the future</b>: I'll be able to travel next year (<s>will can</s>).</li>
-      <li><b>In the Present Perfect</b>: I haven't been able to sleep well (<s>haven't could</s>).</li>
-      <li><b>After TO</b>: I want to be able to travel more.</li>
-      <li><b>After a preposition, with -ING</b>: I hate not being able to help.</li>
-    </ul>
-    <h3>Achievement on one occasion: WAS ABLE TO / MANAGED TO</h3>
-    <ul>
-      <li>After three hours, I was able to fix the computer.</li>
-      <li>After many attempts, Santos-Dumont was able to fly the 14-bis in Paris, in 1906.</li>
-      <li><i>Managed to</i> adds the idea of effort: I managed to finish before midnight.</li>
-    </ul>
-    <table>
-      <tr><th></th><th>General ability</th><th>Achievement on one occasion</th></tr>
-      <tr><td>Affirmative</td><td>could</td><td>was able to<br>managed to</td></tr>
-      <tr><td>Negative</td><td>couldn't</td><td>couldn't<br>wasn't able to<br>didn't manage to</td></tr>
-    </table>
-    <p class="note">In the present, <i>be able to</i> is more formal than <i>can</i>: The patient is able to walk again.</p>`
+<div class="kit">
+<h2>Can × Be Able To</h2>
+<p class="gist"><b>Be able to</b> ≃ can: to be capable of, to manage to.<br>CAN has only two forms (can, could); the <i>be</i> in <i>be able to</i> works in any tense.</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">can / be able to</span><span class="r2">verb</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">be able to</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<h3>The idea</h3>
+<p>In the present, both say the same thing; <i>can</i> is the normal choice, <i>be able to</i> sounds more formal (reports, news, medical texts).</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">swim</span>. <span class="pt">— normal</span></li>
+<li><span class="r1">The patient</span> <span class="r4">is able to</span> <span class="r2">walk</span> again. <span class="pt">— formal</span></li>
+</ul>
+
+<h3>When BE ABLE TO is required</h3>
+<p>Where CAN doesn't fit, <i>be able to</i> does.</p>
+<p class="cond">In the future, with will</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ll be able to</span> <span class="r2">travel</span> next year. <span class="pt">— <s>will can</s></span></li>
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be able to</span> <span class="r2">watch</span> the game on Sunday?</li>
+</ul>
+<p class="cond">After another modal</p>
+<ul class="ex">
+<li><span class="r1">You</span> might <span class="r4">be able to</span> <span class="r2">help</span> me. <span class="pt">— <s>might can</s></span></li>
+<li><span class="r1">You</span> should <span class="r4">be able to</span> <span class="r2">see</span> it from here.</li>
+<li><span class="r1">I</span>'d like to <span class="r4">be able to</span> <span class="r2">speak</span> Italian.</li>
+</ul>
+<p class="cond">In the Present Perfect and the Past Perfect</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">haven't been able to</span> <span class="r2">sleep</span> well. <span class="pt">— <s>haven't could</s></span></li>
+<li><span class="r1">She</span> <span class="r4">had never been able to</span> <span class="r2">afford</span> a car before.</li>
+</ul>
+<p class="cond">After TO</p>
+<ul class="ex">
+<li><span class="r1">I</span> want to <span class="r4">be able to</span> <span class="r2">travel</span> more.</li>
+<li><span class="r1">We</span> hope to <span class="r4">be able to</span> <span class="r2">help</span>.</li>
+</ul>
+<p class="cond">With -⁠ING — after a preposition or as the subject</p>
+<ul class="ex">
+<li><span class="r1">I</span> hate not <span class="r4">being able to</span> <span class="r2">help</span>. <span class="pt">= odeio não conseguir ajudar</span></li>
+<li><span class="r4">Being able to</span> <span class="r2">speak</span> English opens doors.</li>
+</ul>
+
+<h3>In the past: could × was able to</h3>
+<p class="cond">General ability — could or was able to</p>
+<ul class="ex">
+<li>When I was young, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">run</span> very fast.</li>
+<li><span class="r1">She</span> <span class="r4">could</span> <span class="r2">read</span> when she was four.</li>
+</ul>
+<p class="cond">An achievement on one specific occasion — was able to or managed to, not could</p>
+<ul class="ex">
+<li>After three hours, <span class="r1">I</span> <span class="r4">was able to</span> <span class="r2">fix</span> the computer. <span class="pt">— <s>I could fix</s></span></li>
+<li>After many attempts, <span class="r1">Santos-Dumont</span> <span class="r4">was able to</span> <span class="r2">fly</span> the 14-bis in Paris, in 1906.</li>
+<li><span class="r1">I</span> <span class="r4">managed to</span> <span class="r2">finish</span> the report before midnight. <span class="pt">— I did it, with effort</span></li>
+</ul>
+<p class="cond">In the negative — couldn't works for both</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">open</span> the door. <span class="pt">= I wasn't able to open the door.</span></li>
+<li><span class="r1">We</span> <span class="r4">didn't manage to</span> <span class="r2">find</span> a taxi.</li>
+</ul>
+<table>
+<tr><th></th><th>General ability</th><th>One occasion</th></tr>
+<tr><td>Affirmative</td><td>could<br>was able to</td><td>was able to<br>managed to</td></tr>
+<tr><td>Negative</td><td>couldn't<br>wasn't able to</td><td>couldn't<br>wasn't able to<br>didn't manage to</td></tr>
+</table>
+<ol class="exc">
+<li><span class="tag">Exception</span> With verbs of perception and of the mind (see, hear, smell, taste, feel, understand, remember), <i>could</i> works even on a specific occasion.<ul class="ex"><li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">see</span> the mountains from the window.</li><li><span class="r1">We</span> <span class="r4">could</span> <span class="r2">hear</span> the music from the street.</li></ul></li>
+<li><span class="tag">Exception</span> With <i>only</i>, <i>hardly</i>, <i>almost</i> (an almost negative meaning), <i>could</i> also works.<ul class="ex"><li><span class="r1">I</span> <span class="r4">could</span> only <span class="r2">find</span> one shoe.</li></ul></li>
+</ol>
+<p class="cond">Could have — an ability that wasn't used</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">could have</span> <span class="r2">won</span>, but I gave up. <span class="pt">= eu poderia ter ganhado</span></li>
+</ul>
+<p>More in the lesson Modals + Present Perfect (B2).</p>
+
+<h3>In the future: can × will be able to</h3>
+<p class="cond">A future ability that doesn't exist yet — will be able to</p>
+<ul class="ex">
+<li>After the course, <span class="r1">you</span><span class="r4">'ll be able to</span> <span class="r2">read</span> contracts in English.</li>
+</ul>
+<p class="cond">A decision or arrangement made now — can</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">meet</span> you tomorrow at 3. <span class="pt">= I'll be able to meet you…</span></li>
+</ul>
+
+<h3>Permission is only CAN</h3>
+<p><i>Be able to</i> is about ability or possibility, not permission.</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">can</span> <span class="r2">leave</span> now. <span class="pt">= Pode ir. — <s>You are able to leave now.</s></span></li>
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">use</span> your phone? <span class="pt">— request</span></li>
+</ul>
+
+<h3>The form</h3>
+<p class="cond">Affirmative — BE agrees with the subject</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">am able to</span> <span class="r2">help</span>.</li>
+<li><span class="r1">She</span> <span class="r4">is able to</span> <span class="r2">work</span> from home.</li>
+<li><span class="r1">They</span> <span class="r4">were able to</span> <span class="r2">leave</span> early.</li>
+</ul>
+<p class="cond">Negative — not able to, unable to (formal)</p>
+<ul class="ex">
+<li><span class="r1">I</span>'m <span class="r4">not able to</span> <span class="r2">come</span> today.</li>
+<li><span class="r1">The company</span> <span class="r4">was unable to</span> <span class="r2">deliver</span> on time. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">Question — BE goes before the subject</p>
+<ul class="ex">
+<li><span class="r4">Were</span> <span class="r1">you</span> <span class="r4">able to</span> <span class="r2">be</span> there?<ul class="ex"><li>Yes, I was.</li><li>No, I wasn't.</li></ul></li>
+<li><span class="r4">Will</span> <span class="r1">you</span> <span class="r4">be able to</span> <span class="r2">come</span>?<ul class="ex"><li>Yes, I will.</li></ul></li>
+<li><span class="r4">Have</span> <span class="r1">you</span> <span class="r4">been able to</span> <span class="r2">reach</span> her?</li>
+</ul>
+
+<h3>Every tense</h3>
+<table>
+<tr><th>Tense</th><th>Example</th></tr>
+<tr><td>Present</td><td>I can swim.<br>I am able to swim.</td></tr>
+<tr><td>Past</td><td>I could swim.<br>I was able to swim.</td></tr>
+<tr><td>Future</td><td>I will be able to swim.</td></tr>
+<tr><td>Present Perfect</td><td>I have been able to swim.</td></tr>
+<tr><td>Past Perfect</td><td>I had been able to swim.</td></tr>
+<tr><td>With a modal</td><td>I might be able to swim.</td></tr>
+<tr><td>Infinitive and -⁠ING</td><td>to be able to swim<br>being able to swim</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>These forms appear in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Might could — Southern US dialect</p>
+<ul class="ex">
+<li>I might could help you. <span class="pt">— standard: I might be able to help you.</span></li>
+</ul>
+<p class="cond">Social media expressions</p>
+<ul class="ex">
+<li>I can't even. <span class="pt">— I have no words; I can't handle it</span></li>
+<li>Can't wait! <span class="pt">— I can't wait! = mal posso esperar</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Two modals don't go together.</b><br>✓ I'll be able to help.<br><span class="no">✗ <s>I will can help.</s></span><br>✓ I'd like to be able to drive.<br><span class="no">✗ <s>I would like to can drive.</s></span></li>
+<li><b>"Consegui" on one occasion: was able to or managed to.</b><br>✓ I was able to fix it yesterday.<br><span class="no">✗ <s>I could fix it yesterday.</s></span></li>
+<li><b>"Não tenho conseguido" takes the Present Perfect.</b><br>✓ I haven't been able to sleep.<br><span class="no">✗ <s>I can't sleep since Monday.</s></span></li>
+<li><b>Can without TO; be able with TO.</b><br>✓ I can swim. I'm able to swim.<br><span class="no">✗ <s>I can to swim.</s></span><br><span class="no">✗ <s>I'm able swim.</s></span></li>
+<li><b>"Conseguir" + a thing is GET, not manage or be able.</b><br>✓ I got a new job.<br><span class="no">✗ <s>I managed a new job.</s></span></li>
+<li><b>Permission is CAN.</b><br>✓ You can park here.<br><span class="no">✗ <s>You are able to park here.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
