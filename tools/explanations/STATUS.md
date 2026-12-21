@@ -32,11 +32,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 68A | `whatever-no-matter` — Whatever, Whoever, No Matter | B2 | feito (933c788) | feito |
 | 68B | `participle-clauses` — Participle Clauses | B2 | feito (7c9cf4f) | feito |
 | 69 | `conjunctions` — Linking Words: Contrast and Addition | B2 | feito (97d5120) | feito |
-| 70 | `purpose-cause-result` — Purpose, Cause and Result | B2 | — | — |
-| 72 | `reported-questions` — Reported and Indirect Questions | B2 | — | — |
-| 75 | `one-word-or-two` — One Word or Two? | B2 | — | — |
-| 9 | `reflexives` — Reflexive and Possessive Pronouns | B1 | — | — |
-| 15 | `exist-be-a-thing` — Exist × There Be × Be a Thing | B1 | — | — |
+| 70 | `purpose-cause-result` — Purpose, Cause and Result | B2 | em andamento (2026-12-21 20:03 UTC) | — |
+| 72 | `reported-questions` — Reported and Indirect Questions | B2 | em andamento (2026-12-21 20:03 UTC) | — |
+| 75 | `one-word-or-two` — One Word or Two? | B2 | em andamento (2026-12-21 20:03 UTC) | — |
+| 9 | `reflexives` — Reflexive and Possessive Pronouns | B1 | em andamento (2026-12-21 20:03 UTC) | — |
+| 15 | `exist-be-a-thing` — Exist × There Be × Be a Thing | B1 | em andamento (2026-12-21 20:03 UTC) | — |
 | 24 | `past-perfect` — Past Perfect | B1 | — | — |
 | 27 | `present-perfect-continuous` — Present Perfect Continuous | B1 | — | — |
 | 30 | `future-continuous` — Future Continuous and Future Perfect | B1 | — | — |
