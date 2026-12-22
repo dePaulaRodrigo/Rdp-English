@@ -94,7 +94,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 13 | `to-be-past` — To Be in the Past | A1 | feito (acaeb24) | feito |
 | 14 | `there-be` — There Be | A1 | feito (98d2ca1) | feito |
 | 16 | `present-simple` — Present Simple | A1 | feito (a32ba1e) | feito |
-| 16A | `imperatives` — Imperative and Let's | A1 | em andamento (2026-12-22 07:03 UTC) | — |
+| 16A | `imperatives` — Imperative and Let's | A1 | feito (ff21a62) | feito |
 | 17 | `present-continuous` — Present Continuous | A1 | — | — |
 | 31 | `can` — Can | A1 | — | — |
 | 37 | `adjectives` — Adjectives | A1 | — | — |
