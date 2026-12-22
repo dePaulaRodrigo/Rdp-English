@@ -166,7 +166,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"mc-hard","type":"mc","reveal":"end","n":18},
 {"id":"dialogue-medium","type":"gap","n":13},
 {"id":"type-gap","type":"gap","n":8}]},
-{"id":"for-since-ago","title":"For, Since, Ago","area":"Inglês Cotidiano","icon":"📅","color":"#fbefe3","level":"A2","part":5,"order":26,"tags":["for","since","ago","how long","it's been","present perfect","family","work"],"kw":["FOR = há, durante (um período)","SINCE = desde (um ponto de partida)","AGO = atrás","O \"há\" do português","FOR + a period","SINCE + a starting point","AGO = back from now","The Portuguese \"há\""],"v":"dacb72d8","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"for-since-ago","title":"For, Since, Ago","area":"Inglês Cotidiano","icon":"📅","color":"#fbefe3","level":"A2","part":5,"order":26,"tags":["for","since","ago","how long","it's been","present perfect","family","work"],"kw":["FOR — quanto tempo","FOR × DURING","SINCE — desde quando","AGO — atrás","How long","O \"há\" do português","FOR — how long","SINCE — since when","AGO — back from now","The Portuguese \"há\""],"v":"a3b9220b","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":11},
 {"id":"dialogue-hard","type":"gap","n":10},

@@ -5,49 +5,337 @@ addLesson({
   tags:["for","since","ago","how long","it's been","present perfect","family","work"],
   explanation:{
 pt:`
-    <h2>For, Since, Ago</h2>
-    <h3>FOR = há, durante (um período)</h3>
-    <p>Indica <b>quanto tempo</b>: I've been a teacher <b>for</b> ten years.<br>for two hours<br>for a long time<br>for ages</p>
-    <p>Com o Past Simple, um período que terminou: I lived in Rome <b>for</b> two years (e depois saí).</p>
-    <h3>SINCE = desde (um ponto de partida)</h3>
-    <p>Indica <b>quando começou</b>: I've been a teacher <b>since</b> 2016.<br>since Monday<br>since last year<br>since I was a child</p>
-    <p>Depois de <i>since</i>, uma frase completa vai no Past Simple: I've loved music since I <b>was</b> a child.</p>
-    <h3>AGO = atrás</h3>
-    <p>Com o <b>Past Simple</b>, depois do período: I moved here five years <b>ago</b>.<br>How long ago did you move?</p>
-    <p class="note"><i>Ago</i> conta a partir de agora. A partir de um momento do passado, use <i>before</i>: In 2020, she told me she had moved two years <b>before</b>.</p>
-    <h3>O "há" do português</h3>
-    <table>
-      <tr><th>Português</th><th>Inglês</th></tr>
-      <tr><td>Moro aqui há cinco anos.</td><td>I've lived here for five years. (<s>I live here for five years</s>)</td></tr>
-      <tr><td>Moro aqui desde 2021.</td><td>I've lived here since 2021. (<s>I live here since 2021</s>)</td></tr>
-      <tr><td>Mudei para cá há cinco anos.</td><td>I moved here five years ago.</td></tr>
-      <tr><td>Faz cinco anos que nos conhecemos.</td><td>It's been five years since we met.</td></tr>
-      <tr><td>Há quanto tempo você mora aqui?</td><td>How long have you lived here?</td></tr>
-    </table>
-    <p>The first photograph that still exists was taken about two hundred years ago, in the 1820s.</p>
-    <p class="note"><i>Since</i> também significa "já que", "como": Since you're here, can you help me?</p>`,
+<div class="kit">
+<h2>For, Since, Ago</h2>
+<p class="gist">Três formas de dizer o "há" do português.<br>FOR mede quanto tempo; SINCE marca o começo; AGO conta para trás a partir de agora.</p>
+<div class="legend"><span class="r1">for</span><span class="r2">since</span><span class="r3">ago</span></div>
+<table>
+<tr><th>Palavra</th><th>Com o quê</th><th>Exemplo</th></tr>
+<tr><td><span class="r1">for</span><br><span class="pt">há, durante, por</span></td><td>um período</td><td>for five years</td></tr>
+<tr><td><span class="r2">since</span><br><span class="pt">desde</span></td><td>um ponto de partida</td><td>since 2021</td></tr>
+<tr><td><span class="r3">ago</span><br><span class="pt">atrás</span></td><td>um período, contado a partir de agora</td><td>five years ago</td></tr>
+</table>
+<ul class="ex">
+<li>I've lived here <span class="r1">for</span> five years.</li>
+<li>I've lived here <span class="r2">since</span> 2021.</li>
+<li>I moved here five years <span class="r3">ago</span>.</li>
+</ul>
+
+<h3>FOR — quanto tempo</h3>
+<div class="formula"><span class="r1">for</span><i>+</i><span>período</span></div>
+<table>
+<tr><td>for two hours</td><td>for three days</td></tr>
+<tr><td>for a week</td><td>for a year and a half</td></tr>
+<tr><td>for a while<br><span class="pt">por um tempo</span></td><td>for a long time</td></tr>
+<tr><td>for ages<br><span class="pt">há séculos</span></td><td>for the last three years</td></tr>
+</table>
+<p class="cond">Com o Present Perfect — o período continua até agora</p>
+<ul class="ex">
+<li>I've been an English teacher <span class="r1">for</span> ten years. <span class="pt">= sou professor há dez anos</span></li>
+<li>We've known each other <span class="r1">for</span> a long time.</li>
+</ul>
+<p class="cond">Com o Past Simple — o período terminou</p>
+<ul class="ex">
+<li>I lived in Rome <span class="r1">for</span> two years. <span class="pt">— depois saí de lá</span></li>
+<li>We talked <span class="r1">for</span> hours.</li>
+</ul>
+<p class="cond">Com o presente e o futuro — duração prevista</p>
+<ul class="ex">
+<li>I'm here <span class="r1">for</span> two weeks. <span class="pt">= vou ficar duas semanas</span></li>
+<li>She'll be away <span class="r1">for</span> a month.</li>
+</ul>
+<p class="cond">Na negativa — "há tanto tempo que não"</p>
+<ul class="ex">
+<li>I haven't seen him <span class="r1">for</span> years. <span class="pt">= não o vejo há anos</span></li>
+<li>I haven't seen him in years. <span class="pt">— in: comum no inglês americano, só na negativa</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Sem FOR antes de <b>all</b> e <b>the whole</b>.<ul class="ex"><li>I worked all day. <span class="pt">— <s>for all day</s></span></li></ul></li>
+<li><span class="tag">Exceção</span> Na fala, o FOR às vezes cai.<ul class="ex"><li>I've lived here ten years. <span class="pt">— informal</span></li></ul></li>
+</ol>
+
+<h3>FOR × DURING</h3>
+<p class="cond">For — quanto tempo durou</p>
+<ul class="ex">
+<li>I slept <span class="r1">for</span> two hours.</li>
+</ul>
+<p class="cond">During — em que momento: durante um evento ou período com nome</p>
+<ul class="ex">
+<li>I slept during the movie.</li>
+<li>It rained during the night.</li>
+</ul>
+
+<h3>SINCE — desde quando</h3>
+<div class="formula"><span>Present Perfect</span><i>+</i><span class="r2">since</span><i>+</i><span>ponto de partida</span></div>
+<table>
+<tr><td>since Monday</td><td>since January</td></tr>
+<tr><td>since 2016</td><td>since last year</td></tr>
+<tr><td>since 8 a.m.</td><td>since my birthday</td></tr>
+</table>
+<ul class="ex">
+<li>I've been an English teacher <span class="r2">since</span> 2016.</li>
+<li>She's worked at the bank <span class="r2">since</span> January.</li>
+</ul>
+<p class="cond">Since + frase — a frase depois de since vai no Past Simple</p>
+<ul class="ex">
+<li>I've loved music <span class="r2">since</span> I was a child.</li>
+<li>Things have changed a lot <span class="r2">since</span> we met.</li>
+</ul>
+<p class="cond">Since + Present Perfect — quando a situação também continua</p>
+<ul class="ex">
+<li>I've been happier <span class="r2">since</span> I've lived here. <span class="pt">— ainda moro aqui</span></li>
+</ul>
+<p class="cond">Since then, ever since — desde então</p>
+<ul class="ex">
+<li>We met in 2015. We've been friends ever <span class="r2">since</span>.</li>
+<li>I moved in 2020. <span class="r2">Since</span> then, I've visited home twice.</li>
+</ul>
+<p class="cond">It's been … since — "faz … que"</p>
+<ul class="ex">
+<li>It's been five years <span class="r2">since</span> we met. <span class="pt">= faz cinco anos que nos conhecemos</span></li>
+<li>It's five years <span class="r2">since</span> we met. <span class="pt">— britânico</span></li>
+</ul>
+<p class="cond">Período terminado — from … to, não since</p>
+<ul class="ex">
+<li>I worked there from 2010 to 2015. <span class="pt">— <s>since 2010 to 2015</s></span></li>
+</ul>
+<p>SINCE também significa "já que": <i>Since you're here, can you help me?</i> Esse uso está na lição Purpose, Cause and Result (B2).</p>
+
+<h3>AGO — atrás</h3>
+<div class="formula"><span>Past Simple</span><i>+</i><span>período</span><i>+</i><span class="r3">ago</span></div>
+<ul class="ex">
+<li>I traveled to Recife three years <span class="r3">ago</span>.</li>
+<li>She called ten minutes <span class="r3">ago</span>.</li>
+<li>The first photograph that still exists was taken about two hundred years <span class="r3">ago</span>, in the 1820s. <span class="pt">— por Nicéphore Niépce</span></li>
+</ul>
+<p class="cond">Expressões comuns</p>
+<ul class="ex">
+<li>a long time <span class="r3">ago</span> <span class="pt">= muito tempo atrás</span></li>
+<li>a while <span class="r3">ago</span> <span class="pt">= um tempo atrás</span></li>
+<li>not long <span class="r3">ago</span> <span class="pt">= não faz muito tempo</span></li>
+<li>a few years back <span class="pt">— informal, igual a a few years ago</span></li>
+</ul>
+<p class="cond">Ago conta a partir de agora; a partir de um momento do passado, before ou earlier</p>
+<ul class="ex">
+<li>When I met her in 2020, she had moved to Recife two years before.</li>
+</ul>
+
+<h3>How long</h3>
+<table>
+<tr><th>Pergunta</th><th>Sentido</th></tr>
+<tr><td>How long have you lived here?<br><span class="pt">For five years. Since 2021.</span></td><td>Há quanto tempo você mora aqui? <span class="pt">— ainda mora</span></td></tr>
+<tr><td>How long ago did you move?<br><span class="pt">Five years ago.</span></td><td>Há quanto tempo você se mudou? <span class="pt">— quando foi</span></td></tr>
+<tr><td>How long did you live there?<br><span class="pt">For two years.</span></td><td>Quanto tempo você morou lá? <span class="pt">— terminou</span></td></tr>
+<tr><td>Since when have you been a vegetarian?</td><td>Desde quando você é vegetariano? <span class="pt">— às vezes com surpresa</span></td></tr>
+</table>
+
+<h3>O "há" do português</h3>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>Moro aqui há cinco anos.</td><td>I've lived here <span class="r1">for</span> five years.</td></tr>
+<tr><td>Moro aqui desde 2021.</td><td>I've lived here <span class="r2">since</span> 2021.</td></tr>
+<tr><td>Mudei para cá há cinco anos.</td><td>I moved here five years <span class="r3">ago</span>.</td></tr>
+<tr><td>Faz cinco anos que nos conhecemos.</td><td>It's been five years <span class="r2">since</span> we met.</td></tr>
+<tr><td>Não o vejo há anos.</td><td>I haven't seen him <span class="r1">for</span> years.</td></tr>
+<tr><td>Estou esperando há uma hora.</td><td>I've been waiting <span class="r1">for</span> an hour.</td></tr>
+</table>
+<p>O "há" de algo que continua vira Present Perfect, nunca presente. Com ações em andamento, o Present Perfect Continuous: lição Present Perfect Continuous (B1).</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Formas reais de conversas e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Sem have e sem for</p>
+<ul class="ex">
+<li>Been here ten years. <span class="pt">— padrão: I've been here for ten years.</span></li>
+</ul>
+<p class="cond">Since forever — "desde sempre", gíria</p>
+<ul class="ex">
+<li>I've known her since forever. <span class="pt">— padrão: I've known her for as long as I can remember.</span></li>
+</ul>
+<p class="cond">Presente com since — comum em variedades do inglês fora dos EUA e do Reino Unido</p>
+<ul class="ex">
+<li>I'm here since Monday. <span class="pt">— padrão: I've been here since Monday.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Moro aqui há…" não vai no presente.</b><br>✓ I've lived here for five years.<br><span class="no">✗ <s>I live here for five years.</s> <s>I live here since 2021.</s></span></li>
+<li><b>Since com ponto de partida; for com período.</b><br>✓ since 2021, for two years<br><span class="no">✗ <s>since two years</s> <s>for 2021</s></span></li>
+<li><b>Ago vai com o Past Simple.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>I've moved here two years ago.</s></span></li>
+<li><b>Ago vem depois do período.</b><br>✓ two years ago<br><span class="no">✗ <s>ago two years</s> <s>there are two years</s></span></li>
+<li><b>Ago só a partir de agora.</b><br>✓ In 2020, she said she had moved two years before.<br><span class="no">✗ <s>In 2020, she said she had moved two years ago.</s></span></li>
+<li><b>"Há quanto tempo" é how long, não how much time.</b><br>✓ How long have you worked here?<br><span class="no">✗ <s>How much time do you work here?</s></span></li>
+<li><b>During diz quando; for diz quanto tempo.</b><br>✓ I slept for two hours.<br><span class="no">✗ <s>I slept during two hours.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>For, Since, Ago</h2>
-    <h3>FOR + a period</h3>
-    <p>It says <b>how long</b>: I've been a teacher <b>for</b> ten years.<br>for two hours<br>for a long time<br>for ages</p>
-    <p>With the Past Simple, a finished period: I lived in Rome <b>for</b> two years (and then I left).</p>
-    <h3>SINCE + a starting point</h3>
-    <p>It says <b>when it started</b>: I've been a teacher <b>since</b> 2016.<br>since Monday<br>since last year<br>since I was a child</p>
-    <p>After <i>since</i>, a full clause takes the Past Simple: I've loved music since I <b>was</b> a child.</p>
-    <h3>AGO = back from now</h3>
-    <p>With the <b>Past Simple</b>, after the period: I moved here five years <b>ago</b>.<br>How long ago did you move?</p>
-    <p class="note"><i>Ago</i> counts back from now. From a past moment, use <i>before</i>: In 2020, she told me she had moved two years <b>before</b>.</p>
-    <h3>The Portuguese "há"</h3>
-    <table>
-      <tr><th>Portuguese</th><th>English</th></tr>
-      <tr><td>Moro aqui há cinco anos.</td><td>I've lived here for five years. (<s>I live here for five years</s>)</td></tr>
-      <tr><td>Moro aqui desde 2021.</td><td>I've lived here since 2021. (<s>I live here since 2021</s>)</td></tr>
-      <tr><td>Mudei para cá há cinco anos.</td><td>I moved here five years ago.</td></tr>
-      <tr><td>Faz cinco anos que nos conhecemos.</td><td>It's been five years since we met.</td></tr>
-      <tr><td>Há quanto tempo você mora aqui?</td><td>How long have you lived here?</td></tr>
-    </table>
-    <p>The first photograph that still exists was taken about two hundred years ago, in the 1820s.</p>
-    <p class="note"><i>Since</i> can also mean "because": Since you're here, can you help me?</p>`
+<div class="kit">
+<h2>For, Since, Ago</h2>
+<p class="gist">Three ways to say the Portuguese "há".<br>FOR measures how long; SINCE marks the start; AGO counts back from now.</p>
+<div class="legend"><span class="r1">for</span><span class="r2">since</span><span class="r3">ago</span></div>
+<table>
+<tr><th>Word</th><th>With what</th><th>Example</th></tr>
+<tr><td><span class="r1">for</span><br><span class="pt">há, durante, por</span></td><td>a period</td><td>for five years</td></tr>
+<tr><td><span class="r2">since</span><br><span class="pt">desde</span></td><td>a starting point</td><td>since 2021</td></tr>
+<tr><td><span class="r3">ago</span><br><span class="pt">atrás</span></td><td>a period, counted back from now</td><td>five years ago</td></tr>
+</table>
+<ul class="ex">
+<li>I've lived here <span class="r1">for</span> five years.</li>
+<li>I've lived here <span class="r2">since</span> 2021.</li>
+<li>I moved here five years <span class="r3">ago</span>.</li>
+</ul>
+
+<h3>FOR — how long</h3>
+<div class="formula"><span class="r1">for</span><i>+</i><span>period</span></div>
+<table>
+<tr><td>for two hours</td><td>for three days</td></tr>
+<tr><td>for a week</td><td>for a year and a half</td></tr>
+<tr><td>for a while<br><span class="pt">por um tempo</span></td><td>for a long time</td></tr>
+<tr><td>for ages<br><span class="pt">há séculos</span></td><td>for the last three years</td></tr>
+</table>
+<p class="cond">With the Present Perfect — the period continues up to now</p>
+<ul class="ex">
+<li>I've been an English teacher <span class="r1">for</span> ten years. <span class="pt">= sou professor há dez anos</span></li>
+<li>We've known each other <span class="r1">for</span> a long time.</li>
+</ul>
+<p class="cond">With the Past Simple — the period is over</p>
+<ul class="ex">
+<li>I lived in Rome <span class="r1">for</span> two years. <span class="pt">— then I left</span></li>
+<li>We talked <span class="r1">for</span> hours.</li>
+</ul>
+<p class="cond">With the present and the future — expected duration</p>
+<ul class="ex">
+<li>I'm here <span class="r1">for</span> two weeks. <span class="pt">= vou ficar duas semanas</span></li>
+<li>She'll be away <span class="r1">for</span> a month.</li>
+</ul>
+<p class="cond">In the negative — "it's been so long since"</p>
+<ul class="ex">
+<li>I haven't seen him <span class="r1">for</span> years. <span class="pt">= não o vejo há anos</span></li>
+<li>I haven't seen him in years. <span class="pt">— in: common in American English, negatives only</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> No FOR before <b>all</b> and <b>the whole</b>.<ul class="ex"><li>I worked all day. <span class="pt">— <s>for all day</s></span></li></ul></li>
+<li><span class="tag">Exception</span> In speech, FOR is sometimes dropped.<ul class="ex"><li>I've lived here ten years. <span class="pt">— informal</span></li></ul></li>
+</ol>
+
+<h3>FOR × DURING</h3>
+<p class="cond">For — how long it lasted</p>
+<ul class="ex">
+<li>I slept <span class="r1">for</span> two hours.</li>
+</ul>
+<p class="cond">During — when: during an event or a named period</p>
+<ul class="ex">
+<li>I slept during the movie.</li>
+<li>It rained during the night.</li>
+</ul>
+
+<h3>SINCE — since when</h3>
+<div class="formula"><span>Present Perfect</span><i>+</i><span class="r2">since</span><i>+</i><span>starting point</span></div>
+<table>
+<tr><td>since Monday</td><td>since January</td></tr>
+<tr><td>since 2016</td><td>since last year</td></tr>
+<tr><td>since 8 a.m.</td><td>since my birthday</td></tr>
+</table>
+<ul class="ex">
+<li>I've been an English teacher <span class="r2">since</span> 2016.</li>
+<li>She's worked at the bank <span class="r2">since</span> January.</li>
+</ul>
+<p class="cond">Since + clause — the clause after since is in the Past Simple</p>
+<ul class="ex">
+<li>I've loved music <span class="r2">since</span> I was a child.</li>
+<li>Things have changed a lot <span class="r2">since</span> we met.</li>
+</ul>
+<p class="cond">Since + Present Perfect — when that situation also continues</p>
+<ul class="ex">
+<li>I've been happier <span class="r2">since</span> I've lived here. <span class="pt">— I still live here</span></li>
+</ul>
+<p class="cond">Since then, ever since — desde então</p>
+<ul class="ex">
+<li>We met in 2015. We've been friends ever <span class="r2">since</span>.</li>
+<li>I moved in 2020. <span class="r2">Since</span> then, I've visited home twice.</li>
+</ul>
+<p class="cond">It's been … since — "faz … que"</p>
+<ul class="ex">
+<li>It's been five years <span class="r2">since</span> we met. <span class="pt">= faz cinco anos que nos conhecemos</span></li>
+<li>It's five years <span class="r2">since</span> we met. <span class="pt">— British</span></li>
+</ul>
+<p class="cond">A finished period — from … to, not since</p>
+<ul class="ex">
+<li>I worked there from 2010 to 2015. <span class="pt">— <s>since 2010 to 2015</s></span></li>
+</ul>
+<p>SINCE can also mean "because": <i>Since you're here, can you help me?</i> That use is in the lesson Purpose, Cause and Result (B2).</p>
+
+<h3>AGO — back from now</h3>
+<div class="formula"><span>Past Simple</span><i>+</i><span>period</span><i>+</i><span class="r3">ago</span></div>
+<ul class="ex">
+<li>I traveled to Recife three years <span class="r3">ago</span>.</li>
+<li>She called ten minutes <span class="r3">ago</span>.</li>
+<li>The first photograph that still exists was taken about two hundred years <span class="r3">ago</span>, in the 1820s. <span class="pt">— by Nicéphore Niépce</span></li>
+</ul>
+<p class="cond">Common expressions</p>
+<ul class="ex">
+<li>a long time <span class="r3">ago</span> <span class="pt">= muito tempo atrás</span></li>
+<li>a while <span class="r3">ago</span> <span class="pt">= um tempo atrás</span></li>
+<li>not long <span class="r3">ago</span> <span class="pt">= não faz muito tempo</span></li>
+<li>a few years back <span class="pt">— informal, same as a few years ago</span></li>
+</ul>
+<p class="cond">Ago counts from now; from a moment in the past, use before or earlier</p>
+<ul class="ex">
+<li>When I met her in 2020, she had moved to Recife two years before.</li>
+</ul>
+
+<h3>How long</h3>
+<table>
+<tr><th>Question</th><th>Meaning</th></tr>
+<tr><td>How long have you lived here?<br><span class="pt">For five years. Since 2021.</span></td><td>Há quanto tempo você mora aqui? <span class="pt">— still lives there</span></td></tr>
+<tr><td>How long ago did you move?<br><span class="pt">Five years ago.</span></td><td>Há quanto tempo você se mudou? <span class="pt">— when it happened</span></td></tr>
+<tr><td>How long did you live there?<br><span class="pt">For two years.</span></td><td>Quanto tempo você morou lá? <span class="pt">— it's over</span></td></tr>
+<tr><td>Since when have you been a vegetarian?</td><td>Desde quando você é vegetariano? <span class="pt">— sometimes with surprise</span></td></tr>
+</table>
+
+<h3>The Portuguese "há"</h3>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>Moro aqui há cinco anos.</td><td>I've lived here <span class="r1">for</span> five years.</td></tr>
+<tr><td>Moro aqui desde 2021.</td><td>I've lived here <span class="r2">since</span> 2021.</td></tr>
+<tr><td>Mudei para cá há cinco anos.</td><td>I moved here five years <span class="r3">ago</span>.</td></tr>
+<tr><td>Faz cinco anos que nos conhecemos.</td><td>It's been five years <span class="r2">since</span> we met.</td></tr>
+<tr><td>Não o vejo há anos.</td><td>I haven't seen him <span class="r1">for</span> years.</td></tr>
+<tr><td>Estou esperando há uma hora.</td><td>I've been waiting <span class="r1">for</span> an hour.</td></tr>
+</table>
+<p>A "há" for something that continues becomes the Present Perfect, never the present. For actions in progress, the Present Perfect Continuous: lesson Present Perfect Continuous (B1).</p>
+
+<h3>Non-standard forms</h3>
+<p>Real forms from conversations and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Without have and without for</p>
+<ul class="ex">
+<li>Been here ten years. <span class="pt">— standard: I've been here for ten years.</span></li>
+</ul>
+<p class="cond">Since forever — "desde sempre", slang</p>
+<ul class="ex">
+<li>I've known her since forever. <span class="pt">— standard: I've known her for as long as I can remember.</span></li>
+</ul>
+<p class="cond">The present with since — common in varieties of English outside the US and the UK</p>
+<ul class="ex">
+<li>I'm here since Monday. <span class="pt">— standard: I've been here since Monday.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Moro aqui há…" is not in the present.</b><br>✓ I've lived here for five years.<br><span class="no">✗ <s>I live here for five years.</s> <s>I live here since 2021.</s></span></li>
+<li><b>Since with a starting point; for with a period.</b><br>✓ since 2021, for two years<br><span class="no">✗ <s>since two years</s> <s>for 2021</s></span></li>
+<li><b>Ago goes with the Past Simple.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>I've moved here two years ago.</s></span></li>
+<li><b>Ago comes after the period.</b><br>✓ two years ago<br><span class="no">✗ <s>ago two years</s> <s>there are two years</s></span></li>
+<li><b>Ago only counts from now.</b><br>✓ In 2020, she said she had moved two years before.<br><span class="no">✗ <s>In 2020, she said she had moved two years ago.</s></span></li>
+<li><b>"Há quanto tempo" is how long, not how much time.</b><br>✓ How long have you worked here?<br><span class="no">✗ <s>How much time do you work here?</s></span></li>
+<li><b>During says when; for says how long.</b><br>✓ I slept for two hours.<br><span class="no">✗ <s>I slept during two hours.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
