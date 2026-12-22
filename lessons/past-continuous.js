@@ -5,87 +5,331 @@ addLesson({
   tags:["past continuous","was","were","-ing","when","while","interrupted actions","commute"],
   explanation:{
 pt:`
-    <h2>Past Continuous</h2>
-    <p><b>was / were + verbo com -ING</b> — o "estava fazendo": Yesterday I was talking to a foreigner.</p>
-    <h3>Quando usar</h3>
-    <ul>
-      <li><b>Ação interrompida por outra</b>: o Continuous mostra a ação em andamento; o Past Simple, a que interrompeu. I was cooking when the rice burned.</li>
-      <li><b>Ação em andamento num momento do passado</b>: At eight last night, I was having dinner.</li>
-      <li><b>Duas ações ao mesmo tempo</b>: While I was studying, my brother was playing video games.</li>
-      <li><b>Cenário de uma história</b>: The sun was shining and the kids were playing. Suddenly, it started to rain.</li>
-    </ul>
-    <h3>WHEN × WHILE</h3>
-    <ul>
-      <li><i>When</i> + ação curta: I was sleeping <b>when</b> the phone rang.</li>
-      <li><i>While</i> + ação longa: <b>While</b> I was sleeping, the phone rang.</li>
-    </ul>
-    <p>Compare: <i>When the phone rang, I answered it</i> (uma depois da outra) × <i>When the phone rang, I was answering emails</i> (uma no meio da outra).</p>
-    <h3>Negativa e pergunta</h3>
-    <p>Iguais às do To Be no passado: I wasn't sleeping.<br>Were you working at eight?<br>What were you doing when I called? — "Were you sleeping?" — "No, I wasn't."</p>
-    <p class="note">Verbos de estado não vão para o -ING: I knew the answer (<s>I was knowing</s>). Uso educado: <i>I was wondering if</i> you could help me. — Eu queria saber se você poderia me ajudar.</p>
-    <p>Diz a história que Arquimedes estava tomando banho quando entendeu como medir o volume de uma coroa: Archimedes was taking a bath when he had the idea.</p>
-    <h3>Uma frase em todas as formas</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>My kids were watching TV.</td></tr>
-      <tr><td>Negativa</td><td>My kids were not watching TV.<br>My kids weren't watching TV.</td></tr>
-      <tr><td>Pergunta</td><td>Were my kids watching TV?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Were my kids not watching TV?<br>Weren't my kids watching TV?</td></tr>
-    </table>
-    <h3>Cuidado: nem todo "estava" é -ING</h3>
-    <p>O imperfeito do português (<i>estava, fazia, ia</i>) tem várias traduções. O Past Continuous é só a ação <b>em andamento</b>.</p>
-    <table>
-      <tr><th>Português</th><th>Inglês</th><th>Não diga</th></tr>
-      <tr><td>Eu estava cansado.</td><td>I was tired.</td><td><s>I was tiring</s></td></tr>
-      <tr><td>Eu estava em casa.</td><td>I was at home.</td><td><s>I was staying at home</s> (= fiquei em casa)</td></tr>
-      <tr><td>Eu jogava bola todo dia.</td><td>I used to play soccer every day.<br>I played soccer every day.</td><td><s>I was playing soccer every day</s></td></tr>
-      <tr><td>Eu estava jogando quando choveu.</td><td>I was playing when it rained.</td><td>—</td></tr>
-    </table>
-    <ul>
-      <li><b>Hábito do passado não é Past Continuous</b>: use <i>used to</i>, <i>would</i> ou o Past Simple.</li>
-      <li><b>WHILE vai com a ação longa</b>, não com a curta: <b>While</b> I was cooking, the phone rang. (<s>While the phone rang</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Past Continuous</h2>
+<p class="gist">O "estava fazendo": uma ação em andamento num momento do passado.<br>Muitas vezes, interrompida por outra ação no Past Simple.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">was, were</span><span class="r2">verbo com -⁠ING</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">was / were</span><i>+</i><span class="r2">verbo com -⁠ING</span><i>+</i><span>complemento</span></div>
+<ul class="ex">
+<li>Yesterday <span class="r1">I</span> <span class="r4">was</span> <span class="r2">talking</span> to a foreigner.</li>
+<li><span class="r1">The kids</span> <span class="r4">were</span> <span class="r2">sleeping</span>.</li>
+</ul>
+<table>
+<tr><th>was</th><th>were</th></tr>
+<tr><td>I, he, she, it</td><td>you, we, they</td></tr>
+<tr><td><span class="r1">She</span> <span class="r4">was</span> <span class="r2">working</span>.</td><td><span class="r1">They</span> <span class="r4">were</span> <span class="r2">working</span>.</td></tr>
+</table>
+<p>A escrita do -⁠ING (<i>make → making</i>, <i>stop → stopping</i>, <i>lie → lying</i>) é a mesma da lição Present Continuous (A1).</p>
+
+<h3>Quando usar</h3>
+<p class="cond">Ação em andamento num momento do passado</p>
+<ul class="ex">
+<li>At eight o'clock last night, <span class="r1">I</span> <span class="r4">was</span> <span class="r2">having</span> dinner.</li>
+<li>This time yesterday, <span class="r1">we</span> <span class="r4">were</span> <span class="r2">flying</span> to Lisbon. <span class="pt">= ontem a esta hora</span></li>
+</ul>
+<p class="cond">Ação interrompida por outra — a interrupção vai no Past Simple</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">cooking</span> when the rice burned.</li>
+<li><span class="r1">Archimedes</span> <span class="r4">was</span> <span class="r2">taking</span> a bath when he understood how to measure the volume of a crown. <span class="pt">— segundo a história famosa</span></li>
+</ul>
+<p class="cond">Duas ações ao mesmo tempo — as duas no continuous</p>
+<ul class="ex">
+<li>While <span class="r1">I</span> <span class="r4">was</span> <span class="r2">studying</span>, <span class="r1">my brother</span> <span class="r4">was</span> <span class="r2">playing</span> video games.</li>
+</ul>
+<p class="cond">Cenário de uma história</p>
+<ul class="ex">
+<li><span class="r1">The sun</span> <span class="r4">was</span> <span class="r2">shining</span> and <span class="r1">the kids</span> <span class="r4">were</span> <span class="r2">playing</span> in the park. Suddenly, it started to rain.</li>
+</ul>
+<p class="cond">Situação temporária naquela época</p>
+<ul class="ex">
+<li>In 2019, <span class="r1">I</span> <span class="r4">was</span> <span class="r2">living</span> in Recife. <span class="pt">— por um tempo</span></li>
+</ul>
+<p class="cond">Situação que estava mudando</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">was</span> <span class="r2">getting</span> dark, so we went home. <span class="pt">= Estava escurecendo.</span></li>
+<li><span class="r1">Prices</span> <span class="r4">were</span> <span class="r2">going</span> up every month.</li>
+</ul>
+<p class="cond">Com always — repetição irritante</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">was</span> always <span class="r2">complaining</span> about his job. <span class="pt">= Ele vivia reclamando.</span></li>
+</ul>
+<p class="cond">Planos do passado — o futuro visto do passado</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">meeting</span> Ana later, so I left early. <span class="pt">= Eu ia encontrar a Ana mais tarde.</span></li>
+</ul>
+<p class="cond">Pedidos e sugestões educados</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">wondering</span> if you could help me. <span class="pt">= Eu queria saber se você poderia me ajudar.</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">hoping</span> to talk to you. <span class="pt">= Eu esperava falar com você.</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">thinking</span> we could order pizza. <span class="pt">= Pensei que a gente podia pedir pizza.</span></li>
+</ul>
+
+<h3>When, while e as</h3>
+<p class="cond">While — com a ação longa, em andamento</p>
+<ul class="ex">
+<li>While <span class="r1">I</span> <span class="r4">was</span> <span class="r2">sleeping</span>, the phone rang.</li>
+</ul>
+<p class="cond">When — com a ação curta ou com a longa</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">sleeping</span> when the phone rang. <span class="pt">— when + ação curta: o mais comum</span></li>
+<li>When <span class="r1">I</span> <span class="r4">was</span> <span class="r2">walking</span> home, I saw an accident. <span class="pt">— when + ação longa: também correto</span></li>
+</ul>
+<p class="cond">As — igual a while, mais comum na escrita</p>
+<ul class="ex">
+<li>As <span class="r1">I</span> <span class="r4">was</span> <span class="r2">leaving</span>, it started to rain.</li>
+</ul>
+<p class="cond">A ordem das partes pode mudar — com vírgula quando when ou while vem primeiro</p>
+<ul class="ex">
+<li>When the phone rang, <span class="r1">I</span> <span class="r4">was</span> <span class="r2">taking</span> a shower.</li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">taking</span> a shower when the phone rang.</li>
+</ul>
+
+<h3>Past Continuous × Past Simple</h3>
+<table>
+<tr><th>Past Continuous</th><th>Past Simple</th></tr>
+<tr><td>When the phone rang, I was answering emails.<br><span class="pt">uma ação no meio da outra</span></td><td>When the phone rang, I answered it.<br><span class="pt">uma ação depois da outra</span></td></tr>
+<tr><td>I was reading a book last night.<br><span class="pt">em andamento; talvez sem terminar</span></td><td>I read a book last night.<br><span class="pt">li o livro inteiro</span></td></tr>
+<tr><td>It was raining when I left.<br><span class="pt">o cenário</span></td><td>It rained all day.<br><span class="pt">o fato, visto do começo ao fim</span></td></tr>
+</table>
+
+<h3>Verbos de estado</h3>
+<p class="cond">Sentimentos, opiniões, posse e conhecimento — sem -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">I</span> knew the answer. <span class="pt">— não <s>I was knowing</s></span></li>
+<li><span class="r1">She</span> wanted a new job. <span class="pt">— não <s>She was wanting</s></span></li>
+</ul>
+<p class="cond">Quando o verbo é ação, o -⁠ING volta</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r4">were</span> <span class="r2">having</span> dinner. <span class="pt">— have = comer; mas: We had a car (posse)</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">thinking</span> about you. <span class="pt">— pensar; mas: I thought it was a good idea (opinião)</span></li>
+</ul>
+
+<h3>Negativa</h3>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">wasn't / weren't</span><i>+</i><span class="r2">verbo com -⁠ING</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">wasn't</span> <span class="r2">sleeping</span>. I was reading.</li>
+<li><span class="r1">You</span> <span class="r4">weren't</span> <span class="r2">paying</span> attention.</li>
+</ul>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r4">was / were</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">verbo com -⁠ING</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r4">Were</span> <span class="r1">you</span> <span class="r2">sleeping</span>?<ul class="ex"><li>Yes, I was.</li><li>No, I wasn't.</li></ul></li>
+<li><span class="r4">Was</span> <span class="r1">it</span> <span class="r2">raining</span>?<ul class="ex"><li>Yes, it was.</li></ul></li>
+</ul>
+<p class="cond">Com palavra interrogativa</p>
+<ul class="ex">
+<li>What <span class="r4">were</span> <span class="r1">you</span> <span class="r2">doing</span> when I called?</li>
+<li>Who <span class="r4">were</span> <span class="r1">you</span> <span class="r2">talking</span> to? <span class="pt">— preposição no fim</span></li>
+</ul>
+<p class="cond">Pergunta sobre o sujeito — sem inversão</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r4">was</span> <span class="r2">driving</span>? <span class="pt">= Quem estava dirigindo?</span></li>
+</ul>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>My kids were watching TV.</td></tr>
+<tr><td>Negativa</td><td>My kids were not watching TV.<br>My kids weren't watching TV.</td></tr>
+<tr><td>Pergunta</td><td>Were my kids watching TV?</td></tr>
+<tr><td>Pergunta negativa</td><td>Were my kids not watching TV?<br>Weren't my kids watching TV?</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Formas reais de conversas, séries e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Was like — para contar o que alguém disse ou pensou</p>
+<ul class="ex">
+<li>And I was like, "No way!" <span class="pt">= E eu falei: "Não acredito!"</span></li>
+<li>She was all, "Whatever." <span class="pt">— ainda mais informal</span></li>
+</ul>
+<p class="cond">We was — dialetal</p>
+<ul class="ex">
+<li>We was talking. <span class="pt">— padrão: We were talking.</span></li>
+</ul>
+<p class="cond">I was sat, I was stood — britânico informal</p>
+<ul class="ex">
+<li>I was sat on the bus. <span class="pt">— padrão: I was sitting on the bus.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Estava" + adjetivo ou lugar é só WAS, sem -⁠ING.</b><br>✓ I was tired.<br>✓ I was at home.<br><span class="no">✗ <s>I was tiring.</s> <s>I was staying at home.</s> (= fiquei em casa)</span></li>
+<li><b>Hábito do passado não é Past Continuous.</b><br>✓ I used to play soccer every day.<br>✓ I played soccer every day.<br><span class="no">✗ <s>I was playing soccer every day.</s></span></li>
+<li><b>While vai com a ação longa.</b><br>✓ While I was cooking, the phone rang.<br><span class="no">✗ <s>While the phone rang, I was cooking.</s></span></li>
+<li><b>Verbos de estado sem -⁠ING.</b><br>✓ I didn't know her name.<br><span class="no">✗ <s>I wasn't knowing her name.</s></span></li>
+<li><b>Não esqueça o -⁠ING.</b><br>✓ I was sleeping.<br><span class="no">✗ <s>I was sleep.</s></span></li>
+<li><b>Was para I, he, she, it; were para you, we, they.</b><br>✓ We were talking.<br><span class="no">✗ <s>We was talking.</s></span></li>
+<li><b>A ação que interrompe vai no Past Simple.</b><br>✓ I was driving when you called.<br><span class="no">✗ <s>I was driving when you were calling.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Past Continuous</h2>
-    <p><b>was / were + verb + -ING</b>: Yesterday I was talking to a foreigner.</p>
-    <h3>When to use it</h3>
-    <ul>
-      <li><b>An action interrupted by another</b>: the Continuous shows the action in progress; the Past Simple, the one that interrupted it. I was cooking when the rice burned.</li>
-      <li><b>An action in progress at a past moment</b>: At eight last night, I was having dinner.</li>
-      <li><b>Two actions at the same time</b>: While I was studying, my brother was playing video games.</li>
-      <li><b>The background of a story</b>: The sun was shining and the kids were playing. Suddenly, it started to rain.</li>
-    </ul>
-    <h3>WHEN × WHILE</h3>
-    <ul>
-      <li><i>When</i> + short action: I was sleeping <b>when</b> the phone rang.</li>
-      <li><i>While</i> + long action: <b>While</b> I was sleeping, the phone rang.</li>
-    </ul>
-    <p>Compare: <i>When the phone rang, I answered it</i> (one after the other) × <i>When the phone rang, I was answering emails</i> (one in the middle of the other).</p>
-    <h3>Negatives and questions</h3>
-    <p>Like To Be in the past: I wasn't sleeping.<br>Were you working at eight?<br>What were you doing when I called? — "Were you sleeping?" — "No, I wasn't."</p>
-    <p class="note">Stative verbs take no -ING: I knew the answer (<s>I was knowing</s>). A polite use: <i>I was wondering if</i> you could help me.</p>
-    <p>According to the famous story, Archimedes was taking a bath when he understood how to measure the volume of a crown.</p>
-    <h3>One sentence in every form</h3>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>My kids were watching TV.</td></tr>
-      <tr><td>Negative</td><td>My kids were not watching TV.<br>My kids weren't watching TV.</td></tr>
-      <tr><td>Question</td><td>Were my kids watching TV?</td></tr>
-      <tr><td>Negative question</td><td>Were my kids not watching TV?<br>Weren't my kids watching TV?</td></tr>
-    </table>
-    <h3>Careful: not every "estava" is -ING</h3>
-    <p>The Portuguese imperfect (<i>estava, fazia, ia</i>) has several translations. The Past Continuous is only for an action <b>in progress</b>.</p>
-    <table>
-      <tr><th>Portuguese</th><th>English</th><th>Don't say</th></tr>
-      <tr><td>Eu estava cansado.</td><td>I was tired.</td><td><s>I was tiring</s></td></tr>
-      <tr><td>Eu estava em casa.</td><td>I was at home.</td><td><s>I was staying at home</s> (= I stayed home)</td></tr>
-      <tr><td>Eu jogava bola todo dia.</td><td>I used to play soccer every day.<br>I played soccer every day.</td><td><s>I was playing soccer every day</s></td></tr>
-      <tr><td>Eu estava jogando quando choveu.</td><td>I was playing when it rained.</td><td>—</td></tr>
-    </table>
-    <ul>
-      <li><b>A past habit is not Past Continuous</b>: use <i>used to</i>, <i>would</i> or the Past Simple.</li>
-      <li><b>WHILE goes with the long action</b>, not the short one: <b>While</b> I was cooking, the phone rang. (<s>While the phone rang</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Past Continuous</h2>
+<p class="gist">"Was doing": an action in progress at a moment in the past.<br>Often interrupted by another action in the Past Simple.</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">was, were</span><span class="r2">verb with -⁠ING</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">was / were</span><i>+</i><span class="r2">verb with -⁠ING</span><i>+</i><span>complement</span></div>
+<ul class="ex">
+<li>Yesterday <span class="r1">I</span> <span class="r4">was</span> <span class="r2">talking</span> to a foreigner.</li>
+<li><span class="r1">The kids</span> <span class="r4">were</span> <span class="r2">sleeping</span>.</li>
+</ul>
+<table>
+<tr><th>was</th><th>were</th></tr>
+<tr><td>I, he, she, it</td><td>you, we, they</td></tr>
+<tr><td><span class="r1">She</span> <span class="r4">was</span> <span class="r2">working</span>.</td><td><span class="r1">They</span> <span class="r4">were</span> <span class="r2">working</span>.</td></tr>
+</table>
+<p>The spelling of -⁠ING (<i>make → making</i>, <i>stop → stopping</i>, <i>lie → lying</i>) is the same as in the lesson Present Continuous (A1).</p>
+
+<h3>When to use it</h3>
+<p class="cond">An action in progress at a moment in the past</p>
+<ul class="ex">
+<li>At eight o'clock last night, <span class="r1">I</span> <span class="r4">was</span> <span class="r2">having</span> dinner.</li>
+<li>This time yesterday, <span class="r1">we</span> <span class="r4">were</span> <span class="r2">flying</span> to Lisbon. <span class="pt">= ontem a esta hora</span></li>
+</ul>
+<p class="cond">An action interrupted by another — the interruption goes in the Past Simple</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">cooking</span> when the rice burned.</li>
+<li><span class="r1">Archimedes</span> <span class="r4">was</span> <span class="r2">taking</span> a bath when he understood how to measure the volume of a crown. <span class="pt">— according to the famous story</span></li>
+</ul>
+<p class="cond">Two actions at the same time — both in the continuous</p>
+<ul class="ex">
+<li>While <span class="r1">I</span> <span class="r4">was</span> <span class="r2">studying</span>, <span class="r1">my brother</span> <span class="r4">was</span> <span class="r2">playing</span> video games.</li>
+</ul>
+<p class="cond">The background of a story</p>
+<ul class="ex">
+<li><span class="r1">The sun</span> <span class="r4">was</span> <span class="r2">shining</span> and <span class="r1">the kids</span> <span class="r4">were</span> <span class="r2">playing</span> in the park. Suddenly, it started to rain.</li>
+</ul>
+<p class="cond">A temporary situation at that time</p>
+<ul class="ex">
+<li>In 2019, <span class="r1">I</span> <span class="r4">was</span> <span class="r2">living</span> in Recife. <span class="pt">— for a while</span></li>
+</ul>
+<p class="cond">A situation that was changing</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">was</span> <span class="r2">getting</span> dark, so we went home. <span class="pt">= Estava escurecendo.</span></li>
+<li><span class="r1">Prices</span> <span class="r4">were</span> <span class="r2">going</span> up every month.</li>
+</ul>
+<p class="cond">With always — annoying repetition</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">was</span> always <span class="r2">complaining</span> about his job. <span class="pt">= Ele vivia reclamando.</span></li>
+</ul>
+<p class="cond">Past plans — the future seen from the past</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">meeting</span> Ana later, so I left early. <span class="pt">= Eu ia encontrar a Ana mais tarde.</span></li>
+</ul>
+<p class="cond">Polite requests and suggestions</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">wondering</span> if you could help me. <span class="pt">= Eu queria saber se você poderia me ajudar.</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">hoping</span> to talk to you. <span class="pt">= Eu esperava falar com você.</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">thinking</span> we could order pizza. <span class="pt">= Pensei que a gente podia pedir pizza.</span></li>
+</ul>
+
+<h3>When, while and as</h3>
+<p class="cond">While — with the long action in progress</p>
+<ul class="ex">
+<li>While <span class="r1">I</span> <span class="r4">was</span> <span class="r2">sleeping</span>, the phone rang.</li>
+</ul>
+<p class="cond">When — with the short action or the long one</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">sleeping</span> when the phone rang. <span class="pt">— when + short action: the most common</span></li>
+<li>When <span class="r1">I</span> <span class="r4">was</span> <span class="r2">walking</span> home, I saw an accident. <span class="pt">— when + long action: also correct</span></li>
+</ul>
+<p class="cond">As — like while, more common in writing</p>
+<ul class="ex">
+<li>As <span class="r1">I</span> <span class="r4">was</span> <span class="r2">leaving</span>, it started to rain.</li>
+</ul>
+<p class="cond">The parts can switch places — with a comma when when or while comes first</p>
+<ul class="ex">
+<li>When the phone rang, <span class="r1">I</span> <span class="r4">was</span> <span class="r2">taking</span> a shower.</li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">taking</span> a shower when the phone rang.</li>
+</ul>
+
+<h3>Past Continuous × Past Simple</h3>
+<table>
+<tr><th>Past Continuous</th><th>Past Simple</th></tr>
+<tr><td>When the phone rang, I was answering emails.<br><span class="pt">one action in the middle of the other</span></td><td>When the phone rang, I answered it.<br><span class="pt">one action after the other</span></td></tr>
+<tr><td>I was reading a book last night.<br><span class="pt">in progress; maybe not finished</span></td><td>I read a book last night.<br><span class="pt">I read the whole book</span></td></tr>
+<tr><td>It was raining when I left.<br><span class="pt">the background</span></td><td>It rained all day.<br><span class="pt">the fact, seen from start to finish</span></td></tr>
+</table>
+
+<h3>State verbs</h3>
+<p class="cond">Feelings, opinions, possession and knowledge — no -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">I</span> knew the answer. <span class="pt">— not <s>I was knowing</s></span></li>
+<li><span class="r1">She</span> wanted a new job. <span class="pt">— not <s>She was wanting</s></span></li>
+</ul>
+<p class="cond">When the verb is an action, -⁠ING comes back</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r4">were</span> <span class="r2">having</span> dinner. <span class="pt">— have = eat; but: We had a car (possession)</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">thinking</span> about you. <span class="pt">— thinking; but: I thought it was a good idea (opinion)</span></li>
+</ul>
+
+<h3>Negative</h3>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">wasn't / weren't</span><i>+</i><span class="r2">verb with -⁠ING</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">wasn't</span> <span class="r2">sleeping</span>. I was reading.</li>
+<li><span class="r1">You</span> <span class="r4">weren't</span> <span class="r2">paying</span> attention.</li>
+</ul>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r4">was / were</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">verb with -⁠ING</span><i>?</i></div>
+<p class="cond">Yes/no — with a short answer</p>
+<ul class="ex">
+<li><span class="r4">Were</span> <span class="r1">you</span> <span class="r2">sleeping</span>?<ul class="ex"><li>Yes, I was.</li><li>No, I wasn't.</li></ul></li>
+<li><span class="r4">Was</span> <span class="r1">it</span> <span class="r2">raining</span>?<ul class="ex"><li>Yes, it was.</li></ul></li>
+</ul>
+<p class="cond">With a question word</p>
+<ul class="ex">
+<li>What <span class="r4">were</span> <span class="r1">you</span> <span class="r2">doing</span> when I called?</li>
+<li>Who <span class="r4">were</span> <span class="r1">you</span> <span class="r2">talking</span> to? <span class="pt">— preposition at the end</span></li>
+</ul>
+<p class="cond">Questions about the subject — no inversion</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r4">was</span> <span class="r2">driving</span>? <span class="pt">= Quem estava dirigindo?</span></li>
+</ul>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>My kids were watching TV.</td></tr>
+<tr><td>Negative</td><td>My kids were not watching TV.<br>My kids weren't watching TV.</td></tr>
+<tr><td>Question</td><td>Were my kids watching TV?</td></tr>
+<tr><td>Negative question</td><td>Were my kids not watching TV?<br>Weren't my kids watching TV?</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>Real forms from conversations, TV shows and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Was like — to report what someone said or thought</p>
+<ul class="ex">
+<li>And I was like, "No way!" <span class="pt">= E eu falei: "Não acredito!"</span></li>
+<li>She was all, "Whatever." <span class="pt">— even more informal</span></li>
+</ul>
+<p class="cond">We was — dialect</p>
+<ul class="ex">
+<li>We was talking. <span class="pt">— standard: We were talking.</span></li>
+</ul>
+<p class="cond">I was sat, I was stood — informal British</p>
+<ul class="ex">
+<li>I was sat on the bus. <span class="pt">— standard: I was sitting on the bus.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Estava" + adjective or place is just WAS, no -⁠ING.</b><br>✓ I was tired.<br>✓ I was at home.<br><span class="no">✗ <s>I was tiring.</s> <s>I was staying at home.</s> (= fiquei em casa)</span></li>
+<li><b>Past habits are not Past Continuous.</b><br>✓ I used to play soccer every day.<br>✓ I played soccer every day.<br><span class="no">✗ <s>I was playing soccer every day.</s></span></li>
+<li><b>While goes with the long action.</b><br>✓ While I was cooking, the phone rang.<br><span class="no">✗ <s>While the phone rang, I was cooking.</s></span></li>
+<li><b>State verbs take no -⁠ING.</b><br>✓ I didn't know her name.<br><span class="no">✗ <s>I wasn't knowing her name.</s></span></li>
+<li><b>Don't forget the -⁠ING.</b><br>✓ I was sleeping.<br><span class="no">✗ <s>I was sleep.</s></span></li>
+<li><b>Was for I, he, she, it; were for you, we, they.</b><br>✓ We were talking.<br><span class="no">✗ <s>We was talking.</s></span></li>
+<li><b>The interrupting action goes in the Past Simple.</b><br>✓ I was driving when you called.<br><span class="no">✗ <s>I was driving when you were calling.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
