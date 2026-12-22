@@ -56,7 +56,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 60 | `passive-voice` — The Passive Voice | B1 | feito (51eddc5) | feito |
 | 63 | `second-conditional` — Second Conditional | B1 | feito (485ef75) | feito |
 | 67 | `relative-clauses` — Relative Clauses: Who, Which, That, Where | B1 | feito (995ead2) | feito |
-| 71 | `reported-speech` — Reported Speech | B1 | em andamento (2026-12-22 00:03 UTC) | — |
+| 71 | `reported-speech` — Reported Speech | B1 | feito (f41f57e) | feito |
 | 73 | `question-tags` — Question Tags | B1 | em andamento (2026-12-22 00:03 UTC) | — |
 | 9A | `one-ones` — One and Ones | A2 | feito (lição nova, 21/12/2026) | feito |
 | 10 | `whose` — Whose | A2 | — | — |
