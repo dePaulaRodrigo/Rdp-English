@@ -219,7 +219,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-medium","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"modal-verbs","title":"Modal Verbs: Advice and Possibility","area":"Inglês Cotidiano","icon":"🗺️","color":"#e6f1ec","level":"A2","part":7,"order":35,"tags":["modal verbs","should","may","might","must","had better","ought to","deduction","advice","planning a trip"],"kw":["As regras","Cada modal","Dedução no presente","Negativas","The rules","Each modal","Deduction in the present","Negatives"],"v":"a5aff91b","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"modal-verbs","title":"Modal Verbs: Advice and Possibility","area":"Inglês Cotidiano","icon":"🗺️","color":"#e6f1ec","level":"A2","part":7,"order":35,"tags":["modal verbs","should","may","might","must","had better","ought to","deduction","advice","planning a trip"],"kw":["Os modais","As regras dos modais","SHOULD — deveria","OUGHT TO — deveria, mais formal","HAD BETTER — é melhor, senão…","Outras formas de aconselhar","SHALL — ofertas e sugestões","MAY e MIGHT — possibilidade","MAY — permissão formal e desejo","Dedução no presente","Negativas","Perguntas","Maybe × may be","The modals","The rules of modals","SHOULD","OUGHT TO — more formal","HAD BETTER — or else…","Other ways to give advice","SHALL — offers and suggestions","MAY and MIGHT — possibility","MAY — formal permission and wishes","Deduction in the present","Negatives"],"v":"c0125113","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":10},
 {"id":"dialogue-hard","type":"gap","n":9},

@@ -5,77 +5,533 @@ addLesson({
   tags:["modal verbs","should","may","might","must","had better","ought to","deduction","advice","planning a trip"],
   explanation:{
 pt:`
-    <h2>Verbos modais</h2>
-    <p>Os modais são: can, could, must, should, may, might (e <i>shall</i>, <i>ought to</i>).</p>
-    <h3>As regras</h3>
-    <ul>
-      <li><b>Nunca mudam</b>: sem S na terceira pessoa (<s>she shoulds</s>).</li>
-      <li><b>Não usam auxiliares</b>: Should I call her? (<s>Do I should</s>)<br>You shouldn't (<s>don't should</s>).</li>
-      <li><b>Sem TO</b> antes nem depois: I must study (<s>must to study</s>). Exceção: <i>ought to</i>.</li>
-    </ul>
-    <h3>Cada modal</h3>
-    <ul>
-      <li><b>should</b> = deveria (conselho): You should read this book.<br>This shouldn't be hard. (expectativa)</li>
-      <li><b>may</b> = poder (possibilidade; permissão muito educada; desejo): My team may win.<br>May I help you?<br>May the force be with you.</li>
-      <li><b>might</b> = poder (só possibilidade): It might rain today.</li>
-      <li><b>had better</b> ('d better) = é melhor (com aviso): You'd better leave now, or you'll miss the bus.</li>
-      <li><b>ought to</b> = should, mais formal: You ought to apologize.</li>
-    </ul>
-    <p class="note"><i>Maybe</i> (talvez) é uma palavra só; <i>may be</i> é modal + verbo: Maybe she's right = She may be right.</p>
-    <h3>Dedução no presente</h3>
-    <table>
-      <tr><th>Modal</th><th>Certeza</th><th>Exemplo</th></tr>
-      <tr><td>must</td><td>quase certeza de que sim</td><td>She must be tired.</td></tr>
-      <tr><td>may<br>might<br>could</td><td>talvez</td><td>He might be at home.</td></tr>
-      <tr><td>can't</td><td>quase certeza de que não</td><td>That can't be true!</td></tr>
-    </table>
-    <p>Ação em andamento: modal + be + -ING — He must be sleeping. O oposto de <i>must</i> aqui é <i>can't</i>, não <i>mustn't</i>.</p>
-    <h3>Negativas</h3>
-    <p>can't<br>couldn't<br>mustn't<br>shouldn't<br>may not<br>might not</p>
-    <p class="note">Para oferecer ou sugerir, o inglês americano usa <i>should</i>: Should I open the window? (<i>Shall I</i> é mais britânico.)</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Depois do modal, o verbo vem sem TO</b>: You <b>should see</b> a doctor. (<s>You should to see</s>) Só OUGHT TO tem o TO.</li>
-      <li><b>"Talvez eu vá" não precisa de MAYBE + presente</b>: use <i>might</i>, ou <i>maybe</i> com o futuro: I <b>might</b> go. / <b>Maybe</b> I<b>'ll</b> go. (<s>Maybe I go</s>)</li>
-      <li><b>MAY de permissão é formal</b>: no dia a dia, peça com <i>can</i> ou <i>could</i>: <b>Can</b> I sit here?</li>
-      <li><b>MUSTN'T não é o contrário da dedução</b>: "Não pode ser ele" → It <b>can't</b> be him. (<s>It mustn't be him</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Modal Verbs: Advice and Possibility</h2>
+<p class="gist">Os modais dão o tom do verbo: conselho, permissão, possibilidade, certeza.<br>Nunca mudam e vêm sempre com o verbo na forma base.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">modal</span><span class="r2">verbo</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">modal</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<h3>Os modais</h3>
+<table>
+<tr><th>Modal</th><th>Sentido principal</th></tr>
+<tr><td><b>can</b><br><b>could</b></td><td>habilidade, permissão, pedido, possibilidade</td></tr>
+<tr><td><b>may</b><br><b>might</b></td><td>possibilidade; <i>may</i> também é permissão formal</td></tr>
+<tr><td><b>must</b></td><td>obrigação forte, dedução</td></tr>
+<tr><td><b>should</b><br><b>ought to</b></td><td>conselho, expectativa</td></tr>
+<tr><td><b>will</b><br><b>would</b></td><td>futuro, hipótese, pedido</td></tr>
+<tr><td><b>shall</b></td><td>oferta e sugestão (britânico); documentos legais</td></tr>
+</table>
+<p>Funcionam de modo parecido, mas não são modais puros: <i>have to</i>, <i>need to</i>, <i>be able to</i>, <i>had better</i>, <i>be supposed to</i>.</p>
+
+<h3>As regras dos modais</h3>
+<p class="cond">Nunca mudam — sem S na terceira pessoa</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">should</span> <span class="r2">rest</span>. <span class="pt">— <s>she shoulds</s></span></li>
+</ul>
+<p class="cond">Depois do modal, verbo na forma base, sem TO</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">should</span> <span class="r2">see</span> a doctor. <span class="pt">— <s>should to see</s>, <s>should sees</s></span></li>
+</ul>
+<p class="cond">Não usam DO — eles mesmos fazem a negativa e a pergunta</p>
+<ul class="ex">
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">call</span> her? <span class="pt">— <s>Do I should</s></span></li>
+<li><span class="r1">You</span> <span class="r4">shouldn't</span> <span class="r2">worry</span>. <span class="pt">— <s>don't should</s></span></li>
+</ul>
+<p class="cond">Dois modais não se juntam</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">might</span> be able to <span class="r2">help</span>. <span class="pt">— <s>might can</s></span></li>
+<li><span class="r1">You</span><span class="r4">'ll</span> have to <span class="r2">wait</span>. <span class="pt">— <s>will must</s></span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>Ought to</b> é o único modal com TO: <i>You ought to apologize.</i></li>
+</ol>
+
+<h3>SHOULD — deveria</h3>
+<p class="cond">Conselho e opinião</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">should</span> <span class="r2">read</span> this book.</li>
+<li><span class="r1">I</span> <span class="r4">should</span> <span class="r2">stop</span> eating sweets.</li>
+<li><span class="r1">You</span> <span class="r4">shouldn't</span> <span class="r2">drive</span> so fast.</li>
+</ul>
+<p class="cond">O certo a fazer, em geral</p>
+<ul class="ex">
+<li><span class="r1">People</span> <span class="r4">should</span> <span class="r2">recycle</span> more.</li>
+<li><span class="r1">Children</span> <span class="r4">shouldn't</span> <span class="r2">spend</span> all day on screens.</li>
+</ul>
+<p class="cond">Pedir conselho ou oferecer ajuda — Should I…?</p>
+<ul class="ex">
+<li>What <span class="r4">should</span> <span class="r1">I</span> <span class="r2">do</span>? <span class="pt">= o que eu faço?</span></li>
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">open</span> the window? <span class="pt">= quer que eu abra a janela?</span></li>
+</ul>
+<p class="cond">Expectativa — o normal, o provável</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">should</span> <span class="r2">arrive</span> at eight. <span class="pt">= ele deve chegar às oito</span></li>
+<li><span class="r1">This</span> <span class="r4">shouldn't</span> <span class="r2">be</span> hard for us.</li>
+<li><span class="r1">The package</span> <span class="r4">should</span> <span class="r2">be</span> here by now. <span class="pt">— e ainda não chegou</span></li>
+</ul>
+<p class="cond">I think you should / I don't think you should</p>
+<ul class="ex">
+<li><span class="r1">I</span> don't think <span class="r1">you</span> <span class="r4">should</span> <span class="r2">go</span>. <span class="pt">= acho que você não deveria ir</span></li>
+</ul>
+<p>Em inglês, a negação vai no <i>think</i>: <i>I don't think you should</i> é mais natural que <i>I think you shouldn't</i>.</p>
+<p class="cond">Should have + particípio — o conselho que chegou tarde</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">should have</span> <span class="r2">told</span> me. <span class="pt">= você deveria ter me contado</span></li>
+</ul>
+<p>Mais na lição Modals + Present Perfect (B2).</p>
+
+<h3>OUGHT TO — deveria, mais formal</h3>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">ought to</span> <span class="r2">apologize</span>. <span class="pt">= You should apologize.</span></li>
+<li><span class="r1">We</span> <span class="r4">ought not to</span> <span class="r2">wait</span>. <span class="pt">— negativa, rara</span></li>
+</ul>
+<p>Pronúncia: /ˈɔtə/, "óta". Na pergunta e na negativa, quase sempre se usa <i>should</i>.</p>
+
+<h3>HAD BETTER — é melhor, senão…</h3>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">leave</span> now, or you'll miss the bus.</li>
+<li><span class="r1">We</span><span class="r4">'d better not</span> <span class="r2">tell</span> Mom.</li>
+</ul>
+<p>Mais forte que <i>should</i>, com uma ameaça no ar. Mais na lição Would Rather, Prefer, Had Better (B1).</p>
+
+<h3>Outras formas de aconselhar</h3>
+<table>
+<tr><th>Forma</th><th>Tom</th></tr>
+<tr><td>You might want to check.<br>You may want to check.</td><td>muito educado, indireto</td></tr>
+<tr><td>You could try again.</td><td>sugestão, sem pressão</td></tr>
+<tr><td>You should try again.</td><td>conselho</td></tr>
+<tr><td>You'd better try again.</td><td>aviso</td></tr>
+<tr><td>You must try again.</td><td>insistência</td></tr>
+</table>
+<p class="cond">If I were you — se eu fosse você</p>
+<ul class="ex">
+<li>If I were you, <span class="r1">I</span><span class="r4">'d</span> <span class="r2">take</span> the job.</li>
+</ul>
+
+<h3>SHALL — ofertas e sugestões</h3>
+<p class="cond">Shall I…? Shall we…? — mais britânico</p>
+<ul class="ex">
+<li><span class="r4">Shall</span> <span class="r1">I</span> <span class="r2">help</span> you? <span class="pt">= quer que eu ajude?</span></li>
+<li><span class="r4">Shall</span> <span class="r1">we</span> <span class="r2">go</span>? <span class="pt">= vamos?</span></li>
+<li>Let's eat out, <span class="r4">shall</span> <span class="r1">we</span>? <span class="pt">— a question tag de <i>let's</i></span></li>
+</ul>
+<p class="cond">No inglês americano</p>
+<ul class="ex">
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">help</span> you?</li>
+<li>Do you want me to help you?</li>
+<li>Let's go.</li>
+</ul>
+<p class="cond">Documentos legais — obrigação</p>
+<ul class="ex">
+<li><span class="r1">The tenant</span> <span class="r4">shall</span> <span class="r2">pay</span> the rent by the 5th. <span class="pt">= o inquilino pagará</span></li>
+</ul>
+
+<h3>MAY e MIGHT — possibilidade</h3>
+<p class="cond">Talvez — no presente ou no futuro</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">might</span> <span class="r2">rain</span> today.</li>
+<li><span class="r1">My team</span> <span class="r4">may</span> <span class="r2">win</span> the match.</li>
+<li><span class="r1">She</span> <span class="r4">might</span> <span class="r2">be</span> at home now.</li>
+</ul>
+<p><i>May</i> e <i>might</i> têm quase o mesmo sentido. <i>May</i> é um pouco mais formal; <i>might</i> é mais comum na fala e às vezes soa menos provável.</p>
+<p class="cond">Negativa — may not, might not: talvez não</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">might not</span> <span class="r2">go</span> to the party. <span class="pt">= talvez eu não vá</span></li>
+<li><span class="r1">He</span> <span class="r4">may not</span> <span class="r2">know</span> the answer.</li>
+</ul>
+<p class="cond">Could — possibilidade também</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">could</span> <span class="r2">be</span> a virus.</li>
+</ul>
+<p>Mais na lição Could (A2).</p>
+<p class="cond">Might as well — já que…, melhor</p>
+<ul class="ex">
+<li>The bus is late. <span class="r1">We</span> <span class="r4">might as well</span> <span class="r2">walk</span>. <span class="pt">= então melhor ir a pé</span></li>
+</ul>
+
+<h3>MAY — permissão formal e desejo</h3>
+<p class="cond">Pedir permissão — muito educado</p>
+<ul class="ex">
+<li><span class="r4">May</span> <span class="r1">I</span> <span class="r2">come</span> in?</li>
+<li><span class="r4">May</span> <span class="r1">I</span> <span class="r2">help</span> you? <span class="pt">— em lojas e atendimento</span></li>
+</ul>
+<p class="cond">Dar permissão — formal</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">may</span> <span class="r2">leave</span> now.</li>
+<li><span class="r1">Students</span> <span class="r4">may not</span> <span class="r2">use</span> phones during the test. <span class="pt">— proibição em regras</span></li>
+</ul>
+<p class="cond">Desejos — no começo da frase</p>
+<ul class="ex">
+<li><span class="r4">May</span> <span class="r1">the force</span> <span class="r2">be</span> with you.</li>
+<li><span class="r4">May</span> <span class="r1">you</span> <span class="r2">have</span> a long and happy life.</li>
+</ul>
+<table>
+<tr><th>Pedido</th><th>Tom</th></tr>
+<tr><td>Can I sit here?</td><td>normal, do dia a dia</td></tr>
+<tr><td>Could I sit here?</td><td>educado</td></tr>
+<tr><td>May I sit here?</td><td>muito educado, formal</td></tr>
+</table>
+
+<h3>Dedução no presente</h3>
+<p>Os modais também dizem o quanto temos certeza de algo.</p>
+<table>
+<tr><th>Modal</th><th>Certeza</th></tr>
+<tr><td><b>must</b></td><td>quase certeza de que sim<br><span class="pt">She must be tired. She worked all night.</span></td></tr>
+<tr><td><b>should</b></td><td>provável, esperado<br><span class="pt">He should be home by now.</span></td></tr>
+<tr><td><b>may</b><br><b>might</b><br><b>could</b></td><td>talvez<br><span class="pt">He might be at home.</span></td></tr>
+<tr><td><b>can't</b><br><b>couldn't</b></td><td>quase certeza de que não<br><span class="pt">That can't be true!</span></td></tr>
+</table>
+<p class="cond">Ação em andamento — modal + be + -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">must</span> <span class="r2">be sleeping</span>.</li>
+<li><span class="r1">They</span> <span class="r4">might</span> <span class="r2">be watching</span> the game.</li>
+</ul>
+<p class="cond">O oposto de MUST, na dedução, é CAN'T</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">can't</span> <span class="r2">be</span> her. She's in Rome. <span class="pt">— <s>It mustn't be her</s></span></li>
+</ul>
+<p>Para deduzir sobre o passado (<i>She must have left</i>), veja a lição Modals + Present Perfect (B2).</p>
+
+<h3>Negativas</h3>
+<table>
+<tr><th>Afirmativa</th><th>Negativa</th></tr>
+<tr><td>can</td><td>cannot <span class="ar">→</span> can't</td></tr>
+<tr><td>could</td><td>could not <span class="ar">→</span> couldn't</td></tr>
+<tr><td>must</td><td>must not <span class="ar">→</span> mustn't</td></tr>
+<tr><td>should</td><td>should not <span class="ar">→</span> shouldn't</td></tr>
+<tr><td>may</td><td>may not</td></tr>
+<tr><td>might</td><td>might not <span class="ar">→</span> mightn't</td></tr>
+<tr><td>will</td><td>will not <span class="ar">→</span> won't</td></tr>
+<tr><td>would</td><td>would not <span class="ar">→</span> wouldn't</td></tr>
+<tr><td>shall</td><td>shall not <span class="ar">→</span> shan't</td></tr>
+</table>
+<p><i>Cannot</i> se escreve junto. <i>Mayn't</i> não se usa; <i>mightn't</i> e <i>shan't</i> são britânicos e raros nos Estados Unidos.</p>
+
+<h3>Perguntas</h3>
+<div class="formula"><span class="r4">modal</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">verbo</span><i>?</i></div>
+<ul class="ex">
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">call</span> her?<ul class="ex"><li>Yes, you should.</li><li>No, you shouldn't.</li></ul></li>
+<li><span class="r4">May</span> <span class="r1">I</span> <span class="r2">come</span> in?<ul class="ex"><li>Yes, of course.</li></ul></li>
+<li>What <span class="r4">should</span> <span class="r1">we</span> <span class="r2">do</span>?</li>
+<li><span class="r1">Who</span> <span class="r4">might</span> <span class="r2">know</span>? <span class="pt">— pergunta sobre o sujeito</span></li>
+</ul>
+<p>Na pergunta, <i>might</i> é raro e formal: em vez de <i>Might it rain?</i>, diz-se <i>Do you think it might rain?</i> ou <i>Is it going to rain?</i></p>
+
+<h3>Maybe × may be</h3>
+<ul class="ex">
+<li>Maybe she's right. <span class="pt">— <i>maybe</i>, uma palavra = talvez</span></li>
+<li>She may be right. <span class="pt">— modal + verbo = pode ser que ela esteja certa</span></li>
+</ul>
+<p>Mais na lição One Word or Two? (B2).</p>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>My sister should call the doctor.</td></tr>
+<tr><td>Negativa</td><td>My sister should not call the doctor.<br>My sister shouldn't call the doctor.</td></tr>
+<tr><td>Pergunta</td><td>Should my sister call the doctor?</td></tr>
+<tr><td>Pergunta negativa</td><td>Should my sister not call the doctor?<br>Shouldn't my sister call the doctor?</td></tr>
+<tr><td>Resposta curta</td><td>Yes, she should.<br>No, she shouldn't.</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Should of, might of — erro de escrita por should've, might've</p>
+<ul class="ex">
+<li>You should of told me. <span class="pt">— padrão: You should've told me = You should have told me.</span></li>
+</ul>
+<p class="cond">Shoulda, mighta — should have, might have na fala rápida</p>
+<ul class="ex">
+<li>I shoulda known. <span class="pt">— padrão: I should have known.</span></li>
+</ul>
+<p class="cond">You better — sem o HAD</p>
+<ul class="ex">
+<li>You better run. <span class="pt">— padrão: You'd better run.</span></li>
+</ul>
+<p class="cond">Might could, might should — dialeto do sul dos Estados Unidos</p>
+<ul class="ex">
+<li>You might should ask her. <span class="pt">— padrão: Maybe you should ask her.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Depois do modal, o verbo vem sem TO.</b><br>✓ You should see a doctor.<br><span class="no">✗ <s>You should to see a doctor.</s></span></li>
+<li><b>"Talvez eu vá": MIGHT, ou MAYBE com o futuro.</b><br>✓ I might go.<br>✓ Maybe I'll go.<br><span class="no">✗ <s>Maybe I go.</s></span></li>
+<li><b>"Não pode ser ele" é CAN'T, não MUSTN'T.</b><br>✓ It can't be him.<br><span class="no">✗ <s>It mustn't be him.</s></span></li>
+<li><b>"Ele deve estar em casa" (dedução) é MUST BE.</b><br>✓ He must be at home.<br><span class="no">✗ <s>He must to be at home.</s></span><br><span class="no">He should be at home. <span class="pt">— outro sentido: era para ele estar</span></span></li>
+<li><b>"Acho que você não deveria" nega o THINK.</b><br>✓ I don't think you should go.<br><span class="no">I think you shouldn't go. <span class="pt">— possível, mas menos natural</span></span></li>
+<li><b>Permissão no dia a dia: CAN ou COULD.</b><br>✓ Can I sit here?<br><span class="no">May I sit here? <span class="pt">— correto, mas formal</span></span></li>
+<li><b>"Talvez não" é MIGHT NOT, não CAN'T.</b><br>✓ She might not come. <span class="pt">— talvez não venha</span><br><span class="no">She can't come. <span class="pt">— não pode vir</span></span></li>
+<li><b>Dois modais não se juntam.</b><br>✓ You might have to wait.<br><span class="no">✗ <s>You might must wait.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Modal verbs</h2>
-    <p>The modals are: can, could, must, should, may, might (and <i>shall</i>, <i>ought to</i>).</p>
-    <h3>The rules</h3>
-    <ul>
-      <li><b>They never change</b>: no S in the third person (<s>she shoulds</s>).</li>
-      <li><b>No auxiliaries</b>: Should I call her? (<s>Do I should</s>)<br>You shouldn't (<s>don't should</s>).</li>
-      <li><b>No TO</b> before or after: I must study (<s>must to study</s>). Exception: <i>ought to</i>.</li>
-    </ul>
-    <h3>Each modal</h3>
-    <ul>
-      <li><b>should</b> — advice: You should read this book.<br>This shouldn't be hard. (expectation)</li>
-      <li><b>may</b> — possibility; very polite permission; wishes: My team may win.<br>May I help you?<br>May the force be with you.</li>
-      <li><b>might</b> — possibility only: It might rain today.</li>
-      <li><b>had better</b> ('d better) — strong advice with a warning: You'd better leave now, or you'll miss the bus.</li>
-      <li><b>ought to</b> — like should, more formal: You ought to apologize.</li>
-    </ul>
-    <p class="note"><i>Maybe</i> is one word (an adverb); <i>may be</i> is modal + verb: Maybe she's right = She may be right.</p>
-    <h3>Deduction in the present</h3>
-    <table>
-      <tr><th>Modal</th><th>Certainty</th><th>Example</th></tr>
-      <tr><td>must</td><td>almost sure it is true</td><td>She must be tired.</td></tr>
-      <tr><td>may<br>might<br>could</td><td>perhaps</td><td>He might be at home.</td></tr>
-      <tr><td>can't</td><td>almost sure it is not true</td><td>That can't be true!</td></tr>
-    </table>
-    <p>For an action in progress: modal + be + -ING — He must be sleeping. The opposite of <i>must</i> here is <i>can't</i>, not <i>mustn't</i>.</p>
-    <h3>Negatives</h3>
-    <p>can't<br>couldn't<br>mustn't<br>shouldn't<br>may not<br>might not</p>
-    <p class="note">To offer or suggest, American English uses <i>should</i>: Should I open the window? (<i>Shall I</i> is more British.)</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>After a modal, the verb takes no TO</b>: You <b>should see</b> a doctor. (<s>You should to see</s>) Only OUGHT TO has TO.</li>
-      <li><b>"Talvez eu vá" is not MAYBE + present</b>: use <i>might</i>, or <i>maybe</i> with the future: I <b>might</b> go. / <b>Maybe</b> I<b>'ll</b> go. (<s>Maybe I go</s>)</li>
-      <li><b>MAY for permission is formal</b>: in everyday speech, ask with <i>can</i> or <i>could</i>: <b>Can</b> I sit here?</li>
-      <li><b>MUSTN'T is not the opposite of a deduction</b>: It <b>can't</b> be him. (<s>It mustn't be him</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Modal Verbs: Advice and Possibility</h2>
+<p class="gist">Modals set the tone of the verb: advice, permission, possibility, certainty.<br>They never change and always take the base form of the verb.</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">modal</span><span class="r2">verb</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">modal</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<h3>The modals</h3>
+<table>
+<tr><th>Modal</th><th>Main meaning</th></tr>
+<tr><td><b>can</b><br><b>could</b></td><td>ability, permission, requests, possibility</td></tr>
+<tr><td><b>may</b><br><b>might</b></td><td>possibility; <i>may</i> is also formal permission</td></tr>
+<tr><td><b>must</b></td><td>strong obligation, deduction</td></tr>
+<tr><td><b>should</b><br><b>ought to</b></td><td>advice, expectation</td></tr>
+<tr><td><b>will</b><br><b>would</b></td><td>future, hypothesis, requests</td></tr>
+<tr><td><b>shall</b></td><td>offers and suggestions (British); legal documents</td></tr>
+</table>
+<p>These work in a similar way but are not true modals: <i>have to</i>, <i>need to</i>, <i>be able to</i>, <i>had better</i>, <i>be supposed to</i>.</p>
+
+<h3>The rules of modals</h3>
+<p class="cond">They never change — no S in the third person</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">should</span> <span class="r2">rest</span>. <span class="pt">— <s>she shoulds</s></span></li>
+</ul>
+<p class="cond">After the modal, the base form of the verb, no TO</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">should</span> <span class="r2">see</span> a doctor. <span class="pt">— <s>should to see</s>, <s>should sees</s></span></li>
+</ul>
+<p class="cond">No DO — modals make their own negatives and questions</p>
+<ul class="ex">
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">call</span> her? <span class="pt">— <s>Do I should</s></span></li>
+<li><span class="r1">You</span> <span class="r4">shouldn't</span> <span class="r2">worry</span>. <span class="pt">— <s>don't should</s></span></li>
+</ul>
+<p class="cond">Two modals don't go together</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">might</span> be able to <span class="r2">help</span>. <span class="pt">— <s>might can</s></span></li>
+<li><span class="r1">You</span><span class="r4">'ll</span> have to <span class="r2">wait</span>. <span class="pt">— <s>will must</s></span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>Ought to</b> is the only modal with TO: <i>You ought to apologize.</i></li>
+</ol>
+
+<h3>SHOULD</h3>
+<p class="cond">Advice and opinion</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">should</span> <span class="r2">read</span> this book.</li>
+<li><span class="r1">I</span> <span class="r4">should</span> <span class="r2">stop</span> eating sweets.</li>
+<li><span class="r1">You</span> <span class="r4">shouldn't</span> <span class="r2">drive</span> so fast.</li>
+</ul>
+<p class="cond">The right thing to do, in general</p>
+<ul class="ex">
+<li><span class="r1">People</span> <span class="r4">should</span> <span class="r2">recycle</span> more.</li>
+<li><span class="r1">Children</span> <span class="r4">shouldn't</span> <span class="r2">spend</span> all day on screens.</li>
+</ul>
+<p class="cond">Asking for advice or offering help — Should I…?</p>
+<ul class="ex">
+<li>What <span class="r4">should</span> <span class="r1">I</span> <span class="r2">do</span>?</li>
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">open</span> the window? <span class="pt">= Do you want me to open the window?</span></li>
+</ul>
+<p class="cond">Expectation — what is normal or likely</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">should</span> <span class="r2">arrive</span> at eight.</li>
+<li><span class="r1">This</span> <span class="r4">shouldn't</span> <span class="r2">be</span> hard for us.</li>
+<li><span class="r1">The package</span> <span class="r4">should</span> <span class="r2">be</span> here by now. <span class="pt">— and it hasn't arrived</span></li>
+</ul>
+<p class="cond">I think you should / I don't think you should</p>
+<ul class="ex">
+<li><span class="r1">I</span> don't think <span class="r1">you</span> <span class="r4">should</span> <span class="r2">go</span>.</li>
+</ul>
+<p>In English, the negative goes on <i>think</i>: <i>I don't think you should</i> is more natural than <i>I think you shouldn't</i>.</p>
+<p class="cond">Should have + past participle — advice that came too late</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">should have</span> <span class="r2">told</span> me.</li>
+</ul>
+<p>More in the lesson Modals + Present Perfect (B2).</p>
+
+<h3>OUGHT TO — more formal</h3>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">ought to</span> <span class="r2">apologize</span>. <span class="pt">= You should apologize.</span></li>
+<li><span class="r1">We</span> <span class="r4">ought not to</span> <span class="r2">wait</span>. <span class="pt">— negative, rare</span></li>
+</ul>
+<p>Pronunciation: /ˈɔtə/. In questions and negatives, people almost always use <i>should</i>.</p>
+
+<h3>HAD BETTER — or else…</h3>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'d better</span> <span class="r2">leave</span> now, or you'll miss the bus.</li>
+<li><span class="r1">We</span><span class="r4">'d better not</span> <span class="r2">tell</span> Mom.</li>
+</ul>
+<p>Stronger than <i>should</i>, with a threat in the air. More in the lesson Would Rather, Prefer, Had Better (B1).</p>
+
+<h3>Other ways to give advice</h3>
+<table>
+<tr><th>Form</th><th>Tone</th></tr>
+<tr><td>You might want to check.<br>You may want to check.</td><td>very polite, indirect</td></tr>
+<tr><td>You could try again.</td><td>suggestion, no pressure</td></tr>
+<tr><td>You should try again.</td><td>advice</td></tr>
+<tr><td>You'd better try again.</td><td>warning</td></tr>
+<tr><td>You must try again.</td><td>insistence</td></tr>
+</table>
+<p class="cond">If I were you</p>
+<ul class="ex">
+<li>If I were you, <span class="r1">I</span><span class="r4">'d</span> <span class="r2">take</span> the job.</li>
+</ul>
+
+<h3>SHALL — offers and suggestions</h3>
+<p class="cond">Shall I…? Shall we…? — more British</p>
+<ul class="ex">
+<li><span class="r4">Shall</span> <span class="r1">I</span> <span class="r2">help</span> you?</li>
+<li><span class="r4">Shall</span> <span class="r1">we</span> <span class="r2">go</span>?</li>
+<li>Let's eat out, <span class="r4">shall</span> <span class="r1">we</span>? <span class="pt">— the question tag for <i>let's</i></span></li>
+</ul>
+<p class="cond">In American English</p>
+<ul class="ex">
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">help</span> you?</li>
+<li>Do you want me to help you?</li>
+<li>Let's go.</li>
+</ul>
+<p class="cond">Legal documents — obligation</p>
+<ul class="ex">
+<li><span class="r1">The tenant</span> <span class="r4">shall</span> <span class="r2">pay</span> the rent by the 5th.</li>
+</ul>
+
+<h3>MAY and MIGHT — possibility</h3>
+<p class="cond">Maybe — in the present or the future</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">might</span> <span class="r2">rain</span> today.</li>
+<li><span class="r1">My team</span> <span class="r4">may</span> <span class="r2">win</span> the match.</li>
+<li><span class="r1">She</span> <span class="r4">might</span> <span class="r2">be</span> at home now.</li>
+</ul>
+<p><i>May</i> and <i>might</i> mean almost the same. <i>May</i> is a little more formal; <i>might</i> is more common in speech and sometimes sounds less likely.</p>
+<p class="cond">Negative — may not, might not: maybe not</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">might not</span> <span class="r2">go</span> to the party.</li>
+<li><span class="r1">He</span> <span class="r4">may not</span> <span class="r2">know</span> the answer.</li>
+</ul>
+<p class="cond">Could — possibility too</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">could</span> <span class="r2">be</span> a virus.</li>
+</ul>
+<p>More in the lesson Could (A2).</p>
+<p class="cond">Might as well — there's no better option</p>
+<ul class="ex">
+<li>The bus is late. <span class="r1">We</span> <span class="r4">might as well</span> <span class="r2">walk</span>.</li>
+</ul>
+
+<h3>MAY — formal permission and wishes</h3>
+<p class="cond">Asking for permission — very polite</p>
+<ul class="ex">
+<li><span class="r4">May</span> <span class="r1">I</span> <span class="r2">come</span> in?</li>
+<li><span class="r4">May</span> <span class="r1">I</span> <span class="r2">help</span> you? <span class="pt">— in stores and customer service</span></li>
+</ul>
+<p class="cond">Giving permission — formal</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">may</span> <span class="r2">leave</span> now.</li>
+<li><span class="r1">Students</span> <span class="r4">may not</span> <span class="r2">use</span> phones during the test. <span class="pt">— prohibition in rules</span></li>
+</ul>
+<p class="cond">Wishes — at the beginning of the sentence</p>
+<ul class="ex">
+<li><span class="r4">May</span> <span class="r1">the force</span> <span class="r2">be</span> with you.</li>
+<li><span class="r4">May</span> <span class="r1">you</span> <span class="r2">have</span> a long and happy life.</li>
+</ul>
+<table>
+<tr><th>Request</th><th>Tone</th></tr>
+<tr><td>Can I sit here?</td><td>normal, everyday</td></tr>
+<tr><td>Could I sit here?</td><td>polite</td></tr>
+<tr><td>May I sit here?</td><td>very polite, formal</td></tr>
+</table>
+
+<h3>Deduction in the present</h3>
+<p>Modals also say how sure we are about something.</p>
+<table>
+<tr><th>Modal</th><th>Certainty</th></tr>
+<tr><td><b>must</b></td><td>almost sure it's true<br><span class="pt">She must be tired. She worked all night.</span></td></tr>
+<tr><td><b>should</b></td><td>likely, expected<br><span class="pt">He should be home by now.</span></td></tr>
+<tr><td><b>may</b><br><b>might</b><br><b>could</b></td><td>maybe<br><span class="pt">He might be at home.</span></td></tr>
+<tr><td><b>can't</b><br><b>couldn't</b></td><td>almost sure it's not true<br><span class="pt">That can't be true!</span></td></tr>
+</table>
+<p class="cond">An action in progress — modal + be + -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">must</span> <span class="r2">be sleeping</span>.</li>
+<li><span class="r1">They</span> <span class="r4">might</span> <span class="r2">be watching</span> the game.</li>
+</ul>
+<p class="cond">In deduction, the opposite of MUST is CAN'T</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">can't</span> <span class="r2">be</span> her. She's in Rome. <span class="pt">— <s>It mustn't be her</s></span></li>
+</ul>
+<p>For deductions about the past (<i>She must have left</i>), see the lesson Modals + Present Perfect (B2).</p>
+
+<h3>Negatives</h3>
+<table>
+<tr><th>Affirmative</th><th>Negative</th></tr>
+<tr><td>can</td><td>cannot <span class="ar">→</span> can't</td></tr>
+<tr><td>could</td><td>could not <span class="ar">→</span> couldn't</td></tr>
+<tr><td>must</td><td>must not <span class="ar">→</span> mustn't</td></tr>
+<tr><td>should</td><td>should not <span class="ar">→</span> shouldn't</td></tr>
+<tr><td>may</td><td>may not</td></tr>
+<tr><td>might</td><td>might not <span class="ar">→</span> mightn't</td></tr>
+<tr><td>will</td><td>will not <span class="ar">→</span> won't</td></tr>
+<tr><td>would</td><td>would not <span class="ar">→</span> wouldn't</td></tr>
+<tr><td>shall</td><td>shall not <span class="ar">→</span> shan't</td></tr>
+</table>
+<p><i>Cannot</i> is one word. <i>Mayn't</i> is not used; <i>mightn't</i> and <i>shan't</i> are British and rare in the US.</p>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r4">modal</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">verb</span><i>?</i></div>
+<ul class="ex">
+<li><span class="r4">Should</span> <span class="r1">I</span> <span class="r2">call</span> her?<ul class="ex"><li>Yes, you should.</li><li>No, you shouldn't.</li></ul></li>
+<li><span class="r4">May</span> <span class="r1">I</span> <span class="r2">come</span> in?<ul class="ex"><li>Yes, of course.</li></ul></li>
+<li>What <span class="r4">should</span> <span class="r1">we</span> <span class="r2">do</span>?</li>
+<li><span class="r1">Who</span> <span class="r4">might</span> <span class="r2">know</span>? <span class="pt">— a question about the subject</span></li>
+</ul>
+<p>In questions, <i>might</i> is rare and formal: instead of <i>Might it rain?</i>, people say <i>Do you think it might rain?</i> or <i>Is it going to rain?</i></p>
+
+<h3>Maybe × may be</h3>
+<ul class="ex">
+<li>Maybe she's right. <span class="pt">— <i>maybe</i>, one word, is an adverb</span></li>
+<li>She may be right. <span class="pt">— modal + verb</span></li>
+</ul>
+<p>More in the lesson One Word or Two? (B2).</p>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>My sister should call the doctor.</td></tr>
+<tr><td>Negative</td><td>My sister should not call the doctor.<br>My sister shouldn't call the doctor.</td></tr>
+<tr><td>Question</td><td>Should my sister call the doctor?</td></tr>
+<tr><td>Negative question</td><td>Should my sister not call the doctor?<br>Shouldn't my sister call the doctor?</td></tr>
+<tr><td>Short answer</td><td>Yes, she should.<br>No, she shouldn't.</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Should of, might of — spelling mistakes for should've, might've</p>
+<ul class="ex">
+<li>You should of told me. <span class="pt">— standard: You should've told me = You should have told me.</span></li>
+</ul>
+<p class="cond">Shoulda, mighta — should have, might have in fast speech</p>
+<ul class="ex">
+<li>I shoulda known. <span class="pt">— standard: I should have known.</span></li>
+</ul>
+<p class="cond">You better — without HAD</p>
+<ul class="ex">
+<li>You better run. <span class="pt">— standard: You'd better run.</span></li>
+</ul>
+<p class="cond">Might could, might should — a Southern US dialect</p>
+<ul class="ex">
+<li>You might should ask her. <span class="pt">— standard: Maybe you should ask her.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>After a modal, the verb has no TO.</b><br>✓ You should see a doctor.<br><span class="no">✗ <s>You should to see a doctor.</s></span></li>
+<li><b>"Maybe I'll go": MIGHT, or MAYBE with the future.</b><br>✓ I might go.<br>✓ Maybe I'll go.<br><span class="no">✗ <s>Maybe I go.</s></span></li>
+<li><b>"It's impossible that it's him" is CAN'T, not MUSTN'T.</b><br>✓ It can't be him.<br><span class="no">✗ <s>It mustn't be him.</s></span></li>
+<li><b>A deduction about now is MUST BE.</b><br>✓ He must be at home.<br><span class="no">✗ <s>He must to be at home.</s></span><br><span class="no">He should be at home. <span class="pt">— another meaning: he's expected to be</span></span></li>
+<li><b>"I think you shouldn't": negate THINK.</b><br>✓ I don't think you should go.<br><span class="no">I think you shouldn't go. <span class="pt">— possible, but less natural</span></span></li>
+<li><b>Everyday permission: CAN or COULD.</b><br>✓ Can I sit here?<br><span class="no">May I sit here? <span class="pt">— correct, but formal</span></span></li>
+<li><b>"Maybe not" is MIGHT NOT, not CAN'T.</b><br>✓ She might not come. <span class="pt">— maybe she won't come</span><br><span class="no">She can't come. <span class="pt">— she isn't able to come</span></span></li>
+<li><b>Two modals don't go together.</b><br>✓ You might have to wait.<br><span class="no">✗ <s>You might must wait.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
