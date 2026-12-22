@@ -5,91 +5,477 @@ addLesson({
   tags:["have","take","have someone over","it takes","meals","guests","restaurant"],
   explanation:{
 pt:`
-    <h2>Expressões com HAVE</h2>
-    <h3>Posse — "ter"</h3>
-    <ul>
-      <li>I have a problem.<br>They have two dogs.</li>
-      <li>Características e relações: She has blue eyes.<br>He has two sisters.</li>
-      <li>Sintomas: I have a headache.<br>She has a cold.</li>
-      <li>Nesse sentido, não vai para o -ING: I have a car (<s>I'm having a car</s>).</li>
-    </ul>
-    <h3>Consumir — comer ou beber</h3>
-    <ul>
-      <li>have breakfast<br>lunch<br>dinner<br>a snack<br>a drink<br>coffee</li>
-      <li>No restaurante: "What are you having?" — "I'll have the fish."</li>
-      <li>Nesse sentido, vai para o -ING: We're having dinner.</li>
-    </ul>
-    <h3>Experiências e eventos</h3>
-    <p>have fun<br>have a good time<br>have a party<br>have a meeting<br>have a baby<br>have an argument<br>Have a nice day!<br>Have a seat.</p>
-    <h3>Receber visitas — HAVE SOMEONE OVER</h3>
-    <p>I had my friends over last week.<br>Do you like to have people over?</p>
-    <p class="note">Pagar alguém para fazer algo (I had my hair cut) é o causativo (lição Causative: Have / Get Something Done, B2).</p>
-    <h2>Expressões com TAKE</h2>
-    <ul>
-      <li><b>Levar alguém a um lugar</b>: take someone to somewhere — Can you take me to the airport?</li>
-      <li><b>O tempo que algo leva</b>: it takes (+ pessoa) + tempo + to — It takes me twenty minutes to get to the gym. (<s>I take twenty minutes</s>)<br>How long does it take?</li>
-      <li>take the bus<br>take a taxi<br>take a photo<br>take a test<br>take medicine<br>take care</li>
-    </ul>
-    <p class="note">No inglês americano, algumas ações usam TAKE onde o britânico usa HAVE: <b>take</b> a shower<br><b>take</b> a nap<br><b>take</b> a break<br><b>take</b> a look.</p>
-    <p>It takes about eight minutes for sunlight to reach the Earth.</p>
-    <h3>Cuidado: o nosso "tomar"</h3>
-    <p>O português usa <i>tomar</i> para tudo; o inglês divide entre HAVE (comer e beber) e TAKE (ações e remédios):</p>
-    <table>
-      <tr><th>Português</th><th>Inglês</th><th>Não diga</th></tr>
-      <tr><td>tomar café da manhã</td><td>have breakfast</td><td><s>take breakfast</s></td></tr>
-      <tr><td>tomar um café, uma cerveja</td><td>have a coffee, a beer</td><td><s>take a coffee</s></td></tr>
-      <tr><td>tomar banho</td><td>take a shower</td><td><s>take a bath</s> (= banho de banheira)</td></tr>
-      <tr><td>tomar remédio</td><td>take medicine</td><td><s>drink medicine</s></td></tr>
-      <tr><td>tomar sol</td><td>sunbathe, get some sun</td><td><s>take sun</s></td></tr>
-      <tr><td>tomar uma decisão</td><td>make a decision</td><td><s>take a decision</s> (britânico)</td></tr>
-    </table>
-    <ul>
-      <li><b>HAVE de posse não vai para o -ING</b>; HAVE de comer, sim: I <b>have</b> a car. We<b>'re having</b> lunch. (<s>I'm having a car</s>)</li>
-      <li><b>"Eu levo" + tempo é IT TAKES ME</b>: <b>It takes me</b> an hour to get to work. (<s>I take an hour</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Expressions with HAVE and TAKE</h2>
+<p class="gist"><b>Have</b> = ter, comer, beber, viver uma experiência.<br><b>Take</b> = levar, pegar, tomar (remédio, banho, transporte), demorar.</p>
+<div class="legend"><span class="r3">have</span><span class="r2">take</span><span class="r1">pessoa</span></div>
+<p>O português usa "tomar" para quase tudo. O inglês divide: comer e beber com <i>have</i>; remédio, banho e transporte com <i>take</i>.</p>
+<table>
+<tr><th>Verbo</th><th>Passado</th><th>Particípio</th></tr>
+<tr><td><span class="r3">have</span>, <span class="r3">has</span></td><td><span class="r3">had</span></td><td><span class="r3">had</span></td></tr>
+<tr><td><span class="r2">take</span>, <span class="r2">takes</span></td><td><span class="r2">took</span></td><td><span class="r2">taken</span></td></tr>
+</table>
+
+<h3>HAVE: posse — "ter"</h3>
+<p class="cond">Coisas, características e relações</p>
+<ul class="ex">
+<li>They <span class="r3">have</span> two dogs.</li>
+<li>She <span class="r3">has</span> blue eyes.</li>
+<li>He <span class="r3">has</span> two sisters.</li>
+</ul>
+<p class="cond">Doenças e sintomas</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> a headache. <span class="pt">= Estou com dor de cabeça.</span></li>
+<li>She <span class="r3">has</span> a cold. <span class="pt">= Ela está resfriada.</span></li>
+<li>He <span class="r3">has</span> a fever. <span class="pt">= Ele está com febre.</span></li>
+</ul>
+<p class="cond">Ideias, dúvidas, problemas e tempo</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> a question.</li>
+<li>We <span class="r3">have</span> a problem.</li>
+<li>Do you <span class="r3">have</span> time? <span class="pt">= Você tem tempo?</span></li>
+<li>I <span class="r3">have</span> an idea!</li>
+</ul>
+<p class="cond">Nesse sentido, sem -⁠ING</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> a car. <span class="pt">— não <s>I'm having a car</s></span></li>
+</ul>
+<p>Na pergunta e na negativa, use DO: <i>Do you have a pen?</i>, <i>I don't have a car</i>. A forma <i>have got</i> é estudada na lição Have × Have Got (A2).</p>
+
+<h3>HAVE: comer e beber</h3>
+<p class="cond">Refeições — sem artigo</p>
+<ul class="ex">
+<li><span class="r3">have</span> breakfast <span class="pt">= tomar café da manhã</span></li>
+<li><span class="r3">have</span> lunch <span class="pt">= almoçar</span></li>
+<li><span class="r3">have</span> dinner <span class="pt">= jantar</span></li>
+<li><span class="r3">have</span> a snack <span class="pt">= fazer um lanche</span></li>
+</ul>
+<p class="cond">Comidas e bebidas</p>
+<ul class="ex">
+<li>I <span class="r3">had</span> coffee this morning.</li>
+<li>Let's <span class="r3">have</span> a drink after work.</li>
+<li>When was the last time you <span class="r3">had</span> alcohol?</li>
+</ul>
+<p class="cond">No restaurante — I'll have…</p>
+<ul class="ex">
+<li>What are you <span class="r3">having</span>? <span class="pt">= O que você vai pedir?</span><ul class="ex"><li>I'll <span class="r3">have</span> the fish. <span class="pt">= Vou querer o peixe.</span></li></ul></li>
+</ul>
+<p class="cond">Nesse sentido, com -⁠ING normalmente</p>
+<ul class="ex">
+<li>We're <span class="r3">having</span> dinner. Can I call you back?</li>
+</ul>
+
+<h3>HAVE: experiências e eventos</h3>
+<p class="cond">Diversão e momentos</p>
+<ul class="ex">
+<li><span class="r3">have</span> fun <span class="pt">= divertir-se</span></li>
+<li><span class="r3">have</span> a good time <span class="pt">= divertir-se, passar bem</span></li>
+<li><span class="r3">have</span> a great weekend <span class="pt">= ter um ótimo fim de semana</span></li>
+</ul>
+<p class="cond">Eventos</p>
+<ul class="ex">
+<li><span class="r3">have</span> a party <span class="pt">= dar uma festa</span></li>
+<li><span class="r3">have</span> a meeting <span class="pt">= ter uma reunião</span></li>
+<li><span class="r3">have</span> a class <span class="pt">= ter aula</span></li>
+<li><span class="r3">have</span> a baby <span class="pt">= ter um bebê</span></li>
+</ul>
+<p class="cond">Conversas e conflitos</p>
+<ul class="ex">
+<li><span class="r3">have</span> a conversation, <span class="r3">have</span> a chat <span class="pt">= conversar, bater papo</span></li>
+<li><span class="r3">have</span> an argument <span class="pt">= discutir, brigar</span></li>
+<li><span class="r3">have</span> a word with someone <span class="pt">= dar uma palavrinha com alguém</span></li>
+</ul>
+<p class="cond">Coisas que acontecem com a gente</p>
+<ul class="ex">
+<li><span class="r3">have</span> a dream <span class="pt">= ter um sonho</span></li>
+<li><span class="r3">have</span> an accident <span class="pt">= sofrer um acidente</span></li>
+<li><span class="r3">have</span> surgery <span class="pt">= fazer uma cirurgia</span></li>
+<li><span class="r3">have</span> trouble + -⁠ING <span class="pt">= ter dificuldade em</span><ul class="ex"><li>I <span class="r3">have</span> trouble sleeping.</li></ul></li>
+</ul>
+<p class="cond">Fórmulas de cortesia</p>
+<ul class="ex">
+<li><span class="r3">Have</span> a nice day! <span class="pt">= Tenha um bom dia!</span></li>
+<li><span class="r3">Have</span> a seat. <span class="pt">= Sente-se.</span></li>
+<li><span class="r3">Have</span> a good one! <span class="pt">= Tchau, tenha um bom dia! (informal)</span></li>
+</ul>
+
+<h3>HAVE someone over: receber visitas</h3>
+<ul class="ex">
+<li>I <span class="r3">had</span> <span class="r1">my friends</span> over last week. <span class="pt">= Recebi meus amigos em casa.</span></li>
+<li>Do you like to <span class="r3">have</span> <span class="r1">people</span> over?</li>
+<li>We're <span class="r3">having</span> <span class="r1">friends</span> over tonight.</li>
+</ul>
+
+<h3>Outros usos de HAVE, em outras lições</h3>
+<p class="cond">Pagar alguém para fazer algo — o causativo</p>
+<ul class="ex">
+<li>I <span class="r3">had</span> my hair cut yesterday. <span class="pt">= Cortei o cabelo (no salão).</span></li>
+<li>I <span class="r3">had</span> my house painted recently.</li>
+<li>Will you assemble the furniture, or will you <span class="r3">have</span> it assembled?</li>
+</ul>
+<p>Veja a lição Causative: Have / Get Something Done (B2).</p>
+<p class="cond">Obrigação — have to</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> to work tomorrow. <span class="pt">= Tenho que trabalhar amanhã.</span></li>
+</ul>
+<p>Veja a lição Have To, Need, Must (A2).</p>
+
+<h3>TAKE: levar alguém ou algo a um lugar</h3>
+<div class="formula"><span class="r2">take</span><i>+</i><span class="r1">pessoa / coisa</span><i>+</i><span>to + lugar</span></div>
+<ul class="ex">
+<li>I <span class="r2">took</span> <span class="r1">my mother</span> to the mall.</li>
+<li>Dad, can you <span class="r2">take</span> <span class="r1">me</span> to the airport?</li>
+<li>Don't forget to <span class="r2">take</span> <span class="r1">an umbrella</span>.</li>
+</ul>
+<p class="cond">Take × bring — levar para lá, trazer para cá</p>
+<ul class="ex">
+<li><span class="r2">Take</span> this to the office, please. <span class="pt">= Leve isto ao escritório.</span></li>
+<li>Bring your laptop tomorrow. <span class="pt">= Traga o seu notebook amanhã (para cá, onde eu estou).</span></li>
+</ul>
+
+<h3>TAKE: o tempo que algo leva</h3>
+<div class="formula"><span>it</span><i>+</i><span class="r2">takes</span><i>+</i><span class="r1">(pessoa)</span><i>+</i><span>tempo</span><i>+</i><span>to + verbo</span></div>
+<ul class="ex">
+<li>It <span class="r2">takes</span> <span class="r1">me</span> twenty minutes to get to the gym. <span class="pt">= Eu levo vinte minutos para chegar à academia.</span></li>
+<li>It <span class="r2">takes</span> about eight minutes for sunlight to reach the Earth.</li>
+<li>How long does it <span class="r2">take</span> to get to the airport? <span class="pt">= Quanto tempo leva até o aeroporto?</span></li>
+</ul>
+<p class="cond">A coisa como sujeito</p>
+<ul class="ex">
+<li>My lessons <span class="r2">take</span> one hour. <span class="pt">= Minhas aulas duram uma hora.</span></li>
+<li>The trip <span class="r2">took</span> forever. <span class="pt">= A viagem demorou uma eternidade.</span></li>
+</ul>
+<p class="cond">A pessoa como sujeito — também correto, menos comum</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r2">took</span> three years to write the book.</li>
+</ul>
+<p>Para rotinas, o mais natural é <i>It takes me…</i>.</p>
+
+<h3>TAKE: "tomar" e "pegar"</h3>
+<p class="cond">Transporte — pegar</p>
+<ul class="ex">
+<li><span class="r2">take</span> the bus, <span class="r2">take</span> the subway, <span class="r2">take</span> a taxi</li>
+<li><span class="r2">take</span> a flight, <span class="r2">take</span> the 8 o'clock train</li>
+</ul>
+<p class="cond">Remédio — tomar</p>
+<ul class="ex">
+<li><span class="r2">take</span> medicine, <span class="r2">take</span> a pill, <span class="r2">take</span> vitamins</li>
+<li>Do you <span class="r2">take</span> sugar in your coffee? <span class="pt">= Você põe açúcar no café?</span></li>
+</ul>
+<p class="cond">Ações do dia a dia</p>
+<ul class="ex">
+<li><span class="r2">take</span> a shower <span class="pt">= tomar banho (de chuveiro)</span></li>
+<li><span class="r2">take</span> a bath <span class="pt">= tomar banho de banheira</span></li>
+<li><span class="r2">take</span> a nap <span class="pt">= tirar um cochilo</span></li>
+<li><span class="r2">take</span> a break <span class="pt">= fazer uma pausa</span></li>
+<li><span class="r2">take</span> a walk <span class="pt">= dar uma caminhada</span></li>
+<li><span class="r2">take</span> a look <span class="pt">= dar uma olhada</span></li>
+<li><span class="r2">take</span> a trip, <span class="r2">take</span> a vacation <span class="pt">= fazer uma viagem, tirar férias</span></li>
+</ul>
+<p class="cond">Estudos e registros</p>
+<ul class="ex">
+<li><span class="r2">take</span> a test, <span class="r2">take</span> an exam <span class="pt">= fazer uma prova</span></li>
+<li><span class="r2">take</span> a course, <span class="r2">take</span> a class <span class="pt">= fazer um curso, assistir a uma aula (como aluno)</span></li>
+<li><span class="r2">take</span> notes <span class="pt">= tomar notas</span></li>
+<li><span class="r2">take</span> a photo, <span class="r2">take</span> a picture <span class="pt">= tirar uma foto</span></li>
+</ul>
+<p class="cond">Expressões fixas</p>
+<ul class="ex">
+<li><span class="r2">take</span> care <span class="pt">= cuidar-se; tchau, se cuida</span></li>
+<li><span class="r2">take</span> care of <span class="pt">= cuidar de</span><ul class="ex"><li>Who <span class="r2">takes</span> care of your kids?</li></ul></li>
+<li><span class="r2">take</span> place <span class="pt">= acontecer, realizar-se (evento)</span></li>
+<li><span class="r2">take</span> part in <span class="pt">= participar de</span></li>
+<li><span class="r2">take</span> turns <span class="pt">= revezar-se</span></li>
+<li><span class="r2">Take</span> your time. <span class="pt">= Sem pressa.</span></li>
+<li><span class="r2">Take</span> it easy. <span class="pt">= Calma. Vá com calma.</span></li>
+<li><span class="r2">take</span> a seat <span class="pt">= sentar-se</span></li>
+</ul>
+<p class="cond">Aceitar e usar</p>
+<ul class="ex">
+<li>Do you <span class="r2">take</span> credit cards? <span class="pt">= Vocês aceitam cartão de crédito?</span></li>
+<li>What size do you <span class="r2">take</span>? <span class="pt">= Que número você usa?</span></li>
+</ul>
+
+<h3>Inglês americano × britânico</h3>
+<p>Para várias ações, o americano prefere <i>take</i>; o britânico usa as duas formas, muitas vezes <i>have</i>.</p>
+<table>
+<tr><th>Americano</th><th>Britânico</th></tr>
+<tr><td><span class="r2">take</span> a shower</td><td><span class="r3">have</span> a shower</td></tr>
+<tr><td><span class="r2">take</span> a bath</td><td><span class="r3">have</span> a bath</td></tr>
+<tr><td><span class="r2">take</span> a break</td><td><span class="r3">have</span> a break</td></tr>
+<tr><td><span class="r2">take</span> a look</td><td><span class="r3">have</span> a look</td></tr>
+<tr><td><span class="r2">take</span> a vacation</td><td><span class="r2">take</span> a holiday<br><span class="r3">have</span> a holiday</td></tr>
+<tr><td>make a decision</td><td>make a decision<br><span class="r2">take</span> a decision</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Formas reais de música, filme e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Got no lugar de have</p>
+<ul class="ex">
+<li>I got two kids. <span class="pt">— padrão: I have two kids. / I've got two kids.</span></li>
+</ul>
+<p class="cond">Pronome extra depois de have — dialetal, sul dos EUA</p>
+<ul class="ex">
+<li>We had us a good time. <span class="pt">— padrão: We had a good time.</span></li>
+</ul>
+<p class="cond">Abreviações</p>
+<ul class="ex">
+<li>Take a pic! <span class="pt">— pic = picture</span></li>
+<li>TC! <span class="pt">— em mensagens: take care</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Tomar" café, cerveja, café da manhã é HAVE.</b><br>✓ I had breakfast at seven.<br>✓ Let's have a beer.<br><span class="no">✗ <s>I took breakfast at seven.</s> <s>Let's take a beer.</s></span></li>
+<li><b>Remédio é TAKE, não drink.</b><br>✓ Take this medicine twice a day.<br><span class="no">✗ <s>Drink this medicine twice a day.</s></span></li>
+<li><b>"Tomar banho" é take a shower; "tomar sol", sunbathe.</b><br>✓ I take a shower every morning.<br>✓ We sunbathed on the beach.<br><span class="no">✗ <s>We took sun on the beach.</s></span></li>
+<li><b>"Tem" de existência é THERE IS, não have.</b><br>✓ There's a market near here.<br><span class="no">✗ <s>Have a market near here.</s></span></li>
+<li><b>Idade e sensações usam BE.</b><br>✓ I'm twenty.<br>✓ I'm hungry.<br><span class="no">✗ <s>I have twenty years.</s> <s>I have hunger.</s></span></li>
+<li><b>"Demorar" é TAKE, não delay.</b><br>✓ It takes twenty minutes.<br><span class="no">✗ <s>It delays twenty minutes.</s></span></li>
+<li><b>No it takes, a pessoa vem sem preposição.</b><br>✓ It takes me an hour to get to work.<br><span class="no">✗ <s>It takes to me an hour.</s></span></li>
+<li><b>HAVE de posse não vai para o -⁠ING; HAVE de comer, sim.</b><br>✓ I have a car.<br>✓ We're having lunch.<br><span class="no">✗ <s>I'm having a car.</s></span></li>
+<li><b>Pergunta com HAVE usa DO.</b><br>✓ Did you have lunch?<br><span class="no">✗ <s>Had you lunch?</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Expressions with HAVE</h2>
-    <h3>Possession</h3>
-    <ul>
-      <li>I have a problem.<br>They have two dogs.</li>
-      <li>Features and relationships: She has blue eyes.<br>He has two sisters.</li>
-      <li>Symptoms: I have a headache.<br>She has a cold.</li>
-      <li>In this sense, no -ING: I have a car (<s>I'm having a car</s>).</li>
-    </ul>
-    <h3>Eating and drinking</h3>
-    <ul>
-      <li>have breakfast<br>lunch<br>dinner<br>a snack<br>a drink<br>coffee</li>
-      <li>At a restaurant: "What are you having?" — "I'll have the fish."</li>
-      <li>In this sense, -ING is fine: We're having dinner.</li>
-    </ul>
-    <h3>Experiences and events</h3>
-    <p>have fun<br>have a good time<br>have a party<br>have a meeting<br>have a baby<br>have an argument<br>Have a nice day!<br>Have a seat.</p>
-    <h3>Guests — HAVE SOMEONE OVER</h3>
-    <p>I had my friends over last week.<br>Do you like to have people over?</p>
-    <p class="note">Paying someone to do something (I had my hair cut) is the causative (lesson Causative: Have / Get Something Done, B2).</p>
-    <h2>Expressions with TAKE</h2>
-    <ul>
-      <li><b>Taking someone somewhere</b>: take someone to somewhere — Can you take me to the airport?</li>
-      <li><b>How long something lasts</b>: it takes (+ person) + time + to — It takes me twenty minutes to get to the gym. (<s>I take twenty minutes</s>)<br>How long does it take?</li>
-      <li>take the bus<br>take a taxi<br>take a photo<br>take a test<br>take medicine<br>take care</li>
-    </ul>
-    <p class="note">In American English, some actions use TAKE where British English uses HAVE: <b>take</b> a shower<br><b>take</b> a nap<br><b>take</b> a break<br><b>take</b> a look.</p>
-    <p>It takes about eight minutes for sunlight to reach the Earth.</p>
-    <h3>Careful: Portuguese "tomar"</h3>
-    <p>Portuguese uses <i>tomar</i> for everything; English splits it between HAVE (eating and drinking) and TAKE (actions and medicine):</p>
-    <table>
-      <tr><th>Portuguese</th><th>English</th><th>Don't say</th></tr>
-      <tr><td>tomar café da manhã</td><td>have breakfast</td><td><s>take breakfast</s></td></tr>
-      <tr><td>tomar um café, uma cerveja</td><td>have a coffee, a beer</td><td><s>take a coffee</s></td></tr>
-      <tr><td>tomar banho</td><td>take a shower</td><td><s>take a bath</s> (= in a bathtub)</td></tr>
-      <tr><td>tomar remédio</td><td>take medicine</td><td><s>drink medicine</s></td></tr>
-      <tr><td>tomar sol</td><td>sunbathe, get some sun</td><td><s>take sun</s></td></tr>
-      <tr><td>tomar uma decisão</td><td>make a decision</td><td><s>take a decision</s> (British)</td></tr>
-    </table>
-    <ul>
-      <li><b>HAVE for possession doesn't take -ING</b>; HAVE for eating does: I <b>have</b> a car. We<b>'re having</b> lunch. (<s>I'm having a car</s>)</li>
-      <li><b>"Eu levo" + time is IT TAKES ME</b>: <b>It takes me</b> an hour to get to work. (<s>I take an hour</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Expressions with HAVE and TAKE</h2>
+<p class="gist"><b>Have</b> = own, eat, drink, go through an experience.<br><b>Take</b> = carry someone or something somewhere, catch (transportation), use (medicine), last (time).</p>
+<div class="legend"><span class="r3">have</span><span class="r2">take</span><span class="r1">person</span></div>
+<p>Portuguese uses "tomar" for almost everything. English splits it: eating and drinking with <i>have</i>; medicine, showers and transportation with <i>take</i>.</p>
+<table>
+<tr><th>Verb</th><th>Past</th><th>Participle</th></tr>
+<tr><td><span class="r3">have</span>, <span class="r3">has</span></td><td><span class="r3">had</span></td><td><span class="r3">had</span></td></tr>
+<tr><td><span class="r2">take</span>, <span class="r2">takes</span></td><td><span class="r2">took</span></td><td><span class="r2">taken</span></td></tr>
+</table>
+
+<h3>HAVE: possession</h3>
+<p class="cond">Things, features and relationships</p>
+<ul class="ex">
+<li>They <span class="r3">have</span> two dogs.</li>
+<li>She <span class="r3">has</span> blue eyes.</li>
+<li>He <span class="r3">has</span> two sisters.</li>
+</ul>
+<p class="cond">Illnesses and symptoms</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> a headache. <span class="pt">= Estou com dor de cabeça.</span></li>
+<li>She <span class="r3">has</span> a cold. <span class="pt">= Ela está resfriada.</span></li>
+<li>He <span class="r3">has</span> a fever. <span class="pt">= Ele está com febre.</span></li>
+</ul>
+<p class="cond">Ideas, questions, problems and time</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> a question.</li>
+<li>We <span class="r3">have</span> a problem.</li>
+<li>Do you <span class="r3">have</span> time? <span class="pt">= Você tem tempo?</span></li>
+<li>I <span class="r3">have</span> an idea!</li>
+</ul>
+<p class="cond">In this sense, no -⁠ING</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> a car. <span class="pt">— not <s>I'm having a car</s></span></li>
+</ul>
+<p>In questions and negatives, use DO: <i>Do you have a pen?</i>, <i>I don't have a car</i>. The form <i>have got</i> is covered in the lesson Have × Have Got (A2).</p>
+
+<h3>HAVE: eating and drinking</h3>
+<p class="cond">Meals — no article</p>
+<ul class="ex">
+<li><span class="r3">have</span> breakfast <span class="pt">= tomar café da manhã</span></li>
+<li><span class="r3">have</span> lunch <span class="pt">= almoçar</span></li>
+<li><span class="r3">have</span> dinner <span class="pt">= jantar</span></li>
+<li><span class="r3">have</span> a snack <span class="pt">= fazer um lanche</span></li>
+</ul>
+<p class="cond">Food and drinks</p>
+<ul class="ex">
+<li>I <span class="r3">had</span> coffee this morning.</li>
+<li>Let's <span class="r3">have</span> a drink after work.</li>
+<li>When was the last time you <span class="r3">had</span> alcohol?</li>
+</ul>
+<p class="cond">At a restaurant — I'll have…</p>
+<ul class="ex">
+<li>What are you <span class="r3">having</span>? <span class="pt">= O que você vai pedir?</span><ul class="ex"><li>I'll <span class="r3">have</span> the fish. <span class="pt">= Vou querer o peixe.</span></li></ul></li>
+</ul>
+<p class="cond">In this sense, -⁠ING is normal</p>
+<ul class="ex">
+<li>We're <span class="r3">having</span> dinner. Can I call you back?</li>
+</ul>
+
+<h3>HAVE: experiences and events</h3>
+<p class="cond">Fun and good moments</p>
+<ul class="ex">
+<li><span class="r3">have</span> fun <span class="pt">= divertir-se</span></li>
+<li><span class="r3">have</span> a good time <span class="pt">= divertir-se, passar bem</span></li>
+<li><span class="r3">have</span> a great weekend <span class="pt">= ter um ótimo fim de semana</span></li>
+</ul>
+<p class="cond">Events</p>
+<ul class="ex">
+<li><span class="r3">have</span> a party <span class="pt">= dar uma festa</span></li>
+<li><span class="r3">have</span> a meeting <span class="pt">= ter uma reunião</span></li>
+<li><span class="r3">have</span> a class <span class="pt">= ter aula</span></li>
+<li><span class="r3">have</span> a baby <span class="pt">= ter um bebê</span></li>
+</ul>
+<p class="cond">Conversations and conflicts</p>
+<ul class="ex">
+<li><span class="r3">have</span> a conversation, <span class="r3">have</span> a chat <span class="pt">= conversar, bater papo</span></li>
+<li><span class="r3">have</span> an argument <span class="pt">= discutir, brigar</span></li>
+<li><span class="r3">have</span> a word with someone <span class="pt">= dar uma palavrinha com alguém</span></li>
+</ul>
+<p class="cond">Things that happen to us</p>
+<ul class="ex">
+<li><span class="r3">have</span> a dream <span class="pt">= ter um sonho</span></li>
+<li><span class="r3">have</span> an accident <span class="pt">= sofrer um acidente</span></li>
+<li><span class="r3">have</span> surgery <span class="pt">= fazer uma cirurgia</span></li>
+<li><span class="r3">have</span> trouble + -⁠ING <span class="pt">= ter dificuldade em</span><ul class="ex"><li>I <span class="r3">have</span> trouble sleeping.</li></ul></li>
+</ul>
+<p class="cond">Polite formulas</p>
+<ul class="ex">
+<li><span class="r3">Have</span> a nice day! <span class="pt">= Tenha um bom dia!</span></li>
+<li><span class="r3">Have</span> a seat. <span class="pt">= Sente-se.</span></li>
+<li><span class="r3">Have</span> a good one! <span class="pt">= Tchau, tenha um bom dia! (informal)</span></li>
+</ul>
+
+<h3>HAVE someone over: having guests</h3>
+<ul class="ex">
+<li>I <span class="r3">had</span> <span class="r1">my friends</span> over last week. <span class="pt">= Recebi meus amigos em casa.</span></li>
+<li>Do you like to <span class="r3">have</span> <span class="r1">people</span> over?</li>
+<li>We're <span class="r3">having</span> <span class="r1">friends</span> over tonight.</li>
+</ul>
+
+<h3>Other uses of HAVE, in other lessons</h3>
+<p class="cond">Paying someone to do something — the causative</p>
+<ul class="ex">
+<li>I <span class="r3">had</span> my hair cut yesterday. <span class="pt">= Cortei o cabelo (no salão).</span></li>
+<li>I <span class="r3">had</span> my house painted recently.</li>
+<li>Will you assemble the furniture, or will you <span class="r3">have</span> it assembled?</li>
+</ul>
+<p>See the lesson Causative: Have / Get Something Done (B2).</p>
+<p class="cond">Obligation — have to</p>
+<ul class="ex">
+<li>I <span class="r3">have</span> to work tomorrow. <span class="pt">= Tenho que trabalhar amanhã.</span></li>
+</ul>
+<p>See the lesson Have To, Need, Must (A2).</p>
+
+<h3>TAKE: carrying someone or something somewhere</h3>
+<div class="formula"><span class="r2">take</span><i>+</i><span class="r1">person / thing</span><i>+</i><span>to + place</span></div>
+<ul class="ex">
+<li>I <span class="r2">took</span> <span class="r1">my mother</span> to the mall.</li>
+<li>Dad, can you <span class="r2">take</span> <span class="r1">me</span> to the airport?</li>
+<li>Don't forget to <span class="r2">take</span> <span class="r1">an umbrella</span>.</li>
+</ul>
+<p class="cond">Take × bring — over there, over here</p>
+<ul class="ex">
+<li><span class="r2">Take</span> this to the office, please. <span class="pt">= Leve isto ao escritório.</span></li>
+<li>Bring your laptop tomorrow. <span class="pt">= Traga o seu notebook amanhã (to where I am).</span></li>
+</ul>
+
+<h3>TAKE: how long something lasts</h3>
+<div class="formula"><span>it</span><i>+</i><span class="r2">takes</span><i>+</i><span class="r1">(person)</span><i>+</i><span>time</span><i>+</i><span>to + verb</span></div>
+<ul class="ex">
+<li>It <span class="r2">takes</span> <span class="r1">me</span> twenty minutes to get to the gym. <span class="pt">= Eu levo vinte minutos para chegar à academia.</span></li>
+<li>It <span class="r2">takes</span> about eight minutes for sunlight to reach the Earth.</li>
+<li>How long does it <span class="r2">take</span> to get to the airport? <span class="pt">= Quanto tempo leva até o aeroporto?</span></li>
+</ul>
+<p class="cond">The thing as the subject</p>
+<ul class="ex">
+<li>My lessons <span class="r2">take</span> one hour. <span class="pt">= Minhas aulas duram uma hora.</span></li>
+<li>The trip <span class="r2">took</span> forever. <span class="pt">= A viagem demorou uma eternidade.</span></li>
+</ul>
+<p class="cond">The person as the subject — also correct, less common</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r2">took</span> three years to write the book.</li>
+</ul>
+<p>For routines, the most natural form is <i>It takes me…</i>.</p>
+
+<h3>TAKE: "tomar" and "pegar"</h3>
+<p class="cond">Transportation</p>
+<ul class="ex">
+<li><span class="r2">take</span> the bus, <span class="r2">take</span> the subway, <span class="r2">take</span> a taxi</li>
+<li><span class="r2">take</span> a flight, <span class="r2">take</span> the 8 o'clock train</li>
+</ul>
+<p class="cond">Medicine</p>
+<ul class="ex">
+<li><span class="r2">take</span> medicine, <span class="r2">take</span> a pill, <span class="r2">take</span> vitamins</li>
+<li>Do you <span class="r2">take</span> sugar in your coffee? <span class="pt">= Você põe açúcar no café?</span></li>
+</ul>
+<p class="cond">Everyday actions</p>
+<ul class="ex">
+<li><span class="r2">take</span> a shower <span class="pt">= tomar banho (de chuveiro)</span></li>
+<li><span class="r2">take</span> a bath <span class="pt">= tomar banho de banheira</span></li>
+<li><span class="r2">take</span> a nap <span class="pt">= tirar um cochilo</span></li>
+<li><span class="r2">take</span> a break <span class="pt">= fazer uma pausa</span></li>
+<li><span class="r2">take</span> a walk <span class="pt">= dar uma caminhada</span></li>
+<li><span class="r2">take</span> a look <span class="pt">= dar uma olhada</span></li>
+<li><span class="r2">take</span> a trip, <span class="r2">take</span> a vacation <span class="pt">= fazer uma viagem, tirar férias</span></li>
+</ul>
+<p class="cond">Studying and recording</p>
+<ul class="ex">
+<li><span class="r2">take</span> a test, <span class="r2">take</span> an exam <span class="pt">= fazer uma prova</span></li>
+<li><span class="r2">take</span> a course, <span class="r2">take</span> a class <span class="pt">= fazer um curso, assistir a uma aula (as a student)</span></li>
+<li><span class="r2">take</span> notes <span class="pt">= tomar notas</span></li>
+<li><span class="r2">take</span> a photo, <span class="r2">take</span> a picture <span class="pt">= tirar uma foto</span></li>
+</ul>
+<p class="cond">Fixed expressions</p>
+<ul class="ex">
+<li><span class="r2">take</span> care <span class="pt">= cuidar-se; tchau, se cuida</span></li>
+<li><span class="r2">take</span> care of <span class="pt">= cuidar de</span><ul class="ex"><li>Who <span class="r2">takes</span> care of your kids?</li></ul></li>
+<li><span class="r2">take</span> place <span class="pt">= acontecer, realizar-se (an event)</span></li>
+<li><span class="r2">take</span> part in <span class="pt">= participar de</span></li>
+<li><span class="r2">take</span> turns <span class="pt">= revezar-se</span></li>
+<li><span class="r2">Take</span> your time. <span class="pt">= Sem pressa.</span></li>
+<li><span class="r2">Take</span> it easy. <span class="pt">= Calma. Vá com calma.</span></li>
+<li><span class="r2">take</span> a seat <span class="pt">= sentar-se</span></li>
+</ul>
+<p class="cond">Accepting and using</p>
+<ul class="ex">
+<li>Do you <span class="r2">take</span> credit cards? <span class="pt">= Vocês aceitam cartão de crédito?</span></li>
+<li>What size do you <span class="r2">take</span>? <span class="pt">= Que número você usa?</span></li>
+</ul>
+
+<h3>American × British English</h3>
+<p>For several actions, American English prefers <i>take</i>; British English uses both forms, often <i>have</i>.</p>
+<table>
+<tr><th>American</th><th>British</th></tr>
+<tr><td><span class="r2">take</span> a shower</td><td><span class="r3">have</span> a shower</td></tr>
+<tr><td><span class="r2">take</span> a bath</td><td><span class="r3">have</span> a bath</td></tr>
+<tr><td><span class="r2">take</span> a break</td><td><span class="r3">have</span> a break</td></tr>
+<tr><td><span class="r2">take</span> a look</td><td><span class="r3">have</span> a look</td></tr>
+<tr><td><span class="r2">take</span> a vacation</td><td><span class="r2">take</span> a holiday<br><span class="r3">have</span> a holiday</td></tr>
+<tr><td>make a decision</td><td>make a decision<br><span class="r2">take</span> a decision</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>Real forms from songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Got instead of have</p>
+<ul class="ex">
+<li>I got two kids. <span class="pt">— standard: I have two kids. / I've got two kids.</span></li>
+</ul>
+<p class="cond">Extra pronoun after have — dialect, Southern US</p>
+<ul class="ex">
+<li>We had us a good time. <span class="pt">— standard: We had a good time.</span></li>
+</ul>
+<p class="cond">Abbreviations</p>
+<ul class="ex">
+<li>Take a pic! <span class="pt">— pic = picture</span></li>
+<li>TC! <span class="pt">— in text messages: take care</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Tomar" coffee, beer or breakfast is HAVE.</b><br>✓ I had breakfast at seven.<br>✓ Let's have a beer.<br><span class="no">✗ <s>I took breakfast at seven.</s> <s>Let's take a beer.</s></span></li>
+<li><b>Medicine is TAKE, not drink.</b><br>✓ Take this medicine twice a day.<br><span class="no">✗ <s>Drink this medicine twice a day.</s></span></li>
+<li><b>"Tomar banho" is take a shower; "tomar sol" is sunbathe.</b><br>✓ I take a shower every morning.<br>✓ We sunbathed on the beach.<br><span class="no">✗ <s>We took sun on the beach.</s></span></li>
+<li><b>"Tem" meaning "there is" is THERE IS, not have.</b><br>✓ There's a market near here.<br><span class="no">✗ <s>Have a market near here.</s></span></li>
+<li><b>Age and feelings use BE.</b><br>✓ I'm twenty.<br>✓ I'm hungry.<br><span class="no">✗ <s>I have twenty years.</s> <s>I have hunger.</s></span></li>
+<li><b>"Demorar" is TAKE, not delay.</b><br>✓ It takes twenty minutes.<br><span class="no">✗ <s>It delays twenty minutes.</s></span></li>
+<li><b>With it takes, the person comes without a preposition.</b><br>✓ It takes me an hour to get to work.<br><span class="no">✗ <s>It takes to me an hour.</s></span></li>
+<li><b>HAVE for possession takes no -⁠ING; HAVE for eating does.</b><br>✓ I have a car.<br>✓ We're having lunch.<br><span class="no">✗ <s>I'm having a car.</s></span></li>
+<li><b>Questions with HAVE use DO.</b><br>✓ Did you have lunch?<br><span class="no">✗ <s>Had you lunch?</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
