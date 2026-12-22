@@ -115,7 +115,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":11},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"have-got","title":"Have × Have Got","area":"Inglês Cotidiano","icon":"🔑","color":"#eef3e6","level":"A2","part":3,"order":19,"tags":["have","have got","got","gotten","gotta","family","belongings"],"kw":["Mesmo sentido: posse","Negativa, pergunta e resposta curta","Onde o HAVE GOT não entra","HAVE GOT TO = have to","Got × gotten","Same meaning: possession","Negatives, questions and short answers","Where HAVE GOT does not work"],"v":"720d54c4","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"have-got","title":"Have × Have Got","area":"Inglês Cotidiano","icon":"🔑","color":"#eef3e6","level":"A2","part":3,"order":19,"tags":["have","have got","got","gotten","gotta","family","belongings"],"kw":["Afirmativa e contrações","Negativa, pergunta e resposta curta","Americano × britânico","Onde have got não entra","Have got to = have to","Got × gotten","Affirmative and contractions","Negatives, questions and short answers","American × British","Where have got doesn't fit"],"v":"2f98bb4f","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":12},
 {"id":"dialogue-hard","type":"gap","n":13},

@@ -5,59 +5,321 @@ addLesson({
   tags:["have","have got","got","gotten","gotta","family","belongings"],
   explanation:{
 pt:`
-    <h2>Have × Have Got</h2>
-    <h3>Mesmo sentido: posse</h3>
-    <p><b>Have got</b> = have, quando o sentido é ter, possuir. No inglês americano, aparece na fala informal; na escrita, o padrão é <i>have</i>.</p>
-    <ul>
-      <li>I have a car. = I've got a car.</li>
-      <li>She has two kids. = She's got two kids.</li>
-      <li>Também para características, relações, doenças e compromissos: She's got green eyes.<br>I've got a headache.<br>I've got a meeting at three.</li>
-    </ul>
-    <h3>Negativa, pergunta e resposta curta</h3>
-    <table>
-      <tr><th></th><th>have</th><th>have got</th></tr>
-      <tr><td>Negativa</td><td>I don't have a car.</td><td>I haven't got a car.</td></tr>
-      <tr><td>Pergunta</td><td>Do you have a pen?</td><td>Have you got a pen?</td></tr>
-      <tr><td>Resposta</td><td>Yes, I do.<br>No, I don't.</td><td>Yes, I have.<br>No, I haven't.</td></tr>
-      <tr><td>3ª pessoa</td><td>Does she have…?</td><td>Has she got…?</td></tr>
-    </table>
-    <p class="note"><i>Have</i> usa o auxiliar DO; em <i>have got</i>, o próprio HAVE é o auxiliar.</p>
-    <h3>Onde o HAVE GOT não entra</h3>
-    <ul>
-      <li><b>Só no presente.</b> No passado, use <i>had</i>: I had a car (<s>I had got a car</s>).</li>
-      <li><b>Não nas ações</b> (comer, tomar banho, divertir-se): I have breakfast at seven (<s>I've got breakfast</s>).</li>
-    </ul>
-    <h3>HAVE GOT TO = have to</h3>
-    <p>I've got to go. = I have to go. → Na fala: I <b>gotta</b> go.</p>
-    <h3>Got × gotten</h3>
-    <p>No inglês americano, o particípio de GET é <i>gotten</i>: Her English has gotten much better.<br>I've gotten a new job (= consegui). Mas em HAVE GOT de posse, é sempre <i>got</i>: I've got a car (= tenho).</p>`,
+<div class="kit">
+<h2>Have × Have Got</h2>
+<p class="gist"><b>Have got</b> = <b>have</b> no sentido de ter, possuir.<br>Só no presente, e mais comum na fala.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r2">verbo</span><span class="r4">auxiliar</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">have / has</span><i>+</i><span class="r2">got</span><i>+</i><span>complemento</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car. <span class="pt">=</span> <span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a car.</li>
+<li><span class="r1">She</span> <span class="r2">has</span> two kids. <span class="pt">=</span> <span class="r1">She</span><span class="r4">'s</span> <span class="r2">got</span> two kids.</li>
+</ul>
+<p>Em <i>have got</i>, o HAVE é o auxiliar e o GOT carrega o sentido. Os dois juntos significam "ter"; não há ideia de passado nem de "conseguir".</p>
+
+<h3>Quando usar</h3>
+<p class="cond">Posse</p>
+<ul class="ex">
+<li><span class="r1">We</span><span class="r4">'ve</span> <span class="r2">got</span> a new apartment.</li>
+<li><span class="r1">He</span><span class="r4">'s</span> <span class="r2">got</span> a lot of money.</li>
+</ul>
+<p class="cond">Características e relações</p>
+<ul class="ex">
+<li><span class="r1">She</span><span class="r4">'s</span> <span class="r2">got</span> green eyes.</li>
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> three brothers.</li>
+</ul>
+<p class="cond">Doenças e sintomas</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a headache.</li>
+<li><span class="r1">He</span><span class="r4">'s</span> <span class="r2">got</span> the flu. <span class="pt">= Ele está gripado.</span></li>
+</ul>
+<p class="cond">Compromissos, problemas, tempo e ideias</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a meeting at three.</li>
+<li><span class="r1">We</span><span class="r4">'ve</span> <span class="r2">got</span> a problem.</li>
+<li><span class="r4">Have</span> <span class="r1">you</span> <span class="r2">got</span> a minute? <span class="pt">= Você tem um minutinho?</span></li>
+<li><span class="r1">You</span><span class="r4">'ve</span> <span class="r2">got</span> a point. <span class="pt">= Você tem razão nisso.</span></li>
+</ul>
+
+<h3>Afirmativa e contrações</h3>
+<table>
+<tr><th>Completa</th><th>Contraída</th></tr>
+<tr><td>I have got<br>you, we, they have got</td><td>I've got<br>you've, we've, they've got</td></tr>
+<tr><td>he, she, it has got</td><td>he's, she's, it's got</td></tr>
+</table>
+<p>Em <i>she's got</i>, o <i>'s</i> é <i>has</i>, não <i>is</i>. A forma completa (<i>I have got</i>) soa enfática; na fala, quase sempre se contrai.</p>
+
+<h3>Negativa, pergunta e resposta curta</h3>
+<p><i>Have</i> sozinho usa o auxiliar DO. Em <i>have got</i>, o próprio HAVE já é o auxiliar: não entra DO.</p>
+<table>
+<tr><th></th><th>have</th><th>have got</th></tr>
+<tr><td>Negativa</td><td>I <span class="r4">don't</span> <span class="r2">have</span> a car.</td><td>I <span class="r4">haven't</span> <span class="r2">got</span> a car.</td></tr>
+<tr><td>Pergunta</td><td><span class="r4">Do</span> you <span class="r2">have</span> a pen?</td><td><span class="r4">Have</span> you <span class="r2">got</span> a pen?</td></tr>
+<tr><td>Resposta</td><td>Yes, I do.<br>No, I don't.</td><td>Yes, I have.<br>No, I haven't.</td></tr>
+<tr><td>3ª pessoa</td><td><span class="r4">Does</span> she <span class="r2">have</span>…?<br>She <span class="r4">doesn't</span> <span class="r2">have</span>…</td><td><span class="r4">Has</span> she <span class="r2">got</span>…?<br>She <span class="r4">hasn't</span> <span class="r2">got</span>…</td></tr>
+</table>
+<p class="cond">Com palavra interrogativa</p>
+<ul class="ex">
+<li>How many kids <span class="r4">have</span> <span class="r1">you</span> <span class="r2">got</span>? <span class="pt">= How many kids do you have?</span></li>
+<li>What <span class="r4">has</span> <span class="r1">she</span> <span class="r2">got</span> in her bag?</li>
+</ul>
+<p class="cond">Question tags — repetem o auxiliar de cada forma</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'ve</span> <span class="r2">got</span> a car, haven't you?</li>
+<li><span class="r1">You</span> <span class="r2">have</span> a car, don't you?</li>
+</ul>
+
+<h3>Americano × britânico</h3>
+<p class="cond">Inglês americano — have é o padrão; have got, na fala informal</p>
+<ul class="ex">
+<li>Do you have any kids? <span class="pt">— neutro, fala e escrita</span></li>
+<li>I've got two. <span class="pt">— fala informal</span></li>
+</ul>
+<p class="cond">Inglês britânico — have got muito comum na fala</p>
+<ul class="ex">
+<li>Have you got any kids? <span class="pt">— hoje <i>Do you have…?</i> também é comum no Reino Unido</span></li>
+</ul>
+<p class="cond">Have you a…? — forma antiga</p>
+<ul class="ex">
+<li>Have you a pen? <span class="pt">— britânico antiquado ou muito formal; prefira Do you have a pen?</span></li>
+</ul>
+
+<h3>Onde have got não entra</h3>
+<p class="cond">Fora do presente — use have</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">had</span> a car. <span class="pt">— não <s>I had got a car</s> (passado)</span></li>
+<li><span class="r1">I</span><span class="r4">'ll</span> <span class="r2">have</span> more time next week. <span class="pt">— não <s>I'll have got</s> (futuro)</span></li>
+</ul>
+<p class="cond">Depois de modal, de to e no -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d</span> like to <span class="r2">have</span> a dog. <span class="pt">— não <s>to have got</s></span></li>
+<li><span class="r1">You</span> <span class="r4">must</span> <span class="r2">have</span> a ticket.</li>
+<li><span class="r2">Having</span> a car is expensive.</li>
+</ul>
+<p class="cond">Ações — comer, beber, tomar banho, divertir-se</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> breakfast at seven. <span class="pt">— não <s>I've got breakfast</s></span></li>
+<li><span class="r2">Have</span> fun! <span class="pt">— não <s>Have got fun</s></span></li>
+</ul>
+<p class="cond">Hábitos e situações repetidas</p>
+<ul class="ex">
+<li><span class="r1">I</span> usually <span class="r2">have</span> a cold in winter. <span class="pt">— para algo que se repete, have</span></li>
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a cold. <span class="pt">— agora</span></li>
+</ul>
+<p>Os usos de <i>have</i> como ação estão na lição Expressions with HAVE and TAKE (A2).</p>
+
+<h3>Have got to = have to</h3>
+<p class="cond">Obrigação — "ter que"</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> to go. <span class="pt">= I have to go. = Tenho que ir.</span></li>
+<li><span class="r1">She</span><span class="r4">'s</span> <span class="r2">got</span> to finish the report today.</li>
+<li><span class="r4">Have</span> <span class="r1">we</span> <span class="r2">got</span> to pay now?</li>
+</ul>
+<p>Mais sobre obrigação na lição Have To, Need, Must (A2).</p>
+
+<h3>Got × gotten</h3>
+<p>No inglês americano, o particípio de GET é <i>gotten</i>. Em <i>have got</i> de posse ou obrigação, é sempre <i>got</i>.</p>
+<table>
+<tr><th>Frase</th><th>Sentido</th></tr>
+<tr><td>I've <b>got</b> a car.</td><td>Tenho um carro.</td></tr>
+<tr><td>I've <b>gotten</b> a car.</td><td>Consegui, ganhei um carro.</td></tr>
+<tr><td>I've <b>got</b> to go.</td><td>Tenho que ir.</td></tr>
+<tr><td>I've <b>gotten</b> to go.</td><td>Tive a oportunidade de ir.</td></tr>
+<tr><td>Her English has <b>gotten</b> better.</td><td>O inglês dela melhorou.</td></tr>
+</table>
+<p>No inglês britânico, <i>gotten</i> praticamente não se usa: o particípio de GET é <i>got</i> em todos os sentidos.</p>
+
+<h3>Na fala do dia a dia</h3>
+<p>Formas reais de conversas, músicas e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">O have quase some — I got</p>
+<ul class="ex">
+<li>I got a question. <span class="pt">— padrão: I've got a question.</span></li>
+<li>You got a minute? <span class="pt">— padrão: Have you got a minute?</span></li>
+<li>Got any gum? <span class="pt">— padrão: Have you got any gum?</span></li>
+</ul>
+<p><i>I got a car</i> também pode ser o passado de GET: "comprei, ganhei um carro". O contexto decide.</p>
+<p class="cond">Gotta = got to</p>
+<ul class="ex">
+<li>I gotta go. <span class="pt">— padrão: I've got to go.</span></li>
+<li>You gotta see this! <span class="pt">— padrão: You've got to see this!</span></li>
+</ul>
+<p class="cond">Ain't got — dialetal</p>
+<ul class="ex">
+<li>I ain't got time. <span class="pt">— padrão: I haven't got time. / I don't have time.</span></li>
+<li>We ain't got no money. <span class="pt">— negativa dupla; padrão: We don't have any money.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Have got só no presente.</b><br>✓ I had a car when I was younger.<br><span class="no">✗ <s>I had got a car when I was younger.</s></span></li>
+<li><b>Não misture DO com have got.</b><br>✓ Have you got a pen?<br>✓ Do you have a pen?<br><span class="no">✗ <s>Do you have got a pen?</s> <s>I don't have got a car.</s></span></li>
+<li><b>Na terceira pessoa, HAS got.</b><br>✓ She has got two kids. <span class="no">— ou She's got</span><br><span class="no">✗ <s>She have got two kids.</s></span></li>
+<li><b>Resposta curta sem got.</b><br>✓ Have you got a car? — Yes, I have.<br><span class="no">✗ <s>Yes, I've got.</s> <s>Yes, I do.</s></span></li>
+<li><b>Ações usam só have.</b><br>✓ I have breakfast every day.<br><span class="no">✗ <s>I've got breakfast every day.</s></span></li>
+<li><b>Posse é got, não gotten.</b><br>✓ I've got two brothers.<br><span class="no">✗ <s>I've gotten two brothers.</s></span></li>
+<li><b>"Tem" de existência é THERE IS.</b><br>✓ There's a bakery on my street.<br><span class="no">✗ <s>Has got a bakery on my street.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Have × Have Got</h2>
-    <h3>Same meaning: possession</h3>
-    <p><b>Have got</b> = have, for possession. In American English, it is common in informal speech; in writing, the standard is <i>have</i>.</p>
-    <ul>
-      <li>I have a car. = I've got a car.</li>
-      <li>She has two kids. = She's got two kids.</li>
-      <li>Also for features, relationships, illnesses and appointments: She's got green eyes.<br>I've got a headache.<br>I've got a meeting at three.</li>
-    </ul>
-    <h3>Negatives, questions and short answers</h3>
-    <table>
-      <tr><th></th><th>have</th><th>have got</th></tr>
-      <tr><td>Negative</td><td>I don't have a car.</td><td>I haven't got a car.</td></tr>
-      <tr><td>Question</td><td>Do you have a pen?</td><td>Have you got a pen?</td></tr>
-      <tr><td>Answer</td><td>Yes, I do.<br>No, I don't.</td><td>Yes, I have.<br>No, I haven't.</td></tr>
-      <tr><td>3rd person</td><td>Does she have…?</td><td>Has she got…?</td></tr>
-    </table>
-    <p class="note"><i>Have</i> uses the auxiliary DO; in <i>have got</i>, HAVE itself is the auxiliary.</p>
-    <h3>Where HAVE GOT does not work</h3>
-    <ul>
-      <li><b>Present only.</b> In the past, use <i>had</i>: I had a car (<s>I had got a car</s>).</li>
-      <li><b>Not for actions</b> (eating, showering, having fun): I have breakfast at seven (<s>I've got breakfast</s>).</li>
-    </ul>
-    <h3>HAVE GOT TO = have to</h3>
-    <p>I've got to go. = I have to go. → In speech: I <b>gotta</b> go.</p>
-    <h3>Got × gotten</h3>
-    <p>In American English, the past participle of GET is <i>gotten</i>: Her English has gotten much better.<br>I've gotten a new job (= obtained). But in HAVE GOT for possession, it is always <i>got</i>: I've got a car (= I have).</p>`
+<div class="kit">
+<h2>Have × Have Got</h2>
+<p class="gist"><b>Have got</b> = <b>have</b> in the sense of own, possess.<br>Present only, and more common in speech.</p>
+<div class="legend"><span class="r1">subject</span><span class="r2">verb</span><span class="r4">auxiliary</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">have / has</span><i>+</i><span class="r2">got</span><i>+</i><span>complement</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> a car. <span class="pt">=</span> <span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a car.</li>
+<li><span class="r1">She</span> <span class="r2">has</span> two kids. <span class="pt">=</span> <span class="r1">She</span><span class="r4">'s</span> <span class="r2">got</span> two kids.</li>
+</ul>
+<p>In <i>have got</i>, HAVE is the auxiliary and GOT carries the meaning. Together they mean "have"; there is no idea of the past or of "getting".</p>
+
+<h3>When to use it</h3>
+<p class="cond">Possession</p>
+<ul class="ex">
+<li><span class="r1">We</span><span class="r4">'ve</span> <span class="r2">got</span> a new apartment.</li>
+<li><span class="r1">He</span><span class="r4">'s</span> <span class="r2">got</span> a lot of money.</li>
+</ul>
+<p class="cond">Features and relationships</p>
+<ul class="ex">
+<li><span class="r1">She</span><span class="r4">'s</span> <span class="r2">got</span> green eyes.</li>
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> three brothers.</li>
+</ul>
+<p class="cond">Illnesses and symptoms</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a headache.</li>
+<li><span class="r1">He</span><span class="r4">'s</span> <span class="r2">got</span> the flu. <span class="pt">= Ele está gripado.</span></li>
+</ul>
+<p class="cond">Appointments, problems, time and ideas</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a meeting at three.</li>
+<li><span class="r1">We</span><span class="r4">'ve</span> <span class="r2">got</span> a problem.</li>
+<li><span class="r4">Have</span> <span class="r1">you</span> <span class="r2">got</span> a minute? <span class="pt">= Você tem um minutinho?</span></li>
+<li><span class="r1">You</span><span class="r4">'ve</span> <span class="r2">got</span> a point. <span class="pt">= Você tem razão nisso.</span></li>
+</ul>
+
+<h3>Affirmative and contractions</h3>
+<table>
+<tr><th>Full</th><th>Contracted</th></tr>
+<tr><td>I have got<br>you, we, they have got</td><td>I've got<br>you've, we've, they've got</td></tr>
+<tr><td>he, she, it has got</td><td>he's, she's, it's got</td></tr>
+</table>
+<p>In <i>she's got</i>, the <i>'s</i> is <i>has</i>, not <i>is</i>. The full form (<i>I have got</i>) sounds emphatic; in speech, it is almost always contracted.</p>
+
+<h3>Negatives, questions and short answers</h3>
+<p><i>Have</i> on its own uses the auxiliary DO. In <i>have got</i>, HAVE is already the auxiliary: no DO.</p>
+<table>
+<tr><th></th><th>have</th><th>have got</th></tr>
+<tr><td>Negative</td><td>I <span class="r4">don't</span> <span class="r2">have</span> a car.</td><td>I <span class="r4">haven't</span> <span class="r2">got</span> a car.</td></tr>
+<tr><td>Question</td><td><span class="r4">Do</span> you <span class="r2">have</span> a pen?</td><td><span class="r4">Have</span> you <span class="r2">got</span> a pen?</td></tr>
+<tr><td>Answer</td><td>Yes, I do.<br>No, I don't.</td><td>Yes, I have.<br>No, I haven't.</td></tr>
+<tr><td>3rd person</td><td><span class="r4">Does</span> she <span class="r2">have</span>…?<br>She <span class="r4">doesn't</span> <span class="r2">have</span>…</td><td><span class="r4">Has</span> she <span class="r2">got</span>…?<br>She <span class="r4">hasn't</span> <span class="r2">got</span>…</td></tr>
+</table>
+<p class="cond">With a question word</p>
+<ul class="ex">
+<li>How many kids <span class="r4">have</span> <span class="r1">you</span> <span class="r2">got</span>? <span class="pt">= How many kids do you have?</span></li>
+<li>What <span class="r4">has</span> <span class="r1">she</span> <span class="r2">got</span> in her bag?</li>
+</ul>
+<p class="cond">Question tags — repeat each form's auxiliary</p>
+<ul class="ex">
+<li><span class="r1">You</span><span class="r4">'ve</span> <span class="r2">got</span> a car, haven't you?</li>
+<li><span class="r1">You</span> <span class="r2">have</span> a car, don't you?</li>
+</ul>
+
+<h3>American × British</h3>
+<p class="cond">American English — have is standard; have got is informal speech</p>
+<ul class="ex">
+<li>Do you have any kids? <span class="pt">— neutral, speech and writing</span></li>
+<li>I've got two. <span class="pt">— informal speech</span></li>
+</ul>
+<p class="cond">British English — have got is very common in speech</p>
+<ul class="ex">
+<li>Have you got any kids? <span class="pt">— today <i>Do you have…?</i> is also common in the UK</span></li>
+</ul>
+<p class="cond">Have you a…? — an old form</p>
+<ul class="ex">
+<li>Have you a pen? <span class="pt">— old-fashioned or very formal British; prefer Do you have a pen?</span></li>
+</ul>
+
+<h3>Where have got doesn't fit</h3>
+<p class="cond">Outside the present — use have</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">had</span> a car. <span class="pt">— not <s>I had got a car</s> (past)</span></li>
+<li><span class="r1">I</span><span class="r4">'ll</span> <span class="r2">have</span> more time next week. <span class="pt">— not <s>I'll have got</s> (future)</span></li>
+</ul>
+<p class="cond">After a modal, after to and in the -⁠ING form</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'d</span> like to <span class="r2">have</span> a dog. <span class="pt">— not <s>to have got</s></span></li>
+<li><span class="r1">You</span> <span class="r4">must</span> <span class="r2">have</span> a ticket.</li>
+<li><span class="r2">Having</span> a car is expensive.</li>
+</ul>
+<p class="cond">Actions — eating, drinking, showering, having fun</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">have</span> breakfast at seven. <span class="pt">— not <s>I've got breakfast</s></span></li>
+<li><span class="r2">Have</span> fun! <span class="pt">— not <s>Have got fun</s></span></li>
+</ul>
+<p class="cond">Habits and repeated situations</p>
+<ul class="ex">
+<li><span class="r1">I</span> usually <span class="r2">have</span> a cold in winter. <span class="pt">— for something that repeats, have</span></li>
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> a cold. <span class="pt">— now</span></li>
+</ul>
+<p>The action uses of <i>have</i> are in the lesson Expressions with HAVE and TAKE (A2).</p>
+
+<h3>Have got to = have to</h3>
+<p class="cond">Obligation</p>
+<ul class="ex">
+<li><span class="r1">I</span><span class="r4">'ve</span> <span class="r2">got</span> to go. <span class="pt">= I have to go. = Tenho que ir.</span></li>
+<li><span class="r1">She</span><span class="r4">'s</span> <span class="r2">got</span> to finish the report today.</li>
+<li><span class="r4">Have</span> <span class="r1">we</span> <span class="r2">got</span> to pay now?</li>
+</ul>
+<p>More on obligation in the lesson Have To, Need, Must (A2).</p>
+
+<h3>Got × gotten</h3>
+<p>In American English, the participle of GET is <i>gotten</i>. In <i>have got</i> for possession or obligation, it is always <i>got</i>.</p>
+<table>
+<tr><th>Sentence</th><th>Meaning</th></tr>
+<tr><td>I've <b>got</b> a car.</td><td>I have a car.</td></tr>
+<tr><td>I've <b>gotten</b> a car.</td><td>I have obtained a car.</td></tr>
+<tr><td>I've <b>got</b> to go.</td><td>I must go.</td></tr>
+<tr><td>I've <b>gotten</b> to go.</td><td>I've had the chance to go.</td></tr>
+<tr><td>Her English has <b>gotten</b> better.</td><td>Her English has improved.</td></tr>
+</table>
+<p>In British English, <i>gotten</i> is hardly used: the participle of GET is <i>got</i> in every sense.</p>
+
+<h3>In everyday speech</h3>
+<p>Real forms from conversations, songs and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">The have almost disappears — I got</p>
+<ul class="ex">
+<li>I got a question. <span class="pt">— standard: I've got a question.</span></li>
+<li>You got a minute? <span class="pt">— standard: Have you got a minute?</span></li>
+<li>Got any gum? <span class="pt">— standard: Have you got any gum?</span></li>
+</ul>
+<p><i>I got a car</i> can also be the past of GET: "I bought, I was given a car". The context decides.</p>
+<p class="cond">Gotta = got to</p>
+<ul class="ex">
+<li>I gotta go. <span class="pt">— standard: I've got to go.</span></li>
+<li>You gotta see this! <span class="pt">— standard: You've got to see this!</span></li>
+</ul>
+<p class="cond">Ain't got — dialect</p>
+<ul class="ex">
+<li>I ain't got time. <span class="pt">— standard: I haven't got time. / I don't have time.</span></li>
+<li>We ain't got no money. <span class="pt">— double negative; standard: We don't have any money.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Have got is present only.</b><br>✓ I had a car when I was younger.<br><span class="no">✗ <s>I had got a car when I was younger.</s></span></li>
+<li><b>Don't mix DO with have got.</b><br>✓ Have you got a pen?<br>✓ Do you have a pen?<br><span class="no">✗ <s>Do you have got a pen?</s> <s>I don't have got a car.</s></span></li>
+<li><b>In the third person, HAS got.</b><br>✓ She has got two kids. <span class="no">— or She's got</span><br><span class="no">✗ <s>She have got two kids.</s></span></li>
+<li><b>Short answers without got.</b><br>✓ Have you got a car? — Yes, I have.<br><span class="no">✗ <s>Yes, I've got.</s> <s>Yes, I do.</s></span></li>
+<li><b>Actions use have only.</b><br>✓ I have breakfast every day.<br><span class="no">✗ <s>I've got breakfast every day.</s></span></li>
+<li><b>Possession is got, not gotten.</b><br>✓ I've got two brothers.<br><span class="no">✗ <s>I've gotten two brothers.</s></span></li>
+<li><b>"Tem" meaning "there is" is THERE IS.</b><br>✓ There's a bakery on my street.<br><span class="no">✗ <s>Has got a bakery on my street.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
