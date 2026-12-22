@@ -464,7 +464,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"reported-speech","title":"Reported Speech","area":"Inglês Cotidiano","icon":"🗨️","color":"#f0ece4","level":"B1","part":14,"order":71,"tags":["reported speech","say vs tell","backshift","said that","told me to","the next day","the day before","promised to","denied -ing","telling what someone said"],"kw":["O tempo \"volta\" um passo","Tempo, lugar e pronomes","Ordens e pedidos","Verbos de relato","The tense moves back","Time, place and pronouns","Orders and requests","Reporting verbs"],"v":"3251332a","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"reported-speech","title":"Reported Speech","area":"Inglês Cotidiano","icon":"🗨️","color":"#f0ece4","level":"B1","part":14,"order":71,"tags":["reported speech","say vs tell","backshift","said that","told me to","the next day","the day before","promised to","denied -ing","telling what someone said"],"kw":["Direto × indireto","SAY, TELL, SPEAK, TALK","O recuo do tempo verbal","Quando não recuar","Os pronomes mudam","Tempo e lugar","Ordens e pedidos","Verbos de relato e seus padrões","Perguntas relatadas","A pontuação do discurso direto","Direct vs. reported","Moving the tense back","When not to move back","Pronouns change","Time and place","Orders and requests","Reporting verbs and their patterns","Reported questions","Punctuating direct speech"],"v":"64e4df4b","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"dialogue-hard","type":"gap","n":7},
