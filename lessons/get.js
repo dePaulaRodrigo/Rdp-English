@@ -146,6 +146,11 @@ pt:`
 <li>I <span class="r2">got</span> <span class="r3">my hair cut</span>. <span class="pt">= Cortei o cabelo (no cabeleireiro).</span></li>
 </ul>
 <p>Mais na lição Causative: Have / Get Something Done (B2).</p>
+<p class="cond">Get + coisa + done — terminar, dar conta</p>
+<ul class="ex">
+<li>What did you <span class="r2">get</span> <span class="r3">done</span> this week? <span class="pt">= O que você conseguiu terminar esta semana?</span></li>
+<li>I need to <span class="r2">get</span> <span class="r3">this report done</span> by Friday.</li>
+</ul>
 
 <h3>Get + verbo</h3>
 <p class="cond">Get to + verbo — ter a chance de</p>
@@ -379,6 +384,11 @@ en:`
 <li>I <span class="r2">got</span> <span class="r3">my hair cut</span>. <span class="pt">— at the hairdresser's</span></li>
 </ul>
 <p>More in the lesson Causative: Have / Get Something Done (B2).</p>
+<p class="cond">Get + thing + done — finish, manage to do</p>
+<ul class="ex">
+<li>What did you <span class="r2">get</span> <span class="r3">done</span> this week? <span class="pt">— what did you manage to finish?</span></li>
+<li>I need to <span class="r2">get</span> <span class="r3">this report done</span> by Friday.</li>
+</ul>
 
 <h3>Get + verb</h3>
 <p class="cond">Get to + verb — have the chance to</p>
