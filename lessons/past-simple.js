@@ -5,119 +5,483 @@ addLesson({
   tags:["past simple","regular verbs","irregular verbs","-ed pronunciation","did","a past trip","travel"],
   explanation:{
 pt:`
-    <h2>Past Simple</h2>
-    <h3>Regulares: -ED</h3>
-    <ul>
-      <li>work → worked<br>need → needed<br>listen → listened</li>
-      <li>Terminado em E: só D — like → liked</li>
-      <li>Consoante + Y: IED — study → studied<br>try → tried</li>
-      <li>Vogal + Y: ED — play → played (mas pay → <b>paid</b>, say → <b>said</b>)</li>
-      <li>Consoante + vogal + consoante, sílaba forte no fim: dobra — stop → stopped<br>plan → planned</li>
-    </ul>
-    <h3>A pronúncia do -ED</h3>
-    <ul>
-      <li>/t/ depois de sons surdos: worked<br>stopped<br>watched</li>
-      <li>/d/ depois dos outros sons: played<br>called<br>loved</li>
-      <li>/ɪd/, sílaba a mais, só depois de T e D: wanted<br>decided</li>
-    </ul>
-    <p class="note">O erro mais comum do brasileiro é pronunciar sempre a sílaba extra: <s>work-ed</s>, <s>lik-ed</s>.</p>
-    <h3>Irregulares mais comuns</h3>
-    <table>
-      <tr><th>Verbo</th><th>Passado</th><th>Particípio</th></tr>
-      <tr><td>be<br>have<br>do</td><td>was/were<br>had<br>did</td><td>been<br>had<br>done</td></tr>
-      <tr><td>go<br>get<br>make</td><td>went<br>got<br>made</td><td>gone<br>gotten<br>made</td></tr>
-      <tr><td>say<br>tell<br>know</td><td>said<br>told<br>knew</td><td>said<br>told<br>known</td></tr>
-      <tr><td>take<br>see<br>come</td><td>took<br>saw<br>came</td><td>taken<br>seen<br>come</td></tr>
-      <tr><td>buy<br>bring<br>think</td><td>bought<br>brought<br>thought</td><td>bought<br>brought<br>thought</td></tr>
-      <tr><td>eat<br>drink<br>write</td><td>ate<br>drank<br>wrote</td><td>eaten<br>drunk<br>written</td></tr>
-      <tr><td>pay<br>meet<br>read</td><td>paid<br>met<br>read (/rɛd/)</td><td>paid<br>met<br>read</td></tr>
-    </table>
-    <h3>Negativa e pergunta: DID</h3>
-    <ul>
-      <li>DID serve para todas as pessoas, e o verbo volta à forma base: I didn't <b>go</b> (<s>didn't went</s>)<br>Did you <b>see</b> it?</li>
-      <li>"Did you like it?" — "Yes, I did." / "No, I didn't."</li>
-      <li>Where <b>did</b> you <b>go</b>?<br>Pergunta sobre o sujeito, sem DID: Who <b>called</b>?<br>What <b>happened</b>?</li>
-    </ul>
-    <h3>Uma frase em todas as formas</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>My parents visited Lisbon.</td></tr>
-      <tr><td>Negativa</td><td>My parents did not visit Lisbon.<br>My parents didn't visit Lisbon.</td></tr>
-      <tr><td>Pergunta</td><td>Did my parents visit Lisbon?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Did my parents not visit Lisbon?<br>Didn't my parents visit Lisbon?</td></tr>
-    </table>
-    <p>O passado fica no DID; o verbo volta à forma base. Com irregulares, igual: My parents <b>went</b> → My parents didn't <b>go</b>.</p>
-    <h3>Quando usar</h3>
-    <ul>
-      <li>Ação terminada, num tempo terminado: In 1876, Bell made the first phone call.<br>Princess Isabel signed the Lei Áurea in 1888.</li>
-      <li>Hábito antigo: As a child, I went to karate.</li>
-      <li>Narrativas: First, we took a taxi. Then we checked in. Finally, we got on the plane.</li>
-    </ul>
-    <p>Expressões: yesterday<br>last night<br>last year<br>two years <b>ago</b><br>in 1888<br>when I was a child</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>O passado aparece uma vez só</b>: I <b>didn't go</b>. <b>Did</b> you <b>see</b> it? (<s>I didn't went</s>, <s>Did you saw it?</s>)</li>
-      <li><b>Não junte WAS com outro verbo</b>: I <b>went</b> to the beach. (<s>I was go to the beach</s>)</li>
-      <li><b>"Há dois anos" é TWO YEARS AGO</b>, com o AGO depois: I moved here <b>two years ago</b>. (<s>ago two years</s>, <s>there are two years</s>, <s>has two years</s>)</li>
-      <li><b>O "estava" de estado é WAS / WERE</b>, não -ING: "Eu estava cansado." → I <b>was</b> tired. (<s>I was tiring</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Past Simple</h2>
+<p class="gist">Ações e situações terminadas, num tempo que já acabou.<br>Regulares com -⁠ED; irregulares de memória; DID na negativa e na pergunta.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r2">verbo</span><span class="r4">auxiliar (did)</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r2">verbo no passado</span><i>+</i><span>complemento</span></div>
+<p>A mesma forma serve para todas as pessoas: <i>I worked</i>, <i>she worked</i>, <i>they worked</i>. Só o To Be muda (<i>was</i>, <i>were</i>), assunto da lição To Be in the Past (A1).</p>
+
+<h3>Quando usar</h3>
+<p class="cond">Ação terminada, num momento terminado</p>
+<ul class="ex">
+<li>In 1876, <span class="r1">Alexander Graham Bell</span> <span class="r2">made</span> the first telephone call.</li>
+<li><span class="r1">Princess Isabel</span> <span class="r2">signed</span> the Lei Áurea in 1888, and slavery <span class="r2">ended</span> in Brazil.</li>
+<li><span class="r1">I</span> <span class="r2">went</span> to the pharmacy yesterday.</li>
+</ul>
+<p class="cond">Ações em sequência — narrativas</p>
+<ul class="ex">
+<li>First, <span class="r1">we</span> <span class="r2">took</span> a taxi to the airport. Then <span class="r1">we</span> <span class="r2">checked</span> in. After that, <span class="r1">we</span> <span class="r2">had</span> a coffee. Finally, <span class="r1">we</span> <span class="r2">got</span> on the plane.</li>
+</ul>
+<p class="cond">Hábitos e situações do passado que já acabaram</p>
+<ul class="ex">
+<li>As a child, <span class="r1">I</span> <span class="r2">went</span> to karate every Saturday.</li>
+<li><span class="r1">She</span> <span class="r2">lived</span> in Rio for five years. <span class="pt">— não mora mais lá</span></li>
+</ul>
+<p>Para hábitos antigos, <i>used to</i> também serve: lição Used To (A2).</p>
+<p class="cond">Estados e sentimentos no passado</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">knew</span> the answer, but <span class="r1">I</span> <span class="r2">forgot</span> it.</li>
+<li><span class="r1">We</span> <span class="r2">loved</span> the hotel.</li>
+</ul>
+
+<h3>Passado que não fala do passado</h3>
+<p class="cond">Hipóteses — o segundo condicional</p>
+<ul class="ex">
+<li>If <span class="r1">I</span> <span class="r2">had</span> a car, I would drive every day. <span class="pt">— hoje, não tenho</span></li>
+</ul>
+<p>Veja a lição Second Conditional (B1).</p>
+<p class="cond">Pedidos mais educados</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">wanted</span> to ask you something. <span class="pt">= Eu queria te perguntar uma coisa.</span></li>
+<li><span class="r4">Did</span> <span class="r1">you</span> <span class="r2">want</span> something? <span class="pt">— mais suave que Do you want…?</span></li>
+</ul>
+<p class="cond">Depois de wish, it's time e would rather</p>
+<ul class="ex">
+<li>It's time <span class="r1">we</span> <span class="r2">left</span>. <span class="pt">= Está na hora de irmos.</span></li>
+<li>I wish <span class="r1">I</span> <span class="r2">spoke</span> French. <span class="pt">— lição Wish, If Only, I'd Rather (B2)</span></li>
+</ul>
+
+<h3>Expressões de tempo</h3>
+<table>
+<tr><th>Expressão</th><th>Tradução</th></tr>
+<tr><td>yesterday</td><td>ontem</td></tr>
+<tr><td>the day before yesterday</td><td>anteontem</td></tr>
+<tr><td>last night, last week, last year</td><td>ontem à noite, semana passada, ano passado</td></tr>
+<tr><td>two years ago</td><td>há dois anos</td></tr>
+<tr><td>in 1888, in May</td><td>em 1888, em maio</td></tr>
+<tr><td>when I was a child</td><td>quando eu era criança</td></tr>
+</table>
+<p><i>Last</i> vem sem <i>the</i>: <i>last week</i>, não <s>the last week</s> (que significa "a última semana", "os últimos sete dias"). O Past Simple fala de um tempo terminado; para um tempo que continua até agora, o inglês usa o Present Perfect: lição Present Perfect (A2).</p>
+
+<h3>Regulares: a escrita do -⁠ED</h3>
+<p class="cond">Regra geral — acrescenta-se ED</p>
+<ul class="ex">
+<li>work <span class="ar">→</span> <span class="r2">worked</span></li>
+<li>need <span class="ar">→</span> <span class="r2">needed</span></li>
+<li>listen <span class="ar">→</span> <span class="r2">listened</span></li>
+<li>rain <span class="ar">→</span> <span class="r2">rained</span> <span class="pt">— duas vogais antes da consoante: não dobra</span></li>
+</ul>
+<p class="cond">Terminado em E — só D</p>
+<ul class="ex">
+<li>like <span class="ar">→</span> <span class="r2">liked</span></li>
+<li>dance <span class="ar">→</span> <span class="r2">danced</span></li>
+<li>agree <span class="ar">→</span> <span class="r2">agreed</span></li>
+</ul>
+<p class="cond">Consoante + Y — o Y vira IED</p>
+<ul class="ex">
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studied</span></li>
+<li>tr<s>y</s> <span class="ar">→</span> <span class="r2">tried</span></li>
+</ul>
+<p class="cond">Vogal + Y — só ED</p>
+<ul class="ex">
+<li>play <span class="ar">→</span> <span class="r2">played</span></li>
+<li>stay <span class="ar">→</span> <span class="r2">stayed</span></li>
+</ul>
+<p class="cond">Consoante + vogal + consoante, com a sílaba forte no fim — a consoante dobra</p>
+<ul class="ex">
+<li>stop <span class="ar">→</span> <span class="r2">stopped</span></li>
+<li>plan <span class="ar">→</span> <span class="r2">planned</span></li>
+<li>prefer <span class="ar">→</span> <span class="r2">preferred</span> <span class="pt">— pre-FER</span></li>
+</ul>
+<p class="cond">Sílaba forte antes do fim — não dobra no inglês americano</p>
+<ul class="ex">
+<li>visit <span class="ar">→</span> <span class="r2">visited</span> <span class="pt">— VI-sit</span></li>
+<li>open <span class="ar">→</span> <span class="r2">opened</span></li>
+<li>travel <span class="ar">→</span> <span class="r2">traveled</span> <span class="pt">— britânico: travelled</span></li>
+<li>cancel <span class="ar">→</span> <span class="r2">canceled</span> <span class="pt">— britânico: cancelled</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> W, X e Y nunca dobram: show <span class="ar">→</span> <span class="r2">showed</span>, fix <span class="ar">→</span> <span class="r2">fixed</span>.</li>
+<li><span class="tag">Exceção</span> Terminados em C ganham K: panic <span class="ar">→</span> <span class="r2">panicked</span>, picnic <span class="ar">→</span> <span class="r2">picnicked</span>.</li>
+<li><span class="tag">Exceção</span> pay <span class="ar">→</span> <span class="r2">paid</span>, say <span class="ar">→</span> <span class="r2">said</span>, lay <span class="ar">→</span> <span class="r2">laid</span>: vogal + Y, mas irregulares.</li>
+</ol>
+
+<h3>A pronúncia do -⁠ED</h3>
+<p>Normalmente, o E do -⁠ED não se pronuncia: <i>worked</i> tem uma sílaba só.</p>
+<p class="cond">/t/ — depois de p, k, f, s, sh, ch</p>
+<ul class="ex">
+<li>stopped</li>
+<li>worked</li>
+<li>laughed</li>
+<li>kissed, washed, watched</li>
+</ul>
+<p class="cond">/d/ — depois de vogal e dos outros sons</p>
+<ul class="ex">
+<li>played</li>
+<li>called</li>
+<li>loved</li>
+<li>listened</li>
+</ul>
+<p class="cond">/ɪd/ — só depois de T e D: uma sílaba a mais</p>
+<ul class="ex">
+<li>wanted</li>
+<li>decided</li>
+<li>visited</li>
+</ul>
+<p>O erro mais comum do brasileiro é pronunciar sempre a sílaba extra: <s>work-ed</s>, <s>lik-ed</s>.</p>
+
+<h3>Irregulares</h3>
+<p>Não seguem regra: é preciso decorar. O particípio (terceira coluna) é usado no Present Perfect, no Past Perfect e na voz passiva.</p>
+<table>
+<tr><th>Verbo</th><th>Passado</th><th>Particípio</th></tr>
+<tr><td>be<br>have<br>do</td><td>was, were<br>had<br>did</td><td>been<br>had<br>done</td></tr>
+<tr><td>go<br>get<br>make</td><td>went<br>got<br>made</td><td>gone<br>gotten<br>made</td></tr>
+<tr><td>say<br>tell<br>know</td><td>said<br>told<br>knew</td><td>said<br>told<br>known</td></tr>
+<tr><td>think<br>take<br>see</td><td>thought<br>took<br>saw</td><td>thought<br>taken<br>seen</td></tr>
+<tr><td>come<br>give<br>find</td><td>came<br>gave<br>found</td><td>come<br>given<br>found</td></tr>
+<tr><td>leave<br>feel<br>meet</td><td>left<br>felt<br>met</td><td>left<br>felt<br>met</td></tr>
+<tr><td>bring<br>buy<br>pay</td><td>brought<br>bought<br>paid</td><td>brought<br>bought<br>paid</td></tr>
+<tr><td>begin<br>speak<br>write</td><td>began<br>spoke<br>wrote</td><td>begun<br>spoken<br>written</td></tr>
+<tr><td>eat<br>drink<br>sing</td><td>ate<br>drank<br>sang</td><td>eaten<br>drunk<br>sung</td></tr>
+<tr><td>put<br>cut<br>read</td><td>put<br>cut<br>read /rɛd/</td><td>put<br>cut<br>read /rɛd/</td></tr>
+</table>
+<p class="cond">Iguais nas três formas</p>
+<ul class="ex">
+<li>put, cut, let, hit, cost, set, shut, quit, hurt</li>
+<li>Yesterday <span class="r1">I</span> <span class="r2">cut</span> my finger. <span class="pt">— o contexto mostra que é passado</span></li>
+</ul>
+<p><i>Read</i> se escreve igual nas três formas, mas o passado e o particípio soam como <i>red</i>.</p>
+<p class="cond">Americano × britânico</p>
+<table>
+<tr><th>Americano</th><th>Britânico</th></tr>
+<tr><td>learned, dreamed, burned</td><td>learned / learnt<br>dreamed / dreamt<br>burned / burnt</td></tr>
+<tr><td>got, gotten</td><td>got, got</td></tr>
+<tr><td>fit / fitted</td><td>fitted</td></tr>
+<tr><td>dove / dived</td><td>dived</td></tr>
+<tr><td>snuck / sneaked</td><td>sneaked</td></tr>
+</table>
+
+<h3>Negativa</h3>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">didn't</span><i>+</i><span class="r2">verbo na forma base</span><i>+</i><span>complemento</span></div>
+<p>O passado vai para o DID, igual para todas as pessoas. O verbo volta à forma base.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">talked</span> to the manager.<ul class="ex"><li><span class="r1">I</span> <span class="r4">didn't</span> <span class="r2">talk</span> to the manager.</li></ul></li>
+<li><span class="r1">My parents</span> <span class="r2">went</span> to Lisbon.<ul class="ex"><li><span class="r1">My parents</span> <span class="r4">didn't</span> <span class="r2">go</span> to Lisbon. <span class="pt">— não <s>didn't went</s></span></li></ul></li>
+</ul>
+<p>Na fala, quase sempre <i>didn't</i>. <i>Did not</i> soa formal ou enfático. Com <i>had</i>: <i>I didn't have time</i>; <i>I hadn't time</i> é britânico antiquado.</p>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r4">did</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">verbo na forma base</span><i>+</i><span>complemento</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r4">Did</span> <span class="r1">you</span> <span class="r2">like</span> the movie?<ul class="ex"><li>Yes, I did.</li><li>No, I didn't.</li></ul></li>
+<li><span class="r4">Did</span> <span class="r1">she</span> <span class="r2">call</span> you? <span class="pt">— não <s>Did she called</s></span></li>
+</ul>
+<p class="cond">Com palavra interrogativa</p>
+<ul class="ex">
+<li>Where <span class="r4">did</span> <span class="r1">you</span> <span class="r2">go</span>?</li>
+<li>What <span class="r4">did</span> <span class="r1">you</span> <span class="r2">eat</span>?</li>
+<li>Who <span class="r4">did</span> <span class="r1">you</span> <span class="r2">go</span> with? <span class="pt">— preposição no fim</span></li>
+</ul>
+<p class="cond">Pergunta sobre o sujeito — sem DID, com o verbo no passado</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">called</span>? <span class="pt">— quem ligou</span></li>
+<li>Who <span class="r4">did</span> <span class="r1">you</span> <span class="r2">call</span>? <span class="pt">— para quem você ligou</span></li>
+<li><span class="r1">What</span> <span class="r2">happened</span>? <span class="pt">— não <s>What did happen?</s></span></li>
+</ul>
+<p class="cond">Pergunta negativa — surpresa ou confirmação</p>
+<ul class="ex">
+<li><span class="r4">Didn't</span> <span class="r1">you</span> <span class="r2">get</span> my message?<ul class="ex"><li>Yes, I did. <span class="pt">= Recebi.</span></li><li>No, I didn't. <span class="pt">= Não recebi.</span></li></ul></li>
+</ul>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>My parents visited Lisbon.</td></tr>
+<tr><td>Negativa</td><td>My parents did not visit Lisbon.<br>My parents didn't visit Lisbon.</td></tr>
+<tr><td>Pergunta</td><td>Did my parents visit Lisbon?</td></tr>
+<tr><td>Pergunta negativa</td><td>Did my parents not visit Lisbon?<br>Didn't my parents visit Lisbon?</td></tr>
+</table>
+
+<h3>DID enfático</h3>
+<p>Na afirmativa, <b>did</b> dá ênfase ou contraria alguém, como "sim" ou "juro que" em português. O verbo fica na forma base.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">did</span> <span class="r2">call</span> you! <span class="pt">= Eu liguei, sim!</span></li>
+<li><span class="r1">She</span> <span class="r4">did</span> <span class="r2">say</span> that. <span class="pt">= Ela disse isso, de fato.</span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Formas reais de músicas, filmes e redes sociais. São dialetais ou informais: entenda, mas não use em textos formais.</p>
+<p class="cond">Particípio no lugar do passado</p>
+<ul class="ex">
+<li>I seen it. <span class="pt">— padrão: I saw it.</span></li>
+<li>I done my homework. <span class="pt">— padrão: I did my homework.</span></li>
+</ul>
+<p class="cond">Forma base no lugar do passado</p>
+<ul class="ex">
+<li>He come over yesterday. <span class="pt">— padrão: He came over yesterday.</span></li>
+</ul>
+<p class="cond">Passados inventados e negativa dupla</p>
+<ul class="ex">
+<li>She brung snacks. <span class="pt">— padrão: She brought snacks.</span></li>
+<li>I didn't do nothing. <span class="pt">— padrão: I didn't do anything.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>O passado aparece uma vez só.</b><br>✓ I didn't go.<br>✓ Did you see it?<br><span class="no">✗ <s>I didn't went.</s> <s>Did you saw it?</s></span></li>
+<li><b>Não junte WAS com outro verbo.</b><br>✓ I went to the beach.<br><span class="no">✗ <s>I was go to the beach.</s> <s>I was went to the beach.</s></span></li>
+<li><b>"Há dois anos" é TWO YEARS AGO, com o ago depois.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>I moved here ago two years.</s> <s>There are two years I moved here.</s></span></li>
+<li><b>O "estava" de estado é WAS, WERE, sem -⁠ING.</b><br>✓ I was tired.<br><span class="no">✗ <s>I was tiring.</s></span></li>
+<li><b>"Eu nasci" é I WAS BORN.</b><br>✓ I was born in 1995.<br><span class="no">✗ <s>I born in 1995.</s> <s>I borned in 1995.</s></span></li>
+<li><b>A pergunta precisa do DID.</b><br>✓ Where did you go?<br><span class="no">✗ <s>Where you went?</s></span></li>
+<li><b>Sem DID quando who ou what é o sujeito.</b><br>✓ Who told you?<br><span class="no">✗ <s>Who did tell you?</s></span></li>
+<li><b>Last week, sem the.</b><br>✓ I saw her last week.<br><span class="no">✗ <s>I saw her the last week.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Past Simple</h2>
-    <h3>Regular verbs: -ED</h3>
-    <ul>
-      <li>work → worked<br>need → needed<br>listen → listened</li>
-      <li>Ending in E: just D — like → liked</li>
-      <li>Consonant + Y: IED — study → studied<br>try → tried</li>
-      <li>Vowel + Y: ED — play → played (but pay → <b>paid</b>, say → <b>said</b>)</li>
-      <li>Consonant + vowel + consonant, final stress: double — stop → stopped<br>plan → planned</li>
-    </ul>
-    <h3>Pronouncing -ED</h3>
-    <ul>
-      <li>/t/ after voiceless sounds: worked<br>stopped<br>watched</li>
-      <li>/d/ after other sounds: played<br>called<br>loved</li>
-      <li>/ɪd/, an extra syllable, only after T and D: wanted<br>decided</li>
-    </ul>
-    <p class="note">Brazilians often add the extra syllable everywhere: <s>work-ed</s>, <s>lik-ed</s>.</p>
-    <h3>Common irregular verbs</h3>
-    <table>
-      <tr><th>Verb</th><th>Past</th><th>Participle</th></tr>
-      <tr><td>be<br>have<br>do</td><td>was/were<br>had<br>did</td><td>been<br>had<br>done</td></tr>
-      <tr><td>go<br>get<br>make</td><td>went<br>got<br>made</td><td>gone<br>gotten<br>made</td></tr>
-      <tr><td>say<br>tell<br>know</td><td>said<br>told<br>knew</td><td>said<br>told<br>known</td></tr>
-      <tr><td>take<br>see<br>come</td><td>took<br>saw<br>came</td><td>taken<br>seen<br>come</td></tr>
-      <tr><td>buy<br>bring<br>think</td><td>bought<br>brought<br>thought</td><td>bought<br>brought<br>thought</td></tr>
-      <tr><td>eat<br>drink<br>write</td><td>ate<br>drank<br>wrote</td><td>eaten<br>drunk<br>written</td></tr>
-      <tr><td>pay<br>meet<br>read</td><td>paid<br>met<br>read (/rɛd/)</td><td>paid<br>met<br>read</td></tr>
-    </table>
-    <h3>Negatives and questions: DID</h3>
-    <ul>
-      <li>DID works for every person, and the verb goes back to the base form: I didn't <b>go</b> (<s>didn't went</s>)<br>Did you <b>see</b> it?</li>
-      <li>"Did you like it?" — "Yes, I did." / "No, I didn't."</li>
-      <li>Where <b>did</b> you <b>go</b>?<br>Subject questions, no DID: Who <b>called</b>?<br>What <b>happened</b>?</li>
-    </ul>
-    <h3>One sentence in every form</h3>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>My parents visited Lisbon.</td></tr>
-      <tr><td>Negative</td><td>My parents did not visit Lisbon.<br>My parents didn't visit Lisbon.</td></tr>
-      <tr><td>Question</td><td>Did my parents visit Lisbon?</td></tr>
-      <tr><td>Negative question</td><td>Did my parents not visit Lisbon?<br>Didn't my parents visit Lisbon?</td></tr>
-    </table>
-    <p>The past goes into DID; the verb returns to the base form. Irregular verbs work the same: My parents <b>went</b> → My parents didn't <b>go</b>.</p>
-    <h3>When to use it</h3>
-    <ul>
-      <li>Finished actions at a finished time: In 1876, Bell made the first phone call.<br>Princess Isabel signed the Lei Áurea in 1888.</li>
-      <li>Past habits: As a child, I went to karate.</li>
-      <li>Stories: First, we took a taxi. Then we checked in. Finally, we got on the plane.</li>
-    </ul>
-    <p>Expressions: yesterday<br>last night<br>last year<br>two years <b>ago</b><br>in 1888<br>when I was a child</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>The past appears only once</b>: I <b>didn't go</b>. <b>Did</b> you <b>see</b> it? (<s>I didn't went</s>, <s>Did you saw it?</s>)</li>
-      <li><b>Don't combine WAS with another verb</b>: I <b>went</b> to the beach. (<s>I was go to the beach</s>)</li>
-      <li><b>"Há dois anos" is TWO YEARS AGO</b>, with AGO after the time: I moved here <b>two years ago</b>. (<s>ago two years</s>, <s>there are two years</s>, <s>has two years</s>)</li>
-      <li><b>"Estava" for a state is WAS / WERE</b>, not -ING: I <b>was</b> tired. (<s>I was tiring</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Past Simple</h2>
+<p class="gist">Finished actions and situations, at a time that is over.<br>Regular verbs with -⁠ED; irregular verbs from memory; DID in negatives and questions.</p>
+<div class="legend"><span class="r1">subject</span><span class="r2">verb</span><span class="r4">auxiliary (did)</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r2">past verb</span><i>+</i><span>complement</span></div>
+<p>The same form works for every person: <i>I worked</i>, <i>she worked</i>, <i>they worked</i>. Only To Be changes (<i>was</i>, <i>were</i>), covered in the lesson To Be in the Past (A1).</p>
+
+<h3>When to use it</h3>
+<p class="cond">A finished action, at a finished time</p>
+<ul class="ex">
+<li>In 1876, <span class="r1">Alexander Graham Bell</span> <span class="r2">made</span> the first telephone call.</li>
+<li><span class="r1">Princess Isabel</span> <span class="r2">signed</span> the Lei Áurea in 1888, and slavery <span class="r2">ended</span> in Brazil.</li>
+<li><span class="r1">I</span> <span class="r2">went</span> to the pharmacy yesterday.</li>
+</ul>
+<p class="cond">Actions in sequence — stories</p>
+<ul class="ex">
+<li>First, <span class="r1">we</span> <span class="r2">took</span> a taxi to the airport. Then <span class="r1">we</span> <span class="r2">checked</span> in. After that, <span class="r1">we</span> <span class="r2">had</span> a coffee. Finally, <span class="r1">we</span> <span class="r2">got</span> on the plane.</li>
+</ul>
+<p class="cond">Past habits and situations that are over</p>
+<ul class="ex">
+<li>As a child, <span class="r1">I</span> <span class="r2">went</span> to karate every Saturday.</li>
+<li><span class="r1">She</span> <span class="r2">lived</span> in Rio for five years. <span class="pt">— she doesn't live there anymore</span></li>
+</ul>
+<p>For old habits, <i>used to</i> also works: lesson Used To (A2).</p>
+<p class="cond">States and feelings in the past</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">knew</span> the answer, but <span class="r1">I</span> <span class="r2">forgot</span> it.</li>
+<li><span class="r1">We</span> <span class="r2">loved</span> the hotel.</li>
+</ul>
+
+<h3>Past forms that don't talk about the past</h3>
+<p class="cond">Hypotheses — the second conditional</p>
+<ul class="ex">
+<li>If <span class="r1">I</span> <span class="r2">had</span> a car, I would drive every day. <span class="pt">— today, I don't have one</span></li>
+</ul>
+<p>See the lesson Second Conditional (B1).</p>
+<p class="cond">More polite requests</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">wanted</span> to ask you something. <span class="pt">= Eu queria te perguntar uma coisa.</span></li>
+<li><span class="r4">Did</span> <span class="r1">you</span> <span class="r2">want</span> something? <span class="pt">— softer than Do you want…?</span></li>
+</ul>
+<p class="cond">After wish, it's time and would rather</p>
+<ul class="ex">
+<li>It's time <span class="r1">we</span> <span class="r2">left</span>. <span class="pt">= Está na hora de irmos.</span></li>
+<li>I wish <span class="r1">I</span> <span class="r2">spoke</span> French. <span class="pt">— lesson Wish, If Only, I'd Rather (B2)</span></li>
+</ul>
+
+<h3>Time expressions</h3>
+<table>
+<tr><th>Expression</th><th>Portuguese</th></tr>
+<tr><td>yesterday</td><td>ontem</td></tr>
+<tr><td>the day before yesterday</td><td>anteontem</td></tr>
+<tr><td>last night, last week, last year</td><td>ontem à noite, semana passada, ano passado</td></tr>
+<tr><td>two years ago</td><td>há dois anos</td></tr>
+<tr><td>in 1888, in May</td><td>em 1888, em maio</td></tr>
+<tr><td>when I was a child</td><td>quando eu era criança</td></tr>
+</table>
+<p><i>Last</i> takes no <i>the</i>: <i>last week</i>, not <s>the last week</s> (which means "the final week" or "the past seven days"). The Past Simple talks about a finished time; for a time that continues until now, English uses the Present Perfect: lesson Present Perfect (A2).</p>
+
+<h3>Regular verbs: spelling -⁠ED</h3>
+<p class="cond">General rule — add ED</p>
+<ul class="ex">
+<li>work <span class="ar">→</span> <span class="r2">worked</span></li>
+<li>need <span class="ar">→</span> <span class="r2">needed</span></li>
+<li>listen <span class="ar">→</span> <span class="r2">listened</span></li>
+<li>rain <span class="ar">→</span> <span class="r2">rained</span> <span class="pt">— two vowels before the consonant: no doubling</span></li>
+</ul>
+<p class="cond">Ending in E — just D</p>
+<ul class="ex">
+<li>like <span class="ar">→</span> <span class="r2">liked</span></li>
+<li>dance <span class="ar">→</span> <span class="r2">danced</span></li>
+<li>agree <span class="ar">→</span> <span class="r2">agreed</span></li>
+</ul>
+<p class="cond">Consonant + Y — Y becomes IED</p>
+<ul class="ex">
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studied</span></li>
+<li>tr<s>y</s> <span class="ar">→</span> <span class="r2">tried</span></li>
+</ul>
+<p class="cond">Vowel + Y — just ED</p>
+<ul class="ex">
+<li>play <span class="ar">→</span> <span class="r2">played</span></li>
+<li>stay <span class="ar">→</span> <span class="r2">stayed</span></li>
+</ul>
+<p class="cond">Consonant + vowel + consonant, stress on the last syllable — the consonant doubles</p>
+<ul class="ex">
+<li>stop <span class="ar">→</span> <span class="r2">stopped</span></li>
+<li>plan <span class="ar">→</span> <span class="r2">planned</span></li>
+<li>prefer <span class="ar">→</span> <span class="r2">preferred</span> <span class="pt">— pre-FER</span></li>
+</ul>
+<p class="cond">Stress before the end — no doubling in American English</p>
+<ul class="ex">
+<li>visit <span class="ar">→</span> <span class="r2">visited</span> <span class="pt">— VI-sit</span></li>
+<li>open <span class="ar">→</span> <span class="r2">opened</span></li>
+<li>travel <span class="ar">→</span> <span class="r2">traveled</span> <span class="pt">— British: travelled</span></li>
+<li>cancel <span class="ar">→</span> <span class="r2">canceled</span> <span class="pt">— British: cancelled</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> W, X and Y never double: show <span class="ar">→</span> <span class="r2">showed</span>, fix <span class="ar">→</span> <span class="r2">fixed</span>.</li>
+<li><span class="tag">Exception</span> Verbs ending in C add K: panic <span class="ar">→</span> <span class="r2">panicked</span>, picnic <span class="ar">→</span> <span class="r2">picnicked</span>.</li>
+<li><span class="tag">Exception</span> pay <span class="ar">→</span> <span class="r2">paid</span>, say <span class="ar">→</span> <span class="r2">said</span>, lay <span class="ar">→</span> <span class="r2">laid</span>: vowel + Y, but irregular.</li>
+</ol>
+
+<h3>Pronouncing -⁠ED</h3>
+<p>Usually, the E in -⁠ED is silent: <i>worked</i> has only one syllable.</p>
+<p class="cond">/t/ — after p, k, f, s, sh, ch</p>
+<ul class="ex">
+<li>stopped</li>
+<li>worked</li>
+<li>laughed</li>
+<li>kissed, washed, watched</li>
+</ul>
+<p class="cond">/d/ — after vowels and the other sounds</p>
+<ul class="ex">
+<li>played</li>
+<li>called</li>
+<li>loved</li>
+<li>listened</li>
+</ul>
+<p class="cond">/ɪd/ — only after T and D: one extra syllable</p>
+<ul class="ex">
+<li>wanted</li>
+<li>decided</li>
+<li>visited</li>
+</ul>
+<p>The most common Brazilian mistake is always pronouncing the extra syllable: <s>work-ed</s>, <s>lik-ed</s>.</p>
+
+<h3>Irregular verbs</h3>
+<p>They follow no rule: you have to memorize them. The participle (third column) is used in the Present Perfect, the Past Perfect and the passive voice.</p>
+<table>
+<tr><th>Verb</th><th>Past</th><th>Participle</th></tr>
+<tr><td>be<br>have<br>do</td><td>was, were<br>had<br>did</td><td>been<br>had<br>done</td></tr>
+<tr><td>go<br>get<br>make</td><td>went<br>got<br>made</td><td>gone<br>gotten<br>made</td></tr>
+<tr><td>say<br>tell<br>know</td><td>said<br>told<br>knew</td><td>said<br>told<br>known</td></tr>
+<tr><td>think<br>take<br>see</td><td>thought<br>took<br>saw</td><td>thought<br>taken<br>seen</td></tr>
+<tr><td>come<br>give<br>find</td><td>came<br>gave<br>found</td><td>come<br>given<br>found</td></tr>
+<tr><td>leave<br>feel<br>meet</td><td>left<br>felt<br>met</td><td>left<br>felt<br>met</td></tr>
+<tr><td>bring<br>buy<br>pay</td><td>brought<br>bought<br>paid</td><td>brought<br>bought<br>paid</td></tr>
+<tr><td>begin<br>speak<br>write</td><td>began<br>spoke<br>wrote</td><td>begun<br>spoken<br>written</td></tr>
+<tr><td>eat<br>drink<br>sing</td><td>ate<br>drank<br>sang</td><td>eaten<br>drunk<br>sung</td></tr>
+<tr><td>put<br>cut<br>read</td><td>put<br>cut<br>read /rɛd/</td><td>put<br>cut<br>read /rɛd/</td></tr>
+</table>
+<p class="cond">The same in all three forms</p>
+<ul class="ex">
+<li>put, cut, let, hit, cost, set, shut, quit, hurt</li>
+<li>Yesterday <span class="r1">I</span> <span class="r2">cut</span> my finger. <span class="pt">— the context shows it's the past</span></li>
+</ul>
+<p><i>Read</i> is spelled the same in all three forms, but the past and the participle sound like <i>red</i>.</p>
+<p class="cond">American × British</p>
+<table>
+<tr><th>American</th><th>British</th></tr>
+<tr><td>learned, dreamed, burned</td><td>learned / learnt<br>dreamed / dreamt<br>burned / burnt</td></tr>
+<tr><td>got, gotten</td><td>got, got</td></tr>
+<tr><td>fit / fitted</td><td>fitted</td></tr>
+<tr><td>dove / dived</td><td>dived</td></tr>
+<tr><td>snuck / sneaked</td><td>sneaked</td></tr>
+</table>
+
+<h3>Negative</h3>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">didn't</span><i>+</i><span class="r2">base verb</span><i>+</i><span>complement</span></div>
+<p>The past moves to DID, the same for every person. The verb goes back to its base form.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">talked</span> to the manager.<ul class="ex"><li><span class="r1">I</span> <span class="r4">didn't</span> <span class="r2">talk</span> to the manager.</li></ul></li>
+<li><span class="r1">My parents</span> <span class="r2">went</span> to Lisbon.<ul class="ex"><li><span class="r1">My parents</span> <span class="r4">didn't</span> <span class="r2">go</span> to Lisbon. <span class="pt">— not <s>didn't went</s></span></li></ul></li>
+</ul>
+<p>In speech, almost always <i>didn't</i>. <i>Did not</i> sounds formal or emphatic. With <i>had</i>: <i>I didn't have time</i>; <i>I hadn't time</i> is old-fashioned British.</p>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r4">did</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">base verb</span><i>+</i><span>complement</span><i>?</i></div>
+<p class="cond">Yes/no — with a short answer</p>
+<ul class="ex">
+<li><span class="r4">Did</span> <span class="r1">you</span> <span class="r2">like</span> the movie?<ul class="ex"><li>Yes, I did.</li><li>No, I didn't.</li></ul></li>
+<li><span class="r4">Did</span> <span class="r1">she</span> <span class="r2">call</span> you? <span class="pt">— not <s>Did she called</s></span></li>
+</ul>
+<p class="cond">With a question word</p>
+<ul class="ex">
+<li>Where <span class="r4">did</span> <span class="r1">you</span> <span class="r2">go</span>?</li>
+<li>What <span class="r4">did</span> <span class="r1">you</span> <span class="r2">eat</span>?</li>
+<li>Who <span class="r4">did</span> <span class="r1">you</span> <span class="r2">go</span> with? <span class="pt">— preposition at the end</span></li>
+</ul>
+<p class="cond">Questions about the subject — no DID, past verb</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">called</span>? <span class="pt">— who made the call</span></li>
+<li>Who <span class="r4">did</span> <span class="r1">you</span> <span class="r2">call</span>? <span class="pt">— who received the call</span></li>
+<li><span class="r1">What</span> <span class="r2">happened</span>? <span class="pt">— not <s>What did happen?</s></span></li>
+</ul>
+<p class="cond">Negative questions — surprise or checking</p>
+<ul class="ex">
+<li><span class="r4">Didn't</span> <span class="r1">you</span> <span class="r2">get</span> my message?<ul class="ex"><li>Yes, I did. <span class="pt">= I got it.</span></li><li>No, I didn't. <span class="pt">= I didn't get it.</span></li></ul></li>
+</ul>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>My parents visited Lisbon.</td></tr>
+<tr><td>Negative</td><td>My parents did not visit Lisbon.<br>My parents didn't visit Lisbon.</td></tr>
+<tr><td>Question</td><td>Did my parents visit Lisbon?</td></tr>
+<tr><td>Negative question</td><td>Did my parents not visit Lisbon?<br>Didn't my parents visit Lisbon?</td></tr>
+</table>
+
+<h3>Emphatic DID</h3>
+<p>In the affirmative, <b>did</b> adds emphasis or contradicts someone, like "sim" or "juro que" in Portuguese. The verb stays in its base form.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">did</span> <span class="r2">call</span> you! <span class="pt">= Eu liguei, sim!</span></li>
+<li><span class="r1">She</span> <span class="r4">did</span> <span class="r2">say</span> that. <span class="pt">= Ela disse isso, de fato.</span></li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>Real forms from songs, movies and social media. They are dialect or informal: understand them, but don't use them in formal writing.</p>
+<p class="cond">Participle instead of past</p>
+<ul class="ex">
+<li>I seen it. <span class="pt">— standard: I saw it.</span></li>
+<li>I done my homework. <span class="pt">— standard: I did my homework.</span></li>
+</ul>
+<p class="cond">Base form instead of past</p>
+<ul class="ex">
+<li>He come over yesterday. <span class="pt">— standard: He came over yesterday.</span></li>
+</ul>
+<p class="cond">Made-up past forms and double negatives</p>
+<ul class="ex">
+<li>She brung snacks. <span class="pt">— standard: She brought snacks.</span></li>
+<li>I didn't do nothing. <span class="pt">— standard: I didn't do anything.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>The past appears only once.</b><br>✓ I didn't go.<br>✓ Did you see it?<br><span class="no">✗ <s>I didn't went.</s> <s>Did you saw it?</s></span></li>
+<li><b>Don't put WAS before another verb.</b><br>✓ I went to the beach.<br><span class="no">✗ <s>I was go to the beach.</s> <s>I was went to the beach.</s></span></li>
+<li><b>"Há dois anos" is TWO YEARS AGO, with ago after.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>I moved here ago two years.</s> <s>There are two years I moved here.</s></span></li>
+<li><b>The "estava" of a state is WAS, WERE, without -⁠ING.</b><br>✓ I was tired.<br><span class="no">✗ <s>I was tiring.</s></span></li>
+<li><b>"Eu nasci" is I WAS BORN.</b><br>✓ I was born in 1995.<br><span class="no">✗ <s>I born in 1995.</s> <s>I borned in 1995.</s></span></li>
+<li><b>Questions need DID.</b><br>✓ Where did you go?<br><span class="no">✗ <s>Where you went?</s></span></li>
+<li><b>No DID when who or what is the subject.</b><br>✓ Who told you?<br><span class="no">✗ <s>Who did tell you?</s></span></li>
+<li><b>Last week, without the.</b><br>✓ I saw her last week.<br><span class="no">✗ <s>I saw her the last week.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
