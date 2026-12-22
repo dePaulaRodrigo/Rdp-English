@@ -162,7 +162,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":13},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"s-possession-is-has","title":"'S: Possession, Is or Has?","area":"Inglês Cotidiano","icon":"🔍","color":"#efe9f3","level":"A2","part":5,"order":25.1,"tags":["'s","contractions","possessive 's","is","has","it's / its","who's / whose"],"kw":["Como descobrir","Depois de pronome","How to tell","After a pronoun"],"v":"9f274b07","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"s-possession-is-has","title":"'S: Possession, Is or Has?","area":"Inglês Cotidiano","icon":"🔍","color":"#efe9f3","level":"A2","part":5,"order":25.1,"tags":["'s","contractions","possessive 's","is","has","it's / its","who's / whose"],"kw":["Como descobrir","Depois de pronome e de palavra interrogativa","O 's de posse em detalhe","A pronúncia do 's","Outros 's","Registro","How to tell","After pronouns and question words","Possessive 's in detail","Pronouncing 's","Other 's","Register"],"v":"8f291f50","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":18},
 {"id":"dialogue-medium","type":"gap","n":13},
 {"id":"type-gap","type":"gap","n":8}]},

@@ -5,79 +5,301 @@ addLesson({
   tags:["'s","contractions","possessive 's","is","has","it's / its","who's / whose"],
   explanation:{
 pt:`
-    <h2>'S: Possession, Is or Has?</h2>
-    <p>Depois de um nome ou de um substantivo, o 's pode ser três coisas diferentes. A escrita é a mesma; quem decide é a <b>palavra que vem logo depois</b>.</p>
-    <ul>
-      <li>Posse — Clara's car (o carro da Clara)</li>
-      <li>is — Clara's a doctor. = Clara is a doctor.</li>
-      <li>has — Clara's been to Chile. = Clara has been to Chile.</li>
-    </ul>
-    <h3>Como descobrir</h3>
-    <p>Olhe a palavra logo depois do 's:</p>
-    <table>
-      <tr><th>Depois do 's</th><th>O 's é</th><th>Exemplo</th></tr>
-      <tr><td>substantivo</td><td>posse</td><td>Clara's car</td></tr>
-      <tr><td>artigo (a, an, the)</td><td>is</td><td>Clara's a doctor.</td></tr>
-      <tr><td>adjetivo</td><td>is</td><td>Clara's tired.</td></tr>
-      <tr><td>verbo com -ing</td><td>is</td><td>Clara's working.</td></tr>
-      <tr><td>lugar ou preposição</td><td>is</td><td>Clara's at home.<br>Clara's from Chile.</td></tr>
-      <tr><td>got</td><td>has</td><td>Clara's got two cats.</td></tr>
-      <tr><td>particípio (been, seen, finished…)</td><td>has</td><td>Clara's been to Chile.<br>Clara's finished the report.</td></tr>
-    </table>
-    <p class="note">Teste rápido: troque o 's por <i>is</i> e depois por <i>has</i>. Se uma das frases ficar certa, é contração. Se nenhuma ficar, é posse: Clara's car → <s>Clara is car</s>, <s>Clara has car</s> → posse.</p>
-    <h3>Depois de pronome</h3>
-    <p>Depois de <i>he, she, it, that, there, who, what, where, nobody</i>, o 's <b>nunca é posse</b>: é <i>is</i> ou <i>has</i>, e a mesma tabela decide qual.</p>
-    <ul>
-      <li>He's tired. = He is tired.</li>
-      <li>It's been a long day. = It has been a long day.</li>
-      <li>Who's that? = Who is that?</li>
-      <li>There's a problem. = There is a problem.</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>It's × its.</b> <i>It's</i> = it is ou it has. <i>Its</i>, sem apóstrofo, é posse: The company changed its name.</li>
-      <li><b>Who's × whose.</b> <i>Who's</i> = who is ou who has. <i>Whose</i> = de quem: Whose car is this? (lição Whose, A2)</li>
-      <li><b>Let's</b>: o 's é <i>us</i> — Let's go. = Let us go.</li>
-      <li><b>Voz passiva</b>: o particípio também pode vir depois de <i>is</i> — The car's made in Japan. = The car is made in Japan. Se a frase descreve como algo é feito, é <i>is</i>; se diz o que alguém já fez, é <i>has</i>.</li>
-    </ul>
-    <p class="note">Com substantivos e nomes, a contração (Clara's tired) é comum na fala e em textos informais. Em textos formais, prefira a forma completa: Clara is tired.</p>`,
+<div class="kit">
+<h2>'S: Possession, Is or Has?</h2>
+<p class="gist">O mesmo 's pode ser posse, <i>is</i> ou <i>has</i>.<br>Quem decide é a palavra que vem logo depois.</p>
+<div class="legend"><span class="r1">'s de posse</span><span class="r2">'s = is</span><span class="r3">'s = has</span></div>
+<div class="formula"><span>nome ou pronome</span><i>+</i><span>'s</span><i>+</i><span>a palavra seguinte decide</span></div>
+<ul class="ex">
+<li>Clara<span class="r1">'s</span> car <span class="pt">= o carro da Clara</span></li>
+<li>Clara<span class="r2">'s</span> a doctor. <span class="pt">= Clara is a doctor.</span></li>
+<li>Clara<span class="r3">'s</span> been to Chile. <span class="pt">= Clara has been to Chile.</span></li>
+</ul>
+
+<h3>Como descobrir</h3>
+<table>
+<tr><th>Depois do 's</th><th>O 's é</th><th>Exemplo</th></tr>
+<tr><td>substantivo</td><td>posse</td><td>Clara<span class="r1">'s</span> car</td></tr>
+<tr><td>artigo: a, an, the</td><td>is</td><td>Clara<span class="r2">'s</span> a doctor.</td></tr>
+<tr><td>adjetivo</td><td>is</td><td>Clara<span class="r2">'s</span> tired.</td></tr>
+<tr><td>verbo com -⁠ING</td><td>is</td><td>Clara<span class="r2">'s</span> working.</td></tr>
+<tr><td>lugar ou preposição</td><td>is</td><td>Clara<span class="r2">'s</span> at home.<br>Clara<span class="r2">'s</span> from Chile.</td></tr>
+<tr><td>going to</td><td>is</td><td>Clara<span class="r2">'s</span> going to call.</td></tr>
+<tr><td>got</td><td>has</td><td>Clara<span class="r3">'s</span> got two cats.</td></tr>
+<tr><td>particípio</td><td>has</td><td>Clara<span class="r3">'s</span> been to Chile.<br>Clara<span class="r3">'s</span> finished the report.</td></tr>
+</table>
+<p class="cond">Teste rápido — troque o 's por is e depois por has</p>
+<ul class="ex">
+<li>Clara's tired. <span class="ar">→</span> Clara is tired. <span class="pt">— funciona: é is</span></li>
+<li>Clara's finished. <span class="ar">→</span> Clara has finished. <span class="pt">— funciona: é has</span></li>
+<li>Clara's car <span class="ar">→</span> <s>Clara is car</s>, <s>Clara has car</s> <span class="pt">— nenhuma funciona: é posse</span></li>
+</ul>
+<p><i>Got</i> e o particípio são as pistas do <i>has</i>. Mais nas lições Have × Have Got (A2) e Present Perfect (A2).</p>
+
+<h3>Depois de pronome e de palavra interrogativa</h3>
+<p>Depois de <i>he, she, it, that, there, here, who, what, where, how, nobody, everybody</i>, o 's nunca é posse: é <i>is</i> ou <i>has</i>, e a mesma tabela decide.</p>
+<ul class="ex">
+<li>He<span class="r2">'s</span> tired. <span class="pt">= He is tired.</span></li>
+<li>It<span class="r3">'s</span> been a long day. <span class="pt">= It has been a long day.</span></li>
+<li>Who<span class="r2">'s</span> that? <span class="pt">= Who is that?</span></li>
+<li>Where<span class="r3">'s</span> he been? <span class="pt">= Where has he been?</span></li>
+<li>There<span class="r2">'s</span> a problem. <span class="pt">= There is a problem.</span></li>
+<li>How<span class="r2">'s</span> it going? <span class="pt">= How is it going?</span></li>
+<li>Nobody<span class="r2">'s</span> perfect. <span class="pt">= Nobody is perfect.</span></li>
+</ul>
+<p>Os pronomes têm a própria forma de posse, sem apóstrofo: <i>his</i>, <i>its</i>, <i>whose</i>.</p>
+
+<h3>O 's de posse em detalhe</h3>
+<p class="cond">Plural com S — só o apóstrofo</p>
+<ul class="ex">
+<li>my parents<span class="r1">'</span> house <span class="pt">= a casa dos meus pais</span></li>
+<li>the students<span class="r1">'</span> books</li>
+</ul>
+<p class="cond">Plural sem S — 's normal</p>
+<ul class="ex">
+<li>the children<span class="r1">'s</span> toys</li>
+<li>women<span class="r1">'s</span> rights</li>
+</ul>
+<p class="cond">Nome terminado em S — as duas formas existem</p>
+<ul class="ex">
+<li>James<span class="r1">'s</span> car <span class="pt">— a forma mais comum hoje</span></li>
+<li>James<span class="r1">'</span> car <span class="pt">— também aceita</span></li>
+</ul>
+<p class="cond">Sem o substantivo — a casa, a loja, o consultório</p>
+<ul class="ex">
+<li>I'm at my mom<span class="r1">'s</span>. <span class="pt">= na casa da minha mãe</span></li>
+<li>I need to go to the dentist<span class="r1">'s</span>. <span class="pt">= ao dentista</span></li>
+<li>This phone isn't mine. It's Clara<span class="r1">'s</span>. <span class="pt">= é da Clara</span></li>
+</ul>
+<p class="cond">Posse conjunta — o 's só no último nome</p>
+<ul class="ex">
+<li>Ana and Leo<span class="r1">'s</span> apartment <span class="pt">— um apartamento dos dois</span></li>
+<li>Ana<span class="r1">'s</span> and Leo<span class="r1">'s</span> apartments <span class="pt">— um de cada</span></li>
+</ul>
+<p>O uso completo da posse está na lição Possessive 's (A1).</p>
+
+<h3>A pronúncia do 's</h3>
+<p>É a mesma para os três: segue a regra do S do plural.</p>
+<table>
+<tr><th>Som</th><th>Exemplo</th></tr>
+<tr><td>/s/ — depois de p, t, k, f</td><td>Pat's here.<br>Mark's car</td></tr>
+<tr><td>/z/ — depois de vogal e dos outros sons</td><td>Clara's tired.<br>John's been there.</td></tr>
+<tr><td>/ɪz/ — depois de s, z, sh, ch, j, x</td><td>Max's car<br>the boss's office</td></tr>
+</table>
+<p>Depois desses últimos sons, a contração de <i>is</i> e <i>has</i> é rara na escrita: escreva <i>The bus is late</i>, <i>Max has left</i>.</p>
+
+<h3>Outros 's</h3>
+<p class="cond">Let's — o 's é us</p>
+<ul class="ex">
+<li>Let's go. <span class="pt">= Let us go. Vamos.</span></li>
+</ul>
+<p>Mais na lição Imperative and Let's (A1).</p>
+<p class="cond">'s = does — só na fala informal, em perguntas</p>
+<ul class="ex">
+<li>What's he want? <span class="pt">= What does he want?</span></li>
+<li>How's that work? <span class="pt">= How does that work?</span></li>
+</ul>
+<p class="cond">Passiva — o particípio depois de is</p>
+<ul class="ex">
+<li>The car<span class="r2">'s</span> made in Japan. <span class="pt">= The car is made in Japan.</span></li>
+<li>The car<span class="r3">'s</span> broken down again. <span class="pt">= The car has broken down again.</span></li>
+</ul>
+<p>Se a frase descreve como algo é, é <i>is</i>. Se conta o que aconteceu até agora, é <i>has</i>. Na dúvida, o contexto decide. A passiva está na lição The Passive Voice (B1).</p>
+
+<h3>Registro</h3>
+<p class="cond">Com pronomes — normal em qualquer texto, menos no muito formal</p>
+<ul class="ex">
+<li>It's late. She's left.</li>
+</ul>
+<p class="cond">Com substantivos e nomes — comum na fala e em textos informais</p>
+<ul class="ex">
+<li>My sister's on vacation. <span class="ar">→</span> My sister is on vacation. <span class="pt">— no texto formal, a forma completa</span></li>
+</ul>
+<p class="cond">No fim da frase — nunca contraído</p>
+<ul class="ex">
+<li>I don't know where Clara is. <span class="pt">— <s>where Clara's</s></span></li>
+<li>Yes, she has. <span class="pt">— <s>Yes, she's</s></span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Formas reais de placas, cardápios e redes sociais. Entenda, mas não escreva assim.</p>
+<p class="cond">Apóstrofo no plural comum</p>
+<ul class="ex">
+<li>Apple's for sale. <span class="pt">— padrão: Apples for sale.</span></li>
+<li>Pizza's and burger's <span class="pt">— padrão: pizzas and burgers</span></li>
+</ul>
+<p class="cond">There's com plural — muito comum na fala, até entre nativos cultos</p>
+<ul class="ex">
+<li>There's two problems. <span class="pt">— padrão: There are two problems.</span></li>
+</ul>
+<p class="cond">Its' e your's — formas que não existem</p>
+<ul class="ex">
+<li>The dog wagged its' tail. <span class="pt">— padrão: its tail</span></li>
+<li>Is this your's? <span class="pt">— padrão: yours</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>It's = it is ou it has; its = dele, dela, de uma coisa.</b><br>✓ The company changed its name.<br>✓ It's been a long day.<br><span class="no">✗ <s>The company changed it's name.</s></span></li>
+<li><b>Who's = who is ou who has; whose = de quem.</b><br>✓ Whose car is this?<br>✓ Who's coming?<br><span class="no">✗ <s>Who's car is this?</s></span></li>
+<li><b>Plural não leva apóstrofo.</b><br>✓ I have two cars.<br><span class="no">✗ <s>I have two car's.</s></span></li>
+<li><b>Plural com S: o apóstrofo vem depois do S.</b><br>✓ my parents' house<br><span class="no">✗ <s>my parent's house</s> (= de um dos pais)</span></li>
+<li><b>Pronome possessivo não leva apóstrofo.</b><br>✓ This is yours. It's hers.<br><span class="no">✗ <s>This is your's.</s> <s>It's her's.</s></span></li>
+<li><b>"A casa do João" não é "the house of João".</b><br>✓ João's house<br><span class="no">✗ <s>the house of João</s></span></li>
+<li><b>Contração não vai no fim da frase.</b><br>✓ I know who she is.<br><span class="no">✗ <s>I know who she's.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>'S: Possession, Is or Has?</h2>
-    <p>After a name or a noun, 's can be three different things. The spelling is the same; the <b>word right after it</b> decides.</p>
-    <ul>
-      <li>Possession — Clara's car</li>
-      <li>is — Clara's a doctor. = Clara is a doctor.</li>
-      <li>has — Clara's been to Chile. = Clara has been to Chile.</li>
-    </ul>
-    <h3>How to tell</h3>
-    <p>Look at the word right after 's:</p>
-    <table>
-      <tr><th>After 's</th><th>'s is</th><th>Example</th></tr>
-      <tr><td>noun</td><td>possession</td><td>Clara's car</td></tr>
-      <tr><td>article (a, an, the)</td><td>is</td><td>Clara's a doctor.</td></tr>
-      <tr><td>adjective</td><td>is</td><td>Clara's tired.</td></tr>
-      <tr><td>-ing verb</td><td>is</td><td>Clara's working.</td></tr>
-      <tr><td>place or preposition</td><td>is</td><td>Clara's at home.<br>Clara's from Chile.</td></tr>
-      <tr><td>got</td><td>has</td><td>Clara's got two cats.</td></tr>
-      <tr><td>past participle (been, seen, finished…)</td><td>has</td><td>Clara's been to Chile.<br>Clara's finished the report.</td></tr>
-    </table>
-    <p class="note">Quick test: replace 's with <i>is</i>, then with <i>has</i>. If one of them works, it is a contraction. If neither works, it is possession: Clara's car → <s>Clara is car</s>, <s>Clara has car</s> → possession.</p>
-    <h3>After a pronoun</h3>
-    <p>After <i>he, she, it, that, there, who, what, where, nobody</i>, 's is <b>never possession</b>: it is <i>is</i> or <i>has</i>, and the same table decides which.</p>
-    <ul>
-      <li>He's tired. = He is tired.</li>
-      <li>It's been a long day. = It has been a long day.</li>
-      <li>Who's that? = Who is that?</li>
-      <li>There's a problem. = There is a problem.</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>It's × its.</b> <i>It's</i> = it is or it has. <i>Its</i>, with no apostrophe, shows possession: The company changed its name.</li>
-      <li><b>Who's × whose.</b> <i>Who's</i> = who is or who has. <i>Whose</i> asks about the owner: Whose car is this? (lesson Whose, A2)</li>
-      <li><b>Let's</b>: here 's is <i>us</i> — Let's go. = Let us go.</li>
-      <li><b>Passive voice</b>: a past participle can also follow <i>is</i> — The car's made in Japan. = The car is made in Japan. If the sentence describes how something is done, it is <i>is</i>; if it says what someone has already done, it is <i>has</i>.</li>
-    </ul>
-    <p class="note">With nouns and names, the contraction (Clara's tired) is common in speech and informal writing. In formal writing, prefer the full form: Clara is tired.</p>`
+<div class="kit">
+<h2>'S: Possession, Is or Has?</h2>
+<p class="gist">The same 's can be possession, <i>is</i> or <i>has</i>.<br>The word right after it decides.</p>
+<div class="legend"><span class="r1">possessive 's</span><span class="r2">'s = is</span><span class="r3">'s = has</span></div>
+<div class="formula"><span>name or pronoun</span><i>+</i><span>'s</span><i>+</i><span>the next word decides</span></div>
+<ul class="ex">
+<li>Clara<span class="r1">'s</span> car <span class="pt">= o carro da Clara</span></li>
+<li>Clara<span class="r2">'s</span> a doctor. <span class="pt">= Clara is a doctor.</span></li>
+<li>Clara<span class="r3">'s</span> been to Chile. <span class="pt">= Clara has been to Chile.</span></li>
+</ul>
+
+<h3>How to tell</h3>
+<table>
+<tr><th>After the 's</th><th>The 's is</th><th>Example</th></tr>
+<tr><td>noun</td><td>possession</td><td>Clara<span class="r1">'s</span> car</td></tr>
+<tr><td>article: a, an, the</td><td>is</td><td>Clara<span class="r2">'s</span> a doctor.</td></tr>
+<tr><td>adjective</td><td>is</td><td>Clara<span class="r2">'s</span> tired.</td></tr>
+<tr><td>verb with -⁠ING</td><td>is</td><td>Clara<span class="r2">'s</span> working.</td></tr>
+<tr><td>place or preposition</td><td>is</td><td>Clara<span class="r2">'s</span> at home.<br>Clara<span class="r2">'s</span> from Chile.</td></tr>
+<tr><td>going to</td><td>is</td><td>Clara<span class="r2">'s</span> going to call.</td></tr>
+<tr><td>got</td><td>has</td><td>Clara<span class="r3">'s</span> got two cats.</td></tr>
+<tr><td>past participle</td><td>has</td><td>Clara<span class="r3">'s</span> been to Chile.<br>Clara<span class="r3">'s</span> finished the report.</td></tr>
+</table>
+<p class="cond">Quick test — replace the 's with is, then with has</p>
+<ul class="ex">
+<li>Clara's tired. <span class="ar">→</span> Clara is tired. <span class="pt">— it works: it's is</span></li>
+<li>Clara's finished. <span class="ar">→</span> Clara has finished. <span class="pt">— it works: it's has</span></li>
+<li>Clara's car <span class="ar">→</span> <s>Clara is car</s>, <s>Clara has car</s> <span class="pt">— neither works: it's possession</span></li>
+</ul>
+<p><i>Got</i> and the past participle are the clues for <i>has</i>. More in the lessons Have × Have Got (A2) and Present Perfect (A2).</p>
+
+<h3>After pronouns and question words</h3>
+<p>After <i>he, she, it, that, there, here, who, what, where, how, nobody, everybody</i>, the 's is never possession: it's <i>is</i> or <i>has</i>, and the same table decides.</p>
+<ul class="ex">
+<li>He<span class="r2">'s</span> tired. <span class="pt">= He is tired.</span></li>
+<li>It<span class="r3">'s</span> been a long day. <span class="pt">= It has been a long day.</span></li>
+<li>Who<span class="r2">'s</span> that? <span class="pt">= Who is that?</span></li>
+<li>Where<span class="r3">'s</span> he been? <span class="pt">= Where has he been?</span></li>
+<li>There<span class="r2">'s</span> a problem. <span class="pt">= There is a problem.</span></li>
+<li>How<span class="r2">'s</span> it going? <span class="pt">= How is it going?</span></li>
+<li>Nobody<span class="r2">'s</span> perfect. <span class="pt">= Nobody is perfect.</span></li>
+</ul>
+<p>Pronouns have their own possessive forms, with no apostrophe: <i>his</i>, <i>its</i>, <i>whose</i>.</p>
+
+<h3>Possessive 's in detail</h3>
+<p class="cond">Plurals with S — just the apostrophe</p>
+<ul class="ex">
+<li>my parents<span class="r1">'</span> house <span class="pt">= a casa dos meus pais</span></li>
+<li>the students<span class="r1">'</span> books</li>
+</ul>
+<p class="cond">Plurals without S — regular 's</p>
+<ul class="ex">
+<li>the children<span class="r1">'s</span> toys</li>
+<li>women<span class="r1">'s</span> rights</li>
+</ul>
+<p class="cond">Names ending in S — both forms exist</p>
+<ul class="ex">
+<li>James<span class="r1">'s</span> car <span class="pt">— the most common form today</span></li>
+<li>James<span class="r1">'</span> car <span class="pt">— also accepted</span></li>
+</ul>
+<p class="cond">Without the noun — the house, the store, the office</p>
+<ul class="ex">
+<li>I'm at my mom<span class="r1">'s</span>. <span class="pt">= na casa da minha mãe</span></li>
+<li>I need to go to the dentist<span class="r1">'s</span>. <span class="pt">= ao dentista</span></li>
+<li>This phone isn't mine. It's Clara<span class="r1">'s</span>. <span class="pt">= é da Clara</span></li>
+</ul>
+<p class="cond">Joint possession — 's only on the last name</p>
+<ul class="ex">
+<li>Ana and Leo<span class="r1">'s</span> apartment <span class="pt">— one apartment they share</span></li>
+<li>Ana<span class="r1">'s</span> and Leo<span class="r1">'s</span> apartments <span class="pt">— one each</span></li>
+</ul>
+<p>The full use of possession is in the lesson Possessive 's (A1).</p>
+
+<h3>Pronouncing 's</h3>
+<p>It's the same for all three: it follows the rule for the plural S.</p>
+<table>
+<tr><th>Sound</th><th>Example</th></tr>
+<tr><td>/s/ — after p, t, k, f</td><td>Pat's here.<br>Mark's car</td></tr>
+<tr><td>/z/ — after vowels and other sounds</td><td>Clara's tired.<br>John's been there.</td></tr>
+<tr><td>/ɪz/ — after s, z, sh, ch, j, x</td><td>Max's car<br>the boss's office</td></tr>
+</table>
+<p>After those last sounds, contracted <i>is</i> and <i>has</i> are rare in writing: write <i>The bus is late</i>, <i>Max has left</i>.</p>
+
+<h3>Other 's</h3>
+<p class="cond">Let's — the 's is us</p>
+<ul class="ex">
+<li>Let's go. <span class="pt">= Let us go. Vamos.</span></li>
+</ul>
+<p>More in the lesson Imperative and Let's (A1).</p>
+<p class="cond">'s = does — only in informal speech, in questions</p>
+<ul class="ex">
+<li>What's he want? <span class="pt">= What does he want?</span></li>
+<li>How's that work? <span class="pt">= How does that work?</span></li>
+</ul>
+<p class="cond">Passive — a past participle after is</p>
+<ul class="ex">
+<li>The car<span class="r2">'s</span> made in Japan. <span class="pt">= The car is made in Japan.</span></li>
+<li>The car<span class="r3">'s</span> broken down again. <span class="pt">= The car has broken down again.</span></li>
+</ul>
+<p>If the sentence describes how something is, it's <i>is</i>. If it tells what has happened up to now, it's <i>has</i>. When in doubt, context decides. The passive is in the lesson The Passive Voice (B1).</p>
+
+<h3>Register</h3>
+<p class="cond">With pronouns — normal in any text except very formal ones</p>
+<ul class="ex">
+<li>It's late. She's left.</li>
+</ul>
+<p class="cond">With nouns and names — common in speech and informal writing</p>
+<ul class="ex">
+<li>My sister's on vacation. <span class="ar">→</span> My sister is on vacation. <span class="pt">— the full form in formal writing</span></li>
+</ul>
+<p class="cond">At the end of a sentence — never contracted</p>
+<ul class="ex">
+<li>I don't know where Clara is. <span class="pt">— <s>where Clara's</s></span></li>
+<li>Yes, she has. <span class="pt">— <s>Yes, she's</s></span></li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>Real forms from signs, menus and social media. Understand them, but don't write them.</p>
+<p class="cond">An apostrophe in an ordinary plural</p>
+<ul class="ex">
+<li>Apple's for sale. <span class="pt">— standard: Apples for sale.</span></li>
+<li>Pizza's and burger's <span class="pt">— standard: pizzas and burgers</span></li>
+</ul>
+<p class="cond">There's with a plural — very common in speech, even among educated native speakers</p>
+<ul class="ex">
+<li>There's two problems. <span class="pt">— standard: There are two problems.</span></li>
+</ul>
+<p class="cond">Its' and your's — forms that don't exist</p>
+<ul class="ex">
+<li>The dog wagged its' tail. <span class="pt">— standard: its tail</span></li>
+<li>Is this your's? <span class="pt">— standard: yours</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>It's = it is or it has; its = belonging to it.</b><br>✓ The company changed its name.<br>✓ It's been a long day.<br><span class="no">✗ <s>The company changed it's name.</s></span></li>
+<li><b>Who's = who is or who has; whose = de quem.</b><br>✓ Whose car is this?<br>✓ Who's coming?<br><span class="no">✗ <s>Who's car is this?</s></span></li>
+<li><b>Plurals take no apostrophe.</b><br>✓ I have two cars.<br><span class="no">✗ <s>I have two car's.</s></span></li>
+<li><b>Plural with S: the apostrophe goes after the S.</b><br>✓ my parents' house<br><span class="no">✗ <s>my parent's house</s> (= one parent's)</span></li>
+<li><b>Possessive pronouns take no apostrophe.</b><br>✓ This is yours. It's hers.<br><span class="no">✗ <s>This is your's.</s> <s>It's her's.</s></span></li>
+<li><b>"A casa do João" is not "the house of João".</b><br>✓ João's house<br><span class="no">✗ <s>the house of João</s></span></li>
+<li><b>No contraction at the end of a sentence.</b><br>✓ I know who she is.<br><span class="no">✗ <s>I know who she's.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", title:"Multiple choice — what does 's mean?", type:"mc",
