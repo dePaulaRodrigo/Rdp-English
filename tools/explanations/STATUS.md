@@ -84,7 +84,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 62 | `first-conditional` — Zero and First Conditional | A2 | feito (0049bc6) | feito |
 | 2 | `capital-letters` — Capital Letters | A1 | feito (d3be421) | feito |
 | 3 | `numbers` — Numbers | A1 | feito (6840890) | feito |
-| 4 | `nouns` — Nouns | A1 | em andamento (2026-12-22 06:04 UTC) | — |
+| 4 | `nouns` — Nouns | A1 | feito (c40a780) | feito |
 | 5 | `articles` — Articles | A1 | em andamento (2026-12-22 06:04 UTC) | — |
 | 6 | `pronouns` — Personal Pronouns and Possessives | A1 | em andamento (2026-12-22 06:04 UTC) | — |
 | 7 | `possessive-s` — Possessive 's | A1 | em andamento (2026-12-22 06:04 UTC) | — |
