@@ -242,7 +242,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"adverbs","title":"Adverbs","area":"Inglês Cotidiano","icon":"🏃","color":"#e6eef4","level":"A2","part":8,"order":38,"tags":["adverbs","-ly","well","fast","hard","hardly","lately","adverb position","pretty","hobbies and sports"],"kw":["-LY = -mente","Sem -LY","Cuidado: o -LY muda o sentido","Adjetivos em -LY","Onde fica","-LY","Without -LY","Careful: -LY changes the meaning","Adjectives ending in -LY","Position"],"v":"d3d066b0","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"adverbs","title":"Adverbs","area":"Inglês Cotidiano","icon":"🏃","color":"#e6eef4","level":"A2","part":8,"order":38,"tags":["adverbs","-ly","well","fast","hard","hardly","lately","adverb position","pretty","hobbies and sports"],"kw":["O que o advérbio modifica","Tipos de advérbio","-⁠LY = -mente","A ortografia do -⁠LY","GOOD → WELL","Advérbios sem -⁠LY — iguais ao adjetivo","O -⁠LY que muda o sentido","Adjetivos que terminam em -⁠LY","Onde fica o advérbio","Intensidade","Advérbios de tempo comuns","Advérbios que enganam","Comparativo dos advérbios","What an adverb modifies","Types of adverbs","-⁠LY","Spelling -⁠LY","Adverbs without -⁠LY — same as the adjective","When -⁠LY changes the meaning","Adjectives ending in -⁠LY","Where the adverb goes","Degree","Common adverbs of time","Tricky adverbs for Brazilians","Comparing adverbs"],"v":"a7938685","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":10},
 {"id":"dialogue-hard","type":"gap","n":9},
