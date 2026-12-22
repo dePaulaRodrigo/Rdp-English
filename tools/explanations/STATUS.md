@@ -98,5 +98,5 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 17 | `present-continuous` — Present Continuous | A1 | feito (9a838f7) | feito |
 | 31 | `can` — Can | A1 | feito (ade4d4a) | feito |
 | 37 | `adjectives` — Adjectives | A1 | feito (dc3611e) | feito |
-| 46 | `many-much` — Many, Much, A Lot Of | A1 | em andamento (2026-12-22 08:03 UTC) | — |
+| 46 | `many-much` — Many, Much, A Lot Of | A1 | feito (3489725) | feito |
 | 50 | `in-on-at-time` — In, On, At (Time) | A1 | em andamento (2026-12-22 08:03 UTC) | — |
