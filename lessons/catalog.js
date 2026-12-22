@@ -156,7 +156,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-medium","type":"gap","n":5},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"present-perfect","title":"Present Perfect","area":"Inglês Cotidiano","icon":"🌏","color":"#e5f0f5","level":"A2","part":5,"order":25,"tags":["present perfect","have + past participle","ever","never","already","yet","just","been vs gone","life experiences","travel"],"kw":["Como se forma","Past Simple × Present Perfect","Os usos","Ever, never, already, yet, just, still","Been × gone","Superlativo e \"primeira vez\"","How to form it","The uses","Superlatives and \"the first time\""],"v":"c2dcf9c0","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"present-perfect","title":"Present Perfect","area":"Inglês Cotidiano","icon":"🌏","color":"#e5f0f5","level":"A2","part":5,"order":25,"tags":["present perfect","have + past participle","ever","never","already","yet","just","been vs gone","life experiences","travel"],"kw":["O particípio","Past Simple × Present Perfect","Ever, never, already, yet, just, still","Been × gone","Superlativo e \"primeira vez\"","Como o português diz","Americano × britânico","The past participle","Superlatives and \"the first time\"","How Portuguese says it","American × British"],"v":"09757447","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":11},
 {"id":"dialogue-hard","type":"gap","n":13},
