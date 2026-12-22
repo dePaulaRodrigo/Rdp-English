@@ -9,7 +9,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":19},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"numbers","title":"Numbers","area":"Inglês Cotidiano","icon":"🔢","color":"#fdf1dc","level":"A1","part":1,"order":3,"tags":["numbers","prices","years","dates","ordinal numbers","math","market","birthdays"],"kw":["Números cardinais","Casas decimais","Preços","Onzecentos","Anos","Números ordinais","Datas","Matemática","Cardinal numbers","Decimals","Prices","Hundreds for thousands","Years","Ordinal numbers","Dates","Math"],"v":"31376438","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"numbers","title":"Numbers","area":"Inglês Cotidiano","icon":"🔢","color":"#fdf1dc","level":"A1","part":1,"order":3,"tags":["numbers","prices","years","dates","ordinal numbers","math","market","birthdays"],"kw":["De 0 a 19","As dezenas","Centenas, milhares, milhões","Onzecentos","Zero","Decimais","Porcentagem","Frações","Contas","Dinheiro","Telefones e códigos","Anos","Décadas e séculos","Números ordinais","Datas","Números na escrita","From 0 to 19","The tens","Hundreds, thousands, millions","Eleven hundred","Decimals","Percentages","Fractions","Math","Money","Phone numbers and codes","Years","Decades and centuries","Ordinal numbers","Dates","Numbers in writing"],"v":"3e7fb430","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":12},
 {"id":"dialogue-hard","type":"gap","n":12},

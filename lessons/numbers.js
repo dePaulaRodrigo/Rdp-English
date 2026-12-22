@@ -5,175 +5,713 @@ addLesson({
   tags:["numbers","prices","years","dates","ordinal numbers","math","market","birthdays"],
   explanation:{
 pt:`
-    <h2>Números</h2>
-    <p>Esta lição segue o padrão do inglês americano.</p>
-    <h3>Números cardinais</h3>
-    <ul>
-      <li>11 eleven<br>12 twelve</li>
-      <li>13 thir<b>teen</b><br>14 four<b>teen</b><br>15 fifteen<br>16 sixteen<br>17 seventeen<br>18 eighteen<br>19 nineteen</li>
-      <li>20 twenty<br>30 <b>thir</b>ty<br>40 <b>for</b>ty<br>50 <b>fif</b>ty<br>60 sixty<br>70 seventy<br>80 eighty<br>90 ninety</li>
-    </ul>
-    <p class="note">Atenção à sílaba forte: em -TEEN, o acento cai no final (thir<b>teen</b>); em -TY, cai no começo (<b>thir</b>ty). É isso que diferencia 13 de 30. Note também a grafia: <b>forty</b>, sem U.</p>
-    <ul>
-      <li>100 one hundred<br>1,000 one thousand<br>1,000,000 one million<br>1,000,000,000 one billion</li>
-    </ul>
-    <p>No inglês americano, a vírgula separa os milhares, e o ponto separa as casas decimais: o inverso do português. <b>1,500</b> é mil e quinhentos.</p>
-    <p><b>Hundred</b>, <b>thousand</b>, <b>million</b> e <b>billion</b> não vão para o plural depois de um número: <i>two hundred people</i> (<s>two hundreds people</s>). Sem número antes, o plural aparece: <i>hundreds of people</i>.</p>
-    <p>As dezenas e as unidades são ligadas por hífen: 21 <b>twenty-one</b>, 67 <b>sixty-seven</b>.</p>
-    <p>Número grande, lido por partes: 3,456,789 → three million, four hundred fifty-six thousand, seven hundred eighty-nine. Na fala, muitos americanos também dizem <i>and</i> depois de hundred.</p>
-    <h3>Casas decimais</h3>
-    <ul>
-      <li>1.2 → one <b>point</b> two</li>
-      <li>3.14 → three point one four. Depois do ponto, cada algarismo é lido separadamente.</li>
-      <li>0.5 → zero point five, ou só point five.</li>
-    </ul>
-    <h3>Preços</h3>
-    <ul>
-      <li>O símbolo vem antes do número, mas é lido depois: $5 → five <b>dollars</b>.</li>
-      <li>$4.50 → four dollars and fifty cents, ou só <b>four fifty</b>. Preço não se lê com <i>point</i>.</li>
-      <li>$0.75 ou 75¢ → seventy-five <b>cents</b>.</li>
-      <li>$1 → one dollar<br>$2 → two dollars.</li>
-    </ul>
-    <h3>Onzecentos</h3>
-    <p>No inglês americano, números de quatro dígitos terminados em 00 costumam ser lidos como centenas. A forma com <i>thousand</i> também é correta.</p>
-    <ul>
-      <li>1,100 → <b>eleven hundred</b> (= one thousand one hundred)</li>
-      <li>2,300 → twenty-three hundred</li>
-    </ul>
-    <p class="note">A regra não vale para os milhares redondos: 2,000 é <b>two thousand</b>, nunca <s>twenty hundred</s>.</p>
-    <h3>Anos</h3>
-    <ul>
-      <li>Anos são lidos em pares: 1998 → nineteen ninety-eight.</li>
-      <li>O zero da dezena é lido como <i>oh</i>: 1909 → nineteen <b>oh</b> nine.</li>
-      <li>De 2000 a 2009, usa-se <i>thousand</i>: 2005 → two thousand five.</li>
-      <li>A partir de 2010, as duas formas são comuns: 2026 → twenty twenty-six ou two thousand twenty-six.</li>
-      <li>Anos redondos seguem os onzecentos: 1500 → fifteen hundred.</li>
-    </ul>
-    <p>Décadas levam S no final, sem apóstrofo: the 1980s → the nineteen <b>eighties</b>, ou só the eighties (the '80s).</p>
-    <p class="note"><i>The 1500s</i> é o século XVI (<i>the 16th century</i>), não o XV. É a mesma conta do português: os anos 1900 são o século XX.</p>
-    <h3>Números ordinais</h3>
-    <p>Cardinais contam (1, 2, 3); ordinais dão a ordem. A abreviação vem das duas últimas letras da palavra:</p>
-    <ul>
-      <li>1st fir<b>st</b><br>2nd seco<b>nd</b><br>3rd thi<b>rd</b><br>4th four<b>th</b></li>
-      <li>Depois de 4, quase tudo termina em -th: 11th eleventh, 17th seventeenth. A partir de 21, volta o padrão: 21st twenty-first, 22nd twenty-second, 23rd twenty-third.</li>
-      <li>Alguns mudam a grafia: five → <b>fifth</b>, eight → <b>eighth</b>, nine → <b>ninth</b>, twelve → <b>twelfth</b>.</li>
-      <li>Nas dezenas, o Y vira IE: twenty → <b>twentieth</b>, thirty → thirtieth.</li>
-    </ul>
-    <h3>Datas</h3>
-    <p>No inglês americano, a data segue o formato <b>MM/DD/AAAA</b>: primeiro o mês, depois o dia e o ano.</p>
-    <ul>
-      <li>9/11 → September 11th, 2001 (o 11 de setembro)</li>
-      <li>7/4 → July 4th, o Dia da Independência dos EUA</li>
-    </ul>
-    <p>Na fala, o dia é sempre ordinal: <i>September eleventh</i>. Na escrita, o <i>th</i> é opcional: September 11, 2001.</p>
-    <h3>Matemática</h3>
-    <table>
-      <tr><th>Sinal</th><th>Em inglês</th></tr>
-      <tr><td>+</td><td>plus</td></tr>
-      <tr><td>−</td><td>minus</td></tr>
-      <tr><td>×</td><td>times<br>multiplied by</td></tr>
-      <tr><td>÷ ou /</td><td>divided by</td></tr>
-      <tr><td>=</td><td>equals<br>is</td></tr>
-    </table>
-    <ul>
-      <li>2 + 2 = 4 → two plus two equals four (ou <i>is</i> four). O verbo fica no singular.</li>
-      <li>12 ÷ 3 = 4 → twelve divided by three equals four</li>
-      <li>20% → twenty <b>percent</b>, numa palavra só<br>50% off → desconto de 50%</li>
-      <li>−5 → negative five. Para temperatura, também se diz minus five ou five below zero.</li>
-    </ul>
-    <table>
-      <tr><th>Fração</th><th>Em inglês</th></tr>
-      <tr><td>½</td><td>a half<br>one half</td></tr>
-      <tr><td>⅓</td><td>a third<br>one third</td></tr>
-      <tr><td>¼</td><td>a quarter<br>one fourth</td></tr>
-      <tr><td>¾</td><td>three quarters<br>three fourths</td></tr>
-    </table>
-    <p>half a kilo → meio quilo<br>a quarter of the pizza → um quarto da pizza</p>`,
+<div class="kit">
+<h2>Numbers</h2>
+<p class="gist">Como escrever e como falar números em inglês: quantidades, preços, anos, datas, ordinais, frações e contas.<br>Esta lição segue o padrão americano; as diferenças britânicas vêm indicadas.</p>
+<div class="legend"><span class="r1">como se escreve</span><span class="r2">como se fala</span></div>
+
+<h3>De 0 a 19</h3>
+<table>
+<tr><td><span class="r1">0</span> <span class="r2">zero</span></td><td><span class="r1">1</span> <span class="r2">one</span></td><td><span class="r1">2</span> <span class="r2">two</span></td></tr>
+<tr><td><span class="r1">3</span> <span class="r2">three</span></td><td><span class="r1">4</span> <span class="r2">four</span></td><td><span class="r1">5</span> <span class="r2">five</span></td></tr>
+<tr><td><span class="r1">6</span> <span class="r2">six</span></td><td><span class="r1">7</span> <span class="r2">seven</span></td><td><span class="r1">8</span> <span class="r2">eight</span></td></tr>
+<tr><td><span class="r1">9</span> <span class="r2">nine</span></td><td><span class="r1">10</span> <span class="r2">ten</span></td><td><span class="r1">11</span> <span class="r2">eleven</span></td></tr>
+<tr><td><span class="r1">12</span> <span class="r2">twelve</span></td><td><span class="r1">13</span> <span class="r2">thirteen</span></td><td><span class="r1">14</span> <span class="r2">fourteen</span></td></tr>
+<tr><td><span class="r1">15</span> <span class="r2">fifteen</span></td><td><span class="r1">16</span> <span class="r2">sixteen</span></td><td><span class="r1">17</span> <span class="r2">seventeen</span></td></tr>
+<tr><td><span class="r1">18</span> <span class="r2">eighteen</span></td><td><span class="r1">19</span> <span class="r2">nineteen</span></td><td></td></tr>
+</table>
+<p>Atenção à grafia: <b>thir</b>teen e <b>fif</b>teen mudam a raiz; eigh<b>t</b>een tem um T só.</p>
+
+<h3>As dezenas</h3>
+<table>
+<tr><td><span class="r1">20</span> <span class="r2">twenty</span></td><td><span class="r1">30</span> <span class="r2">thirty</span></td><td><span class="r1">40</span> <span class="r2">forty</span></td></tr>
+<tr><td><span class="r1">50</span> <span class="r2">fifty</span></td><td><span class="r1">60</span> <span class="r2">sixty</span></td><td><span class="r1">70</span> <span class="r2">seventy</span></td></tr>
+<tr><td><span class="r1">80</span> <span class="r2">eighty</span></td><td><span class="r1">90</span> <span class="r2">ninety</span></td><td></td></tr>
+</table>
+<p class="cond">-⁠TEEN × -⁠TY — a sílaba forte diferencia 13 de 30</p>
+<ul class="ex">
+<li><span class="r1">13</span> = <span class="r2">thir<b>TEEN</b></span> <span class="pt">— forte no fim</span></li>
+<li><span class="r1">30</span> = <span class="r2"><b>THIR</b>ty</span> <span class="pt">— forte no começo</span></li>
+</ul>
+<p>No inglês americano, o T de -⁠TY depois de vogal ou R soa como o R de "caro": <i>thirty</i>, <i>forty</i>, <i>eighty</i>.</p>
+<p class="cond">Forty, sem U</p>
+<ul class="ex">
+<li><span class="r1">14</span> = <span class="r2">fourteen</span>, mas <span class="r1">40</span> = <span class="r2">forty</span> <span class="pt">— <s>fourty</s></span></li>
+</ul>
+<p class="cond">De 21 a 99 — hífen entre dezena e unidade</p>
+<ul class="ex">
+<li><span class="r1">21</span> = <span class="r2">twenty-one</span></li>
+<li><span class="r1">67</span> = <span class="r2">sixty-seven</span></li>
+<li><span class="r1">98</span> = <span class="r2">ninety-eight</span></li>
+</ul>
+<p>Só dezena e unidade levam hífen: <i>two hundred</i>, <i>three thousand</i> não.</p>
+
+<h3>Centenas, milhares, milhões</h3>
+<table>
+<tr><th>Número</th><th>Em inglês</th></tr>
+<tr><td><span class="r1">100</span></td><td><span class="r2">one hundred</span>, <span class="r2">a hundred</span></td></tr>
+<tr><td><span class="r1">1,000</span></td><td><span class="r2">one thousand</span>, <span class="r2">a thousand</span></td></tr>
+<tr><td><span class="r1">10,000</span></td><td><span class="r2">ten thousand</span></td></tr>
+<tr><td><span class="r1">100,000</span></td><td><span class="r2">one hundred thousand</span></td></tr>
+<tr><td><span class="r1">1,000,000</span></td><td><span class="r2">one million</span></td></tr>
+<tr><td><span class="r1">1,000,000,000</span></td><td><span class="r2">one billion</span> <span class="pt">= um bilhão</span></td></tr>
+<tr><td><span class="r1">1,000,000,000,000</span></td><td><span class="r2">one trillion</span> <span class="pt">= um trilhão</span></td></tr>
+</table>
+<p class="cond">Vírgula nos milhares, ponto nos decimais — o inverso do português</p>
+<ul class="ex">
+<li><span class="r1">1,500</span> = <span class="r2">one thousand five hundred</span> <span class="pt">= mil e quinhentos</span></li>
+<li><span class="r1">1.5</span> = <span class="r2">one point five</span> <span class="pt">= um vírgula cinco</span></li>
+</ul>
+<p class="cond">Hundred, thousand, million, billion — sem S depois de um número</p>
+<ul class="ex">
+<li><span class="r2">two hundred</span> people <span class="pt">— <s>two hundreds people</s></span></li>
+<li><span class="r2">five thousand</span> dollars</li>
+<li><span class="r2">three million</span> people</li>
+</ul>
+<p class="cond">Sem número antes — plural com OF</p>
+<ul class="ex">
+<li><span class="r2">hundreds of</span> people <span class="pt">= centenas de pessoas</span></li>
+<li><span class="r2">thousands of</span> years</li>
+<li><span class="r2">millions of</span> dollars</li>
+</ul>
+<p class="cond">Número grande — lido por partes</p>
+<ul class="ex">
+<li><span class="r1">3,456,789</span> = <span class="r2">three million, four hundred fifty-six thousand, seven hundred eighty-nine</span></li>
+</ul>
+<p class="cond">AND depois de hundred — obrigatório no Reino Unido, opcional nos EUA</p>
+<ul class="ex">
+<li><span class="r1">456</span> = <span class="r2">four hundred fifty-six</span> <span class="pt">— EUA</span></li>
+<li><span class="r1">456</span> = <span class="r2">four hundred and fifty-six</span> <span class="pt">— Reino Unido, e muitos americanos na fala</span></li>
+</ul>
+<p class="cond">Quantidades aproximadas</p>
+<ul class="ex">
+<li><span class="r2">a couple of</span> <span class="pt">= um par de, dois ou três</span></li>
+<li><span class="r2">a dozen</span> eggs <span class="pt">= uma dúzia</span></li>
+<li><span class="r2">dozens of</span> times <span class="pt">= dezenas de vezes</span></li>
+<li><span class="r2">a few hundred</span> <span class="pt">= algumas centenas</span></li>
+<li><span class="r2">hundreds of thousands</span> <span class="pt">= centenas de milhares</span></li>
+</ul>
+
+<h3>Onzecentos</h3>
+<p>Números de quatro algarismos terminados em 00 costumam ser lidos como centenas. A forma com <i>thousand</i> também é correta.</p>
+<ul class="ex">
+<li><span class="r1">1,100</span> = <span class="r2">eleven hundred</span> <span class="pt">= one thousand one hundred</span></li>
+<li><span class="r1">2,300</span> = <span class="r2">twenty-three hundred</span></li>
+<li><span class="r1">5,400</span> = <span class="r2">fifty-four hundred</span></li>
+<li><span class="r1">9,900</span> = <span class="r2">ninety-nine hundred</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Os milhares redondos não: <span class="r1">2,000</span> = <span class="r2">two thousand</span> <span class="pt">— <s>twenty hundred</s></span></li>
+</ol>
+
+<h3>Zero</h3>
+<table>
+<tr><th>Situação</th><th>Como se fala</th></tr>
+<tr><td>em geral, ciência, temperatura</td><td><span class="r2">zero</span></td></tr>
+<tr><td>telefone, quarto de hotel, ano, decimal</td><td><span class="r2">oh</span></td></tr>
+<tr><td>placar, nos EUA</td><td><span class="r2">nothing</span>, <span class="r2">zero</span></td></tr>
+<tr><td>placar, no Reino Unido</td><td><span class="r2">nil</span></td></tr>
+<tr><td>tênis</td><td><span class="r2">love</span></td></tr>
+</table>
+<ul class="ex">
+<li>Room <span class="r1">205</span> = room <span class="r2">two oh five</span></li>
+<li>The score was <span class="r1">2–0</span>. = <span class="r2">two to nothing</span> <span class="pt">— Reino Unido: two-nil</span></li>
+</ul>
+
+<h3>Decimais</h3>
+<p class="cond">Ponto = point; depois do ponto, algarismo por algarismo</p>
+<ul class="ex">
+<li><span class="r1">1.2</span> = <span class="r2">one point two</span></li>
+<li><span class="r1">3.14</span> = <span class="r2">three point one four</span> <span class="pt">— <s>three point fourteen</s></span></li>
+</ul>
+<p class="cond">Zero antes do ponto — pode ser lido ou omitido</p>
+<ul class="ex">
+<li><span class="r1">0.5</span> = <span class="r2">zero point five</span> = <span class="r2">point five</span></li>
+<li><span class="r1">0.05</span> = <span class="r2">point oh five</span> = <span class="r2">point zero five</span></li>
+</ul>
+<p>No Reino Unido também se diz <i>nought point five</i>.</p>
+
+<h3>Porcentagem</h3>
+<ul class="ex">
+<li><span class="r1">20%</span> = <span class="r2">twenty percent</span> <span class="pt">— uma palavra só nos EUA; per cent no Reino Unido</span></li>
+<li><span class="r1">50% off</span> = <span class="r2">fifty percent off</span> <span class="pt">= 50% de desconto</span></li>
+<li><span class="r1">0.5%</span> = <span class="r2">point five percent</span></li>
+</ul>
+
+<h3>Frações</h3>
+<p>O número de baixo é lido como ordinal, com S se o de cima for maior que 1.</p>
+<table>
+<tr><th>Fração</th><th>Em inglês</th></tr>
+<tr><td><span class="r1">½</span></td><td><span class="r2">a half</span>, <span class="r2">one half</span></td></tr>
+<tr><td><span class="r1">⅓</span></td><td><span class="r2">a third</span>, <span class="r2">one third</span></td></tr>
+<tr><td><span class="r1">⅔</span></td><td><span class="r2">two thirds</span></td></tr>
+<tr><td><span class="r1">¼</span></td><td><span class="r2">a quarter</span>, <span class="r2">one fourth</span></td></tr>
+<tr><td><span class="r1">¾</span></td><td><span class="r2">three quarters</span>, <span class="r2">three fourths</span></td></tr>
+<tr><td><span class="r1">⅕</span></td><td><span class="r2">a fifth</span>, <span class="r2">one fifth</span></td></tr>
+<tr><td><span class="r1">⅜</span></td><td><span class="r2">three eighths</span></td></tr>
+<tr><td><span class="r1">1½</span></td><td><span class="r2">one and a half</span></td></tr>
+<tr><td><span class="r1">5/17</span></td><td><span class="r2">five over seventeen</span> <span class="pt">— frações complexas</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r2">half a</span> kilo <span class="pt">= meio quilo — <s>a half kilo</s> é raro</span></li>
+<li><span class="r2">half an</span> hour = <span class="r2">a half hour</span> <span class="pt">— a segunda é americana</span></li>
+<li><span class="r2">a quarter of</span> the pizza</li>
+<li><span class="r2">one and a half</span> hours <span class="pt">— plural: hours</span></li>
+</ul>
+
+<h3>Contas</h3>
+<table>
+<tr><th>Sinal</th><th>Em inglês</th></tr>
+<tr><td><span class="r1">+</span></td><td><span class="r2">plus</span></td></tr>
+<tr><td><span class="r1">−</span></td><td><span class="r2">minus</span></td></tr>
+<tr><td><span class="r1">×</span></td><td><span class="r2">times</span>, <span class="r2">multiplied by</span></td></tr>
+<tr><td><span class="r1">÷</span> ou <span class="r1">/</span></td><td><span class="r2">divided by</span></td></tr>
+<tr><td><span class="r1">=</span></td><td><span class="r2">equals</span>, <span class="r2">is</span></td></tr>
+<tr><td><span class="r1">5²</span></td><td><span class="r2">five squared</span></td></tr>
+<tr><td><span class="r1">5³</span></td><td><span class="r2">five cubed</span></td></tr>
+<tr><td><span class="r1">5¹⁰</span></td><td><span class="r2">five to the tenth power</span></td></tr>
+<tr><td><span class="r1">√9</span></td><td><span class="r2">the square root of nine</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">2 + 2 = 4</span> = <span class="r2">two plus two equals four</span> = <span class="r2">two plus two is four</span></li>
+<li><span class="r1">10 − 4 = 6</span> = <span class="r2">ten minus four equals six</span></li>
+<li><span class="r1">3 × 3 = 9</span> = <span class="r2">three times three is nine</span></li>
+<li><span class="r1">12 ÷ 3 = 4</span> = <span class="r2">twelve divided by three equals four</span></li>
+</ul>
+<p>O verbo fica no singular: <i>two plus two <b>is</b></i> (<s>are</s>). <i>Multiplied by</i> é mais formal que <i>times</i>.</p>
+<p class="cond">Negativos e temperatura</p>
+<ul class="ex">
+<li><span class="r1">−5</span> = <span class="r2">negative five</span></li>
+<li>It's <span class="r1">−5 °C</span>. = It's <span class="r2">minus five</span> / <span class="r2">five below zero</span>.</li>
+<li>It's <span class="r1">90 °F</span>. = It's <span class="r2">ninety degrees</span>. <span class="pt">— os EUA usam Fahrenheit: 90 °F ≃ 32 °C</span></li>
+</ul>
+
+<h3>Dinheiro</h3>
+<p class="cond">O símbolo vem antes, mas é lido depois</p>
+<ul class="ex">
+<li><span class="r1">$5</span> = <span class="r2">five dollars</span></li>
+<li><span class="r1">$1</span> = <span class="r2">one dollar</span>, <span class="r2">a dollar</span></li>
+<li><span class="r1">R$50</span> = <span class="r2">fifty reais</span></li>
+</ul>
+<p class="cond">Dólares e centavos — sem point</p>
+<ul class="ex">
+<li><span class="r1">$4.50</span> = <span class="r2">four dollars and fifty cents</span> = <span class="r2">four fifty</span></li>
+<li><span class="r1">$0.75</span>, <span class="r1">75¢</span> = <span class="r2">seventy-five cents</span></li>
+<li><span class="r1">$1,200</span> = <span class="r2">twelve hundred dollars</span></li>
+</ul>
+<p class="cond">Número + substantivo como adjetivo — com hífen e sem S</p>
+<ul class="ex">
+<li>a <span class="r2">ten-dollar</span> bill <span class="pt">— <s>ten-dollars bill</s></span></li>
+<li>a <span class="r2">five-year-old</span> boy <span class="pt">— <s>five-years-old</s></span></li>
+<li>a <span class="r2">two-hour</span> meeting</li>
+</ul>
+
+<h3>Telefones e códigos</h3>
+<p class="cond">Algarismo por algarismo, em grupos</p>
+<ul class="ex">
+<li><span class="r1">555-0182</span> = <span class="r2">five five five, oh one eight two</span></li>
+</ul>
+<p>No Reino Unido, é comum <i>double five</i> para 55. Nos EUA, o mais comum é repetir: <i>five five</i>.</p>
+<p class="cond">Números com leitura própria — 911, 24/7, 50/50</p>
+<ul class="ex">
+<li><span class="r1">911</span> = <span class="r2">nine one one</span> <span class="pt">— emergência nos EUA</span></li>
+<li><span class="r1">24/7</span> = <span class="r2">twenty-four seven</span> <span class="pt">= o tempo todo</span></li>
+<li><span class="r1">50/50</span> = <span class="r2">fifty-fifty</span> <span class="pt">= meio a meio</span></li>
+</ul>
+
+<h3>Anos</h3>
+<p class="cond">Em pares de dois algarismos</p>
+<ul class="ex">
+<li><span class="r1">1906</span> = <span class="r2">nineteen oh six</span></li>
+<li><span class="r1">1998</span> = <span class="r2">nineteen ninety-eight</span></li>
+<li>Santos-Dumont flew the 14-bis in <span class="r1">1906</span>. = …in <span class="r2">nineteen oh six</span>.</li>
+</ul>
+<p class="cond">Zero na dezena — oh</p>
+<ul class="ex">
+<li><span class="r1">1909</span> = <span class="r2">nineteen oh nine</span></li>
+</ul>
+<p class="cond">De 2000 a 2009 — thousand</p>
+<ul class="ex">
+<li><span class="r1">2005</span> = <span class="r2">two thousand five</span> <span class="pt">— no Reino Unido, two thousand and five</span></li>
+</ul>
+<p class="cond">A partir de 2010 — as duas formas</p>
+<ul class="ex">
+<li><span class="r1">2026</span> = <span class="r2">twenty twenty-six</span> = <span class="r2">two thousand twenty-six</span></li>
+</ul>
+<p class="cond">Anos redondos — onzecentos</p>
+<ul class="ex">
+<li><span class="r1">1500</span> = <span class="r2">fifteen hundred</span></li>
+<li><span class="r1">1800</span> = <span class="r2">eighteen hundred</span></li>
+</ul>
+<p class="cond">Antes de Cristo e depois de Cristo</p>
+<ul class="ex">
+<li><span class="r1">500 BC</span> = <span class="r2">five hundred B C</span> <span class="pt">— BC depois do número</span></li>
+<li><span class="r1">AD 800</span> = <span class="r2">A D eight hundred</span> <span class="pt">— AD antes, tradicionalmente; BCE e CE são alternativas neutras</span></li>
+</ul>
+
+<h3>Décadas e séculos</h3>
+<p class="cond">Décadas — S no fim, sem apóstrofo</p>
+<ul class="ex">
+<li><span class="r1">the 1980s</span> = <span class="r2">the nineteen eighties</span> = <span class="r2">the eighties</span></li>
+<li><span class="r1">the '80s</span> <span class="pt">— o apóstrofo marca os algarismos que faltam</span></li>
+<li>Brazil was discovered in <span class="r1">the 1500s</span>. = …in <span class="r2">the fifteen hundreds</span>.</li>
+</ul>
+<p class="cond">Séculos — ordinal</p>
+<ul class="ex">
+<li><span class="r1">the 21st century</span> = <span class="r2">the twenty-first century</span></li>
+<li><span class="r1">the 1500s</span> = <span class="r1">the 16th century</span> <span class="pt">— os anos 1500 são o século XVI, como no português</span></li>
+</ul>
+
+<h3>Números ordinais</h3>
+<p>Cardinais contam (1, 2, 3); ordinais dão a ordem (1º, 2º, 3º). A abreviação vem das duas últimas letras da palavra.</p>
+<table>
+<tr><td><span class="r1">1st</span> <span class="r2">first</span></td><td><span class="r1">2nd</span> <span class="r2">second</span></td><td><span class="r1">3rd</span> <span class="r2">third</span></td></tr>
+<tr><td><span class="r1">4th</span> <span class="r2">fourth</span></td><td><span class="r1">5th</span> <span class="r2">fifth</span></td><td><span class="r1">6th</span> <span class="r2">sixth</span></td></tr>
+<tr><td><span class="r1">7th</span> <span class="r2">seventh</span></td><td><span class="r1">8th</span> <span class="r2">eighth</span></td><td><span class="r1">9th</span> <span class="r2">ninth</span></td></tr>
+<tr><td><span class="r1">10th</span> <span class="r2">tenth</span></td><td><span class="r1">11th</span> <span class="r2">eleventh</span></td><td><span class="r1">12th</span> <span class="r2">twelfth</span></td></tr>
+<tr><td><span class="r1">13th</span> <span class="r2">thirteenth</span></td><td><span class="r1">20th</span> <span class="r2">twentieth</span></td><td><span class="r1">21st</span> <span class="r2">twenty-first</span></td></tr>
+<tr><td><span class="r1">22nd</span> <span class="r2">twenty-second</span></td><td><span class="r1">23rd</span> <span class="r2">twenty-third</span></td><td><span class="r1">100th</span> <span class="r2">hundredth</span></td></tr>
+</table>
+<p class="cond">Depois de 3, quase tudo é -⁠TH; de 21 em diante, volta o padrão</p>
+<ul class="ex">
+<li><span class="r1">31st</span>, <span class="r1">42nd</span>, <span class="r1">53rd</span>, <span class="r1">64th</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> 11, 12 e 13 terminam em -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— <s>11st</s>, <s>12nd</s>, <s>13rd</s>; também 111th, 112th</span></li>
+<li><span class="tag">Exceção</span> Mudam a grafia: five <span class="ar">→</span> <span class="r2">fifth</span>, eight <span class="ar">→</span> <span class="r2">eighth</span>, nine <span class="ar">→</span> <span class="r2">ninth</span>, twelve <span class="ar">→</span> <span class="r2">twelfth</span>.</li>
+<li><span class="tag">Exceção</span> Nas dezenas, o Y vira IE: twent<s>y</s> <span class="ar">→</span> <span class="r2">twentieth</span>, thirt<s>y</s> <span class="ar">→</span> <span class="r2">thirtieth</span>.</li>
+</ol>
+<p class="cond">Reis e papas — o número romano é lido como ordinal, com the</p>
+<ul class="ex">
+<li><span class="r1">Pope Gregory XIII</span> = <span class="r2">Pope Gregory the Thirteenth</span></li>
+<li><span class="r1">Pedro II</span> = <span class="r2">Pedro the Second</span></li>
+</ul>
+<p class="cond">Andares — nos EUA, first floor é o térreo</p>
+<ul class="ex">
+<li><span class="r2">the first floor</span> <span class="pt">= o térreo (EUA); o primeiro andar (Reino Unido, onde o térreo é the ground floor)</span></li>
+<li><span class="r2">the second floor</span> <span class="pt">= o primeiro andar (EUA)</span></li>
+</ul>
+
+<h3>Datas</h3>
+<p class="cond">EUA — mês, dia, ano</p>
+<ul class="ex">
+<li><span class="r1">11/15/2026</span> = <span class="r2">November fifteenth, twenty twenty-six</span></li>
+<li><span class="r1">7/4</span> = <span class="r2">July fourth</span> <span class="pt">— o Dia da Independência dos EUA</span></li>
+</ul>
+<p class="cond">Reino Unido — dia, mês, ano</p>
+<ul class="ex">
+<li><span class="r1">15/11/2026</span> = <span class="r2">the fifteenth of November, twenty twenty-six</span></li>
+</ul>
+<p>Na fala, o dia é sempre ordinal: <i>November fifteenth</i>. Na escrita, o <i>th</i> é opcional: <i>November 15, 2026</i>. Em datas como 4/7, só o contexto diz se é 4 de julho (EUA) ou 7 de abril (Reino Unido): na dúvida, escreva o mês por extenso.</p>
+<p class="cond">Com ON</p>
+<ul class="ex">
+<li>My birthday is <span class="r2">on January 10th</span>. <span class="pt">— <s>in January 10th</s></span></li>
+</ul>
+<p>Mais na lição In, On, At (Time) (A1).</p>
+
+<h3>Números na escrita</h3>
+<p class="cond">De um a nove, por extenso; de 10 em diante, algarismos — nos textos corridos</p>
+<ul class="ex">
+<li>I have <span class="r2">three</span> brothers and <span class="r1">25</span> cousins.</li>
+</ul>
+<p class="cond">Não comece a frase com algarismo</p>
+<ul class="ex">
+<li><span class="r2">Twenty</span> students passed. <span class="pt">— <s>20 students passed.</s> no começo</span></li>
+</ul>
+<p class="cond">Número — No. ou #</p>
+<ul class="ex">
+<li><span class="r1">No. 1</span>, <span class="r1">#1</span> = <span class="r2">number one</span></li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. São informais: entenda e use na conversa, mas não em textos formais.</p>
+<p class="cond">Dinheiro</p>
+<ul class="ex">
+<li>It costs <span class="r2">twenty bucks</span>. <span class="pt">— bucks = dollars</span></li>
+<li>He makes <span class="r2">fifty grand</span> a year. <span class="pt">— grand = mil dólares</span></li>
+</ul>
+<p class="cond">K = mil</p>
+<ul class="ex">
+<li><span class="r1">10K</span> followers = <span class="r2">ten K</span> = <span class="r2">ten thousand</span> followers</li>
+<li>I ran a <span class="r1">5K</span>. <span class="pt">= uma corrida de 5 km</span></li>
+</ul>
+<p class="cond">Exageros</p>
+<ul class="ex">
+<li>I've told you <span class="r2">a million times</span>!</li>
+<li>There were <span class="r2">like a hundred</span> people there. <span class="pt">— like = mais ou menos</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Hundred, thousand, million sem S depois de número.</b><br>✓ two hundred people<br><span class="no">✗ <s>two hundreds people</s></span></li>
+<li><b>Vírgula separa milhares; ponto, decimais.</b><br>✓ 1,500 = mil e quinhentos<br>✓ 1.5 = um vírgula cinco<br><span class="no">✗ <s>1.500 people</s></span></li>
+<li><b>Thirteen × thirty: a sílaba forte decide.</b><br>✓ thir<b>TEEN</b> = 13<br>✓ <b>THIR</b>ty = 30</li>
+<li><b>Forty, sem U.</b><br>✓ forty<br><span class="no">✗ <s>fourty</s></span></li>
+<li><b>Número como adjetivo, sem S.</b><br>✓ a five-year-old girl<br><span class="no">✗ <s>a five-years-old girl</s></span></li>
+<li><b>Depois do ponto, algarismo por algarismo.</b><br>✓ three point one four<br><span class="no">✗ <s>three point fourteen</s></span></li>
+<li><b>Décadas sem apóstrofo antes do S.</b><br>✓ the 1980s<br><span class="no">✗ <s>the 1980's</s></span></li>
+<li><b>Idade com To Be, não com have.</b><br>✓ I'm 30. / I'm 30 years old.<br><span class="no">✗ <s>I have 30 years.</s></span></li>
+<li><b>First floor nos EUA é o térreo.</b><br>✓ My office is on the second floor. <span class="no">— = primeiro andar</span></li>
+<li><b>Data com ON.</b><br>✓ on May 2nd<br><span class="no">✗ <s>in May 2nd</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Numbers</h2>
-    <p>This lesson follows American English.</p>
-    <h3>Cardinal numbers</h3>
-    <ul>
-      <li>11 eleven<br>12 twelve</li>
-      <li>13 thir<b>teen</b><br>14 four<b>teen</b><br>15 fifteen<br>16 sixteen<br>17 seventeen<br>18 eighteen<br>19 nineteen</li>
-      <li>20 twenty<br>30 <b>thir</b>ty<br>40 <b>for</b>ty<br>50 <b>fif</b>ty<br>60 sixty<br>70 seventy<br>80 eighty<br>90 ninety</li>
-    </ul>
-    <p class="note">Mind the stressed syllable: in -TEEN, the stress is at the end (thir<b>teen</b>); in -TY, it is at the beginning (<b>thir</b>ty). This is what tells 13 from 30. Note the spelling too: <b>forty</b>, with no U.</p>
-    <ul>
-      <li>100 one hundred<br>1,000 one thousand<br>1,000,000 one million<br>1,000,000,000 one billion</li>
-    </ul>
-    <p>In American English, the comma separates thousands and the period marks decimals: the opposite of Portuguese. <b>1,500</b> is one thousand five hundred.</p>
-    <p><b>Hundred</b>, <b>thousand</b>, <b>million</b> and <b>billion</b> do not take a plural after a number: <i>two hundred people</i> (<s>two hundreds people</s>). Without a number before them, they take the plural: <i>hundreds of people</i>.</p>
-    <p>Tens and units are joined by a hyphen: 21 <b>twenty-one</b>, 67 <b>sixty-seven</b>.</p>
-    <p>Large numbers are read in parts: 3,456,789 → three million, four hundred fifty-six thousand, seven hundred eighty-nine. In speech, many Americans also say <i>and</i> after hundred.</p>
-    <h3>Decimals</h3>
-    <ul>
-      <li>1.2 → one <b>point</b> two</li>
-      <li>3.14 → three point one four. After the point, each digit is read separately.</li>
-      <li>0.5 → zero point five, or just point five.</li>
-    </ul>
-    <h3>Prices</h3>
-    <ul>
-      <li>The symbol comes before the number but is read after it: $5 → five <b>dollars</b>.</li>
-      <li>$4.50 → four dollars and fifty cents, or just <b>four fifty</b>. Prices are not read with <i>point</i>.</li>
-      <li>$0.75 or 75¢ → seventy-five <b>cents</b>.</li>
-      <li>$1 → one dollar<br>$2 → two dollars.</li>
-    </ul>
-    <h3>Hundreds for thousands</h3>
-    <p>In American English, four-digit numbers ending in 00 are often read as hundreds. The form with <i>thousand</i> is also correct.</p>
-    <ul>
-      <li>1,100 → <b>eleven hundred</b> (= one thousand one hundred)</li>
-      <li>2,300 → twenty-three hundred</li>
-    </ul>
-    <p class="note">This does not apply to round thousands: 2,000 is <b>two thousand</b>, never <s>twenty hundred</s>.</p>
-    <h3>Years</h3>
-    <ul>
-      <li>Years are read in pairs: 1998 → nineteen ninety-eight.</li>
-      <li>A zero in the tens is read as <i>oh</i>: 1909 → nineteen <b>oh</b> nine.</li>
-      <li>From 2000 to 2009, we use <i>thousand</i>: 2005 → two thousand five.</li>
-      <li>From 2010 on, both forms are common: 2026 → twenty twenty-six or two thousand twenty-six.</li>
-      <li>Round years follow the hundreds rule: 1500 → fifteen hundred.</li>
-    </ul>
-    <p>Decades take an S, with no apostrophe: the 1980s → the nineteen <b>eighties</b>, or just the eighties (the '80s).</p>
-    <p class="note"><i>The 1500s</i> is the 16th century, not the 15th. It works the same way in Portuguese: the 1900s are the 20th century.</p>
-    <h3>Ordinal numbers</h3>
-    <p>Cardinal numbers count (1, 2, 3); ordinal numbers give the order. The abbreviation comes from the last two letters of the word:</p>
-    <ul>
-      <li>1st fir<b>st</b><br>2nd seco<b>nd</b><br>3rd thi<b>rd</b><br>4th four<b>th</b></li>
-      <li>After 4, almost everything ends in -th: 11th eleventh, 17th seventeenth. From 21 on, the pattern comes back: 21st twenty-first, 22nd twenty-second, 23rd twenty-third.</li>
-      <li>Some change their spelling: five → <b>fifth</b>, eight → <b>eighth</b>, nine → <b>ninth</b>, twelve → <b>twelfth</b>.</li>
-      <li>In the tens, Y becomes IE: twenty → <b>twentieth</b>, thirty → thirtieth.</li>
-    </ul>
-    <h3>Dates</h3>
-    <p>In American English, dates follow the <b>MM/DD/YYYY</b> format: first the month, then the day and the year.</p>
-    <ul>
-      <li>9/11 → September 11th, 2001</li>
-      <li>7/4 → July 4th, Independence Day in the US</li>
-    </ul>
-    <p>In speech, the day is always an ordinal number: <i>September eleventh</i>. In writing, the <i>th</i> is optional: September 11, 2001.</p>
-    <h3>Math</h3>
-    <table>
-      <tr><th>Sign</th><th>In English</th></tr>
-      <tr><td>+</td><td>plus</td></tr>
-      <tr><td>−</td><td>minus</td></tr>
-      <tr><td>×</td><td>times<br>multiplied by</td></tr>
-      <tr><td>÷ or /</td><td>divided by</td></tr>
-      <tr><td>=</td><td>equals<br>is</td></tr>
-    </table>
-    <ul>
-      <li>2 + 2 = 4 → two plus two equals four (or <i>is</i> four). The verb is singular.</li>
-      <li>12 ÷ 3 = 4 → twelve divided by three equals four</li>
-      <li>20% → twenty <b>percent</b>, one word<br>50% off → a 50% discount</li>
-      <li>−5 → negative five. For temperature, people also say minus five or five below zero.</li>
-    </ul>
-    <table>
-      <tr><th>Fraction</th><th>In English</th></tr>
-      <tr><td>½</td><td>a half<br>one half</td></tr>
-      <tr><td>⅓</td><td>a third<br>one third</td></tr>
-      <tr><td>¼</td><td>a quarter<br>one fourth</td></tr>
-      <tr><td>¾</td><td>three quarters<br>three fourths</td></tr>
-    </table>
-    <p>half a kilo<br>a quarter of the pizza</p>`
+<div class="kit">
+<h2>Numbers</h2>
+<p class="gist">How to write and say numbers in English: amounts, prices, years, dates, ordinals, fractions and math.<br>This lesson follows American usage; British differences are pointed out.</p>
+<div class="legend"><span class="r1">how it's written</span><span class="r2">how it's said</span></div>
+
+<h3>From 0 to 19</h3>
+<table>
+<tr><td><span class="r1">0</span> <span class="r2">zero</span></td><td><span class="r1">1</span> <span class="r2">one</span></td><td><span class="r1">2</span> <span class="r2">two</span></td></tr>
+<tr><td><span class="r1">3</span> <span class="r2">three</span></td><td><span class="r1">4</span> <span class="r2">four</span></td><td><span class="r1">5</span> <span class="r2">five</span></td></tr>
+<tr><td><span class="r1">6</span> <span class="r2">six</span></td><td><span class="r1">7</span> <span class="r2">seven</span></td><td><span class="r1">8</span> <span class="r2">eight</span></td></tr>
+<tr><td><span class="r1">9</span> <span class="r2">nine</span></td><td><span class="r1">10</span> <span class="r2">ten</span></td><td><span class="r1">11</span> <span class="r2">eleven</span></td></tr>
+<tr><td><span class="r1">12</span> <span class="r2">twelve</span></td><td><span class="r1">13</span> <span class="r2">thirteen</span></td><td><span class="r1">14</span> <span class="r2">fourteen</span></td></tr>
+<tr><td><span class="r1">15</span> <span class="r2">fifteen</span></td><td><span class="r1">16</span> <span class="r2">sixteen</span></td><td><span class="r1">17</span> <span class="r2">seventeen</span></td></tr>
+<tr><td><span class="r1">18</span> <span class="r2">eighteen</span></td><td><span class="r1">19</span> <span class="r2">nineteen</span></td><td></td></tr>
+</table>
+<p>Watch the spelling: <b>thir</b>teen and <b>fif</b>teen change the root; eigh<b>t</b>een has only one T.</p>
+
+<h3>The tens</h3>
+<table>
+<tr><td><span class="r1">20</span> <span class="r2">twenty</span></td><td><span class="r1">30</span> <span class="r2">thirty</span></td><td><span class="r1">40</span> <span class="r2">forty</span></td></tr>
+<tr><td><span class="r1">50</span> <span class="r2">fifty</span></td><td><span class="r1">60</span> <span class="r2">sixty</span></td><td><span class="r1">70</span> <span class="r2">seventy</span></td></tr>
+<tr><td><span class="r1">80</span> <span class="r2">eighty</span></td><td><span class="r1">90</span> <span class="r2">ninety</span></td><td></td></tr>
+</table>
+<p class="cond">-⁠TEEN × -⁠TY — the stressed syllable tells 13 from 30</p>
+<ul class="ex">
+<li><span class="r1">13</span> = <span class="r2">thir<b>TEEN</b></span> <span class="pt">— stress at the end</span></li>
+<li><span class="r1">30</span> = <span class="r2"><b>THIR</b>ty</span> <span class="pt">— stress at the start</span></li>
+</ul>
+<p>In American English, the T in -⁠TY after a vowel or R sounds like a quick D: <i>thirty</i>, <i>forty</i>, <i>eighty</i>.</p>
+<p class="cond">Forty, with no U</p>
+<ul class="ex">
+<li><span class="r1">14</span> = <span class="r2">fourteen</span>, but <span class="r1">40</span> = <span class="r2">forty</span> <span class="pt">— <s>fourty</s></span></li>
+</ul>
+<p class="cond">From 21 to 99 — a hyphen between the ten and the unit</p>
+<ul class="ex">
+<li><span class="r1">21</span> = <span class="r2">twenty-one</span></li>
+<li><span class="r1">67</span> = <span class="r2">sixty-seven</span></li>
+<li><span class="r1">98</span> = <span class="r2">ninety-eight</span></li>
+</ul>
+<p>Only tens and units take a hyphen: <i>two hundred</i> and <i>three thousand</i> don't.</p>
+
+<h3>Hundreds, thousands, millions</h3>
+<table>
+<tr><th>Number</th><th>In English</th></tr>
+<tr><td><span class="r1">100</span></td><td><span class="r2">one hundred</span>, <span class="r2">a hundred</span></td></tr>
+<tr><td><span class="r1">1,000</span></td><td><span class="r2">one thousand</span>, <span class="r2">a thousand</span></td></tr>
+<tr><td><span class="r1">10,000</span></td><td><span class="r2">ten thousand</span></td></tr>
+<tr><td><span class="r1">100,000</span></td><td><span class="r2">one hundred thousand</span></td></tr>
+<tr><td><span class="r1">1,000,000</span></td><td><span class="r2">one million</span></td></tr>
+<tr><td><span class="r1">1,000,000,000</span></td><td><span class="r2">one billion</span> <span class="pt">= um bilhão</span></td></tr>
+<tr><td><span class="r1">1,000,000,000,000</span></td><td><span class="r2">one trillion</span> <span class="pt">= um trilhão</span></td></tr>
+</table>
+<p class="cond">Commas for thousands, a point for decimals — the opposite of Portuguese</p>
+<ul class="ex">
+<li><span class="r1">1,500</span> = <span class="r2">one thousand five hundred</span></li>
+<li><span class="r1">1.5</span> = <span class="r2">one point five</span></li>
+</ul>
+<p class="cond">Hundred, thousand, million, billion — no S after a number</p>
+<ul class="ex">
+<li><span class="r2">two hundred</span> people <span class="pt">— <s>two hundreds people</s></span></li>
+<li><span class="r2">five thousand</span> dollars</li>
+<li><span class="r2">three million</span> people</li>
+</ul>
+<p class="cond">With no number before them — plural with OF</p>
+<ul class="ex">
+<li><span class="r2">hundreds of</span> people</li>
+<li><span class="r2">thousands of</span> years</li>
+<li><span class="r2">millions of</span> dollars</li>
+</ul>
+<p class="cond">Big numbers — read in parts</p>
+<ul class="ex">
+<li><span class="r1">3,456,789</span> = <span class="r2">three million, four hundred fifty-six thousand, seven hundred eighty-nine</span></li>
+</ul>
+<p class="cond">AND after hundred — required in the UK, optional in the US</p>
+<ul class="ex">
+<li><span class="r1">456</span> = <span class="r2">four hundred fifty-six</span> <span class="pt">— US</span></li>
+<li><span class="r1">456</span> = <span class="r2">four hundred and fifty-six</span> <span class="pt">— UK, and many Americans in speech</span></li>
+</ul>
+<p class="cond">Approximate amounts</p>
+<ul class="ex">
+<li><span class="r2">a couple of</span> <span class="pt">= two, or two or three</span></li>
+<li><span class="r2">a dozen</span> eggs <span class="pt">= twelve</span></li>
+<li><span class="r2">dozens of</span> times</li>
+<li><span class="r2">a few hundred</span></li>
+<li><span class="r2">hundreds of thousands</span></li>
+</ul>
+
+<h3>Eleven hundred</h3>
+<p>Four-digit numbers ending in 00 are often read as hundreds. The form with <i>thousand</i> is also correct.</p>
+<ul class="ex">
+<li><span class="r1">1,100</span> = <span class="r2">eleven hundred</span> <span class="pt">= one thousand one hundred</span></li>
+<li><span class="r1">2,300</span> = <span class="r2">twenty-three hundred</span></li>
+<li><span class="r1">5,400</span> = <span class="r2">fifty-four hundred</span></li>
+<li><span class="r1">9,900</span> = <span class="r2">ninety-nine hundred</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> Not round thousands: <span class="r1">2,000</span> = <span class="r2">two thousand</span> <span class="pt">— <s>twenty hundred</s></span></li>
+</ol>
+
+<h3>Zero</h3>
+<table>
+<tr><th>Situation</th><th>How to say it</th></tr>
+<tr><td>in general, science, temperature</td><td><span class="r2">zero</span></td></tr>
+<tr><td>phone, hotel room, year, decimal</td><td><span class="r2">oh</span></td></tr>
+<tr><td>scores, in the US</td><td><span class="r2">nothing</span>, <span class="r2">zero</span></td></tr>
+<tr><td>scores, in the UK</td><td><span class="r2">nil</span></td></tr>
+<tr><td>tennis</td><td><span class="r2">love</span></td></tr>
+</table>
+<ul class="ex">
+<li>Room <span class="r1">205</span> = room <span class="r2">two oh five</span></li>
+<li>The score was <span class="r1">2–0</span>. = <span class="r2">two to nothing</span> <span class="pt">— UK: two-nil</span></li>
+</ul>
+
+<h3>Decimals</h3>
+<p class="cond">Point; after the point, digit by digit</p>
+<ul class="ex">
+<li><span class="r1">1.2</span> = <span class="r2">one point two</span></li>
+<li><span class="r1">3.14</span> = <span class="r2">three point one four</span> <span class="pt">— <s>three point fourteen</s></span></li>
+</ul>
+<p class="cond">Zero before the point — said or left out</p>
+<ul class="ex">
+<li><span class="r1">0.5</span> = <span class="r2">zero point five</span> = <span class="r2">point five</span></li>
+<li><span class="r1">0.05</span> = <span class="r2">point oh five</span> = <span class="r2">point zero five</span></li>
+</ul>
+<p>In the UK, people also say <i>nought point five</i>.</p>
+
+<h3>Percentages</h3>
+<ul class="ex">
+<li><span class="r1">20%</span> = <span class="r2">twenty percent</span> <span class="pt">— one word in the US; per cent in the UK</span></li>
+<li><span class="r1">50% off</span> = <span class="r2">fifty percent off</span> <span class="pt">— a 50% discount</span></li>
+<li><span class="r1">0.5%</span> = <span class="r2">point five percent</span></li>
+</ul>
+
+<h3>Fractions</h3>
+<p>The bottom number is read as an ordinal, with S if the top number is more than 1.</p>
+<table>
+<tr><th>Fraction</th><th>In English</th></tr>
+<tr><td><span class="r1">½</span></td><td><span class="r2">a half</span>, <span class="r2">one half</span></td></tr>
+<tr><td><span class="r1">⅓</span></td><td><span class="r2">a third</span>, <span class="r2">one third</span></td></tr>
+<tr><td><span class="r1">⅔</span></td><td><span class="r2">two thirds</span></td></tr>
+<tr><td><span class="r1">¼</span></td><td><span class="r2">a quarter</span>, <span class="r2">one fourth</span></td></tr>
+<tr><td><span class="r1">¾</span></td><td><span class="r2">three quarters</span>, <span class="r2">three fourths</span></td></tr>
+<tr><td><span class="r1">⅕</span></td><td><span class="r2">a fifth</span>, <span class="r2">one fifth</span></td></tr>
+<tr><td><span class="r1">⅜</span></td><td><span class="r2">three eighths</span></td></tr>
+<tr><td><span class="r1">1½</span></td><td><span class="r2">one and a half</span></td></tr>
+<tr><td><span class="r1">5/17</span></td><td><span class="r2">five over seventeen</span> <span class="pt">— complex fractions</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r2">half a</span> kilo <span class="pt">— <s>a half kilo</s> is rare</span></li>
+<li><span class="r2">half an</span> hour = <span class="r2">a half hour</span> <span class="pt">— the second is American</span></li>
+<li><span class="r2">a quarter of</span> the pizza</li>
+<li><span class="r2">one and a half</span> hours <span class="pt">— plural: hours</span></li>
+</ul>
+
+<h3>Math</h3>
+<table>
+<tr><th>Sign</th><th>In English</th></tr>
+<tr><td><span class="r1">+</span></td><td><span class="r2">plus</span></td></tr>
+<tr><td><span class="r1">−</span></td><td><span class="r2">minus</span></td></tr>
+<tr><td><span class="r1">×</span></td><td><span class="r2">times</span>, <span class="r2">multiplied by</span></td></tr>
+<tr><td><span class="r1">÷</span> or <span class="r1">/</span></td><td><span class="r2">divided by</span></td></tr>
+<tr><td><span class="r1">=</span></td><td><span class="r2">equals</span>, <span class="r2">is</span></td></tr>
+<tr><td><span class="r1">5²</span></td><td><span class="r2">five squared</span></td></tr>
+<tr><td><span class="r1">5³</span></td><td><span class="r2">five cubed</span></td></tr>
+<tr><td><span class="r1">5¹⁰</span></td><td><span class="r2">five to the tenth power</span></td></tr>
+<tr><td><span class="r1">√9</span></td><td><span class="r2">the square root of nine</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">2 + 2 = 4</span> = <span class="r2">two plus two equals four</span> = <span class="r2">two plus two is four</span></li>
+<li><span class="r1">10 − 4 = 6</span> = <span class="r2">ten minus four equals six</span></li>
+<li><span class="r1">3 × 3 = 9</span> = <span class="r2">three times three is nine</span></li>
+<li><span class="r1">12 ÷ 3 = 4</span> = <span class="r2">twelve divided by three equals four</span></li>
+</ul>
+<p>The verb is singular: <i>two plus two <b>is</b></i> (<s>are</s>). <i>Multiplied by</i> is more formal than <i>times</i>.</p>
+<p class="cond">Negative numbers and temperature</p>
+<ul class="ex">
+<li><span class="r1">−5</span> = <span class="r2">negative five</span></li>
+<li>It's <span class="r1">−5 °C</span>. = It's <span class="r2">minus five</span> / <span class="r2">five below zero</span>.</li>
+<li>It's <span class="r1">90 °F</span>. = It's <span class="r2">ninety degrees</span>. <span class="pt">— the US uses Fahrenheit: 90 °F ≃ 32 °C</span></li>
+</ul>
+
+<h3>Money</h3>
+<p class="cond">The symbol comes first, but is said last</p>
+<ul class="ex">
+<li><span class="r1">$5</span> = <span class="r2">five dollars</span></li>
+<li><span class="r1">$1</span> = <span class="r2">one dollar</span>, <span class="r2">a dollar</span></li>
+<li><span class="r1">R$50</span> = <span class="r2">fifty reais</span></li>
+</ul>
+<p class="cond">Dollars and cents — no point</p>
+<ul class="ex">
+<li><span class="r1">$4.50</span> = <span class="r2">four dollars and fifty cents</span> = <span class="r2">four fifty</span></li>
+<li><span class="r1">$0.75</span>, <span class="r1">75¢</span> = <span class="r2">seventy-five cents</span></li>
+<li><span class="r1">$1,200</span> = <span class="r2">twelve hundred dollars</span></li>
+</ul>
+<p class="cond">Number + noun as an adjective — with hyphens and no S</p>
+<ul class="ex">
+<li>a <span class="r2">ten-dollar</span> bill <span class="pt">— <s>ten-dollars bill</s></span></li>
+<li>a <span class="r2">five-year-old</span> boy <span class="pt">— <s>five-years-old</s></span></li>
+<li>a <span class="r2">two-hour</span> meeting</li>
+</ul>
+
+<h3>Phone numbers and codes</h3>
+<p class="cond">Digit by digit, in groups</p>
+<ul class="ex">
+<li><span class="r1">555-0182</span> = <span class="r2">five five five, oh one eight two</span></li>
+</ul>
+<p>In the UK, <i>double five</i> for 55 is common. In the US, people usually just repeat it: <i>five five</i>.</p>
+<p class="cond">Numbers with their own reading — 911, 24/7, 50/50</p>
+<ul class="ex">
+<li><span class="r1">911</span> = <span class="r2">nine one one</span> <span class="pt">— the US emergency number</span></li>
+<li><span class="r1">24/7</span> = <span class="r2">twenty-four seven</span> <span class="pt">= all the time</span></li>
+<li><span class="r1">50/50</span> = <span class="r2">fifty-fifty</span> <span class="pt">= half and half</span></li>
+</ul>
+
+<h3>Years</h3>
+<p class="cond">In pairs of two digits</p>
+<ul class="ex">
+<li><span class="r1">1906</span> = <span class="r2">nineteen oh six</span></li>
+<li><span class="r1">1998</span> = <span class="r2">nineteen ninety-eight</span></li>
+<li>Santos-Dumont flew the 14-bis in <span class="r1">1906</span>. = …in <span class="r2">nineteen oh six</span>.</li>
+</ul>
+<p class="cond">Zero in the tens — oh</p>
+<ul class="ex">
+<li><span class="r1">1909</span> = <span class="r2">nineteen oh nine</span></li>
+</ul>
+<p class="cond">From 2000 to 2009 — thousand</p>
+<ul class="ex">
+<li><span class="r1">2005</span> = <span class="r2">two thousand five</span> <span class="pt">— UK: two thousand and five</span></li>
+</ul>
+<p class="cond">From 2010 on — both forms</p>
+<ul class="ex">
+<li><span class="r1">2026</span> = <span class="r2">twenty twenty-six</span> = <span class="r2">two thousand twenty-six</span></li>
+</ul>
+<p class="cond">Round years — eleven hundred style</p>
+<ul class="ex">
+<li><span class="r1">1500</span> = <span class="r2">fifteen hundred</span></li>
+<li><span class="r1">1800</span> = <span class="r2">eighteen hundred</span></li>
+</ul>
+<p class="cond">BC and AD</p>
+<ul class="ex">
+<li><span class="r1">500 BC</span> = <span class="r2">five hundred B C</span> <span class="pt">— BC after the number</span></li>
+<li><span class="r1">AD 800</span> = <span class="r2">A D eight hundred</span> <span class="pt">— AD traditionally before; BCE and CE are neutral alternatives</span></li>
+</ul>
+
+<h3>Decades and centuries</h3>
+<p class="cond">Decades — S at the end, no apostrophe</p>
+<ul class="ex">
+<li><span class="r1">the 1980s</span> = <span class="r2">the nineteen eighties</span> = <span class="r2">the eighties</span></li>
+<li><span class="r1">the '80s</span> <span class="pt">— the apostrophe marks the missing digits</span></li>
+<li>Brazil was discovered in <span class="r1">the 1500s</span>. = …in <span class="r2">the fifteen hundreds</span>.</li>
+</ul>
+<p class="cond">Centuries — ordinal</p>
+<ul class="ex">
+<li><span class="r1">the 21st century</span> = <span class="r2">the twenty-first century</span></li>
+<li><span class="r1">the 1500s</span> = <span class="r1">the 16th century</span> <span class="pt">— the 1500s are the sixteenth century, as in Portuguese</span></li>
+</ul>
+
+<h3>Ordinal numbers</h3>
+<p>Cardinals count (1, 2, 3); ordinals give the order (1st, 2nd, 3rd). The abbreviation comes from the last two letters of the word.</p>
+<table>
+<tr><td><span class="r1">1st</span> <span class="r2">first</span></td><td><span class="r1">2nd</span> <span class="r2">second</span></td><td><span class="r1">3rd</span> <span class="r2">third</span></td></tr>
+<tr><td><span class="r1">4th</span> <span class="r2">fourth</span></td><td><span class="r1">5th</span> <span class="r2">fifth</span></td><td><span class="r1">6th</span> <span class="r2">sixth</span></td></tr>
+<tr><td><span class="r1">7th</span> <span class="r2">seventh</span></td><td><span class="r1">8th</span> <span class="r2">eighth</span></td><td><span class="r1">9th</span> <span class="r2">ninth</span></td></tr>
+<tr><td><span class="r1">10th</span> <span class="r2">tenth</span></td><td><span class="r1">11th</span> <span class="r2">eleventh</span></td><td><span class="r1">12th</span> <span class="r2">twelfth</span></td></tr>
+<tr><td><span class="r1">13th</span> <span class="r2">thirteenth</span></td><td><span class="r1">20th</span> <span class="r2">twentieth</span></td><td><span class="r1">21st</span> <span class="r2">twenty-first</span></td></tr>
+<tr><td><span class="r1">22nd</span> <span class="r2">twenty-second</span></td><td><span class="r1">23rd</span> <span class="r2">twenty-third</span></td><td><span class="r1">100th</span> <span class="r2">hundredth</span></td></tr>
+</table>
+<p class="cond">After 3, almost everything is -⁠TH; from 21 on, the pattern returns</p>
+<ul class="ex">
+<li><span class="r1">31st</span>, <span class="r1">42nd</span>, <span class="r1">53rd</span>, <span class="r1">64th</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> 11, 12 and 13 end in -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— <s>11st</s>, <s>12nd</s>, <s>13rd</s>; also 111th, 112th</span></li>
+<li><span class="tag">Exception</span> Spelling changes: five <span class="ar">→</span> <span class="r2">fifth</span>, eight <span class="ar">→</span> <span class="r2">eighth</span>, nine <span class="ar">→</span> <span class="r2">ninth</span>, twelve <span class="ar">→</span> <span class="r2">twelfth</span>.</li>
+<li><span class="tag">Exception</span> In the tens, Y becomes IE: twent<s>y</s> <span class="ar">→</span> <span class="r2">twentieth</span>, thirt<s>y</s> <span class="ar">→</span> <span class="r2">thirtieth</span>.</li>
+</ol>
+<p class="cond">Kings and popes — the Roman numeral is read as an ordinal, with the</p>
+<ul class="ex">
+<li><span class="r1">Pope Gregory XIII</span> = <span class="r2">Pope Gregory the Thirteenth</span></li>
+<li><span class="r1">Pedro II</span> = <span class="r2">Pedro the Second</span></li>
+</ul>
+<p class="cond">Floors — in the US, the first floor is the ground floor</p>
+<ul class="ex">
+<li><span class="r2">the first floor</span> <span class="pt">= o térreo (US); one floor up (UK, where street level is the ground floor)</span></li>
+<li><span class="r2">the second floor</span> <span class="pt">= o primeiro andar (US)</span></li>
+</ul>
+
+<h3>Dates</h3>
+<p class="cond">US — month, day, year</p>
+<ul class="ex">
+<li><span class="r1">11/15/2026</span> = <span class="r2">November fifteenth, twenty twenty-six</span></li>
+<li><span class="r1">7/4</span> = <span class="r2">July fourth</span> <span class="pt">— US Independence Day</span></li>
+</ul>
+<p class="cond">UK — day, month, year</p>
+<ul class="ex">
+<li><span class="r1">15/11/2026</span> = <span class="r2">the fifteenth of November, twenty twenty-six</span></li>
+</ul>
+<p>In speech, the day is always an ordinal: <i>November fifteenth</i>. In writing, <i>th</i> is optional: <i>November 15, 2026</i>. In a date like 4/7, only the context tells whether it's July 4 (US) or April 7 (UK): when in doubt, write the month out.</p>
+<p class="cond">With ON</p>
+<ul class="ex">
+<li>My birthday is <span class="r2">on January 10th</span>. <span class="pt">— <s>in January 10th</s></span></li>
+</ul>
+<p>More in the lesson In, On, At (Time) (A1).</p>
+
+<h3>Numbers in writing</h3>
+<p class="cond">One to nine in words; 10 and up in digits — in running text</p>
+<ul class="ex">
+<li>I have <span class="r2">three</span> brothers and <span class="r1">25</span> cousins.</li>
+</ul>
+<p class="cond">Don't start a sentence with digits</p>
+<ul class="ex">
+<li><span class="r2">Twenty</span> students passed. <span class="pt">— <s>20 students passed.</s> at the start</span></li>
+</ul>
+<p class="cond">Number — No. or #</p>
+<ul class="ex">
+<li><span class="r1">No. 1</span>, <span class="r1">#1</span> = <span class="r2">number one</span></li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p>These forms show up in songs, movies and social media. They are informal: understand them and use them in conversation, but not in formal writing.</p>
+<p class="cond">Money</p>
+<ul class="ex">
+<li>It costs <span class="r2">twenty bucks</span>. <span class="pt">— bucks = dollars</span></li>
+<li>He makes <span class="r2">fifty grand</span> a year. <span class="pt">— grand = a thousand dollars</span></li>
+</ul>
+<p class="cond">K = thousand</p>
+<ul class="ex">
+<li><span class="r1">10K</span> followers = <span class="r2">ten K</span> = <span class="r2">ten thousand</span> followers</li>
+<li>I ran a <span class="r1">5K</span>. <span class="pt">— a 5-kilometer race</span></li>
+</ul>
+<p class="cond">Exaggeration</p>
+<ul class="ex">
+<li>I've told you <span class="r2">a million times</span>!</li>
+<li>There were <span class="r2">like a hundred</span> people there. <span class="pt">— like = about</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Hundred, thousand, million with no S after a number.</b><br>✓ two hundred people<br><span class="no">✗ <s>two hundreds people</s></span></li>
+<li><b>Commas separate thousands; a point marks decimals.</b><br>✓ 1,500 = one thousand five hundred<br>✓ 1.5 = one and a half<br><span class="no">✗ <s>1.500 people</s></span></li>
+<li><b>Thirteen × thirty: the stressed syllable decides.</b><br>✓ thir<b>TEEN</b> = 13<br>✓ <b>THIR</b>ty = 30</li>
+<li><b>Forty, with no U.</b><br>✓ forty<br><span class="no">✗ <s>fourty</s></span></li>
+<li><b>A number as an adjective, with no S.</b><br>✓ a five-year-old girl<br><span class="no">✗ <s>a five-years-old girl</s></span></li>
+<li><b>After the point, digit by digit.</b><br>✓ three point one four<br><span class="no">✗ <s>three point fourteen</s></span></li>
+<li><b>Decades with no apostrophe before the S.</b><br>✓ the 1980s<br><span class="no">✗ <s>the 1980's</s></span></li>
+<li><b>Age with To Be, not have.</b><br>✓ I'm 30. / I'm 30 years old.<br><span class="no">✗ <s>I have 30 years.</s></span></li>
+<li><b>In the US, the first floor is the ground floor.</b><br>✓ My office is on the second floor. <span class="no">— = primeiro andar</span></li>
+<li><b>Dates take ON.</b><br>✓ on May 2nd<br><span class="no">✗ <s>in May 2nd</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
