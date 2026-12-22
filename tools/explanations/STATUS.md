@@ -59,11 +59,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 71 | `reported-speech` — Reported Speech | B1 | feito (f41f57e) | feito |
 | 73 | `question-tags` — Question Tags | B1 | feito (afe9190) | feito |
 | 9A | `one-ones` — One and Ones | A2 | feito (lição nova, 21/12/2026) | feito |
-| 10 | `whose` — Whose | A2 | — | — |
-| 18 | `have-expressions` — Expressions with HAVE and TAKE | A2 | — | — |
-| 19 | `have-got` — Have × Have Got | A2 | — | — |
-| 20 | `past-simple` — Past Simple | A2 | — | — |
-| 21 | `past-continuous` — Past Continuous | A2 | — | — |
+| 10 | `whose` — Whose | A2 | em andamento (2026-12-22 01:03 UTC) | — |
+| 18 | `have-expressions` — Expressions with HAVE and TAKE | A2 | em andamento (2026-12-22 01:03 UTC) | — |
+| 19 | `have-got` — Have × Have Got | A2 | em andamento (2026-12-22 01:03 UTC) | — |
+| 20 | `past-simple` — Past Simple | A2 | em andamento (2026-12-22 01:03 UTC) | — |
+| 21 | `past-continuous` — Past Continuous | A2 | em andamento (2026-12-22 01:03 UTC) | — |
 | 22 | `used-to` — Used To | A2 | — | — |
 | 25 | `present-perfect` — Present Perfect | A2 | — | — |
 | 25A | `s-possession-is-has` — 'S: Possession, Is or Has? | A2 | — | — |
