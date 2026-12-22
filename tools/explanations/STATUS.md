@@ -92,7 +92,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 11 | `question-words` — Question Words | A1 | feito (58e9493) | feito |
 | 12 | `to-be` — The Verb To Be | A1 | feito (ca56c50) | feito |
 | 13 | `to-be-past` — To Be in the Past | A1 | feito (acaeb24) | feito |
-| 14 | `there-be` — There Be | A1 | em andamento (2026-12-22 07:03 UTC) | — |
+| 14 | `there-be` — There Be | A1 | feito (98d2ca1) | feito |
 | 16 | `present-simple` — Present Simple | A1 | feito (a32ba1e) | feito |
 | 16A | `imperatives` — Imperative and Let's | A1 | em andamento (2026-12-22 07:03 UTC) | — |
 | 17 | `present-continuous` — Present Continuous | A1 | — | — |
