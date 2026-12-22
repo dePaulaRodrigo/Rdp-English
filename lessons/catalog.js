@@ -56,7 +56,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"whose","title":"Whose","area":"Inglês Cotidiano","icon":"🧳","color":"#eaf2ea","level":"A2","part":1,"order":10,"tags":["whose","who's","whom","possessive","relative clauses","lost and found","family"],"kw":["WHOSE em perguntas: \"de quem\"","WHOSE ligando frases: \"cujo\"","WHOM (formal)","WHOSE in questions","WHOSE joining sentences"],"v":"055ca890","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"whose","title":"Whose","area":"Inglês Cotidiano","icon":"🧳","color":"#eaf2ea","level":"A2","part":1,"order":10,"tags":["whose","who's","whom","possessive","relative clauses","lost and found","family"],"kw":["Whose em perguntas: \"de quem\"","A resposta","Whose em perguntas indiretas","Whose ligando frases: \"cujo\"","Whose × who's","Whom (formal)","Whose in questions","The answer","Whose in indirect questions","Whose joining sentences"],"v":"2008f6a9","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":11},
 {"id":"dialogue-hard","type":"gap","n":12},

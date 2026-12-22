@@ -5,75 +5,319 @@ addLesson({
   tags:["whose","who's","whom","possessive","relative clauses","lost and found","family"],
   explanation:{
 pt:`
-    <h2>Whose</h2>
-    <p>A mesma lógica de I — me — my:</p>
-    <table>
-      <tr><th>Sujeito</th><th>Objeto</th><th>Posse</th></tr>
-      <tr><td>who</td><td>whom</td><td>whose</td></tr>
-    </table>
-    <h3>WHOSE em perguntas: "de quem"</h3>
-    <p>A ordem é sempre <b>whose + coisa + verbo</b>, sem traduzir o "de":</p>
-    <ul>
-      <li>"De quem é este carro?" → <b>Whose car</b> is this? (<s>Of who is this car?</s>)</li>
-      <li>"De quem são estas chaves?" → <b>Whose keys</b> are these?</li>
-      <li>Se a coisa já está clara, ela pode sair: Whose is this?</li>
-    </ul>
-    <p>A resposta usa o pronome possessivo ou o 's: It's <b>mine</b>.<br>It's <b>Ana's</b>.<br>It's <b>my brother's</b>.</p>
-    <ul>
-      <li>Whose turn is it? — De quem é a vez?</li>
-      <li>Whose idea was that? — De quem foi essa ideia?</li>
-      <li>Whose fault is it? — De quem é a culpa?</li>
-    </ul>
-    <p class="note"><b>Whose × who's</b>: soam iguais. <i>Whose</i> é "de quem"; <i>who's</i> é <i>who is</i> ou <i>who has</i>: Who's that man?<br>Who's seen my keys?</p>
-    <h3>WHOSE ligando frases: "cujo"</h3>
-    <ul>
-      <li>I know John, <b>whose</b> brother is a CEO. — cujo irmão</li>
-      <li>That's the neighbor <b>whose</b> dog barks all night.</li>
-      <li>Também para coisas: Iceland is a country <b>whose</b> population is smaller than Curitiba's.</li>
-    </ul>
-    <p>Como o "cujo", <i>whose</i> vem colado na coisa possuída, sem artigo: whose dog (<s>whose the dog</s>).</p>
-    <h3>WHOM (formal)</h3>
-    <p>Objeto, ou depois de preposição: To whom do I send this email?<br>To whom it may concern.</p>
-    <table>
-      <tr><th>Formal</th><th>Na fala</th></tr>
-      <tr><td>Whom did you call?</td><td>Who did you call?</td></tr>
-      <tr><td>With whom are you traveling?</td><td>Who are you traveling with?</td></tr>
-    </table>`,
+<div class="kit">
+<h2>Whose</h2>
+<p class="gist"><b>Whose</b> pergunta quem é o dono: "de quem".<br>Ligando frases, equivale a "cujo, cuja".</p>
+<div class="legend"><span class="r3">whose</span><span class="r1">coisa possuída</span></div>
+<div class="formula"><span class="r3">whose</span><i>+</i><span class="r1">coisa possuída</span><i>+</i><span>verbo…</span></div>
+<p>A mesma lógica de <i>I — me — my</i>: cada forma tem a sua função.</p>
+<table>
+<tr><th>Sujeito</th><th>Objeto</th><th>Posse</th></tr>
+<tr><td>who<br><span class="pt">quem</span></td><td>whom<br><span class="pt">quem (formal)</span></td><td>whose<br><span class="pt">de quem, cujo</span></td></tr>
+<tr><td>I, he, she</td><td>me, him, her</td><td>my, his, her</td></tr>
+</table>
+
+<h3>Whose em perguntas: "de quem"</h3>
+<p class="cond">Whose + coisa + verbo — sem traduzir o "de"</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">car</span> is this? <span class="pt">= De quem é este carro?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">keys</span> are these? <span class="pt">= De quem são estas chaves?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">phone</span> is ringing? <span class="pt">= De quem é o celular que está tocando?</span></li>
+</ul>
+<p>O verbo concorda com a coisa possuída: <i>whose car <b>is</b></i>, <i>whose keys <b>are</b></i>.</p>
+<p class="cond">Whose sozinho — quando a coisa já está clara</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> is this? <span class="pt">= De quem é isto?</span></li>
+<li><span class="r3">Whose</span> are these?</li>
+<li><span class="r3">Whose</span> is this <span class="r1">car</span>? <span class="pt">— também correto, um pouco menos comum que Whose car is this?</span></li>
+</ul>
+<p class="cond">Com outros verbos e tempos</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">bag</span> did you take? <span class="pt">= De quem é a mala que você pegou?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">house</span> are we going to? <span class="pt">= Vamos para a casa de quem?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">idea</span> was that? <span class="pt">= De quem foi essa ideia?</span></li>
+</ul>
+<p class="cond">Perguntas comuns do dia a dia</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">turn</span> is it? <span class="pt">= De quem é a vez?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">fault</span> is it? <span class="pt">= De quem é a culpa?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">side</span> are you on? <span class="pt">= De que lado você está?</span></li>
+</ul>
+
+<h3>A resposta</h3>
+<p class="cond">Pronome possessivo ou 's — sem repetir a coisa</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">jacket</span> is this?<ul class="ex"><li>It's mine. <span class="pt">= É minha.</span></li><li>It's Ana's. <span class="pt">= É da Ana.</span></li><li>It's my brother's. <span class="pt">= É do meu irmão.</span></li></ul></li>
+</ul>
+<table>
+<tr><th>Antes da coisa</th><th>Sozinho</th></tr>
+<tr><td>my, your, his, her</td><td>mine, yours, his, hers</td></tr>
+<tr><td>our, their</td><td>ours, theirs</td></tr>
+</table>
+<p class="cond">Outras formas de perguntar e responder</p>
+<ul class="ex">
+<li>Who does this belong to? <span class="pt">= A quem pertence isto?</span><ul class="ex"><li>It belongs to Pedro.</li></ul></li>
+<li>Who owns this car? <span class="pt">= Quem é o dono deste carro?</span></li>
+</ul>
+
+<h3>Whose em perguntas indiretas</h3>
+<p>Depois de <i>I don't know</i>, <i>Do you know</i> e semelhantes, a ordem volta a ser a da afirmativa: sujeito antes do verbo.</p>
+<ul class="ex">
+<li>Do you know <span class="r3">whose</span> <span class="r1">umbrella</span> this is? <span class="pt">— não <s>whose umbrella is this</s></span></li>
+<li>I have no idea <span class="r3">whose</span> <span class="r1">car</span> that is.</li>
+</ul>
+
+<h3>Whose ligando frases: "cujo"</h3>
+<p class="cond">Pessoas</p>
+<ul class="ex">
+<li>I know John, <span class="r3">whose</span> <span class="r1">brother</span> is a CEO. <span class="pt">= cujo irmão</span></li>
+<li>That's the neighbor <span class="r3">whose</span> <span class="r1">dog</span> barks all night. <span class="pt">= cujo cachorro</span></li>
+<li>This is Mary, <span class="r3">whose</span> <span class="r1">approval</span> you need. <span class="pt">= de quem você precisa da aprovação</span></li>
+</ul>
+<p class="cond">Animais e coisas — whose também serve</p>
+<ul class="ex">
+<li>Iceland is a country <span class="r3">whose</span> <span class="r1">population</span> is smaller than Curitiba's.</li>
+<li>I found a word <span class="r3">whose</span> <span class="r1">meaning</span> I didn't know.</li>
+<li>Leonardo da Vinci, <span class="r3">whose</span> <span class="r1">notebooks</span> were full of machines, also painted the <i>Mona Lisa</i>.</li>
+</ul>
+<p>Para coisas, a escrita formal às vezes prefere <i>of which</i>: <i>a house the roof of which is green</i>. Soa pesado; <i>whose</i> é o normal: <i>a house whose roof is green</i>.</p>
+<p class="cond">Whose vem colado na coisa, sem artigo — como "cujo"</p>
+<ul class="ex">
+<li>the man <span class="r3">whose</span> <span class="r1">car</span> was stolen <span class="pt">— não <s>whose the car</s></span></li>
+</ul>
+<p class="cond">Com preposição — formal antes de whose, comum no fim</p>
+<ul class="ex">
+<li>The friend in <span class="r3">whose</span> <span class="r1">house</span> I stayed lives in Recife. <span class="pt">— formal</span></li>
+<li>The friend <span class="r3">whose</span> <span class="r1">house</span> I stayed in lives in Recife. <span class="pt">— comum</span></li>
+</ul>
+<p class="cond">Com ou sem vírgula</p>
+<ul class="ex">
+<li>The student <span class="r3">whose</span> <span class="r1">phone</span> rang left the room. <span class="pt">— sem vírgula: diz qual aluno</span></li>
+<li>My sister, <span class="r3">whose</span> <span class="r1">husband</span> is Chilean, lives in Santiago. <span class="pt">— com vírgula: informação extra</span></li>
+</ul>
+<p>Diferente de <i>who</i> e <i>that</i>, <i>whose</i> nunca sai da frase: <s>the man car was stolen</s>. As orações relativas são aprofundadas nas lições Relative Clauses: Who, Which, That, Where (B1) e Relative Clauses: Commas, Whom, Which (B2).</p>
+
+<h3>Whose × who's</h3>
+<p>Soam iguais: /huːz/. A escrita e a função são diferentes.</p>
+<table>
+<tr><th>Forma</th><th>Significado</th></tr>
+<tr><td><b>whose</b></td><td>de quem, cujo<br><span class="pt">Whose bag is this?</span></td></tr>
+<tr><td><b>who's</b> = who is</td><td>quem é, quem está<br><span class="pt">Who's that man?</span></td></tr>
+<tr><td><b>who's</b> = who has</td><td>quem tem, quem já…<br><span class="pt">Who's seen my keys?</span></td></tr>
+</table>
+<p>Teste: se der para trocar por <i>who is</i> ou <i>who has</i>, escreva <i>who's</i>. Se não der, é <i>whose</i>.</p>
+
+<h3>Whom (formal)</h3>
+<p class="cond">Objeto do verbo ou depois de preposição</p>
+<ul class="ex">
+<li>To whom do I send this email?</li>
+<li>Jenny is the person with whom you can confirm your presence.</li>
+<li>The candidate whom we interviewed was excellent.</li>
+</ul>
+<p class="cond">Na fala, who — e a preposição vai para o fim</p>
+<table>
+<tr><th>Formal</th><th>Na fala</th></tr>
+<tr><td>Whom did you call?</td><td>Who did you call?</td></tr>
+<tr><td>To whom did you give the keys?</td><td>Who did you give the keys to?</td></tr>
+<tr><td>With whom are you traveling?</td><td>Who are you traveling with?</td></tr>
+</table>
+<p>Teste: se a resposta for <i>him</i> ou <i>her</i>, cabe <i>whom</i>; se for <i>he</i> ou <i>she</i>, só <i>who</i>. <i>Who called?</i> — <i>He</i> called. <i>Whom did you call?</i> — I called <i>him</i>.</p>
+<p class="cond">Depois de preposição, whom é obrigatório</p>
+<ul class="ex">
+<li>To whom it may concern <span class="pt">= A quem possa interessar</span></li>
+<li>For whom the bell tolls <span class="pt">= Por quem os sinos dobram (John Donne, 1624)</span></li>
+<li>some of whom, many of whom, all of whom <span class="pt">= alguns dos quais, muitos dos quais</span></li>
+</ul>
+<ul class="ex">
+<li>I have ten cousins, most of whom live in Minas. <span class="pt">— não <s>most of who</s></span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Formas reais de redes sociais e da fala. Entenda, mas não use em textos formais.</p>
+<p class="cond">Who's no lugar de whose</p>
+<ul class="ex">
+<li>Who's car is this? <span class="pt">— padrão: Whose car is this?</span></li>
+</ul>
+<p class="cond">Whom no lugar de who — "correção" exagerada</p>
+<ul class="ex">
+<li>Whom shall I say is calling? <span class="pt">— padrão: Who shall I say is calling? (who é o sujeito de is calling)</span></li>
+</ul>
+<p class="cond">Pergunta sem whose, só com a entonação</p>
+<ul class="ex">
+<li>This is whose? <span class="pt">— fala informal, com surpresa; padrão: Whose is this?</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"De quem" não se traduz palavra por palavra.</b><br>✓ Whose car is this?<br><span class="no">✗ <s>Of who is this car?</s></span></li>
+<li><b>"O homem cujo carro…" não vira "que o carro dele".</b><br>✓ the man whose car was stolen<br><span class="no">✗ <s>the man that his car was stolen</s> <s>the man which car was stolen</s></span></li>
+<li><b>Whose não leva artigo depois.</b><br>✓ the neighbor whose dog barks<br><span class="no">✗ <s>the neighbor whose the dog barks</s></span></li>
+<li><b>Whose é posse; who's é who is ou who has.</b><br>✓ Whose phone is this?<br>✓ Who's calling?<br><span class="no">✗ <s>Who's phone is this?</s></span></li>
+<li><b>Na resposta, mine, yours, hers, sem repetir a coisa.</b><br>✓ It's mine.<br><span class="no">✗ <s>It's my.</s> <s>It's of me.</s></span></li>
+<li><b>Whom nunca é sujeito.</b><br>✓ Who is calling?<br><span class="no">✗ <s>Whom is calling?</s></span></li>
+<li><b>Na pergunta indireta, sem inversão.</b><br>✓ Do you know whose bag this is?<br><span class="no">✗ <s>Do you know whose bag is this?</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Whose</h2>
-    <p>The same logic as I — me — my:</p>
-    <table>
-      <tr><th>Subject</th><th>Object</th><th>Possession</th></tr>
-      <tr><td>who</td><td>whom</td><td>whose</td></tr>
-    </table>
-    <h3>WHOSE in questions</h3>
-    <p>The order is always <b>whose + thing + verb</b>:</p>
-    <ul>
-      <li><b>Whose car</b> is this? (<s>Of who is this car?</s>)</li>
-      <li><b>Whose keys</b> are these?</li>
-      <li>If the thing is clear, it can be dropped: Whose is this?</li>
-    </ul>
-    <p>Answer with a possessive pronoun or 's: It's <b>mine</b>.<br>It's <b>Ana's</b>.<br>It's <b>my brother's</b>.</p>
-    <ul>
-      <li>Whose turn is it?</li>
-      <li>Whose idea was that?</li>
-      <li>Whose fault is it?</li>
-    </ul>
-    <p class="note"><b>Whose × who's</b>: they sound the same. <i>Whose</i> asks about the owner; <i>who's</i> is <i>who is</i> or <i>who has</i>: Who's that man?<br>Who's seen my keys?</p>
-    <h3>WHOSE joining sentences</h3>
-    <ul>
-      <li>I know John, <b>whose</b> brother is a CEO.</li>
-      <li>That's the neighbor <b>whose</b> dog barks all night.</li>
-      <li>Also for things: Iceland is a country <b>whose</b> population is smaller than Curitiba's.</li>
-    </ul>
-    <p><i>Whose</i> comes right before the thing owned, with no article: whose dog (<s>whose the dog</s>).</p>
-    <h3>WHOM (formal)</h3>
-    <p>As an object, or after a preposition: To whom do I send this email?<br>To whom it may concern.</p>
-    <table>
-      <tr><th>Formal</th><th>In speech</th></tr>
-      <tr><td>Whom did you call?</td><td>Who did you call?</td></tr>
-      <tr><td>With whom are you traveling?</td><td>Who are you traveling with?</td></tr>
-    </table>`
+<div class="kit">
+<h2>Whose</h2>
+<p class="gist"><b>Whose</b> asks who the owner is.<br>Joining sentences, it means "of whom" or "of which" (Portuguese "cujo, cuja").</p>
+<div class="legend"><span class="r3">whose</span><span class="r1">thing owned</span></div>
+<div class="formula"><span class="r3">whose</span><i>+</i><span class="r1">thing owned</span><i>+</i><span>verb…</span></div>
+<p>The same logic as <i>I — me — my</i>: each form has its own job.</p>
+<table>
+<tr><th>Subject</th><th>Object</th><th>Possession</th></tr>
+<tr><td>who<br><span class="pt">quem</span></td><td>whom<br><span class="pt">quem (formal)</span></td><td>whose<br><span class="pt">de quem, cujo</span></td></tr>
+<tr><td>I, he, she</td><td>me, him, her</td><td>my, his, her</td></tr>
+</table>
+
+<h3>Whose in questions</h3>
+<p class="cond">Whose + thing + verb — no "of"</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">car</span> is this? <span class="pt">= De quem é este carro?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">keys</span> are these? <span class="pt">= De quem são estas chaves?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">phone</span> is ringing? <span class="pt">= De quem é o celular que está tocando?</span></li>
+</ul>
+<p>The verb agrees with the thing owned: <i>whose car <b>is</b></i>, <i>whose keys <b>are</b></i>.</p>
+<p class="cond">Whose on its own — when the thing is already clear</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> is this? <span class="pt">= De quem é isto?</span></li>
+<li><span class="r3">Whose</span> are these?</li>
+<li><span class="r3">Whose</span> is this <span class="r1">car</span>? <span class="pt">— also correct, a little less common than Whose car is this?</span></li>
+</ul>
+<p class="cond">With other verbs and tenses</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">bag</span> did you take? <span class="pt">= De quem é a mala que você pegou?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">house</span> are we going to? <span class="pt">= Vamos para a casa de quem?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">idea</span> was that? <span class="pt">= De quem foi essa ideia?</span></li>
+</ul>
+<p class="cond">Common everyday questions</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">turn</span> is it? <span class="pt">= De quem é a vez?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">fault</span> is it? <span class="pt">= De quem é a culpa?</span></li>
+<li><span class="r3">Whose</span> <span class="r1">side</span> are you on? <span class="pt">= De que lado você está?</span></li>
+</ul>
+
+<h3>The answer</h3>
+<p class="cond">Possessive pronoun or 's — without repeating the thing</p>
+<ul class="ex">
+<li><span class="r3">Whose</span> <span class="r1">jacket</span> is this?<ul class="ex"><li>It's mine. <span class="pt">= É minha.</span></li><li>It's Ana's. <span class="pt">= É da Ana.</span></li><li>It's my brother's. <span class="pt">= É do meu irmão.</span></li></ul></li>
+</ul>
+<table>
+<tr><th>Before the thing</th><th>On its own</th></tr>
+<tr><td>my, your, his, her</td><td>mine, yours, his, hers</td></tr>
+<tr><td>our, their</td><td>ours, theirs</td></tr>
+</table>
+<p class="cond">Other ways to ask and answer</p>
+<ul class="ex">
+<li>Who does this belong to? <span class="pt">= A quem pertence isto?</span><ul class="ex"><li>It belongs to Pedro.</li></ul></li>
+<li>Who owns this car? <span class="pt">= Quem é o dono deste carro?</span></li>
+</ul>
+
+<h3>Whose in indirect questions</h3>
+<p>After <i>I don't know</i>, <i>Do you know</i> and similar phrases, the order goes back to that of a statement: subject before the verb.</p>
+<ul class="ex">
+<li>Do you know <span class="r3">whose</span> <span class="r1">umbrella</span> this is? <span class="pt">— not <s>whose umbrella is this</s></span></li>
+<li>I have no idea <span class="r3">whose</span> <span class="r1">car</span> that is.</li>
+</ul>
+
+<h3>Whose joining sentences</h3>
+<p class="cond">People</p>
+<ul class="ex">
+<li>I know John, <span class="r3">whose</span> <span class="r1">brother</span> is a CEO. <span class="pt">= cujo irmão</span></li>
+<li>That's the neighbor <span class="r3">whose</span> <span class="r1">dog</span> barks all night. <span class="pt">= cujo cachorro</span></li>
+<li>This is Mary, <span class="r3">whose</span> <span class="r1">approval</span> you need. <span class="pt">= de quem você precisa da aprovação</span></li>
+</ul>
+<p class="cond">Animals and things — whose works too</p>
+<ul class="ex">
+<li>Iceland is a country <span class="r3">whose</span> <span class="r1">population</span> is smaller than Curitiba's.</li>
+<li>I found a word <span class="r3">whose</span> <span class="r1">meaning</span> I didn't know.</li>
+<li>Leonardo da Vinci, <span class="r3">whose</span> <span class="r1">notebooks</span> were full of machines, also painted the <i>Mona Lisa</i>.</li>
+</ul>
+<p>For things, formal writing sometimes prefers <i>of which</i>: <i>a house the roof of which is green</i>. It sounds heavy; <i>whose</i> is the normal choice: <i>a house whose roof is green</i>.</p>
+<p class="cond">Whose goes right before the thing, with no article — like "cujo"</p>
+<ul class="ex">
+<li>the man <span class="r3">whose</span> <span class="r1">car</span> was stolen <span class="pt">— not <s>whose the car</s></span></li>
+</ul>
+<p class="cond">With a preposition — formal before whose, common at the end</p>
+<ul class="ex">
+<li>The friend in <span class="r3">whose</span> <span class="r1">house</span> I stayed lives in Recife. <span class="pt">— formal</span></li>
+<li>The friend <span class="r3">whose</span> <span class="r1">house</span> I stayed in lives in Recife. <span class="pt">— common</span></li>
+</ul>
+<p class="cond">With or without commas</p>
+<ul class="ex">
+<li>The student <span class="r3">whose</span> <span class="r1">phone</span> rang left the room. <span class="pt">— no commas: says which student</span></li>
+<li>My sister, <span class="r3">whose</span> <span class="r1">husband</span> is Chilean, lives in Santiago. <span class="pt">— commas: extra information</span></li>
+</ul>
+<p>Unlike <i>who</i> and <i>that</i>, <i>whose</i> can never be dropped: <s>the man car was stolen</s>. Relative clauses are covered in depth in the lessons Relative Clauses: Who, Which, That, Where (B1) and Relative Clauses: Commas, Whom, Which (B2).</p>
+
+<h3>Whose × who's</h3>
+<p>They sound the same: /huːz/. The spelling and the job are different.</p>
+<table>
+<tr><th>Form</th><th>Meaning</th></tr>
+<tr><td><b>whose</b></td><td>of whom, belonging to whom<br><span class="pt">Whose bag is this?</span></td></tr>
+<tr><td><b>who's</b> = who is</td><td>who is<br><span class="pt">Who's that man?</span></td></tr>
+<tr><td><b>who's</b> = who has</td><td>who has<br><span class="pt">Who's seen my keys?</span></td></tr>
+</table>
+<p>Test: if you can replace it with <i>who is</i> or <i>who has</i>, write <i>who's</i>. If you can't, it's <i>whose</i>.</p>
+
+<h3>Whom (formal)</h3>
+<p class="cond">Object of the verb or after a preposition</p>
+<ul class="ex">
+<li>To whom do I send this email?</li>
+<li>Jenny is the person with whom you can confirm your presence.</li>
+<li>The candidate whom we interviewed was excellent.</li>
+</ul>
+<p class="cond">In speech, who — and the preposition goes to the end</p>
+<table>
+<tr><th>Formal</th><th>In speech</th></tr>
+<tr><td>Whom did you call?</td><td>Who did you call?</td></tr>
+<tr><td>To whom did you give the keys?</td><td>Who did you give the keys to?</td></tr>
+<tr><td>With whom are you traveling?</td><td>Who are you traveling with?</td></tr>
+</table>
+<p>Test: if the answer is <i>him</i> or <i>her</i>, <i>whom</i> fits; if it is <i>he</i> or <i>she</i>, only <i>who</i>. <i>Who called?</i> — <i>He</i> called. <i>Whom did you call?</i> — I called <i>him</i>.</p>
+<p class="cond">Right after a preposition, whom is required</p>
+<ul class="ex">
+<li>To whom it may concern <span class="pt">= A quem possa interessar</span></li>
+<li>For whom the bell tolls <span class="pt">= Por quem os sinos dobram (John Donne, 1624)</span></li>
+<li>some of whom, many of whom, all of whom <span class="pt">= alguns dos quais, muitos dos quais</span></li>
+</ul>
+<ul class="ex">
+<li>I have ten cousins, most of whom live in Minas. <span class="pt">— not <s>most of who</s></span></li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>Real forms from social media and speech. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Who's instead of whose</p>
+<ul class="ex">
+<li>Who's car is this? <span class="pt">— standard: Whose car is this?</span></li>
+</ul>
+<p class="cond">Whom instead of who — overcorrection</p>
+<ul class="ex">
+<li>Whom shall I say is calling? <span class="pt">— standard: Who shall I say is calling? (who is the subject of is calling)</span></li>
+</ul>
+<p class="cond">Question without moving whose, just with intonation</p>
+<ul class="ex">
+<li>This is whose? <span class="pt">— informal speech, showing surprise; standard: Whose is this?</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Don't translate "de quem" word for word.</b><br>✓ Whose car is this?<br><span class="no">✗ <s>Of who is this car?</s></span></li>
+<li><b>"O homem cujo carro…" is not "the man that his car…".</b><br>✓ the man whose car was stolen<br><span class="no">✗ <s>the man that his car was stolen</s> <s>the man which car was stolen</s></span></li>
+<li><b>No article after whose.</b><br>✓ the neighbor whose dog barks<br><span class="no">✗ <s>the neighbor whose the dog barks</s></span></li>
+<li><b>Whose is possession; who's is who is or who has.</b><br>✓ Whose phone is this?<br>✓ Who's calling?<br><span class="no">✗ <s>Who's phone is this?</s></span></li>
+<li><b>In the answer, use mine, yours, hers, without repeating the thing.</b><br>✓ It's mine.<br><span class="no">✗ <s>It's my.</s> <s>It's of me.</s></span></li>
+<li><b>Whom is never the subject.</b><br>✓ Who is calling?<br><span class="no">✗ <s>Whom is calling?</s></span></li>
+<li><b>No inversion in indirect questions.</b><br>✓ Do you know whose bag this is?<br><span class="no">✗ <s>Do you know whose bag is this?</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
