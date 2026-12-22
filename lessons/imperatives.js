@@ -5,75 +5,483 @@ addLesson({
   tags:["imperative","don't","let's","let's not","please","instructions","recipes"],
   explanation:{
 pt:`
-    <h2>Imperative and Let's</h2>
-    <h3>Quando usar</h3>
-    <p>O imperativo dá instruções, ordens, conselhos e avisos, e também faz convites:</p>
-    <ul>
-      <li>Instrução: <b>Add</b> two eggs and <b>mix</b> well.</li>
-      <li>Aviso: <b>Be</b> careful! The floor is wet.</li>
-      <li>Conselho: <b>Drink</b> more water.</li>
-      <li>Convite: <b>Come</b> in! <b>Have</b> a seat.</li>
-    </ul>
-    <p><b>Let's</b> + verbo é o \"vamos\" do português: uma sugestão que inclui quem fala.</p>
-    <ul>
-      <li><b>Let's</b> order a pizza.</li>
-      <li><b>Let's</b> take the subway. It's faster.</li>
-    </ul>
-    <h3>A forma</h3>
-    <p>Verbo na forma base, sem sujeito e sem TO. A negativa é sempre com DON'T.</p>
-    <table>
-      <tr><th>Forma</th><th>Imperativo</th><th>Let's</th></tr>
-      <tr><td>Afirmativa</td><td>Close the window.</td><td>Let's close the window.</td></tr>
-      <tr><td>Negativa</td><td>Do not close the window.<br>Don't close the window.</td><td>Let's not close the window.</td></tr>
-      <tr><td>Com ênfase</td><td>Do close the window, please!</td><td>—</td></tr>
-    </table>
-    <ul>
-      <li>Com To Be: <b>Be</b> quiet. <b>Don't be</b> late.</li>
-      <li>Para soar mais educado: <b>please</b> no começo ou no fim. Please wait here. / Wait here, please.</li>
-      <li>Para responder a um <i>Let's</i>: \"Let's go to the beach!\" — \"<b>Good idea!</b>\" / \"<b>Sure!</b>\" / \"<b>I'd rather not.</b>\"</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Sem sujeito e sem TO</b>: <b>Open</b> your books. (<s>You open your books</s>, <s>To open your books</s>) Nas receitas e nos manuais, também: <b>Add</b> the salt. (<s>You add the salt</s>)</li>
-      <li><b>A negativa é sempre DON'T</b>, inclusive com To Be: <b>Don't be</b> sad. <b>Don't</b> worry. (<s>Not be sad</s>, <s>Be not sad</s>, <s>No worry</s>)</li>
-      <li><b>\"Vamos\" de convite é LET'S</b>, não WE GO: <b>Let's go</b>! (<s>We go!</s>, <s>Go we!</s>) \"Vamos\" de futuro é outra coisa: <i>We're going to</i> travel tomorrow.</li>
-      <li><b>Com desconhecidos, o imperativo pode soar seco.</b> Num pedido, prefira <i>Could you…?</i>: <b>Could you</b> open the door, please? (mais educado que <i>Open the door.</i>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Imperative and Let's</h2>
+<p class="gist">O imperativo dá instruções, ordens, conselhos e avisos: é o verbo puro, sem sujeito.<br>Let's é o "vamos" de convite, que inclui quem fala.</p>
+<div class="legend"><span class="r2">verbo</span><span class="r4">auxiliar (don't, do)</span><span class="r3">let's, let</span><span class="r1">sujeito</span></div>
+<div class="formula"><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<ul class="ex">
+<li><span class="r2">Close</span> the window. <span class="pt">= Feche a janela.</span></li>
+<li><span class="r2">Sit</span> down, please. <span class="pt">= Sente-se, por favor.</span></li>
+<li><span class="r3">Let's</span> <span class="r2">go</span>! <span class="pt">= Vamos!</span></li>
+</ul>
+<p>A forma é a mesma para uma pessoa ou várias: <i>Sit down</i> = sente-se, sentem-se.</p>
+
+<h3>Quando usar</h3>
+<p class="cond">Instruções — receitas, manuais, direções</p>
+<ul class="ex">
+<li><span class="r2">Add</span> two eggs and <span class="r2">mix</span> well.</li>
+<li><span class="r2">Press</span> the button and <span class="r2">wait</span>.</li>
+<li><span class="r2">Turn</span> left at the bakery and <span class="r2">go</span> straight ahead.</li>
+</ul>
+<p class="cond">Ordens e pedidos diretos</p>
+<ul class="ex">
+<li><span class="r2">Open</span> your books to page 20.</li>
+<li><span class="r2">Give</span> me that!</li>
+</ul>
+<p class="cond">Conselhos</p>
+<ul class="ex">
+<li><span class="r2">Drink</span> more water.</li>
+<li><span class="r2">Try</span> the fish. It's delicious.</li>
+</ul>
+<p class="cond">Avisos</p>
+<ul class="ex">
+<li><span class="r2">Be</span> careful! The floor is wet.</li>
+<li><span class="r2">Watch</span> out! <span class="pt">= Cuidado!</span></li>
+</ul>
+<p class="cond">Convites e ofertas</p>
+<ul class="ex">
+<li><span class="r2">Come</span> in! <span class="r2">Have</span> a seat. <span class="pt">= Entre! Sente-se.</span></li>
+<li><span class="r2">Have</span> some cake. <span class="pt">= Coma um pedaço de bolo.</span></li>
+</ul>
+<p class="cond">Votos e despedidas</p>
+<ul class="ex">
+<li><span class="r2">Have</span> a nice day! <span class="pt">= Tenha um bom dia!</span></li>
+<li><span class="r2">Get</span> well soon! <span class="pt">= Melhoras!</span></li>
+<li><span class="r2">Enjoy</span> your meal! <span class="pt">= Bom apetite!</span></li>
+<li><span class="r2">Take</span> care! <span class="pt">= Se cuida! — na despedida</span></li>
+</ul>
+<p class="cond">Placas e avisos públicos</p>
+<ul class="ex">
+<li><span class="r2">Keep</span> off the grass. <span class="pt">= Não pise na grama.</span></li>
+<li><span class="r4">Do not</span> <span class="r2">enter</span>. <span class="pt">= Entrada proibida.</span></li>
+<li><span class="r2">Mind</span> the gap. <span class="pt">— no metrô de Londres</span></li>
+</ul>
+
+<h3>A forma</h3>
+<p class="cond">Verbo na forma base — sem sujeito, sem TO, sem S</p>
+<ul class="ex">
+<li><span class="r2">Open</span> your books. <span class="pt">— <s>You open your books.</s> <s>To open your books.</s></span></li>
+<li><span class="r2">Add</span> the salt. <span class="pt">— também em receitas e manuais</span></li>
+</ul>
+<p class="cond">Com o To Be — be</p>
+<ul class="ex">
+<li><span class="r2">Be</span> quiet! <span class="pt">= Fique quieto!</span></li>
+<li><span class="r2">Be</span> nice to your sister.</li>
+<li><span class="r2">Be</span> on time tomorrow.</li>
+</ul>
+<p class="cond">Always e never — no começo</p>
+<ul class="ex">
+<li>Always <span class="r2">wear</span> your seatbelt.</li>
+<li>Never <span class="r2">give</span> up! <span class="pt">= Nunca desista!</span></li>
+</ul>
+
+<h3>Negativa</h3>
+<div class="formula"><span class="r4">don't</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+<ul class="ex">
+<li><span class="r4">Don't</span> <span class="r2">close</span> the window.</li>
+<li><span class="r4">Don't</span> <span class="r2">worry</span>. <span class="pt">= Não se preocupe.</span></li>
+<li><span class="r4">Don't</span> <span class="r2">be</span> late. <span class="pt">— também com o To Be</span></li>
+<li><span class="r4">Don't</span> <span class="r2">be</span> sad. <span class="pt">— <s>Not be sad.</s> <s>Be not sad.</s></span></li>
+</ul>
+<p><i>Do not</i>, sem contração, aparece em placas e instruções formais, ou para dar força: <i>Do not touch.</i></p>
+
+<h3>Ênfase e insistência</h3>
+<p class="cond">Do + verbo — "por favor", "não deixe de"</p>
+<ul class="ex">
+<li><span class="r4">Do</span> <span class="r2">sit</span> down. <span class="pt">= Sente-se, por favor, fique à vontade.</span></li>
+<li><span class="r4">Do</span> <span class="r2">come</span> again! <span class="pt">= Volte sempre!</span></li>
+</ul>
+<p class="cond">Com sujeito — para contrastar ou para dar bronca</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r2">sit</span> here, and <span class="r1">you</span> <span class="r2">sit</span> there. <span class="pt">— distribuindo lugares</span></li>
+<li><span class="r1">You</span> <span class="r2">be</span> quiet! <span class="pt">— bronca</span></li>
+<li><span class="r4">Don't</span> <span class="r1">you</span> <span class="r2">dare</span>! <span class="pt">= Nem se atreva!</span></li>
+</ul>
+<p class="cond">Somebody, everybody, nobody</p>
+<ul class="ex">
+<li><span class="r1">Somebody</span> <span class="r2">call</span> a doctor! <span class="pt">= Alguém chame um médico!</span></li>
+<li><span class="r1">Nobody</span> <span class="r2">move</span>! <span class="pt">= Ninguém se mexe!</span></li>
+<li><span class="r1">Everybody</span> <span class="r2">sit</span> down, please.</li>
+</ul>
+<p>Mesmo com <i>somebody</i> ou <i>nobody</i>, o verbo fica na forma base: <i>Somebody call</i> <span class="pt">— <s>Somebody calls</s></span>.</p>
+
+<h3>Para soar educado</h3>
+<p>Em inglês, o imperativo puro pode soar seco, principalmente com desconhecidos. Há várias formas de suavizar.</p>
+<p class="cond">Please — no começo ou no fim</p>
+<ul class="ex">
+<li>Please <span class="r2">wait</span> here. = <span class="r2">Wait</span> here, please.</li>
+<li>Please <span class="r4">don't</span> <span class="r2">smoke</span>.</li>
+</ul>
+<p class="cond">Just — "só", deixa o pedido mais leve</p>
+<ul class="ex">
+<li>Just <span class="r2">relax</span>. <span class="pt">= Relaxa.</span></li>
+<li>Just a second. <span class="pt">= Só um segundo.</span></li>
+</ul>
+<p class="cond">Will you? Would you? Can you? — no fim, na fala</p>
+<ul class="ex">
+<li><span class="r2">Pass</span> the salt, would you?</li>
+<li><span class="r2">Help</span> me with this, will you?</li>
+</ul>
+<p class="cond">Num pedido a desconhecidos, prefira uma pergunta</p>
+<ul class="ex">
+<li>Could you open the door, please? <span class="pt">— mais educado que <i>Open the door.</i></span></li>
+<li>Would you mind waiting a moment? <span class="pt">= Você se importa de esperar um pouco?</span></li>
+</ul>
+<p>Os pedidos com <i>could</i> estão na lição Could (A2).</p>
+
+<h3>Imperativo + and ou or — um "se" escondido</h3>
+<ul class="ex">
+<li><span class="r2">Study</span> every day, and you'll pass. <span class="pt">= Se você estudar todo dia, vai passar.</span></li>
+<li><span class="r2">Hurry</span> up, or we'll miss the bus. <span class="pt">= Corra, senão vamos perder o ônibus.</span></li>
+</ul>
+
+<h3>Go e come + verbo</h3>
+<p class="cond">No inglês americano informal, sem and</p>
+<ul class="ex">
+<li><span class="r2">Go</span> <span class="r2">get</span> your coat. <span class="pt">= Vai pegar o seu casaco.</span></li>
+<li><span class="r2">Come</span> <span class="r2">see</span> this! <span class="pt">= Vem ver isto!</span></li>
+</ul>
+<p>No inglês britânico, e em textos mais cuidados: <i>Go and get your coat.</i> <i>Come and see this.</i></p>
+
+<h3>Phrasal verbs comuns no imperativo</h3>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td>Sit down.<br>Stand up.</td><td>Sente-se.<br>Levante-se.</td></tr>
+<tr><td>Come in.</td><td>Entre.</td></tr>
+<tr><td>Hurry up.</td><td>Ande logo.</td></tr>
+<tr><td>Calm down.</td><td>Fique calmo.</td></tr>
+<tr><td>Watch out!<br>Look out!</td><td>Cuidado!</td></tr>
+<tr><td>Come on!</td><td>Vamos!<br>Fala sério!</td></tr>
+<tr><td>Hold on.<br>Hang on.</td><td>Espere um pouco.</td></tr>
+<tr><td>Go ahead.</td><td>Pode ir.<br>Fique à vontade.</td></tr>
+<tr><td>Shut up!</td><td>Cale a boca! — grosseiro</td></tr>
+</table>
+<p>Os phrasal verbs estão na lição Phrasal Verbs (B1).</p>
+
+<h3>Let's — "vamos"</h3>
+<div class="formula"><span class="r3">let's</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+<p class="cond">Sugestão que inclui quem fala</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> <span class="r2">order</span> a pizza. <span class="pt">= Vamos pedir uma pizza.</span></li>
+<li><span class="r3">Let's</span> <span class="r2">take</span> the subway. It's faster.</li>
+<li><span class="r3">Let's</span> <span class="r2">be</span> honest. <span class="pt">= Sejamos honestos.</span></li>
+</ul>
+<p class="cond">Negativa — let's not</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> not <span class="r2">argue</span>. <span class="pt">= Não vamos brigar.</span></li>
+<li><span class="r3">Let's</span> not <span class="r2">tell</span> anyone.</li>
+</ul>
+<p>Na fala, também se ouve <i>Don't let's argue</i> (inglês britânico) e <i>Let's don't argue</i> (inglês americano informal).</p>
+<p class="cond">Shall we? — para confirmar a sugestão</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> <span class="r2">start</span>, shall we? <span class="pt">= Vamos começar?</span></li>
+</ul>
+<p class="cond">Como responder</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> <span class="r2">go</span> to the beach!<ul class="ex"><li>Good idea! Sure! Why not?</li><li>I'd rather not. <span class="pt">= Prefiro não.</span></li><li>Let's not. <span class="pt">= Melhor não.</span></li></ul></li>
+</ul>
+<p class="cond">Let's = let us — a forma completa é formal ou religiosa</p>
+<ul class="ex">
+<li><span class="r3">Let us</span> <span class="r2">pray</span>. <span class="pt">= Oremos.</span></li>
+<li><span class="r3">Let us</span> <span class="r2">begin</span>. <span class="pt">= Comecemos.</span></li>
+</ul>
+<p class="cond">Let us × let's — "deixe-nos" não contrai</p>
+<ul class="ex">
+<li><span class="r3">Let us</span> <span class="r2">go</span>! <span class="pt">= Deixe-nos ir! — pedido de permissão</span></li>
+<li><span class="r3">Let's</span> <span class="r2">go</span>! <span class="pt">= Vamos!</span></li>
+</ul>
+<p class="cond">Let me, let him, let them — "deixe eu", "deixe ele"</p>
+<ul class="ex">
+<li><span class="r3">Let me</span> <span class="r2">help</span> you. <span class="pt">= Deixa eu te ajudar.</span></li>
+<li><span class="r3">Let me</span> <span class="r2">see</span>. <span class="r3">Let me</span> <span class="r2">think</span>. <span class="pt">= Deixa eu ver. Deixa eu pensar.</span></li>
+<li><span class="r3">Let them</span> <span class="r2">play</span>. <span class="pt">= Deixe eles brincarem.</span></li>
+</ul>
+<p>Esse <i>let</i> de permissão está na lição Make, Let, Allow (and Make × Do) (B1).</p>
+
+<h3>"Vamos" que não é let's</h3>
+<p class="cond">Vamos de futuro — going to</p>
+<ul class="ex">
+<li>Vamos viajar amanhã. <span class="ar">→</span> We're going to travel tomorrow.</li>
+</ul>
+<p class="cond">Vamos de pergunta educada — shall we, why don't we</p>
+<ul class="ex">
+<li>Vamos tomar um café? <span class="ar">→</span> Shall we get a coffee? Why don't we get a coffee?</li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em séries, músicas e redes sociais. Entenda, mas, em textos formais, use a forma padrão.</p>
+<p class="cond">Grafias que imitam a pronúncia</p>
+<ul class="ex">
+<li>Lemme see. <span class="pt">= Let me see.</span></li>
+<li>Gimme that! <span class="pt">= Give me that!</span></li>
+<li>C'mon! <span class="pt">= Come on!</span></li>
+<li>Lez go! Let's gooo! <span class="pt">= Let's go! — em comemoração</span></li>
+</ul>
+<p class="cond">Lets sem apóstrofo</p>
+<ul class="ex">
+<li>lets go <span class="pt">— padrão: let's go. <i>Lets</i>, sem apóstrofo, é "ele permite": <i>She lets me drive.</i></span></li>
+</ul>
+<p class="cond">Imperativo com o sujeito "you" no começo</p>
+<ul class="ex">
+<li>You go, girl! <span class="pt">= Arrasa, garota! — elogio informal</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Sem sujeito e sem TO.</b><br>✓ Open your books.<br><span class="no">✗ <s>You open your books.</s></span><br><span class="no">✗ <s>To open your books.</s></span></li>
+<li><b>A negativa é sempre don't, inclusive com o To Be.</b><br>✓ Don't be sad.<br>✓ Don't worry.<br><span class="no">✗ <s>Not be sad.</s></span><br><span class="no">✗ <s>No worry.</s></span></li>
+<li><b>"Vamos" de convite é let's.</b><br>✓ Let's go!<br><span class="no">✗ <s>We go!</s></span><br><span class="no">✗ <s>Go we!</s></span></li>
+<li><b>Depois de let's, o verbo vem sem TO.</b><br>✓ Let's eat.<br><span class="no">✗ <s>Let's to eat.</s></span><br><span class="no">✗ <s>Let's eating.</s></span></li>
+<li><b>"Não vamos" é let's not.</b><br>✓ Let's not wait.<br><span class="no">✗ <s>Let's don't wait.</s> — na norma padrão</span></li>
+<li><b>Let's leva apóstrofo.</b><br>✓ Let's go.<br><span class="no">✗ <s>Lets go.</s></span></li>
+<li><b>"Cuidado!" com perigo é be careful ou watch out; take care é "se cuida", na despedida.</b><br>✓ Be careful! The floor is wet.<br><span class="no">✗ <s>Take care! The floor is wet.</s></span></li>
+<li><b>Com desconhecidos, o imperativo pode soar seco.</b><br>✓ Could you open the door, please?<br>Open the door. <span class="no">— só com quem você tem intimidade, ou numa instrução</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Imperatives and Let's</h2>
-    <h3>When to use them</h3>
-    <p>The imperative gives instructions, orders, advice and warnings, and it also makes invitations:</p>
-    <ul>
-      <li>Instruction: <b>Add</b> two eggs and <b>mix</b> well.</li>
-      <li>Warning: <b>Be</b> careful! The floor is wet.</li>
-      <li>Advice: <b>Drink</b> more water.</li>
-      <li>Invitation: <b>Come</b> in! <b>Have</b> a seat.</li>
-    </ul>
-    <p><b>Let's</b> + verb is a suggestion that includes the speaker.</p>
-    <ul>
-      <li><b>Let's</b> order a pizza.</li>
-      <li><b>Let's</b> take the subway. It's faster.</li>
-    </ul>
-    <h3>The form</h3>
-    <p>Base form of the verb, with no subject and no TO. The negative always uses DON'T.</p>
-    <table>
-      <tr><th>Form</th><th>Imperative</th><th>Let's</th></tr>
-      <tr><td>Affirmative</td><td>Close the window.</td><td>Let's close the window.</td></tr>
-      <tr><td>Negative</td><td>Do not close the window.<br>Don't close the window.</td><td>Let's not close the window.</td></tr>
-      <tr><td>Emphatic</td><td>Do close the window, please!</td><td>—</td></tr>
-    </table>
-    <ul>
-      <li>With To Be: <b>Be</b> quiet. <b>Don't be</b> late.</li>
-      <li>To sound more polite: <b>please</b> at the start or at the end. Please wait here. / Wait here, please.</li>
-      <li>To answer a <i>Let's</i>: \"Let's go to the beach!\" — \"<b>Good idea!</b>\" / \"<b>Sure!</b>\" / \"<b>I'd rather not.</b>\"</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>No subject and no TO</b>: <b>Open</b> your books. (<s>You open your books</s>, <s>To open your books</s>) In recipes and manuals, too: <b>Add</b> the salt. (<s>You add the salt</s>)</li>
-      <li><b>The negative is always DON'T</b>, also with To Be: <b>Don't be</b> sad. <b>Don't</b> worry. (<s>Not be sad</s>, <s>Be not sad</s>, <s>No worry</s>)</li>
-      <li><b>\"Vamos\" as an invitation is LET'S</b>, not WE GO: <b>Let's go</b>! (<s>We go!</s>, <s>Go we!</s>) \"Vamos\" about the future is different: <i>We're going to</i> travel tomorrow.</li>
-      <li><b>With strangers, the imperative can sound abrupt.</b> For a request, prefer <i>Could you…?</i>: <b>Could you</b> open the door, please?</li>
-    </ul>`
+<div class="kit">
+<h2>Imperative and Let's</h2>
+<p class="gist">The imperative gives instructions, orders, advice and warnings: it's the bare verb, with no subject.<br>Let's is the "vamos" of an invitation, which includes the speaker.</p>
+<div class="legend"><span class="r2">verb</span><span class="r4">auxiliary (don't, do)</span><span class="r3">let's, let</span><span class="r1">subject</span></div>
+<div class="formula"><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<ul class="ex">
+<li><span class="r2">Close</span> the window. <span class="pt">= Feche a janela.</span></li>
+<li><span class="r2">Sit</span> down, please. <span class="pt">= Sente-se, por favor.</span></li>
+<li><span class="r3">Let's</span> <span class="r2">go</span>! <span class="pt">= Vamos!</span></li>
+</ul>
+<p>The form is the same for one person or several: <i>Sit down</i> = sente-se, sentem-se.</p>
+
+<h3>When to use it</h3>
+<p class="cond">Instructions — recipes, manuals, directions</p>
+<ul class="ex">
+<li><span class="r2">Add</span> two eggs and <span class="r2">mix</span> well.</li>
+<li><span class="r2">Press</span> the button and <span class="r2">wait</span>.</li>
+<li><span class="r2">Turn</span> left at the bakery and <span class="r2">go</span> straight ahead.</li>
+</ul>
+<p class="cond">Orders and direct requests</p>
+<ul class="ex">
+<li><span class="r2">Open</span> your books to page 20.</li>
+<li><span class="r2">Give</span> me that!</li>
+</ul>
+<p class="cond">Advice</p>
+<ul class="ex">
+<li><span class="r2">Drink</span> more water.</li>
+<li><span class="r2">Try</span> the fish. It's delicious.</li>
+</ul>
+<p class="cond">Warnings</p>
+<ul class="ex">
+<li><span class="r2">Be</span> careful! The floor is wet.</li>
+<li><span class="r2">Watch</span> out! <span class="pt">= Cuidado!</span></li>
+</ul>
+<p class="cond">Invitations and offers</p>
+<ul class="ex">
+<li><span class="r2">Come</span> in! <span class="r2">Have</span> a seat. <span class="pt">= Entre! Sente-se.</span></li>
+<li><span class="r2">Have</span> some cake. <span class="pt">= Coma um pedaço de bolo.</span></li>
+</ul>
+<p class="cond">Wishes and goodbyes</p>
+<ul class="ex">
+<li><span class="r2">Have</span> a nice day! <span class="pt">= Tenha um bom dia!</span></li>
+<li><span class="r2">Get</span> well soon! <span class="pt">= Melhoras!</span></li>
+<li><span class="r2">Enjoy</span> your meal! <span class="pt">= Bom apetite!</span></li>
+<li><span class="r2">Take</span> care! <span class="pt">= Se cuida! — when saying goodbye</span></li>
+</ul>
+<p class="cond">Signs and public notices</p>
+<ul class="ex">
+<li><span class="r2">Keep</span> off the grass. <span class="pt">= Não pise na grama.</span></li>
+<li><span class="r4">Do not</span> <span class="r2">enter</span>. <span class="pt">= Entrada proibida.</span></li>
+<li><span class="r2">Mind</span> the gap. <span class="pt">— in the London Underground</span></li>
+</ul>
+
+<h3>The form</h3>
+<p class="cond">The base form of the verb — no subject, no TO, no S</p>
+<ul class="ex">
+<li><span class="r2">Open</span> your books. <span class="pt">— <s>You open your books.</s> <s>To open your books.</s></span></li>
+<li><span class="r2">Add</span> the salt. <span class="pt">— in recipes and manuals too</span></li>
+</ul>
+<p class="cond">With To Be — be</p>
+<ul class="ex">
+<li><span class="r2">Be</span> quiet! <span class="pt">= Fique quieto!</span></li>
+<li><span class="r2">Be</span> nice to your sister.</li>
+<li><span class="r2">Be</span> on time tomorrow.</li>
+</ul>
+<p class="cond">Always and never — at the beginning</p>
+<ul class="ex">
+<li>Always <span class="r2">wear</span> your seatbelt.</li>
+<li>Never <span class="r2">give</span> up! <span class="pt">= Nunca desista!</span></li>
+</ul>
+
+<h3>Negative</h3>
+<div class="formula"><span class="r4">don't</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+<ul class="ex">
+<li><span class="r4">Don't</span> <span class="r2">close</span> the window.</li>
+<li><span class="r4">Don't</span> <span class="r2">worry</span>. <span class="pt">= Não se preocupe.</span></li>
+<li><span class="r4">Don't</span> <span class="r2">be</span> late. <span class="pt">— with To Be too</span></li>
+<li><span class="r4">Don't</span> <span class="r2">be</span> sad. <span class="pt">— <s>Not be sad.</s> <s>Be not sad.</s></span></li>
+</ul>
+<p><i>Do not</i>, with no contraction, appears on signs and in formal instructions, or for extra force: <i>Do not touch.</i></p>
+
+<h3>Emphasis and insistence</h3>
+<p class="cond">Do + verb — "please", "be sure to"</p>
+<ul class="ex">
+<li><span class="r4">Do</span> <span class="r2">sit</span> down. <span class="pt">= Sente-se, por favor, fique à vontade.</span></li>
+<li><span class="r4">Do</span> <span class="r2">come</span> again! <span class="pt">= Volte sempre!</span></li>
+</ul>
+<p class="cond">With a subject — for contrast or to scold</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r2">sit</span> here, and <span class="r1">you</span> <span class="r2">sit</span> there. <span class="pt">— assigning seats</span></li>
+<li><span class="r1">You</span> <span class="r2">be</span> quiet! <span class="pt">— scolding</span></li>
+<li><span class="r4">Don't</span> <span class="r1">you</span> <span class="r2">dare</span>! <span class="pt">= Nem se atreva!</span></li>
+</ul>
+<p class="cond">Somebody, everybody, nobody</p>
+<ul class="ex">
+<li><span class="r1">Somebody</span> <span class="r2">call</span> a doctor! <span class="pt">= Alguém chame um médico!</span></li>
+<li><span class="r1">Nobody</span> <span class="r2">move</span>! <span class="pt">= Ninguém se mexe!</span></li>
+<li><span class="r1">Everybody</span> <span class="r2">sit</span> down, please.</li>
+</ul>
+<p>Even with <i>somebody</i> or <i>nobody</i>, the verb stays in the base form: <i>Somebody call</i> <span class="pt">— <s>Somebody calls</s></span>.</p>
+
+<h3>Sounding polite</h3>
+<p>In English, a bare imperative can sound blunt, especially with strangers. There are several ways to soften it.</p>
+<p class="cond">Please — at the beginning or the end</p>
+<ul class="ex">
+<li>Please <span class="r2">wait</span> here. = <span class="r2">Wait</span> here, please.</li>
+<li>Please <span class="r4">don't</span> <span class="r2">smoke</span>.</li>
+</ul>
+<p class="cond">Just — makes the request lighter</p>
+<ul class="ex">
+<li>Just <span class="r2">relax</span>. <span class="pt">= Relaxa.</span></li>
+<li>Just a second. <span class="pt">= Só um segundo.</span></li>
+</ul>
+<p class="cond">Will you? Would you? Can you? — at the end, in speech</p>
+<ul class="ex">
+<li><span class="r2">Pass</span> the salt, would you?</li>
+<li><span class="r2">Help</span> me with this, will you?</li>
+</ul>
+<p class="cond">With strangers, prefer a question</p>
+<ul class="ex">
+<li>Could you open the door, please? <span class="pt">— more polite than <i>Open the door.</i></span></li>
+<li>Would you mind waiting a moment? <span class="pt">= Você se importa de esperar um pouco?</span></li>
+</ul>
+<p>Requests with <i>could</i> are in the lesson Could (A2).</p>
+
+<h3>Imperative + and or or — a hidden "if"</h3>
+<ul class="ex">
+<li><span class="r2">Study</span> every day, and you'll pass. <span class="pt">= Se você estudar todo dia, vai passar.</span></li>
+<li><span class="r2">Hurry</span> up, or we'll miss the bus. <span class="pt">= Corra, senão vamos perder o ônibus.</span></li>
+</ul>
+
+<h3>Go and come + verb</h3>
+<p class="cond">In informal American English, with no and</p>
+<ul class="ex">
+<li><span class="r2">Go</span> <span class="r2">get</span> your coat. <span class="pt">= Vai pegar o seu casaco.</span></li>
+<li><span class="r2">Come</span> <span class="r2">see</span> this! <span class="pt">= Vem ver isto!</span></li>
+</ul>
+<p>In British English, and in more careful writing: <i>Go and get your coat.</i> <i>Come and see this.</i></p>
+
+<h3>Common phrasal verbs in the imperative</h3>
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td>Sit down.<br>Stand up.</td><td>Sente-se.<br>Levante-se.</td></tr>
+<tr><td>Come in.</td><td>Entre.</td></tr>
+<tr><td>Hurry up.</td><td>Ande logo.</td></tr>
+<tr><td>Calm down.</td><td>Fique calmo.</td></tr>
+<tr><td>Watch out!<br>Look out!</td><td>Cuidado!</td></tr>
+<tr><td>Come on!</td><td>Vamos!<br>Fala sério!</td></tr>
+<tr><td>Hold on.<br>Hang on.</td><td>Espere um pouco.</td></tr>
+<tr><td>Go ahead.</td><td>Pode ir.<br>Fique à vontade.</td></tr>
+<tr><td>Shut up!</td><td>Cale a boca! — rude</td></tr>
+</table>
+<p>Phrasal verbs are in the lesson Phrasal Verbs (B1).</p>
+
+<h3>Let's — "vamos"</h3>
+<div class="formula"><span class="r3">let's</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+<p class="cond">A suggestion that includes the speaker</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> <span class="r2">order</span> a pizza. <span class="pt">= Vamos pedir uma pizza.</span></li>
+<li><span class="r3">Let's</span> <span class="r2">take</span> the subway. It's faster.</li>
+<li><span class="r3">Let's</span> <span class="r2">be</span> honest. <span class="pt">= Sejamos honestos.</span></li>
+</ul>
+<p class="cond">Negative — let's not</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> not <span class="r2">argue</span>. <span class="pt">= Não vamos brigar.</span></li>
+<li><span class="r3">Let's</span> not <span class="r2">tell</span> anyone.</li>
+</ul>
+<p>In speech you also hear <i>Don't let's argue</i> (British English) and <i>Let's don't argue</i> (informal American English).</p>
+<p class="cond">Shall we? — to confirm the suggestion</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> <span class="r2">start</span>, shall we? <span class="pt">= Vamos começar?</span></li>
+</ul>
+<p class="cond">How to answer</p>
+<ul class="ex">
+<li><span class="r3">Let's</span> <span class="r2">go</span> to the beach!<ul class="ex"><li>Good idea! Sure! Why not?</li><li>I'd rather not. <span class="pt">= Prefiro não.</span></li><li>Let's not. <span class="pt">= Melhor não.</span></li></ul></li>
+</ul>
+<p class="cond">Let's = let us — the full form is formal or religious</p>
+<ul class="ex">
+<li><span class="r3">Let us</span> <span class="r2">pray</span>. <span class="pt">= Oremos.</span></li>
+<li><span class="r3">Let us</span> <span class="r2">begin</span>. <span class="pt">= Comecemos.</span></li>
+</ul>
+<p class="cond">Let us × let's — "allow us" doesn't contract</p>
+<ul class="ex">
+<li><span class="r3">Let us</span> <span class="r2">go</span>! <span class="pt">= Deixe-nos ir! — asking for permission</span></li>
+<li><span class="r3">Let's</span> <span class="r2">go</span>! <span class="pt">= Vamos!</span></li>
+</ul>
+<p class="cond">Let me, let him, let them — "deixe eu", "deixe ele"</p>
+<ul class="ex">
+<li><span class="r3">Let me</span> <span class="r2">help</span> you. <span class="pt">= Deixa eu te ajudar.</span></li>
+<li><span class="r3">Let me</span> <span class="r2">see</span>. <span class="r3">Let me</span> <span class="r2">think</span>. <span class="pt">= Deixa eu ver. Deixa eu pensar.</span></li>
+<li><span class="r3">Let them</span> <span class="r2">play</span>. <span class="pt">= Deixe eles brincarem.</span></li>
+</ul>
+<p>This <i>let</i> of permission is in the lesson Make, Let, Allow (and Make × Do) (B1).</p>
+
+<h3>"Vamos" that isn't let's</h3>
+<p class="cond">"Vamos" for the future — going to</p>
+<ul class="ex">
+<li>Vamos viajar amanhã. <span class="ar">→</span> We're going to travel tomorrow.</li>
+</ul>
+<p class="cond">"Vamos" as a polite question — shall we, why don't we</p>
+<ul class="ex">
+<li>Vamos tomar um café? <span class="ar">→</span> Shall we get a coffee? Why don't we get a coffee?</li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p>These forms show up in TV shows, songs and social media. Understand them, but use the standard form in formal writing.</p>
+<p class="cond">Spellings that imitate pronunciation</p>
+<ul class="ex">
+<li>Lemme see. <span class="pt">= Let me see.</span></li>
+<li>Gimme that! <span class="pt">= Give me that!</span></li>
+<li>C'mon! <span class="pt">= Come on!</span></li>
+<li>Lez go! Let's gooo! <span class="pt">= Let's go! — when celebrating</span></li>
+</ul>
+<p class="cond">Lets without an apostrophe</p>
+<ul class="ex">
+<li>lets go <span class="pt">— standard: let's go. <i>Lets</i>, with no apostrophe, means "allows": <i>She lets me drive.</i></span></li>
+</ul>
+<p class="cond">Imperative with "you" at the beginning</p>
+<ul class="ex">
+<li>You go, girl! <span class="pt">= Arrasa, garota! — informal praise</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>No subject and no TO.</b><br>✓ Open your books.<br><span class="no">✗ <s>You open your books.</s></span><br><span class="no">✗ <s>To open your books.</s></span></li>
+<li><b>The negative is always don't, with To Be too.</b><br>✓ Don't be sad.<br>✓ Don't worry.<br><span class="no">✗ <s>Not be sad.</s></span><br><span class="no">✗ <s>No worry.</s></span></li>
+<li><b>"Vamos" as an invitation is let's.</b><br>✓ Let's go!<br><span class="no">✗ <s>We go!</s></span><br><span class="no">✗ <s>Go we!</s></span></li>
+<li><b>After let's, the verb has no TO.</b><br>✓ Let's eat.<br><span class="no">✗ <s>Let's to eat.</s></span><br><span class="no">✗ <s>Let's eating.</s></span></li>
+<li><b>"Não vamos" is let's not.</b><br>✓ Let's not wait.<br><span class="no">✗ <s>Let's don't wait.</s> — in standard English</span></li>
+<li><b>Let's takes an apostrophe.</b><br>✓ Let's go.<br><span class="no">✗ <s>Lets go.</s></span></li>
+<li><b>"Cuidado!" about danger is be careful or watch out; take care is "se cuida", when saying goodbye.</b><br>✓ Be careful! The floor is wet.<br><span class="no">✗ <s>Take care! The floor is wet.</s></span></li>
+<li><b>With strangers, the imperative can sound blunt.</b><br>✓ Could you open the door, please?<br>Open the door. <span class="no">— only with people you're close to, or in an instruction</span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", title:"Multiple choice — imperatives", type:"mc",
