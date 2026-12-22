@@ -5,141 +5,551 @@ addLesson({
   tags:["capital letters","countries and nationalities","days and months","travel"],
   explanation:{
 pt:`
-    <h2>Letras maiúsculas</h2>
-    <p>O português usa minúscula em muita coisa que o inglês escreve com maiúscula.</p>
-    <h3>Nacionalidades e idiomas</h3>
-    <p>Em inglês, o adjetivo de nacionalidade é <b>sempre</b> escrito com maiúscula.</p>
-    <table>
-      <tr><th>País</th><th>Nacionalidade</th></tr>
-      <tr><td>🇯🇵 Japan</td><td>Japanese</td></tr>
-      <tr><td>🇧🇷 Brazil</td><td>Brazilian</td></tr>
-      <tr><td>🇮🇹 Italy</td><td>Italian</td></tr>
-      <tr><td>🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</td><td>English</td></tr>
-      <tr><td>🇫🇷 France</td><td>French</td></tr>
-      <tr><td>🇩🇪 Germany</td><td>German</td></tr>
-      <tr><td>🇪🇸 Spain</td><td>Spanish</td></tr>
-      <tr><td>🇺🇸 USA</td><td>American</td></tr>
-      <tr><td>🇨🇦 Canada</td><td>Canadian</td></tr>
-      <tr><td>🇨🇳 China</td><td>Chinese</td></tr>
-      <tr><td>🇰🇷 Korea</td><td>Korean</td></tr>
-      <tr><td>🇹🇼 Taiwan</td><td>Taiwanese</td></tr>
-      <tr><td>🇵🇾 Paraguay</td><td>Paraguayan</td></tr>
-    </table>
-    <ul>
-      <li>I am from <b>Brazil</b>. I am <b>Brazilian</b>.</li>
-      <li>John is from <b>England</b>. He is <b>English</b>.</li>
-    </ul>
-    <h3>Nacionalidade × idioma</h3>
-    <p>Em geral, o idioma tem o mesmo nome da nacionalidade: Japanese, Italian, German. Quando não tem, cuidado:</p>
-    <table>
-      <tr><th>País</th><th>Nacionalidade</th><th>Idioma</th></tr>
-      <tr><td>Brazil</td><td>Brazilian</td><td>Portuguese</td></tr>
-      <tr><td>USA</td><td>American</td><td>English</td></tr>
-      <tr><td>Mexico</td><td>Mexican</td><td>Spanish</td></tr>
-      <tr><td>Argentina</td><td>Argentinian</td><td>Spanish</td></tr>
-    </table>
-    <ul>
-      <li>I'm <b>Brazilian</b>, so I speak <b>Portuguese</b>. (<s>I speak Brazilian</s>)</li>
-      <li>My neighbor is <b>Mexican</b>. She speaks <b>Spanish</b> and English.</li>
-    </ul>
-    <p>A nacionalidade também pode ser substantivo, e a maiúscula continua: She is a <b>Brazilian</b>. Many <b>Brazilians</b> live in Portugal. As terminadas em -ESE ou -CH não vão para o plural; usa-se THE: the <b>Japanese</b>, the <b>French</b>.</p>
-    <h3>Outros casos</h3>
-    <ul>
-      <li><b>eu → I</b>, sempre maiúsculo: <i>I think I am right.</i></li>
-      <li><b>dias da semana</b>: Monday, Tuesday, Wednesday…</li>
-      <li><b>meses</b>: January, February, March…</li>
-      <li><b>idiomas</b>: English, Portuguese, Italian…</li>
-      <li><b>nomes de pessoas, cidades, países e empresas</b>: Pedro, São Paulo, Brazil, Google…</li>
-      <li><b>início de frase</b>: igual ao português.</li>
-      <li><b>títulos</b>: as palavras principais. Palavras pequenas como <i>the, of, in, and</i> ficam com minúscula no meio do título: <i>The Devil Wears Prada</i>, <i>The Lord of the Rings</i>.</li>
-    </ul>
-    <h3>Mais casos</h3>
-    <ul>
-      <li><b>religiões, datas religiosas e feriados</b>: Catholic, Christian, Jewish<br>Christmas, Easter, Lent, Thanksgiving</li>
-      <li><b>Deus e os livros sagrados</b>: God, the Bible</li>
-      <li><b>títulos antes do nome</b>: Doctor Silva, Uncle Paulo, President Lincoln. Sem o nome, minúscula: my uncle, the president.</li>
-      <li><b>Mom e Dad como nome</b>: Thanks, Mom! Mas: my mom is a nurse.</li>
-      <li><b>períodos históricos</b>: the Middle Ages, the Renaissance, the Industrial Revolution</li>
-      <li><b>lugares com nome</b>: the Amazon River, Mount Everest, South America, Main Street</li>
-      <li><b>siglas</b>: USA, NASA, CEO. Exceção: a.m. e p.m.</li>
-      <li><b>nacionalidade como substantivo</b>: a Brazilian, the Japanese</li>
-    </ul>
-    <p class="note">As estações do ano <b>não</b> levam maiúscula: summer, winter, spring, fall. Matérias escolares também não, exceto os idiomas: math, history, English. Pontos cardeais como direção ficam em minúscula: drive north.</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Nacionalidade é maiúscula mesmo como adjetivo</b>, ao contrário do português: <b>Brazilian</b> food, an <b>Italian</b> restaurant. (<s>brazilian food</s>)</li>
-      <li><b>Meses e dias levam maiúscula; estações, não</b>: My birthday is in <b>July</b>, in the winter. (<s>in july, in the Winter</s>)</li>
-      <li><b>I é sempre maiúsculo</b>, mesmo no meio da frase: Yesterday <b>I</b> called my mom. (<s>yesterday i called</s>)</li>
-      <li><b>O idioma como matéria</b> continua maiúsculo; as outras matérias, não: I have <b>English</b> and math today.</li>
-    </ul>`,
+<div class="kit">
+<h2>Capital Letters</h2>
+<p class="gist">O inglês usa maiúscula em muita coisa que o português escreve com minúscula: <b>I</b>, dias, meses, nacionalidades, idiomas, religiões e títulos.</p>
+<div class="legend"><span class="r1">com maiúscula</span><span class="r2">com minúscula</span></div>
+
+<h3>Como no português</h3>
+<p class="cond">Começo de frase</p>
+<ul class="ex">
+<li><span class="r1">My</span> brother lives in Recife. <span class="r1">He</span> is a nurse.</li>
+</ul>
+<p class="cond">Nomes de pessoas e de animais de estimação</p>
+<ul class="ex">
+<li><span class="r1">Pedro</span>, <span class="r1">Ana Luiza</span>, <span class="r1">Rex</span></li>
+</ul>
+<p class="cond">Cidades, estados, países e continentes</p>
+<ul class="ex">
+<li><span class="r1">São Paulo</span>, <span class="r1">Bahia</span>, <span class="r1">Brazil</span>, <span class="r1">South America</span></li>
+</ul>
+<p class="cond">Empresas e marcas</p>
+<ul class="ex">
+<li><span class="r1">Google</span>, <span class="r1">Petrobras</span>, <span class="r1">Nike</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Algumas marcas começam com minúscula de propósito, e a grafia se mantém até no começo da frase: <span class="r2">iPhone</span>, <span class="r2">eBay</span>.</li>
+</ol>
+
+<h3>Diferente do português</h3>
+<p class="cond">I — eu, sempre maiúsculo</p>
+<ul class="ex">
+<li>Yesterday <span class="r1">I</span> called my mom.</li>
+<li><span class="r1">I</span> think <span class="r1">I</span>'m right.</li>
+</ul>
+<p>Só o <b>I</b>: me, my, mine e os outros pronomes seguem a regra normal.</p>
+<p class="cond">Dias da semana e meses</p>
+<ul class="ex">
+<li><span class="r1">Monday</span>, <span class="r1">Tuesday</span>, <span class="r1">Wednesday</span>…</li>
+<li><span class="r1">January</span>, <span class="r1">February</span>, <span class="r1">March</span>…</li>
+<li>My birthday is on <span class="r1">Friday</span>, <span class="r1">July</span> 4.</li>
+</ul>
+<p class="cond">Feriados e datas comemorativas</p>
+<ul class="ex">
+<li><span class="r1">Christmas</span>, <span class="r1">Easter</span>, <span class="r1">Lent</span>, <span class="r1">Carnival</span></li>
+<li><span class="r1">New Year's Eve</span>, <span class="r1">Mother's Day</span>, <span class="r1">Thanksgiving</span></li>
+</ul>
+<p class="cond">Estações do ano — minúscula, como no português</p>
+<ul class="ex">
+<li><span class="r2">summer</span>, <span class="r2">fall</span>, <span class="r2">winter</span>, <span class="r2">spring</span></li>
+<li>My birthday is in <span class="r1">July</span>, in the <span class="r2">winter</span>.</li>
+</ul>
+<p><b>fall</b> é americano; <b>autumn</b>, britânico. As duas, minúsculas.</p>
+
+<h3>Nacionalidades e idiomas</h3>
+<p>Em inglês, a nacionalidade leva maiúscula sempre: como substantivo e como adjetivo.</p>
+<table>
+<tr><th>País</th><th>Nacionalidade</th></tr>
+<tr><td>Brazil</td><td><span class="r1">Brazilian</span></td></tr>
+<tr><td>Japan</td><td><span class="r1">Japanese</span></td></tr>
+<tr><td>Italy</td><td><span class="r1">Italian</span></td></tr>
+<tr><td>England</td><td><span class="r1">English</span></td></tr>
+<tr><td>France</td><td><span class="r1">French</span></td></tr>
+<tr><td>Germany</td><td><span class="r1">German</span></td></tr>
+<tr><td>Spain</td><td><span class="r1">Spanish</span></td></tr>
+<tr><td>Portugal</td><td><span class="r1">Portuguese</span></td></tr>
+<tr><td>the USA</td><td><span class="r1">American</span></td></tr>
+<tr><td>Canada</td><td><span class="r1">Canadian</span></td></tr>
+<tr><td>China</td><td><span class="r1">Chinese</span></td></tr>
+<tr><td>Korea</td><td><span class="r1">Korean</span></td></tr>
+<tr><td>Taiwan</td><td><span class="r1">Taiwanese</span></td></tr>
+<tr><td>Paraguay</td><td><span class="r1">Paraguayan</span></td></tr>
+</table>
+<p class="cond">Como adjetivo</p>
+<ul class="ex">
+<li>I am <span class="r1">Brazilian</span>.</li>
+<li><span class="r1">Brazilian</span> food, an <span class="r1">Italian</span> restaurant, a <span class="r1">Japanese</span> car</li>
+</ul>
+<p class="cond">Como substantivo</p>
+<ul class="ex">
+<li>She is a <span class="r1">Brazilian</span>.</li>
+<li>Many <span class="r1">Brazilians</span> live in Portugal.</li>
+<li>the <span class="r1">Japanese</span>, the <span class="r1">Chinese</span>, the <span class="r1">French</span> <span class="pt">— terminadas em -⁠ESE, -⁠CH, -⁠SH: sem S, com the</span></li>
+</ul>
+<p class="cond">Gentílicos de cidades e estados</p>
+<ul class="ex">
+<li>a <span class="r1">Carioca</span>, a <span class="r1">Paulistano</span>, <span class="r1">Mineiro</span> cheese</li>
+<li>a <span class="r1">New Yorker</span>, a <span class="r1">Londoner</span></li>
+</ul>
+<p class="cond">Nacionalidade × idioma</p>
+<p>Em geral, o idioma tem o mesmo nome da nacionalidade: Japanese, Italian, German. Quando não tem, cuidado:</p>
+<table>
+<tr><th>País</th><th>Nacionalidade</th><th>Idioma</th></tr>
+<tr><td>Brazil</td><td><span class="r1">Brazilian</span></td><td><span class="r1">Portuguese</span></td></tr>
+<tr><td>the USA</td><td><span class="r1">American</span></td><td><span class="r1">English</span></td></tr>
+<tr><td>Mexico</td><td><span class="r1">Mexican</span></td><td><span class="r1">Spanish</span></td></tr>
+<tr><td>Argentina</td><td><span class="r1">Argentinian</span></td><td><span class="r1">Spanish</span></td></tr>
+</table>
+<ul class="ex">
+<li>I'm <span class="r1">Brazilian</span>, so I speak <span class="r1">Portuguese</span>. <span class="pt">— <s>I speak Brazilian</s></span></li>
+<li>My neighbor is <span class="r1">Mexican</span>. She speaks <span class="r1">Spanish</span> and <span class="r1">English</span>.</li>
+</ul>
+
+<h3>Palavras que vêm de nomes próprios</h3>
+<ul class="ex">
+<li><span class="r1">Shakespearean</span>, <span class="r1">Victorian</span>, <span class="r1">Freudian</span></li>
+<li><span class="r1">Christian</span>, <span class="r1">Gregorian</span>, <span class="r1">Darwinian</span></li>
+</ul>
+<ul class="ex">
+<li>In 1582, <span class="r1">Pope Gregory XIII</span> introduced the calendar we use today, the <span class="r1">Gregorian</span> calendar.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Algumas perderam a ligação com o nome e ficaram minúsculas: <span class="r2">french fries</span> (também French fries), <span class="r2">diesel</span>, <span class="r2">sandwich</span>.</li>
+</ol>
+
+<h3>Religião</h3>
+<p class="cond">Religiões, seus fiéis e adjetivos</p>
+<ul class="ex">
+<li><span class="r1">Catholicism</span>, <span class="r1">Catholic</span>, <span class="r1">Christian</span>, <span class="r1">Protestant</span></li>
+<li><span class="r1">Jewish</span>, <span class="r1">Muslim</span>, <span class="r1">Buddhist</span>, <span class="r1">Hindu</span></li>
+</ul>
+<p class="cond">Deus e os livros sagrados</p>
+<ul class="ex">
+<li><span class="r1">God</span>, <span class="r1">the Bible</span>, <span class="r1">the Gospels</span>, <span class="r1">the Koran</span></li>
+<li><span class="r1">Our Lady</span>, <span class="r1">the Holy Spirit</span></li>
+</ul>
+<p>Os deuses da mitologia vão com minúscula: <i>the Greek <span class="r2">gods</span></i>. O nome de cada um, com maiúscula: <span class="r1">Zeus</span>, <span class="r1">Athena</span>.</p>
+
+<h3>Títulos e parentesco</h3>
+<p class="cond">Antes do nome — maiúscula</p>
+<ul class="ex">
+<li><span class="r1">Doctor Silva</span>, <span class="r1">Professor Lima</span>, <span class="r1">Judge Moreira</span></li>
+<li><span class="r1">Uncle Paulo</span>, <span class="r1">Aunt Rosa</span>, <span class="r1">Grandma Lúcia</span></li>
+<li><span class="r1">Mr.</span> Costa, <span class="r1">Mrs.</span> Alves, <span class="r1">Ms.</span> Souza, <span class="r1">Dr.</span> Nunes</li>
+</ul>
+<p class="cond">Sem o nome — minúscula</p>
+<ul class="ex">
+<li>my <span class="r2">uncle</span>, the <span class="r2">doctor</span>, the <span class="r2">president</span> of the company</li>
+</ul>
+<p class="cond">Mom e Dad no lugar do nome — maiúscula</p>
+<ul class="ex">
+<li>Thanks, <span class="r1">Mom</span>!</li>
+<li><span class="r1">Dad</span> is in the kitchen.</li>
+<li>My <span class="r2">mom</span> is a nurse. <span class="pt">— com my, minúscula</span></li>
+</ul>
+
+<h3>Lugares e geografia</h3>
+<p class="cond">Acidentes geográficos com nome</p>
+<ul class="ex">
+<li><span class="r1">the Amazon River</span>, <span class="r1">the Pacific Ocean</span>, <span class="r1">Mount Everest</span>, <span class="r1">the Andes</span></li>
+</ul>
+<p class="cond">Ruas, prédios e instituições</p>
+<ul class="ex">
+<li><span class="r1">Main Street</span>, <span class="r1">Paulista Avenue</span>, <span class="r1">the Empire State Building</span></li>
+<li><span class="r1">the University of São Paulo</span>, <span class="r1">City Hall</span></li>
+</ul>
+<p class="cond">Regiões — maiúscula; direção — minúscula</p>
+<ul class="ex">
+<li><span class="r1">South America</span>, <span class="r1">the Middle East</span>, <span class="r1">the Northeast</span> of Brazil</li>
+<li>Drive <span class="r2">north</span> for ten miles.</li>
+<li>Curitiba is <span class="r2">south</span> of São Paulo.</li>
+</ul>
+<p class="cond">Planetas — maiúscula; sun e moon — minúscula</p>
+<ul class="ex">
+<li><span class="r1">Mars</span>, <span class="r1">Jupiter</span>, <span class="r1">Earth</span></li>
+<li>the <span class="r2">sun</span>, the <span class="r2">moon</span></li>
+</ul>
+<p><b>Earth</b> com maiúscula é o planeta; <b>earth</b> com minúscula é a terra, o solo.</p>
+
+<h3>História</h3>
+<ul class="ex">
+<li><span class="r1">the Middle Ages</span>, <span class="r1">the Renaissance</span></li>
+<li><span class="r1">the Industrial Revolution</span>, <span class="r1">the Gold Rush</span></li>
+<li><span class="r1">the Magna Carta</span>, <span class="r1">the Treaty of Tordesillas</span></li>
+</ul>
+<p>Os séculos vão com minúscula: <i>the <span class="r2">nineteenth century</span></i>.</p>
+
+<h3>Matérias escolares</h3>
+<p class="cond">Idiomas — maiúscula; outras matérias — minúscula</p>
+<ul class="ex">
+<li>I have <span class="r1">English</span> and <span class="r2">math</span> today.</li>
+<li><span class="r2">history</span>, <span class="r2">biology</span>, <span class="r2">chemistry</span></li>
+</ul>
+<p class="cond">Nome oficial de uma disciplina — maiúscula</p>
+<ul class="ex">
+<li>I'm taking <span class="r1">Biology 101</span> this semester.</li>
+</ul>
+
+<h3>Siglas</h3>
+<ul class="ex">
+<li><span class="r1">USA</span>, <span class="r1">NASA</span>, <span class="r1">UN</span>, <span class="r1">CEO</span>, <span class="r1">DNA</span></li>
+<li><span class="r1">TV</span>, <span class="r1">ID</span>, <span class="r1">FAQ</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <span class="r2">a.m.</span> e <span class="r2">p.m.</span> costumam vir com minúscula.<ul class="ex"><li>The store opens at 9 <span class="r2">a.m.</span></li></ul></li>
+<li><span class="tag">Exceção</span> Siglas que viraram palavras ficam minúsculas: <span class="r2">laser</span>, <span class="r2">scuba</span>, <span class="r2">radar</span>.</li>
+</ol>
+
+<h3>Títulos de obras</h3>
+<p>Nos títulos de livros, filmes, músicas e artigos, as palavras principais levam maiúscula.</p>
+<p class="cond">Maiúscula — a primeira e a última palavra, substantivos, verbos, adjetivos, advérbios, pronomes</p>
+<ul class="ex">
+<li><span class="r1">The</span> <span class="r1">Devil</span> <span class="r1">Wears</span> <span class="r1">Prada</span></li>
+<li><span class="r1">Gone</span> <span class="r1">With</span> <span class="r1">the</span> <span class="r1">Wind</span> <span class="pt">— alguns manuais põem maiúscula em preposições de quatro letras ou mais; outros, não: Gone with the Wind</span></li>
+<li><span class="r1">What</span> <span class="r1">Is</span> <span class="r1">Life</span>? <span class="pt">— is é verbo: maiúscula</span></li>
+</ul>
+<p class="cond">Minúscula no meio — artigos, preposições curtas, and, but, or, to</p>
+<ul class="ex">
+<li><span class="r1">Pride</span> <span class="r2">and</span> <span class="r1">Prejudice</span> (1813)</li>
+<li><span class="r1">The</span> <span class="r1">Lord</span> <span class="r2">of</span> <span class="r2">the</span> <span class="r1">Rings</span></li>
+<li><span class="r1">Around</span> <span class="r2">the</span> <span class="r1">World</span> <span class="r2">in</span> <span class="r1">Eighty</span> <span class="r1">Days</span> (1872)</li>
+<li><span class="r1">One</span> <span class="r1">Hundred</span> <span class="r1">Years</span> <span class="r2">of</span> <span class="r1">Solitude</span></li>
+</ul>
+<p>Muitos sites e jornais preferem escrever títulos como uma frase comum, só com a primeira palavra e os nomes próprios em maiúscula: <i>How to learn English fast</i>.</p>
+
+<h3>Mensagens, citações e dois-pontos</h3>
+<p class="cond">Saudação e despedida de e-mails e cartas — a primeira palavra</p>
+<ul class="ex">
+<li><span class="r1">Dear</span> Ana, <span class="pt">— Dear Sir or Madam, em cartas formais</span></li>
+<li><span class="r1">Best</span> <span class="r2">regards</span>, / <span class="r1">Kind</span> <span class="r2">regards</span>, / <span class="r1">Sincerely</span>,</li>
+</ul>
+<p class="cond">Citação de uma frase inteira — maiúscula</p>
+<ul class="ex">
+<li>She said, "<span class="r1">We</span> need to talk."</li>
+</ul>
+<p class="cond">Depois de dois-pontos — em geral, minúscula</p>
+<ul class="ex">
+<li>I need three things: <span class="r2">coffee</span>, <span class="r2">bread</span> and <span class="r2">milk</span>.</li>
+</ul>
+<p>Se o que vem depois dos dois-pontos é uma frase completa, alguns manuais americanos pedem maiúscula, outros não. Nomes próprios, sempre.</p>
+
+<h3>Maiúscula que muda o sentido</h3>
+<table>
+<tr><th>Maiúscula</th><th>Minúscula</th></tr>
+<tr><td><span class="r1">Turkey</span><br><span class="pt">Turquia</span></td><td><span class="r2">turkey</span><br><span class="pt">peru</span></td></tr>
+<tr><td><span class="r1">China</span><br><span class="pt">China</span></td><td><span class="r2">china</span><br><span class="pt">porcelana</span></td></tr>
+<tr><td><span class="r1">Polish</span><br><span class="pt">polonês</span></td><td><span class="r2">polish</span><br><span class="pt">polir, esmalte</span></td></tr>
+<tr><td><span class="r1">March</span>, <span class="r1">May</span><br><span class="pt">março, maio</span></td><td><span class="r2">march</span>, <span class="r2">may</span><br><span class="pt">marchar, poder</span></td></tr>
+<tr><td><span class="r1">Earth</span><br><span class="pt">planeta Terra</span></td><td><span class="r2">earth</span><br><span class="pt">terra, solo</span></td></tr>
+<tr><td><span class="r1">Bill</span><br><span class="pt">nome (William)</span></td><td><span class="r2">bill</span><br><span class="pt">conta</span></td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em mensagens e redes sociais. São reais, mas informais: entenda, mas não use em textos formais.</p>
+<p class="cond">Tudo minúsculo, até o I</p>
+<ul class="ex">
+<li><span class="r2">i</span> can't believe it lol <span class="pt">— padrão: I can't believe it.</span></li>
+</ul>
+<p class="cond">TUDO MAIÚSCULO — grito ou ênfase forte</p>
+<ul class="ex">
+<li>I said <span class="r1">NO</span>! <span class="pt">— numa palavra, ênfase; na mensagem inteira, parece que você está gritando</span></li>
+</ul>
+<p class="cond">Maiúscula em toda palavra, em posts</p>
+<ul class="ex">
+<li><span class="r1">This</span> <span class="r1">Is</span> <span class="r1">The</span> <span class="r1">Best</span> <span class="r1">Day</span> <span class="r1">Ever</span> <span class="pt">— padrão: This is the best day ever.</span></li>
+</ul>
+<p class="cond">Internet — hoje mais com minúscula</p>
+<ul class="ex">
+<li>I found it on the <span class="r2">internet</span>. <span class="pt">— a grafia Internet ainda aparece, mas está caindo em desuso</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Nacionalidade é maiúscula mesmo como adjetivo.</b><br>✓ Brazilian food, an Italian restaurant<br><span class="no">✗ <s>brazilian food</s></span></li>
+<li><b>Idioma também.</b><br>✓ I speak Portuguese and English.<br><span class="no">✗ <s>I speak portuguese and english.</s></span></li>
+<li><b>Meses e dias levam maiúscula; estações, não.</b><br>✓ My birthday is in July, in the winter.<br><span class="no">✗ <s>My birthday is in july, in the Winter.</s></span></li>
+<li><b>I é sempre maiúsculo, mesmo no meio da frase.</b><br>✓ Yesterday I called my mom.<br><span class="no">✗ <s>Yesterday i called my mom.</s></span></li>
+<li><b>O idioma como matéria continua maiúsculo; as outras matérias, não.</b><br>✓ I have English and math today.<br><span class="no">✗ <s>I have english and Math today.</s></span></li>
+<li><b>Religião e feriados religiosos levam maiúscula.</b><br>✓ She's Catholic. We celebrate Easter.<br><span class="no">✗ <s>She's catholic. We celebrate easter.</s></span></li>
+<li><b>A nacionalidade não é o idioma.</b><br>✓ I speak Portuguese.<br><span class="no">✗ <s>I speak Brazilian.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Capital letters</h2>
-    <p>Portuguese uses lowercase letters for many words that English writes with a capital letter.</p>
-    <h3>Nationalities and languages</h3>
-    <p>In English, nationality adjectives <b>always</b> start with a capital letter.</p>
-    <table>
-      <tr><th>Country</th><th>Nationality</th></tr>
-      <tr><td>🇯🇵 Japan</td><td>Japanese</td></tr>
-      <tr><td>🇧🇷 Brazil</td><td>Brazilian</td></tr>
-      <tr><td>🇮🇹 Italy</td><td>Italian</td></tr>
-      <tr><td>🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</td><td>English</td></tr>
-      <tr><td>🇫🇷 France</td><td>French</td></tr>
-      <tr><td>🇩🇪 Germany</td><td>German</td></tr>
-      <tr><td>🇪🇸 Spain</td><td>Spanish</td></tr>
-      <tr><td>🇺🇸 USA</td><td>American</td></tr>
-      <tr><td>🇨🇦 Canada</td><td>Canadian</td></tr>
-      <tr><td>🇨🇳 China</td><td>Chinese</td></tr>
-      <tr><td>🇰🇷 Korea</td><td>Korean</td></tr>
-      <tr><td>🇹🇼 Taiwan</td><td>Taiwanese</td></tr>
-      <tr><td>🇵🇾 Paraguay</td><td>Paraguayan</td></tr>
-    </table>
-    <ul>
-      <li>I am from <b>Brazil</b>. I am <b>Brazilian</b>.</li>
-      <li>John is from <b>England</b>. He is <b>English</b>.</li>
-    </ul>
-    <h3>Nationality × language</h3>
-    <p>The language usually has the same name as the nationality: Japanese, Italian, German. When it doesn't, be careful:</p>
-    <table>
-      <tr><th>Country</th><th>Nationality</th><th>Language</th></tr>
-      <tr><td>Brazil</td><td>Brazilian</td><td>Portuguese</td></tr>
-      <tr><td>USA</td><td>American</td><td>English</td></tr>
-      <tr><td>Mexico</td><td>Mexican</td><td>Spanish</td></tr>
-      <tr><td>Argentina</td><td>Argentinian</td><td>Spanish</td></tr>
-    </table>
-    <ul>
-      <li>I'm <b>Brazilian</b>, so I speak <b>Portuguese</b>. (<s>I speak Brazilian</s>)</li>
-      <li>My neighbor is <b>Mexican</b>. She speaks <b>Spanish</b> and English.</li>
-    </ul>
-    <p>A nationality can also be a noun, and it keeps the capital letter: She is a <b>Brazilian</b>. Many <b>Brazilians</b> live in Portugal. Those ending in -ESE or -CH have no plural; use THE: the <b>Japanese</b>, the <b>French</b>.</p>
-    <h3>Other cases</h3>
-    <ul>
-      <li><b>I</b> (the pronoun) is always a capital letter: <i>I think I am right.</i></li>
-      <li><b>days of the week</b>: Monday, Tuesday, Wednesday…</li>
-      <li><b>months</b>: January, February, March…</li>
-      <li><b>languages</b>: English, Portuguese, Italian…</li>
-      <li><b>names of people, cities, countries and companies</b>: Pedro, São Paulo, Brazil, Google…</li>
-      <li><b>the start of a sentence</b>: the same as in Portuguese.</li>
-      <li><b>titles</b>: the main words. Small words like <i>the, of, in, and</i> stay lowercase in the middle of a title: <i>The Devil Wears Prada</i>, <i>The Lord of the Rings</i>.</li>
-    </ul>
-    <h3>More cases</h3>
-    <ul>
-      <li><b>religions, religious dates and holidays</b>: Catholic, Christian, Jewish<br>Christmas, Easter, Lent, Thanksgiving</li>
-      <li><b>God and sacred books</b>: God, the Bible</li>
-      <li><b>titles before a name</b>: Doctor Silva, Uncle Paulo, President Lincoln. Without the name, lowercase: my uncle, the president.</li>
-      <li><b>Mom and Dad used as names</b>: Thanks, Mom! But: my mom is a nurse.</li>
-      <li><b>historical periods</b>: the Middle Ages, the Renaissance, the Industrial Revolution</li>
-      <li><b>named places</b>: the Amazon River, Mount Everest, South America, Main Street</li>
-      <li><b>abbreviations</b>: USA, NASA, CEO. Exception: a.m. and p.m.</li>
-      <li><b>nationalities as nouns</b>: a Brazilian, the Japanese</li>
-    </ul>
-    <p class="note">The seasons do <b>not</b> take a capital letter: summer, winter, spring, fall. Neither do school subjects, except languages: math, history, English. Compass directions are lowercase: drive north.</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>Nationalities are capitalized even as adjectives</b>: <b>Brazilian</b> food, an <b>Italian</b> restaurant. (<s>brazilian food</s>)</li>
-      <li><b>Months and days take capitals; seasons don't</b>: My birthday is in <b>July</b>, in the winter. (<s>in july, in the Winter</s>)</li>
-      <li><b>I is always capitalized</b>, even in the middle of a sentence: Yesterday <b>I</b> called my mom. (<s>yesterday i called</s>)</li>
-      <li><b>A language as a school subject</b> keeps its capital; other subjects don't: I have <b>English</b> and math today.</li>
-    </ul>`
+<div class="kit">
+<h2>Capital Letters</h2>
+<p class="gist">English uses capital letters for many things Portuguese writes in lowercase: <b>I</b>, days, months, nationalities, languages, religions and titles.</p>
+<div class="legend"><span class="r1">capitalized</span><span class="r2">lowercase</span></div>
+
+<h3>As in Portuguese</h3>
+<p class="cond">The start of a sentence</p>
+<ul class="ex">
+<li><span class="r1">My</span> brother lives in Recife. <span class="r1">He</span> is a nurse.</li>
+</ul>
+<p class="cond">Names of people and pets</p>
+<ul class="ex">
+<li><span class="r1">Pedro</span>, <span class="r1">Ana Luiza</span>, <span class="r1">Rex</span></li>
+</ul>
+<p class="cond">Cities, states, countries and continents</p>
+<ul class="ex">
+<li><span class="r1">São Paulo</span>, <span class="r1">Bahia</span>, <span class="r1">Brazil</span>, <span class="r1">South America</span></li>
+</ul>
+<p class="cond">Companies and brands</p>
+<ul class="ex">
+<li><span class="r1">Google</span>, <span class="r1">Petrobras</span>, <span class="r1">Nike</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> Some brands start with a lowercase letter on purpose, and keep it even at the start of a sentence: <span class="r2">iPhone</span>, <span class="r2">eBay</span>.</li>
+</ol>
+
+<h3>Different from Portuguese</h3>
+<p class="cond">I — always capitalized</p>
+<ul class="ex">
+<li>Yesterday <span class="r1">I</span> called my mom.</li>
+<li><span class="r1">I</span> think <span class="r1">I</span>'m right.</li>
+</ul>
+<p>Only <b>I</b>: me, my, mine and the other pronouns follow the normal rule.</p>
+<p class="cond">Days of the week and months</p>
+<ul class="ex">
+<li><span class="r1">Monday</span>, <span class="r1">Tuesday</span>, <span class="r1">Wednesday</span>…</li>
+<li><span class="r1">January</span>, <span class="r1">February</span>, <span class="r1">March</span>…</li>
+<li>My birthday is on <span class="r1">Friday</span>, <span class="r1">July</span> 4.</li>
+</ul>
+<p class="cond">Holidays and special days</p>
+<ul class="ex">
+<li><span class="r1">Christmas</span>, <span class="r1">Easter</span>, <span class="r1">Lent</span>, <span class="r1">Carnival</span></li>
+<li><span class="r1">New Year's Eve</span>, <span class="r1">Mother's Day</span>, <span class="r1">Thanksgiving</span></li>
+</ul>
+<p class="cond">Seasons — lowercase, as in Portuguese</p>
+<ul class="ex">
+<li><span class="r2">summer</span>, <span class="r2">fall</span>, <span class="r2">winter</span>, <span class="r2">spring</span></li>
+<li>My birthday is in <span class="r1">July</span>, in the <span class="r2">winter</span>.</li>
+</ul>
+<p><b>fall</b> is American; <b>autumn</b> is British. Both are lowercase.</p>
+
+<h3>Nationalities and languages</h3>
+<p>In English, nationalities are always capitalized: as nouns and as adjectives.</p>
+<table>
+<tr><th>Country</th><th>Nationality</th></tr>
+<tr><td>Brazil</td><td><span class="r1">Brazilian</span></td></tr>
+<tr><td>Japan</td><td><span class="r1">Japanese</span></td></tr>
+<tr><td>Italy</td><td><span class="r1">Italian</span></td></tr>
+<tr><td>England</td><td><span class="r1">English</span></td></tr>
+<tr><td>France</td><td><span class="r1">French</span></td></tr>
+<tr><td>Germany</td><td><span class="r1">German</span></td></tr>
+<tr><td>Spain</td><td><span class="r1">Spanish</span></td></tr>
+<tr><td>Portugal</td><td><span class="r1">Portuguese</span></td></tr>
+<tr><td>the USA</td><td><span class="r1">American</span></td></tr>
+<tr><td>Canada</td><td><span class="r1">Canadian</span></td></tr>
+<tr><td>China</td><td><span class="r1">Chinese</span></td></tr>
+<tr><td>Korea</td><td><span class="r1">Korean</span></td></tr>
+<tr><td>Taiwan</td><td><span class="r1">Taiwanese</span></td></tr>
+<tr><td>Paraguay</td><td><span class="r1">Paraguayan</span></td></tr>
+</table>
+<p class="cond">As adjectives</p>
+<ul class="ex">
+<li>I am <span class="r1">Brazilian</span>.</li>
+<li><span class="r1">Brazilian</span> food, an <span class="r1">Italian</span> restaurant, a <span class="r1">Japanese</span> car</li>
+</ul>
+<p class="cond">As nouns</p>
+<ul class="ex">
+<li>She is a <span class="r1">Brazilian</span>.</li>
+<li>Many <span class="r1">Brazilians</span> live in Portugal.</li>
+<li>the <span class="r1">Japanese</span>, the <span class="r1">Chinese</span>, the <span class="r1">French</span> <span class="pt">— ending in -⁠ESE, -⁠CH, -⁠SH: no S, with the</span></li>
+</ul>
+<p class="cond">Names for people from cities and states</p>
+<ul class="ex">
+<li>a <span class="r1">Carioca</span>, a <span class="r1">Paulistano</span>, <span class="r1">Mineiro</span> cheese</li>
+<li>a <span class="r1">New Yorker</span>, a <span class="r1">Londoner</span></li>
+</ul>
+<p class="cond">Nationality × language</p>
+<p>Usually, the language has the same name as the nationality: Japanese, Italian, German. When it doesn't, be careful:</p>
+<table>
+<tr><th>Country</th><th>Nationality</th><th>Language</th></tr>
+<tr><td>Brazil</td><td><span class="r1">Brazilian</span></td><td><span class="r1">Portuguese</span></td></tr>
+<tr><td>the USA</td><td><span class="r1">American</span></td><td><span class="r1">English</span></td></tr>
+<tr><td>Mexico</td><td><span class="r1">Mexican</span></td><td><span class="r1">Spanish</span></td></tr>
+<tr><td>Argentina</td><td><span class="r1">Argentinian</span></td><td><span class="r1">Spanish</span></td></tr>
+</table>
+<ul class="ex">
+<li>I'm <span class="r1">Brazilian</span>, so I speak <span class="r1">Portuguese</span>. <span class="pt">— <s>I speak Brazilian</s></span></li>
+<li>My neighbor is <span class="r1">Mexican</span>. She speaks <span class="r1">Spanish</span> and <span class="r1">English</span>.</li>
+</ul>
+
+<h3>Words that come from proper names</h3>
+<ul class="ex">
+<li><span class="r1">Shakespearean</span>, <span class="r1">Victorian</span>, <span class="r1">Freudian</span></li>
+<li><span class="r1">Christian</span>, <span class="r1">Gregorian</span>, <span class="r1">Darwinian</span></li>
+</ul>
+<ul class="ex">
+<li>In 1582, <span class="r1">Pope Gregory XIII</span> introduced the calendar we use today, the <span class="r1">Gregorian</span> calendar.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> Some have lost the link to the name and are now lowercase: <span class="r2">french fries</span> (also French fries), <span class="r2">diesel</span>, <span class="r2">sandwich</span>.</li>
+</ol>
+
+<h3>Religion</h3>
+<p class="cond">Religions, their followers and adjectives</p>
+<ul class="ex">
+<li><span class="r1">Catholicism</span>, <span class="r1">Catholic</span>, <span class="r1">Christian</span>, <span class="r1">Protestant</span></li>
+<li><span class="r1">Jewish</span>, <span class="r1">Muslim</span>, <span class="r1">Buddhist</span>, <span class="r1">Hindu</span></li>
+</ul>
+<p class="cond">God and holy books</p>
+<ul class="ex">
+<li><span class="r1">God</span>, <span class="r1">the Bible</span>, <span class="r1">the Gospels</span>, <span class="r1">the Koran</span></li>
+<li><span class="r1">Our Lady</span>, <span class="r1">the Holy Spirit</span></li>
+</ul>
+<p>Gods of mythology are lowercase: <i>the Greek <span class="r2">gods</span></i>. Each one's name is capitalized: <span class="r1">Zeus</span>, <span class="r1">Athena</span>.</p>
+
+<h3>Titles and family words</h3>
+<p class="cond">Before a name — capitalized</p>
+<ul class="ex">
+<li><span class="r1">Doctor Silva</span>, <span class="r1">Professor Lima</span>, <span class="r1">Judge Moreira</span></li>
+<li><span class="r1">Uncle Paulo</span>, <span class="r1">Aunt Rosa</span>, <span class="r1">Grandma Lúcia</span></li>
+<li><span class="r1">Mr.</span> Costa, <span class="r1">Mrs.</span> Alves, <span class="r1">Ms.</span> Souza, <span class="r1">Dr.</span> Nunes</li>
+</ul>
+<p class="cond">Without a name — lowercase</p>
+<ul class="ex">
+<li>my <span class="r2">uncle</span>, the <span class="r2">doctor</span>, the <span class="r2">president</span> of the company</li>
+</ul>
+<p class="cond">Mom and Dad used as names — capitalized</p>
+<ul class="ex">
+<li>Thanks, <span class="r1">Mom</span>!</li>
+<li><span class="r1">Dad</span> is in the kitchen.</li>
+<li>My <span class="r2">mom</span> is a nurse. <span class="pt">— with my, lowercase</span></li>
+</ul>
+
+<h3>Places and geography</h3>
+<p class="cond">Named geographical features</p>
+<ul class="ex">
+<li><span class="r1">the Amazon River</span>, <span class="r1">the Pacific Ocean</span>, <span class="r1">Mount Everest</span>, <span class="r1">the Andes</span></li>
+</ul>
+<p class="cond">Streets, buildings and institutions</p>
+<ul class="ex">
+<li><span class="r1">Main Street</span>, <span class="r1">Paulista Avenue</span>, <span class="r1">the Empire State Building</span></li>
+<li><span class="r1">the University of São Paulo</span>, <span class="r1">City Hall</span></li>
+</ul>
+<p class="cond">Regions — capitalized; directions — lowercase</p>
+<ul class="ex">
+<li><span class="r1">South America</span>, <span class="r1">the Middle East</span>, <span class="r1">the Northeast</span> of Brazil</li>
+<li>Drive <span class="r2">north</span> for ten miles.</li>
+<li>Curitiba is <span class="r2">south</span> of São Paulo.</li>
+</ul>
+<p class="cond">Planets — capitalized; sun and moon — lowercase</p>
+<ul class="ex">
+<li><span class="r1">Mars</span>, <span class="r1">Jupiter</span>, <span class="r1">Earth</span></li>
+<li>the <span class="r2">sun</span>, the <span class="r2">moon</span></li>
+</ul>
+<p>Capitalized <b>Earth</b> is the planet; lowercase <b>earth</b> is soil, the ground.</p>
+
+<h3>History</h3>
+<ul class="ex">
+<li><span class="r1">the Middle Ages</span>, <span class="r1">the Renaissance</span></li>
+<li><span class="r1">the Industrial Revolution</span>, <span class="r1">the Gold Rush</span></li>
+<li><span class="r1">the Magna Carta</span>, <span class="r1">the Treaty of Tordesillas</span></li>
+</ul>
+<p>Centuries are lowercase: <i>the <span class="r2">nineteenth century</span></i>.</p>
+
+<h3>School subjects</h3>
+<p class="cond">Languages — capitalized; other subjects — lowercase</p>
+<ul class="ex">
+<li>I have <span class="r1">English</span> and <span class="r2">math</span> today.</li>
+<li><span class="r2">history</span>, <span class="r2">biology</span>, <span class="r2">chemistry</span></li>
+</ul>
+<p class="cond">The official name of a course — capitalized</p>
+<ul class="ex">
+<li>I'm taking <span class="r1">Biology 101</span> this semester.</li>
+</ul>
+
+<h3>Acronyms and initials</h3>
+<ul class="ex">
+<li><span class="r1">USA</span>, <span class="r1">NASA</span>, <span class="r1">UN</span>, <span class="r1">CEO</span>, <span class="r1">DNA</span></li>
+<li><span class="r1">TV</span>, <span class="r1">ID</span>, <span class="r1">FAQ</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> <span class="r2">a.m.</span> and <span class="r2">p.m.</span> are usually lowercase.<ul class="ex"><li>The store opens at 9 <span class="r2">a.m.</span></li></ul></li>
+<li><span class="tag">Exception</span> Acronyms that became ordinary words are lowercase: <span class="r2">laser</span>, <span class="r2">scuba</span>, <span class="r2">radar</span>.</li>
+</ol>
+
+<h3>Titles of works</h3>
+<p>In titles of books, movies, songs and articles, the main words are capitalized.</p>
+<p class="cond">Capitalized — the first and last words, nouns, verbs, adjectives, adverbs, pronouns</p>
+<ul class="ex">
+<li><span class="r1">The</span> <span class="r1">Devil</span> <span class="r1">Wears</span> <span class="r1">Prada</span></li>
+<li><span class="r1">Gone</span> <span class="r1">With</span> <span class="r1">the</span> <span class="r1">Wind</span> <span class="pt">— some style guides capitalize prepositions of four letters or more; others don't: Gone with the Wind</span></li>
+<li><span class="r1">What</span> <span class="r1">Is</span> <span class="r1">Life</span>? <span class="pt">— is is a verb: capitalized</span></li>
+</ul>
+<p class="cond">Lowercase in the middle — articles, short prepositions, and, but, or, to</p>
+<ul class="ex">
+<li><span class="r1">Pride</span> <span class="r2">and</span> <span class="r1">Prejudice</span> (1813)</li>
+<li><span class="r1">The</span> <span class="r1">Lord</span> <span class="r2">of</span> <span class="r2">the</span> <span class="r1">Rings</span></li>
+<li><span class="r1">Around</span> <span class="r2">the</span> <span class="r1">World</span> <span class="r2">in</span> <span class="r1">Eighty</span> <span class="r1">Days</span> (1872)</li>
+<li><span class="r1">One</span> <span class="r1">Hundred</span> <span class="r1">Years</span> <span class="r2">of</span> <span class="r1">Solitude</span></li>
+</ul>
+<p>Many websites and newspapers prefer to write titles like an ordinary sentence, with only the first word and proper names capitalized: <i>How to learn English fast</i>.</p>
+
+<h3>Messages, quotations and colons</h3>
+<p class="cond">Greetings and closings in emails and letters — the first word</p>
+<ul class="ex">
+<li><span class="r1">Dear</span> Ana, <span class="pt">— Dear Sir or Madam, in formal letters</span></li>
+<li><span class="r1">Best</span> <span class="r2">regards</span>, / <span class="r1">Kind</span> <span class="r2">regards</span>, / <span class="r1">Sincerely</span>,</li>
+</ul>
+<p class="cond">Quoting a whole sentence — capitalized</p>
+<ul class="ex">
+<li>She said, "<span class="r1">We</span> need to talk."</li>
+</ul>
+<p class="cond">After a colon — usually lowercase</p>
+<ul class="ex">
+<li>I need three things: <span class="r2">coffee</span>, <span class="r2">bread</span> and <span class="r2">milk</span>.</li>
+</ul>
+<p>If a complete sentence follows the colon, some American style guides ask for a capital letter and others don't. Proper names are always capitalized.</p>
+
+<h3>Capitals that change the meaning</h3>
+<table>
+<tr><th>Capitalized</th><th>Lowercase</th></tr>
+<tr><td><span class="r1">Turkey</span><br><span class="pt">Turquia</span></td><td><span class="r2">turkey</span><br><span class="pt">peru</span></td></tr>
+<tr><td><span class="r1">China</span><br><span class="pt">China</span></td><td><span class="r2">china</span><br><span class="pt">porcelana</span></td></tr>
+<tr><td><span class="r1">Polish</span><br><span class="pt">polonês</span></td><td><span class="r2">polish</span><br><span class="pt">polir, esmalte</span></td></tr>
+<tr><td><span class="r1">March</span>, <span class="r1">May</span><br><span class="pt">março, maio</span></td><td><span class="r2">march</span>, <span class="r2">may</span><br><span class="pt">marchar, poder</span></td></tr>
+<tr><td><span class="r1">Earth</span><br><span class="pt">planeta Terra</span></td><td><span class="r2">earth</span><br><span class="pt">terra, solo</span></td></tr>
+<tr><td><span class="r1">Bill</span><br><span class="pt">nome (William)</span></td><td><span class="r2">bill</span><br><span class="pt">conta</span></td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in messages and on social media. They are real, but informal: understand them, but don't use them in formal writing.</p>
+<p class="cond">All lowercase, even I</p>
+<ul class="ex">
+<li><span class="r2">i</span> can't believe it lol <span class="pt">— standard: I can't believe it.</span></li>
+</ul>
+<p class="cond">ALL CAPS — shouting or strong emphasis</p>
+<ul class="ex">
+<li>I said <span class="r1">NO</span>! <span class="pt">— on one word, emphasis; on a whole message, it looks like you're shouting</span></li>
+</ul>
+<p class="cond">Every word capitalized, in posts</p>
+<ul class="ex">
+<li><span class="r1">This</span> <span class="r1">Is</span> <span class="r1">The</span> <span class="r1">Best</span> <span class="r1">Day</span> <span class="r1">Ever</span> <span class="pt">— standard: This is the best day ever.</span></li>
+</ul>
+<p class="cond">Internet — now mostly lowercase</p>
+<ul class="ex">
+<li>I found it on the <span class="r2">internet</span>. <span class="pt">— the spelling Internet still appears, but it's going out of use</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Nationalities are capitalized even as adjectives.</b><br>✓ Brazilian food, an Italian restaurant<br><span class="no">✗ <s>brazilian food</s></span></li>
+<li><b>So are languages.</b><br>✓ I speak Portuguese and English.<br><span class="no">✗ <s>I speak portuguese and english.</s></span></li>
+<li><b>Months and days are capitalized; seasons are not.</b><br>✓ My birthday is in July, in the winter.<br><span class="no">✗ <s>My birthday is in july, in the Winter.</s></span></li>
+<li><b>I is always capitalized, even in the middle of a sentence.</b><br>✓ Yesterday I called my mom.<br><span class="no">✗ <s>Yesterday i called my mom.</s></span></li>
+<li><b>A language as a school subject stays capitalized; other subjects don't.</b><br>✓ I have English and math today.<br><span class="no">✗ <s>I have english and Math today.</s></span></li>
+<li><b>Religions and religious holidays are capitalized.</b><br>✓ She's Catholic. We celebrate Easter.<br><span class="no">✗ <s>She's catholic. We celebrate easter.</s></span></li>
+<li><b>The nationality is not the language.</b><br>✓ I speak Portuguese.<br><span class="no">✗ <s>I speak Brazilian.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
