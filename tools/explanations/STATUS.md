@@ -53,11 +53,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 55 | `ing-after-prepositions` — -ING After Prepositions | B1 | feito (752c8f5) | feito |
 | 57 | `make-let-allow` — Make, Let, Allow (and Make × Do) | B1 | feito (87a4eb9) | feito |
 | 59 | `phrasal-verbs` — Phrasal Verbs | B1 | feito (af04922) | feito |
-| 60 | `passive-voice` — The Passive Voice | B1 | — | — |
-| 63 | `second-conditional` — Second Conditional | B1 | — | — |
-| 67 | `relative-clauses` — Relative Clauses: Who, Which, That, Where | B1 | — | — |
-| 71 | `reported-speech` — Reported Speech | B1 | — | — |
-| 73 | `question-tags` — Question Tags | B1 | — | — |
+| 60 | `passive-voice` — The Passive Voice | B1 | em andamento (2026-12-22 00:03 UTC) | — |
+| 63 | `second-conditional` — Second Conditional | B1 | em andamento (2026-12-22 00:03 UTC) | — |
+| 67 | `relative-clauses` — Relative Clauses: Who, Which, That, Where | B1 | em andamento (2026-12-22 00:03 UTC) | — |
+| 71 | `reported-speech` — Reported Speech | B1 | em andamento (2026-12-22 00:03 UTC) | — |
+| 73 | `question-tags` — Question Tags | B1 | em andamento (2026-12-22 00:03 UTC) | — |
 | 9A | `one-ones` — One and Ones | A2 | feito (lição nova, 21/12/2026) | feito |
 | 10 | `whose` — Whose | A2 | — | — |
 | 18 | `have-expressions` — Expressions with HAVE and TAKE | A2 | — | — |
