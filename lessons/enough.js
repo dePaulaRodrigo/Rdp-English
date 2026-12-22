@@ -5,69 +5,359 @@ addLesson({
   tags:["enough","enough money","old enough","too","not enough","enough to","enough for","that's enough","fair enough","money and time for a trip"],
   explanation:{
 pt:`
-    <h2>Enough = suficiente, o bastante</h2>
-    <h3>A posição: a regra que mais confunde</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplos</th></tr>
-      <tr><td><b>enough + substantivo</b> (antes)</td><td>enough money<br>enough time<br>enough chairs</td></tr>
-      <tr><td><b>adjetivo / advérbio + enough</b> (depois)</td><td>old enough<br>big enough<br>fast enough</td></tr>
-    </table>
-    <ul>
-      <li>I don't have <b>enough money</b> to travel.</li>
-      <li>She isn't <b>old enough</b> to vote. (<s>enough old</s>)</li>
-      <li>You're not running <b>fast enough</b>.</li>
-    </ul>
-    <h3>Com TO e FOR</h3>
-    <ul>
-      <li><b>enough + to + verbo</b>: I'm not tall enough to reach the shelf.</li>
-      <li><b>enough + for + algo / alguém</b>: Is there enough food for everyone?</li>
-      <li>Juntos: The water is warm enough <b>for the kids to swim</b>.</li>
-    </ul>
-    <h3>ENOUGH sozinho</h3>
-    <ul>
-      <li>She knows enough to be a teacher.<br>No, it's not enough.</li>
-      <li>That's enough! (Chega!)<br>I've had enough. (Cansei.)</li>
-      <li>Fair enough. (Justo, tudo bem.)<br>Sure enough, it rained. (Como esperado.)</li>
-    </ul>
-    <h3>NOT … ENOUGH × TOO</h3>
-    <p>Muitas vezes dizem a mesma coisa:</p>
-    <ul>
-      <li>The box is <b>too heavy</b>. = I'm <b>not strong enough</b> to carry it.</li>
-      <li>The coffee is <b>too cold</b>. = The coffee is <b>not hot enough</b>.</li>
-    </ul>
-    <p class="note">Pronúncia: /ɪˈnʌf/ (\"ináf\"). O GH soa como F, como em <i>tough</i> e <i>laugh</i>.</p>`,
+<div class="kit">
+<h2>Enough</h2>
+<p class="gist"><b>Enough</b> = suficiente, o bastante.<br>Vem antes do substantivo e depois do adjetivo, do advérbio e do verbo.</p>
+<div class="legend"><span class="r1">substantivo</span><span class="r3">adjetivo, advérbio, verbo</span><span class="r2">enough</span></div>
+<div class="formula"><span class="r2">enough</span><i>+</i><span class="r1">substantivo</span></div>
+<div class="formula"><span class="r3">adjetivo / advérbio</span><i>+</i><span class="r2">enough</span></div>
+
+<h3>A posição: antes ou depois</h3>
+<p class="cond">Enough + substantivo — antes</p>
+<ul class="ex">
+<li>I don't have <span class="r2">enough</span> <span class="r1">money</span> to travel.</li>
+<li>Do we have <span class="r2">enough</span> <span class="r1">chairs</span>?</li>
+<li>I have too many activities and I don't have <span class="r2">enough</span> <span class="r1">time</span> to do them.</li>
+</ul>
+<p>Serve para incontáveis (<i>money</i>, <i>time</i>) e contáveis no plural (<i>chairs</i>). Com contável no singular, não: <s>enough chair</s>.</p>
+<p class="cond">Adjetivo + enough — depois</p>
+<ul class="ex">
+<li>She isn't <span class="r3">old</span> <span class="r2">enough</span> to vote. <span class="pt">— <s>enough old</s></span></li>
+<li>Is the room <span class="r3">big</span> <span class="r2">enough</span>?</li>
+</ul>
+<p class="cond">Advérbio + enough — depois</p>
+<ul class="ex">
+<li>You're not running <span class="r3">fast</span> <span class="r2">enough</span>.</li>
+<li>I don't know him <span class="r3">well</span> <span class="r2">enough</span> to ask that.</li>
+</ul>
+<p class="cond">Verbo + enough — no fim, depois do verbo e do objeto</p>
+<ul class="ex">
+<li>You don't <span class="r3">sleep</span> <span class="r2">enough</span>.</li>
+<li>Have you <span class="r3">eaten</span> <span class="r2">enough</span>?</li>
+<li>We didn't <span class="r3">practice</span> the song <span class="r2">enough</span>.</li>
+</ul>
+
+<h3>Adjetivo + enough + substantivo</h3>
+<p class="cond">A + adjetivo + enough + substantivo</p>
+<ul class="ex">
+<li>We need a <span class="r3">big</span> <span class="r2">enough</span> <span class="r1">car</span>. <span class="pt">= um carro grande o bastante</span></li>
+</ul>
+<p class="cond">Substantivo + adjetivo + enough — com complemento</p>
+<ul class="ex">
+<li>We need a <span class="r1">car</span> <span class="r3">big</span> <span class="r2">enough</span> for five people.</li>
+</ul>
+<p class="cond">Enough + adjetivo + substantivo — o enough vai com o substantivo</p>
+<ul class="ex">
+<li>We don't have <span class="r2">enough</span> clean <span class="r1">glasses</span>. <span class="pt">= copos limpos suficientes</span></li>
+</ul>
+
+<h3>ENOUGH sozinho</h3>
+<p class="cond">Como pronome — "o suficiente", sem artigo</p>
+<ul class="ex">
+<li>She knows <span class="r2">enough</span> to be a teacher. <span class="pt">— <s>the enough</s></span></li>
+<li>No, it's not <span class="r2">enough</span>.</li>
+<li>Is that <span class="r2">enough</span>?</li>
+</ul>
+<p class="cond">Enough of + the, my, this, them…</p>
+<ul class="ex">
+<li>We don't have <span class="r2">enough of</span> them.</li>
+<li>I've had <span class="r2">enough of</span> this noise. <span class="pt">= Cansei deste barulho.</span></li>
+</ul>
+<p>Sem <i>the</i>, <i>my</i> ou pronome, não há OF: <i>enough food</i>, não <s>enough of food</s>.</p>
+
+<h3>Com TO e com FOR</h3>
+<p class="cond">Enough + to + verbo</p>
+<ul class="ex">
+<li>I'm not <span class="r3">tall</span> <span class="r2">enough</span> to reach the shelf.</li>
+<li>Do you have <span class="r2">enough</span> <span class="r1">money</span> to buy it? <span class="pt">— <s>for buy</s></span></li>
+</ul>
+<p class="cond">Enough + for + alguém ou algo</p>
+<ul class="ex">
+<li>Is there <span class="r2">enough</span> <span class="r1">food</span> for everyone?</li>
+<li>This car is <span class="r3">big</span> <span class="r2">enough</span> for five people.</li>
+</ul>
+<p class="cond">For + alguém + to + verbo — as duas juntas</p>
+<ul class="ex">
+<li>The water is <span class="r3">warm</span> <span class="r2">enough</span> for the kids to swim.</li>
+<li>He spoke <span class="r3">slowly</span> <span class="r2">enough</span> for everyone to understand.</li>
+</ul>
+<p class="cond">O objeto não se repete depois do verbo</p>
+<ul class="ex">
+<li>The box is <span class="r3">light</span> <span class="r2">enough</span> for me to carry. <span class="pt">— a box já é o objeto</span></li>
+<li>The water is <span class="r3">clean</span> <span class="r2">enough</span> to drink.</li>
+</ul>
+<p>Na fala, aparece <i>to carry it</i>, <i>to drink it</i>; na norma padrão, o <i>it</i> sai.</p>
+
+<h3>Mais, menos, quase</h3>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td><b>more than enough</b></td><td>mais que suficiente</td></tr>
+<tr><td><b>just enough</b></td><td>o suficiente, na medida</td></tr>
+<tr><td><b>almost enough</b><br><b>not quite enough</b></td><td>quase o suficiente</td></tr>
+<tr><td><b>barely enough</b><br><b>hardly enough</b></td><td>mal dá</td></tr>
+<tr><td><b>not nearly enough</b></td><td>nem de longe o suficiente</td></tr>
+</table>
+<ul class="ex">
+<li>We have more than <span class="r2">enough</span> <span class="r1">food</span>.</li>
+<li>Two hundred reais is not nearly <span class="r2">enough</span>.</li>
+<li>The room is just <span class="r3">big</span> <span class="r2">enough</span> for a bed. <span class="pt">= cabe, mas no limite</span></li>
+</ul>
+<p>Enough não aceita <i>very</i>: <s>very enough</s>.</p>
+
+<h3>NOT … ENOUGH × TOO</h3>
+<p>Muitas vezes as duas formas dizem a mesma coisa, com adjetivos opostos.</p>
+<ul class="ex">
+<li>The box is too heavy for me. <span class="pt">=</span> I'm not <span class="r3">strong</span> <span class="r2">enough</span> to carry the box.</li>
+<li>The coffee is too cold. <span class="pt">=</span> The coffee is not <span class="r3">hot</span> <span class="r2">enough</span>.</li>
+<li>He's too young to drive. <span class="pt">=</span> He isn't <span class="r3">old</span> <span class="r2">enough</span> to drive.</li>
+</ul>
+<p class="cond">Too much, too many — o contrário de enough + substantivo</p>
+<ul class="ex">
+<li>There's too much sugar.<ul class="ex"><li>There isn't <span class="r2">enough</span> <span class="r1">sugar</span>. <span class="pt">— o contrário</span></li></ul></li>
+<li>There are too many people.<ul class="ex"><li>There aren't <span class="r2">enough</span> <span class="r1">seats</span>. <span class="pt">— o contrário</span></li></ul></li>
+</ul>
+<p>Mais na lição So, Such, Very, Too (B1).</p>
+
+<h3>Enough × sufficient</h3>
+<ul class="ex">
+<li>We don't have <span class="r2">enough</span> evidence. <span class="pt">— comum, em qualquer situação</span></li>
+<li>We don't have sufficient evidence. <span class="pt">— formal, escrito</span></li>
+<li>The evidence is not sufficient. <span class="pt">— formal; neutro: not enough</span></li>
+</ul>
+
+<h3>Expressões</h3>
+<table>
+<tr><th>Expressão</th><th>Sentido</th></tr>
+<tr><td><b>That's enough!</b><br><b>Enough!</b></td><td>Chega!</td></tr>
+<tr><td><b>I've had enough.</b></td><td>Cansei. Para mim, chega.</td></tr>
+<tr><td><b>Enough is enough.</b></td><td>Chega, não dá mais.</td></tr>
+<tr><td><b>Fair enough.</b></td><td>Justo. Tudo bem.</td></tr>
+<tr><td><b>Sure enough, it rained.</b></td><td>Como esperado, choveu.</td></tr>
+<tr><td><b>Close enough.</b></td><td>Quase isso. Serve.</td></tr>
+<tr><td><b>Good enough.</b></td><td>Bom o bastante. Serve.</td></tr>
+<tr><td><b>Not good enough.</b></td><td>Inaceitável. Não está à altura.</td></tr>
+<tr><td><b>Enough said.</b></td><td>Não precisa dizer mais nada.</td></tr>
+<tr><td><b>I can't get enough of it.</b></td><td>Não me canso disso.</td></tr>
+</table>
+<p class="cond">Funnily enough, strangely enough — "curiosamente"</p>
+<ul class="ex">
+<li>Funnily <span class="r2">enough</span>, I was just thinking about you.</li>
+<li>Strangely <span class="r2">enough</span>, nobody noticed.</li>
+<li>Interestingly <span class="r2">enough</span>, the old model is faster.</li>
+</ul>
+<p class="cond">Be kind enough to — "ter a gentileza de", formal</p>
+<ul class="ex">
+<li>Would you be <span class="r3">kind</span> <span class="r2">enough</span> to close the door?</li>
+</ul>
+
+<h3>Formas raras e informais</h3>
+<p class="cond">Substantivo + enough — antiquado, literário</p>
+<ul class="ex">
+<li>There's time <span class="r2">enough</span>. <span class="pt">— atual: There's enough time.</span></li>
+</ul>
+<p class="cond">Na fala e nas redes sociais</p>
+<ul class="ex">
+<li>Enough already! <span class="pt">— americano, informal: Chega, já deu!</span></li>
+<li>Enough with the jokes! <span class="pt">— informal: Chega de piada!</span></li>
+<li>'Nuff said. <span class="pt">— gíria: Enough said.</span></li>
+<li>enuf <span class="pt">— grafia de mensagem; padrão: enough</span></li>
+</ul>
+
+<h3>Pronúncia</h3>
+<p><i>Enough</i> se pronuncia /ɪˈnʌf/ ("ináf"), com a força na segunda sílaba. O GH soa como F, como em <i>tough</i>, <i>rough</i>, <i>laugh</i> e <i>cough</i>.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Com adjetivo e advérbio, ENOUGH vem depois.</b><br>✓ She isn't old enough.<br>✓ You aren't driving carefully enough.<br><span class="no">✗ <s>She isn't enough old.</s></span></li>
+<li><b>"Bastante" quase sempre é QUITE ou A LOT, não ENOUGH.</b><br>✓ He's quite smart. <span class="no">— ele é bastante inteligente</span><br>✓ He's smart enough. <span class="no">— inteligente o suficiente</span><br><span class="no">✗ <s>He's enough smart.</s></span></li>
+<li><b>"O suficiente" não leva artigo.</b><br>✓ I know enough.<br><span class="no">✗ <s>I know the enough.</s> <s>I know the sufficient.</s></span></li>
+<li><b>"Suficiente para" + verbo é TO.</b><br>✓ I have enough money to buy a car.<br><span class="no">✗ <s>enough money for buy a car</s></span></li>
+<li><b>Contável no singular não vai com ENOUGH.</b><br>✓ Do we have enough chairs?<br><span class="no">✗ <s>Do we have enough chair?</s></span></li>
+<li><b>Na norma padrão, não repita o objeto.</b><br>✓ The soup is cool enough to eat.<br><span class="no">✗ <s>The soup is cool enough to eat it.</s></span></li>
+<li><b>Sem THE, MY ou pronome, não há OF.</b><br>✓ enough food<br>✓ enough of the food<br><span class="no">✗ <s>enough of food</s></span></li>
+<li><b>ENOUGH não aceita VERY.</b><br>✓ more than enough<br><span class="no">✗ <s>very enough</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Enough</h2>
-    <h3>Position: the most confusing rule</h3>
-    <table>
-      <tr><th>Form</th><th>Examples</th></tr>
-      <tr><td><b>enough + noun</b> (before)</td><td>enough money<br>enough time<br>enough chairs</td></tr>
-      <tr><td><b>adjective / adverb + enough</b> (after)</td><td>old enough<br>big enough<br>fast enough</td></tr>
-    </table>
-    <ul>
-      <li>I don't have <b>enough money</b> to travel.</li>
-      <li>She isn't <b>old enough</b> to vote. (<s>enough old</s>)</li>
-      <li>You're not running <b>fast enough</b>.</li>
-    </ul>
-    <h3>With TO and FOR</h3>
-    <ul>
-      <li><b>enough + to + verb</b>: I'm not tall enough to reach the shelf.</li>
-      <li><b>enough + for + something / someone</b>: Is there enough food for everyone?</li>
-      <li>Together: The water is warm enough <b>for the kids to swim</b>.</li>
-    </ul>
-    <h3>ENOUGH alone</h3>
-    <ul>
-      <li>She knows enough to be a teacher.<br>No, it's not enough.</li>
-      <li>That's enough!<br>I've had enough.</li>
-      <li>Fair enough.<br>Sure enough, it rained. (as expected)</li>
-    </ul>
-    <h3>NOT … ENOUGH × TOO</h3>
-    <p>They often say the same thing:</p>
-    <ul>
-      <li>The box is <b>too heavy</b>. = I'm <b>not strong enough</b> to carry it.</li>
-      <li>The coffee is <b>too cold</b>. = The coffee is <b>not hot enough</b>.</li>
-    </ul>
-    <p class="note">Pronunciation: /ɪˈnʌf/. GH sounds like F, as in <i>tough</i> and <i>laugh</i>.</p>`
+<div class="kit">
+<h2>Enough</h2>
+<p class="gist"><b>Enough</b> = suficiente, o bastante: as much or as many as needed.<br>It goes before a noun and after an adjective, an adverb or a verb.</p>
+<div class="legend"><span class="r1">noun</span><span class="r3">adjective, adverb, verb</span><span class="r2">enough</span></div>
+<div class="formula"><span class="r2">enough</span><i>+</i><span class="r1">noun</span></div>
+<div class="formula"><span class="r3">adjective / adverb</span><i>+</i><span class="r2">enough</span></div>
+
+<h3>Position: before or after</h3>
+<p class="cond">Enough + noun — before</p>
+<ul class="ex">
+<li>I don't have <span class="r2">enough</span> <span class="r1">money</span> to travel.</li>
+<li>Do we have <span class="r2">enough</span> <span class="r1">chairs</span>?</li>
+<li>I have too many activities and I don't have <span class="r2">enough</span> <span class="r1">time</span> to do them.</li>
+</ul>
+<p>It works with uncountable nouns (<i>money</i>, <i>time</i>) and plural countable nouns (<i>chairs</i>). Not with a singular countable noun: <s>enough chair</s>.</p>
+<p class="cond">Adjective + enough — after</p>
+<ul class="ex">
+<li>She isn't <span class="r3">old</span> <span class="r2">enough</span> to vote. <span class="pt">— not <s>enough old</s></span></li>
+<li>Is the room <span class="r3">big</span> <span class="r2">enough</span>?</li>
+</ul>
+<p class="cond">Adverb + enough — after</p>
+<ul class="ex">
+<li>You're not running <span class="r3">fast</span> <span class="r2">enough</span>.</li>
+<li>I don't know him <span class="r3">well</span> <span class="r2">enough</span> to ask that.</li>
+</ul>
+<p class="cond">Verb + enough — at the end, after the verb and the object</p>
+<ul class="ex">
+<li>You don't <span class="r3">sleep</span> <span class="r2">enough</span>.</li>
+<li>Have you <span class="r3">eaten</span> <span class="r2">enough</span>?</li>
+<li>We didn't <span class="r3">practice</span> the song <span class="r2">enough</span>.</li>
+</ul>
+
+<h3>Adjective + enough + noun</h3>
+<p class="cond">A + adjective + enough + noun</p>
+<ul class="ex">
+<li>We need a <span class="r3">big</span> <span class="r2">enough</span> <span class="r1">car</span>. <span class="pt">= um carro grande o bastante</span></li>
+</ul>
+<p class="cond">Noun + adjective + enough — with a complement</p>
+<ul class="ex">
+<li>We need a <span class="r1">car</span> <span class="r3">big</span> <span class="r2">enough</span> for five people.</li>
+</ul>
+<p class="cond">Enough + adjective + noun — enough goes with the noun</p>
+<ul class="ex">
+<li>We don't have <span class="r2">enough</span> clean <span class="r1">glasses</span>. <span class="pt">= copos limpos suficientes</span></li>
+</ul>
+
+<h3>ENOUGH on its own</h3>
+<p class="cond">As a pronoun — "o suficiente", with no article</p>
+<ul class="ex">
+<li>She knows <span class="r2">enough</span> to be a teacher. <span class="pt">— not <s>the enough</s></span></li>
+<li>No, it's not <span class="r2">enough</span>.</li>
+<li>Is that <span class="r2">enough</span>?</li>
+</ul>
+<p class="cond">Enough of + the, my, this, them…</p>
+<ul class="ex">
+<li>We don't have <span class="r2">enough of</span> them.</li>
+<li>I've had <span class="r2">enough of</span> this noise. <span class="pt">= Cansei deste barulho.</span></li>
+</ul>
+<p>Without <i>the</i>, <i>my</i> or a pronoun, there's no OF: <i>enough food</i>, not <s>enough of food</s>.</p>
+
+<h3>With TO and with FOR</h3>
+<p class="cond">Enough + to + verb</p>
+<ul class="ex">
+<li>I'm not <span class="r3">tall</span> <span class="r2">enough</span> to reach the shelf.</li>
+<li>Do you have <span class="r2">enough</span> <span class="r1">money</span> to buy it? <span class="pt">— not <s>for buy</s></span></li>
+</ul>
+<p class="cond">Enough + for + someone or something</p>
+<ul class="ex">
+<li>Is there <span class="r2">enough</span> <span class="r1">food</span> for everyone?</li>
+<li>This car is <span class="r3">big</span> <span class="r2">enough</span> for five people.</li>
+</ul>
+<p class="cond">For + someone + to + verb — both together</p>
+<ul class="ex">
+<li>The water is <span class="r3">warm</span> <span class="r2">enough</span> for the kids to swim.</li>
+<li>He spoke <span class="r3">slowly</span> <span class="r2">enough</span> for everyone to understand.</li>
+</ul>
+<p class="cond">The object isn't repeated after the verb</p>
+<ul class="ex">
+<li>The box is <span class="r3">light</span> <span class="r2">enough</span> for me to carry. <span class="pt">— the box is already the object</span></li>
+<li>The water is <span class="r3">clean</span> <span class="r2">enough</span> to drink.</li>
+</ul>
+<p>In speech, you'll hear <i>to carry it</i>, <i>to drink it</i>; in standard English, the <i>it</i> goes.</p>
+
+<h3>More, less, almost</h3>
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td><b>more than enough</b></td><td>mais que suficiente</td></tr>
+<tr><td><b>just enough</b></td><td>o suficiente, na medida</td></tr>
+<tr><td><b>almost enough</b><br><b>not quite enough</b></td><td>quase o suficiente</td></tr>
+<tr><td><b>barely enough</b><br><b>hardly enough</b></td><td>mal dá</td></tr>
+<tr><td><b>not nearly enough</b></td><td>nem de longe o suficiente</td></tr>
+</table>
+<ul class="ex">
+<li>We have more than <span class="r2">enough</span> <span class="r1">food</span>.</li>
+<li>Two hundred reais is not nearly <span class="r2">enough</span>.</li>
+<li>The room is just <span class="r3">big</span> <span class="r2">enough</span> for a bed. <span class="pt">= it fits, but only just</span></li>
+</ul>
+<p>Enough doesn't take <i>very</i>: <s>very enough</s>.</p>
+
+<h3>NOT … ENOUGH × TOO</h3>
+<p>The two forms often say the same thing, with opposite adjectives.</p>
+<ul class="ex">
+<li>The box is too heavy for me. <span class="pt">=</span> I'm not <span class="r3">strong</span> <span class="r2">enough</span> to carry the box.</li>
+<li>The coffee is too cold. <span class="pt">=</span> The coffee is not <span class="r3">hot</span> <span class="r2">enough</span>.</li>
+<li>He's too young to drive. <span class="pt">=</span> He isn't <span class="r3">old</span> <span class="r2">enough</span> to drive.</li>
+</ul>
+<p class="cond">Too much, too many — the opposite of enough + noun</p>
+<ul class="ex">
+<li>There's too much sugar.<ul class="ex"><li>There isn't <span class="r2">enough</span> <span class="r1">sugar</span>. <span class="pt">— the opposite</span></li></ul></li>
+<li>There are too many people.<ul class="ex"><li>There aren't <span class="r2">enough</span> <span class="r1">seats</span>. <span class="pt">— the opposite</span></li></ul></li>
+</ul>
+<p>More in the lesson So, Such, Very, Too (B1).</p>
+
+<h3>Enough × sufficient</h3>
+<ul class="ex">
+<li>We don't have <span class="r2">enough</span> evidence. <span class="pt">— common, in any situation</span></li>
+<li>We don't have sufficient evidence. <span class="pt">— formal, written</span></li>
+<li>The evidence is not sufficient. <span class="pt">— formal; neutral: not enough</span></li>
+</ul>
+
+<h3>Expressions</h3>
+<table>
+<tr><th>Expression</th><th>Meaning</th></tr>
+<tr><td><b>That's enough!</b><br><b>Enough!</b></td><td>Chega!</td></tr>
+<tr><td><b>I've had enough.</b></td><td>Cansei. Para mim, chega.</td></tr>
+<tr><td><b>Enough is enough.</b></td><td>Chega, não dá mais.</td></tr>
+<tr><td><b>Fair enough.</b></td><td>Justo. Tudo bem.</td></tr>
+<tr><td><b>Sure enough, it rained.</b></td><td>Como esperado, choveu.</td></tr>
+<tr><td><b>Close enough.</b></td><td>Quase isso. Serve.</td></tr>
+<tr><td><b>Good enough.</b></td><td>Bom o bastante. Serve.</td></tr>
+<tr><td><b>Not good enough.</b></td><td>Inaceitável. Não está à altura.</td></tr>
+<tr><td><b>Enough said.</b></td><td>Não precisa dizer mais nada.</td></tr>
+<tr><td><b>I can't get enough of it.</b></td><td>Não me canso disso.</td></tr>
+</table>
+<p class="cond">Funnily enough, strangely enough — "curiosamente"</p>
+<ul class="ex">
+<li>Funnily <span class="r2">enough</span>, I was just thinking about you.</li>
+<li>Strangely <span class="r2">enough</span>, nobody noticed.</li>
+<li>Interestingly <span class="r2">enough</span>, the old model is faster.</li>
+</ul>
+<p class="cond">Be kind enough to — "ter a gentileza de", formal</p>
+<ul class="ex">
+<li>Would you be <span class="r3">kind</span> <span class="r2">enough</span> to close the door?</li>
+</ul>
+
+<h3>Rare and informal forms</h3>
+<p class="cond">Noun + enough — old-fashioned, literary</p>
+<ul class="ex">
+<li>There's time <span class="r2">enough</span>. <span class="pt">— today: There's enough time.</span></li>
+</ul>
+<p class="cond">In speech and on social media</p>
+<ul class="ex">
+<li>Enough already! <span class="pt">— American, informal: Chega, já deu!</span></li>
+<li>Enough with the jokes! <span class="pt">— informal: Chega de piada!</span></li>
+<li>'Nuff said. <span class="pt">— slang: Enough said.</span></li>
+<li>enuf <span class="pt">— texting spelling; standard: enough</span></li>
+</ul>
+
+<h3>Pronunciation</h3>
+<p><i>Enough</i> is pronounced /ɪˈnʌf/ ("ináf"), stressed on the second syllable. The GH sounds like F, as in <i>tough</i>, <i>rough</i>, <i>laugh</i> and <i>cough</i>.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>With adjectives and adverbs, ENOUGH comes after.</b><br>✓ She isn't old enough.<br>✓ You aren't driving carefully enough.<br><span class="no">✗ <s>She isn't enough old.</s></span></li>
+<li><b>"Bastante" is usually QUITE or A LOT, not ENOUGH.</b><br>✓ He's quite smart. <span class="no">— ele é bastante inteligente</span><br>✓ He's smart enough. <span class="no">— inteligente o suficiente</span><br><span class="no">✗ <s>He's enough smart.</s></span></li>
+<li><b>"O suficiente" takes no article.</b><br>✓ I know enough.<br><span class="no">✗ <s>I know the enough.</s> <s>I know the sufficient.</s></span></li>
+<li><b>"Suficiente para" + verb is TO.</b><br>✓ I have enough money to buy a car.<br><span class="no">✗ <s>enough money for buy a car</s></span></li>
+<li><b>A singular countable noun doesn't go with ENOUGH.</b><br>✓ Do we have enough chairs?<br><span class="no">✗ <s>Do we have enough chair?</s></span></li>
+<li><b>In standard English, don't repeat the object.</b><br>✓ The soup is cool enough to eat.<br><span class="no">✗ <s>The soup is cool enough to eat it.</s></span></li>
+<li><b>Without THE, MY or a pronoun, there's no OF.</b><br>✓ enough food<br>✓ enough of the food<br><span class="no">✗ <s>enough of food</s></span></li>
+<li><b>ENOUGH doesn't take VERY.</b><br>✓ more than enough<br><span class="no">✗ <s>very enough</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
