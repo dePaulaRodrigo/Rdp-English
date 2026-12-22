@@ -5,71 +5,329 @@ addLesson({
   tags:["other","another","the other","others","the others","shopping"],
   explanation:{
 pt:`
-    <h2>Other, Another, The Other(s)</h2>
-    <h3>Quando usar</h3>
-    <p>O português tem só \"outro\"; o inglês escolhe pela quantidade e por saber, ou não, de qual se fala:</p>
-    <table>
-      <tr><th>Palavra</th><th>Depois vem</th><th>Sentido</th><th>Exemplo</th></tr>
-      <tr><td><b>another</b></td><td>singular</td><td>outro (mais um, ou um diferente)</td><td>Can I have <b>another</b> coffee?</td></tr>
-      <tr><td><b>other</b></td><td>plural ou incontável</td><td>outros, outras</td><td>Do you have <b>other</b> colors?</td></tr>
-      <tr><td><b>the other</b></td><td>singular</td><td>o outro (de dois)</td><td>I can't find <b>the other</b> sock.</td></tr>
-      <tr><td><b>the other</b></td><td>plural</td><td>os outros (do grupo)</td><td><b>The other</b> students left early.</td></tr>
-    </table>
-    <h3>Sozinhos, sem o substantivo</h3>
-    <p>Sem o substantivo depois, o plural ganha S:</p>
-    <ul>
-      <li><b>another</b> (= another one): This cup is dirty. Can I have <b>another</b>?</li>
-      <li><b>others</b> (= other people / other ones): Some people like jazz; <b>others</b> hate it.</li>
-      <li><b>the other</b> (= the other one): I have two brothers. One lives in Recife; <b>the other</b> lives in Natal.</li>
-      <li><b>the others</b> (= the other ones): Ana is here. Where are <b>the others</b>?</li>
-    </ul>
-    <h3>Expressões</h3>
-    <ul>
-      <li><b>another + número + plural</b> = mais: We need <b>another two days</b>. (mais dois dias)</li>
-      <li><b>the other day</b> = outro dia, há poucos dias: I saw your mom <b>the other day</b>.</li>
-      <li><b>each other</b> = um ao outro: They help <b>each other</b>.</li>
-      <li><b>on the other hand</b> = por outro lado.</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>OTHER antes de substantivo nunca vai para o plural</b>: <b>other</b> people, <b>other</b> books. (<s>others people</s>, <s>others books</s>)</li>
-      <li><b>ANOTHER é só para o singular</b>: <b>another</b> book, <b>other</b> books. (<s>another books</s>) Exceção: com número, <i>another two books</i>.</li>
-      <li><b>ANOTHER é uma palavra só</b> e já contém o artigo: <b>another</b> day. (<s>an other day</s>, <s>the another day</s>)</li>
-      <li><b>\"O outro\" de dois é THE OTHER</b>, não ANOTHER: One shoe is here. Where's <b>the other</b> one? (<s>Where's another one?</s> = um outro qualquer)</li>
-    </ul>`,
+<div class="kit">
+<h2>Other, Another, The Other(s)</h2>
+<p class="gist">O português tem só "outro". O inglês escolhe pela quantidade (singular ou plural) e por saber, ou não, de qual se fala.</p>
+<div class="legend"><span class="r2">other, another, the other(s)</span></div>
+<div class="formula"><span class="r2">another</span><i>+</i><span>singular</span></div>
+<div class="formula"><span class="r2">other</span><i>+</i><span>plural ou incontável</span></div>
+<div class="formula"><span class="r2">the other</span><i>+</i><span>singular ou plural</span></div>
+
+<h3>Visão geral</h3>
+<table>
+<tr><th>Palavra</th><th>Depois vem</th><th>Sentido</th></tr>
+<tr><td><b>another</b></td><td>singular</td><td>outro, mais um, um diferente</td></tr>
+<tr><td><b>other</b></td><td>plural ou incontável</td><td>outros, outras</td></tr>
+<tr><td><b>the other</b></td><td>singular</td><td>o outro (de dois, o que sobra)</td></tr>
+<tr><td><b>the other</b></td><td>plural</td><td>os outros (do grupo)</td></tr>
+</table>
+<ul class="ex">
+<li>Can I have <span class="r2">another</span> coffee?</li>
+<li>Do you have <span class="r2">other</span> colors?</li>
+<li>I can't find <span class="r2">the other</span> sock.</li>
+<li><span class="r2">The other</span> students left early.</li>
+</ul>
+
+<h3>ANOTHER</h3>
+<p>É uma palavra só: <i>an</i> + <i>other</i>. Já contém o artigo, por isso só vai com singular.</p>
+<p class="cond">Mais um</p>
+<ul class="ex">
+<li>Can I have <span class="r2">another</span> coffee? <span class="pt">= mais um café</span></li>
+<li>We need <span class="r2">another</span> chair.</li>
+</ul>
+<p class="cond">Um diferente</p>
+<ul class="ex">
+<li>Let's try <span class="r2">another</span> restaurant. <span class="pt">= outro restaurante, um diferente</span></li>
+<li>Let's do it <span class="r2">another</span> day. <span class="pt">= num outro dia, no futuro</span></li>
+</ul>
+<p class="cond">Another + número ou few + plural — mais</p>
+<ul class="ex">
+<li>We need <span class="r2">another</span> two days. <span class="pt">= mais dois dias</span></li>
+<li>Wait <span class="r2">another</span> ten minutes.</li>
+<li>I'll stay <span class="r2">another</span> few weeks. <span class="pt">= mais umas semanas</span></li>
+</ul>
+<p class="cond">Yet another — mais um, com irritação</p>
+<ul class="ex">
+<li>The flight was canceled. Yet <span class="r2">another</span> problem!</li>
+</ul>
+
+<h3>OTHER</h3>
+<p class="cond">Other + plural ou incontável — nunca com S antes do substantivo</p>
+<ul class="ex">
+<li><span class="r2">Other</span> people think differently. <span class="pt">— <s>others people</s></span></li>
+<li>Do you have any <span class="r2">other</span> information?</li>
+</ul>
+<p class="cond">Other + singular — depois de some, any, no, my, one…</p>
+<ul class="ex">
+<li>Let's meet some <span class="r2">other</span> time. <span class="pt">= uma outra hora</span></li>
+<li>Any <span class="r2">other</span> questions?</li>
+<li>There's no <span class="r2">other</span> way.</li>
+<li>My <span class="r2">other</span> car is at the mechanic's.</li>
+<li>One <span class="r2">other</span> thing… <span class="pt">= Mais uma coisa…</span></li>
+</ul>
+
+<h3>THE OTHER</h3>
+<p class="cond">Singular — o outro de dois, o que sobra</p>
+<ul class="ex">
+<li>One shoe is here. Where's <span class="r2">the other</span> one?</li>
+<li>The bank is on <span class="r2">the other</span> side of the street.</li>
+</ul>
+<p class="cond">Plural — os outros, o resto do grupo</p>
+<ul class="ex">
+<li><span class="r2">The other</span> students left early.</li>
+<li>Ana is here, but where are <span class="r2">the other</span> kids?</li>
+</ul>
+<p class="cond">Com número — the other two × two other</p>
+<ul class="ex">
+<li><span class="r2">the other</span> two students <span class="pt">= os outros dois (do grupo)</span></li>
+<li>two <span class="r2">other</span> students <span class="pt">= dois outros alunos (quaisquer)</span></li>
+</ul>
+
+<h3>Sozinhos, sem o substantivo</h3>
+<p>Sem o substantivo depois, o plural ganha S.</p>
+<table>
+<tr><th>Com substantivo</th><th>Sozinho</th></tr>
+<tr><td>another coffee</td><td><b>another</b><br><span class="pt">another one</span></td></tr>
+<tr><td>other people</td><td><b>others</b><br><span class="pt">other ones, other people</span></td></tr>
+<tr><td>the other sock</td><td><b>the other</b><br><span class="pt">the other one</span></td></tr>
+<tr><td>the other kids</td><td><b>the others</b><br><span class="pt">the other ones</span></td></tr>
+</table>
+<ul class="ex">
+<li>This cup is dirty. Can I have <span class="r2">another</span>?</li>
+<li>Some people like jazz; <span class="r2">others</span> hate it.</li>
+<li>I have two brothers. One lives in Recife; <span class="r2">the other</span> lives in Natal.</li>
+<li>Ana is here. Where are <span class="r2">the others</span>?</li>
+<li>I don't like these. Do you have any <span class="r2">others</span>?</li>
+</ul>
+
+<h3>Each other e one another</h3>
+<p class="cond">Um ao outro — ação recíproca</p>
+<ul class="ex">
+<li>They help <span class="r2">each other</span>. <span class="pt">= Eles se ajudam.</span></li>
+<li>We've known <span class="r2">each other</span> for years.</li>
+<li>The players congratulated <span class="r2">one another</span>. <span class="pt">— mais formal, mesmo sentido</span></li>
+</ul>
+<p class="cond">Possessivo — each other's</p>
+<ul class="ex">
+<li>They read <span class="r2">each other's</span> messages. <span class="pt">— <s>each others</s></span></li>
+</ul>
+<p><i>They help themselves</i> é outra coisa: cada um ajuda a si mesmo. Mais na lição Reflexive and Possessive Pronouns (B1).</p>
+
+<h3>Other × else</h3>
+<p class="cond">Depois de someone, anything, nowhere e de who, what, where — ELSE</p>
+<ul class="ex">
+<li>Ask someone else. <span class="pt">= Pergunte a outra pessoa.</span></li>
+<li>Do you want anything else? <span class="pt">= mais alguma coisa</span></li>
+<li>Who else is coming? <span class="pt">= Quem mais vem?</span></li>
+<li>Let's go somewhere else. <span class="pt">= outro lugar</span></li>
+</ul>
+<p><i>Another person</i> e <i>another place</i> também servem, mas <i>someone else</i> e <i>somewhere else</i> são mais naturais.</p>
+
+<h3>Expressões</h3>
+<table>
+<tr><th>Expressão</th><th>Sentido</th></tr>
+<tr><td><b>the other day</b></td><td>outro dia, há poucos dias</td></tr>
+<tr><td><b>every other day</b></td><td>dia sim, dia não</td></tr>
+<tr><td><b>on the other hand</b></td><td>por outro lado</td></tr>
+<tr><td><b>other than</b></td><td>além de, exceto</td></tr>
+<tr><td><b>the other way around</b></td><td>o contrário, ao contrário</td></tr>
+<tr><td><b>in other words</b></td><td>em outras palavras</td></tr>
+<tr><td><b>among other things</b></td><td>entre outras coisas</td></tr>
+<tr><td><b>one after another</b></td><td>um atrás do outro</td></tr>
+<tr><td><b>one way or another</b></td><td>de um jeito ou de outro</td></tr>
+<tr><td><b>somehow or other</b></td><td>de algum jeito</td></tr>
+</table>
+<ul class="ex">
+<li>I saw your mom <span class="r2">the other</span> day. <span class="pt">— passado</span></li>
+<li>I go to the gym every <span class="r2">other</span> day.</li>
+<li><span class="r2">Other</span> than that, everything's fine. <span class="pt">= Fora isso</span></li>
+<li>It's not my fault. It's the <span class="r2">other</span> way around.</li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p class="cond">A whole nother — informal, americano</p>
+<ul class="ex">
+<li>That's a whole nother story. <span class="pt">— padrão: a whole other story; = outra história, bem diferente</span></li>
+</ul>
+<p>Na fala, <i>another</i> é partido ao meio e <i>whole</i> entra no meio. Entenda, mas não escreva assim em textos formais.</p>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>OTHER antes de substantivo nunca vai para o plural.</b><br>✓ other people, other books<br><span class="no">✗ <s>others people</s>, <s>others books</s></span></li>
+<li><b>ANOTHER é só para o singular, exceto com número.</b><br>✓ another book, other books<br>✓ another two books<br><span class="no">✗ <s>another books</s></span></li>
+<li><b>ANOTHER é uma palavra só e já contém o artigo.</b><br>✓ another day<br><span class="no">✗ <s>an other day</s>, <s>the another day</s></span></li>
+<li><b>"O outro" de dois é THE OTHER.</b><br>✓ One shoe is here. Where's the other one?<br><span class="no">✗ <s>Where's another one?</s> — seria "um outro qualquer"</span></li>
+<li><b>"Outro dia" (passado) é THE OTHER DAY; ANOTHER DAY é futuro.</b><br>✓ I saw her the other day.<br>✓ Let's talk another day.<br><span class="no">✗ <s>I saw her another day.</s></span></li>
+<li><b>"Os outros dois" é THE OTHER TWO.</b><br>✓ the other two students<br><span class="no">✗ <s>the others two students</s></span></li>
+<li><b>"Outra pessoa" sozinho: SOMEONE ELSE ou ANOTHER PERSON.</b><br>✓ Ask someone else.<br><span class="no">✗ <s>Ask other person.</s></span></li>
+<li><b>Possessivo de EACH OTHER: apóstrofo antes do S.</b><br>✓ each other's phones<br><span class="no">✗ <s>each others phones</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Other, Another, The Other(s)</h2>
-    <h3>When to use them</h3>
-    <p>Portuguese has only \"outro\"; English chooses by quantity and by whether we know which one:</p>
-    <table>
-      <tr><th>Word</th><th>Followed by</th><th>Meaning</th><th>Example</th></tr>
-      <tr><td><b>another</b></td><td>singular</td><td>one more, or a different one</td><td>Can I have <b>another</b> coffee?</td></tr>
-      <tr><td><b>other</b></td><td>plural or uncountable</td><td>different ones</td><td>Do you have <b>other</b> colors?</td></tr>
-      <tr><td><b>the other</b></td><td>singular</td><td>the second of two</td><td>I can't find <b>the other</b> sock.</td></tr>
-      <tr><td><b>the other</b></td><td>plural</td><td>the rest of the group</td><td><b>The other</b> students left early.</td></tr>
-    </table>
-    <h3>On their own, without the noun</h3>
-    <p>Without a noun after it, the plural takes an S:</p>
-    <ul>
-      <li><b>another</b> (= another one): This cup is dirty. Can I have <b>another</b>?</li>
-      <li><b>others</b> (= other people / other ones): Some people like jazz; <b>others</b> hate it.</li>
-      <li><b>the other</b> (= the other one): I have two brothers. One lives in Recife; <b>the other</b> lives in Natal.</li>
-      <li><b>the others</b> (= the other ones): Ana is here. Where are <b>the others</b>?</li>
-    </ul>
-    <h3>Expressions</h3>
-    <ul>
-      <li><b>another + number + plural</b> = more: We need <b>another two days</b>.</li>
-      <li><b>the other day</b> = a few days ago: I saw your mom <b>the other day</b>.</li>
-      <li><b>each other</b>: They help <b>each other</b>.</li>
-      <li><b>on the other hand</b>.</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>OTHER before a noun never goes plural</b>: <b>other</b> people, <b>other</b> books. (<s>others people</s>, <s>others books</s>)</li>
-      <li><b>ANOTHER is only for the singular</b>: <b>another</b> book, <b>other</b> books. (<s>another books</s>) Except with a number: <i>another two books</i>.</li>
-      <li><b>ANOTHER is one word</b> and already includes the article: <b>another</b> day. (<s>an other day</s>, <s>the another day</s>)</li>
-      <li><b>The second of two is THE OTHER</b>, not ANOTHER: One shoe is here. Where's <b>the other</b> one? (<s>Where's another one?</s> = any other one)</li>
-    </ul>`
+<div class="kit">
+<h2>Other, Another, The Other(s)</h2>
+<p class="gist">Portuguese has only "outro". English chooses by number (singular or plural) and by whether we know which one we mean.</p>
+<div class="legend"><span class="r2">other, another, the other(s)</span></div>
+<div class="formula"><span class="r2">another</span><i>+</i><span>singular</span></div>
+<div class="formula"><span class="r2">other</span><i>+</i><span>plural or uncountable</span></div>
+<div class="formula"><span class="r2">the other</span><i>+</i><span>singular or plural</span></div>
+
+<h3>Overview</h3>
+<table>
+<tr><th>Word</th><th>Followed by</th><th>Meaning</th></tr>
+<tr><td><b>another</b></td><td>singular</td><td>outro, one more, a different one</td></tr>
+<tr><td><b>other</b></td><td>plural or uncountable</td><td>outros, outras</td></tr>
+<tr><td><b>the other</b></td><td>singular</td><td>o outro (of two, the one left)</td></tr>
+<tr><td><b>the other</b></td><td>plural</td><td>os outros (of the group)</td></tr>
+</table>
+<ul class="ex">
+<li>Can I have <span class="r2">another</span> coffee?</li>
+<li>Do you have <span class="r2">other</span> colors?</li>
+<li>I can't find <span class="r2">the other</span> sock.</li>
+<li><span class="r2">The other</span> students left early.</li>
+</ul>
+
+<h3>ANOTHER</h3>
+<p>It's one word: <i>an</i> + <i>other</i>. It already contains the article, so it only goes with the singular.</p>
+<p class="cond">One more</p>
+<ul class="ex">
+<li>Can I have <span class="r2">another</span> coffee? <span class="pt">= mais um café</span></li>
+<li>We need <span class="r2">another</span> chair.</li>
+</ul>
+<p class="cond">A different one</p>
+<ul class="ex">
+<li>Let's try <span class="r2">another</span> restaurant. <span class="pt">= outro restaurante, um diferente</span></li>
+<li>Let's do it <span class="r2">another</span> day. <span class="pt">= num outro dia, in the future</span></li>
+</ul>
+<p class="cond">Another + number or few + plural — more</p>
+<ul class="ex">
+<li>We need <span class="r2">another</span> two days. <span class="pt">= mais dois dias</span></li>
+<li>Wait <span class="r2">another</span> ten minutes.</li>
+<li>I'll stay <span class="r2">another</span> few weeks. <span class="pt">= mais umas semanas</span></li>
+</ul>
+<p class="cond">Yet another — one more, with annoyance</p>
+<ul class="ex">
+<li>The flight was canceled. Yet <span class="r2">another</span> problem!</li>
+</ul>
+
+<h3>OTHER</h3>
+<p class="cond">Other + plural or uncountable — never with S before a noun</p>
+<ul class="ex">
+<li><span class="r2">Other</span> people think differently. <span class="pt">— not <s>others people</s></span></li>
+<li>Do you have any <span class="r2">other</span> information?</li>
+</ul>
+<p class="cond">Other + singular — after some, any, no, my, one…</p>
+<ul class="ex">
+<li>Let's meet some <span class="r2">other</span> time. <span class="pt">= uma outra hora</span></li>
+<li>Any <span class="r2">other</span> questions?</li>
+<li>There's no <span class="r2">other</span> way.</li>
+<li>My <span class="r2">other</span> car is at the mechanic's.</li>
+<li>One <span class="r2">other</span> thing… <span class="pt">= Mais uma coisa…</span></li>
+</ul>
+
+<h3>THE OTHER</h3>
+<p class="cond">Singular — the other one of two, the one left</p>
+<ul class="ex">
+<li>One shoe is here. Where's <span class="r2">the other</span> one?</li>
+<li>The bank is on <span class="r2">the other</span> side of the street.</li>
+</ul>
+<p class="cond">Plural — the others, the rest of the group</p>
+<ul class="ex">
+<li><span class="r2">The other</span> students left early.</li>
+<li>Ana is here, but where are <span class="r2">the other</span> kids?</li>
+</ul>
+<p class="cond">With a number — the other two × two other</p>
+<ul class="ex">
+<li><span class="r2">the other</span> two students <span class="pt">= os outros dois (of the group)</span></li>
+<li>two <span class="r2">other</span> students <span class="pt">= dois outros alunos (any)</span></li>
+</ul>
+
+<h3>On their own, without the noun</h3>
+<p>Without a noun after it, the plural takes an S.</p>
+<table>
+<tr><th>With a noun</th><th>On its own</th></tr>
+<tr><td>another coffee</td><td><b>another</b><br><span class="pt">another one</span></td></tr>
+<tr><td>other people</td><td><b>others</b><br><span class="pt">other ones, other people</span></td></tr>
+<tr><td>the other sock</td><td><b>the other</b><br><span class="pt">the other one</span></td></tr>
+<tr><td>the other kids</td><td><b>the others</b><br><span class="pt">the other ones</span></td></tr>
+</table>
+<ul class="ex">
+<li>This cup is dirty. Can I have <span class="r2">another</span>?</li>
+<li>Some people like jazz; <span class="r2">others</span> hate it.</li>
+<li>I have two brothers. One lives in Recife; <span class="r2">the other</span> lives in Natal.</li>
+<li>Ana is here. Where are <span class="r2">the others</span>?</li>
+<li>I don't like these. Do you have any <span class="r2">others</span>?</li>
+</ul>
+
+<h3>Each other and one another</h3>
+<p class="cond">Um ao outro — a reciprocal action</p>
+<ul class="ex">
+<li>They help <span class="r2">each other</span>. <span class="pt">= Eles se ajudam.</span></li>
+<li>We've known <span class="r2">each other</span> for years.</li>
+<li>The players congratulated <span class="r2">one another</span>. <span class="pt">— more formal, same meaning</span></li>
+</ul>
+<p class="cond">Possessive — each other's</p>
+<ul class="ex">
+<li>They read <span class="r2">each other's</span> messages. <span class="pt">— not <s>each others</s></span></li>
+</ul>
+<p><i>They help themselves</i> is different: each person helps himself or herself. More in the lesson Reflexive and Possessive Pronouns (B1).</p>
+
+<h3>Other × else</h3>
+<p class="cond">After someone, anything, nowhere and after who, what, where — ELSE</p>
+<ul class="ex">
+<li>Ask someone else. <span class="pt">= Pergunte a outra pessoa.</span></li>
+<li>Do you want anything else? <span class="pt">= mais alguma coisa</span></li>
+<li>Who else is coming? <span class="pt">= Quem mais vem?</span></li>
+<li>Let's go somewhere else. <span class="pt">= outro lugar</span></li>
+</ul>
+<p><i>Another person</i> and <i>another place</i> also work, but <i>someone else</i> and <i>somewhere else</i> are more natural.</p>
+
+<h3>Expressions</h3>
+<table>
+<tr><th>Expression</th><th>Meaning</th></tr>
+<tr><td><b>the other day</b></td><td>outro dia, a few days ago</td></tr>
+<tr><td><b>every other day</b></td><td>dia sim, dia não</td></tr>
+<tr><td><b>on the other hand</b></td><td>por outro lado</td></tr>
+<tr><td><b>other than</b></td><td>além de, exceto</td></tr>
+<tr><td><b>the other way around</b></td><td>o contrário, ao contrário</td></tr>
+<tr><td><b>in other words</b></td><td>em outras palavras</td></tr>
+<tr><td><b>among other things</b></td><td>entre outras coisas</td></tr>
+<tr><td><b>one after another</b></td><td>um atrás do outro</td></tr>
+<tr><td><b>one way or another</b></td><td>de um jeito ou de outro</td></tr>
+<tr><td><b>somehow or other</b></td><td>de algum jeito</td></tr>
+</table>
+<ul class="ex">
+<li>I saw your mom <span class="r2">the other</span> day. <span class="pt">— past</span></li>
+<li>I go to the gym every <span class="r2">other</span> day.</li>
+<li><span class="r2">Other</span> than that, everything's fine. <span class="pt">= Fora isso</span></li>
+<li>It's not my fault. It's the <span class="r2">other</span> way around.</li>
+</ul>
+
+<h3>In everyday speech</h3>
+<p class="cond">A whole nother — informal, American</p>
+<ul class="ex">
+<li>That's a whole nother story. <span class="pt">— standard: a whole other story; = a very different story</span></li>
+</ul>
+<p>In speech, <i>another</i> is split in two and <i>whole</i> goes in the middle. Understand it, but don't write it in formal texts.</p>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>OTHER before a noun never goes plural.</b><br>✓ other people, other books<br><span class="no">✗ <s>others people</s>, <s>others books</s></span></li>
+<li><b>ANOTHER is only for the singular, except with a number.</b><br>✓ another book, other books<br>✓ another two books<br><span class="no">✗ <s>another books</s></span></li>
+<li><b>ANOTHER is one word and already contains the article.</b><br>✓ another day<br><span class="no">✗ <s>an other day</s>, <s>the another day</s></span></li>
+<li><b>"O outro" of two is THE OTHER.</b><br>✓ One shoe is here. Where's the other one?<br><span class="no">✗ <s>Where's another one?</s> — that means "any other one"</span></li>
+<li><b>"Outro dia" (past) is THE OTHER DAY; ANOTHER DAY is future.</b><br>✓ I saw her the other day.<br>✓ Let's talk another day.<br><span class="no">✗ <s>I saw her another day.</s></span></li>
+<li><b>"Os outros dois" is THE OTHER TWO.</b><br>✓ the other two students<br><span class="no">✗ <s>the others two students</s></span></li>
+<li><b>"Outra pessoa" on its own: SOMEONE ELSE or ANOTHER PERSON.</b><br>✓ Ask someone else.<br><span class="no">✗ <s>Ask other person.</s></span></li>
+<li><b>Possessive of EACH OTHER: apostrophe before the S.</b><br>✓ each other's phones<br><span class="no">✗ <s>each others phones</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   exercises:[
     { id:"mc-easy", rev:1, title:"Multiple choice — other or another?", type:"mc",

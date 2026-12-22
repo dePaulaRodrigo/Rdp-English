@@ -314,7 +314,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"other-another","title":"Other, Another, The Other(s)","area":"Inglês Cotidiano","icon":"🔀","color":"#e9eef6","level":"A2","part":9,"order":49.1,"tags":["other","another","the other","others","the others","shopping"],"kw":["Sozinhos, sem o substantivo","Expressões","On their own, without the noun","Expressions"],"v":"ba31a663","exercises":[{"id":"mc-easy","type":"mc","n":10},
+{"id":"other-another","title":"Other, Another, The Other(s)","area":"Inglês Cotidiano","icon":"🔀","color":"#e9eef6","level":"A2","part":9,"order":49.1,"tags":["other","another","the other","others","the others","shopping"],"kw":["Visão geral","ANOTHER","OTHER","THE OTHER","Sozinhos, sem o substantivo","Each other e one another","Other × else","Expressões","Overview","On their own, without the noun","Each other and one another","Expressions"],"v":"37ce5e72","exercises":[{"id":"mc-easy","type":"mc","n":10},
 {"id":"mc-hard","type":"mc","reveal":"end","n":10},
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
