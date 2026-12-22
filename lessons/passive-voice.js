@@ -5,101 +5,623 @@ addLesson({
   tags:["passive voice","was built","is made","has been","by vs with","I was given","happened (no passive)","it is said that","inventions and buildings"],
   explanation:{
 pt:`
-    <h2>Voz passiva</h2>
-    <ul>
-      <li><b>Ativa</b>: o sujeito faz a ação — Gustave Eiffel's company built the tower.</li>
-      <li><b>Passiva</b>: o foco vai para o que sofre a ação — The tower <b>was built</b> in 1889.</li>
-    </ul>
-    <h3>Estrutura</h3>
-    <p><b>objeto + BE + particípio (+ by quem fez)</b>. O BE carrega o tempo; o particípio não muda.</p>
-    <table>
-      <tr><th>Tempo</th><th>Passiva</th></tr>
-      <tr><td>Present Simple</td><td>Coffee <b>is grown</b> in Minas Gerais.</td></tr>
-      <tr><td>Present Continuous</td><td>The road <b>is being repaired</b>.</td></tr>
-      <tr><td>Past Simple</td><td>The telephone <b>was invented</b> in 1876.</td></tr>
-      <tr><td>Past Continuous</td><td>The bridge <b>was being built</b> in 1880.</td></tr>
-      <tr><td>Present Perfect</td><td>The tickets <b>have been sold</b>.</td></tr>
-      <tr><td>Past Perfect</td><td>The cake <b>had been eaten</b> before I arrived.</td></tr>
-      <tr><td>Future</td><td>A new station <b>will be opened</b>.</td></tr>
-      <tr><td>Modais</td><td>This <b>must be done</b> today.</td></tr>
-    </table>
-    <h3>Quando usar</h3>
-    <ul>
-      <li>Quem fez é desconhecido ou óbvio: My car was stolen.<br>He was arrested.</li>
-      <li>O resultado importa mais: The bridge was opened in 1883.</li>
-      <li>Em ciência, notícias e textos técnicos.</li>
-    </ul>
-    <h3>Detalhes importantes</h3>
-    <ul>
-      <li><b>by</b> = quem fez<br><b>with</b> = instrumento: written by my grandfather, with a pen</li>
-      <li>Dois objetos: They gave me a gift → <b>I was given</b> a gift (mais natural).</li>
-      <li>Sem passiva: <b>happen, arrive, die, seem</b>. What happened? (<s>was happened</s>)</li>
-      <li><b>I was born</b> é passiva: por isso leva <i>was</i>.</li>
-      <li>Phrasal verbs mantêm a partícula: The meeting was called off.</li>
-      <li>Opiniões gerais: <b>It is said that</b>…<br>He <b>is said to be</b> rich.</li>
-    </ul>
-    <h3>Cuidado: o nosso "se"</h3>
-    <p>O português faz muita passiva com <i>se</i> ou com sujeito indeterminado. Em inglês, use a passiva com BE, ou um sujeito genérico (<i>you, they, people</i>):</p>
-    <table>
-      <tr><th>Português</th><th>Inglês</th></tr>
-      <tr><td>Aqui se fala inglês.</td><td>English <b>is spoken</b> here.</td></tr>
-      <tr><td>Vende-se esta casa.</td><td>This house <b>is for sale</b>.</td></tr>
-      <tr><td>Roubaram o meu carro.</td><td>My car <b>was stolen</b>.</td></tr>
-      <tr><td>Como se escreve isso?</td><td>How <b>do you spell</b> that? / How <b>is</b> that <b>spelled</b>?</td></tr>
-      <tr><td>Dizem que ele é rico.</td><td><b>People say</b> he's rich. / He <b>is said</b> to be rich.</td></tr>
-    </table>
-    <ul>
-      <li><b>O BE nunca sai</b>: The house <b>was built</b> in 1900. (<s>The house built in 1900</s>, que diz que a casa construiu algo)</li>
-      <li><b>Use o particípio</b>: The letter was <b>written</b>. (<s>was wrote</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Voz passiva</h2>
+<p class="gist">O foco sai de quem faz e vai para o que sofre a ação.<br>The tower was built in 1889. = A torre foi construída em 1889.</p>
+<div class="legend"><span class="r1">quem sofre a ação</span><span class="r4">be</span><span class="r2">particípio</span><span class="r3">by + quem fez</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">be</span><i>+</i><span class="r2">particípio</span><i>+</i><span class="r3">(by + agente)</span></div>
+
+<h3>Ativa × passiva</h3>
+<p class="cond">O objeto da ativa vira o sujeito da passiva</p>
+<ul class="ex">
+<li>Gustave Eiffel's company built <span class="r1">the tower</span>. <span class="pt">— ativa</span><ul class="ex"><li><span class="r1">The tower</span> <span class="r4">was</span> <span class="r2">built</span> <span class="r3">by Gustave Eiffel's company</span>. <span class="pt">— passiva</span></li></ul></li>
+<li>Machado de Assis wrote <span class="r1">Dom Casmurro</span>.<ul class="ex"><li><span class="r1">Dom Casmurro</span> <span class="r4">was</span> <span class="r2">written</span> <span class="r3">by Machado de Assis</span>.</li></ul></li>
+</ul>
+<p>O <b>be</b> carrega o tempo verbal e concorda com o novo sujeito. O particípio nunca muda.</p>
+<ul class="ex">
+<li><span class="r1">The window</span> <span class="r4">was</span> <span class="r2">broken</span>.</li>
+<li><span class="r1">The windows</span> <span class="r4">were</span> <span class="r2">broken</span>.</li>
+</ul>
+
+<h3>Quando usar</h3>
+<p class="cond">Não se sabe quem fez</p>
+<ul class="ex">
+<li><span class="r1">My car</span> <span class="r4">was</span> <span class="r2">stolen</span>. <span class="pt">= Roubaram o meu carro.</span></li>
+</ul>
+<p class="cond">É óbvio quem fez</p>
+<ul class="ex">
+<li><span class="r1">The thief</span> <span class="r4">was</span> <span class="r2">arrested</span>. <span class="pt">— pela polícia, claro</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">promoted</span>. <span class="pt">— pela empresa</span></li>
+</ul>
+<p class="cond">O resultado importa mais do que quem fez</p>
+<ul class="ex">
+<li><span class="r1">The Brooklyn Bridge</span> <span class="r4">was</span> <span class="r2">opened</span> in 1883.</li>
+<li><span class="r1">Coffee</span> <span class="r4">is</span> <span class="r2">grown</span> in Minas Gerais.</li>
+</ul>
+<p class="cond">Ciência, notícias, manuais e textos técnicos</p>
+<ul class="ex">
+<li><span class="r1">The samples</span> <span class="r4">were</span> <span class="r2">heated</span> to 100 °C.</li>
+<li><span class="r1">Passengers</span> <span class="r4">are</span> <span class="r2">requested</span> to remain seated.</li>
+</ul>
+<p class="cond">Para não apontar culpados</p>
+<ul class="ex">
+<li><span class="r1">Mistakes</span> <span class="r4">were</span> <span class="r2">made</span>. <span class="pt">= Erros foram cometidos. — sem dizer por quem</span></li>
+</ul>
+<p class="cond">Para continuar falando do mesmo assunto</p>
+<ul class="ex">
+<li>I love this song. <span class="r1">It</span> <span class="r4">was</span> <span class="r2">written</span> <span class="r3">by a 17-year-old</span>.</li>
+</ul>
+<p>A informação nova costuma ir no fim da frase. Por isso a passiva com <b>by</b> serve para destacar quem fez.</p>
+
+<h3>Em todos os tempos</h3>
+<table>
+<tr><th>Tempo</th><th>Passiva</th></tr>
+<tr><td>Present Simple</td><td>English <span class="r4">is</span> <span class="r2">spoken</span> here.</td></tr>
+<tr><td>Present Continuous</td><td>The road <span class="r4">is being</span> <span class="r2">repaired</span>.</td></tr>
+<tr><td>Past Simple</td><td>The telephone <span class="r4">was</span> <span class="r2">patented</span> in 1876.</td></tr>
+<tr><td>Past Continuous</td><td>The bridge <span class="r4">was being</span> <span class="r2">built</span> in 1880.</td></tr>
+<tr><td>Present Perfect</td><td>The tickets <span class="r4">have been</span> <span class="r2">sold</span>.</td></tr>
+<tr><td>Past Perfect</td><td>The cake <span class="r4">had been</span> <span class="r2">eaten</span> before I arrived.</td></tr>
+<tr><td>Will</td><td>A new station <span class="r4">will be</span> <span class="r2">opened</span>.</td></tr>
+<tr><td>Going to</td><td>A hospital <span class="r4">is going to be</span> <span class="r2">built</span>.</td></tr>
+<tr><td>Future Perfect</td><td>The work <span class="r4">will have been</span> <span class="r2">finished</span> by May.</td></tr>
+<tr><td>Would</td><td>Many cars <span class="r4">would be</span> <span class="r2">bought</span>.</td></tr>
+<tr><td>Modais</td><td>This <span class="r4">must be</span> <span class="r2">done</span> today.<br>The stars <span class="r4">can be</span> <span class="r2">seen</span> from here.</td></tr>
+<tr><td>Modal + perfect</td><td>It <span class="r4">should have been</span> <span class="r2">done</span> yesterday.</td></tr>
+</table>
+<p>Nos tempos contínuos, entra <b>being</b>: <i>is being repaired</i>. Os perfeitos contínuos (<i>has been being built</i>) e o futuro contínuo (<i>will be being built</i>) existem, mas soam pesados e são raros. Prefira: <i>It has been under construction for two years.</i></p>
+
+<h3>O particípio</h3>
+<p class="cond">Verbos regulares — terminam em -⁠ED</p>
+<ul class="ex">
+<li>open <span class="ar">→</span> <span class="r2">opened</span></li>
+<li>invent <span class="ar">→</span> <span class="r2">invented</span></li>
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studied</span></li>
+</ul>
+<p class="cond">Verbos irregulares — a terceira coluna da tabela</p>
+<table>
+<tr><td>build <span class="ar">→</span> built</td><td>make <span class="ar">→</span> made</td></tr>
+<tr><td>write <span class="ar">→</span> written</td><td>take <span class="ar">→</span> taken</td></tr>
+<tr><td>give <span class="ar">→</span> given</td><td>steal <span class="ar">→</span> stolen</td></tr>
+<tr><td>sell <span class="ar">→</span> sold</td><td>know <span class="ar">→</span> known</td></tr>
+<tr><td>speak <span class="ar">→</span> spoken</td><td>bear <span class="ar">→</span> born</td></tr>
+</table>
+
+<h3>Negativa</h3>
+<p class="cond">NOT depois do primeiro auxiliar</p>
+<ul class="ex">
+<li><span class="r1">The tickets</span> <span class="r4">weren't</span> <span class="r2">sold</span>.</li>
+<li><span class="r1">The email</span> <span class="r4">hasn't been</span> <span class="r2">sent</span> yet.</li>
+<li><span class="r1">It</span> <span class="r4">won't be</span> <span class="r2">finished</span> on time.</li>
+<li><span class="r1">This door</span> <span class="r4">must not be</span> <span class="r2">opened</span>.</li>
+</ul>
+
+<h3>Pergunta</h3>
+<p class="cond">O primeiro auxiliar vai antes do sujeito</p>
+<ul class="ex">
+<li><span class="r4">Was</span> <span class="r1">the house</span> <span class="r2">sold</span>?<ul class="ex"><li>Yes, it was.</li><li>No, it wasn't.</li></ul></li>
+<li><span class="r4">Has</span> <span class="r1">the problem</span> <span class="r4">been</span> <span class="r2">fixed</span>?<ul class="ex"><li>Yes, it has.</li></ul></li>
+</ul>
+<p class="cond">Com palavra interrogativa</p>
+<ul class="ex">
+<li>When <span class="r4">was</span> <span class="r1">the telephone</span> <span class="r2">invented</span>?</li>
+<li>Where <span class="r4">were</span> <span class="r1">you</span> <span class="r2">born</span>?</li>
+<li>How many hours of your day <span class="r4">are</span> <span class="r2">spent</span> on the phone?</li>
+</ul>
+<p class="cond">Quem fez — BY no fim da pergunta</p>
+<ul class="ex">
+<li>Who <span class="r4">was</span> <span class="r1">it</span> <span class="r2">written</span> <span class="r3">by</span>? <span class="pt">= Foi escrito por quem?</span></li>
+<li><span class="r3">By whom</span> <span class="r4">was</span> <span class="r1">it</span> <span class="r2">written</span>? <span class="pt">— formal e raro</span></li>
+</ul>
+<p class="cond">Pergunta sobre o sujeito — sem inversão</p>
+<ul class="ex">
+<li>What <span class="r4">was</span> <span class="r2">stolen</span>?</li>
+<li>Which room <span class="r4">is being</span> <span class="r2">cleaned</span>?</li>
+</ul>
+
+<h3>BY, WITH, OF, FROM</h3>
+<p class="cond">by — quem fez</p>
+<ul class="ex">
+<li>The letter was written <span class="r3">by my grandfather</span>.</li>
+</ul>
+<p class="cond">with — o instrumento</p>
+<ul class="ex">
+<li>The letter was written with a fountain pen.</li>
+<li>The cake was decorated with strawberries.</li>
+</ul>
+<p class="cond">made of — o material que se vê; made from — o material que se transformou</p>
+<ul class="ex">
+<li>This table is made of wood.</li>
+<li>Wine is made from grapes.</li>
+<li>It's made in Brazil. <span class="pt">— o lugar</span></li>
+</ul>
+<p class="cond">Sem BY — quando quem fez não acrescenta nada</p>
+<ul class="ex">
+<li>He was arrested. <span class="pt">— <s>by the police</s> é redundante</span></li>
+<li>English is spoken here. <span class="pt">— <s>by people</s> não informa nada</span></li>
+</ul>
+<p>Na maioria das passivas, o <b>by</b> não aparece. Use-o quando quem fez é informação nova ou importante.</p>
+
+<h3>Verbos com dois objetos</h3>
+<p>Com <b>give, send, show, tell, offer, teach, lend, pay, promise, award</b>, a passiva pode começar pela pessoa ou pela coisa.</p>
+<p class="cond">Pela pessoa — o mais natural</p>
+<ul class="ex">
+<li>They gave me a gift.<ul class="ex"><li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">given</span> a gift.</li></ul></li>
+<li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">offered</span> a job in Lisbon.</li>
+<li><span class="r1">We</span> <span class="r4">were</span> <span class="r2">told</span> to wait.</li>
+</ul>
+<p class="cond">Pela coisa — com TO antes da pessoa</p>
+<ul class="ex">
+<li><span class="r1">A gift</span> <span class="r4">was</span> <span class="r2">given</span> to me.</li>
+<li><span class="r1">The prize</span> <span class="r4">was</span> <span class="r2">awarded</span> to a young scientist.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>explain, describe, suggest, say, announce, introduce</b> só aceitam a coisa como sujeito.<ul class="ex"><li><span class="r1">The rules</span> <span class="r4">were</span> <span class="r2">explained</span> to me. <span class="pt">— <s>I was explained the rules.</s></span></li><li><span class="r1">It</span> <span class="r4">was</span> <span class="r2">suggested</span> to us that we wait. <span class="pt">— <s>We were suggested…</s></span></li></ul></li>
+</ol>
+
+<h3>Objeto + complemento</h3>
+<p class="cond">elect, name, call, consider, appoint, make + nome ou adjetivo</p>
+<ul class="ex">
+<li>They elected her president.<ul class="ex"><li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">elected</span> president.</li></ul></li>
+<li><span class="r1">He</span> <span class="r4">is</span> <span class="r2">called</span> Beto by his friends.</li>
+<li><span class="r1">She</span> <span class="r4">is</span> <span class="r2">considered</span> the best surgeon in the city.</li>
+</ul>
+
+<h3>Verbos sem passiva</h3>
+<p class="cond">Verbos sem objeto — happen, occur, take place, arrive, die, seem, appear, exist, disappear</p>
+<ul class="ex">
+<li>The accident <span class="r2">happened</span> at night. <span class="pt">— <s>was happened</s></span></li>
+<li>The meeting <span class="r2">took place</span> in Recife. <span class="pt">— <s>was taken place</s></span></li>
+<li>He <span class="r2">died</span> in 1908. <span class="pt">— <s>was died</s></span></li>
+</ul>
+<p class="cond">Alguns verbos de estado — have (posse), fit, suit, lack, resemble, cost, weigh</p>
+<ul class="ex">
+<li>I have two cars. <span class="pt">— <s>Two cars are had by me.</s></span></li>
+<li>This shirt doesn't fit me. <span class="pt">— <s>I am not fitted by this shirt.</s></span></li>
+</ul>
+<p class="cond">Born — passiva, sempre no passado para falar do nascimento</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">born</span> in 1995. <span class="pt">— <s>I born</s>, <s>I am born</s></span></li>
+<li><span class="r1">Hundreds of thousands of babies</span> <span class="r4">are</span> <span class="r2">born</span> every day. <span class="pt">— presente para fatos gerais</span></li>
+</ul>
+
+<h3>Phrasal verbs e verbos com preposição</h3>
+<p class="cond">A partícula ou a preposição fica junto do verbo</p>
+<ul class="ex">
+<li>They called off the meeting.<ul class="ex"><li><span class="r1">The meeting</span> <span class="r4">was</span> <span class="r2">called off</span>.</li></ul></li>
+<li><span class="r1">The kids</span> <span class="r4">are</span> <span class="r2">looked after</span> <span class="r3">by their grandma</span>.</li>
+<li><span class="r1">The problem</span> <span class="r4">is being</span> <span class="r2">dealt with</span>.</li>
+<li><span class="r1">He</span> <span class="r4">was</span> <span class="r2">laughed at</span>. <span class="pt">= Riram dele.</span></li>
+<li><span class="r1">This bed</span> <span class="r4">has been</span> <span class="r2">slept in</span>. <span class="pt">= Alguém dormiu nesta cama.</span></li>
+</ul>
+
+<h3>Passiva com TO e -⁠ING</h3>
+<p class="cond">to be + particípio — depois de want, need, hope, expect, would like</p>
+<ul class="ex">
+<li>She wants <span class="r4">to be</span> <span class="r2">promoted</span>.</li>
+<li>This report needs <span class="r4">to be</span> <span class="r2">checked</span>.</li>
+</ul>
+<p class="cond">being + particípio — depois de like, hate, avoid, enjoy, remember e de preposição</p>
+<ul class="ex">
+<li>I don't like <span class="r4">being</span> <span class="r2">told</span> what to do.</li>
+<li>He left without <span class="r4">being</span> <span class="r2">seen</span>.</li>
+</ul>
+<p class="cond">Passado — to have been / having been + particípio</p>
+<ul class="ex">
+<li>He is said <span class="r4">to have been</span> <span class="r2">born</span> in Paraty.</li>
+<li><span class="r4">Having been</span> <span class="r2">warned</span>, we took an umbrella.</li>
+</ul>
+<p class="cond">need + -⁠ING — sentido passivo, sem be</p>
+<ul class="ex">
+<li>The car needs washing. <span class="pt">= The car needs to be washed.</span></li>
+</ul>
+
+<h3>Make, see, hear: o TO aparece na passiva</h3>
+<p class="cond">Na ativa, sem TO; na passiva, com TO</p>
+<ul class="ex">
+<li>They made him wait.<ul class="ex"><li><span class="r1">He</span> <span class="r4">was</span> <span class="r2">made</span> to wait.</li></ul></li>
+<li>Someone saw her leave.<ul class="ex"><li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">seen</span> to leave. <span class="pt">— formal</span></li></ul></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>let + verbo</b> não tem passiva: use <b>be allowed to</b>.<ul class="ex"><li>They let me leave. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">was</span> <span class="r2">allowed</span> to leave. <span class="pt">— <s>I was let leave</s></span></li></ul></li>
+<li><span class="tag">Exceção</span> Os phrasal verbs com <b>let</b> têm passiva normal.<ul class="ex"><li><span class="r1">He</span> <span class="r4">was</span> <span class="r2">let off</span> with a warning. <span class="pt">= Ele foi liberado só com uma advertência.</span></li><li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">let go</span>. <span class="pt">= Ela foi demitida.</span></li></ul></li>
+</ol>
+
+<h3>Dizem que…: It is said that</h3>
+<p class="cond">it + be + said / believed / thought / known / expected / reported / considered + that</p>
+<ul class="ex">
+<li>It <span class="r4">is</span> <span class="r2">said</span> that the restaurant is expensive.</li>
+<li>It <span class="r4">is</span> <span class="r2">believed</span> that the ship sank in 1715.</li>
+<li>It <span class="r4">is</span> <span class="r2">expected</span> that prices will rise.</li>
+</ul>
+<p class="cond">sujeito + be + said + to + verbo — a mesma ideia, mais natural</p>
+<ul class="ex">
+<li><span class="r1">The restaurant</span> <span class="r4">is</span> <span class="r2">said</span> to be expensive.</li>
+<li><span class="r1">The man</span> who <span class="r4">was</span> <span class="r2">thought</span> to be dead showed up again.</li>
+</ul>
+<p class="cond">to have + particípio — para o passado</p>
+<ul class="ex">
+<li><span class="r1">The ship</span> <span class="r4">is</span> <span class="r2">believed</span> to have sunk in 1715.</li>
+</ul>
+<p class="cond">be rumored to, be supposed to — boatos e expectativas</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">is</span> <span class="r2">rumored</span> to be leaving the band. <span class="pt">britânico: rumoured</span></li>
+</ul>
+<p>Para <i>be supposed to</i>, veja a lição Be Supposed To (B1).</p>
+
+<h3>Passiva ou adjetivo?</h3>
+<p class="cond">O mesmo particípio pode ser ação ou estado</p>
+<ul class="ex">
+<li>The store <span class="r4">was</span> <span class="r2">closed</span> at 6 p.m. by the manager. <span class="pt">— ação: foi fechada</span></li>
+<li>The store was closed when we got there. <span class="pt">— estado: estava fechada</span></li>
+</ul>
+<p>Para deixar claro que é um evento, a fala usa <b>get</b>: <i>The store got closed down.</i> Veja a lição The Get Passive (B2).</p>
+
+<h3>Passiva × causativo</h3>
+<ul class="ex">
+<li><span class="r1">My hair</span> <span class="r4">was</span> <span class="r2">cut</span>. <span class="pt">— o foco é no cabelo</span></li>
+<li>I had my hair cut. <span class="pt">— mandei cortar (no cabeleireiro)</span></li>
+</ul>
+<p>Veja a lição Causative: Have / Get Something Done (B2).</p>
+
+<h3>O nosso "se" e o sujeito indeterminado</h3>
+<p>O português faz muita passiva com <i>se</i> ou com "eles" indeterminado. Em inglês, use a passiva com BE ou um sujeito genérico (<i>you, they, people</i>).</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>Aqui se fala inglês.</td><td>English <span class="r4">is</span> <span class="r2">spoken</span> here.</td></tr>
+<tr><td>Vende-se esta casa.</td><td>This house is for sale.</td></tr>
+<tr><td>Aluga-se apartamento.</td><td>Apartment for rent.<br><span class="pt">britânico: Flat to let</span></td></tr>
+<tr><td>Precisa-se de vendedor.</td><td>Salesperson wanted.</td></tr>
+<tr><td>Roubaram o meu carro.</td><td>My car <span class="r4">was</span> <span class="r2">stolen</span>.</td></tr>
+<tr><td>Fui assaltado.</td><td>I <span class="r4">was</span> <span class="r2">robbed</span>. / I got mugged.</td></tr>
+<tr><td>Como se escreve isso?</td><td>How do you spell that?<br>How <span class="r4">is</span> that <span class="r2">spelled</span>?</td></tr>
+<tr><td>Dizem que ele é rico.</td><td>People say he's rich.<br>He <span class="r4">is</span> <span class="r2">said</span> to be rich.</td></tr>
+<tr><td>É proibido fumar.</td><td>Smoking <span class="r4">is</span> not <span class="r2">allowed</span>.</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em manchetes, placas, legendas e na fala regional. São reais: entenda, mas não use em textos formais.</p>
+<p class="cond">Manchetes, placas e legendas — sem o BE</p>
+<ul class="ex">
+<li>Bridge <span class="r2">closed</span> after storm. <span class="pt">— The bridge has been closed…</span></li>
+<li>Dogs not <span class="r2">allowed</span>. <span class="pt">— Dogs are not allowed.</span></li>
+<li>Photo <span class="r2">taken</span> in 1890. <span class="pt">— The photo was taken…</span></li>
+</ul>
+<p class="cond">need + particípio — Pittsburgh, centro-oeste americano, Escócia</p>
+<ul class="ex">
+<li>The car needs <span class="r2">washed</span>. <span class="pt">— padrão: needs washing / needs to be washed</span></li>
+</ul>
+<p class="cond">was sat, was stood — fala britânica, no sentido de "estava sentado/em pé"</p>
+<ul class="ex">
+<li>I was sat at the back. <span class="pt">— padrão: I was sitting at the back.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>O BE nunca sai.</b><br>✓ The house was built in 1900.<br><span class="no">✗ <s>The house built in 1900.</s> — diz que a casa construiu algo</span></li>
+<li><b>Use o particípio, não o passado.</b><br>✓ The letter was written.<br><span class="no">✗ <s>The letter was wrote.</s></span></li>
+<li><b>Happen, occur, die, arrive não têm passiva.</b><br>✓ What happened?<br><span class="no">✗ <s>What was happened?</s></span></li>
+<li><b>"Nasci" é passiva com was.</b><br>✓ I was born in Recife.<br><span class="no">✗ <s>I born in Recife.</s> <s>I am born in Recife.</s></span></li>
+<li><b>A pessoa é robbed; a coisa é stolen.</b><br>✓ I was robbed. My wallet was stolen.<br><span class="no">✗ <s>My wallet was robbed.</s> <s>I was stolen.</s></span></li>
+<li><b>Explain e suggest começam pela coisa.</b><br>✓ It was explained to me.<br><span class="no">✗ <s>I was explained.</s></span></li>
+<li><b>"Cortei o cabelo" no salão é causativo.</b><br>✓ I had my hair cut. I got my hair cut.<br><span class="no">✗ <s>I cut my hair.</s> — você mesmo cortou</span></li>
+<li><b>Na passiva, make e see pedem TO.</b><br>✓ He was made to wait.<br><span class="no">✗ <s>He was made wait.</s></span></li>
+<li><b>A preposição não sai.</b><br>✓ The kids are looked after.<br><span class="no">✗ <s>The kids are looked.</s></span></li>
+<li><b>Tempo contínuo: being.</b><br>✓ The road is being repaired.<br><span class="no">✗ <s>The road is repairing.</s> <s>The road is been repaired.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>The passive voice</h2>
-    <ul>
-      <li><b>Active</b>: the subject does the action — Gustave Eiffel's company built the tower.</li>
-      <li><b>Passive</b>: the focus is on what receives the action — The tower <b>was built</b> in 1889.</li>
-    </ul>
-    <h3>Structure</h3>
-    <p><b>object + BE + past participle (+ by the doer)</b>. BE carries the tense; the participle doesn't change.</p>
-    <table>
-      <tr><th>Tense</th><th>Passive</th></tr>
-      <tr><td>Present Simple</td><td>Coffee <b>is grown</b> in Minas Gerais.</td></tr>
-      <tr><td>Present Continuous</td><td>The road <b>is being repaired</b>.</td></tr>
-      <tr><td>Past Simple</td><td>The telephone <b>was invented</b> in 1876.</td></tr>
-      <tr><td>Past Continuous</td><td>The bridge <b>was being built</b> in 1880.</td></tr>
-      <tr><td>Present Perfect</td><td>The tickets <b>have been sold</b>.</td></tr>
-      <tr><td>Past Perfect</td><td>The cake <b>had been eaten</b> before I arrived.</td></tr>
-      <tr><td>Future</td><td>A new station <b>will be opened</b>.</td></tr>
-      <tr><td>Modals</td><td>This <b>must be done</b> today.</td></tr>
-    </table>
-    <h3>When to use it</h3>
-    <ul>
-      <li>The doer is unknown or obvious: My car was stolen.<br>He was arrested.</li>
-      <li>The result matters more: The bridge was opened in 1883.</li>
-      <li>In science, news and technical writing.</li>
-    </ul>
-    <h3>Important details</h3>
-    <ul>
-      <li><b>by</b> = the doer<br><b>with</b> = the instrument: written by my grandfather, with a pen</li>
-      <li>Two objects: They gave me a gift → <b>I was given</b> a gift (more natural).</li>
-      <li>No passive: <b>happen, arrive, die, seem</b>. What happened? (<s>was happened</s>)</li>
-      <li><b>I was born</b> is passive: that's why it takes <i>was</i>.</li>
-      <li>Phrasal verbs keep the particle: The meeting was called off.</li>
-      <li>General opinions: <b>It is said that</b>…<br>He <b>is said to be</b> rich.</li>
-    </ul>
-    <h3>Careful: Portuguese "se"</h3>
-    <p>Portuguese often makes passives with <i>se</i> or an unstated subject. In English, use the passive with BE, or a general subject (<i>you, they, people</i>):</p>
-    <table>
-      <tr><th>Portuguese</th><th>English</th></tr>
-      <tr><td>Aqui se fala inglês.</td><td>English <b>is spoken</b> here.</td></tr>
-      <tr><td>Vende-se esta casa.</td><td>This house <b>is for sale</b>.</td></tr>
-      <tr><td>Roubaram o meu carro.</td><td>My car <b>was stolen</b>.</td></tr>
-      <tr><td>Como se escreve isso?</td><td>How <b>do you spell</b> that? / How <b>is</b> that <b>spelled</b>?</td></tr>
-      <tr><td>Dizem que ele é rico.</td><td><b>People say</b> he's rich. / He <b>is said</b> to be rich.</td></tr>
-    </table>
-    <ul>
-      <li><b>Never drop BE</b>: The house <b>was built</b> in 1900. (<s>The house built in 1900</s>, which says the house built something)</li>
-      <li><b>Use the participle</b>: The letter was <b>written</b>. (<s>was wrote</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>The Passive Voice</h2>
+<p class="gist">The focus moves from who does the action to what receives it.<br>The tower was built in 1889.</p>
+<div class="legend"><span class="r1">receiver of the action</span><span class="r4">be</span><span class="r2">past participle</span><span class="r3">by + doer</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">be</span><i>+</i><span class="r2">past participle</span><i>+</i><span class="r3">(by + agent)</span></div>
+
+<h3>Active vs. passive</h3>
+<p class="cond">The object of the active becomes the subject of the passive</p>
+<ul class="ex">
+<li>Gustave Eiffel's company built <span class="r1">the tower</span>. <span class="pt">— active</span><ul class="ex"><li><span class="r1">The tower</span> <span class="r4">was</span> <span class="r2">built</span> <span class="r3">by Gustave Eiffel's company</span>. <span class="pt">— passive</span></li></ul></li>
+<li>Machado de Assis wrote <span class="r1">Dom Casmurro</span>.<ul class="ex"><li><span class="r1">Dom Casmurro</span> <span class="r4">was</span> <span class="r2">written</span> <span class="r3">by Machado de Assis</span>.</li></ul></li>
+</ul>
+<p><b>Be</b> carries the tense and agrees with the new subject. The past participle never changes.</p>
+<ul class="ex">
+<li><span class="r1">The window</span> <span class="r4">was</span> <span class="r2">broken</span>.</li>
+<li><span class="r1">The windows</span> <span class="r4">were</span> <span class="r2">broken</span>.</li>
+</ul>
+
+<h3>When to use it</h3>
+<p class="cond">We don't know who did it</p>
+<ul class="ex">
+<li><span class="r1">My car</span> <span class="r4">was</span> <span class="r2">stolen</span>. <span class="pt">= Roubaram o meu carro.</span></li>
+</ul>
+<p class="cond">It's obvious who did it</p>
+<ul class="ex">
+<li><span class="r1">The thief</span> <span class="r4">was</span> <span class="r2">arrested</span>. <span class="pt">— by the police, of course</span></li>
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">promoted</span>. <span class="pt">— by the company</span></li>
+</ul>
+<p class="cond">The result matters more than who did it</p>
+<ul class="ex">
+<li><span class="r1">The Brooklyn Bridge</span> <span class="r4">was</span> <span class="r2">opened</span> in 1883.</li>
+<li><span class="r1">Coffee</span> <span class="r4">is</span> <span class="r2">grown</span> in Minas Gerais.</li>
+</ul>
+<p class="cond">Science, news, manuals and technical writing</p>
+<ul class="ex">
+<li><span class="r1">The samples</span> <span class="r4">were</span> <span class="r2">heated</span> to 100 °C.</li>
+<li><span class="r1">Passengers</span> <span class="r4">are</span> <span class="r2">requested</span> to remain seated.</li>
+</ul>
+<p class="cond">To avoid naming who is to blame</p>
+<ul class="ex">
+<li><span class="r1">Mistakes</span> <span class="r4">were</span> <span class="r2">made</span>. <span class="pt">— without saying by whom</span></li>
+</ul>
+<p class="cond">To keep talking about the same topic</p>
+<ul class="ex">
+<li>I love this song. <span class="r1">It</span> <span class="r4">was</span> <span class="r2">written</span> <span class="r3">by a 17-year-old</span>.</li>
+</ul>
+<p>New information tends to go at the end of the sentence. That's why a passive with <b>by</b> highlights who did it.</p>
+
+<h3>In every tense</h3>
+<table>
+<tr><th>Tense</th><th>Passive</th></tr>
+<tr><td>Present Simple</td><td>English <span class="r4">is</span> <span class="r2">spoken</span> here.</td></tr>
+<tr><td>Present Continuous</td><td>The road <span class="r4">is being</span> <span class="r2">repaired</span>.</td></tr>
+<tr><td>Past Simple</td><td>The telephone <span class="r4">was</span> <span class="r2">patented</span> in 1876.</td></tr>
+<tr><td>Past Continuous</td><td>The bridge <span class="r4">was being</span> <span class="r2">built</span> in 1880.</td></tr>
+<tr><td>Present Perfect</td><td>The tickets <span class="r4">have been</span> <span class="r2">sold</span>.</td></tr>
+<tr><td>Past Perfect</td><td>The cake <span class="r4">had been</span> <span class="r2">eaten</span> before I arrived.</td></tr>
+<tr><td>Will</td><td>A new station <span class="r4">will be</span> <span class="r2">opened</span>.</td></tr>
+<tr><td>Going to</td><td>A hospital <span class="r4">is going to be</span> <span class="r2">built</span>.</td></tr>
+<tr><td>Future Perfect</td><td>The work <span class="r4">will have been</span> <span class="r2">finished</span> by May.</td></tr>
+<tr><td>Would</td><td>Many cars <span class="r4">would be</span> <span class="r2">bought</span>.</td></tr>
+<tr><td>Modals</td><td>This <span class="r4">must be</span> <span class="r2">done</span> today.<br>The stars <span class="r4">can be</span> <span class="r2">seen</span> from here.</td></tr>
+<tr><td>Modal + perfect</td><td>It <span class="r4">should have been</span> <span class="r2">done</span> yesterday.</td></tr>
+</table>
+<p>Continuous tenses add <b>being</b>: <i>is being repaired</i>. The perfect continuous (<i>has been being built</i>) and the future continuous (<i>will be being built</i>) exist, but they sound heavy and are rare. Prefer: <i>It has been under construction for two years.</i></p>
+
+<h3>The past participle</h3>
+<p class="cond">Regular verbs — end in -⁠ED</p>
+<ul class="ex">
+<li>open <span class="ar">→</span> <span class="r2">opened</span></li>
+<li>invent <span class="ar">→</span> <span class="r2">invented</span></li>
+<li>stud<s>y</s> <span class="ar">→</span> <span class="r2">studied</span></li>
+</ul>
+<p class="cond">Irregular verbs — the third column of the table</p>
+<table>
+<tr><td>build <span class="ar">→</span> built</td><td>make <span class="ar">→</span> made</td></tr>
+<tr><td>write <span class="ar">→</span> written</td><td>take <span class="ar">→</span> taken</td></tr>
+<tr><td>give <span class="ar">→</span> given</td><td>steal <span class="ar">→</span> stolen</td></tr>
+<tr><td>sell <span class="ar">→</span> sold</td><td>know <span class="ar">→</span> known</td></tr>
+<tr><td>speak <span class="ar">→</span> spoken</td><td>bear <span class="ar">→</span> born</td></tr>
+</table>
+
+<h3>Negative</h3>
+<p class="cond">NOT after the first auxiliary</p>
+<ul class="ex">
+<li><span class="r1">The tickets</span> <span class="r4">weren't</span> <span class="r2">sold</span>.</li>
+<li><span class="r1">The email</span> <span class="r4">hasn't been</span> <span class="r2">sent</span> yet.</li>
+<li><span class="r1">It</span> <span class="r4">won't be</span> <span class="r2">finished</span> on time.</li>
+<li><span class="r1">This door</span> <span class="r4">must not be</span> <span class="r2">opened</span>.</li>
+</ul>
+
+<h3>Questions</h3>
+<p class="cond">The first auxiliary goes before the subject</p>
+<ul class="ex">
+<li><span class="r4">Was</span> <span class="r1">the house</span> <span class="r2">sold</span>?<ul class="ex"><li>Yes, it was.</li><li>No, it wasn't.</li></ul></li>
+<li><span class="r4">Has</span> <span class="r1">the problem</span> <span class="r4">been</span> <span class="r2">fixed</span>?<ul class="ex"><li>Yes, it has.</li></ul></li>
+</ul>
+<p class="cond">With a question word</p>
+<ul class="ex">
+<li>When <span class="r4">was</span> <span class="r1">the telephone</span> <span class="r2">invented</span>?</li>
+<li>Where <span class="r4">were</span> <span class="r1">you</span> <span class="r2">born</span>?</li>
+<li>How many hours of your day <span class="r4">are</span> <span class="r2">spent</span> on the phone?</li>
+</ul>
+<p class="cond">Who did it — BY at the end of the question</p>
+<ul class="ex">
+<li>Who <span class="r4">was</span> <span class="r1">it</span> <span class="r2">written</span> <span class="r3">by</span>?</li>
+<li><span class="r3">By whom</span> <span class="r4">was</span> <span class="r1">it</span> <span class="r2">written</span>? <span class="pt">— formal and rare</span></li>
+</ul>
+<p class="cond">Questions about the subject — no inversion</p>
+<ul class="ex">
+<li>What <span class="r4">was</span> <span class="r2">stolen</span>?</li>
+<li>Which room <span class="r4">is being</span> <span class="r2">cleaned</span>?</li>
+</ul>
+
+<h3>BY, WITH, OF, FROM</h3>
+<p class="cond">by — who did it</p>
+<ul class="ex">
+<li>The letter was written <span class="r3">by my grandfather</span>.</li>
+</ul>
+<p class="cond">with — the tool</p>
+<ul class="ex">
+<li>The letter was written with a fountain pen.</li>
+<li>The cake was decorated with strawberries.</li>
+</ul>
+<p class="cond">made of — material you can still see; made from — material that was transformed</p>
+<ul class="ex">
+<li>This table is made of wood.</li>
+<li>Wine is made from grapes.</li>
+<li>It's made in Brazil. <span class="pt">— the place</span></li>
+</ul>
+<p class="cond">No BY — when the doer adds nothing</p>
+<ul class="ex">
+<li>He was arrested. <span class="pt">— <s>by the police</s> is redundant</span></li>
+<li>English is spoken here. <span class="pt">— <s>by people</s> says nothing</span></li>
+</ul>
+<p>Most passives have no <b>by</b>. Use it when the doer is new or important information.</p>
+
+<h3>Verbs with two objects</h3>
+<p>With <b>give, send, show, tell, offer, teach, lend, pay, promise, award</b>, the passive can start with the person or with the thing.</p>
+<p class="cond">With the person — the most natural</p>
+<ul class="ex">
+<li>They gave me a gift.<ul class="ex"><li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">given</span> a gift.</li></ul></li>
+<li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">offered</span> a job in Lisbon.</li>
+<li><span class="r1">We</span> <span class="r4">were</span> <span class="r2">told</span> to wait.</li>
+</ul>
+<p class="cond">With the thing — TO before the person</p>
+<ul class="ex">
+<li><span class="r1">A gift</span> <span class="r4">was</span> <span class="r2">given</span> to me.</li>
+<li><span class="r1">The prize</span> <span class="r4">was</span> <span class="r2">awarded</span> to a young scientist.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>explain, describe, suggest, say, announce, introduce</b> only take the thing as subject.<ul class="ex"><li><span class="r1">The rules</span> <span class="r4">were</span> <span class="r2">explained</span> to me. <span class="pt">— <s>I was explained the rules.</s></span></li><li><span class="r1">It</span> <span class="r4">was</span> <span class="r2">suggested</span> to us that we wait. <span class="pt">— <s>We were suggested…</s></span></li></ul></li>
+</ol>
+
+<h3>Object + complement</h3>
+<p class="cond">elect, name, call, consider, appoint, make + noun or adjective</p>
+<ul class="ex">
+<li>They elected her president.<ul class="ex"><li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">elected</span> president.</li></ul></li>
+<li><span class="r1">He</span> <span class="r4">is</span> <span class="r2">called</span> Beto by his friends.</li>
+<li><span class="r1">She</span> <span class="r4">is</span> <span class="r2">considered</span> the best surgeon in the city.</li>
+</ul>
+
+<h3>Verbs with no passive</h3>
+<p class="cond">Verbs without an object — happen, occur, take place, arrive, die, seem, appear, exist, disappear</p>
+<ul class="ex">
+<li>The accident <span class="r2">happened</span> at night. <span class="pt">— <s>was happened</s></span></li>
+<li>The meeting <span class="r2">took place</span> in Recife. <span class="pt">— <s>was taken place</s></span></li>
+<li>He <span class="r2">died</span> in 1908. <span class="pt">— <s>was died</s></span></li>
+</ul>
+<p class="cond">Some state verbs — have (possession), fit, suit, lack, resemble, cost, weigh</p>
+<ul class="ex">
+<li>I have two cars. <span class="pt">— <s>Two cars are had by me.</s></span></li>
+<li>This shirt doesn't fit me. <span class="pt">— <s>I am not fitted by this shirt.</s></span></li>
+</ul>
+<p class="cond">Born — a passive, always in the past for someone's birth</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was</span> <span class="r2">born</span> in 1995. <span class="pt">— <s>I born</s>, <s>I am born</s></span></li>
+<li><span class="r1">Hundreds of thousands of babies</span> <span class="r4">are</span> <span class="r2">born</span> every day. <span class="pt">— present for general facts</span></li>
+</ul>
+
+<h3>Phrasal verbs and verbs with prepositions</h3>
+<p class="cond">The particle or preposition stays with the verb</p>
+<ul class="ex">
+<li>They called off the meeting.<ul class="ex"><li><span class="r1">The meeting</span> <span class="r4">was</span> <span class="r2">called off</span>.</li></ul></li>
+<li><span class="r1">The kids</span> <span class="r4">are</span> <span class="r2">looked after</span> <span class="r3">by their grandma</span>.</li>
+<li><span class="r1">The problem</span> <span class="r4">is being</span> <span class="r2">dealt with</span>.</li>
+<li><span class="r1">He</span> <span class="r4">was</span> <span class="r2">laughed at</span>. <span class="pt">= Riram dele.</span></li>
+<li><span class="r1">This bed</span> <span class="r4">has been</span> <span class="r2">slept in</span>. <span class="pt">— someone slept in this bed</span></li>
+</ul>
+
+<h3>Passive with TO and -⁠ING</h3>
+<p class="cond">to be + participle — after want, need, hope, expect, would like</p>
+<ul class="ex">
+<li>She wants <span class="r4">to be</span> <span class="r2">promoted</span>.</li>
+<li>This report needs <span class="r4">to be</span> <span class="r2">checked</span>.</li>
+</ul>
+<p class="cond">being + participle — after like, hate, avoid, enjoy, remember and after a preposition</p>
+<ul class="ex">
+<li>I don't like <span class="r4">being</span> <span class="r2">told</span> what to do.</li>
+<li>He left without <span class="r4">being</span> <span class="r2">seen</span>.</li>
+</ul>
+<p class="cond">Past — to have been / having been + participle</p>
+<ul class="ex">
+<li>He is said <span class="r4">to have been</span> <span class="r2">born</span> in Paraty.</li>
+<li><span class="r4">Having been</span> <span class="r2">warned</span>, we took an umbrella.</li>
+</ul>
+<p class="cond">need + -⁠ING — passive meaning, no be</p>
+<ul class="ex">
+<li>The car needs washing. <span class="pt">= The car needs to be washed.</span></li>
+</ul>
+
+<h3>Make, see, hear: TO appears in the passive</h3>
+<p class="cond">No TO in the active; TO in the passive</p>
+<ul class="ex">
+<li>They made him wait.<ul class="ex"><li><span class="r1">He</span> <span class="r4">was</span> <span class="r2">made</span> to wait.</li></ul></li>
+<li>Someone saw her leave.<ul class="ex"><li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">seen</span> to leave. <span class="pt">— formal</span></li></ul></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>let + verb</b> has no passive: use <b>be allowed to</b>.<ul class="ex"><li>They let me leave. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">was</span> <span class="r2">allowed</span> to leave. <span class="pt">— <s>I was let leave</s></span></li></ul></li>
+<li><span class="tag">Exception</span> Phrasal verbs with <b>let</b> have a normal passive.<ul class="ex"><li><span class="r1">He</span> <span class="r4">was</span> <span class="r2">let off</span> with a warning.</li><li><span class="r1">She</span> <span class="r4">was</span> <span class="r2">let go</span>. <span class="pt">= She was fired.</span></li></ul></li>
+</ol>
+
+<h3>People say…: It is said that</h3>
+<p class="cond">it + be + said / believed / thought / known / expected / reported / considered + that</p>
+<ul class="ex">
+<li>It <span class="r4">is</span> <span class="r2">said</span> that the restaurant is expensive.</li>
+<li>It <span class="r4">is</span> <span class="r2">believed</span> that the ship sank in 1715.</li>
+<li>It <span class="r4">is</span> <span class="r2">expected</span> that prices will rise.</li>
+</ul>
+<p class="cond">subject + be + said + to + verb — same idea, more natural</p>
+<ul class="ex">
+<li><span class="r1">The restaurant</span> <span class="r4">is</span> <span class="r2">said</span> to be expensive.</li>
+<li><span class="r1">The man</span> who <span class="r4">was</span> <span class="r2">thought</span> to be dead showed up again.</li>
+</ul>
+<p class="cond">to have + participle — for the past</p>
+<ul class="ex">
+<li><span class="r1">The ship</span> <span class="r4">is</span> <span class="r2">believed</span> to have sunk in 1715.</li>
+</ul>
+<p class="cond">be rumored to, be supposed to — rumors and expectations</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">is</span> <span class="r2">rumored</span> to be leaving the band. <span class="pt">British: rumoured</span></li>
+</ul>
+<p>For <i>be supposed to</i>, see the lesson Be Supposed To (B1).</p>
+
+<h3>Passive or adjective?</h3>
+<p class="cond">The same participle can be an action or a state</p>
+<ul class="ex">
+<li>The store <span class="r4">was</span> <span class="r2">closed</span> at 6 p.m. by the manager. <span class="pt">— action</span></li>
+<li>The store was closed when we got there. <span class="pt">— state</span></li>
+</ul>
+<p>To make it clear it's an event, speech uses <b>get</b>: <i>The store got closed down.</i> See the lesson The Get Passive (B2).</p>
+
+<h3>Passive vs. causative</h3>
+<ul class="ex">
+<li><span class="r1">My hair</span> <span class="r4">was</span> <span class="r2">cut</span>. <span class="pt">— the focus is on the hair</span></li>
+<li>I had my hair cut. <span class="pt">— someone did it for me (at the salon)</span></li>
+</ul>
+<p>See the lesson Causative: Have / Get Something Done (B2).</p>
+
+<h3>Portuguese "se" and the unnamed "they"</h3>
+<p>Portuguese often builds passives with <i>se</i> or with an unnamed "they". In English, use the passive with BE or a general subject (<i>you, they, people</i>).</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>Aqui se fala inglês.</td><td>English <span class="r4">is</span> <span class="r2">spoken</span> here.</td></tr>
+<tr><td>Vende-se esta casa.</td><td>This house is for sale.</td></tr>
+<tr><td>Aluga-se apartamento.</td><td>Apartment for rent.<br><span class="pt">British: Flat to let</span></td></tr>
+<tr><td>Precisa-se de vendedor.</td><td>Salesperson wanted.</td></tr>
+<tr><td>Roubaram o meu carro.</td><td>My car <span class="r4">was</span> <span class="r2">stolen</span>.</td></tr>
+<tr><td>Fui assaltado.</td><td>I <span class="r4">was</span> <span class="r2">robbed</span>. / I got mugged.</td></tr>
+<tr><td>Como se escreve isso?</td><td>How do you spell that?<br>How <span class="r4">is</span> that <span class="r2">spelled</span>?</td></tr>
+<tr><td>Dizem que ele é rico.</td><td>People say he's rich.<br>He <span class="r4">is</span> <span class="r2">said</span> to be rich.</td></tr>
+<tr><td>É proibido fumar.</td><td>Smoking <span class="r4">is</span> not <span class="r2">allowed</span>.</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in headlines, signs, captions and regional speech. They're real: understand them, but don't use them in formal writing.</p>
+<p class="cond">Headlines, signs and captions — no BE</p>
+<ul class="ex">
+<li>Bridge <span class="r2">closed</span> after storm. <span class="pt">— The bridge has been closed…</span></li>
+<li>Dogs not <span class="r2">allowed</span>. <span class="pt">— Dogs are not allowed.</span></li>
+<li>Photo <span class="r2">taken</span> in 1890. <span class="pt">— The photo was taken…</span></li>
+</ul>
+<p class="cond">need + participle — Pittsburgh, the American Midwest, Scotland</p>
+<ul class="ex">
+<li>The car needs <span class="r2">washed</span>. <span class="pt">— standard: needs washing / needs to be washed</span></li>
+</ul>
+<p class="cond">was sat, was stood — British speech, meaning "was sitting / standing"</p>
+<ul class="ex">
+<li>I was sat at the back. <span class="pt">— standard: I was sitting at the back.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>BE never drops out.</b><br>✓ The house was built in 1900.<br><span class="no">✗ <s>The house built in 1900.</s> — says the house built something</span></li>
+<li><b>Use the past participle, not the past simple.</b><br>✓ The letter was written.<br><span class="no">✗ <s>The letter was wrote.</s></span></li>
+<li><b>Happen, occur, die, arrive have no passive.</b><br>✓ What happened?<br><span class="no">✗ <s>What was happened?</s></span></li>
+<li><b>"Nasci" is a passive with was.</b><br>✓ I was born in Recife.<br><span class="no">✗ <s>I born in Recife.</s> <s>I am born in Recife.</s></span></li>
+<li><b>A person is robbed; a thing is stolen.</b><br>✓ I was robbed. My wallet was stolen.<br><span class="no">✗ <s>My wallet was robbed.</s> <s>I was stolen.</s></span></li>
+<li><b>Explain and suggest start with the thing.</b><br>✓ It was explained to me.<br><span class="no">✗ <s>I was explained.</s></span></li>
+<li><b>"Cortei o cabelo" at the salon is causative.</b><br>✓ I had my hair cut. I got my hair cut.<br><span class="no">✗ <s>I cut my hair.</s> — you did it yourself</span></li>
+<li><b>In the passive, make and see take TO.</b><br>✓ He was made to wait.<br><span class="no">✗ <s>He was made wait.</s></span></li>
+<li><b>The preposition stays.</b><br>✓ The kids are looked after.<br><span class="no">✗ <s>The kids are looked.</s></span></li>
+<li><b>Continuous tenses: being.</b><br>✓ The road is being repaired.<br><span class="no">✗ <s>The road is repairing.</s> <s>The road is been repaired.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
