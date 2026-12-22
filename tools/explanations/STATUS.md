@@ -68,7 +68,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 25 | `present-perfect` — Present Perfect | A2 | feito (492a92f) | feito |
 | 25A | `s-possession-is-has` — 'S: Possession, Is or Has? | A2 | feito (512b5cc) | feito |
 | 26 | `for-since-ago` — For, Since, Ago | A2 | feito (d07aeab) | feito |
-| 28–29 | `will` — Future: Will, Going To and Present Continuous | A2 | em andamento (2026-12-22 02:03 UTC) | — |
+| 28–29 | `will` — Future: Will, Going To and Present Continuous | A2 | feito (c71ae2c) | feito |
 | 32 | `could` — Could | A2 | — | — |
 | 34 | `have-to-must` — Have To, Need, Must | A2 | — | — |
 | 35 | `modal-verbs` — Modal Verbs: Advice and Possibility | A2 | — | — |
