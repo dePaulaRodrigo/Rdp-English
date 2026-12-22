@@ -64,7 +64,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 19 | `have-got` — Have × Have Got | A2 | feito (753308f) | feito |
 | 20 | `past-simple` — Past Simple | A2 | feito (1931981) | feito |
 | 21 | `past-continuous` — Past Continuous | A2 | feito (6b83c40) | feito |
-| 22 | `used-to` — Used To | A2 | em andamento (2026-12-22 02:03 UTC) | — |
+| 22 | `used-to` — Used To | A2 | feito (23b33d6) | feito |
 | 25 | `present-perfect` — Present Perfect | A2 | em andamento (2026-12-22 02:03 UTC) | — |
 | 25A | `s-possession-is-has` — 'S: Possession, Is or Has? | A2 | em andamento (2026-12-22 02:03 UTC) | — |
 | 26 | `for-since-ago` — For, Since, Ago | A2 | em andamento (2026-12-22 02:03 UTC) | — |
