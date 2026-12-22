@@ -5,163 +5,437 @@ addLesson({
   tags:["used to","would","usually","anymore","no longer","childhood","nostalgia"],
   explanation:{
 pt:`
-    <h2>Used To</h2>
-    <p><b>Used to</b> = costumava. Para algo que você fazia ou era no passado, mas <b>não faz ou não é mais</b>.</p>
-    <ul>
-      <li>I used to play the guitar, but I don't play anymore.</li>
-      <li>My favorite subject used to be physics.</li>
-      <li>People used to believe that the Sun went around the Earth.</li>
-      <li>Salvador used to be the capital of Brazil. In 1763, the capital moved to Rio.</li>
-    </ul>
-    <p class="note">Pronúncia: /ˈjuːstə/, com S, não Z, e o TO fraco.</p>
-    <h3>Negativa e pergunta</h3>
-    <p>Com DID, o USED perde o D: <b>use to</b>.</p>
-    <ul>
-      <li>I didn't use to like vegetables.</li>
-      <li>Did you use to go to school by bus?<br>Where did you use to live?</li>
-      <li>There used to be a movie theater here.<br>There didn't use to be cell phones.</li>
-    </ul>
-    <h3>Used to só existe no passado</h3>
-    <p>Para um hábito de hoje, use <b>usually</b> + Present Simple: "Costumo ir à academia de manhã." → I <b>usually</b> go to the gym in the morning. (<s>I use to go</s>)</p>
-    <h3>Not … anymore / no longer</h3>
-    <p>As duas formas significam <b>não … mais</b>: algo que era verdade e deixou de ser. Combinam naturalmente com <i>used to</i>.</p>
-    <ul>
-      <li>My father used to smoke, but he doesn't smoke <b>anymore</b>.</li>
-      <li>My father <b>no longer</b> smokes.</li>
-    </ul>
-    <p>A diferença está na forma e no registro:</p>
-    <table>
-      <tr><th></th><th>Not … anymore</th><th>No longer</th></tr>
-      <tr><td>Verbo</td><td>na negativa</td><td>na afirmativa (o NO já nega)</td></tr>
-      <tr><td>Posição</td><td>no fim da frase</td><td>antes do verbo principal; depois de BE e dos auxiliares</td></tr>
-      <tr><td>Registro</td><td>conversa do dia a dia</td><td>mais formal, comum na escrita</td></tr>
-    </table>
-    <ul>
-      <li>My grandmother doesn't drive anymore. → My grandmother <b>no longer</b> drives.</li>
-      <li>Rio isn't the capital of Brazil anymore. → Rio <b>is no longer</b> the capital of Brazil. (Brasília é a capital desde 1960.)</li>
-      <li>My brother can't play soccer anymore. → My brother <b>can no longer</b> play soccer.</li>
-      <li>They don't live here anymore. → They <b>no longer</b> live here.</li>
-    </ul>
-    <p>Para perguntar, use <b>still</b> (ainda). Na resposta, use <i>anymore</i>:</p>
-    <ul>
-      <li>Does your father <b>still</b> smoke? — No, he doesn't smoke <b>anymore</b>.</li>
-      <li>Do you <b>still</b> live in Recife? — No, I don't live there <b>anymore</b>. I moved to São Paulo last year.</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Não junte NOT e NO LONGER</b>, que seriam duas negações: My father no longer smokes. (<s>My father doesn't no longer smoke</s>)</li>
-      <li><b>"Não mais" não é "no more".</b> <i>No more</i> fala de quantidade: There's <b>no more</b> coffee. (= Acabou o café.) Para hábitos e estados, use <i>anymore</i> ou <i>no longer</i>: I don't drink coffee anymore. (<s>I don't drink coffee no more</s>, <s>I no more drink coffee</s>)</li>
-      <li><b>Anymore é uma palavra só</b> no inglês americano. <i>Any more</i>, separado, fala de quantidade: I don't want <b>any more</b> cake. (= Não quero mais bolo.)</li>
-    </ul>
-    <h3>WOULD para hábitos do passado</h3>
-    <p>Ao contar lembranças, <i>would</i> indica <b>ações que se repetiam</b> no passado. Nesse uso, ele equivale ao pretérito imperfeito do português (<i>íamos, fazia</i>), e não ao futuro do pretérito (<i>iria, faria</i>).</p>
-    <ul>
-      <li>When I was a kid, we <b>would</b> go to my grandparents' farm every July. (= íamos)</li>
-      <li>Every Sunday, my grandfather <b>would</b> make pasta for the whole family. (= fazia)</li>
-    </ul>
-    <p>O normal é começar a lembrança com <i>used to</i> e continuar com <i>would</i>, para não repetir:</p>
-    <ul>
-      <li>We <b>used to</b> spend our summers in Ubatuba. My mother <b>would</b> wake us up early, and we <b>would</b> walk to the beach before breakfast.</li>
-    </ul>
-    <p>A forma:</p>
-    <ul>
-      <li>Afirmativa: My grandfather <b>would</b> make pasta on Sundays.</li>
-      <li>Contração: <b>We'd</b> go to the beach every summer. (Na escrita, a contração aparece mais com pronomes.)</li>
-      <li>Negativa e pergunta: aqui, prefira <i>used to</i>. My grandfather <b>didn't use to</b> cook during the week. <b>Did</b> your grandfather <b>use to</b> make pasta?</li>
-    </ul>
-    <h3>Os três WOULDs mais comuns</h3>
-    <table>
-      <tr><th>Uso</th><th>Exemplo</th><th>Em português</th></tr>
-      <tr><td>Pedido educado</td><td>I <b>would like</b> a coffee, please.</td><td>gostaria</td></tr>
-      <tr><td>Hipótese (com IF, dito ou subentendido)</td><td>If I had more time, I <b>would travel</b> more.</td><td>viajaria</td></tr>
-      <tr><td>Hábito do passado</td><td>When I was a kid, I <b>would travel</b> with my uncle every summer.</td><td>viajava</td></tr>
-    </table>
-    <p>Para saber qual é, olhe o contexto: o hábito do passado sempre vem com uma referência de tempo passado (<i>when I was a kid, back then, every summer, in the 1990s</i>). Sem essa referência, <i>would</i> soa como hipótese: "We would go to the beach" sozinho entende-se como "nós iríamos à praia".</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Só para ações, não para estados</b> (ser, ter, morar, gostar, saber, acreditar): I used to have long hair (<s>I would have</s>). We used to live in Recife (<s>We would live</s>).</li>
-      <li><b>Só para o que se repetia</b>, nunca para um fato único ou com número de vezes: Last summer, we <b>went</b> to Bahia (<s>we would go</s>). We <b>visited</b> Paris three times (<s>we would visit</s>).</li>
-      <li><b>WOULDN'T no passado costuma ser recusa:</b> My son <b>wouldn't</b> eat vegetables. (= Meu filho se recusava a comer verduras.) Para dizer só que não era hábito, use <i>didn't use to</i>.</li>
-    </ul>`,
+<div class="kit">
+<h2>Used To</h2>
+<p class="gist">O "costumava": hábitos e situações do passado que não existem mais.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r2">used to / use to</span><span class="r4">did</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r2">used to</span><i>+</i><span>verbo na forma base</span><i>+</i><span>complemento</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> play the guitar, but I don't play anymore.</li>
+<li><span class="r1">My favorite subject</span> <span class="r2">used to</span> be physics.</li>
+</ul>
+<p>A forma é a mesma para todas as pessoas: <i>I used to</i>, <i>she used to</i>, <i>they used to</i>.</p>
+
+<h3>Quando usar</h3>
+<p class="cond">Hábitos do passado que acabaram</p>
+<ul class="ex">
+<li>When I was a teenager, <span class="r1">I</span> <span class="r2">used to</span> go to bed at 2 a.m.</li>
+<li><span class="r1">My father</span> <span class="r2">used to</span> smoke. <span class="pt">— hoje não fuma</span></li>
+</ul>
+<p class="cond">Estados e situações do passado — ser, ter, morar, gostar</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> have long hair.</li>
+<li><span class="r1">We</span> <span class="r2">used to</span> live in Recife.</li>
+<li><span class="r1">She</span> <span class="r2">used to</span> hate coffee. Now she drinks three cups a day.</li>
+</ul>
+<p class="cond">Mudanças no mundo — o que era verdade e deixou de ser</p>
+<ul class="ex">
+<li><span class="r1">People</span> <span class="r2">used to</span> believe that the Sun went around the Earth.</li>
+<li><span class="r1">Salvador</span> <span class="r2">used to</span> be the capital of Brazil. In 1763, the capital moved to Rio de Janeiro.</li>
+<li><span class="r1">Phones</span> <span class="r2">used to</span> have cords.</li>
+</ul>
+<p class="cond">There used to be — "havia, existia" algo que não existe mais</p>
+<ul class="ex">
+<li>There <span class="r2">used to</span> be a movie theater on this corner. Now it's a pharmacy.</li>
+<li>There <span class="r2">used to</span> be an old lady in the neighborhood who gave us sweets.</li>
+</ul>
+<p class="cond">Com always e never</p>
+<ul class="ex">
+<li><span class="r1">We</span> always <span class="r2">used to</span> eat lunch together. <span class="pt">— também: We used to always eat…</span></li>
+<li><span class="r1">He</span> never <span class="r2">used to</span> call me. <span class="pt">— negativa muito comum na fala</span></li>
+</ul>
+<p>O <i>used to</i> sozinho já diz que a situação mudou. Para deixar claro, junte <i>but now</i>, <i>not … anymore</i> ou <i>no longer</i>.</p>
+
+<h3>A pronúncia</h3>
+<table>
+<tr><th>Expressão</th><th>Pronúncia</th></tr>
+<tr><td>used to<br><span class="pt">costumava</span></td><td>/ˈjuːstə/ <span class="pt">"iústa": S, não Z; o TO fraco</span></td></tr>
+<tr><td>use to<br><span class="pt">depois de did</span></td><td>/ˈjuːstə/ <span class="pt">igual: não se ouve a diferença</span></td></tr>
+<tr><td>used<br><span class="pt">usou, usado</span></td><td>/juːzd/ <span class="pt">com Z</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> work here. <span class="pt">/ˈjuːstə/ = eu trabalhava aqui</span></li>
+<li>I used a pen. <span class="pt">/juːzd/ = usei uma caneta</span></li>
+</ul>
+
+<h3>Negativa</h3>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">didn't</span><i>+</i><span class="r2">use to</span><i>+</i><span>verbo</span></div>
+<p>Com DID, o USED perde o D, como qualquer verbo depois de DID: <i>did + work</i>, <i>did + use to</i>.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">didn't</span> <span class="r2">use to</span> like vegetables.</li>
+<li>In the past, <span class="r1">people</span> <span class="r4">didn't</span> <span class="r2">use to</span> spend so much time on the phone.</li>
+<li>There <span class="r4">didn't</span> <span class="r2">use to</span> be cell phones.</li>
+</ul>
+<p class="cond">Never used to — a negativa mais natural na fala</p>
+<ul class="ex">
+<li><span class="r1">I</span> never <span class="r2">used to</span> like vegetables.</li>
+</ul>
+<p class="cond">Used not to — britânico e formal</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used not to</span> like vegetables. <span class="pt">— raro no inglês americano</span></li>
+</ul>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r4">did</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">use to</span><i>+</i><span>verbo</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r4">Did</span> <span class="r1">you</span> <span class="r2">use to</span> go to school by bus?<ul class="ex"><li>Yes, I did.</li><li>No, I didn't.</li></ul></li>
+</ul>
+<p class="cond">Com palavra interrogativa</p>
+<ul class="ex">
+<li>Where <span class="r4">did</span> <span class="r1">you</span> <span class="r2">use to</span> live?</li>
+<li>What <span class="r4">did</span> <span class="r1">you</span> <span class="r2">use to</span> do on weekends?</li>
+</ul>
+<p class="cond">Pergunta sobre o sujeito — sem DID, com USED</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">used to</span> live here? <span class="pt">= Quem morava aqui?</span></li>
+</ul>
+<p class="cond">Pergunta negativa — confirmação</p>
+<ul class="ex">
+<li><span class="r4">Didn't</span> <span class="r1">you</span> <span class="r2">use to</span> live in Rio? <span class="pt">= Você não morava no Rio?</span></li>
+</ul>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>Jenny used to have long hair.</td></tr>
+<tr><td>Negativa</td><td>Jenny did not use to have long hair.<br>Jenny didn't use to have long hair.<br>Jenny never used to have long hair.</td></tr>
+<tr><td>Pergunta</td><td>Did Jenny use to have long hair?</td></tr>
+<tr><td>Pergunta negativa</td><td>Didn't Jenny use to have long hair?</td></tr>
+</table>
+
+<h3>Só existe no passado</h3>
+<p>Não há <i>use to</i> no presente nem no futuro. Para o "costumo" de hoje, use <b>usually</b> + Present Simple.</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>Eu costumava ir à academia.</td><td>I used to go to the gym.</td></tr>
+<tr><td>Eu costumo ir à academia.</td><td>I usually go to the gym.<br><span class="pt"><s>I use to go to the gym.</s></span></td></tr>
+<tr><td>Ela costuma chegar cedo.</td><td>She usually arrives early.<br>She tends to arrive early.</td></tr>
+</table>
+
+<h3>Used to × Past Simple</h3>
+<p class="cond">Os dois servem para hábitos do passado</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> play soccer every day.</li>
+<li>I played soccer every day. <span class="pt">— também correto, com expressão de tempo</span></li>
+</ul>
+<p class="cond">Só o Past Simple — fato único, número de vezes, duração</p>
+<ul class="ex">
+<li>Last summer, we went to Bahia. <span class="pt">— <s>we used to go</s></span></li>
+<li>We visited Paris three times. <span class="pt">— <s>we used to visit</s></span></li>
+<li>I lived in Recife for five years. <span class="pt">— <s>I used to live there for five years</s></span></li>
+</ul>
+
+<h3>Would para hábitos do passado</h3>
+<p>Ao contar lembranças, <b>would</b> indica ações que se repetiam. Equivale ao pretérito imperfeito (<i>íamos, fazia</i>), não ao futuro do pretérito (<i>iria, faria</i>).</p>
+<ul class="ex">
+<li>When I was a kid, we would go to my grandparents' farm every July. <span class="pt">= íamos</span></li>
+<li>Every Sunday, my grandfather would make pasta for the whole family. <span class="pt">= fazia</span></li>
+</ul>
+<p class="cond">O normal é começar com used to e continuar com would</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r2">used to</span> spend our summers in Ubatuba. My mother would wake us up early, and we'd walk to the beach before breakfast.</li>
+</ul>
+<p class="cond">A forma</p>
+<ul class="ex">
+<li>My grandfather would make pasta on Sundays.</li>
+<li>We'd go to the beach every summer. <span class="pt">— contração: mais comum com pronomes</span></li>
+<li><span class="r1">My grandfather</span> <span class="r4">didn't</span> <span class="r2">use to</span> cook during the week. <span class="pt">— na negativa e na pergunta, prefira used to</span></li>
+</ul>
+<p class="cond">Os três WOULDs mais comuns</p>
+<table>
+<tr><th>Uso</th><th>Exemplo</th></tr>
+<tr><td>Pedido educado</td><td>I would like a coffee, please.<br><span class="pt">gostaria</span></td></tr>
+<tr><td>Hipótese</td><td>If I had more time, I would travel more.<br><span class="pt">viajaria</span></td></tr>
+<tr><td>Hábito do passado</td><td>When I was a kid, I would travel with my uncle every summer.<br><span class="pt">viajava</span></td></tr>
+</table>
+<p>O hábito do passado vem com uma referência de tempo passado (<i>when I was a kid</i>, <i>back then</i>, <i>every summer</i>). Sem ela, <i>We would go to the beach</i> soa como hipótese: "nós iríamos à praia".</p>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>would</b> só serve para ações, não para estados. <i>I used to have long hair</i>, não <s>I would have long hair</s>.</li>
+<li><span class="tag">Exceção</span> <b>wouldn't</b> no passado costuma ser recusa.<ul class="ex"><li>My son wouldn't eat vegetables. <span class="pt">= se recusava a comer</span></li></ul></li>
+</ol>
+
+<h3>Not … anymore, no longer, still</h3>
+<p>As duas primeiras formas significam "não … mais": algo que era verdade e deixou de ser.</p>
+<table>
+<tr><th></th><th>Not … anymore</th><th>No longer</th></tr>
+<tr><td>Verbo</td><td>na negativa</td><td>na afirmativa: o NO já nega</td></tr>
+<tr><td>Posição</td><td>no fim da frase</td><td>antes do verbo principal; depois de BE e dos auxiliares</td></tr>
+<tr><td>Registro</td><td>conversa</td><td>mais formal, comum na escrita</td></tr>
+</table>
+<ul class="ex">
+<li>My grandmother doesn't drive anymore. <span class="ar">→</span> My grandmother no longer drives.</li>
+<li>Rio isn't the capital of Brazil anymore. <span class="ar">→</span> Rio is no longer the capital of Brazil. <span class="pt">— Brasília é a capital desde 1960</span></li>
+<li>My brother can't play soccer anymore. <span class="ar">→</span> My brother can no longer play soccer.</li>
+</ul>
+<p class="cond">Still — para perguntar se continua; a resposta negativa usa anymore</p>
+<ul class="ex">
+<li>Does your father still smoke?<ul class="ex"><li>No, he doesn't smoke anymore.</li></ul></li>
+<li>Do you still live in Recife?<ul class="ex"><li>No, I don't live there anymore. I moved to São Paulo last year.</li></ul></li>
+</ul>
+<p><b>Anymore</b> é uma palavra só no inglês americano. <b>Any more</b>, separado, fala de quantidade: <i>I don't want any more cake</i> = não quero mais bolo.</p>
+
+<h3>Used to × be used to × be used to + verbo</h3>
+<table>
+<tr><th>Forma</th><th>Sentido</th></tr>
+<tr><td>I used to drive.</td><td>Eu dirigia. <span class="pt">— hábito do passado</span></td></tr>
+<tr><td>I'm used to driving.<br>I got used to driving.</td><td>Estou acostumado a dirigir.<br>Eu me acostumei a dirigir.</td></tr>
+<tr><td>This app is used to send money.</td><td>Este aplicativo é usado para enviar dinheiro. <span class="pt">— passiva de use</span></td></tr>
+</table>
+<p>Acostumar-se está na lição Be Used To and Get Used To (B2). Ali, depois do TO vem substantivo ou -⁠ING.</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Formas reais de conversas, músicas e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Didn't used to — muito comum na escrita informal</p>
+<ul class="ex">
+<li>I didn't used to like it. <span class="pt">— padrão: I didn't use to like it.</span></li>
+</ul>
+<p>Na fala ninguém percebe, porque <i>use to</i> e <i>used to</i> soam iguais.</p>
+<p class="cond">Use to na afirmativa — erro de escrita pelo mesmo motivo</p>
+<ul class="ex">
+<li>I use to go there as a kid. <span class="pt">— padrão: I used to go there as a kid.</span></li>
+</ul>
+<p class="cond">Used to could — dialetal, sul dos Estados Unidos</p>
+<ul class="ex">
+<li>I used to could run fast. <span class="pt">— padrão: I used to be able to run fast.</span></li>
+</ul>
+<p class="cond">Usedn't to — britânico antigo</p>
+<ul class="ex">
+<li>She usedn't to smoke. <span class="pt">— padrão: She didn't use to smoke.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Costumo" no presente é usually.</b><br>✓ I usually go to the gym in the morning.<br><span class="no">✗ <s>I use to go to the gym in the morning.</s></span></li>
+<li><b>Depois de DID, sem D.</b><br>✓ Did you use to play sports?<br><span class="no">✗ <s>Did you used to play sports?</s></span></li>
+<li><b>Na afirmativa, com D.</b><br>✓ I used to live in Rio.<br><span class="no">✗ <s>I use to live in Rio.</s></span></li>
+<li><b>Depois de used to vem a forma base.</b><br>✓ I used to play the guitar.<br><span class="no">✗ <s>I used to playing the guitar.</s> <s>I used to played the guitar.</s></span></li>
+<li><b>"Costumava" não é "estava acostumado".</b><br>✓ I used to work at night. <span class="no">— trabalhava</span><br>✓ I'm used to working at night. <span class="no">— estou acostumado</span></li>
+<li><b>Fato único, número de vezes e duração vão no Past Simple.</b><br>✓ I lived there for five years.<br><span class="no">✗ <s>I used to live there for five years.</s></span></li>
+<li><b>Would não serve para estados.</b><br>✓ We used to live in Recife.<br><span class="no">✗ <s>We would live in Recife.</s></span></li>
+<li><b>"Não mais" não é "no more", nem NOT + NO LONGER.</b><br>✓ I don't drink coffee anymore.<br>✓ I no longer drink coffee.<br><span class="no">✗ <s>I don't drink coffee no more.</s> <s>I don't no longer drink coffee.</s></span></li>
+<li><b>Used to com S, não Z.</b><br>✓ /ˈjuːstə/<br><span class="no">✗ <s>/juːzd tuː/</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Used To</h2>
-    <p><b>Used to</b> describes something you did or were in the past, but <b>no longer do or are</b>.</p>
-    <ul>
-      <li>I used to play the guitar, but I don't play anymore.</li>
-      <li>My favorite subject used to be physics.</li>
-      <li>People used to believe that the Sun went around the Earth.</li>
-      <li>Salvador used to be the capital of Brazil. In 1763, the capital moved to Rio.</li>
-    </ul>
-    <p class="note">Pronunciation: /ˈjuːstə/, with S, not Z, and a weak TO.</p>
-    <h3>Negatives and questions</h3>
-    <p>With DID, USED loses the D: <b>use to</b>.</p>
-    <ul>
-      <li>I didn't use to like vegetables.</li>
-      <li>Did you use to go to school by bus?<br>Where did you use to live?</li>
-      <li>There used to be a movie theater here.<br>There didn't use to be cell phones.</li>
-    </ul>
-    <h3>Used to is past only</h3>
-    <p>For a present habit, use <b>usually</b> + Present Simple: I <b>usually</b> go to the gym in the morning. (<s>I use to go</s>)</p>
-    <h3>Not … anymore / no longer</h3>
-    <p>Both mean that something <b>was true and stopped</b>. They go naturally with <i>used to</i>.</p>
-    <ul>
-      <li>My father used to smoke, but he doesn't smoke <b>anymore</b>.</li>
-      <li>My father <b>no longer</b> smokes.</li>
-    </ul>
-    <p>The difference is in form and register:</p>
-    <table>
-      <tr><th></th><th>Not … anymore</th><th>No longer</th></tr>
-      <tr><td>Verb</td><td>negative</td><td>affirmative (NO already makes it negative)</td></tr>
-      <tr><td>Position</td><td>at the end of the sentence</td><td>before the main verb; after BE and auxiliaries</td></tr>
-      <tr><td>Register</td><td>everyday conversation</td><td>more formal, common in writing</td></tr>
-    </table>
-    <ul>
-      <li>My grandmother doesn't drive anymore. → My grandmother <b>no longer</b> drives.</li>
-      <li>Rio isn't the capital of Brazil anymore. → Rio <b>is no longer</b> the capital of Brazil. (Brasília has been the capital since 1960.)</li>
-      <li>My brother can't play soccer anymore. → My brother <b>can no longer</b> play soccer.</li>
-      <li>They don't live here anymore. → They <b>no longer</b> live here.</li>
-    </ul>
-    <p>To ask, use <b>still</b>. In the answer, use <i>anymore</i>:</p>
-    <ul>
-      <li>Does your father <b>still</b> smoke? — No, he doesn't smoke <b>anymore</b>.</li>
-      <li>Do you <b>still</b> live in Recife? — No, I don't live there <b>anymore</b>. I moved to São Paulo last year.</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>Don't combine NOT and NO LONGER</b>, which would be a double negative: My father no longer smokes. (<s>My father doesn't no longer smoke</s>)</li>
-      <li><b>No more is about quantity:</b> There's <b>no more</b> coffee. (= The coffee is gone.) For habits and states, use <i>anymore</i> or <i>no longer</i>: I don't drink coffee anymore. (<s>I don't drink coffee no more</s>, <s>I no more drink coffee</s>)</li>
-      <li><b>Anymore is one word</b> in American English. <i>Any more</i>, as two words, is about quantity: I don't want <b>any more</b> cake.</li>
-    </ul>
-    <h3>WOULD for past habits</h3>
-    <p>When telling memories, <i>would</i> shows <b>actions that happened again and again</b> in the past.</p>
-    <ul>
-      <li>When I was a kid, we <b>would</b> go to my grandparents' farm every July.</li>
-      <li>Every Sunday, my grandfather <b>would</b> make pasta for the whole family.</li>
-    </ul>
-    <p>A memory usually starts with <i>used to</i> and continues with <i>would</i>, to avoid repetition:</p>
-    <ul>
-      <li>We <b>used to</b> spend our summers in Ubatuba. My mother <b>would</b> wake us up early, and we <b>would</b> walk to the beach before breakfast.</li>
-    </ul>
-    <p>The form:</p>
-    <ul>
-      <li>Affirmative: My grandfather <b>would</b> make pasta on Sundays.</li>
-      <li>Contraction: <b>We'd</b> go to the beach every summer. (In writing, the contraction is more common with pronouns.)</li>
-      <li>Negatives and questions: here, prefer <i>used to</i>. My grandfather <b>didn't use to</b> cook during the week. <b>Did</b> your grandfather <b>use to</b> make pasta?</li>
-    </ul>
-    <h3>The three most common WOULDs</h3>
-    <table>
-      <tr><th>Use</th><th>Example</th></tr>
-      <tr><td>Polite request</td><td>I <b>would like</b> a coffee, please.</td></tr>
-      <tr><td>Hypothesis (with IF, said or implied)</td><td>If I had more time, I <b>would travel</b> more.</td></tr>
-      <tr><td>Past habit</td><td>When I was a kid, I <b>would travel</b> with my uncle every summer.</td></tr>
-    </table>
-    <p>To tell them apart, look at the context: a past habit always comes with a past time reference (<i>when I was a kid, back then, every summer, in the 1990s</i>). Without it, <i>would</i> sounds like a hypothesis: "We would go to the beach" on its own sounds conditional.</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>Actions only, not states</b> (be, have, live, like, know, believe): I used to have long hair (<s>I would have</s>). We used to live in Recife (<s>We would live</s>).</li>
-      <li><b>Repeated actions only</b>, never a single event or a number of times: Last summer, we <b>went</b> to Bahia (<s>we would go</s>). We <b>visited</b> Paris three times (<s>we would visit</s>).</li>
-      <li><b>WOULDN'T in the past often means refusal:</b> My son <b>wouldn't</b> eat vegetables. (= He refused to.) To say it simply wasn't a habit, use <i>didn't use to</i>.</li>
-    </ul>`
+<div class="kit">
+<h2>Used To</h2>
+<p class="gist">"Costumava": past habits and situations that no longer exist.</p>
+<div class="legend"><span class="r1">subject</span><span class="r2">used to / use to</span><span class="r4">did</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r2">used to</span><i>+</i><span>base verb</span><i>+</i><span>complement</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> play the guitar, but I don't play anymore.</li>
+<li><span class="r1">My favorite subject</span> <span class="r2">used to</span> be physics.</li>
+</ul>
+<p>The form is the same for every person: <i>I used to</i>, <i>she used to</i>, <i>they used to</i>.</p>
+
+<h3>When to use it</h3>
+<p class="cond">Past habits that have ended</p>
+<ul class="ex">
+<li>When I was a teenager, <span class="r1">I</span> <span class="r2">used to</span> go to bed at 2 a.m.</li>
+<li><span class="r1">My father</span> <span class="r2">used to</span> smoke. <span class="pt">— he doesn't smoke now</span></li>
+</ul>
+<p class="cond">Past states and situations — be, have, live, like</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> have long hair.</li>
+<li><span class="r1">We</span> <span class="r2">used to</span> live in Recife.</li>
+<li><span class="r1">She</span> <span class="r2">used to</span> hate coffee. Now she drinks three cups a day.</li>
+</ul>
+<p class="cond">Changes in the world — what was true and isn't anymore</p>
+<ul class="ex">
+<li><span class="r1">People</span> <span class="r2">used to</span> believe that the Sun went around the Earth.</li>
+<li><span class="r1">Salvador</span> <span class="r2">used to</span> be the capital of Brazil. In 1763, the capital moved to Rio de Janeiro.</li>
+<li><span class="r1">Phones</span> <span class="r2">used to</span> have cords.</li>
+</ul>
+<p class="cond">There used to be — something that existed and doesn't anymore</p>
+<ul class="ex">
+<li>There <span class="r2">used to</span> be a movie theater on this corner. Now it's a pharmacy.</li>
+<li>There <span class="r2">used to</span> be an old lady in the neighborhood who gave us sweets.</li>
+</ul>
+<p class="cond">With always and never</p>
+<ul class="ex">
+<li><span class="r1">We</span> always <span class="r2">used to</span> eat lunch together. <span class="pt">— also: We used to always eat…</span></li>
+<li><span class="r1">He</span> never <span class="r2">used to</span> call me. <span class="pt">— a very common negative in speech</span></li>
+</ul>
+<p><i>Used to</i> alone already says the situation changed. To make it clear, add <i>but now</i>, <i>not … anymore</i> or <i>no longer</i>.</p>
+
+<h3>Pronunciation</h3>
+<table>
+<tr><th>Expression</th><th>Pronunciation</th></tr>
+<tr><td>used to<br><span class="pt">costumava</span></td><td>/ˈjuːstə/ <span class="pt">"YOO-stuh": S, not Z; a weak TO</span></td></tr>
+<tr><td>use to<br><span class="pt">after did</span></td><td>/ˈjuːstə/ <span class="pt">the same: you can't hear the difference</span></td></tr>
+<tr><td>used<br><span class="pt">usou, usado</span></td><td>/juːzd/ <span class="pt">with Z</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> work here. <span class="pt">/ˈjuːstə/ = eu trabalhava aqui</span></li>
+<li>I used a pen. <span class="pt">/juːzd/ = usei uma caneta</span></li>
+</ul>
+
+<h3>Negative</h3>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">didn't</span><i>+</i><span class="r2">use to</span><i>+</i><span>verb</span></div>
+<p>After DID, USED loses the D, like any verb after DID: <i>did + work</i>, <i>did + use to</i>.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">didn't</span> <span class="r2">use to</span> like vegetables.</li>
+<li>In the past, <span class="r1">people</span> <span class="r4">didn't</span> <span class="r2">use to</span> spend so much time on the phone.</li>
+<li>There <span class="r4">didn't</span> <span class="r2">use to</span> be cell phones.</li>
+</ul>
+<p class="cond">Never used to — the most natural negative in speech</p>
+<ul class="ex">
+<li><span class="r1">I</span> never <span class="r2">used to</span> like vegetables.</li>
+</ul>
+<p class="cond">Used not to — British and formal</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used not to</span> like vegetables. <span class="pt">— rare in American English</span></li>
+</ul>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r4">did</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">use to</span><i>+</i><span>verb</span><i>?</i></div>
+<p class="cond">Yes/no — with a short answer</p>
+<ul class="ex">
+<li><span class="r4">Did</span> <span class="r1">you</span> <span class="r2">use to</span> go to school by bus?<ul class="ex"><li>Yes, I did.</li><li>No, I didn't.</li></ul></li>
+</ul>
+<p class="cond">With a question word</p>
+<ul class="ex">
+<li>Where <span class="r4">did</span> <span class="r1">you</span> <span class="r2">use to</span> live?</li>
+<li>What <span class="r4">did</span> <span class="r1">you</span> <span class="r2">use to</span> do on weekends?</li>
+</ul>
+<p class="cond">Questions about the subject — no DID, with USED</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">used to</span> live here? <span class="pt">= Quem morava aqui?</span></li>
+</ul>
+<p class="cond">Negative questions — checking</p>
+<ul class="ex">
+<li><span class="r4">Didn't</span> <span class="r1">you</span> <span class="r2">use to</span> live in Rio? <span class="pt">= Você não morava no Rio?</span></li>
+</ul>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>Jenny used to have long hair.</td></tr>
+<tr><td>Negative</td><td>Jenny did not use to have long hair.<br>Jenny didn't use to have long hair.<br>Jenny never used to have long hair.</td></tr>
+<tr><td>Question</td><td>Did Jenny use to have long hair?</td></tr>
+<tr><td>Negative question</td><td>Didn't Jenny use to have long hair?</td></tr>
+</table>
+
+<h3>Only in the past</h3>
+<p>There is no <i>use to</i> in the present or the future. For today's "costumo", use <b>usually</b> + Present Simple.</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>Eu costumava ir à academia.</td><td>I used to go to the gym.</td></tr>
+<tr><td>Eu costumo ir à academia.</td><td>I usually go to the gym.<br><span class="pt"><s>I use to go to the gym.</s></span></td></tr>
+<tr><td>Ela costuma chegar cedo.</td><td>She usually arrives early.<br>She tends to arrive early.</td></tr>
+</table>
+
+<h3>Used to × Past Simple</h3>
+<p class="cond">Both work for past habits</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">used to</span> play soccer every day.</li>
+<li>I played soccer every day. <span class="pt">— also correct, with a time expression</span></li>
+</ul>
+<p class="cond">Only the Past Simple — a single event, a number of times, a duration</p>
+<ul class="ex">
+<li>Last summer, we went to Bahia. <span class="pt">— <s>we used to go</s></span></li>
+<li>We visited Paris three times. <span class="pt">— <s>we used to visit</s></span></li>
+<li>I lived in Recife for five years. <span class="pt">— <s>I used to live there for five years</s></span></li>
+</ul>
+
+<h3>Would for past habits</h3>
+<p>When telling memories, <b>would</b> shows repeated actions. It matches the Portuguese <i>pretérito imperfeito</i> (<i>íamos, fazia</i>), not the <i>futuro do pretérito</i> (<i>iria, faria</i>).</p>
+<ul class="ex">
+<li>When I was a kid, we would go to my grandparents' farm every July. <span class="pt">= íamos</span></li>
+<li>Every Sunday, my grandfather would make pasta for the whole family. <span class="pt">= fazia</span></li>
+</ul>
+<p class="cond">The usual pattern is to start with used to and continue with would</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r2">used to</span> spend our summers in Ubatuba. My mother would wake us up early, and we'd walk to the beach before breakfast.</li>
+</ul>
+<p class="cond">The form</p>
+<ul class="ex">
+<li>My grandfather would make pasta on Sundays.</li>
+<li>We'd go to the beach every summer. <span class="pt">— contraction: more common with pronouns</span></li>
+<li><span class="r1">My grandfather</span> <span class="r4">didn't</span> <span class="r2">use to</span> cook during the week. <span class="pt">— in negatives and questions, prefer used to</span></li>
+</ul>
+<p class="cond">The three most common WOULDs</p>
+<table>
+<tr><th>Use</th><th>Example</th></tr>
+<tr><td>Polite request</td><td>I would like a coffee, please.<br><span class="pt">gostaria</span></td></tr>
+<tr><td>Hypothesis</td><td>If I had more time, I would travel more.<br><span class="pt">viajaria</span></td></tr>
+<tr><td>Past habit</td><td>When I was a kid, I would travel with my uncle every summer.<br><span class="pt">viajava</span></td></tr>
+</table>
+<p>A past habit comes with a past time reference (<i>when I was a kid</i>, <i>back then</i>, <i>every summer</i>). Without one, <i>We would go to the beach</i> sounds like a hypothesis: "nós iríamos à praia".</p>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>would</b> works only for actions, not states. <i>I used to have long hair</i>, not <s>I would have long hair</s>.</li>
+<li><span class="tag">Exception</span> <b>wouldn't</b> in the past usually means refusal.<ul class="ex"><li>My son wouldn't eat vegetables. <span class="pt">= se recusava a comer</span></li></ul></li>
+</ol>
+
+<h3>Not … anymore, no longer, still</h3>
+<p>The first two mean "não … mais": something that was true and stopped being true.</p>
+<table>
+<tr><th></th><th>Not … anymore</th><th>No longer</th></tr>
+<tr><td>Verb</td><td>negative</td><td>affirmative: NO already negates</td></tr>
+<tr><td>Position</td><td>at the end of the sentence</td><td>before the main verb; after BE and auxiliaries</td></tr>
+<tr><td>Register</td><td>conversation</td><td>more formal, common in writing</td></tr>
+</table>
+<ul class="ex">
+<li>My grandmother doesn't drive anymore. <span class="ar">→</span> My grandmother no longer drives.</li>
+<li>Rio isn't the capital of Brazil anymore. <span class="ar">→</span> Rio is no longer the capital of Brazil. <span class="pt">— Brasília has been the capital since 1960</span></li>
+<li>My brother can't play soccer anymore. <span class="ar">→</span> My brother can no longer play soccer.</li>
+</ul>
+<p class="cond">Still — to ask if something continues; the negative answer uses anymore</p>
+<ul class="ex">
+<li>Does your father still smoke?<ul class="ex"><li>No, he doesn't smoke anymore.</li></ul></li>
+<li>Do you still live in Recife?<ul class="ex"><li>No, I don't live there anymore. I moved to São Paulo last year.</li></ul></li>
+</ul>
+<p><b>Anymore</b> is one word in American English. <b>Any more</b>, as two words, is about quantity: <i>I don't want any more cake</i> = não quero mais bolo.</p>
+
+<h3>Used to × be used to × be used to + verb</h3>
+<table>
+<tr><th>Form</th><th>Meaning</th></tr>
+<tr><td>I used to drive.</td><td>Eu dirigia. <span class="pt">— a past habit</span></td></tr>
+<tr><td>I'm used to driving.<br>I got used to driving.</td><td>Estou acostumado a dirigir.<br>Eu me acostumei a dirigir.</td></tr>
+<tr><td>This app is used to send money.</td><td>Este aplicativo é usado para enviar dinheiro. <span class="pt">— passive of use</span></td></tr>
+</table>
+<p>Getting used to something is in the lesson Be Used To and Get Used To (B2). There, TO is followed by a noun or -⁠ING.</p>
+
+<h3>Non-standard forms</h3>
+<p>Real forms from conversations, songs and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Didn't used to — very common in informal writing</p>
+<ul class="ex">
+<li>I didn't used to like it. <span class="pt">— standard: I didn't use to like it.</span></li>
+</ul>
+<p>In speech nobody notices, because <i>use to</i> and <i>used to</i> sound the same.</p>
+<p class="cond">Use to in the affirmative — a spelling mistake for the same reason</p>
+<ul class="ex">
+<li>I use to go there as a kid. <span class="pt">— standard: I used to go there as a kid.</span></li>
+</ul>
+<p class="cond">Used to could — dialect, Southern United States</p>
+<ul class="ex">
+<li>I used to could run fast. <span class="pt">— standard: I used to be able to run fast.</span></li>
+</ul>
+<p class="cond">Usedn't to — old-fashioned British</p>
+<ul class="ex">
+<li>She usedn't to smoke. <span class="pt">— standard: She didn't use to smoke.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Present "costumo" is usually.</b><br>✓ I usually go to the gym in the morning.<br><span class="no">✗ <s>I use to go to the gym in the morning.</s></span></li>
+<li><b>After DID, no D.</b><br>✓ Did you use to play sports?<br><span class="no">✗ <s>Did you used to play sports?</s></span></li>
+<li><b>In the affirmative, with D.</b><br>✓ I used to live in Rio.<br><span class="no">✗ <s>I use to live in Rio.</s></span></li>
+<li><b>Used to is followed by the base verb.</b><br>✓ I used to play the guitar.<br><span class="no">✗ <s>I used to playing the guitar.</s> <s>I used to played the guitar.</s></span></li>
+<li><b>"Costumava" is not "estava acostumado".</b><br>✓ I used to work at night. <span class="no">— trabalhava</span><br>✓ I'm used to working at night. <span class="no">— estou acostumado</span></li>
+<li><b>A single event, a number of times and a duration go in the Past Simple.</b><br>✓ I lived there for five years.<br><span class="no">✗ <s>I used to live there for five years.</s></span></li>
+<li><b>Would doesn't work for states.</b><br>✓ We used to live in Recife.<br><span class="no">✗ <s>We would live in Recife.</s></span></li>
+<li><b>"Não mais" is not "no more", nor NOT + NO LONGER.</b><br>✓ I don't drink coffee anymore.<br>✓ I no longer drink coffee.<br><span class="no">✗ <s>I don't drink coffee no more.</s> <s>I don't no longer drink coffee.</s></span></li>
+<li><b>Used to with S, not Z.</b><br>✓ /ˈjuːstə/<br><span class="no">✗ <s>/juːzd tuː/</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
