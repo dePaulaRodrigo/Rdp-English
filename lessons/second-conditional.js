@@ -5,79 +5,491 @@ addLesson({
   tags:["second conditional","if I won the lottery","would","if I were you","could","might","first vs second conditional","what if","dreams"],
   explanation:{
 pt:`
-    <h2>Hipóteses: a segunda condicional</h2>
-    <p><b>if + passado, would / could / might + verbo</b></p>
-    <p>O passado aqui não fala do passado: indica que a situação é <b>hipotética</b>, irreal ou improvável.</p>
-    <ul>
-      <li>If I won the lottery, I would buy a house.</li>
-      <li>If I had a car, I wouldn't use Uber.</li>
-      <li>What would you do if you lost your job?</li>
-    </ul>
-    <h3>WOULD = o nosso \"-ia\"</h3>
-    <p>Eu compraria → I <b>would</b> buy<br>Você comeria fígado? → <b>Would</b> you eat liver?</p>
-    <h3>IF I WERE</h3>
-    <p>O To Be vira <b>were</b> para todas as pessoas: If I <b>were</b> you, I wouldn't do that. Na fala informal, muitos dizem <i>if I was</i>, mas <b>If I were you</b> é expressão fixa para dar conselho.</p>
-    <h3>Primeira × segunda: a probabilidade</h3>
-    <ul>
-      <li>If I <b>win</b> the lottery, I'll buy a house. (comprei o bilhete, acho possível)</li>
-      <li>If I <b>won</b> the lottery, I would buy a house. (é só um sonho)</li>
-    </ul>
-    <h3>COULD e MIGHT</h3>
-    <ul>
-      <li>Na condição: If I <b>could</b> live anywhere, I'd choose Lisbon. (se eu pudesse)</li>
-      <li>Na consequência: If I had more money, I <b>could</b> travel more.<br>I <b>might</b> pass. (talvez)</li>
-    </ul>
-    <h3>Nunca WOULD depois do IF</h3>
-    <p>If I <b>had</b> time (<s>If I would have time</s>).</p>
-    <h3>'D = would ou had</h3>
-    <p>I'd <b>go</b> (forma base) = I would go<br>I'd <b>gone</b> (particípio) = I had gone</p>
-    <h3>What if e suppose</h3>
-    <p><b>What if</b> you lost your job?<br><b>Suppose</b> you could speak any language.</p>
-    <p class="note">If ice didn't float, lakes would freeze from the bottom up, and most fish would die in winter.</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>O "-ava" da fala não é passado em inglês.</b> No português informal, dizemos "Se eu ganhasse, eu <i>comprava</i> uma casa". Em inglês, a consequência é sempre WOULD: If I won, I <b>would buy</b> a house. (<s>If I won, I bought a house</s>)</li>
-      <li><b>"Se eu tivesse" é IF I HAD</b>: If I <b>had</b> time, I'd help you. (<s>If I would have time</s>, <s>If I have had</s>)</li>
-      <li><b>WOULD só aparece numa parte</b>, a da consequência. (<s>If I would know, I would tell you</s>)</li>
-      <li><b>Com WISH, a mesma lógica</b>: I wish I <b>had</b> a car. (<s>I wish I would have a car</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Hipóteses: a segunda condicional</h2>
+<p class="gist">If + passado, would + verbo: uma situação imaginária, irreal ou improvável, no presente ou no futuro.<br>If I had time, I would help you. = Se eu tivesse tempo, ajudaria você.</p>
+<div class="legend"><span class="r1">condição</span><span class="r2">consequência</span></div>
+<div class="formula"><span class="r1">if + passado</span><i>,</i><span class="r2">would + verbo</span></div>
+
+<h3>A forma</h3>
+<p>O passado da condição não fala do passado: ele marca que a situação é <b>hipotética</b>. É o "se eu tivesse", "se eu fosse" do português.</p>
+<p class="cond">Afirmativa</p>
+<ul class="ex">
+<li><span class="r1">If I won the lottery</span>, <span class="r2">I would buy a house</span>.</li>
+<li><span class="r1">If I had a car</span>, <span class="r2">I would drive to work</span>. <span class="pt">— não tenho carro</span></li>
+<li><span class="r1">If she lived closer</span>, <span class="r2">we would see her more often</span>.</li>
+</ul>
+<p class="cond">Negativa — didn't, wouldn't</p>
+<ul class="ex">
+<li><span class="r1">If I had a car</span>, <span class="r2">I wouldn't use Uber</span>.</li>
+<li><span class="r1">If I didn't have to work</span>, <span class="r2">I would go to the beach</span>.</li>
+</ul>
+<p class="cond">Pergunta — would antes do sujeito</p>
+<ul class="ex">
+<li>What <span class="r2">would you do</span> <span class="r1">if you lost your job</span>?</li>
+<li><span class="r2">Would you eat liver</span> <span class="r1">if I made it for you</span>?<ul class="ex"><li>Yes, I would.</li><li>No, I wouldn't.</li></ul></li>
+<li><span class="r1">If you could have a superpower</span>, what <span class="r2">would it be</span>?</li>
+</ul>
+<p>A resposta curta repete o <b>would</b>: <i>Yes, I would.</i> Não <s>Yes, I would eat.</s></p>
+
+<h3>A ordem das partes</h3>
+<p class="cond">Condição primeiro — com vírgula</p>
+<ul class="ex">
+<li><span class="r1">If I were rich</span>, <span class="r2">I would travel the world</span>.</li>
+</ul>
+<p class="cond">Consequência primeiro — sem vírgula</p>
+<ul class="ex">
+<li><span class="r2">I would travel the world</span> <span class="r1">if I were rich</span>.</li>
+</ul>
+
+<h3>WOULD = o nosso "-ia"</h3>
+<p><i>Would</i> é o auxiliar do futuro do pretérito: "compraria", "iria", "gostaria". É igual para todas as pessoas e vem com o verbo na forma base.</p>
+<ul class="ex">
+<li>Eu não gostaria de morar longe do Brasil. <span class="ar">→</span> I <span class="r2">wouldn't like</span> to live far from Brazil.</li>
+<li>Se eu tivesse mais tempo, aprenderia búlgaro. <span class="ar">→</span> <span class="r1">If I had more time</span>, <span class="r2">I would learn Bulgarian</span>.</li>
+</ul>
+<p class="cond">Contrações — I'd, you'd, she'd, wouldn't</p>
+<ul class="ex">
+<li><span class="r1">If I knew</span>, <span class="r2">I'd tell you</span>. <span class="pt">= I would tell you.</span></li>
+</ul>
+
+<h3>IF I WERE</h3>
+<p class="cond">O To Be vira were para todas as pessoas</p>
+<ul class="ex">
+<li><span class="r1">If I were you</span>, <span class="r2">I wouldn't do that</span>. <span class="pt">= Se eu fosse você…</span></li>
+<li><span class="r1">If she were here</span>, <span class="r2">she would know what to do</span>.</li>
+<li><span class="r1">If it were up to me</span>, <span class="r2">we'd leave now</span>. <span class="pt">= Se dependesse de mim…</span></li>
+</ul>
+<p>Na fala, muitos nativos dizem <i>if I was</i>, <i>if she was</i>. <b>Were</b> é a forma da norma culta e das provas. <b>If I were you</b> é expressão fixa para dar conselho.</p>
+
+<h3>Para que serve</h3>
+<p class="cond">Situação irreal no presente — o contrário do que é verdade</p>
+<ul class="ex">
+<li><span class="r1">If I spoke Japanese</span>, <span class="r2">I would work in Tokyo</span>. <span class="pt">— não falo japonês</span></li>
+</ul>
+<p class="cond">Futuro improvável — um sonho, uma hipótese distante</p>
+<ul class="ex">
+<li><span class="r1">If I won the lottery</span>, <span class="r2">I'd quit my job</span>.</li>
+</ul>
+<p class="cond">Conselho</p>
+<ul class="ex">
+<li><span class="r1">If I were you</span>, <span class="r2">I'd call her</span>.</li>
+</ul>
+<p class="cond">Recusar com educação — a condição não existe</p>
+<ul class="ex">
+<li><span class="r1">If I had time</span>, <span class="r2">I'd help you</span>. <span class="pt">— mas não tenho</span></li>
+</ul>
+<p class="cond">Pedidos e sugestões em tom mais suave</p>
+<ul class="ex">
+<li><span class="r2">Would it be OK</span> <span class="r1">if I left early</span>? <span class="pt">— mais educado que <i>Is it OK if I leave early?</i></span></li>
+<li><span class="r1">If you came at five</span>, <span class="r2">would that work</span>?</li>
+</ul>
+<p class="cond">Ciência e imaginação</p>
+<ul class="ex">
+<li><span class="r1">If ice didn't float</span>, <span class="r2">lakes would freeze from the bottom up</span>, and most fish would die in winter.</li>
+<li><span class="r1">If you could travel at the speed of light</span>, <span class="r2">you would reach the Moon in about 1.3 seconds</span>.</li>
+</ul>
+
+<h3>Primeira × segunda: a probabilidade</h3>
+<p>A diferença não é o tempo, é o quanto você acredita na condição.</p>
+<ul class="ex">
+<li>If I win the lottery, I'll buy a house. <span class="pt">— comprei o bilhete, acho possível</span></li>
+<li><span class="r1">If I won the lottery</span>, <span class="r2">I would buy a house</span>. <span class="pt">— é só um sonho</span></li>
+<li>If I see him, I'll tell him. <span class="pt">— é provável</span></li>
+<li><span class="r1">If I saw a ghost</span>, <span class="r2">I would scream</span>. <span class="pt">— improvável</span></li>
+</ul>
+<p>Para a primeira condicional, veja a lição Zero and First Conditional (A2).</p>
+
+<h3>COULD e MIGHT</h3>
+<p class="cond">could na condição — se eu pudesse, se eu soubesse</p>
+<ul class="ex">
+<li><span class="r1">If I could live anywhere</span>, <span class="r2">I would choose Lisbon</span>.</li>
+<li><span class="r1">If I could swim</span>, <span class="r2">I'd go with you</span>. <span class="pt">— <s>If I would can</s></span></li>
+</ul>
+<p class="cond">could na consequência — eu poderia</p>
+<ul class="ex">
+<li><span class="r1">If I had more money</span>, <span class="r2">I could travel more</span>.</li>
+</ul>
+<p class="cond">might na consequência — talvez</p>
+<ul class="ex">
+<li><span class="r1">If I studied harder</span>, <span class="r2">I might pass</span>.</li>
+</ul>
+
+<h3>Contínuo</h3>
+<p class="cond">if + was / were + -⁠ING — uma ação em andamento</p>
+<ul class="ex">
+<li><span class="r1">If it weren't raining</span>, <span class="r2">we would go out</span>. <span class="pt">= Se não estivesse chovendo…</span></li>
+</ul>
+<p class="cond">would be + -⁠ING — o que estaria acontecendo</p>
+<ul class="ex">
+<li><span class="r1">If I were rich</span>, <span class="r2">I'd be lying on a beach right now</span>.</li>
+</ul>
+
+<h3>Nunca WOULD depois do IF</h3>
+<p class="cond">A condição vai no passado simples</p>
+<ul class="ex">
+<li><span class="r1">If I had time</span>, <span class="r2">I would help</span>. <span class="pt">— <s>If I would have time</s></span></li>
+<li><span class="r1">If I knew</span>, <span class="r2">I would tell you</span>. <span class="pt">— <s>If I would know</s></span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Pedidos formais — <i>would</i> = "fazer a gentileza".<ul class="ex"><li>If you would follow me, please. <span class="pt">= Queira me acompanhar.</span></li><li>I'd be grateful if you would reply soon.</li></ul></li>
+<li><span class="tag">Exceção</span> <b>If you'd like</b> = se você quiser.<ul class="ex"><li>If you'd like more information, call us.</li></ul></li>
+<li><span class="tag">Exceção</span> <i>would</i> como resultado: "se isso fosse ajudar".<ul class="ex"><li>I'll stay if it would help. <span class="pt">— a ajuda viria depois de ficar</span></li></ul></li>
+</ol>
+
+<h3>Hipótese ainda mais remota: were to</h3>
+<p class="cond">if + sujeito + were to + verbo — "se por acaso", formal</p>
+<ul class="ex">
+<li><span class="r1">If you were to lose your job</span>, <span class="r2">what would you do</span>?</li>
+<li><span class="r1">If the sun were to disappear</span>, <span class="r2">the Earth would freeze</span>.</li>
+</ul>
+<p class="cond">Inversão sem IF — muito formal</p>
+<ul class="ex">
+<li><span class="r1">Were I you</span>, <span class="r2">I would accept</span>. <span class="pt">= If I were you…</span></li>
+<li><span class="r1">Were he to resign</span>, <span class="r2">the company would collapse</span>.</li>
+</ul>
+<p>Para mais inversões, veja a lição Inversion for Emphasis (C1).</p>
+
+<h3>Sem o IF</h3>
+<p class="cond">if it weren't for, if it wasn't for — se não fosse</p>
+<ul class="ex">
+<li><span class="r1">If it weren't for my mother</span>, <span class="r2">I wouldn't be here</span>. <span class="pt">= Se não fosse a minha mãe…</span></li>
+<li><span class="r1">But for your help</span>, <span class="r2">we would be lost</span>. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">without, with — a condição numa expressão</p>
+<ul class="ex">
+<li><span class="r1">Without the internet</span>, <span class="r2">life would be very different</span>.</li>
+<li><span class="r1">With more time</span>, <span class="r2">I would learn the piano</span>.</li>
+</ul>
+<p class="cond">otherwise — senão</p>
+<ul class="ex">
+<li>I have to work. <span class="r1">Otherwise</span>, <span class="r2">I would come</span>.</li>
+</ul>
+<p class="cond">Condição implícita</p>
+<ul class="ex">
+<li><span class="r2">I'd love to go</span>. <span class="pt">— se eu pudesse, se você me convidasse</span></li>
+<li><span class="r2">Who would do that</span>? <span class="pt">= Quem faria uma coisa dessas?</span></li>
+</ul>
+<p class="cond">what if, suppose, supposing, imagine — e se…?</p>
+<ul class="ex">
+<li><span class="r1">What if you lost your job</span>? <span class="pt">= E se você perdesse o emprego?</span></li>
+<li><span class="r1">Suppose you could speak any language</span>. Which <span class="r2">would you choose</span>?</li>
+<li><span class="r1">Imagine you lived in Iceland</span>. What <span class="r2">would you miss</span>?</li>
+</ul>
+
+<h3>Outras conjunções</h3>
+<p class="cond">even if — mesmo que</p>
+<ul class="ex">
+<li><span class="r1">Even if I had the money</span>, <span class="r2">I wouldn't buy that car</span>.</li>
+</ul>
+<p class="cond">unless — a menos que</p>
+<ul class="ex">
+<li><span class="r2">I wouldn't call him</span> <span class="r1">unless it was urgent</span>.</li>
+</ul>
+<p class="cond">as long as, provided that — desde que</p>
+<ul class="ex">
+<li><span class="r2">I'd lend you my car</span> <span class="r1">as long as you drove carefully</span>.</li>
+</ul>
+
+<h3>'D = would ou had</h3>
+<p class="cond">O que vem depois resolve</p>
+<ul class="ex">
+<li>I'd <b>go</b> <span class="pt">— forma base: I would go</span></li>
+<li>I'd <b>gone</b> <span class="pt">— particípio: I had gone</span></li>
+<li>I'd <b>better</b> <span class="pt">— I had better</span></li>
+</ul>
+
+<h3>Lições vizinhas</h3>
+<p class="cond">Passado imaginário — terceira condicional</p>
+<ul class="ex">
+<li>If I had known, I would have come.</li>
+</ul>
+<p>Veja a lição Third Conditional (B2). Para misturar presente e passado, a lição Mixed Conditionals (C1).</p>
+<p class="cond">Só o desejo — wish, if only</p>
+<ul class="ex">
+<li>I wish I had a car. If only I were taller!</li>
+</ul>
+<p>Veja a lição Wish, If Only, I'd Rather (B2).</p>
+
+<h3>O nosso "-ava" e o subjuntivo</h3>
+<p>Na fala, o português troca o "-ia" pelo "-ava": "se eu ganhasse, eu <i>comprava</i> uma casa". Em inglês, a consequência pede <b>would</b>.</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>Se eu ganhasse, comprava uma casa.</td><td><span class="r1">If I won</span>, <span class="r2">I would buy a house</span>.</td></tr>
+<tr><td>Se eu tivesse tempo…</td><td><span class="r1">If I had time</span>…</td></tr>
+<tr><td>Se eu pudesse…</td><td><span class="r1">If I could</span>…</td></tr>
+<tr><td>Se eu fosse você…</td><td><span class="r1">If I were you</span>…</td></tr>
+<tr><td>Se não fosse ele…</td><td><span class="r1">If it weren't for him</span>…</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. São reais: entenda, mas não use em textos formais nem em provas.</p>
+<p class="cond">If I was — muito comum na fala</p>
+<ul class="ex">
+<li>If I was you, I'd go. <span class="pt">— padrão: If I were you…</span></li>
+</ul>
+<p class="cond">If I would — fala informal de alguns nativos</p>
+<ul class="ex">
+<li>If I would have more time, I'd help. <span class="pt">— padrão: If I had more time…</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>O "-ava" da fala não é passado em inglês.</b><br>✓ If I won, I would buy a house.<br><span class="no">✗ <s>If I won, I bought a house.</s></span></li>
+<li><b>"Se eu tivesse" é IF I HAD.</b><br>✓ If I had time, I'd help you.<br><span class="no">✗ <s>If I would have time…</s> <s>If I have had time…</s></span></li>
+<li><b>WOULD só aparece numa parte, a da consequência.</b><br>✓ If I knew, I would tell you.<br><span class="no">✗ <s>If I would know, I would tell you.</s></span></li>
+<li><b>"Se eu pudesse" é IF I COULD.</b><br>✓ If I could, I would.<br><span class="no">✗ <s>If I would can…</s> <s>If I can…</s> para algo irreal</span></li>
+<li><b>Depois de would, o verbo fica na forma base.</b><br>✓ She would go.<br><span class="no">✗ <s>She would goes.</s> <s>She would to go.</s> <s>She would went.</s></span></li>
+<li><b>Na norma culta, were para todas as pessoas.</b><br>✓ If I were you…<br><span class="no">✗ <s>If I was you…</s> em prova ou texto formal</span></li>
+<li><b>Com WISH, a mesma lógica.</b><br>✓ I wish I had a car.<br><span class="no">✗ <s>I wish I would have a car.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Hypotheses: the second conditional</h2>
-    <p><b>if + past, would / could / might + verb</b></p>
-    <p>The past here isn't about the past: it shows that the situation is <b>hypothetical</b>, unreal or unlikely.</p>
-    <ul>
-      <li>If I won the lottery, I would buy a house.</li>
-      <li>If I had a car, I wouldn't use Uber.</li>
-      <li>What would you do if you lost your job?</li>
-    </ul>
-    <h3>WOULD</h3>
-    <p>Eu compraria → I <b>would</b> buy<br>Você comeria fígado? → <b>Would</b> you eat liver?</p>
-    <h3>IF I WERE</h3>
-    <p>Be becomes <b>were</b> for every person: If I <b>were</b> you, I wouldn't do that. In informal speech, many people say <i>if I was</i>, but <b>If I were you</b> is a fixed phrase for giving advice.</p>
-    <h3>First × second: probability</h3>
-    <ul>
-      <li>If I <b>win</b> the lottery, I'll buy a house. (I bought a ticket; it's possible)</li>
-      <li>If I <b>won</b> the lottery, I would buy a house. (just a dream)</li>
-    </ul>
-    <h3>COULD and MIGHT</h3>
-    <ul>
-      <li>In the condition: If I <b>could</b> live anywhere, I'd choose Lisbon.</li>
-      <li>In the result: If I had more money, I <b>could</b> travel more.<br>I <b>might</b> pass.</li>
-    </ul>
-    <h3>Never WOULD after IF</h3>
-    <p>If I <b>had</b> time (<s>If I would have time</s>).</p>
-    <h3>'D = would or had</h3>
-    <p>I'd <b>go</b> (base form) = I would go<br>I'd <b>gone</b> (participle) = I had gone</p>
-    <h3>What if and suppose</h3>
-    <p><b>What if</b> you lost your job?<br><b>Suppose</b> you could speak any language.</p>
-    <p class="note">If ice didn't float, lakes would freeze from the bottom up, and most fish would die in winter.</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>The spoken Portuguese "-ava" is not a past in English.</b> Informal Portuguese says "Se eu ganhasse, eu <i>comprava</i> uma casa". In English, the result is always WOULD: If I won, I <b>would buy</b> a house. (<s>If I won, I bought a house</s>)</li>
-      <li><b>"Se eu tivesse" is IF I HAD</b>: If I <b>had</b> time, I'd help you. (<s>If I would have time</s>, <s>If I have had</s>)</li>
-      <li><b>WOULD appears in only one part</b>, the result. (<s>If I would know, I would tell you</s>)</li>
-      <li><b>WISH follows the same logic</b>: I wish I <b>had</b> a car. (<s>I wish I would have a car</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Hypotheses: The Second Conditional</h2>
+<p class="gist">If + past, would + verb: an imaginary, unreal or unlikely situation, in the present or the future.<br>If I had time, I would help you.</p>
+<div class="legend"><span class="r1">condition</span><span class="r2">result</span></div>
+<div class="formula"><span class="r1">if + past</span><i>,</i><span class="r2">would + verb</span></div>
+
+<h3>The form</h3>
+<p>The past in the condition isn't about the past: it marks the situation as <b>hypothetical</b>. It's the Portuguese "se eu tivesse", "se eu fosse".</p>
+<p class="cond">Affirmative</p>
+<ul class="ex">
+<li><span class="r1">If I won the lottery</span>, <span class="r2">I would buy a house</span>.</li>
+<li><span class="r1">If I had a car</span>, <span class="r2">I would drive to work</span>. <span class="pt">— I don't have a car</span></li>
+<li><span class="r1">If she lived closer</span>, <span class="r2">we would see her more often</span>.</li>
+</ul>
+<p class="cond">Negative — didn't, wouldn't</p>
+<ul class="ex">
+<li><span class="r1">If I had a car</span>, <span class="r2">I wouldn't use Uber</span>.</li>
+<li><span class="r1">If I didn't have to work</span>, <span class="r2">I would go to the beach</span>.</li>
+</ul>
+<p class="cond">Question — would before the subject</p>
+<ul class="ex">
+<li>What <span class="r2">would you do</span> <span class="r1">if you lost your job</span>?</li>
+<li><span class="r2">Would you eat liver</span> <span class="r1">if I made it for you</span>?<ul class="ex"><li>Yes, I would.</li><li>No, I wouldn't.</li></ul></li>
+<li><span class="r1">If you could have a superpower</span>, what <span class="r2">would it be</span>?</li>
+</ul>
+<p>The short answer repeats <b>would</b>: <i>Yes, I would.</i> Not <s>Yes, I would eat.</s></p>
+
+<h3>Clause order</h3>
+<p class="cond">Condition first — with a comma</p>
+<ul class="ex">
+<li><span class="r1">If I were rich</span>, <span class="r2">I would travel the world</span>.</li>
+</ul>
+<p class="cond">Result first — no comma</p>
+<ul class="ex">
+<li><span class="r2">I would travel the world</span> <span class="r1">if I were rich</span>.</li>
+</ul>
+
+<h3>WOULD = Portuguese "-ia"</h3>
+<p><i>Would</i> is the auxiliary for the Portuguese conditional: "compraria", "iria", "gostaria". It's the same for every person and takes the base form of the verb.</p>
+<ul class="ex">
+<li>Eu não gostaria de morar longe do Brasil. <span class="ar">→</span> I <span class="r2">wouldn't like</span> to live far from Brazil.</li>
+<li>Se eu tivesse mais tempo, aprenderia búlgaro. <span class="ar">→</span> <span class="r1">If I had more time</span>, <span class="r2">I would learn Bulgarian</span>.</li>
+</ul>
+<p class="cond">Contractions — I'd, you'd, she'd, wouldn't</p>
+<ul class="ex">
+<li><span class="r1">If I knew</span>, <span class="r2">I'd tell you</span>. <span class="pt">= I would tell you.</span></li>
+</ul>
+
+<h3>IF I WERE</h3>
+<p class="cond">To Be becomes were for every person</p>
+<ul class="ex">
+<li><span class="r1">If I were you</span>, <span class="r2">I wouldn't do that</span>.</li>
+<li><span class="r1">If she were here</span>, <span class="r2">she would know what to do</span>.</li>
+<li><span class="r1">If it were up to me</span>, <span class="r2">we'd leave now</span>.</li>
+</ul>
+<p>In speech, many native speakers say <i>if I was</i>, <i>if she was</i>. <b>Were</b> is the form for formal English and exams. <b>If I were you</b> is a fixed phrase for giving advice.</p>
+
+<h3>What it's for</h3>
+<p class="cond">An unreal present — the opposite of what's true</p>
+<ul class="ex">
+<li><span class="r1">If I spoke Japanese</span>, <span class="r2">I would work in Tokyo</span>. <span class="pt">— I don't speak Japanese</span></li>
+</ul>
+<p class="cond">An unlikely future — a dream, a distant possibility</p>
+<ul class="ex">
+<li><span class="r1">If I won the lottery</span>, <span class="r2">I'd quit my job</span>.</li>
+</ul>
+<p class="cond">Advice</p>
+<ul class="ex">
+<li><span class="r1">If I were you</span>, <span class="r2">I'd call her</span>.</li>
+</ul>
+<p class="cond">Saying no politely — the condition isn't true</p>
+<ul class="ex">
+<li><span class="r1">If I had time</span>, <span class="r2">I'd help you</span>. <span class="pt">— but I don't</span></li>
+</ul>
+<p class="cond">Softer requests and suggestions</p>
+<ul class="ex">
+<li><span class="r2">Would it be OK</span> <span class="r1">if I left early</span>? <span class="pt">— more polite than <i>Is it OK if I leave early?</i></span></li>
+<li><span class="r1">If you came at five</span>, <span class="r2">would that work</span>?</li>
+</ul>
+<p class="cond">Science and imagination</p>
+<ul class="ex">
+<li><span class="r1">If ice didn't float</span>, <span class="r2">lakes would freeze from the bottom up</span>, and most fish would die in winter.</li>
+<li><span class="r1">If you could travel at the speed of light</span>, <span class="r2">you would reach the Moon in about 1.3 seconds</span>.</li>
+</ul>
+
+<h3>First vs. second: probability</h3>
+<p>The difference isn't the time; it's how much you believe in the condition.</p>
+<ul class="ex">
+<li>If I win the lottery, I'll buy a house. <span class="pt">— I bought a ticket; it's possible</span></li>
+<li><span class="r1">If I won the lottery</span>, <span class="r2">I would buy a house</span>. <span class="pt">— just a dream</span></li>
+<li>If I see him, I'll tell him. <span class="pt">— likely</span></li>
+<li><span class="r1">If I saw a ghost</span>, <span class="r2">I would scream</span>. <span class="pt">— unlikely</span></li>
+</ul>
+<p>For the first conditional, see the lesson Zero and First Conditional (A2).</p>
+
+<h3>COULD and MIGHT</h3>
+<p class="cond">could in the condition — if I were able to</p>
+<ul class="ex">
+<li><span class="r1">If I could live anywhere</span>, <span class="r2">I would choose Lisbon</span>.</li>
+<li><span class="r1">If I could swim</span>, <span class="r2">I'd go with you</span>. <span class="pt">— <s>If I would can</s></span></li>
+</ul>
+<p class="cond">could in the result — I would be able to</p>
+<ul class="ex">
+<li><span class="r1">If I had more money</span>, <span class="r2">I could travel more</span>.</li>
+</ul>
+<p class="cond">might in the result — maybe</p>
+<ul class="ex">
+<li><span class="r1">If I studied harder</span>, <span class="r2">I might pass</span>.</li>
+</ul>
+
+<h3>Continuous</h3>
+<p class="cond">if + was / were + -⁠ING — an action in progress</p>
+<ul class="ex">
+<li><span class="r1">If it weren't raining</span>, <span class="r2">we would go out</span>.</li>
+</ul>
+<p class="cond">would be + -⁠ING — what would be happening</p>
+<ul class="ex">
+<li><span class="r1">If I were rich</span>, <span class="r2">I'd be lying on a beach right now</span>.</li>
+</ul>
+
+<h3>Never WOULD after IF</h3>
+<p class="cond">The condition takes the past simple</p>
+<ul class="ex">
+<li><span class="r1">If I had time</span>, <span class="r2">I would help</span>. <span class="pt">— <s>If I would have time</s></span></li>
+<li><span class="r1">If I knew</span>, <span class="r2">I would tell you</span>. <span class="pt">— <s>If I would know</s></span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> Formal requests — <i>would</i> = "be kind enough to".<ul class="ex"><li>If you would follow me, please.</li><li>I'd be grateful if you would reply soon.</li></ul></li>
+<li><span class="tag">Exception</span> <b>If you'd like</b> = if you want.<ul class="ex"><li>If you'd like more information, call us.</li></ul></li>
+<li><span class="tag">Exception</span> <i>would</i> as a result: "if that would help".<ul class="ex"><li>I'll stay if it would help. <span class="pt">— the help would come after staying</span></li></ul></li>
+</ol>
+
+<h3>Even more remote: were to</h3>
+<p class="cond">if + subject + were to + verb — "if by any chance", formal</p>
+<ul class="ex">
+<li><span class="r1">If you were to lose your job</span>, <span class="r2">what would you do</span>?</li>
+<li><span class="r1">If the sun were to disappear</span>, <span class="r2">the Earth would freeze</span>.</li>
+</ul>
+<p class="cond">Inversion without IF — very formal</p>
+<ul class="ex">
+<li><span class="r1">Were I you</span>, <span class="r2">I would accept</span>. <span class="pt">= If I were you…</span></li>
+<li><span class="r1">Were he to resign</span>, <span class="r2">the company would collapse</span>.</li>
+</ul>
+<p>For more inversions, see the lesson Inversion for Emphasis (C1).</p>
+
+<h3>Without IF</h3>
+<p class="cond">if it weren't for, if it wasn't for — without</p>
+<ul class="ex">
+<li><span class="r1">If it weren't for my mother</span>, <span class="r2">I wouldn't be here</span>.</li>
+<li><span class="r1">But for your help</span>, <span class="r2">we would be lost</span>. <span class="pt">— formal</span></li>
+</ul>
+<p class="cond">without, with — the condition in a phrase</p>
+<ul class="ex">
+<li><span class="r1">Without the internet</span>, <span class="r2">life would be very different</span>.</li>
+<li><span class="r1">With more time</span>, <span class="r2">I would learn the piano</span>.</li>
+</ul>
+<p class="cond">otherwise — or else</p>
+<ul class="ex">
+<li>I have to work. <span class="r1">Otherwise</span>, <span class="r2">I would come</span>.</li>
+</ul>
+<p class="cond">Implied condition</p>
+<ul class="ex">
+<li><span class="r2">I'd love to go</span>. <span class="pt">— if I could, if you invited me</span></li>
+<li><span class="r2">Who would do that</span>?</li>
+</ul>
+<p class="cond">what if, suppose, supposing, imagine</p>
+<ul class="ex">
+<li><span class="r1">What if you lost your job</span>?</li>
+<li><span class="r1">Suppose you could speak any language</span>. Which <span class="r2">would you choose</span>?</li>
+<li><span class="r1">Imagine you lived in Iceland</span>. What <span class="r2">would you miss</span>?</li>
+</ul>
+
+<h3>Other conjunctions</h3>
+<p class="cond">even if</p>
+<ul class="ex">
+<li><span class="r1">Even if I had the money</span>, <span class="r2">I wouldn't buy that car</span>.</li>
+</ul>
+<p class="cond">unless — except if</p>
+<ul class="ex">
+<li><span class="r2">I wouldn't call him</span> <span class="r1">unless it was urgent</span>.</li>
+</ul>
+<p class="cond">as long as, provided that — only if</p>
+<ul class="ex">
+<li><span class="r2">I'd lend you my car</span> <span class="r1">as long as you drove carefully</span>.</li>
+</ul>
+
+<h3>'D = would or had</h3>
+<p class="cond">What comes next tells you</p>
+<ul class="ex">
+<li>I'd <b>go</b> <span class="pt">— base form: I would go</span></li>
+<li>I'd <b>gone</b> <span class="pt">— past participle: I had gone</span></li>
+<li>I'd <b>better</b> <span class="pt">— I had better</span></li>
+</ul>
+
+<h3>Related lessons</h3>
+<p class="cond">An imaginary past — third conditional</p>
+<ul class="ex">
+<li>If I had known, I would have come.</li>
+</ul>
+<p>See the lesson Third Conditional (B2). To mix present and past, see the lesson Mixed Conditionals (C1).</p>
+<p class="cond">Just the wish — wish, if only</p>
+<ul class="ex">
+<li>I wish I had a car. If only I were taller!</li>
+</ul>
+<p>See the lesson Wish, If Only, I'd Rather (B2).</p>
+
+<h3>Portuguese "-ava" and the subjunctive</h3>
+<p>In speech, Portuguese swaps "-ia" for "-ava": "se eu ganhasse, eu <i>comprava</i> uma casa". In English, the result needs <b>would</b>.</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>Se eu ganhasse, comprava uma casa.</td><td><span class="r1">If I won</span>, <span class="r2">I would buy a house</span>.</td></tr>
+<tr><td>Se eu tivesse tempo…</td><td><span class="r1">If I had time</span>…</td></tr>
+<tr><td>Se eu pudesse…</td><td><span class="r1">If I could</span>…</td></tr>
+<tr><td>Se eu fosse você…</td><td><span class="r1">If I were you</span>…</td></tr>
+<tr><td>Se não fosse ele…</td><td><span class="r1">If it weren't for him</span>…</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies and social media. They're real: understand them, but don't use them in formal writing or exams.</p>
+<p class="cond">If I was — very common in speech</p>
+<ul class="ex">
+<li>If I was you, I'd go. <span class="pt">— standard: If I were you…</span></li>
+</ul>
+<p class="cond">If I would — informal speech of some native speakers</p>
+<ul class="ex">
+<li>If I would have more time, I'd help. <span class="pt">— standard: If I had more time…</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>The Portuguese "-ava" is not a past tense in English.</b><br>✓ If I won, I would buy a house.<br><span class="no">✗ <s>If I won, I bought a house.</s></span></li>
+<li><b>"Se eu tivesse" is IF I HAD.</b><br>✓ If I had time, I'd help you.<br><span class="no">✗ <s>If I would have time…</s> <s>If I have had time…</s></span></li>
+<li><b>WOULD appears in only one part, the result.</b><br>✓ If I knew, I would tell you.<br><span class="no">✗ <s>If I would know, I would tell you.</s></span></li>
+<li><b>"Se eu pudesse" is IF I COULD.</b><br>✓ If I could, I would.<br><span class="no">✗ <s>If I would can…</s> <s>If I can…</s> for something unreal</span></li>
+<li><b>After would, the verb stays in the base form.</b><br>✓ She would go.<br><span class="no">✗ <s>She would goes.</s> <s>She would to go.</s> <s>She would went.</s></span></li>
+<li><b>In formal English, were for every person.</b><br>✓ If I were you…<br><span class="no">✗ <s>If I was you…</s> in an exam or formal text</span></li>
+<li><b>WISH follows the same logic.</b><br>✓ I wish I had a car.<br><span class="no">✗ <s>I wish I would have a car.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
