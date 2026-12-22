@@ -296,7 +296,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"some-any-few-little","title":"Few, Little, Some, Any, No","area":"Inglês Cotidiano","icon":"🥫","color":"#f3ebe0","level":"A2","part":9,"order":47,"tags":["a few","a little","few","little","some","any","no","none","something","anything","nothing","nobody","double negative","kitchen and pantry"],"kw":["Some, any, no, none","Os compostos","Só uma negação","Compounds","Only one negative"],"v":"4b38563d","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"some-any-few-little","title":"Few, Little, Some, Any, No","area":"Inglês Cotidiano","icon":"🥫","color":"#f3ebe0","level":"A2","part":9,"order":47,"tags":["a few","a little","few","little","some","any","no","none","something","anything","nothing","nobody","double negative","kitchen and pantry"],"kw":["Visão geral","SOME","ANY","NO e NONE","Os compostos","Uma negação só","A FEW e A LITTLE","Mais e menos com few e little","Overview","NO and NONE","The compounds","Only one negative","A FEW and A LITTLE","More and less with few and little"],"v":"82ef72d5","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":10},
 {"id":"dialogue-hard","type":"gap","n":10},
