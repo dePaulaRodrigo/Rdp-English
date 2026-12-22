@@ -5,81 +5,485 @@ addLesson({
   tags:["could","couldn't","past ability","polite requests","suggestions","possibility","was able to","childhood","hotel"],
   explanation:{
 pt:`
-    <h2>Could</h2>
-    <h3>O passado de CAN</h3>
-    <ul>
-      <li>When I was young, I could stay up all night.</li>
-      <li>She couldn't finish her work yesterday.</li>
-      <li>In 1872, fewer than one in five Brazilians could read.</li>
-    </ul>
-    <p class="note"><i>Could</i> é para habilidade geral no passado. Para uma conquista numa ocasião, use <i>was able to</i> ou <i>managed to</i>: The sea was rough, but I was able to swim to the boat. Na negativa, <i>couldn't</i> serve sempre.</p>
-    <h3>Pedidos educados</h3>
-    <ul>
-      <li>Could you do me a favor?<br>Could I use your phone?</li>
-      <li><i>Could</i> é mais educado que <i>can</i>. Na resposta, usa-se <i>can</i>: "Could you help me?" — "Sure, I can." (<s>Yes, I could</s>)</li>
-    </ul>
-    <h3>"Poderia": possibilidade e sugestão</h3>
-    <ul>
-      <li>Possibilidade: It could rain later.<br>That could be a problem.</li>
-      <li>Sugestão: We could go to the beach on Saturday.</li>
-      <li>Hipótese: If I could fly, I'd go to Japan every weekend.</li>
-    </ul>
-    <h3>Os quatro COULDs</h3>
-    <table>
-      <tr><th>Uso</th><th>Exemplo</th><th>Em português</th></tr>
-      <tr><td>Habilidade no passado</td><td>When I was ten, I <b>could</b> swim really well.</td><td>sabia, conseguia</td></tr>
-      <tr><td>Pedido educado</td><td><b>Could</b> you open the window?</td><td>poderia</td></tr>
-      <tr><td>Possibilidade</td><td>Take a coat. It <b>could</b> get cold.</td><td>pode (ser que)</td></tr>
-      <tr><td>Sugestão</td><td>We <b>could</b> order a pizza.</td><td>podíamos, poderíamos</td></tr>
-    </table>
-    <p>Só a habilidade fala do passado. Nos outros usos, <i>could</i> fala do presente ou do futuro, apesar da forma.</p>
-    <h3>Regras de modal</h3>
-    <p>Sem S, sem TO, sem DO: She could swim (<s>coulds</s><br><s>could to</s>)<br>Could you…? (<s>Did you could</s>)<br>I couldn't (<s>didn't could</s>).</p>
-    <p class="note">Expressão: I couldn't care less. — Não estou nem aí.</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>"Consegui" numa ocasião não é COULD</b>: "Consegui o emprego!" → I <b>got</b> the job! "Consegui abrir a porta." → I <b>managed to</b> open the door. / I <b>was able to</b> open the door. (<s>I could open the door</s>, nesse sentido)</li>
-      <li><b>Na resposta a um pedido com COULD, use CAN</b>: "Could you help me?" — "Sure, I <b>can</b>." (<s>Yes, I could</s>)</li>
-      <li><b>COULD não leva TO nem DID</b>: <b>Could</b> you swim as a child? I <b>couldn't</b> sleep. (<s>Did you could</s>, <s>I didn't could</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Could</h2>
+<p class="gist"><b>Could</b> = podia, pude, conseguia, poderia.<br>É o passado de <i>can</i>, mas também a forma educada e hipotética de <i>can</i> no presente e no futuro.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">could</span><span class="r2">verbo</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">could</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<h3>Os usos de COULD</h3>
+<table>
+<tr><th>Uso</th><th>Exemplo</th></tr>
+<tr><td>Habilidade no passado<br><span class="pt">sabia, conseguia</span></td><td>When I was ten, I <b>could</b> swim really well.</td></tr>
+<tr><td>Permissão no passado<br><span class="pt">podia</span></td><td>As a kid, I <b>could</b> stay up late on Fridays.</td></tr>
+<tr><td>Pedido educado<br><span class="pt">poderia</span></td><td><b>Could</b> you open the window?</td></tr>
+<tr><td>Possibilidade<br><span class="pt">pode ser que</span></td><td>Take a coat. It <b>could</b> get cold.</td></tr>
+<tr><td>Sugestão<br><span class="pt">podíamos, poderíamos</span></td><td>We <b>could</b> order a pizza.</td></tr>
+<tr><td>Hipótese<br><span class="pt">poderia, conseguiria</span></td><td>If I had time, I <b>could</b> help you.</td></tr>
+</table>
+<p>Só os dois primeiros falam do passado. Nos outros, <i>could</i> fala do presente ou do futuro, apesar da forma.</p>
+
+<h3>Habilidade no passado</h3>
+<p class="cond">Habilidade geral — o que alguém sabia ou conseguia fazer</p>
+<ul class="ex">
+<li>When I was young, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">stay up</span> all night.</li>
+<li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">run</span> a marathon in the past, but now I can't anymore.</li>
+<li>In 1872, fewer than one in five Brazilians <span class="r4">could</span> <span class="r2">read</span>.</li>
+</ul>
+<p class="cond">Negativa — couldn't serve sempre</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">couldn't</span> <span class="r2">finish</span> her work yesterday, but she will today.</li>
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">open</span> the door. <span class="pt">= não consegui abrir</span></li>
+</ul>
+<p class="cond">Uma conquista numa ocasião — was able to ou managed to, não could</p>
+<ul class="ex">
+<li>The sea was rough, but <span class="r1">I</span> <span class="r4">was able to</span> <span class="r2">swim</span> to the boat. <span class="pt">— <s>I could swim</s></span></li>
+<li><span class="r1">We</span> <span class="r4">managed to</span> <span class="r2">get</span> the last tickets. <span class="pt">= conseguimos, com esforço</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Com verbos de percepção e de mente (see, hear, smell, taste, feel, understand, remember), <i>could</i> serve numa ocasião específica.<ul class="ex"><li><span class="r1">We</span> <span class="r4">could</span> <span class="r2">hear</span> the music from the street.</li><li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">see</span> the mountains from the hotel.</li></ul></li>
+<li><span class="tag">Exceção</span> Com <i>only</i>, <i>hardly</i> e <i>almost</i>, que dão sentido quase negativo, <i>could</i> também serve.<ul class="ex"><li><span class="r1">I</span> <span class="r4">could</span> only <span class="r2">find</span> one shoe.</li><li><span class="r1">He</span> <span class="r4">could</span> hardly <span class="r2">breathe</span>.</li></ul></li>
+</ol>
+<p>Mais sobre isso na lição Can × Be Able To (B1).</p>
+
+<h3>Permissão no passado</h3>
+<p class="cond">Regra geral do passado — could</p>
+<ul class="ex">
+<li>As a kid, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">stay up</span> late on Fridays.</li>
+<li>In the old school, <span class="r1">students</span> <span class="r4">couldn't</span> <span class="r2">use</span> phones at all.</li>
+</ul>
+<p class="cond">Permissão numa ocasião — was allowed to</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was allowed to</span> <span class="r2">leave</span> early yesterday. <span class="pt">— <s>I could leave early yesterday</s>, nesse sentido</span></li>
+</ul>
+
+<h3>CAN no discurso indireto</h3>
+<p>Quando se conta o que alguém disse, <i>can</i> costuma virar <i>could</i>.</p>
+<ul class="ex">
+<li>"I can come." <span class="ar">→</span> <span class="r1">She</span> said she <span class="r4">could</span> <span class="r2">come</span>.</li>
+<li>"Can you swim?" <span class="ar">→</span> <span class="r1">He</span> asked if I <span class="r4">could</span> <span class="r2">swim</span>.</li>
+</ul>
+<p>Mais na lição Reported Speech (B1).</p>
+
+<h3>Pedidos educados</h3>
+<p class="cond">Could you…? — pedir que alguém faça algo</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">do</span> me a favor, please?</li>
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">go</span> with me to the supermarket?</li>
+</ul>
+<p class="cond">Could I…? — pedir permissão</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">I</span> <span class="r2">use</span> your phone?</li>
+<li><span class="r4">Could</span> <span class="r1">I</span> <span class="r2">have</span> the check, please? <span class="pt">= a conta, por favor</span></li>
+</ul>
+<p class="cond">Ainda mais educado — could … possibly</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> possibly <span class="r2">lend</span> me your car?</li>
+<li><span class="r4">Could</span> <span class="r1">I</span> possibly <span class="r2">leave</span> a little early today?</li>
+</ul>
+<p class="cond">A resposta — com can, nunca com could</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">help</span> me?<ul class="ex"><li>Sure, I can. <span class="pt">— <s>Yes, I could.</s></span></li><li>Sorry, I can't.</li></ul></li>
+<li><span class="r4">Could</span> <span class="r1">I</span> <span class="r2">sit</span> here?<ul class="ex"><li>Yes, of course you can. <span class="pt">— <s>Yes, you could.</s></span></li><li>Sure, go ahead.</li></ul></li>
+</ul>
+<table>
+<tr><th>Pedido</th><th>Tom</th></tr>
+<tr><td>Can you help me?</td><td>direto, entre amigos</td></tr>
+<tr><td>Could you help me?</td><td>educado, serve em qualquer situação</td></tr>
+<tr><td>Could you possibly help me?</td><td>muito educado, para um favor grande</td></tr>
+<tr><td>Would you mind helping me?</td><td>muito educado — com -⁠ING</td></tr>
+</table>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Num pedido, <i>could I</i> é presente. Numa pergunta sobre o passado, é habilidade: <i>Could you swim as a child?</i> = Você sabia nadar quando criança?</li>
+</ol>
+
+<h3>Possibilidade</h3>
+<p class="cond">Pode ser que — no presente ou no futuro</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">could</span> <span class="r2">rain</span> later.</li>
+<li><span class="r1">That</span> <span class="r4">could</span> <span class="r2">be</span> a problem.</li>
+<li>Someone's at the door. <span class="r1">It</span> <span class="r4">could</span> <span class="r2">be</span> Ana.</li>
+</ul>
+<p class="cond">Em pergunta — Could it be…?</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">it</span> <span class="r2">be</span> a virus? <span class="pt">= será que é um vírus?</span></li>
+</ul>
+<p class="cond">COULDN'T — impossível, não "pode ser que não"</p>
+<ul class="ex">
+<li><span class="r1">That</span> <span class="r4">couldn't</span> <span class="r2">be</span> true. <span class="pt">= não tem como ser verdade</span></li>
+<li><span class="r1">She</span> <span class="r4">couldn't</span> <span class="r2">be</span> in Paris; I saw her an hour ago.</li>
+</ul>
+<p>Para "pode ser que não", use <b>might not</b> ou <b>may not</b>: <i>It might not rain.</i> Mais na lição Modal Verbs: Advice and Possibility (A2).</p>
+<p class="cond">Can × could na possibilidade</p>
+<ul class="ex">
+<li><span class="r1">Smoking</span> <span class="r4">can</span> <span class="r2">cause</span> cancer. <span class="pt">— fato geral, acontece às vezes</span></li>
+<li><span class="r1">This</span> <span class="r4">could</span> <span class="r2">be</span> serious. <span class="pt">— uma situação específica</span></li>
+</ul>
+<p>Para uma situação específica, use <i>could</i>, <i>might</i> ou <i>may</i>, não <i>can</i>: <s>It can rain tomorrow.</s></p>
+
+<h3>Sugestões</h3>
+<p class="cond">Uma ideia, sem pressão</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r4">could</span> <span class="r2">go</span> to the beach on Saturday. <span class="pt">= a gente podia ir à praia</span></li>
+<li><span class="r1">You</span> <span class="r4">could</span> <span class="r2">ask</span> your teacher.</li>
+</ul>
+<p class="cond">You could always… — uma alternativa</p>
+<ul class="ex">
+<li>If the store is closed, <span class="r1">you</span> <span class="r4">could</span> always <span class="r2">order</span> online. <span class="pt">= você sempre pode</span></li>
+</ul>
+<p class="cond">Couldn't you…? / Couldn't we…? — sugestão insistente</p>
+<ul class="ex">
+<li><span class="r4">Couldn't</span> <span class="r1">we</span> <span class="r2">leave</span> a bit later? <span class="pt">= não dava para sairmos mais tarde?</span></li>
+</ul>
+
+<h3>Hipóteses</h3>
+<p class="cond">Com IF — o que seria possível em outra situação</p>
+<ul class="ex">
+<li>If I had more time, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">help</span> you. <span class="pt">= eu poderia ajudar</span></li>
+<li><span class="r1">You</span> <span class="r4">could</span> <span class="r2">make</span> more money if you worked more.</li>
+<li>If I <span class="r4">could</span> <span class="r2">lift</span> 200 kg, I would be very happy. <span class="pt">— could no lugar de can no IF</span></li>
+</ul>
+<p>Mais na lição Second Conditional (B1).</p>
+<p class="cond">I wish I could — eu queria poder</p>
+<ul class="ex">
+<li><span class="r1">I</span> wish <span class="r1">I</span> <span class="r4">could</span> <span class="r2">speak</span> French.</li>
+<li><span class="r1">I</span>'d love to come. I wish <span class="r1">I</span> <span class="r4">could</span>!</li>
+</ul>
+<p class="cond">Exagero — vontade ou estado extremo</p>
+<ul class="ex">
+<li><span class="r1">I</span>'m so hungry <span class="r1">I</span> <span class="r4">could</span> <span class="r2">eat</span> a horse. <span class="pt">= estou morrendo de fome</span></li>
+<li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">sleep</span> for a week.</li>
+</ul>
+
+<h3>Crítica e irritação</h3>
+<p class="cond">You could at least… — o mínimo que se esperava</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">could</span> at least <span class="r2">say</span> thank you. <span class="pt">= você podia pelo menos agradecer</span></li>
+</ul>
+<p class="cond">Could have + particípio — o que não aconteceu</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">could have</span> <span class="r2">told</span> me! <span class="pt">= você podia ter me contado</span></li>
+<li><span class="r1">I</span> <span class="r4">could have</span> <span class="r2">won</span>, but I gave up. <span class="pt">= eu poderia ter ganhado</span></li>
+</ul>
+<p>Mais na lição Modals + Present Perfect (B2).</p>
+
+<h3>Expressões com COULDN'T + comparativo</h3>
+<p>Não poderia ser mais, ou seja, é o máximo.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">agree</span> more. <span class="pt">= concordo totalmente</span></li>
+<li><span class="r1">Things</span> <span class="r4">couldn't</span> <span class="r2">be</span> better. <span class="pt">= está tudo ótimo</span></li>
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">care</span> less. <span class="pt">= não estou nem aí</span></li>
+<li><span class="r1">It</span> <span class="r4">couldn't</span> <span class="r2">be</span> easier. <span class="pt">= é facílimo</span></li>
+</ul>
+
+<h3>A forma</h3>
+<p class="cond">Afirmativa — igual para todas as pessoas</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">swim</span>.</li>
+<li><span class="r1">She</span> <span class="r4">could</span> <span class="r2">swim</span>. <span class="pt">— <s>coulds</s></span></li>
+</ul>
+<p class="cond">Negativa — could not → couldn't</p>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">couldn't</span><i>+</i><span class="r2">verbo</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">could not</span> <span class="r2">sleep</span>. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">sleep</span>. <span class="pt">— <s>didn't could</s></span></li>
+</ul>
+<p class="cond">Pergunta — could antes do sujeito, sem DID</p>
+<div class="formula"><span class="r4">could</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">verbo</span><i>?</i></div>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">swim</span> as a child? <span class="pt">— <s>Did you could</s></span><ul class="ex"><li>Yes, I could.</li><li>No, I couldn't.</li></ul></li>
+<li>Where <span class="r4">could</span> <span class="r1">I</span> <span class="r2">buy</span> a charger?</li>
+<li><span class="r1">Who</span> <span class="r4">could</span> <span class="r2">help</span> us? <span class="pt">— pergunta sobre o sujeito</span></li>
+</ul>
+<p>A resposta curta <i>Yes, I could</i> só serve para perguntas sobre o passado ou hipóteses, não para pedidos.</p>
+<p class="cond">Pronúncia</p>
+<ul class="ex">
+<li>could /kʊd/ <span class="pt">— o L é mudo; rima com <i>good</i></span></li>
+<li>couldn't /ˈkʊdnt/</li>
+</ul>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>She could read at four.</td></tr>
+<tr><td>Negativa</td><td>She could not read at four.<br>She couldn't read at four.</td></tr>
+<tr><td>Pergunta</td><td>Could she read at four?</td></tr>
+<tr><td>Pergunta negativa</td><td>Couldn't she read at four?</td></tr>
+<tr><td>Resposta curta</td><td>Yes, she could.<br>No, she couldn't.</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">I could care less — o mesmo que I couldn't care less</p>
+<ul class="ex">
+<li>I could care less what they think. <span class="pt">— comum nos Estados Unidos, criticado; padrão: I couldn't care less.</span></li>
+</ul>
+<p class="cond">Could of — erro de escrita por could've</p>
+<ul class="ex">
+<li>I could of told you. <span class="pt">— padrão: I could've told you = I could have told you.</span></li>
+</ul>
+<p class="cond">Coulda — could have na fala rápida</p>
+<ul class="ex">
+<li>Woulda, coulda, shoulda. <span class="pt">— would have, could have, should have: lamentar o que não se fez</span></li>
+</ul>
+<p class="cond">Might could — dialeto do sul dos Estados Unidos</p>
+<ul class="ex">
+<li>We might could go tomorrow. <span class="pt">— padrão: We might be able to go tomorrow.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Consegui" numa ocasião não é COULD.</b><br>✓ I managed to open the door.<br>✓ I was able to open the door.<br><span class="no">✗ <s>I could open the door.</s> <span class="pt">— nesse sentido</span></span></li>
+<li><b>"Conseguir" + coisa é GET.</b><br>✓ I got the job!<br><span class="no">✗ <s>I could the job!</s></span></li>
+<li><b>Na resposta a um pedido, use CAN.</b><br>✓ Could you help me? — Sure, I can.<br><span class="no">✗ <s>Yes, I could.</s></span></li>
+<li><b>COULD não leva TO, S nem DID.</b><br>✓ Could you swim as a child?<br>✓ I couldn't sleep.<br><span class="no">✗ <s>Did you could swim?</s></span><br><span class="no">✗ <s>I didn't could sleep.</s></span><br><span class="no">✗ <s>She could to swim.</s></span></li>
+<li><b>"Poderia ter" é COULD HAVE + particípio.</b><br>✓ You could have called me.<br><span class="no">✗ <s>You could called me.</s></span><br><span class="no">✗ <s>You could had called me.</s></span></li>
+<li><b>"Pode ser que chova amanhã" não é CAN.</b><br>✓ It could rain tomorrow.<br><span class="no">✗ <s>It can rain tomorrow.</s></span></li>
+<li><b>"Pode ser que não" não é COULDN'T.</b><br>✓ She might not come. <span class="pt">— talvez não venha</span><br><span class="no">She couldn't come. <span class="pt">— não pôde vir</span></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Could</h2>
-    <h3>The past of CAN</h3>
-    <ul>
-      <li>When I was young, I could stay up all night.</li>
-      <li>She couldn't finish her work yesterday.</li>
-      <li>In 1872, fewer than one in five Brazilians could read.</li>
-    </ul>
-    <p class="note"><i>Could</i> is for general ability in the past. For an achievement on one occasion, use <i>was able to</i> or <i>managed to</i>: The sea was rough, but I was able to swim to the boat. In the negative, <i>couldn't</i> always works.</p>
-    <h3>Polite requests</h3>
-    <ul>
-      <li>Could you do me a favor?<br>Could I use your phone?</li>
-      <li><i>Could</i> is more polite than <i>can</i>. Answer with <i>can</i>: "Could you help me?" — "Sure, I can." (<s>Yes, I could</s>)</li>
-    </ul>
-    <h3>Possibility and suggestions</h3>
-    <ul>
-      <li>Possibility: It could rain later.<br>That could be a problem.</li>
-      <li>Suggestion: We could go to the beach on Saturday.</li>
-      <li>Hypothesis: If I could fly, I'd go to Japan every weekend.</li>
-    </ul>
-    <h3>The four COULDs</h3>
-    <table>
-      <tr><th>Use</th><th>Example</th></tr>
-      <tr><td>Past ability</td><td>When I was ten, I <b>could</b> swim really well.</td></tr>
-      <tr><td>Polite request</td><td><b>Could</b> you open the window?</td></tr>
-      <tr><td>Possibility</td><td>Take a coat. It <b>could</b> get cold.</td></tr>
-      <tr><td>Suggestion</td><td>We <b>could</b> order a pizza.</td></tr>
-    </table>
-    <p>Only ability is about the past. In the other uses, <i>could</i> is about the present or the future, despite its form.</p>
-    <h3>Modal rules</h3>
-    <p>No S, no TO, no DO: She could swim (<s>coulds</s><br><s>could to</s>)<br>Could you…? (<s>Did you could</s>)<br>I couldn't (<s>didn't could</s>).</p>
-    <p class="note">Expression: I couldn't care less.</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>A success on one occasion is not COULD</b>: I <b>got</b> the job! I <b>managed to</b> open the door. / I <b>was able to</b> open the door. (<s>I could open the door</s>, with this meaning)</li>
-      <li><b>To answer a request with COULD, use CAN</b>: "Could you help me?" — "Sure, I <b>can</b>." (<s>Yes, I could</s>)</li>
-      <li><b>COULD takes no TO or DID</b>: <b>Could</b> you swim as a child? I <b>couldn't</b> sleep. (<s>Did you could</s>, <s>I didn't could</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Could</h2>
+<p class="gist"><b>Could</b> is the past of <i>can</i>,<br>and also the polite and hypothetical form of <i>can</i> in the present and the future.</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">could</span><span class="r2">verb</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">could</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<h3>The uses of COULD</h3>
+<table>
+<tr><th>Use</th><th>Example</th></tr>
+<tr><td>Past ability</td><td>When I was ten, I <b>could</b> swim really well.</td></tr>
+<tr><td>Past permission</td><td>As a kid, I <b>could</b> stay up late on Fridays.</td></tr>
+<tr><td>Polite request</td><td><b>Could</b> you open the window?</td></tr>
+<tr><td>Possibility</td><td>Take a coat. It <b>could</b> get cold.</td></tr>
+<tr><td>Suggestion</td><td>We <b>could</b> order a pizza.</td></tr>
+<tr><td>Hypothesis</td><td>If I had time, I <b>could</b> help you.</td></tr>
+</table>
+<p>Only the first two are about the past. In the others, <i>could</i> is about the present or the future, despite its form.</p>
+
+<h3>Past ability</h3>
+<p class="cond">General ability — what someone knew how to do or was able to do</p>
+<ul class="ex">
+<li>When I was young, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">stay up</span> all night.</li>
+<li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">run</span> a marathon in the past, but now I can't anymore.</li>
+<li>In 1872, fewer than one in five Brazilians <span class="r4">could</span> <span class="r2">read</span>.</li>
+</ul>
+<p class="cond">Negative — couldn't always works</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">couldn't</span> <span class="r2">finish</span> her work yesterday, but she will today.</li>
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">open</span> the door.</li>
+</ul>
+<p class="cond">An achievement on one occasion — was able to or managed to, not could</p>
+<ul class="ex">
+<li>The sea was rough, but <span class="r1">I</span> <span class="r4">was able to</span> <span class="r2">swim</span> to the boat. <span class="pt">— <s>I could swim</s></span></li>
+<li><span class="r1">We</span> <span class="r4">managed to</span> <span class="r2">get</span> the last tickets. <span class="pt">— with some effort</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> With verbs of perception and of the mind (see, hear, smell, taste, feel, understand, remember), <i>could</i> works on a specific occasion.<ul class="ex"><li><span class="r1">We</span> <span class="r4">could</span> <span class="r2">hear</span> the music from the street.</li><li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">see</span> the mountains from the hotel.</li></ul></li>
+<li><span class="tag">Exception</span> With <i>only</i>, <i>hardly</i> and <i>almost</i>, which give an almost negative meaning, <i>could</i> also works.<ul class="ex"><li><span class="r1">I</span> <span class="r4">could</span> only <span class="r2">find</span> one shoe.</li><li><span class="r1">He</span> <span class="r4">could</span> hardly <span class="r2">breathe</span>.</li></ul></li>
+</ol>
+<p>More on this in the lesson Can × Be Able To (B1).</p>
+
+<h3>Past permission</h3>
+<p class="cond">A general rule in the past — could</p>
+<ul class="ex">
+<li>As a kid, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">stay up</span> late on Fridays.</li>
+<li>In the old school, <span class="r1">students</span> <span class="r4">couldn't</span> <span class="r2">use</span> phones at all.</li>
+</ul>
+<p class="cond">Permission on one occasion — was allowed to</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">was allowed to</span> <span class="r2">leave</span> early yesterday. <span class="pt">— <s>I could leave early yesterday</s>, with this meaning</span></li>
+</ul>
+
+<h3>CAN in reported speech</h3>
+<p>When you report what someone said, <i>can</i> usually becomes <i>could</i>.</p>
+<ul class="ex">
+<li>"I can come." <span class="ar">→</span> <span class="r1">She</span> said she <span class="r4">could</span> <span class="r2">come</span>.</li>
+<li>"Can you swim?" <span class="ar">→</span> <span class="r1">He</span> asked if I <span class="r4">could</span> <span class="r2">swim</span>.</li>
+</ul>
+<p>More in the lesson Reported Speech (B1).</p>
+
+<h3>Polite requests</h3>
+<p class="cond">Could you…? — asking someone to do something</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">do</span> me a favor, please?</li>
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">go</span> with me to the supermarket?</li>
+</ul>
+<p class="cond">Could I…? — asking for permission</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">I</span> <span class="r2">use</span> your phone?</li>
+<li><span class="r4">Could</span> <span class="r1">I</span> <span class="r2">have</span> the check, please?</li>
+</ul>
+<p class="cond">Even more polite — could … possibly</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> possibly <span class="r2">lend</span> me your car?</li>
+<li><span class="r4">Could</span> <span class="r1">I</span> possibly <span class="r2">leave</span> a little early today?</li>
+</ul>
+<p class="cond">The answer — with can, never with could</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">help</span> me?<ul class="ex"><li>Sure, I can. <span class="pt">— <s>Yes, I could.</s></span></li><li>Sorry, I can't.</li></ul></li>
+<li><span class="r4">Could</span> <span class="r1">I</span> <span class="r2">sit</span> here?<ul class="ex"><li>Yes, of course you can. <span class="pt">— <s>Yes, you could.</s></span></li><li>Sure, go ahead.</li></ul></li>
+</ul>
+<table>
+<tr><th>Request</th><th>Tone</th></tr>
+<tr><td>Can you help me?</td><td>direct, among friends</td></tr>
+<tr><td>Could you help me?</td><td>polite, works in any situation</td></tr>
+<tr><td>Could you possibly help me?</td><td>very polite, for a big favor</td></tr>
+<tr><td>Would you mind helping me?</td><td>very polite — with -⁠ING</td></tr>
+</table>
+<ol class="exc">
+<li><span class="tag">Exception</span> In a request, <i>could I</i> is present. In a question about the past, it is ability: <i>Could you swim as a child?</i></li>
+</ol>
+
+<h3>Possibility</h3>
+<p class="cond">Maybe — in the present or the future</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r4">could</span> <span class="r2">rain</span> later.</li>
+<li><span class="r1">That</span> <span class="r4">could</span> <span class="r2">be</span> a problem.</li>
+<li>Someone's at the door. <span class="r1">It</span> <span class="r4">could</span> <span class="r2">be</span> Ana.</li>
+</ul>
+<p class="cond">In questions — Could it be…?</p>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">it</span> <span class="r2">be</span> a virus? <span class="pt">= Is it possible that it's a virus?</span></li>
+</ul>
+<p class="cond">COULDN'T — impossible, not "maybe not"</p>
+<ul class="ex">
+<li><span class="r1">That</span> <span class="r4">couldn't</span> <span class="r2">be</span> true. <span class="pt">= There's no way it's true.</span></li>
+<li><span class="r1">She</span> <span class="r4">couldn't</span> <span class="r2">be</span> in Paris; I saw her an hour ago.</li>
+</ul>
+<p>For "maybe not", use <b>might not</b> or <b>may not</b>: <i>It might not rain.</i> More in the lesson Modal Verbs: Advice and Possibility (A2).</p>
+<p class="cond">Can × could for possibility</p>
+<ul class="ex">
+<li><span class="r1">Smoking</span> <span class="r4">can</span> <span class="r2">cause</span> cancer. <span class="pt">— a general fact, it sometimes happens</span></li>
+<li><span class="r1">This</span> <span class="r4">could</span> <span class="r2">be</span> serious. <span class="pt">— a specific situation</span></li>
+</ul>
+<p>For a specific situation, use <i>could</i>, <i>might</i> or <i>may</i>, not <i>can</i>: <s>It can rain tomorrow.</s></p>
+
+<h3>Suggestions</h3>
+<p class="cond">An idea, with no pressure</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r4">could</span> <span class="r2">go</span> to the beach on Saturday.</li>
+<li><span class="r1">You</span> <span class="r4">could</span> <span class="r2">ask</span> your teacher.</li>
+</ul>
+<p class="cond">You could always… — an alternative</p>
+<ul class="ex">
+<li>If the store is closed, <span class="r1">you</span> <span class="r4">could</span> always <span class="r2">order</span> online.</li>
+</ul>
+<p class="cond">Couldn't you…? / Couldn't we…? — an insistent suggestion</p>
+<ul class="ex">
+<li><span class="r4">Couldn't</span> <span class="r1">we</span> <span class="r2">leave</span> a bit later?</li>
+</ul>
+
+<h3>Hypotheses</h3>
+<p class="cond">With IF — what would be possible in another situation</p>
+<ul class="ex">
+<li>If I had more time, <span class="r1">I</span> <span class="r4">could</span> <span class="r2">help</span> you.</li>
+<li><span class="r1">You</span> <span class="r4">could</span> <span class="r2">make</span> more money if you worked more.</li>
+<li>If I <span class="r4">could</span> <span class="r2">lift</span> 200 kg, I would be very happy. <span class="pt">— could instead of can in the IF clause</span></li>
+</ul>
+<p>More in the lesson Second Conditional (B1).</p>
+<p class="cond">I wish I could</p>
+<ul class="ex">
+<li><span class="r1">I</span> wish <span class="r1">I</span> <span class="r4">could</span> <span class="r2">speak</span> French.</li>
+<li><span class="r1">I</span>'d love to come. I wish <span class="r1">I</span> <span class="r4">could</span>!</li>
+</ul>
+<p class="cond">Exaggeration — a strong wish or an extreme state</p>
+<ul class="ex">
+<li><span class="r1">I</span>'m so hungry <span class="r1">I</span> <span class="r4">could</span> <span class="r2">eat</span> a horse. <span class="pt">= I'm starving.</span></li>
+<li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">sleep</span> for a week.</li>
+</ul>
+
+<h3>Criticism and annoyance</h3>
+<p class="cond">You could at least… — the minimum you expected</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">could</span> at least <span class="r2">say</span> thank you.</li>
+</ul>
+<p class="cond">Could have + past participle — what didn't happen</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">could have</span> <span class="r2">told</span> me!</li>
+<li><span class="r1">I</span> <span class="r4">could have</span> <span class="r2">won</span>, but I gave up.</li>
+</ul>
+<p>More in the lesson Modals + Present Perfect (B2).</p>
+
+<h3>Expressions with COULDN'T + comparative</h3>
+<p>It couldn't be more, so it is the maximum.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">agree</span> more. <span class="pt">= I totally agree.</span></li>
+<li><span class="r1">Things</span> <span class="r4">couldn't</span> <span class="r2">be</span> better. <span class="pt">= Everything is great.</span></li>
+<li><span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">care</span> less. <span class="pt">= I don't care at all.</span></li>
+<li><span class="r1">It</span> <span class="r4">couldn't</span> <span class="r2">be</span> easier. <span class="pt">= It's very easy.</span></li>
+</ul>
+
+<h3>The form</h3>
+<p class="cond">Affirmative — the same for every person</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">could</span> <span class="r2">swim</span>.</li>
+<li><span class="r1">She</span> <span class="r4">could</span> <span class="r2">swim</span>. <span class="pt">— <s>coulds</s></span></li>
+</ul>
+<p class="cond">Negative — could not → couldn't</p>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">couldn't</span><i>+</i><span class="r2">verb</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">could not</span> <span class="r2">sleep</span>. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">couldn't</span> <span class="r2">sleep</span>. <span class="pt">— <s>didn't could</s></span></li>
+</ul>
+<p class="cond">Question — could before the subject, no DID</p>
+<div class="formula"><span class="r4">could</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">verb</span><i>?</i></div>
+<ul class="ex">
+<li><span class="r4">Could</span> <span class="r1">you</span> <span class="r2">swim</span> as a child? <span class="pt">— <s>Did you could</s></span><ul class="ex"><li>Yes, I could.</li><li>No, I couldn't.</li></ul></li>
+<li>Where <span class="r4">could</span> <span class="r1">I</span> <span class="r2">buy</span> a charger?</li>
+<li><span class="r1">Who</span> <span class="r4">could</span> <span class="r2">help</span> us? <span class="pt">— a question about the subject</span></li>
+</ul>
+<p>The short answer <i>Yes, I could</i> only works for questions about the past or hypotheses, not for requests.</p>
+<p class="cond">Pronunciation</p>
+<ul class="ex">
+<li>could /kʊd/ <span class="pt">— the L is silent; it rhymes with <i>good</i></span></li>
+<li>couldn't /ˈkʊdnt/</li>
+</ul>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>She could read at four.</td></tr>
+<tr><td>Negative</td><td>She could not read at four.<br>She couldn't read at four.</td></tr>
+<tr><td>Question</td><td>Could she read at four?</td></tr>
+<tr><td>Negative question</td><td>Couldn't she read at four?</td></tr>
+<tr><td>Short answer</td><td>Yes, she could.<br>No, she couldn't.</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">I could care less — the same as I couldn't care less</p>
+<ul class="ex">
+<li>I could care less what they think. <span class="pt">— common in the US, often criticized; standard: I couldn't care less.</span></li>
+</ul>
+<p class="cond">Could of — a spelling mistake for could've</p>
+<ul class="ex">
+<li>I could of told you. <span class="pt">— standard: I could've told you = I could have told you.</span></li>
+</ul>
+<p class="cond">Coulda — could have in fast speech</p>
+<ul class="ex">
+<li>Woulda, coulda, shoulda. <span class="pt">— would have, could have, should have: regretting what you didn't do</span></li>
+</ul>
+<p class="cond">Might could — a Southern US dialect</p>
+<ul class="ex">
+<li>We might could go tomorrow. <span class="pt">— standard: We might be able to go tomorrow.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>A success on one occasion is not COULD.</b><br>✓ I managed to open the door.<br>✓ I was able to open the door.<br><span class="no">✗ <s>I could open the door.</s> <span class="pt">— with this meaning</span></span></li>
+<li><b>"Conseguir" + a thing is GET, not could.</b><br>✓ I got the job!<br><span class="no">✗ <s>I could the job!</s></span></li>
+<li><b>Answer a request with CAN.</b><br>✓ Could you help me? — Sure, I can.<br><span class="no">✗ <s>Yes, I could.</s></span></li>
+<li><b>COULD takes no TO, S or DID.</b><br>✓ Could you swim as a child?<br>✓ I couldn't sleep.<br><span class="no">✗ <s>Did you could swim?</s></span><br><span class="no">✗ <s>I didn't could sleep.</s></span><br><span class="no">✗ <s>She could to swim.</s></span></li>
+<li><b>"Could have" takes a past participle.</b><br>✓ You could have called me.<br><span class="no">✗ <s>You could called me.</s></span><br><span class="no">✗ <s>You could had called me.</s></span></li>
+<li><b>A specific possibility in the future is not CAN.</b><br>✓ It could rain tomorrow.<br><span class="no">✗ <s>It can rain tomorrow.</s></span></li>
+<li><b>"Maybe not" is not COULDN'T.</b><br>✓ She might not come. <span class="pt">— maybe she won't come</span><br><span class="no">She couldn't come. <span class="pt">— she wasn't able to come</span></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

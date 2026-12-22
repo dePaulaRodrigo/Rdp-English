@@ -196,7 +196,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"could","title":"Could","area":"Inglês Cotidiano","icon":"🛎️","color":"#f3efe6","level":"A2","part":7,"order":32,"tags":["could","couldn't","past ability","polite requests","suggestions","possibility","was able to","childhood","hotel"],"kw":["O passado de CAN","Pedidos educados","\"Poderia\": possibilidade e sugestão","Os quatro COULDs","Regras de modal","The past of CAN","Polite requests","Possibility and suggestions","The four COULDs","Modal rules"],"v":"27894180","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"could","title":"Could","area":"Inglês Cotidiano","icon":"🛎️","color":"#f3efe6","level":"A2","part":7,"order":32,"tags":["could","couldn't","past ability","polite requests","suggestions","possibility","was able to","childhood","hotel"],"kw":["Os usos de COULD","Habilidade no passado","Permissão no passado","CAN no discurso indireto","Pedidos educados","Possibilidade","Sugestões","Hipóteses","Crítica e irritação","Expressões com COULDN'T + comparativo","The uses of COULD","Past ability","Past permission","CAN in reported speech","Polite requests","Possibility","Suggestions","Hypotheses","Criticism and annoyance","Expressions with COULDN'T + comparative"],"v":"b9fedc18","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":11},
 {"id":"dialogue-hard","type":"gap","n":10},
