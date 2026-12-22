@@ -5,65 +5,457 @@ addLesson({
   tags:["relative clauses","who","which","that","where","when","what","omitting the pronoun","no repeated pronoun","describing people and places"],
   explanation:{
 pt:`
-    <h2>O \"que\" do português</h2>
-    <p>O \"que\" de \"o homem que ligou\" tem várias traduções:</p>
-    <table>
-      <tr><th>Pronome</th><th>Para</th><th>Exemplo</th></tr>
-      <tr><td><b>who</b></td><td>pessoas</td><td>The man who called you is my boss.</td></tr>
-      <tr><td><b>which</b></td><td>coisas, animais</td><td>The car which I bought is red.</td></tr>
-      <tr><td><b>that</b></td><td>pessoas e coisas (mais comum na fala)</td><td>The car that I bought is red.</td></tr>
-      <tr><td><b>where</b></td><td>lugares</td><td>This is the city where I was born.</td></tr>
-      <tr><td><b>when</b></td><td>tempo</td><td>I remember the day when we met.</td></tr>
-      <tr><td><b>whose</b></td><td>posse (cujo)</td><td>The woman whose car was stolen…</td></tr>
-    </table>
-    <h3>Quando o pronome pode sair</h3>
-    <ul>
-      <li>Objeto (vem antes de outro sujeito): pode sair — The car (that) <b>I</b> bought is red.</li>
-      <li>Sujeito: não pode — The man <b>who called</b> you is my boss. (<s>The man called you is my boss</s>)</li>
-    </ul>
-    <h3>THAT obrigatório</h3>
-    <p>Depois de superlativos e de <i>all, everything, nothing, only</i>: the best movie <b>that</b> I've seen<br>everything <b>that</b> I know</p>
-    <h3>Nada de pronome repetido</h3>
-    <p>The book that I read <s>it</s> was great → The book that I read was great.</p>
-    <h3>WHERE × THAT para lugares</h3>
-    <ul>
-      <li><b>where</b> + oração completa: the city <b>where I was born</b></li>
-      <li>Se o lugar é sujeito: the city <b>that has</b> the best food (<s>where has</s>)</li>
-      <li>Informal: the city (that) I was born <b>in</b></li>
-    </ul>
-    <h3>WHAT = o que (a coisa que)</h3>
-    <p><b>What</b> I need is sleep (<s>That I need</s>).<br>Mas: Everything <b>that</b> you said (<s>everything what</s>).</p>
-    <p class="note">The man who invented the World Wide Web is Tim Berners-Lee.</p>`,
+<div class="kit">
+<h2>Orações relativas: who, which, that, where</h2>
+<p class="gist">O "que" de "o homem que ligou" tem várias traduções, conforme a palavra a que ele se refere.<br>The man who called you is my boss. = O homem que ligou para você é o meu chefe.</p>
+<div class="legend"><span class="r1">a quem a oração se refere</span><span class="r2">pronome relativo</span></div>
+<div class="formula"><span class="r1">substantivo</span><i>+</i><span class="r2">who / which / that / where…</span><i>+</i><span>oração</span></div>
+
+<h3>O "que" do português</h3>
+<table>
+<tr><th>Pronome</th><th>Para</th></tr>
+<tr><td><b>who</b></td><td>pessoas</td></tr>
+<tr><td><b>which</b></td><td>coisas e animais</td></tr>
+<tr><td><b>that</b></td><td>pessoas, coisas e animais</td></tr>
+<tr><td><b>where</b></td><td>lugares <span class="pt">= onde</span></td></tr>
+<tr><td><b>when</b></td><td>tempo <span class="pt">= quando, em que</span></td></tr>
+<tr><td><b>why</b></td><td>motivo <span class="pt">= por que</span></td></tr>
+<tr><td><b>whose</b></td><td>posse <span class="pt">= cujo, de quem</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> called you is my boss.</li>
+<li><span class="r1">The car</span> <span class="r2">which</span> I bought is red.</li>
+<li><span class="r1">The car</span> <span class="r2">that</span> I bought is red.</li>
+<li>This is <span class="r1">the city</span> <span class="r2">where</span> I was born.</li>
+<li>I remember <span class="r1">the day</span> <span class="r2">when</span> we met.</li>
+<li>That's <span class="r1">the reason</span> <span class="r2">why</span> I came.</li>
+<li><span class="r1">The woman</span> <span class="r2">whose</span> car was stolen called the police.</li>
+</ul>
+<p>A oração relativa diz <b>qual</b> pessoa ou coisa: sem ela, a frase perde a informação principal. <i>The man is my boss</i> — que homem?</p>
+
+<h3>WHO — pessoas</h3>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> invented the World Wide Web is Tim Berners-Lee.</li>
+<li>I have <span class="r1">a friend</span> <span class="r2">who</span> speaks five languages.</li>
+<li><span class="r1">People</span> <span class="r2">who</span> exercise sleep better.</li>
+</ul>
+<p class="cond">Animais de estimação — who é comum e aceito</p>
+<ul class="ex">
+<li>We have <span class="r1">a dog</span> <span class="r2">who</span> hates the mailman.</li>
+</ul>
+
+<h3>WHICH e THAT — coisas</h3>
+<p class="cond">that — o mais comum no inglês americano</p>
+<ul class="ex">
+<li><span class="r1">The book</span> <span class="r2">that</span> you lent me is great.</li>
+<li>Ethiopia is <span class="r1">the country</span> <span class="r2">that</span> the coffee plant comes from.</li>
+</ul>
+<p class="cond">which — também correto; mais frequente no inglês britânico</p>
+<ul class="ex">
+<li><span class="r1">The book</span> <span class="r2">which</span> you lent me is great.</li>
+</ul>
+<p>Nos Estados Unidos, os manuais de redação preferem <b>that</b> nas orações sem vírgula e reservam <b>which</b> para as orações com vírgula.</p>
+
+<h3>THAT — também para pessoas</h3>
+<ul class="ex">
+<li><span class="r1">The people</span> <span class="r2">that</span> work here are very friendly.</li>
+<li>She's <span class="r1">the teacher</span> <span class="r2">that</span> helped me most.</li>
+</ul>
+<p><b>That</b> para pessoas é normal, sobretudo na fala. Em texto formal, prefira <b>who</b>.</p>
+
+<h3>Sujeito ou objeto: quando o pronome pode sair</h3>
+<p class="cond">Pronome como sujeito — vem direto o verbo: não pode sair</p>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> called you is my boss. <span class="pt">— <s>The man called you is my boss.</s></span></li>
+<li><span class="r1">The bus</span> <span class="r2">that</span> goes downtown is late.</li>
+</ul>
+<p class="cond">Pronome como objeto — vem outro sujeito: pode sair</p>
+<ul class="ex">
+<li><span class="r1">The car</span> (<span class="r2">that</span>) I bought is red.</li>
+<li><span class="r1">The woman</span> (<span class="r2">who</span>) I met yesterday is a doctor.</li>
+<li><span class="r1">The movie</span> (<span class="r2">that</span>) we watched was boring.</li>
+</ul>
+<p>Teste: depois do pronome vem um sujeito (<i>I, we, my boss</i>)? Então ele é objeto e pode sair. Na fala, quase sempre sai.</p>
+
+<h3>A preposição no fim</h3>
+<p class="cond">A preposição fica depois do verbo, e o pronome costuma sair</p>
+<ul class="ex">
+<li><span class="r1">The house</span> (<span class="r2">that</span>) I live in is small. <span class="pt">= A casa em que eu moro…</span></li>
+<li><span class="r1">The guy</span> (<span class="r2">who</span>) I work with is from Chile. <span class="pt">= O cara com quem eu trabalho…</span></li>
+<li><span class="r1">The music</span> (<span class="r2">that</span>) she listens to is too loud.</li>
+</ul>
+<p>A versão formal põe a preposição antes: <i>the house in which I live</i>, <i>the man with whom I work</i>. Veja a lição Relative Clauses: Commas, Whom, Which (B2).</p>
+
+<h3>Concordância</h3>
+<p class="cond">O verbo concorda com a palavra a que o pronome se refere</p>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> lives next door is a doctor.</li>
+<li><span class="r1">The people</span> <span class="r2">who</span> live next door are doctors.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Em <b>one of the… who</b>, o verbo vai para o plural na norma culta: o pronome se refere ao grupo.<ul class="ex"><li>She's one of <span class="r1">the few people</span> <span class="r2">who</span> speak Japanese here.</li></ul></li>
+</ol>
+
+<h3>Nada de pronome repetido</h3>
+<p class="cond">O relativo já ocupa o lugar do objeto</p>
+<ul class="ex">
+<li><span class="r1">The book</span> <span class="r2">that</span> I read was great. <span class="pt">— <s>The book that I read it was great.</s></span></li>
+<li><span class="r1">The woman</span> <span class="r2">who</span> I met is a doctor. <span class="pt">— <s>The woman who I met her…</s></span></li>
+</ul>
+<p>Na fala, o português às vezes repete: "o livro que eu li <i>ele</i>". Em inglês, nunca.</p>
+
+<h3>THAT depois de all, everything, superlativo</h3>
+<p class="cond">all, everything, nothing, something, anything, the only, the first, the last, superlativo — that ou nada</p>
+<ul class="ex">
+<li>It's <span class="r1">the best movie</span> (<span class="r2">that</span>) I've ever seen.</li>
+<li><span class="r1">Everything</span> (<span class="r2">that</span>) I know, I learned from my mom.</li>
+<li><span class="r1">All</span> (<span class="r2">that</span>) I want is some rest.</li>
+<li><span class="r1">The only thing</span> (<span class="r2">that</span>) matters is your health.</li>
+</ul>
+<p>Para coisas, <b>which</b> soa estranho nessas posições. Para pessoas, <b>who</b> também funciona: <i>the only person who understood</i>.</p>
+
+<h3>WHERE × THAT para lugares</h3>
+<p class="cond">where = onde — depois vem uma oração completa, com sujeito e verbo</p>
+<ul class="ex">
+<li>This is <span class="r1">the city</span> <span class="r2">where</span> I was born.</li>
+<li><span class="r1">The restaurant</span> <span class="r2">where</span> we had dinner closed.</li>
+</ul>
+<p class="cond">that / which — quando o lugar é sujeito ou objeto do verbo</p>
+<ul class="ex">
+<li>This is <span class="r1">the city</span> <span class="r2">that</span> has the best food. <span class="pt">— <s>where has</s></span></li>
+<li><span class="r1">The city</span> (<span class="r2">that</span>) I visited was beautiful. <span class="pt">— <s>where I visited</s>: visit pede objeto</span></li>
+</ul>
+<p class="cond">Informal — that ou nada, com a preposição no fim</p>
+<ul class="ex">
+<li>This is <span class="r1">the city</span> I was born in.</li>
+</ul>
+
+<h3>WHEN e WHY</h3>
+<p class="cond">when — depois de day, time, year, moment; pode sair ou virar that</p>
+<ul class="ex">
+<li>I remember <span class="r1">the day</span> (<span class="r2">when</span>) we met.</li>
+<li>2015 was <span class="r1">the year</span> (<span class="r2">that</span>) I graduated.</li>
+</ul>
+<p class="cond">why — só depois de reason; pode sair ou virar that</p>
+<ul class="ex">
+<li>That's <span class="r1">the reason</span> (<span class="r2">why</span>) I came.</li>
+<li><span class="r1">The reason</span> (<span class="r2">that</span>) I called is simple.</li>
+</ul>
+
+<h3>WHOSE — cujo, de quem</h3>
+<p class="cond">whose + substantivo — para pessoas e também para coisas</p>
+<ul class="ex">
+<li><span class="r1">The woman</span> <span class="r2">whose</span> car was stolen called the police.</li>
+<li>I have <span class="r1">a friend</span> <span class="r2">whose</span> father is a pilot.</li>
+<li>It's <span class="r1">a city</span> <span class="r2">whose</span> history goes back 500 years.</li>
+</ul>
+<p>Veja a lição Whose (A2).</p>
+
+<h3>WHAT = o que, a coisa que</h3>
+<p class="cond">what já inclui a coisa: what = the thing that</p>
+<ul class="ex">
+<li><span class="r2">What</span> I need is sleep. <span class="pt">— <s>That I need is sleep.</s></span></li>
+<li>I don't understand <span class="r2">what</span> you said.</li>
+<li>This is exactly <span class="r2">what</span> I wanted.</li>
+</ul>
+<p class="cond">Com everything, all, something: that, não what</p>
+<ul class="ex">
+<li><span class="r1">Everything</span> <span class="r2">that</span> you said is true. <span class="pt">— <s>everything what</s></span></li>
+</ul>
+<p class="cond">"O que" referindo-se à frase inteira — vírgula + which</p>
+<ul class="ex">
+<li>He didn't call, <span class="r2">which</span> made me angry. <span class="pt">= …o que me irritou. — <s>what made me angry</s></span></li>
+</ul>
+
+<h3>Com vírgula: outra regra</h3>
+<p class="cond">A oração entre vírgulas só acrescenta informação</p>
+<ul class="ex">
+<li><span class="r1">My mother</span>, <span class="r2">who</span> is 70, still works every day.</li>
+</ul>
+<p>Com vírgula, não se usa <i>that</i> e o pronome nunca sai. Veja a lição Relative Clauses: Commas, Whom, Which (B2).</p>
+
+<h3>Orações reduzidas</h3>
+<p class="cond">-⁠ING no lugar de who / that + verbo — sentido ativo</p>
+<ul class="ex">
+<li><span class="r1">The man</span> sitting by the window is my uncle. <span class="pt">= The man who is sitting…</span></li>
+</ul>
+<p class="cond">Particípio no lugar de that / which + be + particípio — sentido passivo</p>
+<ul class="ex">
+<li><span class="r1">The car</span> parked outside is mine. <span class="pt">= The car that is parked outside…</span></li>
+</ul>
+
+<h3>O nosso "que", "onde" e "o qual"</h3>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>a moça que trabalha comigo</td><td>the girl who works with me</td></tr>
+<tr><td>a escola onde meu filho estuda</td><td>the school where my son studies</td></tr>
+<tr><td>a pessoa com quem falei</td><td>the person I talked to</td></tr>
+<tr><td>o homem cujo filho…</td><td>the man whose son…</td></tr>
+<tr><td>o que eu quero</td><td>what I want</td></tr>
+<tr><td>tudo o que eu sei</td><td>everything I know</td></tr>
+<tr><td>Ele saiu, o que foi bom.</td><td>He left, which was good.</td></tr>
+</table>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem na fala, em filmes e em redes sociais. São reais: entenda, mas não use em textos formais.</p>
+<p class="cond">Pronome sujeito omitido — fala informal</p>
+<ul class="ex">
+<li>There's a guy at the door wants to talk to you. <span class="pt">— padrão: a guy who wants…</span></li>
+</ul>
+<p class="cond">that + possessivo no lugar de whose</p>
+<ul class="ex">
+<li>The guy that his car broke down… <span class="pt">— padrão: The guy whose car broke down…</span></li>
+</ul>
+<p class="cond">what como relativo — dialetal britânico</p>
+<ul class="ex">
+<li>The man what I saw… <span class="pt">— padrão: The man (who) I saw…</span></li>
+</ul>
+<p class="cond">Which no começo da frase — fala informal</p>
+<ul class="ex">
+<li>I missed the bus. Which is why I'm late. <span class="pt">— na escrita: …the bus, which is why I'm late.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Pronome sujeito não sai.</b><br>✓ The man who called you is my boss.<br><span class="no">✗ <s>The man called you is my boss.</s></span></li>
+<li><b>Não repita o objeto.</b><br>✓ The book that I read was great.<br><span class="no">✗ <s>The book that I read it was great.</s></span></li>
+<li><b>Who para pessoas, which para coisas.</b><br>✓ The doctor who treated me…<br><span class="no">✗ <s>The doctor which treated me…</s></span></li>
+<li><b>Where precisa de uma oração completa.</b><br>✓ The city I visited was beautiful.<br><span class="no">✗ <s>The city where I visited was beautiful.</s></span></li>
+<li><b>"O que" é what; "tudo o que" é everything (that).</b><br>✓ What I need is sleep. Everything I know…<br><span class="no">✗ <s>That I need is sleep.</s> <s>Everything what I know…</s></span></li>
+<li><b>"O que" para a frase inteira é , which.</b><br>✓ He was late, which annoyed me.<br><span class="no">✗ <s>He was late, what annoyed me.</s></span></li>
+<li><b>A preposição não some.</b><br>✓ The house I live in is small.<br><span class="no">✗ <s>The house I live is small.</s></span></li>
+<li><b>"Cujo" é whose, sem artigo depois.</b><br>✓ The man whose son is a doctor…<br><span class="no">✗ <s>The man whose the son…</s> <s>The man who his son…</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Relative pronouns</h2>
-    <p>Portuguese \"que\" in \"o homem que ligou\" has several translations:</p>
-    <table>
-      <tr><th>Pronoun</th><th>For</th><th>Example</th></tr>
-      <tr><td><b>who</b></td><td>people</td><td>The man who called you is my boss.</td></tr>
-      <tr><td><b>which</b></td><td>things, animals</td><td>The car which I bought is red.</td></tr>
-      <tr><td><b>that</b></td><td>people and things (most common in speech)</td><td>The car that I bought is red.</td></tr>
-      <tr><td><b>where</b></td><td>places</td><td>This is the city where I was born.</td></tr>
-      <tr><td><b>when</b></td><td>time</td><td>I remember the day when we met.</td></tr>
-      <tr><td><b>whose</b></td><td>possession</td><td>The woman whose car was stolen…</td></tr>
-    </table>
-    <h3>When the pronoun can be dropped</h3>
-    <ul>
-      <li>Object (another subject follows): it can go — The car (that) <b>I</b> bought is red.</li>
-      <li>Subject: it can't — The man <b>who called</b> you is my boss. (<s>The man called you is my boss</s>)</li>
-    </ul>
-    <h3>THAT is required</h3>
-    <p>After superlatives and <i>all, everything, nothing, only</i>: the best movie <b>that</b> I've seen<br>everything <b>that</b> I know</p>
-    <h3>No repeated pronoun</h3>
-    <p>The book that I read <s>it</s> was great → The book that I read was great.</p>
-    <h3>WHERE × THAT for places</h3>
-    <ul>
-      <li><b>where</b> + a complete clause: the city <b>where I was born</b></li>
-      <li>If the place is the subject: the city <b>that has</b> the best food (<s>where has</s>)</li>
-      <li>Informal: the city (that) I was born <b>in</b></li>
-    </ul>
-    <h3>WHAT = the thing that</h3>
-    <p><b>What</b> I need is sleep (<s>That I need</s>).<br>But: Everything <b>that</b> you said (<s>everything what</s>).</p>
-    <p class="note">The man who invented the World Wide Web is Tim Berners-Lee.</p>`
+<div class="kit">
+<h2>Relative Clauses: Who, Which, That, Where</h2>
+<p class="gist">The Portuguese "que" in "o homem que ligou" has several translations, depending on the word it refers to.<br>The man who called you is my boss.</p>
+<div class="legend"><span class="r1">what the clause refers to</span><span class="r2">relative pronoun</span></div>
+<div class="formula"><span class="r1">noun</span><i>+</i><span class="r2">who / which / that / where…</span><i>+</i><span>clause</span></div>
+
+<h3>Portuguese "que"</h3>
+<table>
+<tr><th>Pronoun</th><th>For</th></tr>
+<tr><td><b>who</b></td><td>people</td></tr>
+<tr><td><b>which</b></td><td>things and animals</td></tr>
+<tr><td><b>that</b></td><td>people, things and animals</td></tr>
+<tr><td><b>where</b></td><td>places <span class="pt">= onde</span></td></tr>
+<tr><td><b>when</b></td><td>time <span class="pt">= quando, em que</span></td></tr>
+<tr><td><b>why</b></td><td>reason <span class="pt">= por que</span></td></tr>
+<tr><td><b>whose</b></td><td>possession <span class="pt">= cujo, de quem</span></td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> called you is my boss.</li>
+<li><span class="r1">The car</span> <span class="r2">which</span> I bought is red.</li>
+<li><span class="r1">The car</span> <span class="r2">that</span> I bought is red.</li>
+<li>This is <span class="r1">the city</span> <span class="r2">where</span> I was born.</li>
+<li>I remember <span class="r1">the day</span> <span class="r2">when</span> we met.</li>
+<li>That's <span class="r1">the reason</span> <span class="r2">why</span> I came.</li>
+<li><span class="r1">The woman</span> <span class="r2">whose</span> car was stolen called the police.</li>
+</ul>
+<p>A relative clause says <b>which</b> person or thing: without it, the sentence loses its main information. <i>The man is my boss</i> — which man?</p>
+
+<h3>WHO — people</h3>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> invented the World Wide Web is Tim Berners-Lee.</li>
+<li>I have <span class="r1">a friend</span> <span class="r2">who</span> speaks five languages.</li>
+<li><span class="r1">People</span> <span class="r2">who</span> exercise sleep better.</li>
+</ul>
+<p class="cond">Pets — who is common and accepted</p>
+<ul class="ex">
+<li>We have <span class="r1">a dog</span> <span class="r2">who</span> hates the mailman.</li>
+</ul>
+
+<h3>WHICH and THAT — things</h3>
+<p class="cond">that — the most common in American English</p>
+<ul class="ex">
+<li><span class="r1">The book</span> <span class="r2">that</span> you lent me is great.</li>
+<li>Ethiopia is <span class="r1">the country</span> <span class="r2">that</span> the coffee plant comes from.</li>
+</ul>
+<p class="cond">which — also correct; more frequent in British English</p>
+<ul class="ex">
+<li><span class="r1">The book</span> <span class="r2">which</span> you lent me is great.</li>
+</ul>
+<p>In the United States, style guides prefer <b>that</b> in clauses without commas and keep <b>which</b> for clauses with commas.</p>
+
+<h3>THAT — also for people</h3>
+<ul class="ex">
+<li><span class="r1">The people</span> <span class="r2">that</span> work here are very friendly.</li>
+<li>She's <span class="r1">the teacher</span> <span class="r2">that</span> helped me most.</li>
+</ul>
+<p><b>That</b> for people is normal, especially in speech. In formal writing, prefer <b>who</b>.</p>
+
+<h3>Subject or object: when the pronoun can go</h3>
+<p class="cond">Pronoun as subject — the verb comes right after: it can't go</p>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> called you is my boss. <span class="pt">— <s>The man called you is my boss.</s></span></li>
+<li><span class="r1">The bus</span> <span class="r2">that</span> goes downtown is late.</li>
+</ul>
+<p class="cond">Pronoun as object — another subject comes after: it can go</p>
+<ul class="ex">
+<li><span class="r1">The car</span> (<span class="r2">that</span>) I bought is red.</li>
+<li><span class="r1">The woman</span> (<span class="r2">who</span>) I met yesterday is a doctor.</li>
+<li><span class="r1">The movie</span> (<span class="r2">that</span>) we watched was boring.</li>
+</ul>
+<p>Test: does a subject (<i>I, we, my boss</i>) come after the pronoun? Then it's an object and can go. In speech, it almost always goes.</p>
+
+<h3>The preposition at the end</h3>
+<p class="cond">The preposition stays after the verb, and the pronoun usually goes</p>
+<ul class="ex">
+<li><span class="r1">The house</span> (<span class="r2">that</span>) I live in is small.</li>
+<li><span class="r1">The guy</span> (<span class="r2">who</span>) I work with is from Chile.</li>
+<li><span class="r1">The music</span> (<span class="r2">that</span>) she listens to is too loud.</li>
+</ul>
+<p>The formal version puts the preposition first: <i>the house in which I live</i>, <i>the man with whom I work</i>. See the lesson Relative Clauses: Commas, Whom, Which (B2).</p>
+
+<h3>Agreement</h3>
+<p class="cond">The verb agrees with the word the pronoun refers to</p>
+<ul class="ex">
+<li><span class="r1">The man</span> <span class="r2">who</span> lives next door is a doctor.</li>
+<li><span class="r1">The people</span> <span class="r2">who</span> live next door are doctors.</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> In <b>one of the… who</b>, formal English uses a plural verb: the pronoun refers to the group.<ul class="ex"><li>She's one of <span class="r1">the few people</span> <span class="r2">who</span> speak Japanese here.</li></ul></li>
+</ol>
+
+<h3>No repeated pronoun</h3>
+<p class="cond">The relative already takes the object's place</p>
+<ul class="ex">
+<li><span class="r1">The book</span> <span class="r2">that</span> I read was great. <span class="pt">— <s>The book that I read it was great.</s></span></li>
+<li><span class="r1">The woman</span> <span class="r2">who</span> I met is a doctor. <span class="pt">— <s>The woman who I met her…</s></span></li>
+</ul>
+<p>In speech, Portuguese sometimes repeats it: "o livro que eu li <i>ele</i>". In English, never.</p>
+
+<h3>THAT after all, everything, superlatives</h3>
+<p class="cond">all, everything, nothing, something, anything, the only, the first, the last, superlatives — that or nothing</p>
+<ul class="ex">
+<li>It's <span class="r1">the best movie</span> (<span class="r2">that</span>) I've ever seen.</li>
+<li><span class="r1">Everything</span> (<span class="r2">that</span>) I know, I learned from my mom.</li>
+<li><span class="r1">All</span> (<span class="r2">that</span>) I want is some rest.</li>
+<li><span class="r1">The only thing</span> (<span class="r2">that</span>) matters is your health.</li>
+</ul>
+<p>For things, <b>which</b> sounds odd in these positions. For people, <b>who</b> works too: <i>the only person who understood</i>.</p>
+
+<h3>WHERE vs. THAT for places</h3>
+<p class="cond">where — a complete clause follows, with subject and verb</p>
+<ul class="ex">
+<li>This is <span class="r1">the city</span> <span class="r2">where</span> I was born.</li>
+<li><span class="r1">The restaurant</span> <span class="r2">where</span> we had dinner closed.</li>
+</ul>
+<p class="cond">that / which — when the place is the subject or object of the verb</p>
+<ul class="ex">
+<li>This is <span class="r1">the city</span> <span class="r2">that</span> has the best food. <span class="pt">— <s>where has</s></span></li>
+<li><span class="r1">The city</span> (<span class="r2">that</span>) I visited was beautiful. <span class="pt">— <s>where I visited</s>: visit needs an object</span></li>
+</ul>
+<p class="cond">Informal — that or nothing, with the preposition at the end</p>
+<ul class="ex">
+<li>This is <span class="r1">the city</span> I was born in.</li>
+</ul>
+
+<h3>WHEN and WHY</h3>
+<p class="cond">when — after day, time, year, moment; can go or become that</p>
+<ul class="ex">
+<li>I remember <span class="r1">the day</span> (<span class="r2">when</span>) we met.</li>
+<li>2015 was <span class="r1">the year</span> (<span class="r2">that</span>) I graduated.</li>
+</ul>
+<p class="cond">why — only after reason; can go or become that</p>
+<ul class="ex">
+<li>That's <span class="r1">the reason</span> (<span class="r2">why</span>) I came.</li>
+<li><span class="r1">The reason</span> (<span class="r2">that</span>) I called is simple.</li>
+</ul>
+
+<h3>WHOSE — possession</h3>
+<p class="cond">whose + noun — for people and also for things</p>
+<ul class="ex">
+<li><span class="r1">The woman</span> <span class="r2">whose</span> car was stolen called the police.</li>
+<li>I have <span class="r1">a friend</span> <span class="r2">whose</span> father is a pilot.</li>
+<li>It's <span class="r1">a city</span> <span class="r2">whose</span> history goes back 500 years.</li>
+</ul>
+<p>See the lesson Whose (A2).</p>
+
+<h3>WHAT = the thing that</h3>
+<p class="cond">what already includes the thing: what = the thing that</p>
+<ul class="ex">
+<li><span class="r2">What</span> I need is sleep. <span class="pt">— <s>That I need is sleep.</s></span></li>
+<li>I don't understand <span class="r2">what</span> you said.</li>
+<li>This is exactly <span class="r2">what</span> I wanted.</li>
+</ul>
+<p class="cond">With everything, all, something: that, not what</p>
+<ul class="ex">
+<li><span class="r1">Everything</span> <span class="r2">that</span> you said is true. <span class="pt">— <s>everything what</s></span></li>
+</ul>
+<p class="cond">Referring to the whole sentence — comma + which</p>
+<ul class="ex">
+<li>He didn't call, <span class="r2">which</span> made me angry. <span class="pt">— <s>what made me angry</s></span></li>
+</ul>
+
+<h3>With commas: a different rule</h3>
+<p class="cond">A clause between commas only adds information</p>
+<ul class="ex">
+<li><span class="r1">My mother</span>, <span class="r2">who</span> is 70, still works every day.</li>
+</ul>
+<p>With commas, <i>that</i> is not used and the pronoun never goes. See the lesson Relative Clauses: Commas, Whom, Which (B2).</p>
+
+<h3>Reduced clauses</h3>
+<p class="cond">-⁠ING instead of who / that + verb — active meaning</p>
+<ul class="ex">
+<li><span class="r1">The man</span> sitting by the window is my uncle. <span class="pt">= The man who is sitting…</span></li>
+</ul>
+<p class="cond">Past participle instead of that / which + be + participle — passive meaning</p>
+<ul class="ex">
+<li><span class="r1">The car</span> parked outside is mine. <span class="pt">= The car that is parked outside…</span></li>
+</ul>
+
+<h3>Portuguese "que", "onde" and "o qual"</h3>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>a moça que trabalha comigo</td><td>the girl who works with me</td></tr>
+<tr><td>a escola onde meu filho estuda</td><td>the school where my son studies</td></tr>
+<tr><td>a pessoa com quem falei</td><td>the person I talked to</td></tr>
+<tr><td>o homem cujo filho…</td><td>the man whose son…</td></tr>
+<tr><td>o que eu quero</td><td>what I want</td></tr>
+<tr><td>tudo o que eu sei</td><td>everything I know</td></tr>
+<tr><td>Ele saiu, o que foi bom.</td><td>He left, which was good.</td></tr>
+</table>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in speech, movies and social media. They're real: understand them, but don't use them in formal writing.</p>
+<p class="cond">Subject pronoun left out — informal speech</p>
+<ul class="ex">
+<li>There's a guy at the door wants to talk to you. <span class="pt">— standard: a guy who wants…</span></li>
+</ul>
+<p class="cond">that + possessive instead of whose</p>
+<ul class="ex">
+<li>The guy that his car broke down… <span class="pt">— standard: The guy whose car broke down…</span></li>
+</ul>
+<p class="cond">what as a relative — British dialect</p>
+<ul class="ex">
+<li>The man what I saw… <span class="pt">— standard: The man (who) I saw…</span></li>
+</ul>
+<p class="cond">Which at the start of a sentence — informal speech</p>
+<ul class="ex">
+<li>I missed the bus. Which is why I'm late. <span class="pt">— in writing: …the bus, which is why I'm late.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>A subject pronoun can't go.</b><br>✓ The man who called you is my boss.<br><span class="no">✗ <s>The man called you is my boss.</s></span></li>
+<li><b>Don't repeat the object.</b><br>✓ The book that I read was great.<br><span class="no">✗ <s>The book that I read it was great.</s></span></li>
+<li><b>Who for people, which for things.</b><br>✓ The doctor who treated me…<br><span class="no">✗ <s>The doctor which treated me…</s></span></li>
+<li><b>Where needs a complete clause.</b><br>✓ The city I visited was beautiful.<br><span class="no">✗ <s>The city where I visited was beautiful.</s></span></li>
+<li><b>"O que" is what; "tudo o que" is everything (that).</b><br>✓ What I need is sleep. Everything I know…<br><span class="no">✗ <s>That I need is sleep.</s> <s>Everything what I know…</s></span></li>
+<li><b>"O que" for a whole sentence is , which.</b><br>✓ He was late, which annoyed me.<br><span class="no">✗ <s>He was late, what annoyed me.</s></span></li>
+<li><b>The preposition doesn't disappear.</b><br>✓ The house I live in is small.<br><span class="no">✗ <s>The house I live is small.</s></span></li>
+<li><b>"Cujo" is whose, with no article after it.</b><br>✓ The man whose son is a doctor…<br><span class="no">✗ <s>The man whose the son…</s> <s>The man who his son…</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
