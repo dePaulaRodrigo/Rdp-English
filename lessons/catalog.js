@@ -68,7 +68,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":10},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"to-be","title":"The Verb To Be","area":"Inglês Cotidiano","icon":"🙋","color":"#e8f3ef","level":"A1","part":2,"order":12,"tags":["to be","am","is","are","short answers","age","introductions","family"],"kw":["\"Ter\" e \"estar com\" em inglês","Pergunta e resposta curta","Where Portuguese uses \"ter\" or \"estar com\"","Questions and short answers"],"v":"ccff385b","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"to-be","title":"The Verb To Be","area":"Inglês Cotidiano","icon":"🙋","color":"#e8f3ef","level":"A1","part":2,"order":12,"tags":["to be","am","is","are","short answers","age","introductions","family"],"kw":["Ser ou estar — o contexto decide","Onde o português usa \"ter\" ou \"estar com\"","To Be + adjetivo + preposição","As contrações","To Be com ênfase","A forma BE","To Be como auxiliar","Is ou are — casos que confundem","Ser or estar — the context decides","Where Portuguese uses \"ter\" or \"estar com\"","To Be + adjective + preposition","Contractions","Emphatic To Be","The form BE","To Be as an auxiliary","Is or are — tricky cases","Nonstandard forms"],"v":"66d00438","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":19},
 {"id":"dialogue-medium","type":"gap","n":14},
 {"id":"dialogue-hard","type":"gap","n":12},
