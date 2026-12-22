@@ -5,119 +5,607 @@ addLesson({
   tags:["pronouns","subject","object","possessive adjectives","its","it's","family"],
   explanation:{
 pt:`
-    <h2>Pronomes pessoais e adjetivos possessivos</h2>
-    <table>
-      <tr><th>Sujeito</th><th>Objeto</th><th>Possessivo</th></tr>
-      <tr><td>I</td><td>me</td><td>my</td></tr>
-      <tr><td>you</td><td>you</td><td>your</td></tr>
-      <tr><td>he</td><td>him</td><td>his</td></tr>
-      <tr><td>she</td><td>her</td><td>her</td></tr>
-      <tr><td>it</td><td>it</td><td>its</td></tr>
-      <tr><td>we</td><td>us</td><td>our</td></tr>
-      <tr><td>they</td><td>them</td><td>their</td></tr>
-    </table>
-    <ul>
-      <li><b>Sujeito</b> faz a ação; <b>objeto</b> recebe a ação.</li>
-      <li><b>I</b> é sempre maiúsculo: My sister and I are twins.</li>
-      <li><b>you</b> serve para o singular e o plural; na fala, o plural vira <i>you guys</i>.</li>
-      <li><b>it</b> é para coisas, animais e ideias. Animais de estimação costumam ser <i>he</i> ou <i>she</i>.</li>
-      <li><b>they</b> também vale para uma pessoa cujo sexo não se sabe: Someone left <b>their</b> phone here.</li>
-    </ul>
-    <h3>O sujeito é obrigatório</h3>
-    <p>O português omite o sujeito; o inglês, nunca: "Gosto de café." → <b>I</b> like coffee. Quando não há sujeito nenhum, entra o <b>it</b>:</p>
-    <ul>
-      <li>"Está chovendo." → <b>It</b>'s raining.</li>
-      <li>"São três horas." → <b>It</b>'s three o'clock.</li>
-      <li>"É longe?" → Is <b>it</b> far?</li>
-      <li>"É importante estudar." → <b>It</b>'s important to study.</li>
-    </ul>
-    <h3>A ordem da frase</h3>
-    <p>O objeto vem <b>depois</b> do verbo: "Eu a amo." → I love <b>her</b>.<br>"Ela nos convidou." → She invited <b>us</b>.</p>
-    <ul>
-      <li>Depois de preposição, também se usa o objeto: for <b>her</b><br>with <b>me</b><br>between you and <b>me</b> (<s>between you and I</s>).</li>
-      <li>Nas respostas curtas e depois de <i>than</i>: "Who wants coffee?" — "<b>Me</b>!"<br>She's taller than <b>me</b>.</li>
-      <li>Com dois objetos, se a coisa for pronome, ela vem primeiro: Give <b>it to me</b>.<br>I bought <b>it for her</b>.</li>
-    </ul>
-    <h3>Adjetivos possessivos</h3>
-    <p>O possessivo concorda com o <b>dono</b>: My mom doesn't let me use <b>her</b> pans.<br>My father doesn't let me use <b>his</b> car.</p>
-    <ul>
-      <li>"O seu carro" pode ser de várias pessoas; o inglês é preciso: <b>your</b> car (de você)<br><b>his</b> car (dele)<br><b>her</b> car (dela)<br><b>their</b> car (deles).</li>
-      <li>Sem artigo: "o meu carro" → my car.</li>
-      <li>Partes do corpo e roupas levam possessivo: "Escovei os dentes." → I brushed <b>my</b> teeth.<br>"Ele quebrou o braço." → He broke <b>his</b> arm.</li>
-    </ul>
-    <h3>Palavras com o mesmo som</h3>
-    <table>
-      <tr><th>Palavra</th><th>Sentido</th></tr>
-      <tr><td>its<br>it's</td><td>dele, dela (coisa)<br>it is</td></tr>
-      <tr><td>their<br>there<br>they're</td><td>deles<br>lá<br>they are</td></tr>
-      <tr><td>your<br>you're</td><td>seu<br>you are</td></tr>
-      <tr><td>here<br>hear</td><td>aqui<br>ouvir</td></tr>
-    </table>
-    <p class="note">Truque: se der para trocar por <i>it is</i>, <i>they are</i> ou <i>you are</i>, é com apóstrofo.</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>HIS e HER concordam com o dono, não com a coisa.</b> Em português, "sua irmã" concorda com irmã; em inglês, vale quem é o dono: Paulo visited <b>his</b> sister. (<s>Paulo visited her sister</s>) Ana called <b>her</b> brother. (<s>Ana called his brother</s>)</li>
-      <li><b>Sujeito com outra pessoa: I, não ME.</b> My friend and <b>I</b> went to the beach. (<s>Me and my friend went</s>) Teste: tire "my friend" e veja se a frase fica de pé: <i>I went</i>.</li>
-      <li><b>Nunca comece sem sujeito</b>, nem com o tempo ou a distância: <b>It</b>'s hot today. <b>It</b> takes two hours. (<s>Is hot today</s>, <s>Takes two hours</s>)</li>
-      <li><b>Coisa é IT, mesmo que em português seja "ele" ou "ela"</b>: "A mesa é nova; ela é de madeira." → The table is new. <b>It</b>'s made of wood. (<s>She's made of wood</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Pronomes pessoais e possessivos</h2>
+<p class="gist">Quem faz a ação, quem recebe a ação e de quem é a coisa.<br>Em inglês, o sujeito nunca some, e o possessivo concorda com o dono, não com a coisa.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r2">objeto</span><span class="r3">possessivo</span></div>
+
+<table>
+<tr><th>Sujeito</th><th>Objeto</th><th>Possessivo</th></tr>
+<tr><td><span class="r1">I</span><br><span class="pt">eu</span></td><td><span class="r2">me</span><br><span class="pt">me, mim</span></td><td><span class="r3">my</span><br><span class="pt">meu, minha</span></td></tr>
+<tr><td><span class="r1">you</span><br><span class="pt">você</span></td><td><span class="r2">you</span><br><span class="pt">te, você</span></td><td><span class="r3">your</span><br><span class="pt">seu, sua</span></td></tr>
+<tr><td><span class="r1">he</span><br><span class="pt">ele</span></td><td><span class="r2">him</span><br><span class="pt">o, ele</span></td><td><span class="r3">his</span><br><span class="pt">dele</span></td></tr>
+<tr><td><span class="r1">she</span><br><span class="pt">ela</span></td><td><span class="r2">her</span><br><span class="pt">a, ela</span></td><td><span class="r3">her</span><br><span class="pt">dela</span></td></tr>
+<tr><td><span class="r1">it</span><br><span class="pt">ele, ela (coisa)</span></td><td><span class="r2">it</span><br><span class="pt">o, a</span></td><td><span class="r3">its</span><br><span class="pt">dele, dela</span></td></tr>
+<tr><td><span class="r1">we</span><br><span class="pt">nós</span></td><td><span class="r2">us</span><br><span class="pt">nos</span></td><td><span class="r3">our</span><br><span class="pt">nosso</span></td></tr>
+<tr><td><span class="r1">you</span><br><span class="pt">vocês</span></td><td><span class="r2">you</span><br><span class="pt">vocês</span></td><td><span class="r3">your</span><br><span class="pt">de vocês</span></td></tr>
+<tr><td><span class="r1">they</span><br><span class="pt">eles, elas</span></td><td><span class="r2">them</span><br><span class="pt">os, as</span></td><td><span class="r3">their</span><br><span class="pt">deles, delas</span></td></tr>
+</table>
+<p>O possessivo desta tabela vem sempre antes de um substantivo: <i><span class="r3">my</span> car</i>. A forma que fica sozinha (<i>mine</i>, <i>yours</i>) está no fim da lição.</p>
+
+<h3>Sujeito — quem faz a ação</h3>
+<p class="cond">I — sempre maiúsculo</p>
+<ul class="ex">
+<li>My sister and <span class="r1">I</span> are twins.</li>
+<li>Yesterday <span class="r1">I</span> called my mom.</li>
+</ul>
+<p class="cond">You — singular e plural</p>
+<ul class="ex">
+<li><span class="r1">You</span> are my best friend. <span class="pt">= você</span></li>
+<li><span class="r1">You</span> are my best students. <span class="pt">= vocês</span></li>
+</ul>
+<p>Na fala, para deixar claro que é plural, os americanos dizem <i>you guys</i>, para homens e mulheres; no Sul dos EUA, <i>y'all</i>; em textos formais, <i>you all</i>.</p>
+<ul class="ex">
+<li>Are <span class="r1">you guys</span> hungry? <span class="pt">= Vocês estão com fome?</span></li>
+</ul>
+<p class="cond">He e she — pessoas; também animais de estimação</p>
+<ul class="ex">
+<li>Our dog is old, but <span class="r1">he</span> still loves to run.</li>
+</ul>
+<p class="cond">It — coisas, animais e ideias, mesmo que em português sejam "ele" ou "ela"</p>
+<ul class="ex">
+<li>The table is new. <span class="r1">It</span>'s made of wood. <span class="pt">— <s>She's made of wood.</s></span></li>
+<li>I read your idea. <span class="r1">It</span>'s great.</li>
+<li>Look at that bird! <span class="r1">It</span>'s huge.</li>
+</ul>
+<p>Navios, carros e países às vezes viram <i>she</i>, por tradição e afeto: <i>The Titanic sank on her first voyage.</i> Hoje, <i>it</i> é o mais comum.</p>
+<p class="cond">They — várias pessoas ou coisas</p>
+<ul class="ex">
+<li>My parents live in Santos. <span class="r1">They</span> love the beach.</li>
+<li>Where are my keys? Are <span class="r1">they</span> in your bag?</li>
+</ul>
+<p class="cond">They — também uma pessoa cujo sexo não se sabe ou não importa</p>
+<ul class="ex">
+<li>Someone left <span class="r3">their</span> phone here. I hope <span class="r1">they</span> come back for it.</li>
+<li>If a student is late, <span class="r1">they</span> lose the first exercise.</li>
+</ul>
+<p>Esse <i>they</i> singular é antigo na língua e é a norma atual. O verbo continua no plural: <i>they come</i>, <i>they are</i>. Também se usa quando a própria pessoa pede para ser tratada por <i>they</i>.</p>
+
+<h3>Pronomes no sentido geral</h3>
+<p class="cond">You — "a gente", "se", qualquer pessoa</p>
+<ul class="ex">
+<li><span class="r1">You</span> never know. <span class="pt">= Nunca se sabe.</span></li>
+<li><span class="r1">You</span> can't park here. <span class="pt">= Não se pode estacionar aqui.</span></li>
+</ul>
+<p class="cond">They — "dizem", as pessoas, as autoridades</p>
+<ul class="ex">
+<li><span class="r1">They</span> say it's going to rain. <span class="pt">= Dizem que vai chover.</span></li>
+<li><span class="r1">They</span>'re building a new subway line. <span class="pt">= Estão construindo…</span></li>
+</ul>
+<p class="cond">We — nós, as pessoas em geral</p>
+<ul class="ex">
+<li><span class="r1">We</span> all make mistakes. <span class="pt">= Todo mundo erra.</span></li>
+</ul>
+<p class="cond">One — formal e raro</p>
+<ul class="ex">
+<li><span class="r1">One</span> should always be polite. <span class="pt">— na fala, prefira <i>you</i></span></li>
+</ul>
+
+<h3>O sujeito é obrigatório</h3>
+<p>O português pode omitir o sujeito, porque o verbo já mostra quem faz a ação. O inglês não pode: toda frase precisa de sujeito.</p>
+<ul class="ex">
+<li><span class="r1">I</span> like coffee. <span class="pt">= Gosto de café. — <s>Like coffee.</s></span></li>
+<li><span class="r1">We</span> live in Curitiba. <span class="pt">= Moramos em Curitiba.</span></li>
+<li>Where is Ana? <span class="r1">She</span>'s at work. <span class="pt">= Está no trabalho.</span></li>
+</ul>
+<p class="cond">Sem sujeito real — entra o IT, que não se traduz</p>
+<ul class="ex">
+<li><span class="r1">It</span>'s raining. <span class="pt">= Está chovendo. — tempo</span></li>
+<li><span class="r1">It</span>'s three o'clock. <span class="pt">= São três horas. — horas</span></li>
+<li><span class="r1">It</span>'s Monday today. <span class="r1">It</span>'s May 5th. <span class="pt">— dias e datas</span></li>
+<li>Is <span class="r1">it</span> far? <span class="r1">It</span>'s 10 km from here. <span class="pt">— distância</span></li>
+<li><span class="r1">It</span> takes two hours to get there. <span class="pt">= Leva duas horas. — tempo gasto</span></li>
+<li><span class="r1">It</span>'s important to study. <span class="pt">= É importante estudar. — avaliação</span></li>
+<li><span class="r1">It</span>'s quiet here. <span class="r1">It</span>'s getting late. <span class="pt">— situação</span></li>
+</ul>
+<p class="cond">IT adiantado — no lugar de um sujeito longo</p>
+<ul class="ex">
+<li><span class="r1">It</span>'s nice to see you. <span class="pt">= To see you is nice, mais natural assim</span></li>
+<li><span class="r1">It</span> doesn't matter what they think.</li>
+</ul>
+<p>Para dizer que algo existe (há, tem), o inglês usa <i>there is / there are</i>, não <i>it</i>: <i>There's a bank near here.</i> Isso está na lição There Be (A1).</p>
+
+<h3>Objeto — quem recebe a ação</h3>
+<p class="cond">Depois do verbo — o português põe antes, o inglês põe depois</p>
+<ul class="ex">
+<li><span class="r1">I</span> love <span class="r2">her</span>. <span class="pt">= Eu a amo.</span></li>
+<li><span class="r1">She</span> loves <span class="r2">me</span>. <span class="pt">= Ela me ama.</span></li>
+<li><span class="r1">She</span> invited <span class="r2">us</span>. <span class="pt">= Ela nos convidou.</span></li>
+<li><span class="r1">I</span>'ll help <span class="r2">them</span>. <span class="pt">= Vou ajudá-los.</span></li>
+<li>Can <span class="r1">I</span> call <span class="r2">him</span>? <span class="pt">= Posso ligar para ele?</span></li>
+</ul>
+<p class="cond">Depois de preposição</p>
+<ul class="ex">
+<li>This gift is for <span class="r2">her</span>.</li>
+<li>Come with <span class="r2">me</span>.</li>
+<li>Between you and <span class="r2">me</span>, I don't like the new schedule. <span class="pt">— <s>between you and I</s></span></li>
+</ul>
+<p class="cond">Sozinho, nas respostas curtas</p>
+<ul class="ex">
+<li>Who wants coffee? — <span class="r2">Me</span>! <span class="pt">— formal: <i>I do.</i></span></li>
+<li>I'm tired. — <span class="r2">Me</span> too. / Not <span class="r2">me</span>.</li>
+<li>Who's there? — It's <span class="r2">me</span>. <span class="pt">— <i>It is I</i> é formal ao extremo, quase antiquado</span></li>
+</ul>
+<p class="cond">Depois de THAN e AS</p>
+<ul class="ex">
+<li>She's taller than <span class="r2">me</span>. <span class="pt">— na fala</span></li>
+<li>She's taller than <span class="r1">I</span> am. <span class="pt">— com o verbo, sujeito</span></li>
+<li>He's as old as <span class="r2">me</span>. / He's as old as <span class="r1">I</span> am.</li>
+</ul>
+<p class="cond">Dois objetos — a pessoa e a coisa</p>
+<ul class="ex">
+<li>Give <span class="r2">me</span> the book. = Give the book to <span class="r2">me</span>.</li>
+<li>I bought <span class="r2">her</span> a gift. = I bought a gift for <span class="r2">her</span>.</li>
+</ul>
+<p class="cond">Quando a coisa é pronome — ela vem primeiro, com TO ou FOR</p>
+<ul class="ex">
+<li>Give <span class="r2">it</span> to <span class="r2">me</span>. <span class="pt">— <s>Give me it.</s> soa estranho no inglês americano</span></li>
+<li>I bought <span class="r2">it</span> for <span class="r2">her</span>.</li>
+</ul>
+<p class="cond">Com phrasal verbs — o pronome vai no meio</p>
+<ul class="ex">
+<li>Pick <span class="r2">it</span> up. <span class="pt">— <s>Pick up it.</s></span></li>
+<li>Turn <span class="r2">them</span> off, please.</li>
+<li>I'll call <span class="r2">you</span> back.</li>
+</ul>
+<p>Com o substantivo, as duas ordens funcionam: <i>Pick up the box</i> = <i>Pick the box up</i>. Mais detalhes na lição Phrasal Verbs (B1).</p>
+
+<h3>Sujeito duplo</h3>
+<p class="cond">A outra pessoa vem antes, por cortesia</p>
+<ul class="ex">
+<li>My friend and <span class="r1">I</span> went to the beach. <span class="pt">— <s>Me and my friend went…</s> na norma padrão</span></li>
+<li>They invited my wife and <span class="r2">me</span>. <span class="pt">— objeto: <i>me</i></span></li>
+</ul>
+<p>Teste: tire a outra pessoa e veja se a frase fica de pé. <i><span class="r1">I</span> went to the beach</i>; <i>They invited <span class="r2">me</span></i>.</p>
+
+<h3>Possessivos — de quem é</h3>
+<p class="cond">Concorda com o dono, não com a coisa</p>
+<ul class="ex">
+<li>My mom doesn't let me use <span class="r3">her</span> pans. <span class="pt">— as panelas da mãe</span></li>
+<li>My father doesn't let me use <span class="r3">his</span> motorbike. <span class="pt">— a moto do pai</span></li>
+<li>Paulo visited <span class="r3">his</span> sister. Ana called <span class="r3">her</span> brother.</li>
+</ul>
+<p class="cond">"Seu" e "sua" em português — quatro possibilidades em inglês</p>
+<ul class="ex">
+<li><span class="r3">your</span> car <span class="pt">= o carro de você, de vocês</span></li>
+<li><span class="r3">his</span> car <span class="pt">= o carro dele</span></li>
+<li><span class="r3">her</span> car <span class="pt">= o carro dela</span></li>
+<li><span class="r3">their</span> car <span class="pt">= o carro deles, delas</span></li>
+</ul>
+<p class="cond">Its — de uma coisa ou de um animal</p>
+<ul class="ex">
+<li>The company changed <span class="r3">its</span> logo.</li>
+<li>The cat is eating <span class="r3">its</span> food.</li>
+<li>Brazil is a big country, and <span class="r3">its</span> population is big too.</li>
+</ul>
+<p class="cond">Sem artigo — o possessivo já ocupa o lugar dele</p>
+<ul class="ex">
+<li><span class="r3">my</span> car <span class="pt">= o meu carro — <s>the my car</s></span></li>
+</ul>
+<p class="cond">Partes do corpo, roupas e objetos pessoais — possessivo onde o português usa artigo</p>
+<ul class="ex">
+<li>I brushed <span class="r3">my</span> teeth. <span class="pt">= Escovei os dentes.</span></li>
+<li>He broke <span class="r3">his</span> arm. <span class="pt">= Ele quebrou o braço.</span></li>
+<li>Take off <span class="r3">your</span> coat. <span class="pt">= Tire o casaco.</span></li>
+<li>She lost <span class="r3">her</span> phone. <span class="pt">= Ela perdeu o celular.</span></li>
+</ul>
+<p class="cond">OWN — reforça a posse</p>
+<ul class="ex">
+<li>I want <span class="r3">my</span> own room. <span class="pt">= um quarto só meu</span></li>
+<li>She runs <span class="r3">her</span> own business.</li>
+</ul>
+<ul class="ex">
+<li>In 1843, Ada Lovelace published <span class="r3">her</span> notes on Charles Babbage's Analytical Engine. Many people consider <span class="r2">them</span> the first computer program.</li>
+</ul>
+
+<h3>Possessivo sem substantivo — mine, yours</h3>
+<table>
+<tr><th>Antes do substantivo</th><th>Sozinho</th></tr>
+<tr><td><span class="r3">my</span></td><td><span class="r3">mine</span></td></tr>
+<tr><td><span class="r3">your</span></td><td><span class="r3">yours</span></td></tr>
+<tr><td><span class="r3">his</span></td><td><span class="r3">his</span></td></tr>
+<tr><td><span class="r3">her</span></td><td><span class="r3">hers</span></td></tr>
+<tr><td><span class="r3">our</span></td><td><span class="r3">ours</span></td></tr>
+<tr><td><span class="r3">their</span></td><td><span class="r3">theirs</span></td></tr>
+</table>
+<ul class="ex">
+<li>This is <span class="r3">my</span> bag. <span class="ar">→</span> This bag is <span class="r3">mine</span>.</li>
+<li>Is this <span class="r3">your</span> pen or <span class="r3">hers</span>?</li>
+<li>a friend of <span class="r3">mine</span> <span class="pt">= um amigo meu</span></li>
+</ul>
+<p><i>Its</i> quase nunca fica sozinho. Os pronomes possessivos e os reflexivos (<i>myself</i>) estão na lição Reflexive and Possessive Pronouns (B1).</p>
+
+<h3>Palavras com o mesmo som</h3>
+<p>Na escrita, estes pares e trios são erros comuns até entre nativos.</p>
+<table>
+<tr><th>Palavra</th><th>Sentido</th></tr>
+<tr><td><span class="r3">its</span><br>it's</td><td>dele, dela (coisa)<br>it is, it has</td></tr>
+<tr><td><span class="r3">their</span><br>there<br>they're</td><td>deles, delas<br>lá; there is<br>they are</td></tr>
+<tr><td><span class="r3">your</span><br>you're</td><td>seu, de você<br>you are</td></tr>
+<tr><td>whose<br>who's</td><td>de quem<br>who is, who has</td></tr>
+<tr><td><span class="r3">our</span><br>hour</td><td>nosso<br>hora</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r3">Their</span> house is over there. They're at home.</li>
+<li><span class="r3">Your</span> bag is here. You're late!</li>
+<li>The dog wagged <span class="r3">its</span> tail. It's happy.</li>
+</ul>
+<p>Truque: se der para trocar por <i>it is</i>, <i>they are</i>, <i>you are</i> ou <i>who is</i>, é com apóstrofo.</p>
+<p class="cond">Her, here e hear</p>
+<ul class="ex">
+<li><span class="r3">her</span> /hɜr/ = dela</li>
+<li>here /hɪr/ = aqui</li>
+<li>hear /hɪr/ = ouvir — o mesmo som de <i>here</i></li>
+</ul>
+
+<h3>A pronúncia na fala</h3>
+<p>Na fala rápida, os pronomes objeto ficam fracos. Na escrita informal, às vezes aparecem assim.</p>
+<ul class="ex">
+<li>Tell <span class="r2">him</span>. <span class="ar">→</span> "Tell 'im." <span class="pt">— o H some</span></li>
+<li>Ask <span class="r2">her</span>. <span class="ar">→</span> "Ask 'er."</li>
+<li>I love <span class="r2">them</span>. <span class="ar">→</span> "I love 'em."</li>
+<li>See <span class="r2">you</span>. <span class="ar">→</span> "See ya."</li>
+<li>Give <span class="r2">me</span>, let <span class="r2">me</span> <span class="ar">→</span> "gimme", "lemme"</li>
+</ul>
+
+<h3>Formas antigas</h3>
+<p>Na Bíblia em traduções antigas, nas orações tradicionais e em Shakespeare, aparecem os pronomes antigos da segunda pessoa do singular.</p>
+<table>
+<tr><th>Antigo</th><th>Atual</th></tr>
+<tr><td><span class="r1">thou</span></td><td><span class="r1">you</span> (sujeito)</td></tr>
+<tr><td><span class="r2">thee</span></td><td><span class="r2">you</span> (objeto)</td></tr>
+<tr><td><span class="r3">thy</span>, <span class="r3">thine</span></td><td><span class="r3">your</span>, <span class="r3">yours</span></td></tr>
+</table>
+<ul class="ex">
+<li>Our Father, who art in heaven, hallowed be <span class="r3">thy</span> name. <span class="pt">— o Pai-Nosso tradicional</span></li>
+</ul>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. São reais, mas informais ou dialetais: entenda, mas não use em textos formais.</p>
+<p class="cond">Objeto no lugar do sujeito, quando são dois</p>
+<ul class="ex">
+<li><span class="r2">Me</span> and <span class="r2">him</span> went to the game. <span class="pt">— padrão: He and I went to the game.</span></li>
+<li><span class="r2">Her</span> and <span class="r2">me</span> are friends. <span class="pt">— padrão: She and I are friends.</span></li>
+</ul>
+<p class="cond">Them no lugar de those</p>
+<ul class="ex">
+<li>Look at <span class="r2">them</span> shoes! <span class="pt">— padrão: Look at those shoes!</span></li>
+</ul>
+<p class="cond">Plural de you em dialetos</p>
+<ul class="ex">
+<li>y'all <span class="pt">— Sul dos EUA</span></li>
+<li>yous, youse <span class="pt">— partes de Nova York, Irlanda, Austrália</span></li>
+</ul>
+<p class="cond">Abreviações em mensagens</p>
+<ul class="ex">
+<li>u <span class="pt">= you</span></li>
+<li>ur <span class="pt">= your, you're</span></li>
+<li>i <span class="pt">— minúsculo; em texto formal, sempre <i>I</i></span></li>
+</ul>
+<p class="cond">I no lugar de me, por excesso de correção</p>
+<ul class="ex">
+<li>They invited John and <span class="r1">I</span>. <span class="pt">— comum até entre nativos; padrão: John and me</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>HIS e HER concordam com o dono, não com a coisa.</b><br>✓ Paulo visited his sister.<br><span class="no">✗ <s>Paulo visited her sister.</s> — se a irmã é dele</span><br>✓ Ana called her brother.<br><span class="no">✗ <s>Ana called his brother.</s> — se o irmão é dela</span></li>
+<li><b>Toda frase tem sujeito.</b><br>✓ It's hot today.<br>✓ It takes two hours.<br><span class="no">✗ <s>Is hot today.</s></span><br><span class="no">✗ <s>Takes two hours.</s></span></li>
+<li><b>Coisa é IT.</b><br>✓ The table is new. It's made of wood.<br><span class="no">✗ <s>She's made of wood.</s></span></li>
+<li><b>O objeto vem depois do verbo.</b><br>✓ I love you.<br><span class="no">✗ <s>I you love.</s></span></li>
+<li><b>Depois de preposição, pronome objeto.</b><br>✓ between you and me<br>✓ with him<br><span class="no">✗ <s>between you and I</s></span><br><span class="no">✗ <s>with he</s></span></li>
+<li><b>Sujeito duplo: I, não ME.</b><br>✓ My friend and I went to the beach.<br><span class="no">✗ <s>Me and my friend went to the beach.</s> — na norma padrão</span></li>
+<li><b>Possessivo sem artigo.</b><br>✓ My car is old.<br><span class="no">✗ <s>The my car is old.</s></span></li>
+<li><b>Parte do corpo com possessivo.</b><br>✓ I washed my hands.<br><span class="no">✗ <s>I washed the hands.</s></span></li>
+<li><b>Its, sem apóstrofo, é o possessivo.</b><br>✓ The company changed its logo.<br><span class="no">✗ <s>The company changed it's logo.</s></span></li>
+<li><b>They, não "it", para pessoas no plural.</b><br>✓ My parents? They're fine.<br><span class="no">✗ <s>My parents? It's fine.</s></span></li>
+<li><b>Pronome no meio do phrasal verb.</b><br>✓ Turn it off.<br><span class="no">✗ <s>Turn off it.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Personal pronouns and possessive adjectives</h2>
-    <table>
-      <tr><th>Subject</th><th>Object</th><th>Possessive</th></tr>
-      <tr><td>I</td><td>me</td><td>my</td></tr>
-      <tr><td>you</td><td>you</td><td>your</td></tr>
-      <tr><td>he</td><td>him</td><td>his</td></tr>
-      <tr><td>she</td><td>her</td><td>her</td></tr>
-      <tr><td>it</td><td>it</td><td>its</td></tr>
-      <tr><td>we</td><td>us</td><td>our</td></tr>
-      <tr><td>they</td><td>them</td><td>their</td></tr>
-    </table>
-    <ul>
-      <li>The <b>subject</b> does the action; the <b>object</b> receives it.</li>
-      <li><b>I</b> is always capitalized: My sister and I are twins.</li>
-      <li><b>you</b> is singular and plural; in speech, the plural is often <i>you guys</i>.</li>
-      <li><b>it</b> is for things, animals and ideas. Pets are usually <i>he</i> or <i>she</i>.</li>
-      <li><b>they</b> also refers to one person whose gender is unknown: Someone left <b>their</b> phone here.</li>
-    </ul>
-    <h3>The subject is required</h3>
-    <p>Portuguese can drop the subject; English never does: <b>I</b> like coffee. When there is no real subject, use <b>it</b>:</p>
-    <ul>
-      <li><b>It</b>'s raining.</li>
-      <li><b>It</b>'s three o'clock.</li>
-      <li>Is <b>it</b> far?</li>
-      <li><b>It</b>'s important to study.</li>
-    </ul>
-    <h3>Word order</h3>
-    <p>The object comes <b>after</b> the verb: I love <b>her</b>.<br>She invited <b>us</b>.</p>
-    <ul>
-      <li>After a preposition, use the object form: for <b>her</b><br>with <b>me</b><br>between you and <b>me</b> (<s>between you and I</s>).</li>
-      <li>In short answers and after <i>than</i>: "Who wants coffee?" — "<b>Me</b>!"<br>She's taller than <b>me</b>.</li>
-      <li>With two objects, if the thing is a pronoun, it comes first: Give <b>it to me</b>.<br>I bought <b>it for her</b>.</li>
-    </ul>
-    <h3>Possessive adjectives</h3>
-    <p>The possessive agrees with the <b>owner</b>: My mom doesn't let me use <b>her</b> pans.<br>My father doesn't let me use <b>his</b> car.</p>
-    <ul>
-      <li>Portuguese <i>seu</i> can mean several owners; English is precise: <b>your</b><br><b>his</b><br><b>her</b><br><b>their</b> car.</li>
-      <li>No article: my car (<s>the my car</s>).</li>
-      <li>Body parts and clothes take a possessive: I brushed <b>my</b> teeth.<br>He broke <b>his</b> arm.</li>
-    </ul>
-    <h3>Words that sound the same</h3>
-    <table>
-      <tr><th>Word</th><th>Meaning</th></tr>
-      <tr><td>its<br>it's</td><td>belonging to it<br>it is</td></tr>
-      <tr><td>their<br>there<br>they're</td><td>belonging to them<br>in that place<br>they are</td></tr>
-      <tr><td>your<br>you're</td><td>belonging to you<br>you are</td></tr>
-      <tr><td>here<br>hear</td><td>in this place<br>to perceive sound</td></tr>
-    </table>
-    <p class="note">Tip: if you can replace it with <i>it is</i>, <i>they are</i> or <i>you are</i>, use the apostrophe.</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>HIS and HER agree with the owner, not the thing.</b> Paulo visited <b>his</b> sister. (<s>Paulo visited her sister</s>) Ana called <b>her</b> brother. (<s>Ana called his brother</s>)</li>
-      <li><b>A subject with another person: I, not ME.</b> My friend and <b>I</b> went to the beach. (<s>Me and my friend went</s>) Test: remove "my friend" and see if it still works: <i>I went</i>.</li>
-      <li><b>Never start without a subject</b>, not even for weather or distance: <b>It</b>'s hot today. <b>It</b> takes two hours. (<s>Is hot today</s>, <s>Takes two hours</s>)</li>
-      <li><b>Things are IT</b>, even when Portuguese uses "ele" or "ela": The table is new. <b>It</b>'s made of wood. (<s>She's made of wood</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Personal Pronouns and Possessives</h2>
+<p class="gist">Who does the action, who receives it and whose thing it is.<br>In English, the subject never disappears, and the possessive agrees with the owner, not with the thing.</p>
+<div class="legend"><span class="r1">subject</span><span class="r2">object</span><span class="r3">possessive</span></div>
+
+<table>
+<tr><th>Subject</th><th>Object</th><th>Possessive</th></tr>
+<tr><td><span class="r1">I</span><br><span class="pt">eu</span></td><td><span class="r2">me</span><br><span class="pt">me, mim</span></td><td><span class="r3">my</span><br><span class="pt">meu, minha</span></td></tr>
+<tr><td><span class="r1">you</span><br><span class="pt">você</span></td><td><span class="r2">you</span><br><span class="pt">te, você</span></td><td><span class="r3">your</span><br><span class="pt">seu, sua</span></td></tr>
+<tr><td><span class="r1">he</span><br><span class="pt">ele</span></td><td><span class="r2">him</span><br><span class="pt">o, ele</span></td><td><span class="r3">his</span><br><span class="pt">dele</span></td></tr>
+<tr><td><span class="r1">she</span><br><span class="pt">ela</span></td><td><span class="r2">her</span><br><span class="pt">a, ela</span></td><td><span class="r3">her</span><br><span class="pt">dela</span></td></tr>
+<tr><td><span class="r1">it</span><br><span class="pt">ele, ela (coisa)</span></td><td><span class="r2">it</span><br><span class="pt">o, a</span></td><td><span class="r3">its</span><br><span class="pt">dele, dela</span></td></tr>
+<tr><td><span class="r1">we</span><br><span class="pt">nós</span></td><td><span class="r2">us</span><br><span class="pt">nos</span></td><td><span class="r3">our</span><br><span class="pt">nosso</span></td></tr>
+<tr><td><span class="r1">you</span><br><span class="pt">vocês</span></td><td><span class="r2">you</span><br><span class="pt">vocês</span></td><td><span class="r3">your</span><br><span class="pt">de vocês</span></td></tr>
+<tr><td><span class="r1">they</span><br><span class="pt">eles, elas</span></td><td><span class="r2">them</span><br><span class="pt">os, as</span></td><td><span class="r3">their</span><br><span class="pt">deles, delas</span></td></tr>
+</table>
+<p>The possessive in this table always comes before a noun: <i><span class="r3">my</span> car</i>. The form that stands alone (<i>mine</i>, <i>yours</i>) is at the end of the lesson.</p>
+
+<h3>Subject — who does the action</h3>
+<p class="cond">I — always capitalized</p>
+<ul class="ex">
+<li>My sister and <span class="r1">I</span> are twins.</li>
+<li>Yesterday <span class="r1">I</span> called my mom.</li>
+</ul>
+<p class="cond">You — singular and plural</p>
+<ul class="ex">
+<li><span class="r1">You</span> are my best friend. <span class="pt">= você</span></li>
+<li><span class="r1">You</span> are my best students. <span class="pt">= vocês</span></li>
+</ul>
+<p>In speech, to make the plural clear, Americans say <i>you guys</i>, for men and women; in the South of the US, <i>y'all</i>; in formal writing, <i>you all</i>.</p>
+<ul class="ex">
+<li>Are <span class="r1">you guys</span> hungry? <span class="pt">= Vocês estão com fome?</span></li>
+</ul>
+<p class="cond">He and she — people; also pets</p>
+<ul class="ex">
+<li>Our dog is old, but <span class="r1">he</span> still loves to run.</li>
+</ul>
+<p class="cond">It — things, animals and ideas, even when Portuguese uses "ele" or "ela"</p>
+<ul class="ex">
+<li>The table is new. <span class="r1">It</span>'s made of wood. <span class="pt">— <s>She's made of wood.</s></span></li>
+<li>I read your idea. <span class="r1">It</span>'s great.</li>
+<li>Look at that bird! <span class="r1">It</span>'s huge.</li>
+</ul>
+<p>Ships, cars and countries sometimes become <i>she</i>, out of tradition and affection: <i>The Titanic sank on her first voyage.</i> Today, <i>it</i> is more common.</p>
+<p class="cond">They — several people or things</p>
+<ul class="ex">
+<li>My parents live in Santos. <span class="r1">They</span> love the beach.</li>
+<li>Where are my keys? Are <span class="r1">they</span> in your bag?</li>
+</ul>
+<p class="cond">They — also one person whose sex is unknown or doesn't matter</p>
+<ul class="ex">
+<li>Someone left <span class="r3">their</span> phone here. I hope <span class="r1">they</span> come back for it.</li>
+<li>If a student is late, <span class="r1">they</span> lose the first exercise.</li>
+</ul>
+<p>This singular <i>they</i> is old in the language and is the current standard. The verb stays plural: <i>they come</i>, <i>they are</i>. It is also used when a person asks to be referred to as <i>they</i>.</p>
+
+<h3>Pronouns with a general meaning</h3>
+<p class="cond">You — people in general, anyone</p>
+<ul class="ex">
+<li><span class="r1">You</span> never know. <span class="pt">= Nunca se sabe.</span></li>
+<li><span class="r1">You</span> can't park here. <span class="pt">= Não se pode estacionar aqui.</span></li>
+</ul>
+<p class="cond">They — "people say", the authorities</p>
+<ul class="ex">
+<li><span class="r1">They</span> say it's going to rain. <span class="pt">= Dizem que vai chover.</span></li>
+<li><span class="r1">They</span>'re building a new subway line. <span class="pt">= Estão construindo…</span></li>
+</ul>
+<p class="cond">We — us, people in general</p>
+<ul class="ex">
+<li><span class="r1">We</span> all make mistakes. <span class="pt">= Todo mundo erra.</span></li>
+</ul>
+<p class="cond">One — formal and rare</p>
+<ul class="ex">
+<li><span class="r1">One</span> should always be polite. <span class="pt">— in speech, prefer <i>you</i></span></li>
+</ul>
+
+<h3>The subject is required</h3>
+<p>Portuguese can leave out the subject, because the verb already shows who does the action. English can't: every sentence needs a subject.</p>
+<ul class="ex">
+<li><span class="r1">I</span> like coffee. <span class="pt">= Gosto de café. — <s>Like coffee.</s></span></li>
+<li><span class="r1">We</span> live in Curitiba. <span class="pt">= Moramos em Curitiba.</span></li>
+<li>Where is Ana? <span class="r1">She</span>'s at work. <span class="pt">= Está no trabalho.</span></li>
+</ul>
+<p class="cond">No real subject — use IT, which isn't translated</p>
+<ul class="ex">
+<li><span class="r1">It</span>'s raining. <span class="pt">= Está chovendo. — weather</span></li>
+<li><span class="r1">It</span>'s three o'clock. <span class="pt">= São três horas. — time</span></li>
+<li><span class="r1">It</span>'s Monday today. <span class="r1">It</span>'s May 5th. <span class="pt">— days and dates</span></li>
+<li>Is <span class="r1">it</span> far? <span class="r1">It</span>'s 10 km from here. <span class="pt">— distance</span></li>
+<li><span class="r1">It</span> takes two hours to get there. <span class="pt">= Leva duas horas. — time spent</span></li>
+<li><span class="r1">It</span>'s important to study. <span class="pt">= É importante estudar. — evaluation</span></li>
+<li><span class="r1">It</span>'s quiet here. <span class="r1">It</span>'s getting late. <span class="pt">— situation</span></li>
+</ul>
+<p class="cond">IT in advance — in place of a long subject</p>
+<ul class="ex">
+<li><span class="r1">It</span>'s nice to see you. <span class="pt">= To see you is nice, more natural this way</span></li>
+<li><span class="r1">It</span> doesn't matter what they think.</li>
+</ul>
+<p>To say that something exists (há, tem), English uses <i>there is / there are</i>, not <i>it</i>: <i>There's a bank near here.</i> That is in the lesson There Be (A1).</p>
+
+<h3>Object — who receives the action</h3>
+<p class="cond">After the verb — Portuguese puts it before, English after</p>
+<ul class="ex">
+<li><span class="r1">I</span> love <span class="r2">her</span>. <span class="pt">= Eu a amo.</span></li>
+<li><span class="r1">She</span> loves <span class="r2">me</span>. <span class="pt">= Ela me ama.</span></li>
+<li><span class="r1">She</span> invited <span class="r2">us</span>. <span class="pt">= Ela nos convidou.</span></li>
+<li><span class="r1">I</span>'ll help <span class="r2">them</span>. <span class="pt">= Vou ajudá-los.</span></li>
+<li>Can <span class="r1">I</span> call <span class="r2">him</span>? <span class="pt">= Posso ligar para ele?</span></li>
+</ul>
+<p class="cond">After a preposition</p>
+<ul class="ex">
+<li>This gift is for <span class="r2">her</span>.</li>
+<li>Come with <span class="r2">me</span>.</li>
+<li>Between you and <span class="r2">me</span>, I don't like the new schedule. <span class="pt">— <s>between you and I</s></span></li>
+</ul>
+<p class="cond">Alone, in short answers</p>
+<ul class="ex">
+<li>Who wants coffee? — <span class="r2">Me</span>! <span class="pt">— formal: <i>I do.</i></span></li>
+<li>I'm tired. — <span class="r2">Me</span> too. / Not <span class="r2">me</span>.</li>
+<li>Who's there? — It's <span class="r2">me</span>. <span class="pt">— <i>It is I</i> is extremely formal, almost old-fashioned</span></li>
+</ul>
+<p class="cond">After THAN and AS</p>
+<ul class="ex">
+<li>She's taller than <span class="r2">me</span>. <span class="pt">— in speech</span></li>
+<li>She's taller than <span class="r1">I</span> am. <span class="pt">— with the verb, subject</span></li>
+<li>He's as old as <span class="r2">me</span>. / He's as old as <span class="r1">I</span> am.</li>
+</ul>
+<p class="cond">Two objects — the person and the thing</p>
+<ul class="ex">
+<li>Give <span class="r2">me</span> the book. = Give the book to <span class="r2">me</span>.</li>
+<li>I bought <span class="r2">her</span> a gift. = I bought a gift for <span class="r2">her</span>.</li>
+</ul>
+<p class="cond">When the thing is a pronoun — it comes first, with TO or FOR</p>
+<ul class="ex">
+<li>Give <span class="r2">it</span> to <span class="r2">me</span>. <span class="pt">— <s>Give me it.</s> sounds odd in American English</span></li>
+<li>I bought <span class="r2">it</span> for <span class="r2">her</span>.</li>
+</ul>
+<p class="cond">With phrasal verbs — the pronoun goes in the middle</p>
+<ul class="ex">
+<li>Pick <span class="r2">it</span> up. <span class="pt">— <s>Pick up it.</s></span></li>
+<li>Turn <span class="r2">them</span> off, please.</li>
+<li>I'll call <span class="r2">you</span> back.</li>
+</ul>
+<p>With a noun, both orders work: <i>Pick up the box</i> = <i>Pick the box up</i>. More in the lesson Phrasal Verbs (B1).</p>
+
+<h3>Double subjects</h3>
+<p class="cond">The other person comes first, out of politeness</p>
+<ul class="ex">
+<li>My friend and <span class="r1">I</span> went to the beach. <span class="pt">— <s>Me and my friend went…</s> in standard English</span></li>
+<li>They invited my wife and <span class="r2">me</span>. <span class="pt">— object: <i>me</i></span></li>
+</ul>
+<p>Test: take out the other person and see if the sentence still works. <i><span class="r1">I</span> went to the beach</i>; <i>They invited <span class="r2">me</span></i>.</p>
+
+<h3>Possessives — whose it is</h3>
+<p class="cond">They agree with the owner, not with the thing</p>
+<ul class="ex">
+<li>My mom doesn't let me use <span class="r3">her</span> pans. <span class="pt">— mom's pans</span></li>
+<li>My father doesn't let me use <span class="r3">his</span> motorbike. <span class="pt">— dad's motorbike</span></li>
+<li>Paulo visited <span class="r3">his</span> sister. Ana called <span class="r3">her</span> brother.</li>
+</ul>
+<p class="cond">"Seu" and "sua" in Portuguese — four options in English</p>
+<ul class="ex">
+<li><span class="r3">your</span> car <span class="pt">= o carro de você, de vocês</span></li>
+<li><span class="r3">his</span> car <span class="pt">= o carro dele</span></li>
+<li><span class="r3">her</span> car <span class="pt">= o carro dela</span></li>
+<li><span class="r3">their</span> car <span class="pt">= o carro deles, delas</span></li>
+</ul>
+<p class="cond">Its — of a thing or an animal</p>
+<ul class="ex">
+<li>The company changed <span class="r3">its</span> logo.</li>
+<li>The cat is eating <span class="r3">its</span> food.</li>
+<li>Brazil is a big country, and <span class="r3">its</span> population is big too.</li>
+</ul>
+<p class="cond">No article — the possessive takes its place</p>
+<ul class="ex">
+<li><span class="r3">my</span> car <span class="pt">= o meu carro — <s>the my car</s></span></li>
+</ul>
+<p class="cond">Body parts, clothes and personal items — a possessive where Portuguese uses an article</p>
+<ul class="ex">
+<li>I brushed <span class="r3">my</span> teeth. <span class="pt">= Escovei os dentes.</span></li>
+<li>He broke <span class="r3">his</span> arm. <span class="pt">= Ele quebrou o braço.</span></li>
+<li>Take off <span class="r3">your</span> coat. <span class="pt">= Tire o casaco.</span></li>
+<li>She lost <span class="r3">her</span> phone. <span class="pt">= Ela perdeu o celular.</span></li>
+</ul>
+<p class="cond">OWN — stresses ownership</p>
+<ul class="ex">
+<li>I want <span class="r3">my</span> own room. <span class="pt">= um quarto só meu</span></li>
+<li>She runs <span class="r3">her</span> own business.</li>
+</ul>
+<ul class="ex">
+<li>In 1843, Ada Lovelace published <span class="r3">her</span> notes on Charles Babbage's Analytical Engine. Many people consider <span class="r2">them</span> the first computer program.</li>
+</ul>
+
+<h3>Possessives without a noun — mine, yours</h3>
+<table>
+<tr><th>Before a noun</th><th>Alone</th></tr>
+<tr><td><span class="r3">my</span></td><td><span class="r3">mine</span></td></tr>
+<tr><td><span class="r3">your</span></td><td><span class="r3">yours</span></td></tr>
+<tr><td><span class="r3">his</span></td><td><span class="r3">his</span></td></tr>
+<tr><td><span class="r3">her</span></td><td><span class="r3">hers</span></td></tr>
+<tr><td><span class="r3">our</span></td><td><span class="r3">ours</span></td></tr>
+<tr><td><span class="r3">their</span></td><td><span class="r3">theirs</span></td></tr>
+</table>
+<ul class="ex">
+<li>This is <span class="r3">my</span> bag. <span class="ar">→</span> This bag is <span class="r3">mine</span>.</li>
+<li>Is this <span class="r3">your</span> pen or <span class="r3">hers</span>?</li>
+<li>a friend of <span class="r3">mine</span> <span class="pt">= um amigo meu</span></li>
+</ul>
+<p><i>Its</i> almost never stands alone. Possessive pronouns and reflexives (<i>myself</i>) are in the lesson Reflexive and Possessive Pronouns (B1).</p>
+
+<h3>Words that sound the same</h3>
+<p>In writing, these pairs and trios are common mistakes even among native speakers.</p>
+<table>
+<tr><th>Word</th><th>Meaning</th></tr>
+<tr><td><span class="r3">its</span><br>it's</td><td>of a thing<br>it is, it has</td></tr>
+<tr><td><span class="r3">their</span><br>there<br>they're</td><td>of them<br>in that place; there is<br>they are</td></tr>
+<tr><td><span class="r3">your</span><br>you're</td><td>of you<br>you are</td></tr>
+<tr><td>whose<br>who's</td><td>of whom<br>who is, who has</td></tr>
+<tr><td><span class="r3">our</span><br>hour</td><td>of us<br>60 minutes</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r3">Their</span> house is over there. They're at home.</li>
+<li><span class="r3">Your</span> bag is here. You're late!</li>
+<li>The dog wagged <span class="r3">its</span> tail. It's happy.</li>
+</ul>
+<p>Trick: if you can replace it with <i>it is</i>, <i>they are</i>, <i>you are</i> or <i>who is</i>, it takes an apostrophe.</p>
+<p class="cond">Her, here and hear</p>
+<ul class="ex">
+<li><span class="r3">her</span> /hɜr/ = dela</li>
+<li>here /hɪr/ = aqui</li>
+<li>hear /hɪr/ = ouvir — the same sound as <i>here</i></li>
+</ul>
+
+<h3>Pronunciation in speech</h3>
+<p>In fast speech, object pronouns become weak. In informal writing, they sometimes appear like this.</p>
+<ul class="ex">
+<li>Tell <span class="r2">him</span>. <span class="ar">→</span> "Tell 'im." <span class="pt">— the H disappears</span></li>
+<li>Ask <span class="r2">her</span>. <span class="ar">→</span> "Ask 'er."</li>
+<li>I love <span class="r2">them</span>. <span class="ar">→</span> "I love 'em."</li>
+<li>See <span class="r2">you</span>. <span class="ar">→</span> "See ya."</li>
+<li>Give <span class="r2">me</span>, let <span class="r2">me</span> <span class="ar">→</span> "gimme", "lemme"</li>
+</ul>
+
+<h3>Old forms</h3>
+<p>In older Bible translations, traditional prayers and Shakespeare, you find the old second-person singular pronouns.</p>
+<table>
+<tr><th>Old</th><th>Modern</th></tr>
+<tr><td><span class="r1">thou</span></td><td><span class="r1">you</span> (subject)</td></tr>
+<tr><td><span class="r2">thee</span></td><td><span class="r2">you</span> (object)</td></tr>
+<tr><td><span class="r3">thy</span>, <span class="r3">thine</span></td><td><span class="r3">your</span>, <span class="r3">yours</span></td></tr>
+</table>
+<ul class="ex">
+<li>Our Father, who art in heaven, hallowed be <span class="r3">thy</span> name. <span class="pt">— the traditional Our Father</span></li>
+</ul>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies and social media. They are real, but informal or dialectal: understand them, but don't use them in formal writing.</p>
+<p class="cond">Object pronouns as subjects, when there are two</p>
+<ul class="ex">
+<li><span class="r2">Me</span> and <span class="r2">him</span> went to the game. <span class="pt">— standard: He and I went to the game.</span></li>
+<li><span class="r2">Her</span> and <span class="r2">me</span> are friends. <span class="pt">— standard: She and I are friends.</span></li>
+</ul>
+<p class="cond">Them instead of those</p>
+<ul class="ex">
+<li>Look at <span class="r2">them</span> shoes! <span class="pt">— standard: Look at those shoes!</span></li>
+</ul>
+<p class="cond">Plural you in dialects</p>
+<ul class="ex">
+<li>y'all <span class="pt">— the South of the US</span></li>
+<li>yous, youse <span class="pt">— parts of New York, Ireland, Australia</span></li>
+</ul>
+<p class="cond">Short forms in messages</p>
+<ul class="ex">
+<li>u <span class="pt">= you</span></li>
+<li>ur <span class="pt">= your, you're</span></li>
+<li>i <span class="pt">— lowercase; in formal writing, always <i>I</i></span></li>
+</ul>
+<p class="cond">I instead of me, from overcorrection</p>
+<ul class="ex">
+<li>They invited John and <span class="r1">I</span>. <span class="pt">— common even among native speakers; standard: John and me</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>HIS and HER agree with the owner, not with the thing.</b><br>✓ Paulo visited his sister.<br><span class="no">✗ <s>Paulo visited her sister.</s> — if she is his sister</span><br>✓ Ana called her brother.<br><span class="no">✗ <s>Ana called his brother.</s> — if he is her brother</span></li>
+<li><b>Every sentence has a subject.</b><br>✓ It's hot today.<br>✓ It takes two hours.<br><span class="no">✗ <s>Is hot today.</s></span><br><span class="no">✗ <s>Takes two hours.</s></span></li>
+<li><b>A thing is IT.</b><br>✓ The table is new. It's made of wood.<br><span class="no">✗ <s>She's made of wood.</s></span></li>
+<li><b>The object comes after the verb.</b><br>✓ I love you.<br><span class="no">✗ <s>I you love.</s></span></li>
+<li><b>After a preposition, an object pronoun.</b><br>✓ between you and me<br>✓ with him<br><span class="no">✗ <s>between you and I</s></span><br><span class="no">✗ <s>with he</s></span></li>
+<li><b>Double subject: I, not ME.</b><br>✓ My friend and I went to the beach.<br><span class="no">✗ <s>Me and my friend went to the beach.</s> — in standard English</span></li>
+<li><b>No article with a possessive.</b><br>✓ My car is old.<br><span class="no">✗ <s>The my car is old.</s></span></li>
+<li><b>Body parts take a possessive.</b><br>✓ I washed my hands.<br><span class="no">✗ <s>I washed the hands.</s></span></li>
+<li><b>Its, with no apostrophe, is the possessive.</b><br>✓ The company changed its logo.<br><span class="no">✗ <s>The company changed it's logo.</s></span></li>
+<li><b>They, not "it", for people in the plural.</b><br>✓ My parents? They're fine.<br><span class="no">✗ <s>My parents? It's fine.</s></span></li>
+<li><b>The pronoun goes in the middle of a phrasal verb.</b><br>✓ Turn it off.<br><span class="no">✗ <s>Turn off it.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

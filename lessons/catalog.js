@@ -26,7 +26,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":15},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"pronouns","title":"Personal Pronouns and Possessives","area":"Inglês Cotidiano","icon":"👨‍👩‍👧","color":"#fbe9ec","level":"A1","part":1,"order":6,"tags":["pronouns","subject","object","possessive adjectives","its","it's","family"],"kw":["O sujeito é obrigatório","A ordem da frase","Adjetivos possessivos","Palavras com o mesmo som","The subject is required","Word order","Possessive adjectives","Words that sound the same"],"v":"b1d9ae29","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"pronouns","title":"Personal Pronouns and Possessives","area":"Inglês Cotidiano","icon":"👨‍👩‍👧","color":"#fbe9ec","level":"A1","part":1,"order":6,"tags":["pronouns","subject","object","possessive adjectives","its","it's","family"],"kw":["Sujeito — quem faz a ação","Pronomes no sentido geral","O sujeito é obrigatório","Objeto — quem recebe a ação","Sujeito duplo","Possessivos — de quem é","Possessivo sem substantivo — mine, yours","Palavras com o mesmo som","A pronúncia na fala","Formas antigas","Subject — who does the action","Pronouns with a general meaning","The subject is required","Object — who receives the action","Double subjects","Possessives — whose it is","Possessives without a noun — mine, yours","Words that sound the same","Pronunciation in speech","Old forms"],"v":"2e73d8ea","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":19},
 {"id":"dialogue-medium","type":"gap","n":13},
 {"id":"dialogue-hard","type":"gap","n":14},
