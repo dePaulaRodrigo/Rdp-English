@@ -90,7 +90,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 7 | `possessive-s` — Possessive 's | A1 | feito (cb07bae) | feito |
 | 8 | `demonstratives` — This, That, These, Those | A1 | feito (5353071) | feito |
 | 11 | `question-words` — Question Words | A1 | feito (58e9493) | feito |
-| 12 | `to-be` — The Verb To Be | A1 | em andamento (2026-12-22 07:03 UTC) | — |
+| 12 | `to-be` — The Verb To Be | A1 | feito (ca56c50) | feito |
 | 13 | `to-be-past` — To Be in the Past | A1 | em andamento (2026-12-22 07:03 UTC) | — |
 | 14 | `there-be` — There Be | A1 | em andamento (2026-12-22 07:03 UTC) | — |
 | 16 | `present-simple` — Present Simple | A1 | feito (a32ba1e) | feito |
