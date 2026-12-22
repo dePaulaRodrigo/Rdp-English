@@ -190,7 +190,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":11},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"can","title":"Can","area":"Inglês Cotidiano","icon":"🏊","color":"#e4f3f1","level":"A1","part":7,"order":31,"tags":["can","can't","ability","permission","requests","can see","skills","hobbies"],"kw":["CAN é modal","Com os sentidos","Pronúncia: CAN × CAN'T","Expressões com CAN'T","CAN is a modal","With the senses","Pronunciation: CAN × CAN'T","Expressions with CAN'T","Careful"],"v":"3190de60","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"can","title":"Can","area":"Inglês Cotidiano","icon":"🏊","color":"#e4f3f1","level":"A1","part":7,"order":31,"tags":["can","can't","ability","permission","requests","can see","skills","hobbies"],"kw":["Can é modal","Pronúncia: can × can't","Can × may","Expressões com can e can't","Can is a modal","Pronunciation: can × can't","Expressions with can and can't"],"v":"84254655","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":17},
 {"id":"dialogue-medium","type":"gap","n":10},
 {"id":"dialogue-hard","type":"gap","n":10},

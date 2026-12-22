@@ -5,90 +5,447 @@ addLesson({
   tags:["can","can't","ability","permission","requests","can see","skills","hobbies"],
   explanation:{
 pt:`
-    <h2>Can</h2>
-    <p><b>Can</b> = poder, conseguir, saber (fazer algo).</p>
-    <ul>
-      <li><b>Habilidade</b>: I can swim.<br>She can play the piano.</li>
-      <li><b>Possibilidade</b>: You can buy tickets online.</li>
-      <li><b>Permissão</b>: Can I sit here?<br>You can't park here.</li>
-      <li><b>Pedidos e ofertas</b>: Can you help me?<br>Can I help you?</li>
-    </ul>
-    <p>Cheetahs can run at about 100 km/h.<br>Penguins can't fly, but they can swim very fast.</p>
-    <h3>CAN é modal</h3>
-    <ul>
-      <li>Não ganha S: She can drive (<s>She cans drive</s>).</li>
-      <li>Não leva TO: She can drive (<s>can to drive</s>).</li>
-      <li>Não usa DO: Can you swim? (<s>Do you can swim?</s>)<br>I can't (<s>I don't can</s>).</li>
-      <li>Resposta curta: "Can you help me?" — "Yes, I can." / "No, I can't."</li>
-    </ul>
-    <h3>Uma frase em todas as formas</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>My grandmother can use a smartphone.</td></tr>
-      <tr><td>Negativa</td><td>My grandmother cannot use a smartphone.<br>My grandmother can't use a smartphone.</td></tr>
-      <tr><td>Pergunta</td><td>Can my grandmother use a smartphone?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Can my grandmother not use a smartphone?<br>Can't my grandmother use a smartphone?</td></tr>
-    </table>
-    <p>A negativa completa se escreve numa palavra só: <b>cannot</b>.</p>
-    <h3>Com os sentidos</h3>
-    <p>O CAN substitui o "estou vendo", "estou ouvindo": I can hear music (<s>I'm hearing</s>).<br>Can you see the ocean?</p>
-    <h3>Pronúncia: CAN × CAN'T</h3>
-    <p>No inglês americano, o T de <i>can't</i> quase não se ouve. A diferença está na força: <i>can</i> é fraco, quase /kən/; <i>can't</i> é forte, com a vogal aberta /æ/.</p>
-    <h3>Expressões com CAN'T</h3>
-    <ul>
-      <li>I can't wait! — Mal posso esperar!</li>
-      <li>I can't stand traffic. — Não suporto trânsito.</li>
-      <li>I can't help laughing. — Não consigo parar de rir.</li>
-      <li>I can't believe it! — Não acredito!</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>"Saber" só vira CAN quando é saber fazer</b>: "Sei nadar." → I <b>can</b> swim. Para informação, é KNOW: "Sei a resposta." → I <b>know</b> the answer. (<s>I can the answer</s>)</li>
-      <li><b>"Pode" de possibilidade futura não é CAN</b>: "Pode chover amanhã." → It <b>might</b> rain tomorrow. / It <b>could</b> rain tomorrow. (<s>It can rain tomorrow</s> soa como uma regra geral: é possível chover.)</li>
-      <li><b>CAN não tem futuro nem particípio</b>: para isso, use <i>be able to</i>: I'll <b>be able to</b> help you tomorrow. (<s>I'll can help you</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Can</h2>
+<p class="gist">Can = poder, conseguir, saber (fazer algo).<br>É um verbo modal: a mesma forma para todas as pessoas, sempre seguida do verbo puro.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r4">can, can't</span><span class="r2">verbo</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">can</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span></div>
+
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">speak</span> English. <span class="pt">= Eu sei falar inglês.</span></li>
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">ask</span> you something? <span class="pt">= Posso te perguntar uma coisa?</span></li>
+<li><span class="r1">She</span> <span class="r4">can't</span> <span class="r2">come</span> today. <span class="pt">= Ela não pode vir hoje.</span></li>
+</ul>
+
+<h3>Quando usar</h3>
+<p class="cond">Habilidade — "saber fazer"</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">swim</span>. <span class="pt">= Sei nadar.</span></li>
+<li><span class="r1">She</span> <span class="r4">can</span> <span class="r2">play</span> the piano.</li>
+<li><span class="r1">Cheetahs</span> <span class="r4">can</span> <span class="r2">run</span> at about 100 km/h.</li>
+<li><span class="r1">Penguins</span> <span class="r4">can't</span> <span class="r2">fly</span>, but <span class="r1">they</span> <span class="r4">can</span> <span class="r2">swim</span> very fast.</li>
+<li><span class="r1">Octopuses</span> <span class="r4">can</span> <span class="r2">change</span> color in less than a second.</li>
+</ul>
+<p class="cond">Conseguir — no momento ou na situação</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">open</span> this jar. <span class="pt">= Não consigo abrir este pote.</span></li>
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">sleep</span>. <span class="pt">= Não consigo dormir.</span></li>
+</ul>
+<p class="cond">Possibilidade — o que é possível em geral</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">can</span> <span class="r2">buy</span> tickets online.</li>
+<li><span class="r1">It</span> <span class="r4">can</span> <span class="r2">get</span> very cold in Curitiba in July. <span class="pt">= Às vezes faz muito frio.</span></li>
+</ul>
+<p class="cond">Comportamento que acontece às vezes</p>
+<ul class="ex">
+<li><span class="r1">My boss</span> <span class="r4">can</span> <span class="r2">be</span> very impatient. <span class="pt">= Às vezes ele é muito impaciente.</span></li>
+<li><span class="r1">Teenagers</span> <span class="r4">can</span> <span class="r2">be</span> difficult.</li>
+</ul>
+<p class="cond">Permissão — pedir e dar</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">sit</span> here?<ul class="ex"><li>Sure, you can.</li></ul></li>
+<li><span class="r1">You</span> <span class="r4">can</span> <span class="r2">use</span> my computer.</li>
+</ul>
+<p class="cond">Proibição — can't</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">can't</span> <span class="r2">park</span> here. <span class="pt">= Não pode estacionar aqui.</span></li>
+<li><span class="r1">You</span> <span class="r4">can't</span> <span class="r2">smoke</span> in restaurants.</li>
+</ul>
+<p>O sujeito <i>you</i> é genérico: vale para qualquer pessoa, como o "não pode", "não dá" do português.</p>
+<p class="cond">Pedidos</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">help</span> me?</li>
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">close</span> the door, please?</li>
+</ul>
+<p><i>Could you…?</i> é mais educado: veja a lição Could (A2).</p>
+<p class="cond">Ofertas e sugestões</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">help</span> you? <span class="pt">= Posso ajudar?</span></li>
+<li><span class="r1">We</span> <span class="r4">can</span> <span class="r2">take</span> a taxi if you want.</li>
+</ul>
+<p class="cond">Com os sentidos e verbos de mente — no lugar do "estou vendo", "estou ouvindo"</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">hear</span> music. <span class="pt">= Estou ouvindo música. — <s>I'm hearing</s></span></li>
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">see</span> the ocean from your window?</li>
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">smell</span> something burning.</li>
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">remember</span> his name. <span class="pt">= Não estou lembrando o nome dele.</span></li>
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">imagine</span>. <span class="pt">= Imagino.</span></li>
+</ul>
+<p class="cond">Can't — conclusão de que algo é impossível</p>
+<ul class="ex">
+<li><span class="r1">That</span> <span class="r4">can't</span> <span class="r2">be</span> true! <span class="pt">= Não pode ser verdade!</span></li>
+<li><span class="r1">She</span> <span class="r4">can't</span> <span class="r2">be</span> at home. Her car is gone.</li>
+</ul>
+<p>O contrário dessa conclusão é <i>must</i>: <i>She must be at home</i> = ela deve estar em casa.</p>
+<p class="cond">Indignação em perguntas</p>
+<ul class="ex">
+<li>How <span class="r4">can</span> <span class="r1">you</span> <span class="r2">say</span> that? <span class="pt">= Como você tem coragem de dizer isso?</span></li>
+</ul>
+
+<h3>Can é modal</h3>
+<p class="cond">Não ganha S</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">can</span> <span class="r2">drive</span>. <span class="pt">— <s>She cans drive.</s></span></li>
+</ul>
+<p class="cond">O verbo seguinte vem puro — sem TO, sem S, sem -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">can</span> <span class="r2">cook</span>. <span class="pt">— <s>can to cook</s>, <s>can cooks</s>, <s>can cooking</s></span></li>
+</ul>
+<p class="cond">Não usa DO na negativa nem na pergunta</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">swim</span>? <span class="pt">— <s>Do you can swim?</s></span></li>
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">swim</span>. <span class="pt">— <s>I don't can swim.</s></span></li>
+</ul>
+<p class="cond">Só tem duas formas — can e could</p>
+<p>Can não tem infinitivo, -⁠ING, particípio nem futuro, e não se junta a outro modal. Nesses casos, entra <b>be able to</b>.</p>
+<ul class="ex">
+<li>I'll <b>be able to</b> help you tomorrow. <span class="pt">— <s>I'll can help you.</s></span></li>
+<li>I'd like to <b>be able to</b> dance. <span class="pt">— <s>to can dance</s></span></li>
+<li>I haven't <b>been able to</b> sleep. <span class="pt">— <s>I haven't could sleep.</s></span></li>
+<li>She might <b>be able to</b> come. <span class="pt">— <s>She might can come.</s> na norma padrão</span></li>
+</ul>
+<p>O passado é <i>could</i> ou <i>was able to</i>: veja as lições Could (A2) e Can × Be Able To (B1).</p>
+
+<h3>Negativa</h3>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r4">cannot / can't</span><i>+</i><span class="r2">verbo</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">cannot</span> <span class="r2">run</span> now. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">can't</span> <span class="r2">run</span> now.</li>
+<li><span class="r1">Pedro</span> <span class="r4">can't</span> <span class="r2">drive</span>.</li>
+</ul>
+<p>A forma completa se escreve numa palavra só: <b>cannot</b>. Na fala, quase sempre se usa <b>can't</b>.</p>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>can not</b>, separado, aparece quando o <i>not</i> pertence ao verbo seguinte: <i>You can not go if you don't want to</i> = você pode não ir.</li>
+</ol>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r4">can</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">help</span> me?<ul class="ex"><li>Yes, I can.</li><li>No, I can't.</li></ul></li>
+<li><span class="r4">Can</span> <span class="r1">Jenny</span> <span class="r2">drive</span>?<ul class="ex"><li>No, she can't.</li></ul></li>
+</ul>
+<p class="cond">Com palavra interrogativa — antes do can</p>
+<ul class="ex">
+<li>What <span class="r4">can</span> <span class="r1">I</span> <span class="r2">do</span>?</li>
+<li>Where <span class="r4">can</span> <span class="r1">I</span> <span class="r2">buy</span> a SIM card?</li>
+<li>How <span class="r4">can</span> <span class="r1">I</span> <span class="r2">get</span> to the airport?</li>
+</ul>
+<p class="cond">Pergunta sobre o sujeito — sem inversão</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r4">can</span> <span class="r2">help</span> me? <span class="pt">= Quem pode me ajudar?</span></li>
+</ul>
+<p class="cond">Pergunta negativa — irritação ou surpresa</p>
+<ul class="ex">
+<li><span class="r4">Can't</span> <span class="r1">you</span> <span class="r2">see</span> I'm busy? <span class="pt">= Você não está vendo que estou ocupado?</span></li>
+</ul>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>My grandmother can use a smartphone.</td></tr>
+<tr><td>Negativa</td><td>My grandmother cannot use a smartphone.<br>My grandmother can't use a smartphone.</td></tr>
+<tr><td>Pergunta</td><td>Can my grandmother use a smartphone?</td></tr>
+<tr><td>Pergunta negativa</td><td>Can my grandmother not use a smartphone?<br>Can't my grandmother use a smartphone?</td></tr>
+</table>
+
+<h3>Pronúncia: can × can't</h3>
+<p>No inglês americano, o T de <i>can't</i> quase não se ouve. A diferença está na vogal e na força.</p>
+<table>
+<tr><td><b>can</b> na frase</td><td>fraco, quase /kən/</td><td>I c'n swim.</td></tr>
+<tr><td><b>can</b> sozinho</td><td>forte, /kæn/</td><td>Yes, I CAN.</td></tr>
+<tr><td><b>can't</b></td><td>forte, /kænt/</td><td>I CAN'T swim.</td></tr>
+</table>
+<p>No inglês britânico, <i>can't</i> tem outra vogal, /kɑːnt/, parecida com o "a" de "carta".</p>
+
+<h3>Can × may</h3>
+<p class="cond">Permissão — may é mais formal</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">come</span> in? <span class="pt">— do dia a dia</span></li>
+<li>May I come in? <span class="pt">— formal, educado</span></li>
+</ul>
+<p>Alguns professores corrigem <i>Can I go to the restroom?</i> para <i>May I…?</i>, mas as duas formas são corretas.</p>
+<p class="cond">Possibilidade específica — may, might, could</p>
+<ul class="ex">
+<li>It might rain tomorrow. <span class="pt">= Pode chover amanhã. — <s>It can rain tomorrow.</s></span></li>
+</ul>
+<p>Can é o possível em geral; para uma chance concreta, use <i>may</i>, <i>might</i> ou <i>could</i>.</p>
+
+<h3>Expressões com can e can't</h3>
+<table>
+<tr><th>Expressão</th><th>Sentido</th></tr>
+<tr><td>I can't wait!</td><td>Mal posso esperar!</td></tr>
+<tr><td>I can't stand traffic.</td><td>Não suporto trânsito.</td></tr>
+<tr><td>I can't help laughing.</td><td>Não consigo parar de rir.</td></tr>
+<tr><td>I can't believe it!</td><td>Não acredito!</td></tr>
+<tr><td>I can't afford a new car.</td><td>Não tenho dinheiro para um carro novo.</td></tr>
+<tr><td>I can't make it tonight.</td><td>Não vou conseguir ir hoje à noite.</td></tr>
+<tr><td>I can't seem to fix it.</td><td>Não estou conseguindo consertar.</td></tr>
+<tr><td>You can't miss it.</td><td>Não tem como errar. <span class="pt">— em direções</span></td></tr>
+<tr><td>Can't complain.</td><td>Não posso reclamar. <span class="pt">— resposta a "How are you?"</span></td></tr>
+<tr><td>As soon as you can</td><td>Assim que puder</td></tr>
+</table>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em séries, músicas e redes sociais. Entenda, mas, em textos formais, use a forma padrão.</p>
+<p class="cond">Can do, no can do</p>
+<ul class="ex">
+<li>Can do! <span class="pt">= Pode deixar!</span></li>
+<li>Sorry, no can do. <span class="pt">= Desculpe, não dá.</span></li>
+</ul>
+<p class="cond">Can you not? — "para com isso"</p>
+<ul class="ex">
+<li>Can you not? <span class="pt">= Dá para parar? — irritação</span></li>
+</ul>
+<p class="cond">I can't even — nas redes sociais</p>
+<ul class="ex">
+<li>This video is so cute, I can't even. <span class="pt">= Não aguento. — frase deixada sem fim de propósito</span></li>
+</ul>
+<p class="cond">Dois modais juntos — sul dos Estados Unidos</p>
+<ul class="ex">
+<li>I might could help you. <span class="pt">— padrão: I might be able to help you.</span></li>
+</ul>
+<p class="cond">Can I get…? — pedido em lanchonete e restaurante</p>
+<ul class="ex">
+<li>Can I get a coffee, please? <span class="pt">= Me vê um café, por favor? — comum nos EUA</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Saber" só vira can quando é saber fazer. Informação é know.</b><br>"Sei nadar."<br>✓ I can swim.<br>"Sei a resposta."<br>✓ I know the answer.<br><span class="no">✗ <s>I can the answer.</s></span></li>
+<li><b>Sem TO depois do can.</b><br>✓ I can speak English.<br><span class="no">✗ <s>I can to speak English.</s></span></li>
+<li><b>Sem S, nem no can nem no verbo.</b><br>✓ She can drive.<br><span class="no">✗ <s>She cans drive.</s></span><br><span class="no">✗ <s>She can drives.</s></span></li>
+<li><b>Sem DO.</b><br>✓ Can you swim?<br><span class="no">✗ <s>Do you can swim?</s></span><br>✓ I can't swim.<br><span class="no">✗ <s>I don't can swim.</s></span></li>
+<li><b>"Pode" de possibilidade concreta não é can.</b><br>"Pode chover amanhã."<br>✓ It might rain tomorrow.<br>✓ It could rain tomorrow.<br><span class="no">✗ <s>It can rain tomorrow.</s></span></li>
+<li><b>Can não tem futuro: use will be able to.</b><br>✓ I'll be able to help you tomorrow.<br><span class="no">✗ <s>I'll can help you tomorrow.</s></span></li>
+<li><b>"Estou ouvindo", "estou vendo": can + sentido.</b><br>✓ I can hear you.<br><span class="no">✗ <s>I'm hearing you.</s></span></li>
+<li><b>"Consegui" numa ocasião específica: was able to ou managed to.</b><br>✓ I was able to fix it.<br>✓ I managed to fix it.<br><span class="no">✗ <s>I could fix it.</s> — para uma vez só, na afirmativa</span></li>
+<li><b>"Não posso" se escreve cannot, junto.</b><br>✓ I cannot accept this.<br><span class="no">I can not accept this. — raro; separado, sugere "posso não aceitar"</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Can</h2>
-    <ul>
-      <li><b>Ability</b>: I can swim.<br>She can play the piano.</li>
-      <li><b>Possibility</b>: You can buy tickets online.</li>
-      <li><b>Permission</b>: Can I sit here?<br>You can't park here.</li>
-      <li><b>Requests and offers</b>: Can you help me?<br>Can I help you?</li>
-    </ul>
-    <p>Cheetahs can run at about 100 km/h.<br>Penguins can't fly, but they can swim very fast.</p>
-    <h3>CAN is a modal</h3>
-    <ul>
-      <li>No S: She can drive (<s>She cans drive</s>).</li>
-      <li>No TO: She can drive (<s>can to drive</s>).</li>
-      <li>No DO: Can you swim? (<s>Do you can swim?</s>)<br>I can't (<s>I don't can</s>).</li>
-      <li>Short answers: "Can you help me?" — "Yes, I can." / "No, I can't."</li>
-    </ul>
-    <h3>One sentence in every form</h3>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>My grandmother can use a smartphone.</td></tr>
-      <tr><td>Negative</td><td>My grandmother cannot use a smartphone.<br>My grandmother can't use a smartphone.</td></tr>
-      <tr><td>Question</td><td>Can my grandmother use a smartphone?</td></tr>
-      <tr><td>Negative question</td><td>Can my grandmother not use a smartphone?<br>Can't my grandmother use a smartphone?</td></tr>
-    </table>
-    <p>The full negative is written as one word: <b>cannot</b>.</p>
-    <h3>With the senses</h3>
-    <p>Use CAN with see, hear and smell: I can hear music (<s>I'm hearing</s>).<br>Can you see the ocean?</p>
-    <h3>Pronunciation: CAN × CAN'T</h3>
-    <p>In American English, the T in <i>can't</i> is barely heard. The difference is stress: <i>can</i> is weak, almost /kən/; <i>can't</i> is strong, with an open /æ/.</p>
-    <h3>Expressions with CAN'T</h3>
-    <ul>
-      <li>I can't wait!</li>
-      <li>I can't stand traffic.</li>
-      <li>I can't help laughing.</li>
-      <li>I can't believe it!</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>"Saber" is CAN only for skills</b>: I <b>can</b> swim. For information, use KNOW: I <b>know</b> the answer. (<s>I can the answer</s>)</li>
-      <li><b>"Pode" for a future possibility is not CAN</b>: It <b>might</b> rain tomorrow. / It <b>could</b> rain tomorrow. (<s>It can rain tomorrow</s> sounds like a general rule.)</li>
-      <li><b>CAN has no future or participle</b>: use <i>be able to</i>: I'll <b>be able to</b> help you tomorrow. (<s>I'll can help you</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Can</h2>
+<p class="gist">Can = be able to, know how to, be allowed to.<br>It is a modal verb: the same form for every person, always followed by the bare verb.</p>
+<div class="legend"><span class="r1">subject</span><span class="r4">can, can't</span><span class="r2">verb</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">can</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span></div>
+
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">speak</span> English.</li>
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">ask</span> you something?</li>
+<li><span class="r1">She</span> <span class="r4">can't</span> <span class="r2">come</span> today.</li>
+</ul>
+
+<h3>When to use it</h3>
+<p class="cond">Ability — knowing how to do something</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">swim</span>.</li>
+<li><span class="r1">She</span> <span class="r4">can</span> <span class="r2">play</span> the piano.</li>
+<li><span class="r1">Cheetahs</span> <span class="r4">can</span> <span class="r2">run</span> at about 100 km/h.</li>
+<li><span class="r1">Penguins</span> <span class="r4">can't</span> <span class="r2">fly</span>, but <span class="r1">they</span> <span class="r4">can</span> <span class="r2">swim</span> very fast.</li>
+<li><span class="r1">Octopuses</span> <span class="r4">can</span> <span class="r2">change</span> color in less than a second.</li>
+</ul>
+<p class="cond">Managing — at the moment or in a situation</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">open</span> this jar.</li>
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">sleep</span>.</li>
+</ul>
+<p class="cond">Possibility — what is possible in general</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">can</span> <span class="r2">buy</span> tickets online.</li>
+<li><span class="r1">It</span> <span class="r4">can</span> <span class="r2">get</span> very cold in Curitiba in July. <span class="pt">— sometimes it does</span></li>
+</ul>
+<p class="cond">Behavior that happens sometimes</p>
+<ul class="ex">
+<li><span class="r1">My boss</span> <span class="r4">can</span> <span class="r2">be</span> very impatient. <span class="pt">— he is, sometimes</span></li>
+<li><span class="r1">Teenagers</span> <span class="r4">can</span> <span class="r2">be</span> difficult.</li>
+</ul>
+<p class="cond">Permission — asking and giving</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">sit</span> here?<ul class="ex"><li>Sure, you can.</li></ul></li>
+<li><span class="r1">You</span> <span class="r4">can</span> <span class="r2">use</span> my computer.</li>
+</ul>
+<p class="cond">Prohibition — can't</p>
+<ul class="ex">
+<li><span class="r1">You</span> <span class="r4">can't</span> <span class="r2">park</span> here.</li>
+<li><span class="r1">You</span> <span class="r4">can't</span> <span class="r2">smoke</span> in restaurants.</li>
+</ul>
+<p>The subject <i>you</i> is generic: it applies to anyone.</p>
+<p class="cond">Requests</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">help</span> me?</li>
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">close</span> the door, please?</li>
+</ul>
+<p><i>Could you…?</i> is more polite: see the lesson Could (A2).</p>
+<p class="cond">Offers and suggestions</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">help</span> you?</li>
+<li><span class="r1">We</span> <span class="r4">can</span> <span class="r2">take</span> a taxi if you want.</li>
+</ul>
+<p class="cond">With the senses and mental verbs — instead of the continuous</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">hear</span> music. <span class="pt">— <s>I'm hearing</s></span></li>
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">see</span> the ocean from your window?</li>
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">smell</span> something burning.</li>
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">remember</span> his name.</li>
+<li><span class="r1">I</span> <span class="r4">can</span> <span class="r2">imagine</span>.</li>
+</ul>
+<p class="cond">Can't — concluding that something is impossible</p>
+<ul class="ex">
+<li><span class="r1">That</span> <span class="r4">can't</span> <span class="r2">be</span> true!</li>
+<li><span class="r1">She</span> <span class="r4">can't</span> <span class="r2">be</span> at home. Her car is gone.</li>
+</ul>
+<p>The opposite conclusion uses <i>must</i>: <i>She must be at home</i>.</p>
+<p class="cond">Indignation in questions</p>
+<ul class="ex">
+<li>How <span class="r4">can</span> <span class="r1">you</span> <span class="r2">say</span> that?</li>
+</ul>
+
+<h3>Can is a modal</h3>
+<p class="cond">No S</p>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r4">can</span> <span class="r2">drive</span>. <span class="pt">— <s>She cans drive.</s></span></li>
+</ul>
+<p class="cond">The next verb is bare — no TO, no S, no -⁠ING</p>
+<ul class="ex">
+<li><span class="r1">He</span> <span class="r4">can</span> <span class="r2">cook</span>. <span class="pt">— <s>can to cook</s>, <s>can cooks</s>, <s>can cooking</s></span></li>
+</ul>
+<p class="cond">No DO in negatives or questions</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">swim</span>? <span class="pt">— <s>Do you can swim?</s></span></li>
+<li><span class="r1">I</span> <span class="r4">can't</span> <span class="r2">swim</span>. <span class="pt">— <s>I don't can swim.</s></span></li>
+</ul>
+<p class="cond">Only two forms — can and could</p>
+<p>Can has no infinitive, -⁠ING form, participle or future, and it does not combine with another modal. In those cases, use <b>be able to</b>.</p>
+<ul class="ex">
+<li>I'll <b>be able to</b> help you tomorrow. <span class="pt">— <s>I'll can help you.</s></span></li>
+<li>I'd like to <b>be able to</b> dance. <span class="pt">— <s>to can dance</s></span></li>
+<li>I haven't <b>been able to</b> sleep. <span class="pt">— <s>I haven't could sleep.</s></span></li>
+<li>She might <b>be able to</b> come. <span class="pt">— <s>She might can come.</s> in standard English</span></li>
+</ul>
+<p>The past is <i>could</i> or <i>was able to</i>: see the lessons Could (A2) and Can × Be Able To (B1).</p>
+
+<h3>Negative</h3>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r4">cannot / can't</span><i>+</i><span class="r2">verb</span></div>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r4">cannot</span> <span class="r2">run</span> now. <span class="ar">→</span> <span class="r1">I</span> <span class="r4">can't</span> <span class="r2">run</span> now.</li>
+<li><span class="r1">Pedro</span> <span class="r4">can't</span> <span class="r2">drive</span>.</li>
+</ul>
+<p>The full form is written as one word: <b>cannot</b>. In speech, <b>can't</b> is almost always used.</p>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>can not</b>, as two words, appears when <i>not</i> belongs to the next verb: <i>You can not go if you don't want to</i> = not going is an option.</li>
+</ol>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r4">can</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span><i>?</i></div>
+<p class="cond">Yes or no — with a short answer</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">you</span> <span class="r2">help</span> me?<ul class="ex"><li>Yes, I can.</li><li>No, I can't.</li></ul></li>
+<li><span class="r4">Can</span> <span class="r1">Jenny</span> <span class="r2">drive</span>?<ul class="ex"><li>No, she can't.</li></ul></li>
+</ul>
+<p class="cond">With a question word — before can</p>
+<ul class="ex">
+<li>What <span class="r4">can</span> <span class="r1">I</span> <span class="r2">do</span>?</li>
+<li>Where <span class="r4">can</span> <span class="r1">I</span> <span class="r2">buy</span> a SIM card?</li>
+<li>How <span class="r4">can</span> <span class="r1">I</span> <span class="r2">get</span> to the airport?</li>
+</ul>
+<p class="cond">Questions about the subject — no inversion</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r4">can</span> <span class="r2">help</span> me?</li>
+</ul>
+<p class="cond">Negative questions — irritation or surprise</p>
+<ul class="ex">
+<li><span class="r4">Can't</span> <span class="r1">you</span> <span class="r2">see</span> I'm busy?</li>
+</ul>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>My grandmother can use a smartphone.</td></tr>
+<tr><td>Negative</td><td>My grandmother cannot use a smartphone.<br>My grandmother can't use a smartphone.</td></tr>
+<tr><td>Question</td><td>Can my grandmother use a smartphone?</td></tr>
+<tr><td>Negative question</td><td>Can my grandmother not use a smartphone?<br>Can't my grandmother use a smartphone?</td></tr>
+</table>
+
+<h3>Pronunciation: can × can't</h3>
+<p>In American English, the T in <i>can't</i> is barely heard. The difference is in the vowel and the stress.</p>
+<table>
+<tr><td><b>can</b> in a sentence</td><td>weak, almost /kən/</td><td>I c'n swim.</td></tr>
+<tr><td><b>can</b> alone</td><td>strong, /kæn/</td><td>Yes, I CAN.</td></tr>
+<tr><td><b>can't</b></td><td>strong, /kænt/</td><td>I CAN'T swim.</td></tr>
+</table>
+<p>In British English, <i>can't</i> has a different vowel, /kɑːnt/, as in <i>car</i>.</p>
+
+<h3>Can × may</h3>
+<p class="cond">Permission — may is more formal</p>
+<ul class="ex">
+<li><span class="r4">Can</span> <span class="r1">I</span> <span class="r2">come</span> in? <span class="pt">— everyday</span></li>
+<li>May I come in? <span class="pt">— formal, polite</span></li>
+</ul>
+<p>Some teachers correct <i>Can I go to the restroom?</i> to <i>May I…?</i>, but both are correct.</p>
+<p class="cond">A specific possibility — may, might, could</p>
+<ul class="ex">
+<li>It might rain tomorrow. <span class="pt">— <s>It can rain tomorrow.</s></span></li>
+</ul>
+<p>Can is what is possible in general; for a real chance, use <i>may</i>, <i>might</i> or <i>could</i>.</p>
+
+<h3>Expressions with can and can't</h3>
+<table>
+<tr><th>Expression</th><th>Meaning</th></tr>
+<tr><td>I can't wait!</td><td>I'm very excited about it.</td></tr>
+<tr><td>I can't stand traffic.</td><td>I hate traffic.</td></tr>
+<tr><td>I can't help laughing.</td><td>I can't stop myself from laughing.</td></tr>
+<tr><td>I can't believe it!</td><td>That's amazing or shocking.</td></tr>
+<tr><td>I can't afford a new car.</td><td>I don't have the money for it.</td></tr>
+<tr><td>I can't make it tonight.</td><td>I won't be able to come.</td></tr>
+<tr><td>I can't seem to fix it.</td><td>I'm trying, but it isn't working.</td></tr>
+<tr><td>You can't miss it.</td><td>It's easy to find. <span class="pt">— in directions</span></td></tr>
+<tr><td>Can't complain.</td><td>Things are fine. <span class="pt">— answer to "How are you?"</span></td></tr>
+<tr><td>As soon as you can</td><td>As soon as possible for you</td></tr>
+</table>
+
+<h3>In everyday speech</h3>
+<p>These forms appear in TV series, songs and social media. Understand them, but use the standard form in formal writing.</p>
+<p class="cond">Can do, no can do</p>
+<ul class="ex">
+<li>Can do! <span class="pt">= Sure, I'll do it.</span></li>
+<li>Sorry, no can do. <span class="pt">= Sorry, I can't.</span></li>
+</ul>
+<p class="cond">Can you not? — "stop that"</p>
+<ul class="ex">
+<li>Can you not? <span class="pt">— irritation</span></li>
+</ul>
+<p class="cond">I can't even — on social media</p>
+<ul class="ex">
+<li>This video is so cute, I can't even. <span class="pt">— left unfinished on purpose</span></li>
+</ul>
+<p class="cond">Two modals together — Southern US</p>
+<ul class="ex">
+<li>I might could help you. <span class="pt">— standard: I might be able to help you.</span></li>
+</ul>
+<p class="cond">Can I get…? — ordering at a coffee shop or restaurant</p>
+<ul class="ex">
+<li>Can I get a coffee, please? <span class="pt">— common in the US</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Portuguese "saber" is can only for skills. Information is know.</b><br>"Sei nadar."<br>✓ I can swim.<br>"Sei a resposta."<br>✓ I know the answer.<br><span class="no">✗ <s>I can the answer.</s></span></li>
+<li><b>No TO after can.</b><br>✓ I can speak English.<br><span class="no">✗ <s>I can to speak English.</s></span></li>
+<li><b>No S, on can or on the verb.</b><br>✓ She can drive.<br><span class="no">✗ <s>She cans drive.</s></span><br><span class="no">✗ <s>She can drives.</s></span></li>
+<li><b>No DO.</b><br>✓ Can you swim?<br><span class="no">✗ <s>Do you can swim?</s></span><br>✓ I can't swim.<br><span class="no">✗ <s>I don't can swim.</s></span></li>
+<li><b>Portuguese "pode" for a real chance is not can.</b><br>"Pode chover amanhã."<br>✓ It might rain tomorrow.<br>✓ It could rain tomorrow.<br><span class="no">✗ <s>It can rain tomorrow.</s></span></li>
+<li><b>Can has no future: use will be able to.</b><br>✓ I'll be able to help you tomorrow.<br><span class="no">✗ <s>I'll can help you tomorrow.</s></span></li>
+<li><b>"Estou ouvindo", "estou vendo": can + a sense verb.</b><br>✓ I can hear you.<br><span class="no">✗ <s>I'm hearing you.</s></span></li>
+<li><b>"Consegui" on one specific occasion: was able to or managed to.</b><br>✓ I was able to fix it.<br>✓ I managed to fix it.<br><span class="no">✗ <s>I could fix it.</s> — for a single time, in the affirmative</span></li>
+<li><b>"I can't" in full is cannot, one word.</b><br>✓ I cannot accept this.<br><span class="no">I can not accept this. — rare; as two words, it suggests "I'm able not to accept"</span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
