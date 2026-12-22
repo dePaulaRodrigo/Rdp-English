@@ -74,7 +74,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":12},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"to-be-past","title":"To Be in the Past","area":"Inglês Cotidiano","icon":"🕰️","color":"#f3ece2","level":"A1","part":2,"order":13,"tags":["was","were","be born","past","will be","last weekend","memories"],"kw":["Negativa, pergunta e resposta curta","Nascer = BE BORN","Expressões de passado","There was, there were","O futuro do To Be","Negatives, questions and short answers","BE BORN","Past time expressions","To Be in the future"],"v":"eaaac223","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"to-be-past","title":"To Be in the Past","area":"Inglês Cotidiano","icon":"🕰️","color":"#f3ece2","level":"A1","part":2,"order":13,"tags":["was","were","be born","past","will be","last weekend","memories"],"kw":["Um passado para \"fui\", \"era\", \"estive\" e \"estava\"","Nascer — BE BORN","Expressões de passado","Contração e ênfase","There was, there were","Was e were como auxiliares","If I were you — were com todas as pessoas","O futuro do To Be","Have been — \"já esteve\", \"tem estado\"","One past for \"fui\", \"era\", \"estive\" and \"estava\"","Being born — BE BORN","Past time expressions","Contraction and emphasis","Was and were as auxiliaries","If I were you — were with every person","The future of To Be","Nonstandard forms"],"v":"0d45d362","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":19},
 {"id":"dialogue-medium","type":"gap","n":15},
 {"id":"dialogue-hard","type":"gap","n":15},

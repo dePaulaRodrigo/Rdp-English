@@ -5,99 +5,505 @@ addLesson({
   tags:["was","were","be born","past","will be","last weekend","memories"],
   explanation:{
 pt:`
-    <h2>To Be no passado</h2>
-    <table>
-      <tr><th>Pronome</th><th>Presente</th><th>Passado</th></tr>
-      <tr><td>I</td><td>am</td><td>was</td></tr>
-      <tr><td>you</td><td>are</td><td>were</td></tr>
-      <tr><td>he / she / it</td><td>is</td><td>was</td></tr>
-      <tr><td>we<br>they</td><td>are</td><td>were</td></tr>
-    </table>
-    <p>Regra prática: <b>WERE</b> para you, we, they; <b>WAS</b> para o resto.</p>
-    <h3>Negativa, pergunta e resposta curta</h3>
-    <ul>
-      <li>She <b>wasn't</b> at home.<br>They <b>weren't</b> friends.</li>
-      <li><b>Was she</b> nice?<br><b>Were they</b> at the party?<br>Where <b>were</b> you last weekend?</li>
-      <li>"Were you at home?" — "Yes, I was." / "No, I wasn't."</li>
-    </ul>
-    <h3>Uma frase em todas as formas</h3>
-    <table>
-      <tr><th>Forma</th><th>Exemplo</th></tr>
-      <tr><td>Afirmativa</td><td>My parents were at home.</td></tr>
-      <tr><td>Negativa</td><td>My parents were not at home.<br>My parents weren't at home.</td></tr>
-      <tr><td>Pergunta</td><td>Were my parents at home?</td></tr>
-      <tr><td>Pergunta negativa</td><td>Were my parents not at home?<br>Weren't my parents at home?</td></tr>
-    </table>
-    <h3>Nascer = BE BORN</h3>
-    <p>"Eu nasci em 1998." → I <b>was born</b> in 1998. (<s>I born</s><br><s>I am born</s>)<br>Where <b>were</b> you <b>born</b>?</p>
-    <h3>Expressões de passado</h3>
-    <p>yesterday<br>last night<br>last week<br>last year<br>two days <b>ago</b> (há dois dias)<br>in 2010<br>when I was a child</p>
-    <ul>
-      <li>Dom Pedro II <b>was</b> the last emperor of Brazil.</li>
-      <li>The first modern Olympic Games <b>were</b> in Athens, in 1896.</li>
-    </ul>
-    <h3>There was, there were</h3>
-    <p>There <b>was</b> a party.<br>There <b>were</b> a lot of people.</p>
-    <h3>O futuro do To Be</h3>
-    <ul>
-      <li>I <b>will be</b> there. = I'm going to be there.<br>I'll be 30 next year.</li>
-      <li>Negativa: <b>won't be</b><br>Pergunta: <b>Will</b> you <b>be</b> at home tomorrow?</li>
-    </ul>
-    <p class="note">Na fala, <i>was</i> e <i>were</i> soam fracos, quase /wəz/ e /wər/. Nas respostas curtas, soam fortes: Yes, I <b>was</b>.</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Nascer é sempre WAS / WERE BORN</b>: My daughter <b>was born</b> in May. (<s>My daughter born in May</s>, <s>My daughter is born in May</s>)</li>
-      <li><b>Na pergunta, o verbo vem antes do sujeito</b>, também com WH: Where <b>were you</b> born? (<s>Where you were born?</s>)</li>
-      <li><b>YOU é sempre WERE</b>, mesmo para uma pessoa só: <b>You were</b> right. (<s>You was right</s>)</li>
-      <li><b>Não junte WAS com DID</b>: <b>Was</b> it expensive? It <b>wasn't</b> expensive. (<s>Did it was expensive?</s>, <s>It didn't was</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>To Be in the Past</h2>
+<p class="gist">O passado do To Be tem só duas formas: <b>was</b> e <b>were</b>.<br>Elas cobrem "fui", "era", "estive" e "estava" ao mesmo tempo.</p>
+<div class="legend"><span class="r1">sujeito</span><span class="r2">to be</span></div>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r2">was / were</span><i>+</i><span>complemento</span></div>
+
+<table>
+<tr><th>Sujeito</th><th>Presente</th><th>Passado</th></tr>
+<tr><td><span class="r1">I</span></td><td><span class="r2">am</span></td><td><span class="r2">was</span></td></tr>
+<tr><td><span class="r1">you</span></td><td><span class="r2">are</span></td><td><span class="r2">were</span></td></tr>
+<tr><td><span class="r1">he, she, it</span></td><td><span class="r2">is</span></td><td><span class="r2">was</span></td></tr>
+<tr><td><span class="r1">we</span></td><td><span class="r2">are</span></td><td><span class="r2">were</span></td></tr>
+<tr><td><span class="r1">they</span></td><td><span class="r2">are</span></td><td><span class="r2">were</span></td></tr>
+</table>
+<p>Regra prática: quem é <i>am</i> ou <i>is</i> no presente vira <b>was</b>; quem é <i>are</i> vira <b>were</b>. <i>You</i> é sempre <i>were</i>, mesmo para uma pessoa só.</p>
+
+<h3>Um passado para "fui", "era", "estive" e "estava"</h3>
+<p>O português separa o fato concluído (foi, esteve) da descrição (era, estava). O inglês usa a mesma forma para os dois.</p>
+<ul class="ex">
+<li><span class="r1">The party</span> <span class="r2">was</span> great. <span class="pt">= A festa foi ótima.</span></li>
+<li><span class="r1">The house</span> <span class="r2">was</span> old. <span class="pt">= A casa era velha.</span></li>
+<li><span class="r1">I</span> <span class="r2">was</span> in Rio last week. <span class="pt">= Estive no Rio semana passada.</span></li>
+<li><span class="r1">It</span> <span class="r2">was</span> cold. <span class="pt">= Estava frio.</span></li>
+</ul>
+
+<h3>Quando usar</h3>
+<p class="cond">Estados, características e sentimentos no passado</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> tired yesterday.</li>
+<li><span class="r1">The movie</span> <span class="r2">was</span> boring.</li>
+</ul>
+<p class="cond">Lugar</p>
+<ul class="ex">
+<li>Where <span class="r2">were</span> <span class="r1">you</span> last weekend? <span class="pt">— onde você estava</span></li>
+<li><span class="r1">We</span> <span class="r2">were</span> at my grandmother's house.</li>
+</ul>
+<p class="cond">Profissão e identidade</p>
+<ul class="ex">
+<li><span class="r1">Dom Pedro II</span> <span class="r2">was</span> the last emperor of Brazil.</li>
+<li><span class="r1">Leonardo da Vinci</span> <span class="r2">was</span> a painter, an engineer and an inventor.</li>
+</ul>
+<p class="cond">Idade</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> ten when we moved. <span class="pt">= Eu tinha dez anos… — <s>I had ten years.</s></span></li>
+</ul>
+<p class="cond">Tempo, horas, preços e distâncias — com IT</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r2">was</span> hot yesterday.</li>
+<li><span class="r1">It</span> <span class="r2">was</span> midnight.</li>
+<li><span class="r1">It</span> <span class="r2">was</span> very cheap. <span class="pt">= Foi muito barato.</span></li>
+</ul>
+<p class="cond">Eventos — "foi", "aconteceu"</p>
+<ul class="ex">
+<li><span class="r1">The first modern Olympic Games</span> <span class="r2">were</span> in Athens, in 1896.</li>
+<li><span class="r1">The meeting</span> <span class="r2">was</span> on Monday.</li>
+</ul>
+<p class="cond">How was…? — como foi…?</p>
+<ul class="ex">
+<li>How <span class="r2">was</span> <span class="r1">your weekend</span>? <span class="pt">= Como foi o seu fim de semana?</span></li>
+<li>How <span class="r2">was</span> <span class="r1">the trip</span>? — <span class="r1">It</span> <span class="r2">was</span> amazing!</li>
+</ul>
+
+<h3>Nascer — BE BORN</h3>
+<p>Em inglês, "nascer" é To Be + <i>born</i>. Para contar quando ou onde alguém nasceu, use o passado.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> born in 1998. <span class="pt">= Eu nasci em 1998.</span></li>
+<li><span class="r1">Machado de Assis</span> <span class="r2">was</span> born in Rio de Janeiro in 1839.</li>
+<li>Where <span class="r2">were</span> <span class="r1">you</span> born? <span class="pt">= Onde você nasceu?</span></li>
+<li>When <span class="r2">was</span> <span class="r1">your daughter</span> born?</li>
+</ul>
+<p class="cond">No presente, para bebês que nascem em geral</p>
+<ul class="ex">
+<li>More than 130 million babies <span class="r2">are</span> born every year.</li>
+</ul>
+<p class="cond">Born também é adjetivo — "nato"</p>
+<ul class="ex">
+<li><span class="r1">She</span><span class="r2">'s</span> a born leader. <span class="pt">= Ela é uma líder nata.</span></li>
+</ul>
+
+<h3>Expressões de passado</h3>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td>yesterday<br>yesterday morning</td><td>ontem<br>ontem de manhã</td></tr>
+<tr><td>last night</td><td>ontem à noite</td></tr>
+<tr><td>the day before yesterday</td><td>anteontem</td></tr>
+<tr><td>last week, last month, last year</td><td>semana passada, mês passado, ano passado</td></tr>
+<tr><td>two days ago<br>a long time ago</td><td>há dois dias<br>há muito tempo</td></tr>
+<tr><td>the other day</td><td>outro dia</td></tr>
+<tr><td>in 2010<br>in the 1990s</td><td>em 2010<br>nos anos 1990</td></tr>
+<tr><td>when I was a child</td><td>quando eu era criança</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> at home last night. <span class="pt">— <s>yesterday night</s></span></li>
+<li><span class="r1">She</span> <span class="r2">was</span> here two hours ago. <span class="pt">— <s>there are two hours</s></span></li>
+</ul>
+<p>Last e ago não levam preposição: <i>last week</i> <span class="pt">— <s>in last week</s></span>. O uso de <i>ago</i> está na lição For, Since, Ago (A2).</p>
+
+<h3>A pronúncia</h3>
+<p class="cond">Fraca no meio da frase</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> late. <span class="pt">— /wəz/, quase "uâz"</span></li>
+<li><span class="r1">They</span> <span class="r2">were</span> here. <span class="pt">— /wər/</span></li>
+</ul>
+<p class="cond">Forte nas respostas curtas, na negativa e na ênfase</p>
+<ul class="ex">
+<li>Yes, <span class="r1">I</span> <span class="r2">was</span>. <span class="pt">— /wʌz/</span></li>
+<li><span class="r1">It</span> <span class="r2">wasn't</span> me. <span class="pt">— /ˈwʌzənt/</span></li>
+<li><span class="r1">We</span> <span class="r2">weren't</span> there. <span class="pt">— /wɜrnt/, uma sílaba só</span></li>
+</ul>
+<p><i>Were</i> /wɜr/ não rima com <i>where</i> /wɛr/: o som de <i>were</i> é o mesmo de <i>her</i> e <i>bird</i>.</p>
+
+<h3>Negativa</h3>
+<div class="formula"><span class="r1">sujeito</span><i>+</i><span class="r2">was / were</span><i>+</i><span>not</span><i>+</i><span>complemento</span></div>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r2">was</span> at home.<ul class="ex"><li><span class="r1">She</span> <span class="r2">was</span> not at home. <span class="ar">→</span> <span class="r1">She</span> <span class="r2">wasn't</span> at home.</li></ul></li>
+<li><span class="r1">They</span> <span class="r2">were</span> friends.<ul class="ex"><li><span class="r1">They</span> <span class="r2">were</span> not friends. <span class="ar">→</span> <span class="r1">They</span> <span class="r2">weren't</span> friends.</li></ul></li>
+</ul>
+<p>Como no presente, o To Be não usa <i>did</i>: <i>It wasn't expensive</i> <span class="pt">— <s>It didn't was expensive.</s></span></p>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r2">was / were</span><i>+</i><span class="r1">sujeito</span><i>+</i><span>complemento</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r2">Were</span> <span class="r1">you</span> at home?<ul class="ex"><li>Yes, I was.</li><li>No, I wasn't.</li></ul></li>
+<li><span class="r2">Was</span> <span class="r1">it</span> expensive?<ul class="ex"><li>Yes, it was.</li><li>No, it wasn't.</li></ul></li>
+</ul>
+<p class="cond">Com palavra interrogativa</p>
+<ul class="ex">
+<li>Where <span class="r2">were</span> <span class="r1">you</span> last weekend?</li>
+<li>When <span class="r2">was</span> <span class="r1">the last time</span> you <span class="r2">were</span> in Brazil?</li>
+<li>Why <span class="r2">was</span> <span class="r1">she</span> so angry?</li>
+</ul>
+<p class="cond">Pergunta sobre o sujeito — sem inversão</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">was</span> at the party?</li>
+<li><span class="r1">What</span> <span class="r2">was</span> that noise?</li>
+</ul>
+<p class="cond">Pergunta negativa — surpresa ou confirmação</p>
+<ul class="ex">
+<li><span class="r2">Weren't</span> <span class="r1">you</span> at the meeting? <span class="pt">= Você não estava na reunião?</span></li>
+<li><span class="r2">Wasn't</span> <span class="r1">it</span> your birthday yesterday?</li>
+</ul>
+
+<h3>Uma frase em todas as formas</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativa</td><td>My parents were at home.</td></tr>
+<tr><td>Negativa</td><td>My parents were not at home.<br>My parents weren't at home.</td></tr>
+<tr><td>Pergunta</td><td>Were my parents at home?</td></tr>
+<tr><td>Pergunta negativa</td><td>Were my parents not at home?<br>Weren't my parents at home?</td></tr>
+</table>
+
+<h3>Contração e ênfase</h3>
+<p>Na afirmativa, <i>was</i> e <i>were</i> não têm contração: <i>I was</i>, <i>it was</i>. O 's é sempre <i>is</i> ou <i>has</i>, nunca <i>was</i>.</p>
+<p class="cond">Ênfase — acentue o verbo na fala</p>
+<ul class="ex">
+<li>You weren't there. — <span class="r1">I</span> <span class="r2">WAS</span> there! <span class="pt">= Eu estava lá, sim!</span></li>
+</ul>
+
+<h3>There was, there were</h3>
+<p>O passado do There Be segue a mesma regra: <i>was</i> com o singular e o incontável, <i>were</i> com o plural.</p>
+<ul class="ex">
+<li>There <span class="r2">was</span> a party. <span class="pt">= Teve uma festa.</span></li>
+<li>There <span class="r2">were</span> a lot of people. <span class="pt">= Tinha muita gente.</span></li>
+</ul>
+<p>Os detalhes estão na lição There Be (A1).</p>
+
+<h3>Was e were como auxiliares</h3>
+<p class="cond">Com -⁠ING — ação em andamento no passado</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> sleeping when you called. <span class="pt">— lição Past Continuous (A2)</span></li>
+</ul>
+<p class="cond">Com o particípio — voz passiva no passado</p>
+<ul class="ex">
+<li><span class="r1">The bridge</span> <span class="r2">was</span> built in 1883. <span class="pt">— lição The Passive Voice (B1)</span></li>
+</ul>
+<p class="cond">Was going to — "ia", plano que não se realizou</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> going to call you. <span class="pt">= Eu ia te ligar.</span></li>
+</ul>
+
+<h3>If I were you — were com todas as pessoas</h3>
+<p>Em hipóteses, a norma formal usa <i>were</i> também com <i>I</i>, <i>he</i>, <i>she</i> e <i>it</i>.</p>
+<ul class="ex">
+<li>If <span class="r1">I</span> <span class="r2">were</span> you, I'd take the job. <span class="pt">= Se eu fosse você…</span></li>
+<li>I wish <span class="r1">it</span> <span class="r2">were</span> Friday. <span class="pt">= Quem me dera que fosse sexta.</span></li>
+</ul>
+<p>Na fala, <i>If I was you</i> também é comum. As hipóteses estão nas lições Second Conditional (B1) e Wish, If Only, I'd Rather (B2).</p>
+
+<h3>O futuro do To Be</h3>
+<p class="cond">Will be — "serei", "estarei", "vou ser", "vou estar"</p>
+<ul class="ex">
+<li><span class="r1">I</span>'ll <span class="r2">be</span> there for you. <span class="pt">— I will be</span></li>
+<li><span class="r1">I</span>'ll <span class="r2">be</span> 30 next year. <span class="pt">= Vou fazer 30 anos no ano que vem.</span></li>
+<li><span class="r1">It</span><span class="r2">'s</span> going to <span class="r2">be</span> hot tomorrow. <span class="pt">— going to be</span></li>
+</ul>
+<p class="cond">Negativa e pergunta</p>
+<ul class="ex">
+<li><span class="r1">I</span> won't <span class="r2">be</span> late. <span class="pt">— will not</span></li>
+<li>Will <span class="r1">you</span> <span class="r2">be</span> at home tomorrow?<ul class="ex"><li>Yes, I will.</li><li>No, I won't.</li></ul></li>
+<li>There will <span class="r2">be</span> a meeting on Friday. <span class="pt">= Vai ter uma reunião…</span></li>
+</ul>
+<p><i>Gonna</i> é a forma falada de <i>going to</i>: <i>It's gonna be fine</i>. Na escrita, só em mensagens informais. A escolha entre <i>will</i> e <i>going to</i> está na lição Future: Will, Going To and Present Continuous (A2).</p>
+
+<h3>Have been — "já esteve", "tem estado"</h3>
+<p>O present perfect do To Be é <i>have been</i> ou <i>has been</i>. Ele aparece em perguntas comuns, que não se traduzem com <i>was</i>.</p>
+<ul class="ex">
+<li>Have <span class="r1">you</span> ever <span class="r2">been</span> to Salvador? <span class="pt">= Você já esteve em Salvador?</span></li>
+<li><span class="r1">She</span><span class="r2">'s</span> <span class="r2">been</span> sick since Monday. <span class="pt">= Ela está doente desde segunda.</span></li>
+</ul>
+<p>O assunto está na lição Present Perfect (A2).</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. São reais, mas informais ou dialetais: entenda, mas não use em textos formais.</p>
+<p class="cond">You was, we was, they was</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r2">was</span> so young. <span class="pt">— padrão: We were so young.</span></li>
+<li><span class="r1">You</span> <span class="r2">was</span> right. <span class="pt">— padrão: You were right.</span></li>
+</ul>
+<p class="cond">Weren't com o singular — dialetal, sobretudo no Reino Unido</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r2">weren't</span> me. <span class="pt">— padrão: It wasn't me.</span></li>
+</ul>
+<p class="cond">Was like — para contar o que alguém disse ou pensou</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> like, "No way!" <span class="pt">= Eu fiquei tipo: "Não acredito!"</span></li>
+<li><span class="r1">She</span> <span class="r2">was</span> like, "Who are you?" <span class="pt">— padrão: She said, "Who are you?"</span></li>
+</ul>
+<p class="cond">Was gonna</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> gonna tell you. <span class="pt">— padrão escrito: I was going to tell you.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Nascer é was born ou were born.</b><br>✓ My daughter was born in May.<br><span class="no">✗ <s>My daughter born in May.</s></span><br><span class="no">✗ <s>My daughter is born in May.</s></span></li>
+<li><b>Na pergunta, o verbo vem antes do sujeito, também com palavra interrogativa.</b><br>✓ Where were you born?<br>✓ How was the trip?<br><span class="no">✗ <s>Where you were born?</s></span><br><span class="no">✗ <s>How the trip was?</s></span></li>
+<li><b>You é sempre were.</b><br>✓ You were right.<br><span class="no">✗ <s>You was right.</s></span></li>
+<li><b>Não junte was com did.</b><br>✓ Was it expensive?<br>✓ It wasn't expensive.<br><span class="no">✗ <s>Did it was expensive?</s></span><br><span class="no">✗ <s>It didn't was expensive.</s></span></li>
+<li><b>"Eu tinha X anos" é I was X.</b><br>✓ I was ten.<br><span class="no">✗ <s>I had ten years.</s></span></li>
+<li><b>"Ontem à noite" é last night.</b><br>✓ Where were you last night?<br><span class="no">✗ <s>Where were you yesterday night?</s></span></li>
+<li><b>"Há dois dias" é two days ago.</b><br>✓ I was there two days ago.<br><span class="no">✗ <s>I was there there are two days.</s></span><br><span class="no">✗ <s>I was there has two days.</s></span></li>
+<li><b>"Estava chovendo" também precisa de sujeito: it.</b><br>✓ It was raining.<br><span class="no">✗ <s>Was raining.</s></span></li>
+<li><b>"Você já esteve…?" (em algum momento da vida) é have been.</b><br>✓ Have you ever been to Paris? <span class="no">— já esteve lá</span><br>✓ Were you in Paris last year? <span class="no">— período definido</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>To Be in the past</h2>
-    <table>
-      <tr><th>Pronoun</th><th>Present</th><th>Past</th></tr>
-      <tr><td>I</td><td>am</td><td>was</td></tr>
-      <tr><td>you</td><td>are</td><td>were</td></tr>
-      <tr><td>he / she / it</td><td>is</td><td>was</td></tr>
-      <tr><td>we<br>they</td><td>are</td><td>were</td></tr>
-    </table>
-    <p>Rule of thumb: <b>WERE</b> for you, we, they; <b>WAS</b> for the rest.</p>
-    <h3>Negatives, questions and short answers</h3>
-    <ul>
-      <li>She <b>wasn't</b> at home.<br>They <b>weren't</b> friends.</li>
-      <li><b>Was she</b> nice?<br><b>Were they</b> at the party?<br>Where <b>were</b> you last weekend?</li>
-      <li>"Were you at home?" — "Yes, I was." / "No, I wasn't."</li>
-    </ul>
-    <h3>One sentence in every form</h3>
-    <table>
-      <tr><th>Form</th><th>Example</th></tr>
-      <tr><td>Affirmative</td><td>My parents were at home.</td></tr>
-      <tr><td>Negative</td><td>My parents were not at home.<br>My parents weren't at home.</td></tr>
-      <tr><td>Question</td><td>Were my parents at home?</td></tr>
-      <tr><td>Negative question</td><td>Were my parents not at home?<br>Weren't my parents at home?</td></tr>
-    </table>
-    <h3>BE BORN</h3>
-    <p>I <b>was born</b> in 1998. (<s>I born</s><br><s>I am born</s>)<br>Where <b>were</b> you <b>born</b>?</p>
-    <h3>Past time expressions</h3>
-    <p>yesterday<br>last night<br>last week<br>last year<br>two days <b>ago</b><br>in 2010<br>when I was a child</p>
-    <ul>
-      <li>Dom Pedro II <b>was</b> the last emperor of Brazil.</li>
-      <li>The first modern Olympic Games <b>were</b> in Athens, in 1896.</li>
-    </ul>
-    <h3>There was, there were</h3>
-    <p>There <b>was</b> a party.<br>There <b>were</b> a lot of people.</p>
-    <h3>To Be in the future</h3>
-    <ul>
-      <li>I <b>will be</b> there. = I'm going to be there.<br>I'll be 30 next year.</li>
-      <li>Negative: <b>won't be</b><br>Question: <b>Will</b> you <b>be</b> at home tomorrow?</li>
-    </ul>
-    <p class="note">In speech, <i>was</i> and <i>were</i> are usually weak, close to /wəz/ and /wər/. In short answers, they are strong: Yes, I <b>was</b>.</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>"To be born" is always WAS / WERE BORN</b>: My daughter <b>was born</b> in May. (<s>My daughter born in May</s>, <s>My daughter is born in May</s>)</li>
-      <li><b>In questions, the verb comes before the subject</b>, also after a WH-word: Where <b>were you</b> born? (<s>Where you were born?</s>)</li>
-      <li><b>YOU always takes WERE</b>, even for one person: <b>You were</b> right. (<s>You was right</s>)</li>
-      <li><b>Don't combine WAS with DID</b>: <b>Was</b> it expensive? It <b>wasn't</b> expensive. (<s>Did it was expensive?</s>, <s>It didn't was</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>To Be in the Past</h2>
+<p class="gist">The past of To Be has only two forms: <b>was</b> and <b>were</b>.<br>They cover "fui", "era", "estive" and "estava" all at once.</p>
+<div class="legend"><span class="r1">subject</span><span class="r2">to be</span></div>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r2">was / were</span><i>+</i><span>complement</span></div>
+
+<table>
+<tr><th>Subject</th><th>Present</th><th>Past</th></tr>
+<tr><td><span class="r1">I</span></td><td><span class="r2">am</span></td><td><span class="r2">was</span></td></tr>
+<tr><td><span class="r1">you</span></td><td><span class="r2">are</span></td><td><span class="r2">were</span></td></tr>
+<tr><td><span class="r1">he, she, it</span></td><td><span class="r2">is</span></td><td><span class="r2">was</span></td></tr>
+<tr><td><span class="r1">we</span></td><td><span class="r2">are</span></td><td><span class="r2">were</span></td></tr>
+<tr><td><span class="r1">they</span></td><td><span class="r2">are</span></td><td><span class="r2">were</span></td></tr>
+</table>
+<p>Rule of thumb: whatever takes <i>am</i> or <i>is</i> in the present takes <b>was</b>; whatever takes <i>are</i> takes <b>were</b>. <i>You</i> is always <i>were</i>, even for one person.</p>
+
+<h3>One past for "fui", "era", "estive" and "estava"</h3>
+<p>Portuguese separates the completed fact (foi, esteve) from the description (era, estava). English uses the same form for both.</p>
+<ul class="ex">
+<li><span class="r1">The party</span> <span class="r2">was</span> great. <span class="pt">= A festa foi ótima.</span></li>
+<li><span class="r1">The house</span> <span class="r2">was</span> old. <span class="pt">= A casa era velha.</span></li>
+<li><span class="r1">I</span> <span class="r2">was</span> in Rio last week. <span class="pt">= Estive no Rio semana passada.</span></li>
+<li><span class="r1">It</span> <span class="r2">was</span> cold. <span class="pt">= Estava frio.</span></li>
+</ul>
+
+<h3>When to use it</h3>
+<p class="cond">States, characteristics and feelings in the past</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> tired yesterday.</li>
+<li><span class="r1">The movie</span> <span class="r2">was</span> boring.</li>
+</ul>
+<p class="cond">Place</p>
+<ul class="ex">
+<li>Where <span class="r2">were</span> <span class="r1">you</span> last weekend? <span class="pt">— onde você estava</span></li>
+<li><span class="r1">We</span> <span class="r2">were</span> at my grandmother's house.</li>
+</ul>
+<p class="cond">Job and identity</p>
+<ul class="ex">
+<li><span class="r1">Dom Pedro II</span> <span class="r2">was</span> the last emperor of Brazil.</li>
+<li><span class="r1">Leonardo da Vinci</span> <span class="r2">was</span> a painter, an engineer and an inventor.</li>
+</ul>
+<p class="cond">Age</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> ten when we moved. <span class="pt">= Eu tinha dez anos… — <s>I had ten years.</s></span></li>
+</ul>
+<p class="cond">Weather, time, prices and distances — with IT</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r2">was</span> hot yesterday.</li>
+<li><span class="r1">It</span> <span class="r2">was</span> midnight.</li>
+<li><span class="r1">It</span> <span class="r2">was</span> very cheap. <span class="pt">= Foi muito barato.</span></li>
+</ul>
+<p class="cond">Events — "foi", "aconteceu"</p>
+<ul class="ex">
+<li><span class="r1">The first modern Olympic Games</span> <span class="r2">were</span> in Athens, in 1896.</li>
+<li><span class="r1">The meeting</span> <span class="r2">was</span> on Monday.</li>
+</ul>
+<p class="cond">How was…? — "como foi…?"</p>
+<ul class="ex">
+<li>How <span class="r2">was</span> <span class="r1">your weekend</span>? <span class="pt">= Como foi o seu fim de semana?</span></li>
+<li>How <span class="r2">was</span> <span class="r1">the trip</span>? — <span class="r1">It</span> <span class="r2">was</span> amazing!</li>
+</ul>
+
+<h3>Being born — BE BORN</h3>
+<p>In English, "nascer" is To Be + <i>born</i>. To say when or where someone was born, use the past.</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> born in 1998. <span class="pt">= Eu nasci em 1998.</span></li>
+<li><span class="r1">Machado de Assis</span> <span class="r2">was</span> born in Rio de Janeiro in 1839.</li>
+<li>Where <span class="r2">were</span> <span class="r1">you</span> born? <span class="pt">= Onde você nasceu?</span></li>
+<li>When <span class="r2">was</span> <span class="r1">your daughter</span> born?</li>
+</ul>
+<p class="cond">In the present, for babies being born in general</p>
+<ul class="ex">
+<li>More than 130 million babies <span class="r2">are</span> born every year.</li>
+</ul>
+<p class="cond">Born is also an adjective — "nato"</p>
+<ul class="ex">
+<li><span class="r1">She</span><span class="r2">'s</span> a born leader. <span class="pt">= Ela é uma líder nata.</span></li>
+</ul>
+
+<h3>Past time expressions</h3>
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td>yesterday<br>yesterday morning</td><td>ontem<br>ontem de manhã</td></tr>
+<tr><td>last night</td><td>ontem à noite</td></tr>
+<tr><td>the day before yesterday</td><td>anteontem</td></tr>
+<tr><td>last week, last month, last year</td><td>semana passada, mês passado, ano passado</td></tr>
+<tr><td>two days ago<br>a long time ago</td><td>há dois dias<br>há muito tempo</td></tr>
+<tr><td>the other day</td><td>outro dia</td></tr>
+<tr><td>in 2010<br>in the 1990s</td><td>em 2010<br>nos anos 1990</td></tr>
+<tr><td>when I was a child</td><td>quando eu era criança</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> at home last night. <span class="pt">— <s>yesterday night</s></span></li>
+<li><span class="r1">She</span> <span class="r2">was</span> here two hours ago. <span class="pt">— <s>there are two hours</s></span></li>
+</ul>
+<p>Last and ago take no preposition: <i>last week</i> <span class="pt">— <s>in last week</s></span>. The use of <i>ago</i> is in the lesson For, Since, Ago (A2).</p>
+
+<h3>Pronunciation</h3>
+<p class="cond">Weak in the middle of a sentence</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> late. <span class="pt">— /wəz/, almost "uâz"</span></li>
+<li><span class="r1">They</span> <span class="r2">were</span> here. <span class="pt">— /wər/</span></li>
+</ul>
+<p class="cond">Strong in short answers, negatives and for emphasis</p>
+<ul class="ex">
+<li>Yes, <span class="r1">I</span> <span class="r2">was</span>. <span class="pt">— /wʌz/</span></li>
+<li><span class="r1">It</span> <span class="r2">wasn't</span> me. <span class="pt">— /ˈwʌzənt/</span></li>
+<li><span class="r1">We</span> <span class="r2">weren't</span> there. <span class="pt">— /wɜrnt/, a single syllable</span></li>
+</ul>
+<p><i>Were</i> /wɜr/ doesn't rhyme with <i>where</i> /wɛr/: <i>were</i> has the same sound as <i>her</i> and <i>bird</i>.</p>
+
+<h3>Negative</h3>
+<div class="formula"><span class="r1">subject</span><i>+</i><span class="r2">was / were</span><i>+</i><span>not</span><i>+</i><span>complement</span></div>
+<ul class="ex">
+<li><span class="r1">She</span> <span class="r2">was</span> at home.<ul class="ex"><li><span class="r1">She</span> <span class="r2">was</span> not at home. <span class="ar">→</span> <span class="r1">She</span> <span class="r2">wasn't</span> at home.</li></ul></li>
+<li><span class="r1">They</span> <span class="r2">were</span> friends.<ul class="ex"><li><span class="r1">They</span> <span class="r2">were</span> not friends. <span class="ar">→</span> <span class="r1">They</span> <span class="r2">weren't</span> friends.</li></ul></li>
+</ul>
+<p>As in the present, To Be doesn't use <i>did</i>: <i>It wasn't expensive</i> <span class="pt">— <s>It didn't was expensive.</s></span></p>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r2">was / were</span><i>+</i><span class="r1">subject</span><i>+</i><span>complement</span><i>?</i></div>
+<p class="cond">Yes or no — with a short answer</p>
+<ul class="ex">
+<li><span class="r2">Were</span> <span class="r1">you</span> at home?<ul class="ex"><li>Yes, I was.</li><li>No, I wasn't.</li></ul></li>
+<li><span class="r2">Was</span> <span class="r1">it</span> expensive?<ul class="ex"><li>Yes, it was.</li><li>No, it wasn't.</li></ul></li>
+</ul>
+<p class="cond">With a question word</p>
+<ul class="ex">
+<li>Where <span class="r2">were</span> <span class="r1">you</span> last weekend?</li>
+<li>When <span class="r2">was</span> <span class="r1">the last time</span> you <span class="r2">were</span> in Brazil?</li>
+<li>Why <span class="r2">was</span> <span class="r1">she</span> so angry?</li>
+</ul>
+<p class="cond">Subject questions — no inversion</p>
+<ul class="ex">
+<li><span class="r1">Who</span> <span class="r2">was</span> at the party?</li>
+<li><span class="r1">What</span> <span class="r2">was</span> that noise?</li>
+</ul>
+<p class="cond">Negative questions — surprise or confirmation</p>
+<ul class="ex">
+<li><span class="r2">Weren't</span> <span class="r1">you</span> at the meeting? <span class="pt">= Você não estava na reunião?</span></li>
+<li><span class="r2">Wasn't</span> <span class="r1">it</span> your birthday yesterday?</li>
+</ul>
+
+<h3>One sentence in every form</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td>Affirmative</td><td>My parents were at home.</td></tr>
+<tr><td>Negative</td><td>My parents were not at home.<br>My parents weren't at home.</td></tr>
+<tr><td>Question</td><td>Were my parents at home?</td></tr>
+<tr><td>Negative question</td><td>Were my parents not at home?<br>Weren't my parents at home?</td></tr>
+</table>
+
+<h3>Contraction and emphasis</h3>
+<p>In the affirmative, <i>was</i> and <i>were</i> have no contraction: <i>I was</i>, <i>it was</i>. The 's is always <i>is</i> or <i>has</i>, never <i>was</i>.</p>
+<p class="cond">Emphasis — stress the verb in speech</p>
+<ul class="ex">
+<li>You weren't there. — <span class="r1">I</span> <span class="r2">WAS</span> there! <span class="pt">= Eu estava lá, sim!</span></li>
+</ul>
+
+<h3>There was, there were</h3>
+<p>The past of There Be follows the same rule: <i>was</i> with the singular and uncountables, <i>were</i> with the plural.</p>
+<ul class="ex">
+<li>There <span class="r2">was</span> a party. <span class="pt">= Teve uma festa.</span></li>
+<li>There <span class="r2">were</span> a lot of people. <span class="pt">= Tinha muita gente.</span></li>
+</ul>
+<p>The details are in the lesson There Be (A1).</p>
+
+<h3>Was and were as auxiliaries</h3>
+<p class="cond">With -⁠ING — an action in progress in the past</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> sleeping when you called. <span class="pt">— lesson Past Continuous (A2)</span></li>
+</ul>
+<p class="cond">With the past participle — the passive in the past</p>
+<ul class="ex">
+<li><span class="r1">The bridge</span> <span class="r2">was</span> built in 1883. <span class="pt">— lesson The Passive Voice (B1)</span></li>
+</ul>
+<p class="cond">Was going to — "ia", a plan that didn't happen</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> going to call you. <span class="pt">= Eu ia te ligar.</span></li>
+</ul>
+
+<h3>If I were you — were with every person</h3>
+<p>In hypotheses, formal English uses <i>were</i> with <i>I</i>, <i>he</i>, <i>she</i> and <i>it</i> too.</p>
+<ul class="ex">
+<li>If <span class="r1">I</span> <span class="r2">were</span> you, I'd take the job. <span class="pt">= Se eu fosse você…</span></li>
+<li>I wish <span class="r1">it</span> <span class="r2">were</span> Friday. <span class="pt">= Quem me dera que fosse sexta.</span></li>
+</ul>
+<p>In speech, <i>If I was you</i> is also common. Hypotheses are in the lessons Second Conditional (B1) and Wish, If Only, I'd Rather (B2).</p>
+
+<h3>The future of To Be</h3>
+<p class="cond">Will be — "serei", "estarei", "vou ser", "vou estar"</p>
+<ul class="ex">
+<li><span class="r1">I</span>'ll <span class="r2">be</span> there for you. <span class="pt">— I will be</span></li>
+<li><span class="r1">I</span>'ll <span class="r2">be</span> 30 next year. <span class="pt">= Vou fazer 30 anos no ano que vem.</span></li>
+<li><span class="r1">It</span><span class="r2">'s</span> going to <span class="r2">be</span> hot tomorrow. <span class="pt">— going to be</span></li>
+</ul>
+<p class="cond">Negative and question</p>
+<ul class="ex">
+<li><span class="r1">I</span> won't <span class="r2">be</span> late. <span class="pt">— will not</span></li>
+<li>Will <span class="r1">you</span> <span class="r2">be</span> at home tomorrow?<ul class="ex"><li>Yes, I will.</li><li>No, I won't.</li></ul></li>
+<li>There will <span class="r2">be</span> a meeting on Friday. <span class="pt">= Vai ter uma reunião…</span></li>
+</ul>
+<p><i>Gonna</i> is the spoken form of <i>going to</i>: <i>It's gonna be fine</i>. In writing, only in informal messages. Choosing between <i>will</i> and <i>going to</i> is in the lesson Future: Will, Going To and Present Continuous (A2).</p>
+
+<h3>Have been — "já esteve", "tem estado"</h3>
+<p>The present perfect of To Be is <i>have been</i> or <i>has been</i>. It shows up in common questions that aren't translated with <i>was</i>.</p>
+<ul class="ex">
+<li>Have <span class="r1">you</span> ever <span class="r2">been</span> to Salvador? <span class="pt">= Você já esteve em Salvador?</span></li>
+<li><span class="r1">She</span><span class="r2">'s</span> <span class="r2">been</span> sick since Monday. <span class="pt">= Ela está doente desde segunda.</span></li>
+</ul>
+<p>The topic is in the lesson Present Perfect (A2).</p>
+
+<h3>Nonstandard forms</h3>
+<p>These forms show up in songs, movies and social media. They're real, but informal or dialectal: understand them, but don't use them in formal writing.</p>
+<p class="cond">You was, we was, they was</p>
+<ul class="ex">
+<li><span class="r1">We</span> <span class="r2">was</span> so young. <span class="pt">— standard: We were so young.</span></li>
+<li><span class="r1">You</span> <span class="r2">was</span> right. <span class="pt">— standard: You were right.</span></li>
+</ul>
+<p class="cond">Weren't with the singular — dialectal, especially in the UK</p>
+<ul class="ex">
+<li><span class="r1">It</span> <span class="r2">weren't</span> me. <span class="pt">— standard: It wasn't me.</span></li>
+</ul>
+<p class="cond">Was like — to report what someone said or thought</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> like, "No way!" <span class="pt">= Eu fiquei tipo: "Não acredito!"</span></li>
+<li><span class="r1">She</span> <span class="r2">was</span> like, "Who are you?" <span class="pt">— standard: She said, "Who are you?"</span></li>
+</ul>
+<p class="cond">Was gonna</p>
+<ul class="ex">
+<li><span class="r1">I</span> <span class="r2">was</span> gonna tell you. <span class="pt">— standard written form: I was going to tell you.</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Nascer" is was born or were born.</b><br>✓ My daughter was born in May.<br><span class="no">✗ <s>My daughter born in May.</s></span><br><span class="no">✗ <s>My daughter is born in May.</s></span></li>
+<li><b>In questions, the verb comes before the subject, also with a question word.</b><br>✓ Where were you born?<br>✓ How was the trip?<br><span class="no">✗ <s>Where you were born?</s></span><br><span class="no">✗ <s>How the trip was?</s></span></li>
+<li><b>You is always were.</b><br>✓ You were right.<br><span class="no">✗ <s>You was right.</s></span></li>
+<li><b>Don't combine was with did.</b><br>✓ Was it expensive?<br>✓ It wasn't expensive.<br><span class="no">✗ <s>Did it was expensive?</s></span><br><span class="no">✗ <s>It didn't was expensive.</s></span></li>
+<li><b>"Eu tinha X anos" is I was X.</b><br>✓ I was ten.<br><span class="no">✗ <s>I had ten years.</s></span></li>
+<li><b>"Ontem à noite" is last night.</b><br>✓ Where were you last night?<br><span class="no">✗ <s>Where were you yesterday night?</s></span></li>
+<li><b>"Há dois dias" is two days ago.</b><br>✓ I was there two days ago.<br><span class="no">✗ <s>I was there there are two days.</s></span><br><span class="no">✗ <s>I was there has two days.</s></span></li>
+<li><b>"Estava chovendo" also needs a subject: it.</b><br>✓ It was raining.<br><span class="no">✗ <s>Was raining.</s></span></li>
+<li><b>"Você já esteve…?" (at any time in your life) is have been.</b><br>✓ Have you ever been to Paris? <span class="no">— ever, in your life</span><br>✓ Were you in Paris last year? <span class="no">— a specific period</span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
