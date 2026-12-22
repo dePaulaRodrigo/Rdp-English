@@ -324,7 +324,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"in-on-at-time","title":"In, On, At (Time)","area":"Inglês Cotidiano","icon":"📅","color":"#e6eef6","level":"A1","part":10,"order":50,"tags":["in on at","prepositions of time","next Monday","on the weekend","at night","by vs until","on time vs in time","schedules and birthdays"],"kw":["Quando o dia aparece, ele manda","Sem preposição","Outros casos","When the day appears, it wins","No preposition","Other cases"],"v":"ccfee3a7","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"in-on-at-time","title":"In, On, At (Time)","area":"Inglês Cotidiano","icon":"📅","color":"#e6eef6","level":"A1","part":10,"order":50,"tags":["in on at","prepositions of time","next Monday","on the weekend","at night","by vs until","on time vs in time","schedules and birthdays"],"kw":["IN — períodos longos","ON — dias","AT — horas e momentos","As partes do dia","Fim de semana e feriados","Datas completas","Sem preposição","IN — daqui a, em quanto tempo","On time × in time","Outras preposições de tempo","Perguntas","IN — long periods","ON — days","AT — clock times and moments","Parts of the day","Weekends and holidays","Full dates","No preposition","IN — from now, how long it takes","Other time prepositions"],"v":"f2f69959","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":14},
 {"id":"dialogue-medium","type":"gap","n":10},
 {"id":"dialogue-hard","type":"gap","n":10},
