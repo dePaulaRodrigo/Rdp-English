@@ -20,7 +20,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":14},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"articles","title":"Articles","area":"Inglês Cotidiano","icon":"🏙️","color":"#e6f0fa","level":"A1","part":1,"order":5,"tags":["articles","a","an","the","no article","city","neighborhood","directions"],"kw":["A ou AN: o que conta é o som","Quando usar A / AN","Quando usar THE","Quando NÃO usar artigo","Preposição + artigo","A or AN: the sound is what counts","When to use A / AN","When to use THE","When NOT to use an article","Preposition + article"],"v":"41797593","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"articles","title":"Articles","area":"Inglês Cotidiano","icon":"🏙️","color":"#e6f0fa","level":"A1","part":1,"order":5,"tags":["articles","a","an","the","no article","city","neighborhood","directions"],"kw":["A ou AN — o que conta é o som","A pronúncia","Quando usar A / AN","Quando usar THE","Nomes de lugares","Quando não usar artigo","Partes do corpo e objetos pessoais","Preposição + artigo","A or AN — the sound decides","When to use A / AN","When to use THE","Place names","When not to use an article","Body parts and personal items","Preposition + article","Everyday speech"],"v":"bc95c727","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":19},
 {"id":"dialogue-medium","type":"gap","n":16},
 {"id":"dialogue-hard","type":"gap","n":15},

@@ -5,113 +5,737 @@ addLesson({
   tags:["articles","a","an","the","no article","city","neighborhood","directions"],
   explanation:{
 pt:`
-    <h2>Artigos</h2>
-    <ul>
-      <li><b>the</b> = o, a, os, as</li>
-      <li><b>a / an</b> = um, uma</li>
-    </ul>
-    <h3>A ou AN: o que conta é o som</h3>
-    <ul>
-      <li><b>a</b> antes de som de consoante: a boy<br>a bakery</li>
-      <li><b>an</b> antes de som de vogal: an apple<br>an engineer</li>
-      <li>H mudo: <b>an</b> hour<br><b>an</b> honest man</li>
-      <li>U e EU com som de /ju/: <b>a</b> university<br><b>a</b> European country</li>
-      <li>Siglas lidas letra por letra: <b>an</b> MBA (/ɛm/)<br><b>an</b> X-ray</li>
-    </ul>
-    <p class="note">O <i>the</i> também muda: /ðə/ antes de consoante (the book), /ði/ antes de vogal (the apple).</p>
-    <h3>Quando usar A / AN</h3>
-    <ul>
-      <li>Primeira menção, ou um qualquer: I bought <b>a</b> book.</li>
-      <li>Profissões: "Ela é médica." → She is <b>a</b> doctor. (<s>She is doctor</s>)</li>
-      <li>Contável no singular nunca fica sozinho: "Tenho carro." → I have <b>a</b> car.</li>
-      <li>No sentido de "por": twice <b>a</b> week<br>five dollars <b>a</b> pound<br>sixty miles <b>an</b> hour</li>
-      <li>Exclamações: What <b>a</b> beautiful day!</li>
-    </ul>
-    <h3>Quando usar THE</h3>
-    <ul>
-      <li>Quando os dois lados sabem de qual se fala, inclusive na segunda menção: I bought a book. <b>The</b> book is great.</li>
-      <li>O que é único: <b>the</b> sun<br><b>the</b> internet<br><b>the</b> world</li>
-      <li>Superlativos e ordinais: <b>the</b> best<br><b>the</b> first</li>
-      <li>Instrumentos musicais: I play <b>the</b> piano. No inglês americano, também se diz sem artigo: I play piano.</li>
-      <li>Oceanos, rios, cadeias de montanhas, desertos: <b>the</b> Atlantic<br><b>the</b> Amazon<br><b>the</b> Andes</li>
-      <li>Países com plural ou com <i>States, Kingdom, Republic</i>: <b>the</b> United States<br><b>the</b> UK<br><b>the</b> Netherlands</li>
-      <li>Museus, hotéis, teatros: <b>the</b> Louvre<br><b>the</b> Ritz</li>
-    </ul>
-    <h3>Quando NÃO usar artigo</h3>
-    <ul>
-      <li>Nomes de pessoas e da maioria dos lugares: Brazil<br>Rio<br>Oxford Street<br>Central Park<br>Mount Everest. "Chamei o Pedro" → I called Pedro.</li>
-      <li>Possessivos: "O meu chefe" → My boss.</li>
-      <li>Plurais genéricos e ideias em geral: Dogs are happy.<br>Life is short. Mas, delimitado: <b>the</b> history <b>of</b> Brazil.</li>
-      <li>Idiomas, refeições, esportes, matérias: I speak English<br>have breakfast<br>play soccer<br>study chemistry</li>
-      <li>Dias, meses, estações: on Monday<br>in July<br>in summer</li>
-      <li>Lugares pela função: go to school<br>go to work<br>go to bed<br>go to church<br>be at home</li>
-    </ul>
-    <p class="note">Compare: <i>We go to church on Sundays</i> (para a missa) × <i>The church on our street is old</i> (o prédio). <i>Home</i> não leva artigo nem <i>to</i>: I'm going home. No inglês americano, <i>hospital</i> leva artigo: She is in <b>the</b> hospital.</p>
-    <h3>Preposição + artigo</h3>
-    <p>O português junta preposição e artigo; o inglês mantém separados: na → in the / on the<br>da → of the<br>num → in a. "O melhor do mundo" → the best <b>in the</b> world.</p>
-    <h3>Cuidado</h3>
-    <p>Os erros mais comuns de brasileiros vêm de traduzir o artigo do português:</p>
-    <ul>
-      <li><b>Ideia em geral não leva THE</b>, mesmo quando o português usa artigo: I love <b>music</b>. <b>Coffee</b> is popular in Brazil. (<s>I love the music</s>, <s>The coffee is popular</s>) Com THE, fala-se de algo específico: <b>The coffee</b> at this bakery is great.</li>
-      <li><b>Nome de pessoa não leva artigo</b>: I talked to <b>Ana</b> yesterday. (<s>I talked to the Ana</s>)</li>
-      <li><b>Possessivo não leva artigo</b>: <b>My</b> car is old. (<s>The my car</s>)</li>
-      <li><b>Profissão leva A / AN</b>: My brother is <b>an</b> engineer. (<s>My brother is engineer</s>)</li>
-      <li><b>A / AN não vai com incontáveis nem com plurais</b>: I need <b>some</b> advice. They are <b>doctors</b>. (<s>an advice</s>, <s>a doctors</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>Artigos</h2>
+<p class="gist">Os artigos não mudam com gênero nem com número, mas o inglês usa menos o THE e mais o A / AN do que o português.</p>
+<div class="legend"><span class="r1">a / an</span><span class="r2">the</span><span class="r3">sem artigo</span></div>
+
+<table>
+<tr><th>Artigo</th><th>Português</th><th>Com</th></tr>
+<tr><td><span class="r1">a / an</span></td><td>um, uma</td><td>contável no singular</td></tr>
+<tr><td><span class="r2">the</span></td><td>o, a, os, as</td><td>qualquer substantivo</td></tr>
+<tr><td><span class="r3">—</span></td><td>(sem artigo)</td><td>plural e incontável em geral, nomes</td></tr>
+</table>
+<p>Não existe plural de <i>a / an</i>: no plural, usa-se o substantivo sozinho ou <i>some</i>. <i>a book</i> <span class="ar">→</span> <i>books</i>, <i>some books</i>.</p>
+
+<h3>A ou AN — o que conta é o som</h3>
+<p class="cond">A — antes de som de consoante</p>
+<ul class="ex">
+<li><span class="r1">a</span> boy, <span class="r1">a</span> bakery, <span class="r1">a</span> car</li>
+</ul>
+<p class="cond">AN — antes de som de vogal</p>
+<ul class="ex">
+<li><span class="r1">an</span> apple, <span class="r1">an</span> engineer, <span class="r1">an</span> idea, <span class="r1">an</span> umbrella, <span class="r1">an</span> uncle</li>
+</ul>
+<p class="cond">H mudo — AN</p>
+<ul class="ex">
+<li><span class="r1">an</span> hour, <span class="r1">an</span> honest man, <span class="r1">an</span> honor, <span class="r1">an</span> heir <span class="pt">= um herdeiro</span></li>
+</ul>
+<p class="cond">H pronunciado — A</p>
+<ul class="ex">
+<li><span class="r1">a</span> house, <span class="r1">a</span> hotel, <span class="r1">a</span> hospital, <span class="r1">a</span> historic day</li>
+</ul>
+<p>No inglês britânico mais antigo ou formal, ainda se vê <i>an hotel</i> e <i>an historic</i>. No americano, <i>a</i>.</p>
+<p class="cond">U e EU com som de /ju/, e ONE com som de /w/ — A</p>
+<ul class="ex">
+<li><span class="r1">a</span> university, <span class="r1">a</span> uniform, <span class="r1">a</span> useful tip, <span class="r1">a</span> unicorn</li>
+<li><span class="r1">a</span> European country</li>
+<li><span class="r1">a</span> one-way ticket, <span class="r1">a</span> once-in-a-lifetime trip</li>
+</ul>
+<p class="cond">Siglas — depende do nome da primeira letra</p>
+<ul class="ex">
+<li><span class="r1">an</span> MBA, <span class="r1">an</span> SUV, <span class="r1">an</span> FBI agent, <span class="r1">an</span> X-ray <span class="pt">— M /ɛm/, S /ɛs/, F /ɛf/, X /ɛks/</span></li>
+<li><span class="r1">a</span> UFO, <span class="r1">a</span> US citizen <span class="pt">— U /ju/</span></li>
+<li><span class="r1">a</span> NASA engineer <span class="pt">— lida como palavra: /ˈnæsə/</span></li>
+</ul>
+<p class="cond">Números — pelo som do número</p>
+<ul class="ex">
+<li><span class="r1">an</span> 8-year-old boy, <span class="r1">an</span> 11-hour flight</li>
+<li><span class="r1">a</span> 10-minute break</li>
+</ul>
+<p class="cond">O artigo segue a palavra seguinte, não o substantivo</p>
+<ul class="ex">
+<li><span class="r1">an</span> old car, <span class="r1">a</span> new idea, <span class="r1">an</span> unusual job</li>
+</ul>
+
+<h3>A pronúncia</h3>
+<p class="cond">A e AN — fracos, quase sem vogal</p>
+<ul class="ex">
+<li>a /ə/, an /ən/: <i>a cat</i> soa como "â-cat"</li>
+</ul>
+<p class="cond">THE — /ðə/ antes de consoante, /ði/ antes de vogal</p>
+<ul class="ex">
+<li><span class="r2">the</span> book /ðə/, <span class="r2">the</span> apple /ði/, <span class="r2">the</span> hour /ði/</li>
+</ul>
+<p class="cond">THE enfático — /ðiː/: "o melhor", "o verdadeiro"</p>
+<ul class="ex">
+<li>This is <span class="r2">THE</span> place to eat in São Paulo. <span class="pt">= o lugar para comer</span></li>
+<li>Wait, you met <span class="r2">THE</span> Anitta? <span class="pt">= o próprio, o famoso</span></li>
+</ul>
+
+<h3>Quando usar A / AN</h3>
+<p class="cond">Primeira menção, ou um qualquer</p>
+<ul class="ex">
+<li>I bought <span class="r1">a</span> book yesterday.</li>
+<li>Can you lend me <span class="r1">a</span> pen? <span class="pt">— qualquer caneta</span></li>
+</ul>
+<p class="cond">Profissão, religião, nacionalidade e classificação — o português não usa artigo</p>
+<ul class="ex">
+<li>She is <span class="r1">a</span> doctor. <span class="pt">= Ela é médica.</span></li>
+<li>My brother is <span class="r1">an</span> engineer.</li>
+<li>He's <span class="r1">a</span> Catholic. I'm <span class="r1">a</span> vegetarian.</li>
+<li>It's <span class="r1">a</span> bird. It's <span class="r1">a</span> good movie.</li>
+</ul>
+<p class="cond">Contável no singular nunca fica sozinho</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> car. <span class="pt">= Tenho carro.</span></li>
+<li>She doesn't have <span class="r1">a</span> job. <span class="pt">= Ela não tem emprego.</span></li>
+<li>I'm looking for <span class="r1">an</span> apartment.</li>
+</ul>
+<p class="cond">"Um" de número — hundred, thousand, dozen, half, couple</p>
+<ul class="ex">
+<li><span class="r1">a</span> hundred people, <span class="r1">a</span> thousand dollars, <span class="r1">a</span> dozen eggs</li>
+<li>half <span class="r1">an</span> hour, <span class="r1">a</span> couple of days</li>
+</ul>
+<p class="cond">No sentido de "por"</p>
+<ul class="ex">
+<li>twice <span class="r1">a</span> week <span class="pt">= duas vezes por semana</span></li>
+<li>five dollars <span class="r1">a</span> pound</li>
+<li>sixty miles <span class="r1">an</span> hour</li>
+</ul>
+<p class="cond">Exclamações e intensidade — what a, such a, quite a</p>
+<ul class="ex">
+<li>What <span class="r1">a</span> beautiful day! What <span class="r1">an</span> idea!</li>
+<li>It was such <span class="r1">a</span> long trip.</li>
+<li>That's quite <span class="r1">a</span> story. <span class="pt">= uma história e tanto</span></li>
+</ul>
+<p>Com incontável e plural, <i>what</i> vai sem artigo: <i>What <span class="r3">beautiful weather</span>!</i> <i>What <span class="r3">nice people</span>!</i></p>
+<p class="cond">Doenças leves e sintomas</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> cold, <span class="r1">a</span> headache, <span class="r1">a</span> fever, <span class="r1">a</span> sore throat.</li>
+<li>I have <span class="r3">flu</span> / <span class="r2">the</span> flu. <span class="pt">— as duas formas existem</span></li>
+<li>He has <span class="r3">diabetes</span>. <span class="pt">— doenças graves e crônicas: sem artigo</span></li>
+</ul>
+<p class="cond">A few, a little, a lot — o artigo muda o sentido</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> few friends here. <span class="pt">= alguns, o suficiente</span></li>
+<li>I have <span class="r3">few</span> friends here. <span class="pt">= poucos, quase nenhum</span></li>
+</ul>
+<p class="cond">A × ONE — ONE quando o número importa</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> brother. <span class="pt">— tenho um irmão</span></li>
+<li>I have only <b>one</b> brother, not two. <span class="pt">— um só</span></li>
+</ul>
+
+<h3>Quando usar THE</h3>
+<p class="cond">Os dois lados sabem de qual se fala, inclusive na segunda menção</p>
+<ul class="ex">
+<li>I bought <span class="r1">a</span> book. <span class="r2">The</span> book is about Ancient Rome.</li>
+<li>Can you close <span class="r2">the</span> door? <span class="pt">— a porta desta sala</span></li>
+<li><span class="r2">The</span> coffee at this bakery is great. <span class="pt">— não o café em geral</span></li>
+</ul>
+<p class="cond">O que é único</p>
+<ul class="ex">
+<li><span class="r2">the</span> sun, <span class="r2">the</span> moon, <span class="r2">the</span> sky, <span class="r2">the</span> world, <span class="r2">the</span> internet, <span class="r2">the</span> environment</li>
+</ul>
+<p class="cond">Superlativos, ordinais, same, only, next e last de uma série</p>
+<ul class="ex">
+<li><span class="r2">the</span> best, <span class="r2">the</span> first, <span class="r2">the</span> last, <span class="r2">the</span> same, <span class="r2">the</span> only one</li>
+<li>Get off at <span class="r2">the</span> next stop.</li>
+</ul>
+<p class="cond">Delimitado por OF, por uma oração ou por um complemento</p>
+<ul class="ex">
+<li><span class="r3">History</span> is fascinating. <span class="ar">→</span> <span class="r2">The</span> history of Brazil is fascinating.</li>
+<li><span class="r3">Life</span> is short. <span class="ar">→</span> <span class="r2">The</span> life of a nurse is hard.</li>
+<li><span class="r2">The</span> people I met in Recife were friendly.</li>
+</ul>
+<p class="cond">Instrumentos musicais</p>
+<ul class="ex">
+<li>I play <span class="r2">the</span> piano. <span class="pt">— no inglês americano, também <i>I play piano</i></span></li>
+</ul>
+<p class="cond">The + adjetivo — um grupo de pessoas, com verbo no plural</p>
+<ul class="ex">
+<li><span class="r2">the</span> rich, <span class="r2">the</span> poor, <span class="r2">the</span> young, <span class="r2">the</span> elderly, <span class="r2">the</span> unemployed</li>
+<li><span class="r2">The</span> elderly need more care. <span class="pt">— <s>the elderlies</s></span></li>
+</ul>
+<p class="cond">The + nacionalidade em -⁠SH, -⁠CH, -⁠ESE — o povo</p>
+<ul class="ex">
+<li><span class="r2">the</span> British, <span class="r2">the</span> French, <span class="r2">the</span> Japanese, <span class="r2">the</span> Chinese</li>
+</ul>
+<p class="cond">Famílias — the + sobrenome no plural</p>
+<ul class="ex">
+<li><span class="r2">the</span> Smiths, <span class="r2">the</span> Oliveiras <span class="pt">= a família Smith, os Oliveira</span></li>
+</ul>
+<p class="cond">Partes do dia</p>
+<ul class="ex">
+<li>in <span class="r2">the</span> morning, in <span class="r2">the</span> afternoon, in <span class="r2">the</span> evening</li>
+<li>at <span class="r3">night</span>, at <span class="r3">noon</span>, at <span class="r3">midnight</span> <span class="pt">— sem artigo</span></li>
+</ul>
+<p class="cond">Décadas e séculos</p>
+<ul class="ex">
+<li>in <span class="r2">the</span> 1990s, in <span class="r2">the</span> 19th century</li>
+</ul>
+<p class="cond">Rádio, cinema, teatro — mas não TV</p>
+<ul class="ex">
+<li>I heard it on <span class="r2">the</span> radio. Let's go to <span class="r2">the</span> movies.</li>
+<li>I watched it on <span class="r3">TV</span>. <span class="pt">— <s>on the TV</s>, no sentido de programação</span></li>
+</ul>
+<p>Com o aparelho, há artigo: <i>Turn off the TV.</i></p>
+<p class="cond">A espécie inteira ou a invenção — registro formal</p>
+<ul class="ex">
+<li><span class="r2">The</span> tiger is an endangered species.</li>
+<li>Who invented <span class="r2">the</span> telephone?</li>
+</ul>
+<p>Na fala, para generalizar, prefere-se o plural sem artigo: <i><span class="r3">Tigers</span> are endangered.</i></p>
+<p class="cond">Instituições e grupos</p>
+<ul class="ex">
+<li><span class="r2">the</span> police, <span class="r2">the</span> army, <span class="r2">the</span> government, <span class="r2">the</span> public</li>
+</ul>
+
+<h3>Nomes de lugares</h3>
+<p class="cond">Com THE</p>
+<table>
+<tr><th>Tipo</th><th>Exemplos</th></tr>
+<tr><td>Oceanos e mares</td><td><span class="r2">the</span> Atlantic<br><span class="r2">the</span> Mediterranean</td></tr>
+<tr><td>Rios e canais</td><td><span class="r2">the</span> Amazon<br><span class="r2">the</span> Panama Canal</td></tr>
+<tr><td>Cadeias de montanhas</td><td><span class="r2">the</span> Andes<br><span class="r2">the</span> Alps</td></tr>
+<tr><td>Desertos</td><td><span class="r2">the</span> Sahara<br><span class="r2">the</span> Atacama</td></tr>
+<tr><td>Grupos de ilhas</td><td><span class="r2">the</span> Bahamas<br><span class="r2">the</span> Canary Islands</td></tr>
+<tr><td>Países com plural, States, Kingdom, Republic</td><td><span class="r2">the</span> United States<br><span class="r2">the</span> UK<br><span class="r2">the</span> Netherlands<br><span class="r2">the</span> Philippines<br><span class="r2">the</span> Czech Republic</td></tr>
+<tr><td>Nomes com OF</td><td><span class="r2">the</span> University of São Paulo<br><span class="r2">the</span> Gulf of Mexico</td></tr>
+<tr><td>Museus, hotéis, teatros, cinemas</td><td><span class="r2">the</span> Louvre<br><span class="r2">the</span> Ritz<br><span class="r2">the</span> Municipal Theater</td></tr>
+<tr><td>Jornais e navios</td><td><span class="r2">the</span> New York Times<br><span class="r2">the</span> Titanic</td></tr>
+<tr><td>Alguns monumentos e prédios famosos</td><td><span class="r2">the</span> Eiffel Tower<br><span class="r2">the</span> White House<br><span class="r2">the</span> Golden Gate Bridge</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r2">The</span> Amazon carries more water than any other river in the world.</li>
+</ul>
+<p class="cond">Sem artigo</p>
+<table>
+<tr><th>Tipo</th><th>Exemplos</th></tr>
+<tr><td>Continentes, países, estados, cidades</td><td><span class="r3">South America</span><br><span class="r3">Brazil</span><br><span class="r3">Bahia</span><br><span class="r3">Rio</span></td></tr>
+<tr><td>Ruas, avenidas, praças, parques</td><td><span class="r3">Oxford Street</span><br><span class="r3">Paulista Avenue</span><br><span class="r3">Central Park</span></td></tr>
+<tr><td>Montanhas e lagos isolados</td><td><span class="r3">Mount Everest</span><br><span class="r3">Lake Titicaca</span></td></tr>
+<tr><td>Ilhas isoladas</td><td><span class="r3">Sicily</span><br><span class="r3">Marajó Island</span></td></tr>
+<tr><td>Nome + University, Airport, Station</td><td><span class="r3">Harvard University</span><br><span class="r3">Guarulhos Airport</span></td></tr>
+</table>
+<p>Compare: <span class="r2">the</span> Andes (a cadeia toda) × <span class="r3">Mount Aconcagua</span> (uma montanha); <span class="r2">the</span> University of Oxford × <span class="r3">Oxford University</span>.</p>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Alguns lugares levam THE por tradição: <span class="r2">the</span> Hague (Haia), <span class="r2">the</span> Vatican, <span class="r2">the</span> Bronx.</li>
+</ol>
+
+<h3>Quando não usar artigo</h3>
+<p class="cond">Nomes de pessoas — o português coloquial usa, o inglês não</p>
+<ul class="ex">
+<li>I called <span class="r3">Pedro</span>. <span class="pt">= Chamei o Pedro.</span></li>
+</ul>
+<p class="cond">Possessivos e demonstrativos — já ocupam o lugar do artigo</p>
+<ul class="ex">
+<li>My boss is here. <span class="pt">= O meu chefe está aqui. — <s>the my boss</s></span></li>
+<li>This car is mine. <span class="pt">— <s>this the car</s></span></li>
+</ul>
+<p class="cond">Plurais e incontáveis no sentido geral</p>
+<ul class="ex">
+<li><span class="r3">Dogs</span> are loyal. <span class="r3">Life</span> is short.</li>
+<li>I love <span class="r3">music</span>. <span class="pt">= Amo música. / Amo a música.</span></li>
+<li><span class="r3">Most people</span> like pizza. <span class="pt">= A maioria das pessoas. — <s>the most people</s></span></li>
+</ul>
+<p class="cond">Idiomas, matérias, esportes e jogos</p>
+<ul class="ex">
+<li>I speak <span class="r3">English</span>. <span class="pt">— <s>the English</s>, que seria "os ingleses"</span></li>
+<li>She studies <span class="r3">chemistry</span>. We play <span class="r3">soccer</span> and <span class="r3">chess</span>.</li>
+</ul>
+<p>Com a palavra <i>language</i>, há artigo: <i>the English language</i>.</p>
+<p class="cond">Refeições</p>
+<ul class="ex">
+<li>We have <span class="r3">breakfast</span> at seven. What's for <span class="r3">dinner</span>?</li>
+<li><span class="r2">The</span> dinner was great. <span class="pt">— um jantar específico</span></li>
+<li>I had <span class="r1">a</span> big lunch. <span class="pt">— com adjetivo</span></li>
+</ul>
+<p class="cond">Dias, meses, datas comemorativas e anos</p>
+<ul class="ex">
+<li>on <span class="r3">Monday</span>, in <span class="r3">July</span>, at <span class="r3">Christmas</span>, in <span class="r3">2025</span></li>
+<li>in <span class="r3">summer</span> / in <span class="r2">the</span> summer <span class="pt">— as duas formas</span></li>
+</ul>
+<p class="cond">Next, last e this com tempo — sem artigo</p>
+<ul class="ex">
+<li><span class="r3">next</span> Saturday <span class="pt">= no próximo sábado</span></li>
+<li><span class="r3">last</span> year <span class="pt">= no ano passado</span></li>
+<li><span class="r3">this</span> week, <span class="r3">every</span> day</li>
+</ul>
+<p class="cond">Lugares pela função — escola, trabalho, igreja, cama</p>
+<ul class="ex">
+<li>go to <span class="r3">school</span>, go to <span class="r3">work</span>, go to <span class="r3">church</span>, go to <span class="r3">bed</span>, go to <span class="r3">class</span></li>
+<li>be in <span class="r3">prison</span> / in <span class="r3">jail</span>, be at <span class="r3">sea</span> <span class="pt">— no mar, navegando</span></li>
+<li>go to <span class="r3">college</span> <span class="pt">= fazer faculdade — no britânico, go to university</span></li>
+</ul>
+<p class="cond">Compare — com THE, o prédio ou o lugar</p>
+<ul class="ex">
+<li>We go to <span class="r3">church</span> on Sundays. <span class="pt">— para a missa</span></li>
+<li><span class="r2">The</span> church on our street is from 1880. <span class="pt">— o prédio</span></li>
+<li>My mother went to <span class="r2">the</span> school to talk to the teacher. <span class="pt">— ela não é aluna</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>hospital</b>: no inglês americano, leva artigo — <i>She is in <span class="r2">the</span> hospital.</i> No britânico, não — <i>She is in <span class="r3">hospital</span>.</i></li>
+<li><span class="tag">Exceção</span> <b>home</b> não leva artigo nem <i>to</i>: <i>I'm going <span class="r3">home</span>.</i> <i>I'm at <span class="r3">home</span>.</i> <span class="pt">— <s>to home</s>, <s>at the home</s></span></li>
+</ol>
+<p class="cond">Transporte com BY</p>
+<ul class="ex">
+<li>by <span class="r3">car</span>, by <span class="r3">bus</span>, by <span class="r3">plane</span>, on <span class="r3">foot</span></li>
+<li>I came in <span class="r2">the</span> car. <span class="pt">— com artigo, sem <i>by</i></span></li>
+</ul>
+<p class="cond">Substantivo + número</p>
+<ul class="ex">
+<li><span class="r3">Gate</span> 5, <span class="r3">Room</span> 102, <span class="r3">page</span> 10, <span class="r3">Chapter</span> 3, <span class="r3">Line</span> 4</li>
+</ul>
+<p class="cond">Título + nome</p>
+<ul class="ex">
+<li><span class="r3">Doctor</span> Silva, <span class="r3">Queen</span> Victoria, <span class="r3">President</span> Lincoln</li>
+<li><span class="r2">the</span> doctor, <span class="r2">the</span> queen <span class="pt">— sem o nome, com artigo</span></li>
+</ul>
+<p class="cond">Pares fixos</p>
+<ul class="ex">
+<li>day after day, arm in arm, from door to door, husband and wife, side by side</li>
+</ul>
+<p class="cond">Manchetes, avisos, anotações e receitas</p>
+<ul class="ex">
+<li>Man bites dog. <span class="pt">— manchete</span></li>
+<li>Keep door closed. <span class="pt">— aviso</span></li>
+<li>Add sugar and stir. <span class="pt">— receita</span></li>
+</ul>
+
+<h3>Partes do corpo e objetos pessoais</h3>
+<p class="cond">O inglês usa o possessivo onde o português usa o artigo</p>
+<ul class="ex">
+<li>He broke his arm. <span class="pt">= Ele quebrou o braço. — <s>He broke the arm.</s></span></li>
+<li>I washed my hair. <span class="pt">= Lavei o cabelo.</span></li>
+<li>Put on your coat. <span class="pt">= Põe o casaco.</span></li>
+</ul>
+<p class="cond">Depois de preposição, em contato físico — THE</p>
+<ul class="ex">
+<li>The ball hit him on <span class="r2">the</span> head.</li>
+<li>She took me by <span class="r2">the</span> hand.</li>
+</ul>
+
+<h3>Preposição + artigo</h3>
+<p>O português junta preposição e artigo numa palavra só. O inglês mantém separados.</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>no, na</td><td>in <span class="r2">the</span>, on <span class="r2">the</span>, at <span class="r2">the</span></td></tr>
+<tr><td>do, da</td><td>of <span class="r2">the</span>, from <span class="r2">the</span></td></tr>
+<tr><td>ao, à</td><td>to <span class="r2">the</span></td></tr>
+<tr><td>pelo, pela</td><td>by <span class="r2">the</span>, through <span class="r2">the</span></td></tr>
+<tr><td>num, numa</td><td>in <span class="r1">a</span>, on <span class="r1">a</span></td></tr>
+<tr><td>dum, duma</td><td>of <span class="r1">a</span>, from <span class="r1">a</span></td></tr>
+</table>
+<ul class="ex">
+<li>The book is on <span class="r2">the</span> table.</li>
+<li>the best in <span class="r2">the</span> world <span class="pt">= o melhor do mundo</span></li>
+</ul>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em mensagens, legendas e redes sociais. Entenda, mas, em textos formais, use o artigo.</p>
+<p class="cond">Artigo omitido em mensagens</p>
+<ul class="ex">
+<li>Going to gym. <span class="pt">— padrão: I'm going to the gym.</span></li>
+<li>At airport, call you later. <span class="pt">— padrão: I'm at the airport.</span></li>
+<li>Got new phone! <span class="pt">— padrão: I got a new phone!</span></li>
+</ul>
+<p class="cond">THE enfático para elogiar</p>
+<ul class="ex">
+<li>She's <span class="r2">THE</span> best. He's <span class="r2">THE</span> man! <span class="pt">— o cara</span></li>
+</ul>
+<p class="cond">Redes sociais e aplicativos — sem artigo</p>
+<ul class="ex">
+<li>I saw it on <span class="r3">Instagram</span>. Send it on <span class="r3">WhatsApp</span>.</li>
+<li>I read it on <span class="r2">the</span> internet. <span class="pt">— mas a internet tem artigo</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Ideia em geral não leva THE, mesmo quando o português usa.</b><br>✓ I love music.<br>✓ Coffee is popular in Brazil.<br><span class="no">✗ <s>I love the music.</s> — no sentido geral</span><br><span class="no">✗ <s>The coffee is popular in Brazil.</s></span></li>
+<li><b>Nome de pessoa não leva artigo.</b><br>✓ I talked to Ana yesterday.<br><span class="no">✗ <s>I talked to the Ana yesterday.</s></span></li>
+<li><b>Possessivo não leva artigo.</b><br>✓ My car is old.<br><span class="no">✗ <s>The my car is old.</s></span></li>
+<li><b>Profissão leva A / AN.</b><br>✓ My brother is an engineer.<br><span class="no">✗ <s>My brother is engineer.</s></span></li>
+<li><b>Contável no singular precisa de artigo.</b><br>✓ I have a car.<br><span class="no">✗ <s>I have car.</s></span></li>
+<li><b>A / AN não vai com incontáveis nem com plurais.</b><br>✓ I need some advice.<br>✓ They are doctors.<br><span class="no">✗ <s>an advice</s></span><br><span class="no">✗ <s>a doctors</s></span></li>
+<li><b>A ou AN pelo som, não pela letra.</b><br>✓ a university<br>✓ an hour<br><span class="no">✗ <s>an university</s></span><br><span class="no">✗ <s>a hour</s></span></li>
+<li><b>Parte do corpo com possessivo.</b><br>✓ I hurt my leg.<br><span class="no">✗ <s>I hurt the leg.</s></span></li>
+<li><b>Next e last sem artigo.</b><br>✓ See you next week.<br><span class="no">✗ <s>See you the next week.</s></span></li>
+<li><b>A maioria = most, sem THE.</b><br>✓ Most Brazilians love soccer.<br><span class="no">✗ <s>The most Brazilians love soccer.</s></span></li>
+<li><b>Home sem artigo e sem TO.</b><br>✓ I'm going home.<br><span class="no">✗ <s>I'm going to the home.</s></span></li>
+<li><b>Idioma sem artigo.</b><br>✓ She speaks Spanish.<br><span class="no">✗ <s>She speaks the Spanish.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Articles</h2>
-    <ul>
-      <li><b>the</b> = definite article</li>
-      <li><b>a / an</b> = indefinite article</li>
-    </ul>
-    <h3>A or AN: the sound is what counts</h3>
-    <ul>
-      <li><b>a</b> before a consonant sound: a boy<br>a bakery</li>
-      <li><b>an</b> before a vowel sound: an apple<br>an engineer</li>
-      <li>Silent H: <b>an</b> hour<br><b>an</b> honest man</li>
-      <li>U and EU sounding /ju/: <b>a</b> university<br><b>a</b> European country</li>
-      <li>Abbreviations read letter by letter: <b>an</b> MBA (/ɛm/)<br><b>an</b> X-ray</li>
-    </ul>
-    <p class="note"><i>The</i> changes too: /ðə/ before a consonant (the book), /ði/ before a vowel (the apple).</p>
-    <h3>When to use A / AN</h3>
-    <ul>
-      <li>First mention, or any one: I bought <b>a</b> book.</li>
-      <li>Jobs: She is <b>a</b> doctor. (<s>She is doctor</s>)</li>
-      <li>A singular countable noun never stands alone: I have <b>a</b> car.</li>
-      <li>Meaning "per": twice <b>a</b> week<br>five dollars <b>a</b> pound<br>sixty miles <b>an</b> hour</li>
-      <li>Exclamations: What <b>a</b> beautiful day!</li>
-    </ul>
-    <h3>When to use THE</h3>
-    <ul>
-      <li>When both sides know which one, including second mention: I bought a book. <b>The</b> book is great.</li>
-      <li>Unique things: <b>the</b> sun<br><b>the</b> internet<br><b>the</b> world</li>
-      <li>Superlatives and ordinals: <b>the</b> best<br><b>the</b> first</li>
-      <li>Musical instruments: I play <b>the</b> piano. In American English, no article is also common: I play piano.</li>
-      <li>Oceans, rivers, mountain ranges, deserts: <b>the</b> Atlantic<br><b>the</b> Amazon<br><b>the</b> Andes</li>
-      <li>Countries with a plural or with <i>States, Kingdom, Republic</i>: <b>the</b> United States<br><b>the</b> UK<br><b>the</b> Netherlands</li>
-      <li>Museums, hotels, theaters: <b>the</b> Louvre<br><b>the</b> Ritz</li>
-    </ul>
-    <h3>When NOT to use an article</h3>
-    <ul>
-      <li>Names of people and most places: Brazil<br>Rio<br>Oxford Street<br>Central Park<br>Mount Everest. I called Pedro.</li>
-      <li>Possessives: My boss.</li>
-      <li>Generic plurals and ideas in general: Dogs are happy.<br>Life is short. But, when limited: <b>the</b> history <b>of</b> Brazil.</li>
-      <li>Languages, meals, sports, school subjects: I speak English<br>have breakfast<br>play soccer<br>study chemistry</li>
-      <li>Days, months, seasons: on Monday<br>in July<br>in summer</li>
-      <li>Places used for their purpose: go to school<br>go to work<br>go to bed<br>go to church<br>be at home</li>
-    </ul>
-    <p class="note">Compare: <i>We go to church on Sundays</i> (for Mass) × <i>The church on our street is old</i> (the building). <i>Home</i> takes no article and no <i>to</i>: I'm going home. In American English, <i>hospital</i> takes the article: She is in <b>the</b> hospital.</p>
-    <h3>Preposition + article</h3>
-    <p>Portuguese merges prepositions and articles; English keeps them apart: in the<br>on the<br>of the<br>in a. The best <b>in the</b> world.</p>
-    <h3>Careful</h3>
-    <p>The most common mistakes come from translating the Portuguese article:</p>
-    <ul>
-      <li><b>Ideas in general take no THE</b>: I love <b>music</b>. <b>Coffee</b> is popular in Brazil. (<s>I love the music</s>, <s>The coffee is popular</s>) With THE, it's something specific: <b>The coffee</b> at this bakery is great.</li>
-      <li><b>People's names take no article</b>: I talked to <b>Ana</b> yesterday. (<s>I talked to the Ana</s>)</li>
-      <li><b>Possessives take no article</b>: <b>My</b> car is old. (<s>The my car</s>)</li>
-      <li><b>Jobs take A / AN</b>: My brother is <b>an</b> engineer. (<s>My brother is engineer</s>)</li>
-      <li><b>A / AN never goes with uncountables or plurals</b>: I need <b>some</b> advice. They are <b>doctors</b>. (<s>an advice</s>, <s>a doctors</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>Articles</h2>
+<p class="gist">Articles don't change for gender or number, but English uses THE less and A / AN more than Portuguese does.</p>
+<div class="legend"><span class="r1">a / an</span><span class="r2">the</span><span class="r3">no article</span></div>
+
+<table>
+<tr><th>Article</th><th>Portuguese</th><th>With</th></tr>
+<tr><td><span class="r1">a / an</span></td><td>um, uma</td><td>singular countable nouns</td></tr>
+<tr><td><span class="r2">the</span></td><td>o, a, os, as</td><td>any noun</td></tr>
+<tr><td><span class="r3">—</span></td><td>(no article)</td><td>plural and uncountable in general, names</td></tr>
+</table>
+<p><i>A / an</i> has no plural: in the plural, use the noun alone or <i>some</i>. <i>a book</i> <span class="ar">→</span> <i>books</i>, <i>some books</i>.</p>
+
+<h3>A or AN — the sound decides</h3>
+<p class="cond">A — before a consonant sound</p>
+<ul class="ex">
+<li><span class="r1">a</span> boy, <span class="r1">a</span> bakery, <span class="r1">a</span> car</li>
+</ul>
+<p class="cond">AN — before a vowel sound</p>
+<ul class="ex">
+<li><span class="r1">an</span> apple, <span class="r1">an</span> engineer, <span class="r1">an</span> idea, <span class="r1">an</span> umbrella, <span class="r1">an</span> uncle</li>
+</ul>
+<p class="cond">Silent H — AN</p>
+<ul class="ex">
+<li><span class="r1">an</span> hour, <span class="r1">an</span> honest man, <span class="r1">an</span> honor, <span class="r1">an</span> heir <span class="pt">= um herdeiro</span></li>
+</ul>
+<p class="cond">Pronounced H — A</p>
+<ul class="ex">
+<li><span class="r1">a</span> house, <span class="r1">a</span> hotel, <span class="r1">a</span> hospital, <span class="r1">a</span> historic day</li>
+</ul>
+<p>In older or formal British English, you still see <i>an hotel</i> and <i>an historic</i>. In American English, <i>a</i>.</p>
+<p class="cond">U and EU sounding /ju/, and ONE sounding /w/ — A</p>
+<ul class="ex">
+<li><span class="r1">a</span> university, <span class="r1">a</span> uniform, <span class="r1">a</span> useful tip, <span class="r1">a</span> unicorn</li>
+<li><span class="r1">a</span> European country</li>
+<li><span class="r1">a</span> one-way ticket, <span class="r1">a</span> once-in-a-lifetime trip</li>
+</ul>
+<p class="cond">Abbreviations — it depends on the name of the first letter</p>
+<ul class="ex">
+<li><span class="r1">an</span> MBA, <span class="r1">an</span> SUV, <span class="r1">an</span> FBI agent, <span class="r1">an</span> X-ray <span class="pt">— M /ɛm/, S /ɛs/, F /ɛf/, X /ɛks/</span></li>
+<li><span class="r1">a</span> UFO, <span class="r1">a</span> US citizen <span class="pt">— U /ju/</span></li>
+<li><span class="r1">a</span> NASA engineer <span class="pt">— read as a word: /ˈnæsə/</span></li>
+</ul>
+<p class="cond">Numbers — by the sound of the number</p>
+<ul class="ex">
+<li><span class="r1">an</span> 8-year-old boy, <span class="r1">an</span> 11-hour flight</li>
+<li><span class="r1">a</span> 10-minute break</li>
+</ul>
+<p class="cond">The article follows the next word, not the noun</p>
+<ul class="ex">
+<li><span class="r1">an</span> old car, <span class="r1">a</span> new idea, <span class="r1">an</span> unusual job</li>
+</ul>
+
+<h3>Pronunciation</h3>
+<p class="cond">A and AN — weak, almost no vowel</p>
+<ul class="ex">
+<li>a /ə/, an /ən/: <i>a cat</i> sounds like "uh-cat"</li>
+</ul>
+<p class="cond">THE — /ðə/ before a consonant, /ði/ before a vowel</p>
+<ul class="ex">
+<li><span class="r2">the</span> book /ðə/, <span class="r2">the</span> apple /ði/, <span class="r2">the</span> hour /ði/</li>
+</ul>
+<p class="cond">Emphatic THE — /ðiː/: "the best", "the real one"</p>
+<ul class="ex">
+<li>This is <span class="r2">THE</span> place to eat in São Paulo. <span class="pt">= o lugar para comer</span></li>
+<li>Wait, you met <span class="r2">THE</span> Anitta? <span class="pt">= o próprio, o famoso</span></li>
+</ul>
+
+<h3>When to use A / AN</h3>
+<p class="cond">First mention, or any one</p>
+<ul class="ex">
+<li>I bought <span class="r1">a</span> book yesterday.</li>
+<li>Can you lend me <span class="r1">a</span> pen? <span class="pt">— any pen</span></li>
+</ul>
+<p class="cond">Jobs, religion, nationality and classification — Portuguese uses no article</p>
+<ul class="ex">
+<li>She is <span class="r1">a</span> doctor. <span class="pt">= Ela é médica.</span></li>
+<li>My brother is <span class="r1">an</span> engineer.</li>
+<li>He's <span class="r1">a</span> Catholic. I'm <span class="r1">a</span> vegetarian.</li>
+<li>It's <span class="r1">a</span> bird. It's <span class="r1">a</span> good movie.</li>
+</ul>
+<p class="cond">A singular countable noun never stands alone</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> car. <span class="pt">= Tenho carro.</span></li>
+<li>She doesn't have <span class="r1">a</span> job. <span class="pt">= Ela não tem emprego.</span></li>
+<li>I'm looking for <span class="r1">an</span> apartment.</li>
+</ul>
+<p class="cond">"One" as a number — hundred, thousand, dozen, half, couple</p>
+<ul class="ex">
+<li><span class="r1">a</span> hundred people, <span class="r1">a</span> thousand dollars, <span class="r1">a</span> dozen eggs</li>
+<li>half <span class="r1">an</span> hour, <span class="r1">a</span> couple of days</li>
+</ul>
+<p class="cond">Meaning "per"</p>
+<ul class="ex">
+<li>twice <span class="r1">a</span> week <span class="pt">= duas vezes por semana</span></li>
+<li>five dollars <span class="r1">a</span> pound</li>
+<li>sixty miles <span class="r1">an</span> hour</li>
+</ul>
+<p class="cond">Exclamations and intensity — what a, such a, quite a</p>
+<ul class="ex">
+<li>What <span class="r1">a</span> beautiful day! What <span class="r1">an</span> idea!</li>
+<li>It was such <span class="r1">a</span> long trip.</li>
+<li>That's quite <span class="r1">a</span> story. <span class="pt">= uma história e tanto</span></li>
+</ul>
+<p>With uncountables and plurals, <i>what</i> takes no article: <i>What <span class="r3">beautiful weather</span>!</i> <i>What <span class="r3">nice people</span>!</i></p>
+<p class="cond">Minor illnesses and symptoms</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> cold, <span class="r1">a</span> headache, <span class="r1">a</span> fever, <span class="r1">a</span> sore throat.</li>
+<li>I have <span class="r3">flu</span> / <span class="r2">the</span> flu. <span class="pt">— both forms exist</span></li>
+<li>He has <span class="r3">diabetes</span>. <span class="pt">— serious and chronic diseases: no article</span></li>
+</ul>
+<p class="cond">A few, a little, a lot — the article changes the meaning</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> few friends here. <span class="pt">= alguns, o suficiente</span></li>
+<li>I have <span class="r3">few</span> friends here. <span class="pt">= poucos, quase nenhum</span></li>
+</ul>
+<p class="cond">A × ONE — ONE when the number matters</p>
+<ul class="ex">
+<li>I have <span class="r1">a</span> brother. <span class="pt">— I have a brother</span></li>
+<li>I have only <b>one</b> brother, not two. <span class="pt">— just one</span></li>
+</ul>
+
+<h3>When to use THE</h3>
+<p class="cond">Both sides know which one, including the second mention</p>
+<ul class="ex">
+<li>I bought <span class="r1">a</span> book. <span class="r2">The</span> book is about Ancient Rome.</li>
+<li>Can you close <span class="r2">the</span> door? <span class="pt">— the door of this room</span></li>
+<li><span class="r2">The</span> coffee at this bakery is great. <span class="pt">— not coffee in general</span></li>
+</ul>
+<p class="cond">Things that are unique</p>
+<ul class="ex">
+<li><span class="r2">the</span> sun, <span class="r2">the</span> moon, <span class="r2">the</span> sky, <span class="r2">the</span> world, <span class="r2">the</span> internet, <span class="r2">the</span> environment</li>
+</ul>
+<p class="cond">Superlatives, ordinals, same, only, next and last in a series</p>
+<ul class="ex">
+<li><span class="r2">the</span> best, <span class="r2">the</span> first, <span class="r2">the</span> last, <span class="r2">the</span> same, <span class="r2">the</span> only one</li>
+<li>Get off at <span class="r2">the</span> next stop.</li>
+</ul>
+<p class="cond">Limited by OF, a clause or a phrase</p>
+<ul class="ex">
+<li><span class="r3">History</span> is fascinating. <span class="ar">→</span> <span class="r2">The</span> history of Brazil is fascinating.</li>
+<li><span class="r3">Life</span> is short. <span class="ar">→</span> <span class="r2">The</span> life of a nurse is hard.</li>
+<li><span class="r2">The</span> people I met in Recife were friendly.</li>
+</ul>
+<p class="cond">Musical instruments</p>
+<ul class="ex">
+<li>I play <span class="r2">the</span> piano. <span class="pt">— in American English, also <i>I play piano</i></span></li>
+</ul>
+<p class="cond">The + adjective — a group of people, with a plural verb</p>
+<ul class="ex">
+<li><span class="r2">the</span> rich, <span class="r2">the</span> poor, <span class="r2">the</span> young, <span class="r2">the</span> elderly, <span class="r2">the</span> unemployed</li>
+<li><span class="r2">The</span> elderly need more care. <span class="pt">— <s>the elderlies</s></span></li>
+</ul>
+<p class="cond">The + nationality ending in -⁠SH, -⁠CH, -⁠ESE — the people</p>
+<ul class="ex">
+<li><span class="r2">the</span> British, <span class="r2">the</span> French, <span class="r2">the</span> Japanese, <span class="r2">the</span> Chinese</li>
+</ul>
+<p class="cond">Families — the + last name in the plural</p>
+<ul class="ex">
+<li><span class="r2">the</span> Smiths, <span class="r2">the</span> Oliveiras <span class="pt">= a família Smith, os Oliveira</span></li>
+</ul>
+<p class="cond">Parts of the day</p>
+<ul class="ex">
+<li>in <span class="r2">the</span> morning, in <span class="r2">the</span> afternoon, in <span class="r2">the</span> evening</li>
+<li>at <span class="r3">night</span>, at <span class="r3">noon</span>, at <span class="r3">midnight</span> <span class="pt">— no article</span></li>
+</ul>
+<p class="cond">Decades and centuries</p>
+<ul class="ex">
+<li>in <span class="r2">the</span> 1990s, in <span class="r2">the</span> 19th century</li>
+</ul>
+<p class="cond">Radio, movies, theater — but not TV</p>
+<ul class="ex">
+<li>I heard it on <span class="r2">the</span> radio. Let's go to <span class="r2">the</span> movies.</li>
+<li>I watched it on <span class="r3">TV</span>. <span class="pt">— <s>on the TV</s>, meaning the programs</span></li>
+</ul>
+<p>For the device, use the article: <i>Turn off the TV.</i></p>
+<p class="cond">A whole species or an invention — formal style</p>
+<ul class="ex">
+<li><span class="r2">The</span> tiger is an endangered species.</li>
+<li>Who invented <span class="r2">the</span> telephone?</li>
+</ul>
+<p>In speech, to generalize, the plural with no article is preferred: <i><span class="r3">Tigers</span> are endangered.</i></p>
+<p class="cond">Institutions and groups</p>
+<ul class="ex">
+<li><span class="r2">the</span> police, <span class="r2">the</span> army, <span class="r2">the</span> government, <span class="r2">the</span> public</li>
+</ul>
+
+<h3>Place names</h3>
+<p class="cond">With THE</p>
+<table>
+<tr><th>Type</th><th>Examples</th></tr>
+<tr><td>Oceans and seas</td><td><span class="r2">the</span> Atlantic<br><span class="r2">the</span> Mediterranean</td></tr>
+<tr><td>Rivers and canals</td><td><span class="r2">the</span> Amazon<br><span class="r2">the</span> Panama Canal</td></tr>
+<tr><td>Mountain ranges</td><td><span class="r2">the</span> Andes<br><span class="r2">the</span> Alps</td></tr>
+<tr><td>Deserts</td><td><span class="r2">the</span> Sahara<br><span class="r2">the</span> Atacama</td></tr>
+<tr><td>Groups of islands</td><td><span class="r2">the</span> Bahamas<br><span class="r2">the</span> Canary Islands</td></tr>
+<tr><td>Countries with a plural, States, Kingdom, Republic</td><td><span class="r2">the</span> United States<br><span class="r2">the</span> UK<br><span class="r2">the</span> Netherlands<br><span class="r2">the</span> Philippines<br><span class="r2">the</span> Czech Republic</td></tr>
+<tr><td>Names with OF</td><td><span class="r2">the</span> University of São Paulo<br><span class="r2">the</span> Gulf of Mexico</td></tr>
+<tr><td>Museums, hotels, theaters, movie theaters</td><td><span class="r2">the</span> Louvre<br><span class="r2">the</span> Ritz<br><span class="r2">the</span> Municipal Theater</td></tr>
+<tr><td>Newspapers and ships</td><td><span class="r2">the</span> New York Times<br><span class="r2">the</span> Titanic</td></tr>
+<tr><td>Some famous monuments and buildings</td><td><span class="r2">the</span> Eiffel Tower<br><span class="r2">the</span> White House<br><span class="r2">the</span> Golden Gate Bridge</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r2">The</span> Amazon carries more water than any other river in the world.</li>
+</ul>
+<p class="cond">No article</p>
+<table>
+<tr><th>Type</th><th>Examples</th></tr>
+<tr><td>Continents, countries, states, cities</td><td><span class="r3">South America</span><br><span class="r3">Brazil</span><br><span class="r3">Bahia</span><br><span class="r3">Rio</span></td></tr>
+<tr><td>Streets, avenues, squares, parks</td><td><span class="r3">Oxford Street</span><br><span class="r3">Paulista Avenue</span><br><span class="r3">Central Park</span></td></tr>
+<tr><td>Single mountains and lakes</td><td><span class="r3">Mount Everest</span><br><span class="r3">Lake Titicaca</span></td></tr>
+<tr><td>Single islands</td><td><span class="r3">Sicily</span><br><span class="r3">Marajó Island</span></td></tr>
+<tr><td>Name + University, Airport, Station</td><td><span class="r3">Harvard University</span><br><span class="r3">Guarulhos Airport</span></td></tr>
+</table>
+<p>Compare: <span class="r2">the</span> Andes (the whole range) × <span class="r3">Mount Aconcagua</span> (one mountain); <span class="r2">the</span> University of Oxford × <span class="r3">Oxford University</span>.</p>
+<ol class="exc">
+<li><span class="tag">Exception</span> Some places take THE by tradition: <span class="r2">the</span> Hague, <span class="r2">the</span> Vatican, <span class="r2">the</span> Bronx.</li>
+</ol>
+
+<h3>When not to use an article</h3>
+<p class="cond">Names of people — informal Portuguese uses one, English doesn't</p>
+<ul class="ex">
+<li>I called <span class="r3">Pedro</span>. <span class="pt">= Chamei o Pedro.</span></li>
+</ul>
+<p class="cond">Possessives and demonstratives — they take the article's place</p>
+<ul class="ex">
+<li>My boss is here. <span class="pt">= O meu chefe está aqui. — <s>the my boss</s></span></li>
+<li>This car is mine. <span class="pt">— <s>this the car</s></span></li>
+</ul>
+<p class="cond">Plurals and uncountables in general</p>
+<ul class="ex">
+<li><span class="r3">Dogs</span> are loyal. <span class="r3">Life</span> is short.</li>
+<li>I love <span class="r3">music</span>. <span class="pt">= Amo música. / Amo a música.</span></li>
+<li><span class="r3">Most people</span> like pizza. <span class="pt">= A maioria das pessoas. — <s>the most people</s></span></li>
+</ul>
+<p class="cond">Languages, school subjects, sports and games</p>
+<ul class="ex">
+<li>I speak <span class="r3">English</span>. <span class="pt">— <s>the English</s>, which would mean "the English people"</span></li>
+<li>She studies <span class="r3">chemistry</span>. We play <span class="r3">soccer</span> and <span class="r3">chess</span>.</li>
+</ul>
+<p>With the word <i>language</i>, use the article: <i>the English language</i>.</p>
+<p class="cond">Meals</p>
+<ul class="ex">
+<li>We have <span class="r3">breakfast</span> at seven. What's for <span class="r3">dinner</span>?</li>
+<li><span class="r2">The</span> dinner was great. <span class="pt">— a specific dinner</span></li>
+<li>I had <span class="r1">a</span> big lunch. <span class="pt">— with an adjective</span></li>
+</ul>
+<p class="cond">Days, months, holidays and years</p>
+<ul class="ex">
+<li>on <span class="r3">Monday</span>, in <span class="r3">July</span>, at <span class="r3">Christmas</span>, in <span class="r3">2025</span></li>
+<li>in <span class="r3">summer</span> / in <span class="r2">the</span> summer <span class="pt">— both forms</span></li>
+</ul>
+<p class="cond">Next, last and this with time — no article</p>
+<ul class="ex">
+<li><span class="r3">next</span> Saturday <span class="pt">= no próximo sábado</span></li>
+<li><span class="r3">last</span> year <span class="pt">= no ano passado</span></li>
+<li><span class="r3">this</span> week, <span class="r3">every</span> day</li>
+</ul>
+<p class="cond">Places for their purpose — school, work, church, bed</p>
+<ul class="ex">
+<li>go to <span class="r3">school</span>, go to <span class="r3">work</span>, go to <span class="r3">church</span>, go to <span class="r3">bed</span>, go to <span class="r3">class</span></li>
+<li>be in <span class="r3">prison</span> / in <span class="r3">jail</span>, be at <span class="r3">sea</span> <span class="pt">— sailing</span></li>
+<li>go to <span class="r3">college</span> <span class="pt">= fazer faculdade — British: go to university</span></li>
+</ul>
+<p class="cond">Compare — with THE, the building or the place</p>
+<ul class="ex">
+<li>We go to <span class="r3">church</span> on Sundays. <span class="pt">— to Mass</span></li>
+<li><span class="r2">The</span> church on our street is from 1880. <span class="pt">— the building</span></li>
+<li>My mother went to <span class="r2">the</span> school to talk to the teacher. <span class="pt">— she isn't a student</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>hospital</b>: in American English, it takes the article — <i>She is in <span class="r2">the</span> hospital.</i> In British English, it doesn't — <i>She is in <span class="r3">hospital</span>.</i></li>
+<li><span class="tag">Exception</span> <b>home</b> takes no article and no <i>to</i>: <i>I'm going <span class="r3">home</span>.</i> <i>I'm at <span class="r3">home</span>.</i> <span class="pt">— <s>to home</s>, <s>at the home</s></span></li>
+</ol>
+<p class="cond">Transportation with BY</p>
+<ul class="ex">
+<li>by <span class="r3">car</span>, by <span class="r3">bus</span>, by <span class="r3">plane</span>, on <span class="r3">foot</span></li>
+<li>I came in <span class="r2">the</span> car. <span class="pt">— with the article, without <i>by</i></span></li>
+</ul>
+<p class="cond">Noun + number</p>
+<ul class="ex">
+<li><span class="r3">Gate</span> 5, <span class="r3">Room</span> 102, <span class="r3">page</span> 10, <span class="r3">Chapter</span> 3, <span class="r3">Line</span> 4</li>
+</ul>
+<p class="cond">Title + name</p>
+<ul class="ex">
+<li><span class="r3">Doctor</span> Silva, <span class="r3">Queen</span> Victoria, <span class="r3">President</span> Lincoln</li>
+<li><span class="r2">the</span> doctor, <span class="r2">the</span> queen <span class="pt">— without the name, with the article</span></li>
+</ul>
+<p class="cond">Fixed pairs</p>
+<ul class="ex">
+<li>day after day, arm in arm, from door to door, husband and wife, side by side</li>
+</ul>
+<p class="cond">Headlines, signs, notes and recipes</p>
+<ul class="ex">
+<li>Man bites dog. <span class="pt">— headline</span></li>
+<li>Keep door closed. <span class="pt">— sign</span></li>
+<li>Add sugar and stir. <span class="pt">— recipe</span></li>
+</ul>
+
+<h3>Body parts and personal items</h3>
+<p class="cond">English uses a possessive where Portuguese uses an article</p>
+<ul class="ex">
+<li>He broke his arm. <span class="pt">= Ele quebrou o braço. — <s>He broke the arm.</s></span></li>
+<li>I washed my hair. <span class="pt">= Lavei o cabelo.</span></li>
+<li>Put on your coat. <span class="pt">= Põe o casaco.</span></li>
+</ul>
+<p class="cond">After a preposition, for physical contact — THE</p>
+<ul class="ex">
+<li>The ball hit him on <span class="r2">the</span> head.</li>
+<li>She took me by <span class="r2">the</span> hand.</li>
+</ul>
+
+<h3>Preposition + article</h3>
+<p>Portuguese joins the preposition and the article into one word. English keeps them apart.</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>no, na</td><td>in <span class="r2">the</span>, on <span class="r2">the</span>, at <span class="r2">the</span></td></tr>
+<tr><td>do, da</td><td>of <span class="r2">the</span>, from <span class="r2">the</span></td></tr>
+<tr><td>ao, à</td><td>to <span class="r2">the</span></td></tr>
+<tr><td>pelo, pela</td><td>by <span class="r2">the</span>, through <span class="r2">the</span></td></tr>
+<tr><td>num, numa</td><td>in <span class="r1">a</span>, on <span class="r1">a</span></td></tr>
+<tr><td>dum, duma</td><td>of <span class="r1">a</span>, from <span class="r1">a</span></td></tr>
+</table>
+<ul class="ex">
+<li>The book is on <span class="r2">the</span> table.</li>
+<li>the best in <span class="r2">the</span> world <span class="pt">= o melhor do mundo</span></li>
+</ul>
+
+<h3>Everyday speech</h3>
+<p>These forms show up in text messages, captions and social media. Understand them, but use the article in formal writing.</p>
+<p class="cond">Articles dropped in messages</p>
+<ul class="ex">
+<li>Going to gym. <span class="pt">— standard: I'm going to the gym.</span></li>
+<li>At airport, call you later. <span class="pt">— standard: I'm at the airport.</span></li>
+<li>Got new phone! <span class="pt">— standard: I got a new phone!</span></li>
+</ul>
+<p class="cond">Emphatic THE to praise</p>
+<ul class="ex">
+<li>She's <span class="r2">THE</span> best. He's <span class="r2">THE</span> man! <span class="pt">— o cara</span></li>
+</ul>
+<p class="cond">Social networks and apps — no article</p>
+<ul class="ex">
+<li>I saw it on <span class="r3">Instagram</span>. Send it on <span class="r3">WhatsApp</span>.</li>
+<li>I read it on <span class="r2">the</span> internet. <span class="pt">— but the internet takes the article</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>An idea in general takes no THE, even when Portuguese uses one.</b><br>✓ I love music.<br>✓ Coffee is popular in Brazil.<br><span class="no">✗ <s>I love the music.</s> — in the general sense</span><br><span class="no">✗ <s>The coffee is popular in Brazil.</s></span></li>
+<li><b>A person's name takes no article.</b><br>✓ I talked to Ana yesterday.<br><span class="no">✗ <s>I talked to the Ana yesterday.</s></span></li>
+<li><b>A possessive takes no article.</b><br>✓ My car is old.<br><span class="no">✗ <s>The my car is old.</s></span></li>
+<li><b>Jobs take A / AN.</b><br>✓ My brother is an engineer.<br><span class="no">✗ <s>My brother is engineer.</s></span></li>
+<li><b>A singular countable noun needs an article.</b><br>✓ I have a car.<br><span class="no">✗ <s>I have car.</s></span></li>
+<li><b>A / AN doesn't go with uncountables or plurals.</b><br>✓ I need some advice.<br>✓ They are doctors.<br><span class="no">✗ <s>an advice</s></span><br><span class="no">✗ <s>a doctors</s></span></li>
+<li><b>A or AN by sound, not by letter.</b><br>✓ a university<br>✓ an hour<br><span class="no">✗ <s>an university</s></span><br><span class="no">✗ <s>a hour</s></span></li>
+<li><b>Body parts take a possessive.</b><br>✓ I hurt my leg.<br><span class="no">✗ <s>I hurt the leg.</s></span></li>
+<li><b>Next and last take no article.</b><br>✓ See you next week.<br><span class="no">✗ <s>See you the next week.</s></span></li>
+<li><b>"A maioria" = most, without THE.</b><br>✓ Most Brazilians love soccer.<br><span class="no">✗ <s>The most Brazilians love soccer.</s></span></li>
+<li><b>Home takes no article and no TO.</b><br>✓ I'm going home.<br><span class="no">✗ <s>I'm going to the home.</s></span></li>
+<li><b>Languages take no article.</b><br>✓ She speaks Spanish.<br><span class="no">✗ <s>She speaks the Spanish.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
