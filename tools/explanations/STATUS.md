@@ -88,7 +88,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 5 | `articles` — Articles | A1 | feito (c7d8b50) | feito |
 | 6 | `pronouns` — Personal Pronouns and Possessives | A1 | feito (15b57b7) | feito |
 | 7 | `possessive-s` — Possessive 's | A1 | feito (cb07bae) | feito |
-| 8 | `demonstratives` — This, That, These, Those | A1 | em andamento (2026-12-22 06:04 UTC) | — |
+| 8 | `demonstratives` — This, That, These, Those | A1 | feito (5353071) | feito |
 | 11 | `question-words` — Question Words | A1 | — | — |
 | 12 | `to-be` — The Verb To Be | A1 | — | — |
 | 13 | `to-be-past` — To Be in the Past | A1 | — | — |
