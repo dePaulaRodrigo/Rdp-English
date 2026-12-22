@@ -84,11 +84,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 62 | `first-conditional` — Zero and First Conditional | A2 | feito (0049bc6) | feito |
 | 2 | `capital-letters` — Capital Letters | A1 | feito (d3be421) | feito |
 | 3 | `numbers` — Numbers | A1 | feito (6840890) | feito |
-| 4 | `nouns` — Nouns | A1 | — | — |
-| 5 | `articles` — Articles | A1 | — | — |
-| 6 | `pronouns` — Personal Pronouns and Possessives | A1 | — | — |
-| 7 | `possessive-s` — Possessive 's | A1 | — | — |
-| 8 | `demonstratives` — This, That, These, Those | A1 | — | — |
+| 4 | `nouns` — Nouns | A1 | em andamento (2026-12-22 06:04 UTC) | — |
+| 5 | `articles` — Articles | A1 | em andamento (2026-12-22 06:04 UTC) | — |
+| 6 | `pronouns` — Personal Pronouns and Possessives | A1 | em andamento (2026-12-22 06:04 UTC) | — |
+| 7 | `possessive-s` — Possessive 's | A1 | em andamento (2026-12-22 06:04 UTC) | — |
+| 8 | `demonstratives` — This, That, These, Those | A1 | em andamento (2026-12-22 06:04 UTC) | — |
 | 11 | `question-words` — Question Words | A1 | — | — |
 | 12 | `to-be` — The Verb To Be | A1 | — | — |
 | 13 | `to-be-past` — To Be in the Past | A1 | — | — |
