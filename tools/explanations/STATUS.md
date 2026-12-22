@@ -96,7 +96,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 16 | `present-simple` — Present Simple | A1 | feito (a32ba1e) | feito |
 | 16A | `imperatives` — Imperative and Let's | A1 | feito (ff21a62) | feito |
 | 17 | `present-continuous` — Present Continuous | A1 | feito (9a838f7) | feito |
-| 31 | `can` — Can | A1 | em andamento (2026-12-22 08:03 UTC) | — |
+| 31 | `can` — Can | A1 | feito (ade4d4a) | feito |
 | 37 | `adjectives` — Adjectives | A1 | em andamento (2026-12-22 08:03 UTC) | — |
 | 46 | `many-much` — Many, Much, A Lot Of | A1 | em andamento (2026-12-22 08:03 UTC) | — |
 | 50 | `in-on-at-time` — In, On, At (Time) | A1 | em andamento (2026-12-22 08:03 UTC) | — |
