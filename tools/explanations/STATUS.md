@@ -83,7 +83,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 56 | `get` — The Many Meanings of GET | A2 | feito (e5e448d) | feito |
 | 62 | `first-conditional` — Zero and First Conditional | A2 | feito (0049bc6) | feito |
 | 2 | `capital-letters` — Capital Letters | A1 | feito (d3be421) | feito |
-| 3 | `numbers` — Numbers | A1 | em andamento (2026-12-22 05:04 UTC) | — |
+| 3 | `numbers` — Numbers | A1 | feito (6840890) | feito |
 | 4 | `nouns` — Nouns | A1 | — | — |
 | 5 | `articles` — Articles | A1 | — | — |
 | 6 | `pronouns` — Personal Pronouns and Possessives | A1 | — | — |
