@@ -5,99 +5,469 @@ addLesson({
   tags:["there is","there are","there was","there were","there be vs have","home","neighborhood","city"],
   explanation:{
 pt:`
-    <h2>There Be</h2>
-    <p>O There Be diz que algo <b>existe</b>: é o "tem" e o "há" do português.</p>
-    <ul>
-      <li><b>there is</b> (there's) — singular e incontáveis: There is a bakery on my street.<br>There is a lot of traffic.</li>
-      <li><b>there are</b> — plural: There are two bathrooms in my apartment.</li>
-    </ul>
-    <p class="note">O erro mais comum do brasileiro é traduzir "tem" por <i>have</i>: "Tem uma bagunça aqui." → <b>There is</b> a mess here. (<s>Have a mess</s>)</p>
-    <h3>There be × have</h3>
-    <ul>
-      <li><b>there is / there are</b> — algo existe em um lugar: There's a book on the table.</li>
-      <li><b>have / has</b> — alguém possui algo: She has a new phone.</li>
-      <li>Quando o "dono" é um lugar, as duas servem: There are many museums in São Paulo. = São Paulo has many museums.</li>
-    </ul>
-    <h3>There is × is</h3>
-    <ul>
-      <li><b>There's</b> a key on the table. — uma chave qualquer, nova na conversa</li>
-      <li><b>The key is</b> on the table. — a chave que os dois conhecem</li>
-    </ul>
-    <h3>Negativa, pergunta e resposta curta</h3>
-    <ul>
-      <li>There <b>isn't</b> any milk. = There's <b>no</b> milk.<br>There <b>aren't</b> any eggs.</li>
-      <li><b>Is there</b> a pharmacy near here? — Yes, there is. / No, there isn't. (<s>Yes, there's.</s>)</li>
-      <li>How many students <b>are there</b> in your class?</li>
-    </ul>
-    <p>Cuidado com <i>a lot of people</i>: o verbo concorda com o que existe. <b>There are</b> a lot of people here.</p>
-    <h3>Outros tempos</h3>
-    <table>
-      <tr><th>Tempo</th><th>Singular</th><th>Plural</th></tr>
-      <tr><td>Passado</td><td>there was</td><td>there were</td></tr>
-      <tr><td>Futuro</td><td>there will be</td><td>there will be</td></tr>
-      <tr><td>Going to</td><td>there is going to be</td><td>there are going to be</td></tr>
-      <tr><td>Present Perfect</td><td>there has been</td><td>there have been</td></tr>
-      <tr><td>Modais</td><td colspan="2">there must be<br>there might be<br>there can't be</td></tr>
-    </table>
-    <ul>
-      <li>There are 26 states and one federal district in Brazil.</li>
-      <li>In 1850, there were no cars in the streets of São Paulo.</li>
-      <li>There must be a mistake. — Deve haver algum engano.</li>
-    </ul>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Não existe THERE HAVE nem THERE HAS</b> no sentido de "tem": <b>There are</b> two banks on this street. (<s>There have two banks</s>) <i>There has been</i> e <i>there have been</i> existem, mas são o Present Perfect: There <b>has been</b> an accident.</li>
-      <li><b>"Tem que" não é There Be</b>, é obrigação: "Tem que pagar na entrada." → <b>You have to</b> pay at the entrance. (<s>There is to pay</s>)</li>
-      <li><b>O verbo concorda com o que existe</b>, não com o lugar: In my building, <b>there are</b> two elevators. (<s>there is two elevators</s>)</li>
-      <li><b>Quando a coisa já é conhecida, use IT</b>, não THERE: "Where's the bank?" — "<b>It's</b> on Main Street." (<s>There's on Main Street</s>)</li>
-    </ul>`,
+<div class="kit">
+<h2>There Be</h2>
+<p class="gist">Para dizer que algo existe ou está em algum lugar: o "tem", o "há" e o "existe" do português.<br>O verbo concorda com o que existe, que vem depois dele.</p>
+<div class="legend"><span class="r1">there</span><span class="r2">to be</span><span class="r3">o que existe</span></div>
+<div class="formula"><span class="r1">there</span><i>+</i><span class="r2">is / are</span><i>+</i><span class="r3">o que existe</span><i>+</i><span>lugar ou tempo</span></div>
+
+<p class="cond">There is — singular e incontáveis</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a bakery</span> on my street. <span class="pt">= Tem uma padaria na minha rua.</span></li>
+<li><span class="r1">There</span> <span class="r2">is</span> <span class="r3">a lot of traffic</span> today. <span class="pt">— incontável</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">some water</span> in the fridge.</li>
+</ul>
+<p class="cond">There are — plural</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">two bathrooms</span> in my apartment.</li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">26 states and one federal district</span> in Brazil.</li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">206 bones</span> in the adult human body.</li>
+</ul>
+<p>O <i>there</i> aqui não significa "lá": é só a peça que ocupa o lugar do sujeito. Ele soa fraco, /ðər/.</p>
+
+<h3>"Tem" não é have</h3>
+<p>O erro mais comum do brasileiro é traduzir o "tem" de existência por <i>have</i>.</p>
+<ul class="ex">
+<li>Tem uma bagunça aqui. <span class="ar">→</span> <span class="r1">There</span><span class="r2">'s</span> <span class="r3">a mess</span> here. <span class="pt">— <s>Have a mess here.</s></span></li>
+<li>Tem um mercado aqui perto? <span class="ar">→</span> <span class="r2">Is</span> <span class="r1">there</span> <span class="r3">a supermarket</span> near here?</li>
+<li>Não tem leite. <span class="ar">→</span> <span class="r1">There</span> <span class="r2">isn't</span> <span class="r3">any milk</span>. = <span class="r1">There</span><span class="r2">'s</span> <span class="r3">no milk</span>.</li>
+</ul>
+<p class="cond">There be — algo existe num lugar. Have — alguém possui algo</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a book</span> on the table.</li>
+<li>She has a new phone.</li>
+<li>My parents have a house near the beach.</li>
+</ul>
+<p class="cond">Quando o "dono" é um lugar, os dois servem</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">many museums</span> in São Paulo. = São Paulo has many museums.</li>
+<li>My building has a pool. = <span class="r1">There</span><span class="r2">'s</span> <span class="r3">a pool</span> in my building.</li>
+</ul>
+
+<h3>Contrações</h3>
+<ul class="ex">
+<li>there is <span class="ar">→</span> <span class="r1">there</span><span class="r2">'s</span></li>
+<li>there is not <span class="ar">→</span> <span class="r1">there</span> <span class="r2">isn't</span> = <span class="r1">there</span><span class="r2">'s</span> not</li>
+<li>there are not <span class="ar">→</span> <span class="r1">there</span> <span class="r2">aren't</span></li>
+<li>there will <span class="ar">→</span> <span class="r1">there</span>'ll; there would <span class="ar">→</span> <span class="r1">there</span>'d</li>
+</ul>
+<p><i>There are</i> soa quase como "there're" na fala, mas essa contração é rara na escrita. Na resposta curta, sem contração: <i>Yes, there is.</i> <span class="pt">— <s>Yes, there's.</s></span></p>
+
+<h3>Negativa</h3>
+<p class="cond">There isn't, there aren't — em geral com any</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">isn't</span> <span class="r3">any milk</span>.</li>
+<li><span class="r1">There</span> <span class="r2">aren't</span> <span class="r3">any eggs</span>.</li>
+<li><span class="r1">There</span> <span class="r2">isn't</span> <span class="r3">much difference</span>. <span class="r1">There</span> <span class="r2">aren't</span> <span class="r3">many differences</span>.</li>
+</ul>
+<p class="cond">There's no, there are no — mais enfático</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">no milk</span>. <span class="pt">— <s>There isn't no milk.</s></span></li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">no tickets</span> left. <span class="pt">= Não sobrou nenhum ingresso.</span></li>
+</ul>
+<p class="cond">Nothing, nobody, nowhere</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">nothing</span> to eat. <span class="pt">= Não tem nada para comer.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">nobody</span> at home.</li>
+</ul>
+<p>Some, any e no estão na lição Few, Little, Some, Any, No (A2).</p>
+
+<h3>Pergunta</h3>
+<div class="formula"><span class="r2">is / are</span><i>+</i><span class="r1">there</span><i>+</i><span class="r3">o que existe</span><i>?</i></div>
+<p class="cond">Sim ou não — com resposta curta</p>
+<ul class="ex">
+<li><span class="r2">Is</span> <span class="r1">there</span> <span class="r3">a pharmacy</span> near here?<ul class="ex"><li>Yes, there is.</li><li>No, there isn't.</li></ul></li>
+<li><span class="r2">Are</span> <span class="r1">there</span> <span class="r3">any eggs</span>?<ul class="ex"><li>Yes, there are.</li><li>No, there aren't.</li></ul></li>
+</ul>
+<p class="cond">How many…? How much…?</p>
+<ul class="ex">
+<li>How many <span class="r3">students</span> <span class="r2">are</span> <span class="r1">there</span> in your class? — <span class="r1">There</span> <span class="r2">are</span> 12.</li>
+<li>How much <span class="r3">sugar</span> <span class="r2">is</span> <span class="r1">there</span>?</li>
+</ul>
+<p class="cond">What, who, where com there be</p>
+<ul class="ex">
+<li>What <span class="r2">is</span> <span class="r1">there</span> to do in Ouro Preto? <span class="pt">= O que tem para fazer em Ouro Preto?</span></li>
+<li><span class="r2">Is</span> <span class="r1">there</span> <span class="r3">anything</span> I can do? <span class="pt">= Posso ajudar em alguma coisa?</span></li>
+</ul>
+
+<h3>A concordância</h3>
+<p class="cond">O verbo concorda com o que existe, não com o lugar</p>
+<ul class="ex">
+<li>In my building, <span class="r1">there</span> <span class="r2">are</span> <span class="r3">two elevators</span>. <span class="pt">— <s>there is two elevators</s></span></li>
+</ul>
+<p class="cond">A lot of + plural — are</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">a lot of people</span> at the party. <span class="pt">— <s>There is a lot of people.</s> People é plural.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a lot of noise</span>. <span class="pt">— incontável</span></li>
+</ul>
+<p class="cond">Numa lista, o verbo concorda com o primeiro item</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">is</span> <span class="r3">a sofa</span> and two chairs in the room.</li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">two chairs</span> and a sofa in the room.</li>
+</ul>
+<p class="cond">Números e quantidades de dinheiro, tempo e distância como um todo</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">twenty dollars</span> in my wallet. <span class="pt">— a quantia como um todo; <i>there are</i> também se ouve</span></li>
+</ul>
+
+<h3>There is × it is × the… is</h3>
+<p class="cond">There is apresenta algo novo na conversa</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a key</span> on the table. <span class="pt">— uma chave qualquer</span></li>
+</ul>
+<p class="cond">Para algo já conhecido, use o próprio substantivo ou it</p>
+<ul class="ex">
+<li>The key is on the table. <span class="pt">— a chave que os dois conhecem; <s>There is the key on the table.</s></span></li>
+<li>Where's the bank? — It's on Main Street. <span class="pt">— <s>There's on Main Street.</s></span></li>
+</ul>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a new restaurant</span> downtown. It's Japanese, and it's very good.</li>
+</ul>
+<p class="cond">Tempo, horas e distância são com it</p>
+<ul class="ex">
+<li>It's cold. It's late. It's two kilometers from here. <span class="pt">— <s>There is cold.</s></span></li>
+</ul>
+
+<h3>There be em outros tempos</h3>
+<table>
+<tr><th>Tempo</th><th>Singular</th><th>Plural</th></tr>
+<tr><td>Presente</td><td>there is</td><td>there are</td></tr>
+<tr><td>Passado</td><td>there was</td><td>there were</td></tr>
+<tr><td>Futuro com will</td><td>there will be</td><td>there will be</td></tr>
+<tr><td>Going to</td><td>there is going to be</td><td>there are going to be</td></tr>
+<tr><td>Present perfect</td><td>there has been</td><td>there have been</td></tr>
+<tr><td>Past perfect</td><td>there had been</td><td>there had been</td></tr>
+<tr><td>Hábito no passado</td><td>there used to be</td><td>there used to be</td></tr>
+<tr><td>Hipótese</td><td>there would be</td><td>there would be</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">was</span> <span class="r3">a party</span> yesterday. <span class="pt">= Teve uma festa ontem.</span></li>
+<li>In 1850, <span class="r1">there</span> <span class="r2">were</span> <span class="r3">no cars</span> in the streets of São Paulo; <span class="r1">there</span> <span class="r2">were</span> <span class="r3">horses and carriages</span>.</li>
+<li><span class="r1">There</span> <span class="r2">will be</span> <span class="r3">a meeting</span> on Friday. <span class="pt">= Vai ter uma reunião na sexta.</span></li>
+<li><span class="r1">There</span><span class="r2">'s going to be</span> <span class="r3">a party</span>. <span class="ar">→</span> <span class="r1">There</span><span class="r2">'s gonna be</span> <span class="r3">a party</span>. <span class="pt">— na fala</span></li>
+<li><span class="r1">There</span> <span class="r2">has been</span> <span class="r3">an accident</span>. <span class="pt">= Houve um acidente.</span></li>
+<li><span class="r1">There</span> <span class="r2">used to be</span> <span class="r3">a cinema</span> here. <span class="pt">= Antigamente havia um cinema aqui.</span></li>
+</ul>
+<p class="cond">Perguntas em outros tempos — o primeiro auxiliar vai antes de there</p>
+<ul class="ex">
+<li><span class="r2">Were</span> <span class="r1">there</span> <span class="r3">many people</span> at the beach? — <span class="r1">There</span> <span class="r2">were</span> five.</li>
+<li>Will <span class="r1">there</span> <span class="r2">be</span> <span class="r3">food</span> at the party?</li>
+<li>Has <span class="r1">there</span> <span class="r2">been</span> <span class="r3">any news</span>?</li>
+</ul>
+
+<h3>Com modais e verbos como seem</h3>
+<ul class="ex">
+<li><span class="r1">There</span> must <span class="r2">be</span> <span class="r3">a mistake</span>. <span class="pt">= Deve haver algum engano.</span></li>
+<li><span class="r1">There</span> might <span class="r2">be</span> <span class="r3">a problem</span>. <span class="pt">= Pode ser que haja um problema.</span></li>
+<li><span class="r1">There</span> can't <span class="r2">be</span> <span class="r3">only one answer</span>. <span class="pt">= Não é possível que haja uma resposta só.</span></li>
+<li><span class="r1">There</span> should <span class="r2">be</span> <span class="r3">a law</span> against it. <span class="pt">= Devia haver uma lei contra isso.</span></li>
+<li><span class="r1">There</span> seems to <span class="r2">be</span> <span class="r3">a problem</span> with your card. <span class="pt">= Parece haver um problema…</span></li>
+</ul>
+
+<h3>There is + alguém ou algo + -⁠ING ou particípio</h3>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">someone</span> waiting for you. <span class="pt">= Tem alguém esperando por você.</span></li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">two people</span> missing. <span class="pt">= Faltam duas pessoas.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">something</span> wrong with my phone. <span class="pt">= Meu celular está com algum problema.</span></li>
+</ul>
+
+<h3>Expressões</h3>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td>There's no need to…</td><td>Não precisa…</td></tr>
+<tr><td>There's no point in…</td><td>Não adianta…</td></tr>
+<tr><td>There's no way!</td><td>De jeito nenhum!<br>Não acredito!</td></tr>
+<tr><td>There's no doubt that…</td><td>Não há dúvida de que…</td></tr>
+<tr><td>There's nothing to do.</td><td>Não há nada a fazer.</td></tr>
+<tr><td>There you go.<br>There you are.</td><td>Aqui está.<br>Pronto.</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">no need</span> to shout. <span class="pt">= Não precisa gritar.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">no point</span> in waiting. <span class="pt">— com -⁠ING</span></li>
+</ul>
+
+<h3>O "há" que não é there be</h3>
+<p class="cond">"Há" de tempo é ago, for ou since</p>
+<ul class="ex">
+<li>Há dois anos. <span class="ar">→</span> Two years ago. <span class="pt">— <s>There are two years.</s></span></li>
+<li>Moro aqui há dois anos. <span class="ar">→</span> I've lived here for two years.</li>
+</ul>
+<p>O assunto está na lição For, Since, Ago (A2).</p>
+<p class="cond">"Tem que" é obrigação</p>
+<ul class="ex">
+<li>Tem que pagar na entrada. <span class="ar">→</span> You have to pay at the entrance. <span class="pt">— <s>There is to pay.</s></span></li>
+</ul>
+<p>Para a diferença entre <i>exist</i>, <i>there be</i> e <i>be a thing</i>, veja a lição Exist × There Be × Be a Thing (B1).</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em séries, músicas e redes sociais. São reais, mas informais ou dialetais: entenda, mas não use em textos formais.</p>
+<p class="cond">There's com plural — muito comum na fala</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">two people</span> waiting. <span class="pt">— padrão: There are two people waiting.</span></li>
+</ul>
+<p class="cond">It's no lugar de there's — sul dos EUA e alguns dialetos</p>
+<ul class="ex">
+<li>It's a lot of people here. <span class="pt">— padrão: There are a lot of people here.</span></li>
+</ul>
+<p class="cond">Ain't no</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">ain't</span> <span class="r3">no</span> way. <span class="pt">— padrão: There's no way.</span></li>
+<li>Ain't nobody home. <span class="pt">— padrão: There's nobody home.</span></li>
+</ul>
+<p class="cond">Got no lugar de there be, em perguntas rápidas</p>
+<ul class="ex">
+<li>Got any milk? <span class="pt">— padrão: Is there any milk? Do you have any milk?</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Tem" de existência é there is, não have.</b><br>✓ There's a bank near here.<br><span class="no">✗ <s>Have a bank near here.</s></span></li>
+<li><b>Não existe there have nem there has com o sentido de "tem".</b><br>✓ There are two banks on this street.<br><span class="no">✗ <s>There have two banks on this street.</s></span><br><i>There has been</i> e <i>there have been</i> existem, mas são o present perfect.</li>
+<li><b>O verbo concorda com o que existe.</b><br>✓ There are a lot of people here.<br><span class="no">✗ <s>There is a lot of people here.</s></span></li>
+<li><b>Quando a coisa já é conhecida, use it ou o próprio substantivo.</b><br>✓ Where's the bank? — It's on Main Street.<br><span class="no">✗ <s>There's on Main Street.</s></span></li>
+<li><b>Não se usa there is com the para algo já conhecido.</b><br>✓ The key is on the table.<br><span class="no">✗ <s>There is the key on the table.</s></span></li>
+<li><b>Uma negação só.</b><br>✓ There's no milk.<br>✓ There isn't any milk.<br><span class="no">✗ <s>There isn't no milk.</s></span></li>
+<li><b>Resposta curta sem contração.</b><br>✓ Yes, there is.<br><span class="no">✗ <s>Yes, there's.</s></span></li>
+<li><b>"Tem que" é have to.</b><br>✓ You have to pay at the entrance.<br><span class="no">✗ <s>There is to pay at the entrance.</s></span></li>
+<li><b>"Há dois anos" é two years ago.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>There are two years I moved here.</s></span></li>
+<li><b>"Vai ter" é there will be ou there's going to be.</b><br>✓ There will be a party.<br><span class="no">✗ <s>Will have a party.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>There Be</h2>
-    <p>There Be says that something <b>exists</b>.</p>
-    <ul>
-      <li><b>there is</b> (there's) — singular and uncountable nouns: There is a bakery on my street.<br>There is a lot of traffic.</li>
-      <li><b>there are</b> — plural: There are two bathrooms in my apartment.</li>
-    </ul>
-    <p class="note">The most common mistake for Brazilians is translating "tem" as <i>have</i>: <b>There is</b> a mess here. (<s>Have a mess</s>)</p>
-    <h3>There be × have</h3>
-    <ul>
-      <li><b>there is / there are</b> — something exists in a place: There's a book on the table.</li>
-      <li><b>have / has</b> — someone owns something: She has a new phone.</li>
-      <li>When the "owner" is a place, both work: There are many museums in São Paulo. = São Paulo has many museums.</li>
-    </ul>
-    <h3>There is × is</h3>
-    <ul>
-      <li><b>There's</b> a key on the table. — any key, new in the conversation</li>
-      <li><b>The key is</b> on the table. — the key both people know about</li>
-    </ul>
-    <h3>Negatives, questions and short answers</h3>
-    <ul>
-      <li>There <b>isn't</b> any milk. = There's <b>no</b> milk.<br>There <b>aren't</b> any eggs.</li>
-      <li><b>Is there</b> a pharmacy near here? — Yes, there is. / No, there isn't. (<s>Yes, there's.</s>)</li>
-      <li>How many students <b>are there</b> in your class?</li>
-    </ul>
-    <p>Careful with <i>a lot of people</i>: the verb agrees with what exists. <b>There are</b> a lot of people here.</p>
-    <h3>Other tenses</h3>
-    <table>
-      <tr><th>Tense</th><th>Singular</th><th>Plural</th></tr>
-      <tr><td>Past</td><td>there was</td><td>there were</td></tr>
-      <tr><td>Future</td><td>there will be</td><td>there will be</td></tr>
-      <tr><td>Going to</td><td>there is going to be</td><td>there are going to be</td></tr>
-      <tr><td>Present Perfect</td><td>there has been</td><td>there have been</td></tr>
-      <tr><td>Modals</td><td colspan="2">there must be<br>there might be<br>there can't be</td></tr>
-    </table>
-    <ul>
-      <li>There are 26 states and one federal district in Brazil.</li>
-      <li>In 1850, there were no cars in the streets of São Paulo.</li>
-      <li>There must be a mistake.</li>
-    </ul>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>There is no THERE HAVE or THERE HAS</b> meaning "tem": <b>There are</b> two banks on this street. (<s>There have two banks</s>) <i>There has been</i> and <i>there have been</i> exist, but they are the Present Perfect: There <b>has been</b> an accident.</li>
-      <li><b>"Tem que" is not There Be</b>, it's obligation: <b>You have to</b> pay at the entrance. (<s>There is to pay</s>)</li>
-      <li><b>The verb agrees with what exists</b>, not with the place: In my building, <b>there are</b> two elevators. (<s>there is two elevators</s>)</li>
-      <li><b>When the thing is already known, use IT</b>, not THERE: "Where's the bank?" — "<b>It's</b> on Main Street." (<s>There's on Main Street</s>)</li>
-    </ul>`
+<div class="kit">
+<h2>There Be</h2>
+<p class="gist">To say that something exists or is somewhere: Portuguese "tem", "há" and "existe".<br>The verb agrees with what exists, which comes after it.</p>
+<div class="legend"><span class="r1">there</span><span class="r2">to be</span><span class="r3">what exists</span></div>
+<div class="formula"><span class="r1">there</span><i>+</i><span class="r2">is / are</span><i>+</i><span class="r3">what exists</span><i>+</i><span>place or time</span></div>
+
+<p class="cond">There is — singular and uncountables</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a bakery</span> on my street. <span class="pt">= Tem uma padaria na minha rua.</span></li>
+<li><span class="r1">There</span> <span class="r2">is</span> <span class="r3">a lot of traffic</span> today. <span class="pt">— uncountable</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">some water</span> in the fridge.</li>
+</ul>
+<p class="cond">There are — plural</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">two bathrooms</span> in my apartment.</li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">26 states and one federal district</span> in Brazil.</li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">206 bones</span> in the adult human body.</li>
+</ul>
+<p>The <i>there</i> here doesn't mean "lá": it just fills the subject position. It sounds weak, /ðər/.</p>
+
+<h3>"Tem" is not have</h3>
+<p>Brazilians' most common mistake is translating the "tem" of existence as <i>have</i>.</p>
+<ul class="ex">
+<li>Tem uma bagunça aqui. <span class="ar">→</span> <span class="r1">There</span><span class="r2">'s</span> <span class="r3">a mess</span> here. <span class="pt">— <s>Have a mess here.</s></span></li>
+<li>Tem um mercado aqui perto? <span class="ar">→</span> <span class="r2">Is</span> <span class="r1">there</span> <span class="r3">a supermarket</span> near here?</li>
+<li>Não tem leite. <span class="ar">→</span> <span class="r1">There</span> <span class="r2">isn't</span> <span class="r3">any milk</span>. = <span class="r1">There</span><span class="r2">'s</span> <span class="r3">no milk</span>.</li>
+</ul>
+<p class="cond">There be — something exists in a place. Have — someone owns something</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a book</span> on the table.</li>
+<li>She has a new phone.</li>
+<li>My parents have a house near the beach.</li>
+</ul>
+<p class="cond">When the "owner" is a place, both work</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">many museums</span> in São Paulo. = São Paulo has many museums.</li>
+<li>My building has a pool. = <span class="r1">There</span><span class="r2">'s</span> <span class="r3">a pool</span> in my building.</li>
+</ul>
+
+<h3>Contractions</h3>
+<ul class="ex">
+<li>there is <span class="ar">→</span> <span class="r1">there</span><span class="r2">'s</span></li>
+<li>there is not <span class="ar">→</span> <span class="r1">there</span> <span class="r2">isn't</span> = <span class="r1">there</span><span class="r2">'s</span> not</li>
+<li>there are not <span class="ar">→</span> <span class="r1">there</span> <span class="r2">aren't</span></li>
+<li>there will <span class="ar">→</span> <span class="r1">there</span>'ll; there would <span class="ar">→</span> <span class="r1">there</span>'d</li>
+</ul>
+<p><i>There are</i> sounds almost like "there're" in speech, but that contraction is rare in writing. In short answers, no contraction: <i>Yes, there is.</i> <span class="pt">— <s>Yes, there's.</s></span></p>
+
+<h3>Negative</h3>
+<p class="cond">There isn't, there aren't — usually with any</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">isn't</span> <span class="r3">any milk</span>.</li>
+<li><span class="r1">There</span> <span class="r2">aren't</span> <span class="r3">any eggs</span>.</li>
+<li><span class="r1">There</span> <span class="r2">isn't</span> <span class="r3">much difference</span>. <span class="r1">There</span> <span class="r2">aren't</span> <span class="r3">many differences</span>.</li>
+</ul>
+<p class="cond">There's no, there are no — more emphatic</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">no milk</span>. <span class="pt">— <s>There isn't no milk.</s></span></li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">no tickets</span> left. <span class="pt">= Não sobrou nenhum ingresso.</span></li>
+</ul>
+<p class="cond">Nothing, nobody, nowhere</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">nothing</span> to eat. <span class="pt">= Não tem nada para comer.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">nobody</span> at home.</li>
+</ul>
+<p>Some, any and no are in the lesson Few, Little, Some, Any, No (A2).</p>
+
+<h3>Questions</h3>
+<div class="formula"><span class="r2">is / are</span><i>+</i><span class="r1">there</span><i>+</i><span class="r3">what exists</span><i>?</i></div>
+<p class="cond">Yes or no — with a short answer</p>
+<ul class="ex">
+<li><span class="r2">Is</span> <span class="r1">there</span> <span class="r3">a pharmacy</span> near here?<ul class="ex"><li>Yes, there is.</li><li>No, there isn't.</li></ul></li>
+<li><span class="r2">Are</span> <span class="r1">there</span> <span class="r3">any eggs</span>?<ul class="ex"><li>Yes, there are.</li><li>No, there aren't.</li></ul></li>
+</ul>
+<p class="cond">How many…? How much…?</p>
+<ul class="ex">
+<li>How many <span class="r3">students</span> <span class="r2">are</span> <span class="r1">there</span> in your class? — <span class="r1">There</span> <span class="r2">are</span> 12.</li>
+<li>How much <span class="r3">sugar</span> <span class="r2">is</span> <span class="r1">there</span>?</li>
+</ul>
+<p class="cond">What, who, where with there be</p>
+<ul class="ex">
+<li>What <span class="r2">is</span> <span class="r1">there</span> to do in Ouro Preto? <span class="pt">= O que tem para fazer em Ouro Preto?</span></li>
+<li><span class="r2">Is</span> <span class="r1">there</span> <span class="r3">anything</span> I can do? <span class="pt">= Posso ajudar em alguma coisa?</span></li>
+</ul>
+
+<h3>Agreement</h3>
+<p class="cond">The verb agrees with what exists, not with the place</p>
+<ul class="ex">
+<li>In my building, <span class="r1">there</span> <span class="r2">are</span> <span class="r3">two elevators</span>. <span class="pt">— <s>there is two elevators</s></span></li>
+</ul>
+<p class="cond">A lot of + plural — are</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">a lot of people</span> at the party. <span class="pt">— <s>There is a lot of people.</s> People is plural.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a lot of noise</span>. <span class="pt">— uncountable</span></li>
+</ul>
+<p class="cond">In a list, the verb agrees with the first item</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">is</span> <span class="r3">a sofa</span> and two chairs in the room.</li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">two chairs</span> and a sofa in the room.</li>
+</ul>
+<p class="cond">Amounts of money, time and distance as a whole</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">twenty dollars</span> in my wallet. <span class="pt">— the sum as a whole; <i>there are</i> is also heard</span></li>
+</ul>
+
+<h3>There is × it is × the… is</h3>
+<p class="cond">There is introduces something new in the conversation</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a key</span> on the table. <span class="pt">— some key</span></li>
+</ul>
+<p class="cond">For something already known, use the noun itself or it</p>
+<ul class="ex">
+<li>The key is on the table. <span class="pt">— the key we both know; <s>There is the key on the table.</s></span></li>
+<li>Where's the bank? — It's on Main Street. <span class="pt">— <s>There's on Main Street.</s></span></li>
+</ul>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">a new restaurant</span> downtown. It's Japanese, and it's very good.</li>
+</ul>
+<p class="cond">Weather, time and distance take it</p>
+<ul class="ex">
+<li>It's cold. It's late. It's two kilometers from here. <span class="pt">— <s>There is cold.</s></span></li>
+</ul>
+
+<h3>There be in other tenses</h3>
+<table>
+<tr><th>Tense</th><th>Singular</th><th>Plural</th></tr>
+<tr><td>Present</td><td>there is</td><td>there are</td></tr>
+<tr><td>Past</td><td>there was</td><td>there were</td></tr>
+<tr><td>Future with will</td><td>there will be</td><td>there will be</td></tr>
+<tr><td>Going to</td><td>there is going to be</td><td>there are going to be</td></tr>
+<tr><td>Present perfect</td><td>there has been</td><td>there have been</td></tr>
+<tr><td>Past perfect</td><td>there had been</td><td>there had been</td></tr>
+<tr><td>Past habit</td><td>there used to be</td><td>there used to be</td></tr>
+<tr><td>Hypothesis</td><td>there would be</td><td>there would be</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">was</span> <span class="r3">a party</span> yesterday. <span class="pt">= Teve uma festa ontem.</span></li>
+<li>In 1850, <span class="r1">there</span> <span class="r2">were</span> <span class="r3">no cars</span> in the streets of São Paulo; <span class="r1">there</span> <span class="r2">were</span> <span class="r3">horses and carriages</span>.</li>
+<li><span class="r1">There</span> <span class="r2">will be</span> <span class="r3">a meeting</span> on Friday. <span class="pt">= Vai ter uma reunião na sexta.</span></li>
+<li><span class="r1">There</span><span class="r2">'s going to be</span> <span class="r3">a party</span>. <span class="ar">→</span> <span class="r1">There</span><span class="r2">'s gonna be</span> <span class="r3">a party</span>. <span class="pt">— in speech</span></li>
+<li><span class="r1">There</span> <span class="r2">has been</span> <span class="r3">an accident</span>. <span class="pt">= Houve um acidente.</span></li>
+<li><span class="r1">There</span> <span class="r2">used to be</span> <span class="r3">a cinema</span> here. <span class="pt">= Antigamente havia um cinema aqui.</span></li>
+</ul>
+<p class="cond">Questions in other tenses — the first auxiliary goes before there</p>
+<ul class="ex">
+<li><span class="r2">Were</span> <span class="r1">there</span> <span class="r3">many people</span> at the beach? — <span class="r1">There</span> <span class="r2">were</span> five.</li>
+<li>Will <span class="r1">there</span> <span class="r2">be</span> <span class="r3">food</span> at the party?</li>
+<li>Has <span class="r1">there</span> <span class="r2">been</span> <span class="r3">any news</span>?</li>
+</ul>
+
+<h3>With modals and verbs like seem</h3>
+<ul class="ex">
+<li><span class="r1">There</span> must <span class="r2">be</span> <span class="r3">a mistake</span>. <span class="pt">= Deve haver algum engano.</span></li>
+<li><span class="r1">There</span> might <span class="r2">be</span> <span class="r3">a problem</span>. <span class="pt">= Pode ser que haja um problema.</span></li>
+<li><span class="r1">There</span> can't <span class="r2">be</span> <span class="r3">only one answer</span>. <span class="pt">= Não é possível que haja uma resposta só.</span></li>
+<li><span class="r1">There</span> should <span class="r2">be</span> <span class="r3">a law</span> against it. <span class="pt">= Devia haver uma lei contra isso.</span></li>
+<li><span class="r1">There</span> seems to <span class="r2">be</span> <span class="r3">a problem</span> with your card. <span class="pt">= Parece haver um problema…</span></li>
+</ul>
+
+<h3>There is + someone or something + -⁠ING or participle</h3>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">someone</span> waiting for you. <span class="pt">= Tem alguém esperando por você.</span></li>
+<li><span class="r1">There</span> <span class="r2">are</span> <span class="r3">two people</span> missing. <span class="pt">= Faltam duas pessoas.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">something</span> wrong with my phone. <span class="pt">= Meu celular está com algum problema.</span></li>
+</ul>
+
+<h3>Expressions</h3>
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td>There's no need to…</td><td>Não precisa…</td></tr>
+<tr><td>There's no point in…</td><td>Não adianta…</td></tr>
+<tr><td>There's no way!</td><td>De jeito nenhum!<br>Não acredito!</td></tr>
+<tr><td>There's no doubt that…</td><td>Não há dúvida de que…</td></tr>
+<tr><td>There's nothing to do.</td><td>Não há nada a fazer.</td></tr>
+<tr><td>There you go.<br>There you are.</td><td>Aqui está.<br>Pronto.</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">no need</span> to shout. <span class="pt">= Não precisa gritar.</span></li>
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">no point</span> in waiting. <span class="pt">— with -⁠ING</span></li>
+</ul>
+
+<h3>The "há" that isn't there be</h3>
+<p class="cond">"Há" for time is ago, for or since</p>
+<ul class="ex">
+<li>Há dois anos. <span class="ar">→</span> Two years ago. <span class="pt">— <s>There are two years.</s></span></li>
+<li>Moro aqui há dois anos. <span class="ar">→</span> I've lived here for two years.</li>
+</ul>
+<p>The topic is in the lesson For, Since, Ago (A2).</p>
+<p class="cond">"Tem que" is obligation</p>
+<ul class="ex">
+<li>Tem que pagar na entrada. <span class="ar">→</span> You have to pay at the entrance. <span class="pt">— <s>There is to pay.</s></span></li>
+</ul>
+<p>For the difference between <i>exist</i>, <i>there be</i> and <i>be a thing</i>, see the lesson Exist × There Be × Be a Thing (B1).</p>
+
+<h3>Nonstandard forms</h3>
+<p>These forms show up in TV shows, songs and social media. They're real, but informal or dialectal: understand them, but don't use them in formal writing.</p>
+<p class="cond">There's with a plural — very common in speech</p>
+<ul class="ex">
+<li><span class="r1">There</span><span class="r2">'s</span> <span class="r3">two people</span> waiting. <span class="pt">— standard: There are two people waiting.</span></li>
+</ul>
+<p class="cond">It's instead of there's — Southern US and some dialects</p>
+<ul class="ex">
+<li>It's a lot of people here. <span class="pt">— standard: There are a lot of people here.</span></li>
+</ul>
+<p class="cond">Ain't no</p>
+<ul class="ex">
+<li><span class="r1">There</span> <span class="r2">ain't</span> <span class="r3">no</span> way. <span class="pt">— standard: There's no way.</span></li>
+<li>Ain't nobody home. <span class="pt">— standard: There's nobody home.</span></li>
+</ul>
+<p class="cond">Got instead of there be, in quick questions</p>
+<ul class="ex">
+<li>Got any milk? <span class="pt">— standard: Is there any milk? Do you have any milk?</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Tem" of existence is there is, not have.</b><br>✓ There's a bank near here.<br><span class="no">✗ <s>Have a bank near here.</s></span></li>
+<li><b>There's no there have or there has meaning "tem".</b><br>✓ There are two banks on this street.<br><span class="no">✗ <s>There have two banks on this street.</s></span><br><i>There has been</i> and <i>there have been</i> exist, but they're the present perfect.</li>
+<li><b>The verb agrees with what exists.</b><br>✓ There are a lot of people here.<br><span class="no">✗ <s>There is a lot of people here.</s></span></li>
+<li><b>When the thing is already known, use it or the noun itself.</b><br>✓ Where's the bank? — It's on Main Street.<br><span class="no">✗ <s>There's on Main Street.</s></span></li>
+<li><b>Don't use there is with the for something already known.</b><br>✓ The key is on the table.<br><span class="no">✗ <s>There is the key on the table.</s></span></li>
+<li><b>Only one negative.</b><br>✓ There's no milk.<br>✓ There isn't any milk.<br><span class="no">✗ <s>There isn't no milk.</s></span></li>
+<li><b>No contraction in short answers.</b><br>✓ Yes, there is.<br><span class="no">✗ <s>Yes, there's.</s></span></li>
+<li><b>"Tem que" is have to.</b><br>✓ You have to pay at the entrance.<br><span class="no">✗ <s>There is to pay at the entrance.</s></span></li>
+<li><b>"Há dois anos" is two years ago.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>There are two years I moved here.</s></span></li>
+<li><b>"Vai ter" is there will be or there's going to be.</b><br>✓ There will be a party.<br><span class="no">✗ <s>Will have a party.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
