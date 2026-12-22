@@ -5,105 +5,617 @@ addLesson({
   tags:["comparatives","superlatives","-er","more","the most","better","worse","as … as","less","fewer","countries and cities"],
   explanation:{
 pt:`
-    <h2>Comparativos e superlativos</h2>
-    <h3>Comparativo: -ER ou MORE + THAN</h3>
-    <ul>
-      <li>Curtos (1 sílaba): <b>-ER</b> — Brazil is <b>bigger than</b> Argentina.</li>
-      <li>2 sílabas em -Y: <b>-IER</b> — happier, easier, busier.</li>
-      <li>Longos: <b>MORE</b> — Rio is <b>more famous than</b> Recife.</li>
-      <li>Advérbios em -LY: <b>MORE</b> — more quickly (<s>quicklier</s>).</li>
-    </ul>
-    <h3>Superlativo: THE -EST ou THE MOST</h3>
-    <ul>
-      <li>Russia is <b>the largest</b> country <b>in</b> the world.</li>
-      <li>That was <b>the most interesting</b> trip <b>of</b> my life.</li>
-    </ul>
-    <h3>A ortografia</h3>
-    <table>
-      <tr><th>Regra</th><th>Exemplos</th></tr>
-      <tr><td>+ ER / EST</td><td>tall → taller → the tallest</td></tr>
-      <tr><td>-E: + R / ST</td><td>nice → nicer → the nicest</td></tr>
-      <tr><td>consoante-vogal-consoante: dobra</td><td>big → bigger<br>hot → the hottest</td></tr>
-      <tr><td>consoante + Y: -IER / -IEST</td><td>easy → easier → the easiest</td></tr>
-    </table>
-    <h3>Irregulares</h3>
-    <table>
-      <tr><th>Base</th><th>Comparativo</th><th>Superlativo</th></tr>
-      <tr><td>good<br>well</td><td>better</td><td>the best</td></tr>
-      <tr><td>bad<br>badly</td><td>worse</td><td>the worst</td></tr>
-      <tr><td>far</td><td>farther / further</td><td>the farthest / the furthest</td></tr>
-      <tr><td>little</td><td>less</td><td>the least</td></tr>
-      <tr><td>much<br>many</td><td>more</td><td>the most</td></tr>
-    </table>
-    <h3>Outras comparações</h3>
-    <ul>
-      <li><b>as … as</b> = tão … quanto: My son is <b>as tall as</b> me now.</li>
-      <li><b>not as … as</b> = não tão … quanto</li>
-      <li><b>less</b> + incontável<br><b>fewer</b> + contável: less time<br>fewer people</li>
-      <li><b>much / a lot / far</b> + comparativo = muito mais: much bigger</li>
-      <li><b>a bit / a little</b> + comparativo = um pouco: a bit cheaper</li>
-      <li><b>one of the</b> + superlativo + plural: one of the largest cities</li>
-      <li><b>-er and -er</b> = cada vez mais: bigger and bigger<br>more and more expensive</li>
-    </ul>
-    <p class="note">She's taller <b>than me</b> (informal, o mais comum) = She's taller <b>than I am</b> (formal).</p>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>Nunca junte MORE com -ER</b>: This phone is <b>better</b>. Rio is <b>bigger</b>. (<s>more better</s>, <s>more bigger</s>)</li>
-      <li><b>"Do que" é THAN</b>, sem THAT nem OF: Brazil is bigger <b>than</b> Argentina. (<s>bigger that</s>, <s>bigger of</s>)</li>
-      <li><b>"Melhor" e "pior" já são comparativos</b>: <b>better</b>, <b>worse</b>. (<s>more good</s>, <s>more bad</s>)</li>
-      <li><b>No superlativo, lugar é IN</b>: the tallest building <b>in</b> the city. (<s>of the city</s>) Período ou grupo é OF: the best day <b>of</b> my life.</li>
-      <li><b>"Mais" sozinho, sem adjetivo, é MORE</b>: I need <b>more</b> time. Para "o mais", com verbo: What I like <b>most</b> is the beach.</li>
-    </ul>`,
+<div class="kit">
+<h2>Comparatives and Superlatives</h2>
+<p class="gist">Comparativo = mais, menos, tão … quanto. Superlativo = o mais, o menos.<br>Adjetivos curtos ganham -⁠ER e -⁠EST; os longos usam MORE e THE MOST.</p>
+<div class="legend"><span class="r2">comparativo, superlativo</span><span class="r3">than, as, in, of</span></div>
+<div class="formula"><span class="r2">adjetivo + ER / more + adjetivo</span><i>+</i><span class="r3">than</span></div>
+<div class="formula"><span class="r2">the + adjetivo + EST / the most + adjetivo</span><i>+</i><span class="r3">in / of</span></div>
+
+<h3>As palavras-chave</h3>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td><b>more</b></td><td>mais</td></tr>
+<tr><td><b>less</b></td><td>menos</td></tr>
+<tr><td><b>than</b></td><td>do que</td></tr>
+<tr><td><b>as … as</b></td><td>tão … quanto</td></tr>
+<tr><td><b>the most</b></td><td>o mais</td></tr>
+<tr><td><b>the least</b></td><td>o menos</td></tr>
+</table>
+
+<h3>Comparativo</h3>
+<p class="cond">Adjetivo curto — -⁠ER + THAN</p>
+<ul class="ex">
+<li>Brazil is <span class="r2">bigger</span> <span class="r3">than</span> Argentina.</li>
+<li>My car is <span class="r2">older</span> <span class="r3">than</span> yours.</li>
+</ul>
+<p class="cond">Adjetivo longo — MORE + adjetivo + THAN</p>
+<ul class="ex">
+<li>Portuguese grammar is <span class="r2">more complex</span> <span class="r3">than</span> English grammar.</li>
+<li>This hotel is <span class="r2">more expensive</span> <span class="r3">than</span> the other one.</li>
+</ul>
+<p class="cond">Menos — LESS + adjetivo + THAN, para qualquer tamanho</p>
+<ul class="ex">
+<li>Fishing in a lake is <span class="r2">less exciting</span> <span class="r3">than</span> fishing in the ocean.</li>
+<li>The bus is <span class="r2">less comfortable</span> <span class="r3">than</span> the train.</li>
+</ul>
+<p>Com adjetivo curto, é mais comum <i>not as … as</i>: <i>It's not as cold as yesterday</i> soa melhor que <i>It's less cold than yesterday</i>.</p>
+
+<h3>Superlativo</h3>
+<p class="cond">Adjetivo curto — THE + -⁠EST</p>
+<ul class="ex">
+<li>Brazil is <span class="r2">the biggest</span> country <span class="r3">in</span> South America.</li>
+<li>Jupiter is <span class="r2">the largest</span> planet <span class="r3">in</span> the solar system.</li>
+</ul>
+<p class="cond">Adjetivo longo — THE MOST + adjetivo</p>
+<ul class="ex">
+<li>That was <span class="r2">the most interesting</span> book I've ever read.</li>
+</ul>
+<p class="cond">O menos — THE LEAST + adjetivo</p>
+<ul class="ex">
+<li>This is <span class="r2">the least expensive</span> option. <span class="pt">= a opção menos cara</span></li>
+</ul>
+<p class="cond">IN + lugar ou grupo; OF + período ou número</p>
+<ul class="ex">
+<li>the tallest building <span class="r3">in</span> the city</li>
+<li>the best player <span class="r3">in</span> the team</li>
+<li>the best day <span class="r3">of</span> my life</li>
+<li>the tallest <span class="r3">of</span> the three</li>
+</ul>
+<p class="cond">Com o Present Perfect e EVER — "que eu já…"</p>
+<ul class="ex">
+<li>It's <span class="r2">the best</span> pizza I've ever eaten.</li>
+</ul>
+<p class="cond">Possessivo no lugar de THE</p>
+<ul class="ex">
+<li>She's <span class="r2">my best</span> friend. <span class="pt">— <s>my the best</s></span></li>
+<li>São Paulo is <span class="r2">Brazil's biggest</span> city.</li>
+</ul>
+
+<h3>Curto ou longo?</h3>
+<table>
+<tr><th>Adjetivo</th><th>Forma</th></tr>
+<tr><td>1 sílaba<br><span class="pt">fast, cheap, old</span></td><td>-⁠ER, -⁠EST<br><span class="pt">faster, the cheapest</span></td></tr>
+<tr><td>2 sílabas em -⁠Y<br><span class="pt">funny, pretty, easy</span></td><td>-⁠IER, -⁠IEST<br><span class="pt">funnier, the easiest</span></td></tr>
+<tr><td>2 sílabas, outras<br><span class="pt">modern, famous, careful</span></td><td>MORE, THE MOST<br><span class="pt">more modern, the most famous</span></td></tr>
+<tr><td>3 sílabas ou mais<br><span class="pt">expensive, interesting</span></td><td>MORE, THE MOST</td></tr>
+</table>
+<p class="cond">2 sílabas que aceitam as duas formas</p>
+<ul class="ex">
+<li>quiet <span class="ar">→</span> <span class="r2">quieter</span> / <span class="r2">more quiet</span></li>
+<li>simple <span class="ar">→</span> <span class="r2">simpler</span> / <span class="r2">more simple</span></li>
+<li>narrow <span class="ar">→</span> <span class="r2">narrower</span>; clever <span class="ar">→</span> <span class="r2">cleverer</span></li>
+<li>friendly <span class="ar">→</span> <span class="r2">friendlier</span> / <span class="r2">more friendly</span></li>
+<li>common, polite, likely, gentle — as duas formas</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Adjetivos em -⁠ED e particípios usam MORE, mesmo com uma sílaba: <i>more tired</i>, <i>more bored</i>, <i>more scared</i>. <span class="pt">— <s>tireder</s></span></li>
+<li><span class="tag">Exceção</span> <b>fun</b>, <b>real</b>, <b>right</b> e <b>wrong</b> usam MORE: <i>more fun</i>, <i>the most real</i>.</li>
+</ol>
+
+<h3>A ortografia do -⁠ER e do -⁠EST</h3>
+<p class="cond">Regra geral — + ER, + EST</p>
+<ul class="ex">
+<li>tall <span class="ar">→</span> <span class="r2">taller</span> <span class="ar">→</span> <span class="r2">the tallest</span></li>
+</ul>
+<p class="cond">Termina em -⁠E — + R, + ST</p>
+<ul class="ex">
+<li>nice <span class="ar">→</span> <span class="r2">nicer</span> <span class="ar">→</span> <span class="r2">the nicest</span></li>
+<li>large <span class="ar">→</span> <span class="r2">larger</span></li>
+</ul>
+<p class="cond">Consoante + vogal + consoante — a última consoante dobra</p>
+<ul class="ex">
+<li>big <span class="ar">→</span> <span class="r2">bigger</span></li>
+<li>hot <span class="ar">→</span> <span class="r2">the hottest</span></li>
+<li>thin <span class="ar">→</span> <span class="r2">thinner</span></li>
+</ul>
+<p class="cond">Consoante + Y — o Y vira IER, IEST</p>
+<ul class="ex">
+<li>happ<s>y</s> <span class="ar">→</span> <span class="r2">happier</span></li>
+<li>eas<s>y</s> <span class="ar">→</span> <span class="r2">the easiest</span></li>
+<li>bus<s>y</s> <span class="ar">→</span> <span class="r2">busier</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> W e X nunca dobram: new <span class="ar">→</span> <span class="r2">newer</span>; slow <span class="ar">→</span> <span class="r2">slower</span>; lax <span class="ar">→</span> <span class="r2">laxer</span>.</li>
+<li><span class="tag">Exceção</span> Vogal + Y: o Y fica. gray <span class="ar">→</span> <span class="r2">grayer</span>; coy <span class="ar">→</span> <span class="r2">coyer</span>.</li>
+</ol>
+
+<h3>Os irregulares</h3>
+<table>
+<tr><th>Base</th><th>Comparativo</th><th>Superlativo</th></tr>
+<tr><td>good<br>well</td><td>better</td><td>the best</td></tr>
+<tr><td>bad<br>badly</td><td>worse</td><td>the worst</td></tr>
+<tr><td>far</td><td>farther<br>further</td><td>the farthest<br>the furthest</td></tr>
+<tr><td>little<br><span class="pt">quantidade</span></td><td>less</td><td>the least</td></tr>
+<tr><td>much<br>many</td><td>more</td><td>the most</td></tr>
+</table>
+<p class="cond">Farther × further</p>
+<ul class="ex">
+<li>The beach is <span class="r2">farther</span> than I thought. <span class="pt">— distância física; further também serve</span></li>
+<li>Do you have any <span class="r2">further</span> questions? <span class="pt">— só further: adicional</span></li>
+</ul>
+<p class="cond">Older × elder</p>
+<ul class="ex">
+<li>My brother is <span class="r2">older</span> <span class="r3">than</span> me.</li>
+<li>my <span class="r2">elder</span> brother, my <span class="r2">eldest</span> daughter <span class="pt">— só antes do substantivo, para família; sem THAN</span></li>
+</ul>
+<p class="cond">Later, latest × latter, last</p>
+<ul class="ex">
+<li>See you <span class="r2">later</span>. <span class="pt">— tempo</span></li>
+<li>Their <span class="r2">latest</span> album <span class="pt">— o mais recente</span></li>
+<li>The <span class="r2">last</span> train <span class="pt">— o último, depois dele não há outro</span></li>
+<li>The <span class="r2">latter</span> <span class="pt">— o segundo de dois já citados (formal)</span></li>
+</ul>
+
+<h3>Comparativo dos advérbios</h3>
+<p class="cond">Advérbios em -⁠LY — MORE, THE MOST</p>
+<ul class="ex">
+<li>Can you speak <span class="r2">more slowly</span>? <span class="pt">— <s>slowlier</s></span></li>
+<li>She drives <span class="r2">more carefully</span> <span class="r3">than</span> her brother.</li>
+</ul>
+<p class="cond">Advérbios curtos, sem -⁠LY — -⁠ER, -⁠EST</p>
+<ul class="ex">
+<li>He runs <span class="r2">faster</span> <span class="r3">than</span> me.</li>
+<li>Can you come <span class="r2">earlier</span>?</li>
+<li>Who works <span class="r2">the hardest</span>?</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> <b>early</b> não é advérbio em -⁠LY: <i>earlier</i>, <i>the earliest</i>.</li>
+</ol>
+
+<h3>Com substantivos</h3>
+<p class="cond">More, the most — contável e incontável</p>
+<ul class="ex">
+<li>I need <span class="r2">more</span> time.</li>
+<li>Who has <span class="r2">the most</span> followers?</li>
+</ul>
+<p class="cond">Less + incontável; fewer + contável no plural</p>
+<ul class="ex">
+<li><span class="r2">less</span> money, <span class="r2">less</span> time</li>
+<li><span class="r2">fewer</span> people, <span class="r2">fewer</span> cars</li>
+</ul>
+<p>Na fala, muitos nativos dizem <i>less people</i>; na escrita formal, use <i>fewer</i>.</p>
+
+<h3>AS … AS — tão … quanto</h3>
+<p class="cond">Igualdade</p>
+<ul class="ex">
+<li>My son is <span class="r3">as</span> tall <span class="r3">as</span> me now.</li>
+<li>Brazil is almost <span class="r3">as</span> big <span class="r3">as</span> the United States.</li>
+</ul>
+<p class="cond">Not as … as — não tão … quanto</p>
+<ul class="ex">
+<li>Mercury is <span class="r3">not as</span> hot <span class="r3">as</span> Venus, even though it's closer to the Sun.</li>
+<li>The sequel is<span class="r3">n't as</span> good <span class="r3">as</span> the first movie. <span class="pt">= é pior</span></li>
+</ul>
+<p class="cond">Com quantidade — as much as, as many as</p>
+<ul class="ex">
+<li>I don't earn <span class="r3">as</span> much <span class="r3">as</span> you.</li>
+<li>Eat <span class="r3">as</span> many <span class="r3">as</span> you want.</li>
+</ul>
+<p class="cond">Twice as, half as, just as, nearly as</p>
+<ul class="ex">
+<li>This phone is twice <span class="r3">as</span> expensive <span class="r3">as</span> that one. <span class="pt">= o dobro do preço</span></li>
+<li>It's half <span class="r3">as</span> big. <span class="pt">= metade do tamanho</span></li>
+<li>She's just <span class="r3">as</span> good <span class="r3">as</span> her sister. <span class="pt">= tão boa quanto</span></li>
+<li>It's not nearly <span class="r3">as</span> hard <span class="r3">as</span> I thought. <span class="pt">= nem de longe tão difícil</span></li>
+</ul>
+<p class="cond">Expressões fixas</p>
+<ul class="ex">
+<li><span class="r3">as</span> soon <span class="r3">as</span> possible <span class="pt">= o quanto antes (ASAP)</span></li>
+<li><span class="r3">as</span> white <span class="r3">as</span> snow, <span class="r3">as</span> light <span class="r3">as</span> a feather <span class="pt">— comparações tradicionais</span></li>
+</ul>
+
+<h3>Muito mais, um pouco mais</h3>
+<p class="cond">Much, a lot, far, way — muito mais</p>
+<ul class="ex">
+<li>São Paulo is much <span class="r2">bigger</span> <span class="r3">than</span> Santos. <span class="pt">— <s>very bigger</s></span></li>
+<li>This one is a lot <span class="r2">cheaper</span>.</li>
+<li>It's way <span class="r2">better</span> now. <span class="pt">— <i>way</i>: informal</span></li>
+</ul>
+<p class="cond">Even — ainda mais</p>
+<ul class="ex">
+<li>Today is even <span class="r2">hotter</span> <span class="r3">than</span> yesterday.</li>
+</ul>
+<p class="cond">A bit, a little, slightly — um pouco</p>
+<ul class="ex">
+<li>This one is a bit <span class="r2">cheaper</span>.</li>
+<li>Prices are slightly <span class="r2">higher</span> this year.</li>
+</ul>
+<p class="cond">No, any — nada, algo</p>
+<ul class="ex">
+<li>It's no <span class="r2">better</span> <span class="r3">than</span> before. <span class="pt">= não está nada melhor</span></li>
+<li>Do you feel any <span class="r2">better</span>? <span class="pt">= está se sentindo melhor?</span></li>
+</ul>
+<p class="cond">No superlativo — by far, easily, the very, second</p>
+<ul class="ex">
+<li>It's by far <span class="r2">the best</span> pizza in town.</li>
+<li>This is <span class="r2">the very best</span> seat. <span class="pt">= o melhor de todos</span></li>
+<li>Rio is <span class="r2">the second largest</span> city in Brazil.</li>
+</ul>
+<p class="cond">One of the + superlativo + plural</p>
+<ul class="ex">
+<li>São Paulo is one of <span class="r2">the largest</span> cities <span class="r3">in</span> the world. <span class="pt">— <s>one of the largest city</s></span></li>
+</ul>
+<p class="cond">Cada vez mais — -⁠ER AND -⁠ER, MORE AND MORE</p>
+<ul class="ex">
+<li>Phones are getting <span class="r2">smaller and smaller</span>.</li>
+<li>Life is getting <span class="r2">more and more expensive</span>. <span class="pt">— <s>more expensive and more expensive</s></span></li>
+</ul>
+<p class="cond">Quanto mais…, mais… — THE … THE</p>
+<ul class="ex">
+<li><span class="r2">The sooner</span>, <span class="r2">the better</span>.</li>
+</ul>
+<p>Mais na lição The More…, The Better (B2).</p>
+
+<h3>Than me × than I am</h3>
+<ul class="ex">
+<li>She is taller <span class="r3">than</span> me. <span class="pt">— informal, o mais comum</span></li>
+<li>She is taller <span class="r3">than</span> I am. <span class="pt">— formal</span></li>
+<li>She is taller <span class="r3">than</span> I. <span class="pt">— correto, mas soa antiquado</span></li>
+</ul>
+<p class="cond">Than + outras expressões</p>
+<ul class="ex">
+<li>She's busier <span class="r3">than</span> ever. <span class="pt">= mais do que nunca</span></li>
+<li>It's colder <span class="r3">than</span> usual. <span class="pt">= do que o normal</span></li>
+<li>It was easier <span class="r3">than</span> I expected.</li>
+</ul>
+
+<h3>Outras formas de comparar</h3>
+<table>
+<tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td><b>the same as</b><br><span class="pt">igual a</span></td><td>My phone is the same as yours.</td></tr>
+<tr><td><b>similar to</b><br><span class="pt">parecido com</span></td><td>Spanish is similar to Portuguese.</td></tr>
+<tr><td><b>different from</b><br><span class="pt">diferente de</span></td><td>This is different from the photo.</td></tr>
+<tr><td><b>like</b><br><span class="pt">como</span></td><td>She sings like a professional.</td></tr>
+<tr><td><b>superior to</b><br><b>inferior to</b></td><td>This model is superior to the old one. <span class="pt">— <s>superior than</s></span></td></tr>
+</table>
+<p>Mais na lição Like, Look Like, As (B1).</p>
+
+<h3>MOST sem THE</h3>
+<ul class="ex">
+<li>Most people like music. <span class="pt">= a maioria das pessoas</span></li>
+<li>It was a most interesting talk. <span class="pt">— formal: = muito interessante</span></li>
+<li>What I like most is the beach. <span class="pt">— com verbo: o que eu mais gosto</span></li>
+</ul>
+<p>Mais na lição Most, Most Of, Almost (A2).</p>
+
+<h3>Fora da norma padrão</h3>
+<p>Estas formas aparecem em músicas, filmes e redes sociais. Entenda, mas não use em textos formais.</p>
+<p class="cond">Dupla marca — more + -⁠ER</p>
+<ul class="ex">
+<li>more better, more easier <span class="pt">— padrão: better, easier</span></li>
+<li>worser <span class="pt">— padrão: worse</span></li>
+</ul>
+<p class="cond">Funner, funnest</p>
+<ul class="ex">
+<li>This game is funner. <span class="pt">— comum entre jovens; padrão: more fun</span></li>
+</ul>
+<p class="cond">Baddest — gíria: o mais ousado, o melhor</p>
+<ul class="ex">
+<li>the baddest car in town <span class="pt">— padrão no sentido de "pior": the worst</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Nunca junte MORE com -⁠ER.</b><br>✓ This phone is better.<br>✓ Rio is bigger.<br><span class="no">✗ <s>more better</s>, <s>more bigger</s></span></li>
+<li><b>"Do que" é THAN, sem THAT nem OF.</b><br>✓ Brazil is bigger than Argentina.<br><span class="no">✗ <s>bigger that Argentina</s></span><br><span class="no">✗ <s>bigger of Argentina</s></span></li>
+<li><b>"Melhor" e "pior" já são comparativos.</b><br>✓ better, worse<br><span class="no">✗ <s>more good</s>, <s>more bad</s></span></li>
+<li><b>"Bem maior", "muito melhor": MUCH, não VERY.</b><br>✓ much bigger, much better<br><span class="no">✗ <s>very bigger</s>, <s>very better</s></span></li>
+<li><b>No superlativo, lugar é IN.</b><br>✓ the tallest building in the city<br><span class="no">✗ <s>the tallest building of the city</s></span></li>
+<li><b>O superlativo pede THE.</b><br>✓ It's the best restaurant in town.<br><span class="no">✗ <s>It's best restaurant in town.</s></span></li>
+<li><b>"Um dos maiores" pede plural.</b><br>✓ one of the biggest cities<br><span class="no">✗ <s>one of the biggest city</s></span></li>
+<li><b>"Mais" sozinho, sem adjetivo, é MORE.</b><br>✓ I need more time.<br>✓ What I like most is the beach.<br><span class="no">✗ <s>I need time more.</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Comparatives and superlatives</h2>
-    <h3>Comparative: -ER or MORE + THAN</h3>
-    <ul>
-      <li>Short (1 syllable): <b>-ER</b> — Brazil is <b>bigger than</b> Argentina.</li>
-      <li>2 syllables ending in -Y: <b>-IER</b> — happier, easier, busier.</li>
-      <li>Long: <b>MORE</b> — Rio is <b>more famous than</b> Recife.</li>
-      <li>Adverbs ending in -LY: <b>MORE</b> — more quickly (<s>quicklier</s>).</li>
-    </ul>
-    <h3>Superlative: THE -EST or THE MOST</h3>
-    <ul>
-      <li>Russia is <b>the largest</b> country <b>in</b> the world.</li>
-      <li>That was <b>the most interesting</b> trip <b>of</b> my life.</li>
-    </ul>
-    <h3>Spelling</h3>
-    <table>
-      <tr><th>Rule</th><th>Examples</th></tr>
-      <tr><td>+ ER / EST</td><td>tall → taller → the tallest</td></tr>
-      <tr><td>-E: + R / ST</td><td>nice → nicer → the nicest</td></tr>
-      <tr><td>consonant-vowel-consonant: double</td><td>big → bigger<br>hot → the hottest</td></tr>
-      <tr><td>consonant + Y: -IER / -IEST</td><td>easy → easier → the easiest</td></tr>
-    </table>
-    <h3>Irregulars</h3>
-    <table>
-      <tr><th>Base</th><th>Comparative</th><th>Superlative</th></tr>
-      <tr><td>good<br>well</td><td>better</td><td>the best</td></tr>
-      <tr><td>bad<br>badly</td><td>worse</td><td>the worst</td></tr>
-      <tr><td>far</td><td>farther / further</td><td>the farthest / the furthest</td></tr>
-      <tr><td>little</td><td>less</td><td>the least</td></tr>
-      <tr><td>much<br>many</td><td>more</td><td>the most</td></tr>
-    </table>
-    <h3>Other comparisons</h3>
-    <ul>
-      <li><b>as … as</b>: My son is <b>as tall as</b> me now.</li>
-      <li><b>not as … as</b></li>
-      <li><b>less</b> + uncountable<br><b>fewer</b> + countable: less time<br>fewer people</li>
-      <li><b>much / a lot / far</b> + comparative: much bigger</li>
-      <li><b>a bit / a little</b> + comparative: a bit cheaper</li>
-      <li><b>one of the</b> + superlative + plural: one of the largest cities</li>
-      <li><b>-er and -er</b>: bigger and bigger<br>more and more expensive</li>
-    </ul>
-    <p class="note">She's taller <b>than me</b> (informal, most common) = She's taller <b>than I am</b> (formal).</p>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>Never combine MORE with -ER</b>: This phone is <b>better</b>. Rio is <b>bigger</b>. (<s>more better</s>, <s>more bigger</s>)</li>
-      <li><b>"Do que" is THAN</b>, not THAT or OF: Brazil is bigger <b>than</b> Argentina. (<s>bigger that</s>, <s>bigger of</s>)</li>
-      <li><b>"Melhor" and "pior" are already comparatives</b>: <b>better</b>, <b>worse</b>. (<s>more good</s>, <s>more bad</s>)</li>
-      <li><b>In superlatives, places take IN</b>: the tallest building <b>in</b> the city. (<s>of the city</s>) A period or group takes OF: the best day <b>of</b> my life.</li>
-      <li><b>"Mais" alone, with no adjective, is MORE</b>: I need <b>more</b> time. With a verb: What I like <b>most</b> is the beach.</li>
-    </ul>`
+<div class="kit">
+<h2>Comparatives and Superlatives</h2>
+<p class="gist">Comparative = more, less, as … as. Superlative = the most, the least.<br>Short adjectives take -⁠ER and -⁠EST; long ones use MORE and THE MOST.</p>
+<div class="legend"><span class="r2">comparative, superlative</span><span class="r3">than, as, in, of</span></div>
+<div class="formula"><span class="r2">adjective + ER / more + adjective</span><i>+</i><span class="r3">than</span></div>
+<div class="formula"><span class="r2">the + adjective + EST / the most + adjective</span><i>+</i><span class="r3">in / of</span></div>
+
+<h3>Key words</h3>
+<table>
+<tr><th>Word</th><th>Use</th></tr>
+<tr><td><b>more</b></td><td>a higher degree</td></tr>
+<tr><td><b>less</b></td><td>a lower degree</td></tr>
+<tr><td><b>than</b></td><td>introduces the second element</td></tr>
+<tr><td><b>as … as</b></td><td>equality</td></tr>
+<tr><td><b>the most</b></td><td>the highest degree</td></tr>
+<tr><td><b>the least</b></td><td>the lowest degree</td></tr>
+</table>
+
+<h3>Comparatives</h3>
+<p class="cond">Short adjective — -⁠ER + THAN</p>
+<ul class="ex">
+<li>Brazil is <span class="r2">bigger</span> <span class="r3">than</span> Argentina.</li>
+<li>My car is <span class="r2">older</span> <span class="r3">than</span> yours.</li>
+</ul>
+<p class="cond">Long adjective — MORE + adjective + THAN</p>
+<ul class="ex">
+<li>Portuguese grammar is <span class="r2">more complex</span> <span class="r3">than</span> English grammar.</li>
+<li>This hotel is <span class="r2">more expensive</span> <span class="r3">than</span> the other one.</li>
+</ul>
+<p class="cond">Less — LESS + adjective + THAN, for any length</p>
+<ul class="ex">
+<li>Fishing in a lake is <span class="r2">less exciting</span> <span class="r3">than</span> fishing in the ocean.</li>
+<li>The bus is <span class="r2">less comfortable</span> <span class="r3">than</span> the train.</li>
+</ul>
+<p>With a short adjective, <i>not as … as</i> is more common: <i>It's not as cold as yesterday</i> sounds better than <i>It's less cold than yesterday</i>.</p>
+
+<h3>Superlatives</h3>
+<p class="cond">Short adjective — THE + -⁠EST</p>
+<ul class="ex">
+<li>Brazil is <span class="r2">the biggest</span> country <span class="r3">in</span> South America.</li>
+<li>Jupiter is <span class="r2">the largest</span> planet <span class="r3">in</span> the solar system.</li>
+</ul>
+<p class="cond">Long adjective — THE MOST + adjective</p>
+<ul class="ex">
+<li>That was <span class="r2">the most interesting</span> book I've ever read.</li>
+</ul>
+<p class="cond">The lowest degree — THE LEAST + adjective</p>
+<ul class="ex">
+<li>This is <span class="r2">the least expensive</span> option.</li>
+</ul>
+<p class="cond">IN + place or group; OF + period or number</p>
+<ul class="ex">
+<li>the tallest building <span class="r3">in</span> the city</li>
+<li>the best player <span class="r3">in</span> the team</li>
+<li>the best day <span class="r3">of</span> my life</li>
+<li>the tallest <span class="r3">of</span> the three</li>
+</ul>
+<p class="cond">With the Present Perfect and EVER</p>
+<ul class="ex">
+<li>It's <span class="r2">the best</span> pizza I've ever eaten.</li>
+</ul>
+<p class="cond">A possessive instead of THE</p>
+<ul class="ex">
+<li>She's <span class="r2">my best</span> friend. <span class="pt">— <s>my the best</s></span></li>
+<li>São Paulo is <span class="r2">Brazil's biggest</span> city.</li>
+</ul>
+
+<h3>Short or long?</h3>
+<table>
+<tr><th>Adjective</th><th>Form</th></tr>
+<tr><td>1 syllable<br><span class="pt">fast, cheap, old</span></td><td>-⁠ER, -⁠EST<br><span class="pt">faster, the cheapest</span></td></tr>
+<tr><td>2 syllables ending in -⁠Y<br><span class="pt">funny, pretty, easy</span></td><td>-⁠IER, -⁠IEST<br><span class="pt">funnier, the easiest</span></td></tr>
+<tr><td>2 syllables, others<br><span class="pt">modern, famous, careful</span></td><td>MORE, THE MOST<br><span class="pt">more modern, the most famous</span></td></tr>
+<tr><td>3 syllables or more<br><span class="pt">expensive, interesting</span></td><td>MORE, THE MOST</td></tr>
+</table>
+<p class="cond">2 syllables that take both forms</p>
+<ul class="ex">
+<li>quiet <span class="ar">→</span> <span class="r2">quieter</span> / <span class="r2">more quiet</span></li>
+<li>simple <span class="ar">→</span> <span class="r2">simpler</span> / <span class="r2">more simple</span></li>
+<li>narrow <span class="ar">→</span> <span class="r2">narrower</span>; clever <span class="ar">→</span> <span class="r2">cleverer</span></li>
+<li>friendly <span class="ar">→</span> <span class="r2">friendlier</span> / <span class="r2">more friendly</span></li>
+<li>common, polite, likely, gentle — both forms</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> -⁠ED adjectives and participles use MORE, even with one syllable: <i>more tired</i>, <i>more bored</i>, <i>more scared</i>. <span class="pt">— <s>tireder</s></span></li>
+<li><span class="tag">Exception</span> <b>fun</b>, <b>real</b>, <b>right</b> and <b>wrong</b> use MORE: <i>more fun</i>, <i>the most real</i>.</li>
+</ol>
+
+<h3>Spelling -⁠ER and -⁠EST</h3>
+<p class="cond">General rule — add ER, EST</p>
+<ul class="ex">
+<li>tall <span class="ar">→</span> <span class="r2">taller</span> <span class="ar">→</span> <span class="r2">the tallest</span></li>
+</ul>
+<p class="cond">Ending in -⁠E — add R, ST</p>
+<ul class="ex">
+<li>nice <span class="ar">→</span> <span class="r2">nicer</span> <span class="ar">→</span> <span class="r2">the nicest</span></li>
+<li>large <span class="ar">→</span> <span class="r2">larger</span></li>
+</ul>
+<p class="cond">Consonant + vowel + consonant — double the last consonant</p>
+<ul class="ex">
+<li>big <span class="ar">→</span> <span class="r2">bigger</span></li>
+<li>hot <span class="ar">→</span> <span class="r2">the hottest</span></li>
+<li>thin <span class="ar">→</span> <span class="r2">thinner</span></li>
+</ul>
+<p class="cond">Consonant + Y — Y becomes IER, IEST</p>
+<ul class="ex">
+<li>happ<s>y</s> <span class="ar">→</span> <span class="r2">happier</span></li>
+<li>eas<s>y</s> <span class="ar">→</span> <span class="r2">the easiest</span></li>
+<li>bus<s>y</s> <span class="ar">→</span> <span class="r2">busier</span></li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> W and X never double: new <span class="ar">→</span> <span class="r2">newer</span>; slow <span class="ar">→</span> <span class="r2">slower</span>; lax <span class="ar">→</span> <span class="r2">laxer</span>.</li>
+<li><span class="tag">Exception</span> Vowel + Y: the Y stays. gray <span class="ar">→</span> <span class="r2">grayer</span>; coy <span class="ar">→</span> <span class="r2">coyer</span>.</li>
+</ol>
+
+<h3>Irregular forms</h3>
+<table>
+<tr><th>Base</th><th>Comparative</th><th>Superlative</th></tr>
+<tr><td>good<br>well</td><td>better</td><td>the best</td></tr>
+<tr><td>bad<br>badly</td><td>worse</td><td>the worst</td></tr>
+<tr><td>far</td><td>farther<br>further</td><td>the farthest<br>the furthest</td></tr>
+<tr><td>little<br><span class="pt">quantity</span></td><td>less</td><td>the least</td></tr>
+<tr><td>much<br>many</td><td>more</td><td>the most</td></tr>
+</table>
+<p class="cond">Farther × further</p>
+<ul class="ex">
+<li>The beach is <span class="r2">farther</span> than I thought. <span class="pt">— physical distance; further also works</span></li>
+<li>Do you have any <span class="r2">further</span> questions? <span class="pt">— only further: additional</span></li>
+</ul>
+<p class="cond">Older × elder</p>
+<ul class="ex">
+<li>My brother is <span class="r2">older</span> <span class="r3">than</span> me.</li>
+<li>my <span class="r2">elder</span> brother, my <span class="r2">eldest</span> daughter <span class="pt">— only before a noun, for family; no THAN</span></li>
+</ul>
+<p class="cond">Later, latest × latter, last</p>
+<ul class="ex">
+<li>See you <span class="r2">later</span>. <span class="pt">— time</span></li>
+<li>Their <span class="r2">latest</span> album <span class="pt">— the most recent</span></li>
+<li>The <span class="r2">last</span> train <span class="pt">— the final one, no other after it</span></li>
+<li>The <span class="r2">latter</span> <span class="pt">— the second of two already mentioned (formal)</span></li>
+</ul>
+
+<h3>Comparing adverbs</h3>
+<p class="cond">Adverbs in -⁠LY — MORE, THE MOST</p>
+<ul class="ex">
+<li>Can you speak <span class="r2">more slowly</span>? <span class="pt">— <s>slowlier</s></span></li>
+<li>She drives <span class="r2">more carefully</span> <span class="r3">than</span> her brother.</li>
+</ul>
+<p class="cond">Short adverbs without -⁠LY — -⁠ER, -⁠EST</p>
+<ul class="ex">
+<li>He runs <span class="r2">faster</span> <span class="r3">than</span> me.</li>
+<li>Can you come <span class="r2">earlier</span>?</li>
+<li>Who works <span class="r2">the hardest</span>?</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> <b>early</b> is not an -⁠LY adverb: <i>earlier</i>, <i>the earliest</i>.</li>
+</ol>
+
+<h3>With nouns</h3>
+<p class="cond">More, the most — countable and uncountable</p>
+<ul class="ex">
+<li>I need <span class="r2">more</span> time.</li>
+<li>Who has <span class="r2">the most</span> followers?</li>
+</ul>
+<p class="cond">Less + uncountable; fewer + plural countable</p>
+<ul class="ex">
+<li><span class="r2">less</span> money, <span class="r2">less</span> time</li>
+<li><span class="r2">fewer</span> people, <span class="r2">fewer</span> cars</li>
+</ul>
+<p>In speech, many native speakers say <i>less people</i>; in formal writing, use <i>fewer</i>.</p>
+
+<h3>AS … AS</h3>
+<p class="cond">Equality</p>
+<ul class="ex">
+<li>My son is <span class="r3">as</span> tall <span class="r3">as</span> me now.</li>
+<li>Brazil is almost <span class="r3">as</span> big <span class="r3">as</span> the United States.</li>
+</ul>
+<p class="cond">Not as … as</p>
+<ul class="ex">
+<li>Mercury is <span class="r3">not as</span> hot <span class="r3">as</span> Venus, even though it's closer to the Sun.</li>
+<li>The sequel is<span class="r3">n't as</span> good <span class="r3">as</span> the first movie. <span class="pt">= It's worse.</span></li>
+</ul>
+<p class="cond">With quantities — as much as, as many as</p>
+<ul class="ex">
+<li>I don't earn <span class="r3">as</span> much <span class="r3">as</span> you.</li>
+<li>Eat <span class="r3">as</span> many <span class="r3">as</span> you want.</li>
+</ul>
+<p class="cond">Twice as, half as, just as, nearly as</p>
+<ul class="ex">
+<li>This phone is twice <span class="r3">as</span> expensive <span class="r3">as</span> that one.</li>
+<li>It's half <span class="r3">as</span> big.</li>
+<li>She's just <span class="r3">as</span> good <span class="r3">as</span> her sister.</li>
+<li>It's not nearly <span class="r3">as</span> hard <span class="r3">as</span> I thought. <span class="pt">= It's much easier.</span></li>
+</ul>
+<p class="cond">Fixed expressions</p>
+<ul class="ex">
+<li><span class="r3">as</span> soon <span class="r3">as</span> possible <span class="pt">— ASAP</span></li>
+<li><span class="r3">as</span> white <span class="r3">as</span> snow, <span class="r3">as</span> light <span class="r3">as</span> a feather <span class="pt">— traditional comparisons</span></li>
+</ul>
+
+<h3>Much more, a little more</h3>
+<p class="cond">Much, a lot, far, way</p>
+<ul class="ex">
+<li>São Paulo is much <span class="r2">bigger</span> <span class="r3">than</span> Santos. <span class="pt">— <s>very bigger</s></span></li>
+<li>This one is a lot <span class="r2">cheaper</span>.</li>
+<li>It's way <span class="r2">better</span> now. <span class="pt">— <i>way</i>: informal</span></li>
+</ul>
+<p class="cond">Even</p>
+<ul class="ex">
+<li>Today is even <span class="r2">hotter</span> <span class="r3">than</span> yesterday.</li>
+</ul>
+<p class="cond">A bit, a little, slightly</p>
+<ul class="ex">
+<li>This one is a bit <span class="r2">cheaper</span>.</li>
+<li>Prices are slightly <span class="r2">higher</span> this year.</li>
+</ul>
+<p class="cond">No, any</p>
+<ul class="ex">
+<li>It's no <span class="r2">better</span> <span class="r3">than</span> before. <span class="pt">= It hasn't improved at all.</span></li>
+<li>Do you feel any <span class="r2">better</span>?</li>
+</ul>
+<p class="cond">With superlatives — by far, the very, second</p>
+<ul class="ex">
+<li>It's by far <span class="r2">the best</span> pizza in town.</li>
+<li>This is <span class="r2">the very best</span> seat.</li>
+<li>Rio is <span class="r2">the second largest</span> city in Brazil.</li>
+</ul>
+<p class="cond">One of the + superlative + plural</p>
+<ul class="ex">
+<li>São Paulo is one of <span class="r2">the largest</span> cities <span class="r3">in</span> the world. <span class="pt">— <s>one of the largest city</s></span></li>
+</ul>
+<p class="cond">More and more — -⁠ER AND -⁠ER, MORE AND MORE</p>
+<ul class="ex">
+<li>Phones are getting <span class="r2">smaller and smaller</span>.</li>
+<li>Life is getting <span class="r2">more and more expensive</span>. <span class="pt">— <s>more expensive and more expensive</s></span></li>
+</ul>
+<p class="cond">THE … THE</p>
+<ul class="ex">
+<li><span class="r2">The sooner</span>, <span class="r2">the better</span>.</li>
+</ul>
+<p>More in the lesson The More…, The Better (B2).</p>
+
+<h3>Than me × than I am</h3>
+<ul class="ex">
+<li>She is taller <span class="r3">than</span> me. <span class="pt">— informal, the most common</span></li>
+<li>She is taller <span class="r3">than</span> I am. <span class="pt">— formal</span></li>
+<li>She is taller <span class="r3">than</span> I. <span class="pt">— correct, but sounds old-fashioned</span></li>
+</ul>
+<p class="cond">Than + other expressions</p>
+<ul class="ex">
+<li>She's busier <span class="r3">than</span> ever.</li>
+<li>It's colder <span class="r3">than</span> usual.</li>
+<li>It was easier <span class="r3">than</span> I expected.</li>
+</ul>
+
+<h3>Other ways to compare</h3>
+<table>
+<tr><th>Form</th><th>Example</th></tr>
+<tr><td><b>the same as</b></td><td>My phone is the same as yours.</td></tr>
+<tr><td><b>similar to</b></td><td>Spanish is similar to Portuguese.</td></tr>
+<tr><td><b>different from</b></td><td>This is different from the photo.</td></tr>
+<tr><td><b>like</b></td><td>She sings like a professional.</td></tr>
+<tr><td><b>superior to</b><br><b>inferior to</b></td><td>This model is superior to the old one. <span class="pt">— <s>superior than</s></span></td></tr>
+</table>
+<p>More in the lesson Like, Look Like, As (B1).</p>
+
+<h3>MOST without THE</h3>
+<ul class="ex">
+<li>Most people like music. <span class="pt">— the majority of people</span></li>
+<li>It was a most interesting talk. <span class="pt">— formal: = very interesting</span></li>
+<li>What I like most is the beach. <span class="pt">— with a verb</span></li>
+</ul>
+<p>More in the lesson Most, Most Of, Almost (A2).</p>
+
+<h3>Non-standard forms</h3>
+<p>These forms show up in songs, movies and social media. Understand them, but don't use them in formal writing.</p>
+<p class="cond">Double marking — more + -⁠ER</p>
+<ul class="ex">
+<li>more better, more easier <span class="pt">— standard: better, easier</span></li>
+<li>worser <span class="pt">— standard: worse</span></li>
+</ul>
+<p class="cond">Funner, funnest</p>
+<ul class="ex">
+<li>This game is funner. <span class="pt">— common among young people; standard: more fun</span></li>
+</ul>
+<p class="cond">Baddest — slang: the boldest, the coolest</p>
+<ul class="ex">
+<li>the baddest car in town <span class="pt">— standard, meaning "the least good": the worst</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Never combine MORE with -⁠ER.</b><br>✓ This phone is better.<br>✓ Rio is bigger.<br><span class="no">✗ <s>more better</s>, <s>more bigger</s></span></li>
+<li><b>Comparisons use THAN, not THAT or OF.</b><br>✓ Brazil is bigger than Argentina.<br><span class="no">✗ <s>bigger that Argentina</s></span><br><span class="no">✗ <s>bigger of Argentina</s></span></li>
+<li><b>Better and worse are already comparatives.</b><br>✓ better, worse<br><span class="no">✗ <s>more good</s>, <s>more bad</s></span></li>
+<li><b>"A lot bigger": MUCH, not VERY.</b><br>✓ much bigger, much better<br><span class="no">✗ <s>very bigger</s>, <s>very better</s></span></li>
+<li><b>In superlatives, a place takes IN.</b><br>✓ the tallest building in the city<br><span class="no">✗ <s>the tallest building of the city</s></span></li>
+<li><b>Superlatives need THE.</b><br>✓ It's the best restaurant in town.<br><span class="no">✗ <s>It's best restaurant in town.</s></span></li>
+<li><b>"One of the biggest" takes a plural.</b><br>✓ one of the biggest cities<br><span class="no">✗ <s>one of the biggest city</s></span></li>
+<li><b>"More" on its own, with no adjective, is MORE.</b><br>✓ I need more time.<br>✓ What I like most is the beach.<br><span class="no">✗ <s>I need time more.</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`

@@ -260,7 +260,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":8},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"comparatives","title":"Comparatives and Superlatives","area":"Inglês Cotidiano","icon":"🌎","color":"#e3eef0","level":"A2","part":8,"order":41,"tags":["comparatives","superlatives","-er","more","the most","better","worse","as … as","less","fewer","countries and cities"],"kw":["Comparativo: -ER ou MORE + THAN","Superlativo: THE -EST ou THE MOST","A ortografia","Irregulares","Outras comparações","Comparative: -ER or MORE + THAN","Superlative: THE -EST or THE MOST","Spelling","Irregulars","Other comparisons"],"v":"7eb1bcd0","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"comparatives","title":"Comparatives and Superlatives","area":"Inglês Cotidiano","icon":"🌎","color":"#e3eef0","level":"A2","part":8,"order":41,"tags":["comparatives","superlatives","-er","more","the most","better","worse","as … as","less","fewer","countries and cities"],"kw":["As palavras-chave","Comparativo","Superlativo","Curto ou longo?","A ortografia do -⁠ER e do -⁠EST","Os irregulares","Comparativo dos advérbios","Com substantivos","AS … AS — tão … quanto","Muito mais, um pouco mais","Than me × than I am","Outras formas de comparar","MOST sem THE","Key words","Comparatives","Superlatives","Short or long?","Spelling -⁠ER and -⁠EST","Irregular forms","Comparing adverbs","With nouns","AS … AS","Much more, a little more","Other ways to compare","MOST without THE"],"v":"ee667e95","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":16},
 {"id":"dialogue-medium","type":"gap","n":9},
 {"id":"dialogue-hard","type":"gap","n":10},
