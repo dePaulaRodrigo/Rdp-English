@@ -5,113 +5,749 @@ addLesson({
   tags:["question words","wh-questions","what","which","how","word order","subject questions","meeting people"],
   explanation:{
 pt:`
-    <h2>Palavras interrogativas</h2>
-    <table>
-      <tr><th>Inglês</th><th>Português</th></tr>
-      <tr><td>what</td><td>o que, qual</td></tr>
-      <tr><td>which</td><td>qual (entre opções)</td></tr>
-      <tr><td>where<br>when</td><td>onde<br>quando</td></tr>
-      <tr><td>who<br>whose</td><td>quem<br>de quem</td></tr>
-      <tr><td>why<br>because</td><td>por que (pergunta)<br>porque (resposta)</td></tr>
-      <tr><td>how</td><td>como</td></tr>
-      <tr><td>how much<br>how many</td><td>quanto (incontável)<br>quantos (contável)</td></tr>
-      <tr><td>how long<br>how often</td><td>quanto tempo<br>com que frequência</td></tr>
-    </table>
-    <h3>WHAT × WHICH</h3>
-    <ul>
-      <li><i>What</i>: pergunta aberta — What's your favorite food?</li>
-      <li><i>Which</i>: escolha entre opções conhecidas — Which do you prefer, coffee or tea?</li>
-      <li>What + substantivo: What time…?<br>What color…?<br>What kind of music…?</li>
-    </ul>
-    <h3>HOW + adjetivo</h3>
-    <p>How old…?<br>How tall…?<br>How far…?<br>How long…? (duração ou comprimento)<br>How come…? (informal, = why)</p>
-    <h3>Como é × como está</h3>
-    <ul>
-      <li><b>What's</b> your city <b>like</b>? — Como é a sua cidade?</li>
-      <li><b>How is</b> your mother? — Como está a sua mãe?</li>
-      <li><b>What does</b> he <b>look like</b>? — Como ele é (fisicamente)?</li>
-    </ul>
-    <h3>A ordem da pergunta</h3>
-    <p><b>WH + auxiliar + sujeito + verbo</b>: Where <b>do you</b> live?<br>What <b>does she</b> do?<br>Why <b>did they</b> leave? Com o To Be: Where <b>is she</b>?</p>
-    <p>De sim/não para aberta, basta acrescentar a WH-word: Is it a good company? → <b>Why</b> is it a good company?</p>
-    <h3>Pergunta sobre o sujeito: sem DO</h3>
-    <ul>
-      <li><b>Who called</b> you? — quem ligou<br><b>Who did</b> you <b>call</b>? — para quem você ligou</li>
-      <li>What happened? (<s>What did happen?</s>)</li>
-    </ul>
-    <h3>Preposição no fim</h3>
-    <p>Where are you <b>from</b>?<br>What are you talking <b>about</b>?<br>Who is the gift <b>for</b>?</p>
-    <h3>Pergunta indireta</h3>
-    <p>Depois de <i>Could you tell me…</i> ou <i>Do you know…</i>, volta a ordem normal: Could you tell me where <b>the station is</b>? (<s>where is the station</s>)</p>
-    <p class="note">Sugestões: <b>Why don't we</b> take a taxi?<br><b>What about</b> / <b>How about</b> a pizza tonight?</p>
-    <h3>Cuidado</h3>
-    <p>Algumas perguntas comuns não se traduzem palavra por palavra:</p>
-    <table>
-      <tr><th>Português</th><th>Inglês</th><th>Não diga</th></tr>
-      <tr><td>Qual é o seu nome?</td><td>What's your name?</td><td><s>Which is your name?</s></td></tr>
-      <tr><td>Quantos anos você tem?</td><td>How old are you?</td><td><s>How many years do you have?</s></td></tr>
-      <tr><td>Como se diz "saudade" em inglês?</td><td>How do you say "saudade" in English?</td><td><s>How do you call…?</s></td></tr>
-      <tr><td>Como se chama isto?</td><td>What do you call this?</td><td><s>How do you call this?</s></td></tr>
-      <tr><td>Qual é a diferença?</td><td>What's the difference?</td><td><s>Which is the difference?</s></td></tr>
-    </table>
-    <ul>
-      <li><b>"Qual" só vira WHICH quando há opções conhecidas</b>: <b>Which</b> bus goes downtown, the 15 or the 22? Sem opções à vista, é WHAT.</li>
-      <li><b>WHY pergunta; BECAUSE responde.</b> São palavras diferentes, ao contrário de "por que" e "porque": <b>Why</b> are you late? — <b>Because</b> the bus broke down.</li>
-    </ul>`,
+<div class="kit">
+<h2>Question Words</h2>
+<p class="gist">As palavras interrogativas abrem as perguntas que pedem uma informação, não um "sim" ou "não".<br>Quase todas começam com WH; por isso se chamam <i>WH-words</i>.</p>
+<div class="legend"><span class="r3">palavra interrogativa</span><span class="r4">auxiliar ou To Be</span><span class="r1">sujeito</span><span class="r2">verbo</span></div>
+
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td><span class="r3">what</span></td><td>o que, qual</td></tr>
+<tr><td><span class="r3">which</span></td><td>qual, quais (entre opções)</td></tr>
+<tr><td><span class="r3">who</span></td><td>quem</td></tr>
+<tr><td><span class="r3">whom</span></td><td>quem (objeto; formal)</td></tr>
+<tr><td><span class="r3">whose</span></td><td>de quem</td></tr>
+<tr><td><span class="r3">where</span></td><td>onde, aonde</td></tr>
+<tr><td><span class="r3">when</span></td><td>quando</td></tr>
+<tr><td><span class="r3">why</span></td><td>por que</td></tr>
+<tr><td><span class="r3">how</span></td><td>como</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> from?</li>
+<li><span class="r3">When</span> <span class="r4">is</span> <span class="r1">your next trip</span>?</li>
+<li><span class="r3">Why</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">study</span> English?</li>
+</ul>
+
+<h3>A pronúncia</h3>
+<p class="cond">WH soa como W — o H não se pronuncia</p>
+<ul class="ex">
+<li><span class="r3">what</span> /wʌt/, <span class="r3">where</span> /wɛr/, <span class="r3">when</span> /wɛn/, <span class="r3">why</span> /waɪ/, <span class="r3">which</span> /wɪtʃ/</li>
+</ul>
+<p class="cond">Who, whom, whose — aqui é o W que some, e o H soa como o R de "rato"</p>
+<ul class="ex">
+<li><span class="r3">who</span> /huː/, <span class="r3">whom</span> /huːm/, <span class="r3">whose</span> /huːz/</li>
+</ul>
+<p><i>Where</i> soa igual a <i>wear</i> (vestir); <i>which</i> soa igual a <i>witch</i> (bruxa); <i>whose</i> soa igual a <i>who's</i> (who is).</p>
+
+<h3>WHAT</h3>
+<p class="cond">"O que" — pergunta aberta</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">want</span>?</li>
+<li><span class="r3">What</span>'s <span class="r1">that</span>? <span class="pt">= O que é aquilo?</span></li>
+<li><span class="r3">What</span> <span class="r4">does</span> <span class="r1">"saudade"</span> <span class="r2">mean</span>? <span class="pt">= O que significa "saudade"?</span></li>
+</ul>
+<p class="cond">"Qual" — quando não há opções definidas</p>
+<ul class="ex">
+<li><span class="r3">What</span>'s <span class="r1">your name</span>? <span class="pt">= Qual é o seu nome?</span></li>
+<li><span class="r3">What</span>'s <span class="r1">the capital of Australia</span>? <span class="pt">— Canberra</span></li>
+<li><span class="r3">What</span>'s <span class="r1">the difference</span>? <span class="pt">= Qual é a diferença?</span></li>
+</ul>
+<p class="cond">What + substantivo — "que…", "qual…"</p>
+<ul class="ex">
+<li><span class="r3">What time</span> <span class="r4">is</span> <span class="r1">it</span>? <span class="pt">= Que horas são?</span></li>
+<li><span class="r3">What color</span> <span class="r4">is</span> <span class="r1">your car</span>? <span class="pt">= De que cor é o seu carro?</span></li>
+<li><span class="r3">What kind of music</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span>? <span class="pt">= Que tipo de música você curte?</span></li>
+<li><span class="r3">What size</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">wear</span>? <span class="pt">= Que número você veste?</span></li>
+<li><span class="r3">What day</span> <span class="r4">is</span> <span class="r1">it</span> today? <span class="pt">= Que dia (da semana) é hoje?</span></li>
+<li><span class="r3">What</span>'s <span class="r1">the date</span> today? <span class="pt">= Que dia (do mês) é hoje?</span></li>
+</ul>
+<p class="cond">What… for? — para quê, para que serve</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">is</span> <span class="r1">this button</span> for? <span class="pt">= Para que serve este botão?</span></li>
+<li><span class="r3">What</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">do</span> that for? <span class="pt">= Por que você fez isso? — com tom de reclamação</span></li>
+</ul>
+<p class="cond">What… called? — o nome de algo</p>
+<ul class="ex">
+<li><span class="r3">What</span>'s <span class="r1">this</span> called in English? <span class="pt">= Como se chama isto em inglês?</span></li>
+<li><span class="r3">What</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">call</span> this in English?</li>
+</ul>
+<p class="cond">What if…? — e se…?</p>
+<ul class="ex">
+<li><span class="r3">What if</span> it rains? <span class="pt">= E se chover?</span></li>
+</ul>
+
+<h3>WHICH</h3>
+<p class="cond">"Qual", "quais" — escolha entre opções conhecidas</p>
+<ul class="ex">
+<li><span class="r3">Which</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">prefer</span>, coffee or tea?</li>
+<li><span class="r3">Which bus</span> <span class="r2">goes</span> downtown, the 15 or the 22?</li>
+<li><span class="r3">Which</span> <span class="r4">is</span> <span class="r1">your bag</span>? The black one or the red one?</li>
+</ul>
+<p class="cond">Which one, which ones — "qual deles"</p>
+<ul class="ex">
+<li>I like these shoes. — <span class="r3">Which ones</span>? <span class="pt">= Quais?</span></li>
+</ul>
+<p class="cond">Which of + the, these, them…</p>
+<ul class="ex">
+<li><span class="r3">Which of these phones</span> <span class="r4">is</span> <span class="r1">yours</span>?</li>
+<li><span class="r3">Which of you</span> <span class="r2">speaks</span> Spanish? <span class="pt">= Qual de vocês fala espanhol?</span></li>
+</ul>
+<p>Muitas vezes os dois servem: <i>What color</i> e <i>Which color do you want?</i> <i>What</i> pensa em todas as cores do mundo; <i>which</i>, nas cores que estão à venda ali.</p>
+
+<h3>WHO, WHOM, WHOSE</h3>
+<p class="cond">Who — quem</p>
+<ul class="ex">
+<li><span class="r3">Who</span> <span class="r4">is</span> <span class="r1">that woman</span>?</li>
+<li><span class="r3">Who</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">invite</span>? <span class="pt">= Quem você convidou?</span></li>
+</ul>
+<p class="cond">Whom — quem como objeto, só em textos formais</p>
+<ul class="ex">
+<li><span class="r3">Whom</span> <span class="r4">did</span> <span class="r1">the committee</span> <span class="r2">choose</span>? <span class="pt">— na fala: Who did the committee choose?</span></li>
+<li>To <span class="r3">whom</span> <span class="r4">should</span> <span class="r1">I</span> <span class="r2">address</span> the letter? <span class="pt">— na fala: Who should I address the letter to?</span></li>
+</ul>
+<p>Depois de preposição, a norma formal pede <i>whom</i>: <i>with whom</i>, <i>to whom</i>. Na fala, a preposição vai para o fim e fica <i>who</i>.</p>
+<p class="cond">Whose — de quem</p>
+<ul class="ex">
+<li><span class="r3">Whose phone</span> <span class="r4">is</span> <span class="r1">this</span>? <span class="pt">= De quem é este celular?</span></li>
+<li><span class="r3">Whose</span> <span class="r4">is</span> <span class="r1">this</span>?</li>
+</ul>
+<p>Os detalhes de <i>whose</i> estão na lição Whose (A2).</p>
+
+<h3>WHERE e WHEN</h3>
+<p class="cond">Where — onde, aonde, de onde</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">live</span>? <span class="pt">= Onde você mora?</span></li>
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">going</span>? <span class="pt">= Aonde você vai?</span></li>
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> from? <span class="pt">= De onde você é?</span></li>
+<li><span class="r3">Where</span> to? <span class="pt">= Para onde? — pergunta do taxista</span></li>
+</ul>
+<p class="cond">When — quando</p>
+<ul class="ex">
+<li><span class="r3">When</span> <span class="r4">is</span> <span class="r1">your birthday</span>?</li>
+<li><span class="r3">When</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">arrive</span>?</li>
+</ul>
+<p class="cond">When × what time</p>
+<ul class="ex">
+<li><span class="r3">When</span> <span class="r4">does</span> <span class="r1">the course</span> <span class="r2">start</span>? — In March.</li>
+<li><span class="r3">What time</span> <span class="r4">does</span> <span class="r1">the class</span> <span class="r2">start</span>? — At 7:30.</li>
+</ul>
+<p>Para pedir a hora exata, <i>what time</i> é o mais natural.</p>
+
+<h3>WHY</h3>
+<p class="cond">Why pergunta, because responde</p>
+<ul class="ex">
+<li><span class="r3">Why</span> <span class="r4">are</span> <span class="r1">you</span> late?<ul class="ex"><li>Because the bus broke down.</li></ul></li>
+</ul>
+<p>Em português, "por que" e "porque" diferem só na escrita. Em inglês, são palavras diferentes: <i>why</i> e <i>because</i>.</p>
+<p class="cond">Why not? — por que não?</p>
+<ul class="ex">
+<li>Let's go to the beach! — <span class="r3">Why not</span>? <span class="pt">= Por que não? Vamos!</span></li>
+<li>I can't come. — <span class="r3">Why not</span>? <span class="pt">= Por que não pode?</span></li>
+</ul>
+<p class="cond">Why don't you…? Why don't we…? — sugestão</p>
+<ul class="ex">
+<li><span class="r3">Why</span> <span class="r4">don't</span> <span class="r1">we</span> <span class="r2">take</span> a taxi? <span class="pt">= Por que a gente não pega um táxi?</span></li>
+<li><span class="r3">Why</span> <span class="r4">don't</span> <span class="r1">you</span> <span class="r2">call</span> her? <span class="pt">= Por que você não liga para ela?</span></li>
+</ul>
+<p class="cond">How come…? — informal, = why, sem inversão</p>
+<ul class="ex">
+<li><span class="r3">How come</span> <span class="r1">you</span>'re late? <span class="pt">= Como assim você se atrasou?</span></li>
+<li><span class="r3">How come</span> <span class="r1">she</span> <span class="r2">knows</span> my name? <span class="pt">— <s>How come does she know…?</s></span></li>
+</ul>
+<p><i>How come</i> expressa surpresa e mantém a ordem da afirmativa: sem <i>do</i>, <i>does</i>, <i>did</i>.</p>
+
+<h3>HOW</h3>
+<p class="cond">How — de que maneira, por que meio</p>
+<ul class="ex">
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">go</span> to work? — By bus.</li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">say</span> "saudade" in English? <span class="pt">= Como se diz…?</span></li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">spell</span> your name? <span class="pt">= Como se escreve…?</span></li>
+</ul>
+<p class="cond">How — estado, saúde, como algo foi</p>
+<ul class="ex">
+<li><span class="r3">How</span> <span class="r4">are</span> <span class="r1">you</span>? <span class="pt">= Como vai?</span></li>
+<li><span class="r3">How</span> <span class="r4">was</span> <span class="r1">the trip</span>? <span class="pt">= Como foi a viagem?</span></li>
+<li><span class="r3">How</span>'s <span class="r1">it</span> <span class="r2">going</span>? <span class="pt">= Como vão as coisas?</span></li>
+</ul>
+<p class="cond">How much e how many — quanto, quantos</p>
+<ul class="ex">
+<li><span class="r3">How much</span> money <span class="r4">do</span> <span class="r1">you</span> <span class="r2">need</span>? <span class="pt">— incontável</span></li>
+<li><span class="r3">How many</span> people <span class="r4">are</span> there? <span class="pt">— contável no plural</span></li>
+<li><span class="r3">How much</span> <span class="r4">is</span> <span class="r1">it</span>? <span class="r3">How much</span> <span class="r4">does</span> <span class="r1">it</span> <span class="r2">cost</span>? <span class="pt">= Quanto custa?</span></li>
+</ul>
+<p>A diferença entre contável e incontável está na lição Many, Much, A Lot Of (A1).</p>
+<p class="cond">How + adjetivo ou advérbio — "quão", "qual é o tamanho…"</p>
+<table>
+<tr><th>Pergunta</th><th>Português</th></tr>
+<tr><td>How old…?</td><td>Quantos anos…?</td></tr>
+<tr><td>How tall…?</td><td>Qual é a altura (de pessoa, prédio)…?</td></tr>
+<tr><td>How high…?</td><td>Qual é a altura (de montanha, de algo no alto)…?</td></tr>
+<tr><td>How far…?</td><td>A que distância…?</td></tr>
+<tr><td>How long…?</td><td>Quanto tempo…?<br>Qual é o comprimento…?</td></tr>
+<tr><td>How often…?</td><td>Com que frequência…?</td></tr>
+<tr><td>How big…?</td><td>De que tamanho…?</td></tr>
+<tr><td>How deep…?<br>How wide…?</td><td>Qual é a profundidade…?<br>Qual é a largura…?</td></tr>
+<tr><td>How fast…?</td><td>Com que velocidade…?</td></tr>
+<tr><td>How well…?</td><td>Até que ponto, quão bem…?</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r3">How old</span> <span class="r4">are</span> <span class="r1">you</span>? — I'm 25. <span class="pt">— <s>How many years do you have?</s></span></li>
+<li><span class="r3">How high</span> <span class="r4">is</span> <span class="r1">Mount Everest</span>? — 8,849 meters.</li>
+<li><span class="r3">How far</span> <span class="r4">is</span> <span class="r1">the Moon</span>? — About 384,000 kilometers.</li>
+<li><span class="r3">How long</span> <span class="r4">is</span> <span class="r1">the movie</span>? — Two hours. <span class="pt">— duração</span></li>
+<li><span class="r3">How long</span> <span class="r4">is</span> <span class="r1">the bridge</span>? — Three kilometers. <span class="pt">— comprimento</span></li>
+<li><span class="r3">How long</span> <span class="r4">does</span> <span class="r1">it</span> <span class="r2">take</span> to get there? <span class="pt">= Quanto tempo leva para chegar lá?</span></li>
+<li><span class="r3">How well</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">know</span> him?</li>
+</ul>
+<p class="cond">How long ago? — há quanto tempo (o fato terminou)</p>
+<ul class="ex">
+<li><span class="r3">How long ago</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">move</span>? — Two years ago.</li>
+</ul>
+<p><i>How long have you lived here?</i> pergunta pela duração até agora. A diferença está na lição For, Since, Ago (A2).</p>
+
+<h3>Como é, como está, como você gosta</h3>
+<p>"Como" tem várias traduções, conforme o que se pergunta.</p>
+<p class="cond">What… like? — características, personalidade</p>
+<ul class="ex">
+<li><span class="r3">What</span>'s <span class="r1">your city</span> like? <span class="pt">= Como é a sua cidade?</span></li>
+<li><span class="r3">What</span>'s <span class="r1">your boss</span> like? — She's very organized.</li>
+</ul>
+<p class="cond">How is…? — saúde, momento</p>
+<ul class="ex">
+<li><span class="r3">How</span>'s <span class="r1">your boss</span>? — Better. She was sick last week.</li>
+</ul>
+<p class="cond">What… look like? — aparência</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">does</span> <span class="r1">he</span> <span class="r2">look</span> like? <span class="pt">= Como ele é (fisicamente)?</span> — He's tall, with short hair.</li>
+</ul>
+<p class="cond">What do you like? × How do you like…?</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span>? <span class="pt">= Do que você gosta?</span></li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span> your new job? <span class="pt">= O que você está achando do novo emprego?</span></li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span> your coffee? — Black, no sugar. <span class="pt">= Como você prefere o café?</span></li>
+</ul>
+
+<h3>Sugestões e ofertas</h3>
+<p class="cond">What about…? How about…? — que tal…?</p>
+<ul class="ex">
+<li><span class="r3">What about</span> a pizza tonight?</li>
+<li><span class="r3">How about</span> going to the movies? <span class="pt">— verbo com -⁠ING</span></li>
+</ul>
+<p class="cond">What about…? — e quanto a…?</p>
+<ul class="ex">
+<li>I'm fine. <span class="r3">What about</span> you? <span class="pt">= E você?</span></li>
+</ul>
+
+<h3>A ordem da pergunta</h3>
+<div class="formula"><span class="r3">palavra interrogativa</span><i>+</i><span class="r4">auxiliar</span><i>+</i><span class="r1">sujeito</span><i>+</i><span class="r2">verbo</span><i>+</i><span>complemento</span><i>?</i></div>
+<p class="cond">De pergunta sim/não para pergunta aberta — basta pôr a WH-word na frente</p>
+<ul class="ex">
+<li><span class="r4">Is</span> <span class="r1">it</span> a good company? — Yes, it is!<ul class="ex"><li><span class="r3">Why</span> <span class="r4">is</span> <span class="r1">it</span> a good company?</li></ul></li>
+<li><span class="r4">Do</span> <span class="r1">you</span> <span class="r2">live</span> in Recife?<ul class="ex"><li><span class="r3">Where</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">live</span>?</li></ul></li>
+</ul>
+<p class="cond">O auxiliar muda com o tempo verbal</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">work</span>? <span class="pt">— presente</span></li>
+<li><span class="r3">What</span> <span class="r4">does</span> <span class="r1">she</span> <span class="r2">do</span>? <span class="pt">= O que ela faz (de profissão)?</span></li>
+<li><span class="r3">Why</span> <span class="r4">did</span> <span class="r1">they</span> <span class="r2">leave</span>? <span class="pt">— passado</span></li>
+<li><span class="r3">What</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">doing</span>? <span class="pt">— agora</span></li>
+<li><span class="r3">How long</span> <span class="r4">have</span> <span class="r1">you</span> <span class="r2">lived</span> here? <span class="pt">— present perfect</span></li>
+<li><span class="r3">When</span> <span class="r4">will</span> <span class="r1">you</span> <span class="r2">be</span> back? <span class="pt">— futuro</span></li>
+<li><span class="r3">Where</span> <span class="r4">can</span> <span class="r1">I</span> <span class="r2">buy</span> tickets? <span class="pt">— verbo modal</span></li>
+</ul>
+<p class="cond">Com o To Be, ele mesmo vai antes do sujeito</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">is</span> <span class="r1">she</span>?</li>
+<li><span class="r3">Why</span> <span class="r4">are</span> <span class="r1">you</span> sad?</li>
+<li><span class="r3">How old</span> <span class="r4">was</span> <span class="r1">your grandfather</span>?</li>
+</ul>
+
+<h3>Pergunta sobre o sujeito — sem auxiliar</h3>
+<p>Quando a palavra interrogativa é o próprio sujeito, não há <i>do</i>, <i>does</i>, <i>did</i>, e a ordem é a da afirmativa.</p>
+<p class="cond">Who, what, which, whose, how many como sujeito</p>
+<ul class="ex">
+<li><span class="r3">Who</span> <span class="r2">called</span> you? <span class="pt">= Quem ligou para você? — who é o sujeito</span></li>
+<li><span class="r3">Who</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">call</span>? <span class="pt">= Para quem você ligou? — you é o sujeito</span></li>
+<li><span class="r3">What</span> <span class="r2">happened</span>? <span class="pt">— <s>What did happen?</s></span></li>
+<li><span class="r3">Which team</span> <span class="r2">won</span> the game?</li>
+<li><span class="r3">Whose car</span> <span class="r2">is blocking</span> the gate?</li>
+<li><span class="r3">How many people</span> <span class="r2">came</span> to the party?</li>
+</ul>
+<p class="cond">No presente, o verbo ganha S</p>
+<ul class="ex">
+<li><span class="r3">Who</span> <span class="r2">lives</span> here? <span class="pt">— mesmo que a resposta seja "two students"</span></li>
+<li><span class="r3">What</span> <span class="r2">makes</span> you happy?</li>
+</ul>
+
+<h3>A preposição vai para o fim</h3>
+<p class="cond">Na fala e na maioria dos textos</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">from</span>? <span class="pt">= De onde você é?</span></li>
+<li><span class="r3">What</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">talking</span> about? <span class="pt">= Sobre o que vocês estão falando?</span></li>
+<li><span class="r3">Who</span> <span class="r4">is</span> <span class="r1">the gift</span> for? <span class="pt">= Para quem é o presente?</span></li>
+<li><span class="r3">Who</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">live</span> with? <span class="pt">= Com quem você mora?</span></li>
+<li><span class="r3">What</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">looking</span> at? <span class="pt">= Para o que você está olhando?</span></li>
+</ul>
+<p class="cond">Na norma formal, a preposição pode vir antes — com whom e which</p>
+<ul class="ex">
+<li>With <span class="r3">whom</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">discuss</span> the contract?</li>
+<li>In <span class="r3">which</span> year <span class="r4">was</span> <span class="r1">the company</span> <span class="r2">founded</span>?</li>
+</ul>
+<p>Com <i>where</i>, não se usa <i>at</i> nem <i>in</i> no fim: <i>Where do you work?</i> <span class="pt">— <s>Where do you work at?</s> na norma padrão</span></p>
+
+<h3>Perguntas curtas</h3>
+<p>Na conversa, a palavra interrogativa sozinha, ou com uma preposição, já é uma pergunta completa.</p>
+<ul class="ex">
+<li>I'm going on a trip. — <span class="r3">Where</span>? <span class="r3">When</span>? <span class="r3">Who</span> with? <span class="pt">= Com quem?</span></li>
+<li>I need some money. — <span class="r3">What</span> for? <span class="pt">= Para quê?</span></li>
+<li>Let's buy something for dinner. — Like <span class="r3">what</span>? <span class="pt">= Tipo o quê?</span></li>
+</ul>
+
+<h3>Pergunta indireta</h3>
+<p>Depois de <i>Do you know…</i>, <i>Could you tell me…</i> e <i>I wonder…</i>, a ordem volta a ser a da afirmativa, sem auxiliar.</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">is</span> <span class="r1">the station</span>?<ul class="ex"><li>Could you tell me <span class="r3">where</span> <span class="r1">the station</span> <span class="r4">is</span>? <span class="pt">— <s>where is the station</s></span></li></ul></li>
+<li><span class="r3">What time</span> <span class="r4">does</span> <span class="r1">the store</span> <span class="r2">open</span>?<ul class="ex"><li>Do you know <span class="r3">what time</span> <span class="r1">the store</span> <span class="r2">opens</span>?</li></ul></li>
+</ul>
+<p>O assunto continua na lição Reported and Indirect Questions (B2).</p>
+
+<h3>Ênfase e surpresa</h3>
+<p class="cond">What on earth…? Why on earth…? — "o que é que…", "por que cargas-d'água…"</p>
+<ul class="ex">
+<li><span class="r3">What on earth</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">doing</span>?</li>
+<li><span class="r3">Why on earth</span> <span class="r4">did</span> <span class="r1">he</span> <span class="r2">say</span> that?</li>
+</ul>
+<p>Na fala informal, também se ouve <i>What the heck…?</i> e formas mais fortes, que vale não imitar.</p>
+<p class="cond">Pergunta-eco — a palavra interrogativa fica no lugar da informação, com a voz subindo</p>
+<ul class="ex">
+<li>I paid three thousand dollars for it. — You paid <span class="r3">how much</span>?</li>
+<li>She moved to Iceland. — She moved <span class="r3">where</span>?</li>
+</ul>
+<p>É uma reação de espanto ou um pedido para repetir; não serve para perguntas normais.</p>
+
+<h3>What e how em exclamações</h3>
+<p class="cond">What a + substantivo, what + plural ou incontável</p>
+<ul class="ex">
+<li><span class="r3">What</span> a beautiful day! <span class="pt">= Que dia lindo!</span></li>
+<li><span class="r3">What</span> nice people! <span class="pt">= Que gente simpática!</span></li>
+</ul>
+<p class="cond">How + adjetivo</p>
+<ul class="ex">
+<li><span class="r3">How</span> nice! <span class="pt">= Que legal!</span></li>
+<li><span class="r3">How</span> kind of you! <span class="pt">= Que gentileza a sua!</span></li>
+</ul>
+<p>Nas exclamações não há inversão nem ponto de interrogação.</p>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em séries, músicas e redes sociais. Entenda, mas, em textos formais, use a forma padrão.</p>
+<p class="cond">Sem o To Be ou sem o auxiliar</p>
+<ul class="ex">
+<li>Where you at? <span class="pt">— padrão: Where are you?</span></li>
+<li>What you doing? <span class="pt">— padrão: What are you doing?</span></li>
+<li>How you doin'? <span class="pt">— padrão: How are you doing?</span></li>
+</ul>
+<p class="cond">Where's com plural</p>
+<ul class="ex">
+<li>Where's my keys? <span class="pt">— padrão: Where are my keys?</span></li>
+</ul>
+<p class="cond">Grafias que imitam a pronúncia</p>
+<ul class="ex">
+<li>Whatcha doing? <span class="pt">= What are you doing?</span></li>
+<li>Wassup? Sup? <span class="pt">= What's up? = E aí?</span></li>
+<li>wut, wat <span class="pt">= what</span>; y <span class="pt">= why</span>; hw <span class="pt">= how</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>"Qual" sem opções definidas é what.</b><br>✓ What's your name?<br>✓ What's the difference?<br><span class="no">✗ <s>Which is your name?</s></span></li>
+<li><b>Idade se pergunta com how old.</b><br>✓ How old are you?<br><span class="no">✗ <s>How many years do you have?</s></span></li>
+<li><b>"Como se chama?" é what… called, não how.</b><br>✓ What do you call this in English?<br>✓ What's this called?<br><span class="no">✗ <s>How do you call this?</s></span></li>
+<li><b>Não esqueça o auxiliar.</b><br>✓ Where do you live?<br><span class="no">✗ <s>Where you live?</s></span></li>
+<li><b>Quando o "quê" é o objeto, use do ou does.</b><br>✓ What does "saudade" mean?<br><span class="no">✗ <s>What means "saudade"?</s></span></li>
+<li><b>Quando a palavra interrogativa é o sujeito, sem auxiliar.</b><br>✓ Who called you?<br><span class="no">✗ <s>Who did call you?</s></span></li>
+<li><b>"Quanto custa" também precisa da ordem da pergunta.</b><br>✓ How much is it?<br>✓ How much does it cost?<br><span class="no">✗ <s>How much costs it?</s></span></li>
+<li><b>Many para contáveis, much para incontáveis.</b><br>✓ How many people?<br><span class="no">✗ <s>How much people?</s></span></li>
+<li><b>"De quem" é whose.</b><br>✓ Whose bag is this?<br><span class="no">✗ <s>Of who is this bag?</s></span></li>
+<li><b>Why pergunta, because responde.</b><br>✓ Why are you late? — Because I missed the bus.<br><span class="no">✗ <s>Because are you late?</s></span></li>
+<li><b>"Como é" (características) não é how.</b><br>✓ What's your new boss like?<br><span class="no">✗ <s>How is your new boss?</s> — isso pergunta como ele está</span></li>
+<li><b>Na pergunta indireta, sem inversão.</b><br>✓ Do you know where she lives?<br><span class="no">✗ <s>Do you know where does she live?</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Question words</h2>
-    <table>
-      <tr><th>Word</th><th>Asks about</th></tr>
-      <tr><td>what</td><td>things, information</td></tr>
-      <tr><td>which</td><td>a choice between options</td></tr>
-      <tr><td>where<br>when</td><td>place<br>time</td></tr>
-      <tr><td>who<br>whose</td><td>people<br>owner</td></tr>
-      <tr><td>why<br>because</td><td>reason (question)<br>reason (answer)</td></tr>
-      <tr><td>how</td><td>manner, condition</td></tr>
-      <tr><td>how much<br>how many</td><td>uncountable<br>countable quantity</td></tr>
-      <tr><td>how long<br>how often</td><td>duration<br>frequency</td></tr>
-    </table>
-    <h3>WHAT × WHICH</h3>
-    <ul>
-      <li><i>What</i>: open question — What's your favorite food?</li>
-      <li><i>Which</i>: choice between known options — Which do you prefer, coffee or tea?</li>
-      <li>What + noun: What time…?<br>What color…?<br>What kind of music…?</li>
-    </ul>
-    <h3>HOW + adjective</h3>
-    <p>How old…?<br>How tall…?<br>How far…?<br>How long…? (duration or length)<br>How come…? (informal, = why)</p>
-    <h3>What is it like × how is it</h3>
-    <ul>
-      <li><b>What's</b> your city <b>like</b>? — its characteristics</li>
-      <li><b>How is</b> your mother? — her health, her situation now</li>
-      <li><b>What does</b> he <b>look like</b>? — his appearance</li>
-    </ul>
-    <h3>Word order</h3>
-    <p><b>WH + auxiliary + subject + verb</b>: Where <b>do you</b> live?<br>What <b>does she</b> do?<br>Why <b>did they</b> leave? With To Be: Where <b>is she</b>?</p>
-    <p>To turn a yes/no question into an open one, add the WH-word: Is it a good company? → <b>Why</b> is it a good company?</p>
-    <h3>Subject questions: no DO</h3>
-    <ul>
-      <li><b>Who called</b> you? — who is the subject<br><b>Who did</b> you <b>call</b>? — you is the subject</li>
-      <li>What happened? (<s>What did happen?</s>)</li>
-    </ul>
-    <h3>Prepositions at the end</h3>
-    <p>Where are you <b>from</b>?<br>What are you talking <b>about</b>?<br>Who is the gift <b>for</b>?</p>
-    <h3>Indirect questions</h3>
-    <p>After <i>Could you tell me…</i> or <i>Do you know…</i>, use normal word order: Could you tell me where <b>the station is</b>? (<s>where is the station</s>)</p>
-    <p class="note">Suggestions: <b>Why don't we</b> take a taxi?<br><b>What about</b> / <b>How about</b> a pizza tonight?</p>
-    <h3>Careful</h3>
-    <p>Some common questions can't be translated word for word from Portuguese:</p>
-    <table>
-      <tr><th>Portuguese</th><th>English</th><th>Don't say</th></tr>
-      <tr><td>Qual é o seu nome?</td><td>What's your name?</td><td><s>Which is your name?</s></td></tr>
-      <tr><td>Quantos anos você tem?</td><td>How old are you?</td><td><s>How many years do you have?</s></td></tr>
-      <tr><td>Como se diz "saudade" em inglês?</td><td>How do you say "saudade" in English?</td><td><s>How do you call…?</s></td></tr>
-      <tr><td>Como se chama isto?</td><td>What do you call this?</td><td><s>How do you call this?</s></td></tr>
-      <tr><td>Qual é a diferença?</td><td>What's the difference?</td><td><s>Which is the difference?</s></td></tr>
-    </table>
-    <ul>
-      <li><b>"Qual" becomes WHICH only with known options</b>: <b>Which</b> bus goes downtown, the 15 or the 22? With no options in view, use WHAT.</li>
-      <li><b>WHY asks; BECAUSE answers.</b> They are different words: <b>Why</b> are you late? — <b>Because</b> the bus broke down.</li>
-    </ul>`
+<div class="kit">
+<h2>Question Words</h2>
+<p class="gist">Question words open questions that ask for information, not for a "yes" or "no".<br>Almost all of them start with WH, which is why they're called <i>WH-words</i>.</p>
+<div class="legend"><span class="r3">question word</span><span class="r4">auxiliary or To Be</span><span class="r1">subject</span><span class="r2">verb</span></div>
+
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td><span class="r3">what</span></td><td>o que, qual</td></tr>
+<tr><td><span class="r3">which</span></td><td>qual, quais (among options)</td></tr>
+<tr><td><span class="r3">who</span></td><td>quem</td></tr>
+<tr><td><span class="r3">whom</span></td><td>quem (object; formal)</td></tr>
+<tr><td><span class="r3">whose</span></td><td>de quem</td></tr>
+<tr><td><span class="r3">where</span></td><td>onde, aonde</td></tr>
+<tr><td><span class="r3">when</span></td><td>quando</td></tr>
+<tr><td><span class="r3">why</span></td><td>por que</td></tr>
+<tr><td><span class="r3">how</span></td><td>como</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> from?</li>
+<li><span class="r3">When</span> <span class="r4">is</span> <span class="r1">your next trip</span>?</li>
+<li><span class="r3">Why</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">study</span> English?</li>
+</ul>
+
+<h3>Pronunciation</h3>
+<p class="cond">WH sounds like W — the H is silent</p>
+<ul class="ex">
+<li><span class="r3">what</span> /wʌt/, <span class="r3">where</span> /wɛr/, <span class="r3">when</span> /wɛn/, <span class="r3">why</span> /waɪ/, <span class="r3">which</span> /wɪtʃ/</li>
+</ul>
+<p class="cond">Who, whom, whose — here the W is silent, and the H sounds like the R in "rato"</p>
+<ul class="ex">
+<li><span class="r3">who</span> /huː/, <span class="r3">whom</span> /huːm/, <span class="r3">whose</span> /huːz/</li>
+</ul>
+<p><i>Where</i> sounds the same as <i>wear</i>; <i>which</i> sounds the same as <i>witch</i>; <i>whose</i> sounds the same as <i>who's</i> (who is).</p>
+
+<h3>WHAT</h3>
+<p class="cond">"O que" — an open question</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">want</span>?</li>
+<li><span class="r3">What</span>'s <span class="r1">that</span>? <span class="pt">= O que é aquilo?</span></li>
+<li><span class="r3">What</span> <span class="r4">does</span> <span class="r1">"saudade"</span> <span class="r2">mean</span>? <span class="pt">= O que significa "saudade"?</span></li>
+</ul>
+<p class="cond">"Qual" — when there are no set options</p>
+<ul class="ex">
+<li><span class="r3">What</span>'s <span class="r1">your name</span>? <span class="pt">= Qual é o seu nome?</span></li>
+<li><span class="r3">What</span>'s <span class="r1">the capital of Australia</span>? <span class="pt">— Canberra</span></li>
+<li><span class="r3">What</span>'s <span class="r1">the difference</span>? <span class="pt">= Qual é a diferença?</span></li>
+</ul>
+<p class="cond">What + noun — "que…", "qual…"</p>
+<ul class="ex">
+<li><span class="r3">What time</span> <span class="r4">is</span> <span class="r1">it</span>? <span class="pt">= Que horas são?</span></li>
+<li><span class="r3">What color</span> <span class="r4">is</span> <span class="r1">your car</span>? <span class="pt">= De que cor é o seu carro?</span></li>
+<li><span class="r3">What kind of music</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span>? <span class="pt">= Que tipo de música você curte?</span></li>
+<li><span class="r3">What size</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">wear</span>? <span class="pt">= Que número você veste?</span></li>
+<li><span class="r3">What day</span> <span class="r4">is</span> <span class="r1">it</span> today? <span class="pt">— the day of the week</span></li>
+<li><span class="r3">What</span>'s <span class="r1">the date</span> today? <span class="pt">— the day of the month</span></li>
+</ul>
+<p class="cond">What… for? — for what purpose, what something is used for</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">is</span> <span class="r1">this button</span> for? <span class="pt">= Para que serve este botão?</span></li>
+<li><span class="r3">What</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">do</span> that for? <span class="pt">= Why did you do that? — sounds like a complaint</span></li>
+</ul>
+<p class="cond">What… called? — the name of something</p>
+<ul class="ex">
+<li><span class="r3">What</span>'s <span class="r1">this</span> called in English? <span class="pt">= Como se chama isto em inglês?</span></li>
+<li><span class="r3">What</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">call</span> this in English?</li>
+</ul>
+<p class="cond">What if…? — "e se…?"</p>
+<ul class="ex">
+<li><span class="r3">What if</span> it rains? <span class="pt">= E se chover?</span></li>
+</ul>
+
+<h3>WHICH</h3>
+<p class="cond">"Qual", "quais" — a choice among known options</p>
+<ul class="ex">
+<li><span class="r3">Which</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">prefer</span>, coffee or tea?</li>
+<li><span class="r3">Which bus</span> <span class="r2">goes</span> downtown, the 15 or the 22?</li>
+<li><span class="r3">Which</span> <span class="r4">is</span> <span class="r1">your bag</span>? The black one or the red one?</li>
+</ul>
+<p class="cond">Which one, which ones — "which of them"</p>
+<ul class="ex">
+<li>I like these shoes. — <span class="r3">Which ones</span>? <span class="pt">= Quais?</span></li>
+</ul>
+<p class="cond">Which of + the, these, them…</p>
+<ul class="ex">
+<li><span class="r3">Which of these phones</span> <span class="r4">is</span> <span class="r1">yours</span>?</li>
+<li><span class="r3">Which of you</span> <span class="r2">speaks</span> Spanish? <span class="pt">= Qual de vocês fala espanhol?</span></li>
+</ul>
+<p>Often both work: <i>What color</i> and <i>Which color do you want?</i> <i>What</i> thinks of every color in the world; <i>which</i>, of the colors on sale right there.</p>
+
+<h3>WHO, WHOM, WHOSE</h3>
+<p class="cond">Who — "quem"</p>
+<ul class="ex">
+<li><span class="r3">Who</span> <span class="r4">is</span> <span class="r1">that woman</span>?</li>
+<li><span class="r3">Who</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">invite</span>? <span class="pt">= Quem você convidou?</span></li>
+</ul>
+<p class="cond">Whom — "quem" as an object, only in formal writing</p>
+<ul class="ex">
+<li><span class="r3">Whom</span> <span class="r4">did</span> <span class="r1">the committee</span> <span class="r2">choose</span>? <span class="pt">— in speech: Who did the committee choose?</span></li>
+<li>To <span class="r3">whom</span> <span class="r4">should</span> <span class="r1">I</span> <span class="r2">address</span> the letter? <span class="pt">— in speech: Who should I address the letter to?</span></li>
+</ul>
+<p>After a preposition, formal English requires <i>whom</i>: <i>with whom</i>, <i>to whom</i>. In speech, the preposition moves to the end and it becomes <i>who</i>.</p>
+<p class="cond">Whose — "de quem"</p>
+<ul class="ex">
+<li><span class="r3">Whose phone</span> <span class="r4">is</span> <span class="r1">this</span>? <span class="pt">= De quem é este celular?</span></li>
+<li><span class="r3">Whose</span> <span class="r4">is</span> <span class="r1">this</span>?</li>
+</ul>
+<p>The details of <i>whose</i> are in the lesson Whose (A2).</p>
+
+<h3>WHERE and WHEN</h3>
+<p class="cond">Where — "onde", "aonde", "de onde"</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">live</span>? <span class="pt">= Onde você mora?</span></li>
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">going</span>? <span class="pt">= Aonde você vai?</span></li>
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> from? <span class="pt">= De onde você é?</span></li>
+<li><span class="r3">Where</span> to? <span class="pt">— a taxi driver's question</span></li>
+</ul>
+<p class="cond">When — "quando"</p>
+<ul class="ex">
+<li><span class="r3">When</span> <span class="r4">is</span> <span class="r1">your birthday</span>?</li>
+<li><span class="r3">When</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">arrive</span>?</li>
+</ul>
+<p class="cond">When × what time</p>
+<ul class="ex">
+<li><span class="r3">When</span> <span class="r4">does</span> <span class="r1">the course</span> <span class="r2">start</span>? — In March.</li>
+<li><span class="r3">What time</span> <span class="r4">does</span> <span class="r1">the class</span> <span class="r2">start</span>? — At 7:30.</li>
+</ul>
+<p>To ask for the exact time, <i>what time</i> is the most natural choice.</p>
+
+<h3>WHY</h3>
+<p class="cond">Why asks, because answers</p>
+<ul class="ex">
+<li><span class="r3">Why</span> <span class="r4">are</span> <span class="r1">you</span> late?<ul class="ex"><li>Because the bus broke down.</li></ul></li>
+</ul>
+<p>In Portuguese, "por que" and "porque" differ only in spelling. In English they're different words: <i>why</i> and <i>because</i>.</p>
+<p class="cond">Why not?</p>
+<ul class="ex">
+<li>Let's go to the beach! — <span class="r3">Why not</span>? <span class="pt">= Por que não? Vamos!</span></li>
+<li>I can't come. — <span class="r3">Why not</span>? <span class="pt">= Por que não pode?</span></li>
+</ul>
+<p class="cond">Why don't you…? Why don't we…? — a suggestion</p>
+<ul class="ex">
+<li><span class="r3">Why</span> <span class="r4">don't</span> <span class="r1">we</span> <span class="r2">take</span> a taxi? <span class="pt">= Por que a gente não pega um táxi?</span></li>
+<li><span class="r3">Why</span> <span class="r4">don't</span> <span class="r1">you</span> <span class="r2">call</span> her? <span class="pt">= Por que você não liga para ela?</span></li>
+</ul>
+<p class="cond">How come…? — informal, = why, with no inversion</p>
+<ul class="ex">
+<li><span class="r3">How come</span> <span class="r1">you</span>'re late? <span class="pt">= Como assim você se atrasou?</span></li>
+<li><span class="r3">How come</span> <span class="r1">she</span> <span class="r2">knows</span> my name? <span class="pt">— <s>How come does she know…?</s></span></li>
+</ul>
+<p><i>How come</i> expresses surprise and keeps statement word order: no <i>do</i>, <i>does</i>, <i>did</i>.</p>
+
+<h3>HOW</h3>
+<p class="cond">How — in what way, by what means</p>
+<ul class="ex">
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">go</span> to work? — By bus.</li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">say</span> "saudade" in English? <span class="pt">= Como se diz…?</span></li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">spell</span> your name? <span class="pt">= Como se escreve…?</span></li>
+</ul>
+<p class="cond">How — state, health, how something went</p>
+<ul class="ex">
+<li><span class="r3">How</span> <span class="r4">are</span> <span class="r1">you</span>? <span class="pt">= Como vai?</span></li>
+<li><span class="r3">How</span> <span class="r4">was</span> <span class="r1">the trip</span>? <span class="pt">= Como foi a viagem?</span></li>
+<li><span class="r3">How</span>'s <span class="r1">it</span> <span class="r2">going</span>? <span class="pt">= Como vão as coisas?</span></li>
+</ul>
+<p class="cond">How much and how many — "quanto", "quantos"</p>
+<ul class="ex">
+<li><span class="r3">How much</span> money <span class="r4">do</span> <span class="r1">you</span> <span class="r2">need</span>? <span class="pt">— uncountable</span></li>
+<li><span class="r3">How many</span> people <span class="r4">are</span> there? <span class="pt">— countable, plural</span></li>
+<li><span class="r3">How much</span> <span class="r4">is</span> <span class="r1">it</span>? <span class="r3">How much</span> <span class="r4">does</span> <span class="r1">it</span> <span class="r2">cost</span>? <span class="pt">= Quanto custa?</span></li>
+</ul>
+<p>The difference between countable and uncountable is in the lesson Many, Much, A Lot Of (A1).</p>
+<p class="cond">How + adjective or adverb — "how big, how far…"</p>
+<table>
+<tr><th>Question</th><th>Portuguese</th></tr>
+<tr><td>How old…?</td><td>Quantos anos…?</td></tr>
+<tr><td>How tall…?</td><td>Qual é a altura (de pessoa, prédio)…?</td></tr>
+<tr><td>How high…?</td><td>Qual é a altura (de montanha, de algo no alto)…?</td></tr>
+<tr><td>How far…?</td><td>A que distância…?</td></tr>
+<tr><td>How long…?</td><td>Quanto tempo…?<br>Qual é o comprimento…?</td></tr>
+<tr><td>How often…?</td><td>Com que frequência…?</td></tr>
+<tr><td>How big…?</td><td>De que tamanho…?</td></tr>
+<tr><td>How deep…?<br>How wide…?</td><td>Qual é a profundidade…?<br>Qual é a largura…?</td></tr>
+<tr><td>How fast…?</td><td>Com que velocidade…?</td></tr>
+<tr><td>How well…?</td><td>Até que ponto, quão bem…?</td></tr>
+</table>
+<ul class="ex">
+<li><span class="r3">How old</span> <span class="r4">are</span> <span class="r1">you</span>? — I'm 25. <span class="pt">— <s>How many years do you have?</s></span></li>
+<li><span class="r3">How high</span> <span class="r4">is</span> <span class="r1">Mount Everest</span>? — 8,849 meters.</li>
+<li><span class="r3">How far</span> <span class="r4">is</span> <span class="r1">the Moon</span>? — About 384,000 kilometers.</li>
+<li><span class="r3">How long</span> <span class="r4">is</span> <span class="r1">the movie</span>? — Two hours. <span class="pt">— duration</span></li>
+<li><span class="r3">How long</span> <span class="r4">is</span> <span class="r1">the bridge</span>? — Three kilometers. <span class="pt">— length</span></li>
+<li><span class="r3">How long</span> <span class="r4">does</span> <span class="r1">it</span> <span class="r2">take</span> to get there? <span class="pt">= Quanto tempo leva para chegar lá?</span></li>
+<li><span class="r3">How well</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">know</span> him?</li>
+</ul>
+<p class="cond">How long ago? — how long since something finished</p>
+<ul class="ex">
+<li><span class="r3">How long ago</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">move</span>? — Two years ago.</li>
+</ul>
+<p><i>How long have you lived here?</i> asks about the duration up to now. The difference is in the lesson For, Since, Ago (A2).</p>
+
+<h3>What it's like, how it is, how you like it</h3>
+<p>"Como" has several translations, depending on what you're asking.</p>
+<p class="cond">What… like? — characteristics, personality</p>
+<ul class="ex">
+<li><span class="r3">What</span>'s <span class="r1">your city</span> like? <span class="pt">= Como é a sua cidade?</span></li>
+<li><span class="r3">What</span>'s <span class="r1">your boss</span> like? — She's very organized.</li>
+</ul>
+<p class="cond">How is…? — health, the current moment</p>
+<ul class="ex">
+<li><span class="r3">How</span>'s <span class="r1">your boss</span>? — Better. She was sick last week.</li>
+</ul>
+<p class="cond">What… look like? — appearance</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">does</span> <span class="r1">he</span> <span class="r2">look</span> like? <span class="pt">= Como ele é (fisicamente)?</span> — He's tall, with short hair.</li>
+</ul>
+<p class="cond">What do you like? × How do you like…?</p>
+<ul class="ex">
+<li><span class="r3">What</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span>? <span class="pt">= Do que você gosta?</span></li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span> your new job? <span class="pt">= O que você está achando do novo emprego?</span></li>
+<li><span class="r3">How</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">like</span> your coffee? — Black, no sugar. <span class="pt">= Como você prefere o café?</span></li>
+</ul>
+
+<h3>Suggestions and offers</h3>
+<p class="cond">What about…? How about…? — "que tal…?"</p>
+<ul class="ex">
+<li><span class="r3">What about</span> a pizza tonight?</li>
+<li><span class="r3">How about</span> going to the movies? <span class="pt">— verb with -⁠ING</span></li>
+</ul>
+<p class="cond">What about…? — "e quanto a…?"</p>
+<ul class="ex">
+<li>I'm fine. <span class="r3">What about</span> you? <span class="pt">= E você?</span></li>
+</ul>
+
+<h3>Question word order</h3>
+<div class="formula"><span class="r3">question word</span><i>+</i><span class="r4">auxiliary</span><i>+</i><span class="r1">subject</span><i>+</i><span class="r2">verb</span><i>+</i><span>complement</span><i>?</i></div>
+<p class="cond">From a yes/no question to an open question — just put the WH-word in front</p>
+<ul class="ex">
+<li><span class="r4">Is</span> <span class="r1">it</span> a good company? — Yes, it is!<ul class="ex"><li><span class="r3">Why</span> <span class="r4">is</span> <span class="r1">it</span> a good company?</li></ul></li>
+<li><span class="r4">Do</span> <span class="r1">you</span> <span class="r2">live</span> in Recife?<ul class="ex"><li><span class="r3">Where</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">live</span>?</li></ul></li>
+</ul>
+<p class="cond">The auxiliary changes with the tense</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">work</span>? <span class="pt">— present</span></li>
+<li><span class="r3">What</span> <span class="r4">does</span> <span class="r1">she</span> <span class="r2">do</span>? <span class="pt">— her job</span></li>
+<li><span class="r3">Why</span> <span class="r4">did</span> <span class="r1">they</span> <span class="r2">leave</span>? <span class="pt">— past</span></li>
+<li><span class="r3">What</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">doing</span>? <span class="pt">— right now</span></li>
+<li><span class="r3">How long</span> <span class="r4">have</span> <span class="r1">you</span> <span class="r2">lived</span> here? <span class="pt">— present perfect</span></li>
+<li><span class="r3">When</span> <span class="r4">will</span> <span class="r1">you</span> <span class="r2">be</span> back? <span class="pt">— future</span></li>
+<li><span class="r3">Where</span> <span class="r4">can</span> <span class="r1">I</span> <span class="r2">buy</span> tickets? <span class="pt">— modal verb</span></li>
+</ul>
+<p class="cond">With To Be, the verb itself goes before the subject</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">is</span> <span class="r1">she</span>?</li>
+<li><span class="r3">Why</span> <span class="r4">are</span> <span class="r1">you</span> sad?</li>
+<li><span class="r3">How old</span> <span class="r4">was</span> <span class="r1">your grandfather</span>?</li>
+</ul>
+
+<h3>Subject questions — no auxiliary</h3>
+<p>When the question word is the subject itself, there's no <i>do</i>, <i>does</i>, <i>did</i>, and the word order is that of a statement.</p>
+<p class="cond">Who, what, which, whose, how many as the subject</p>
+<ul class="ex">
+<li><span class="r3">Who</span> <span class="r2">called</span> you? <span class="pt">= Quem ligou para você? — who is the subject</span></li>
+<li><span class="r3">Who</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">call</span>? <span class="pt">= Para quem você ligou? — you is the subject</span></li>
+<li><span class="r3">What</span> <span class="r2">happened</span>? <span class="pt">— <s>What did happen?</s></span></li>
+<li><span class="r3">Which team</span> <span class="r2">won</span> the game?</li>
+<li><span class="r3">Whose car</span> <span class="r2">is blocking</span> the gate?</li>
+<li><span class="r3">How many people</span> <span class="r2">came</span> to the party?</li>
+</ul>
+<p class="cond">In the present, the verb takes S</p>
+<ul class="ex">
+<li><span class="r3">Who</span> <span class="r2">lives</span> here? <span class="pt">— even if the answer is "two students"</span></li>
+<li><span class="r3">What</span> <span class="r2">makes</span> you happy?</li>
+</ul>
+
+<h3>The preposition goes at the end</h3>
+<p class="cond">In speech and in most writing</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">from</span>? <span class="pt">= De onde você é?</span></li>
+<li><span class="r3">What</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">talking</span> about? <span class="pt">= Sobre o que vocês estão falando?</span></li>
+<li><span class="r3">Who</span> <span class="r4">is</span> <span class="r1">the gift</span> for? <span class="pt">= Para quem é o presente?</span></li>
+<li><span class="r3">Who</span> <span class="r4">do</span> <span class="r1">you</span> <span class="r2">live</span> with? <span class="pt">= Com quem você mora?</span></li>
+<li><span class="r3">What</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">looking</span> at? <span class="pt">= Para o que você está olhando?</span></li>
+</ul>
+<p class="cond">In formal English, the preposition can come first — with whom and which</p>
+<ul class="ex">
+<li>With <span class="r3">whom</span> <span class="r4">did</span> <span class="r1">you</span> <span class="r2">discuss</span> the contract?</li>
+<li>In <span class="r3">which</span> year <span class="r4">was</span> <span class="r1">the company</span> <span class="r2">founded</span>?</li>
+</ul>
+<p>With <i>where</i>, standard English doesn't add <i>at</i> or <i>in</i> at the end: <i>Where do you work?</i> <span class="pt">— <s>Where do you work at?</s> in standard English</span></p>
+
+<h3>Short questions</h3>
+<p>In conversation, the question word alone, or with a preposition, is already a complete question.</p>
+<ul class="ex">
+<li>I'm going on a trip. — <span class="r3">Where</span>? <span class="r3">When</span>? <span class="r3">Who</span> with? <span class="pt">= Com quem?</span></li>
+<li>I need some money. — <span class="r3">What</span> for? <span class="pt">= Para quê?</span></li>
+<li>Let's buy something for dinner. — Like <span class="r3">what</span>? <span class="pt">= Tipo o quê?</span></li>
+</ul>
+
+<h3>Indirect questions</h3>
+<p>After <i>Do you know…</i>, <i>Could you tell me…</i> and <i>I wonder…</i>, the word order goes back to that of a statement, with no auxiliary.</p>
+<ul class="ex">
+<li><span class="r3">Where</span> <span class="r4">is</span> <span class="r1">the station</span>?<ul class="ex"><li>Could you tell me <span class="r3">where</span> <span class="r1">the station</span> <span class="r4">is</span>? <span class="pt">— <s>where is the station</s></span></li></ul></li>
+<li><span class="r3">What time</span> <span class="r4">does</span> <span class="r1">the store</span> <span class="r2">open</span>?<ul class="ex"><li>Do you know <span class="r3">what time</span> <span class="r1">the store</span> <span class="r2">opens</span>?</li></ul></li>
+</ul>
+<p>The topic continues in the lesson Reported and Indirect Questions (B2).</p>
+
+<h3>Emphasis and surprise</h3>
+<p class="cond">What on earth…? Why on earth…? — strong surprise</p>
+<ul class="ex">
+<li><span class="r3">What on earth</span> <span class="r4">are</span> <span class="r1">you</span> <span class="r2">doing</span>?</li>
+<li><span class="r3">Why on earth</span> <span class="r4">did</span> <span class="r1">he</span> <span class="r2">say</span> that?</li>
+</ul>
+<p>In informal speech you also hear <i>What the heck…?</i> and stronger forms that are best not imitated.</p>
+<p class="cond">Echo questions — the question word replaces the information, with rising intonation</p>
+<ul class="ex">
+<li>I paid three thousand dollars for it. — You paid <span class="r3">how much</span>?</li>
+<li>She moved to Iceland. — She moved <span class="r3">where</span>?</li>
+</ul>
+<p>It's a reaction of shock or a request to repeat; it doesn't work for ordinary questions.</p>
+
+<h3>What and how in exclamations</h3>
+<p class="cond">What a + noun, what + plural or uncountable</p>
+<ul class="ex">
+<li><span class="r3">What</span> a beautiful day! <span class="pt">= Que dia lindo!</span></li>
+<li><span class="r3">What</span> nice people! <span class="pt">= Que gente simpática!</span></li>
+</ul>
+<p class="cond">How + adjective</p>
+<ul class="ex">
+<li><span class="r3">How</span> nice! <span class="pt">= Que legal!</span></li>
+<li><span class="r3">How</span> kind of you! <span class="pt">= Que gentileza a sua!</span></li>
+</ul>
+<p>Exclamations have no inversion and no question mark.</p>
+
+<h3>In everyday speech</h3>
+<p>These forms show up in TV shows, songs and social media. Understand them, but use the standard form in formal writing.</p>
+<p class="cond">Without To Be or the auxiliary</p>
+<ul class="ex">
+<li>Where you at? <span class="pt">— standard: Where are you?</span></li>
+<li>What you doing? <span class="pt">— standard: What are you doing?</span></li>
+<li>How you doin'? <span class="pt">— standard: How are you doing?</span></li>
+</ul>
+<p class="cond">Where's with a plural</p>
+<ul class="ex">
+<li>Where's my keys? <span class="pt">— standard: Where are my keys?</span></li>
+</ul>
+<p class="cond">Spellings that imitate pronunciation</p>
+<ul class="ex">
+<li>Whatcha doing? <span class="pt">= What are you doing?</span></li>
+<li>Wassup? Sup? <span class="pt">= What's up? = E aí?</span></li>
+<li>wut, wat <span class="pt">= what</span>; y <span class="pt">= why</span>; hw <span class="pt">= how</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>"Qual" without set options is what.</b><br>✓ What's your name?<br>✓ What's the difference?<br><span class="no">✗ <s>Which is your name?</s></span></li>
+<li><b>Ask about age with how old.</b><br>✓ How old are you?<br><span class="no">✗ <s>How many years do you have?</s></span></li>
+<li><b>"Como se chama?" is what… called, not how.</b><br>✓ What do you call this in English?<br>✓ What's this called?<br><span class="no">✗ <s>How do you call this?</s></span></li>
+<li><b>Don't forget the auxiliary.</b><br>✓ Where do you live?<br><span class="no">✗ <s>Where you live?</s></span></li>
+<li><b>When "what" is the object, use do or does.</b><br>✓ What does "saudade" mean?<br><span class="no">✗ <s>What means "saudade"?</s></span></li>
+<li><b>When the question word is the subject, no auxiliary.</b><br>✓ Who called you?<br><span class="no">✗ <s>Who did call you?</s></span></li>
+<li><b>"Quanto custa" also needs question word order.</b><br>✓ How much is it?<br>✓ How much does it cost?<br><span class="no">✗ <s>How much costs it?</s></span></li>
+<li><b>Many for countables, much for uncountables.</b><br>✓ How many people?<br><span class="no">✗ <s>How much people?</s></span></li>
+<li><b>"De quem" is whose.</b><br>✓ Whose bag is this?<br><span class="no">✗ <s>Of who is this bag?</s></span></li>
+<li><b>Why asks, because answers.</b><br>✓ Why are you late? — Because I missed the bus.<br><span class="no">✗ <s>Because are you late?</s></span></li>
+<li><b>"Como é" (characteristics) is not how.</b><br>✓ What's your new boss like?<br><span class="no">✗ <s>How is your new boss?</s> — that asks how he's doing</span></li>
+<li><b>No inversion in indirect questions.</b><br>✓ Do you know where she lives?<br><span class="no">✗ <s>Do you know where does she live?</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
