@@ -5,99 +5,529 @@ addLesson({
   tags:["many","much","a lot of","how much","how many","countable","uncountable","a piece of","advice","news","at the supermarket"],
   explanation:{
 pt:`
-    <h2>Muito: many, much, a lot of</h2>
-    <h3>Contável × incontável</h3>
-    <ul>
-      <li><b>Contável</b>: dá para contar um por um — apples, eggs, bottles</li>
-      <li><b>Incontável</b>: não dá — money, water, rice, milk, time</li>
-    </ul>
-    <table>
-      <tr><th>Palavra</th><th>Uso</th><th>Exemplo</th></tr>
-      <tr><td><b>many</b></td><td>contável</td><td>We don't have many eggs.</td></tr>
-      <tr><td><b>much</b></td><td>incontável</td><td>We don't have much milk.</td></tr>
-      <tr><td><b>a lot of</b><br>lots of</td><td>os dois</td><td>She buys a lot of fruit.</td></tr>
-      <tr><td><b>a lot</b></td><td>com verbo</td><td>I like this market a lot.</td></tr>
-    </table>
-    <p class="note"><i>Much</i> aparece mais em negativas e perguntas. Na afirmativa, prefira <i>a lot of</i>: I have a lot of time (<s>I have much time</s> soa estranho).</p>
-    <h3>How much × how many</h3>
-    <ul>
-      <li>How <b>much</b> rice do we need?<br>How <b>much</b> is it? (preço)</li>
-      <li>How <b>many</b> apples do you want?</li>
-    </ul>
-    <h3>Incontáveis que surpreendem</h3>
-    <p>Sem A, sem S, verbo no singular: <b>advice, information, news, furniture, luggage, homework, bread, money, traffic, weather</b>.</p>
-    <ul>
-      <li>The news <b>is</b> good. (<s>The news are</s>)</li>
-      <li>Can you buy some bread? (<s>breads</s>)</li>
-    </ul>
-    <h3>Como contar um incontável</h3>
-    <p>a <b>bottle</b> of water<br>a <b>loaf</b> of bread<br>a <b>bag</b> of rice<br>a <b>kilo</b> of beans<br>a <b>carton</b> of milk<br>a <b>piece</b> of advice</p>
-    <h3>Mesma palavra, outro sentido</h3>
-    <ul>
-      <li>I don't drink coffee (a bebida).<br>Two coffees, please (duas xícaras).</li>
-      <li>I don't have time (tempo).<br>I went there three times (vezes).</li>
-    </ul>
-    <h3>Cuidado: o nosso "muito"</h3>
-    <p>O português usa <i>muito</i> para tudo; o inglês escolhe pela palavra que vem depois:</p>
-    <table>
-      <tr><th>Português</th><th>Inglês</th><th>Não diga</th></tr>
-      <tr><td>muito bonito (+ adjetivo)</td><td><b>very</b> beautiful</td><td><s>much beautiful</s></td></tr>
-      <tr><td>muitos amigos (+ contável)</td><td><b>a lot of</b> friends / <b>many</b> friends</td><td><s>much friends</s></td></tr>
-      <tr><td>muito dinheiro (+ incontável)</td><td><b>a lot of</b> money / <b>much</b> money (na negativa)</td><td><s>many money</s></td></tr>
-      <tr><td>gosto muito (+ verbo)</td><td>I like it <b>a lot</b>. / I like it <b>very much</b>.</td><td><s>I like very it</s>, <s>I very like it</s></td></tr>
-      <tr><td>muito melhor (+ comparativo)</td><td><b>much</b> better / <b>a lot</b> better</td><td><s>very better</s></td></tr>
-    </table>
-    <ul>
-      <li><b>"Muito" de "demais" é TOO</b>: It's <b>too</b> expensive. I can't buy it. (<i>very expensive</i> = caro, mas talvez dê)</li>
-      <li><b>VERY MUCH vai no fim</b>, depois do objeto: Thank you <b>very much</b>. I like this song <b>very much</b>.</li>
-    </ul>`,
+<div class="kit">
+<h2>Many, Much, A Lot Of</h2>
+<p class="gist">O português tem um "muito" só; o inglês escolhe pela palavra que vem depois.<br>Many vai com contáveis, much com incontáveis, a lot of com os dois.</p>
+<div class="legend"><span class="r3">quantidade (many, much, a lot of)</span><span class="r1">substantivo</span></div>
+<div class="formula"><span class="r3">many / much / a lot of</span><i>+</i><span class="r1">substantivo</span></div>
+
+<ul class="ex">
+<li>I don't have <span class="r3">many</span> <span class="r1">friends</span> here. <span class="pt">= Não tenho muitos amigos aqui.</span></li>
+<li>I don't have <span class="r3">much</span> <span class="r1">time</span>. <span class="pt">= Não tenho muito tempo.</span></li>
+<li>She drinks <span class="r3">a lot of</span> <span class="r1">water</span>. <span class="pt">= Ela bebe muita água.</span></li>
+</ul>
+
+<h3>Contável × incontável</h3>
+<p class="cond">Contável — dá para contar um por um; tem plural</p>
+<ul class="ex">
+<li>one <span class="r1">friend</span>, two <span class="r1">friends</span></li>
+<li>an <span class="r1">apple</span>, five <span class="r1">apples</span></li>
+</ul>
+<p class="cond">Incontável — não dá para contar; sem A, sem plural, verbo no singular</p>
+<ul class="ex">
+<li><span class="r1">money</span>, <span class="r1">water</span>, <span class="r1">rice</span>, <span class="r1">milk</span>, <span class="r1">time</span></li>
+<li>The <span class="r1">water</span> is cold. <span class="pt">— <s>a water</s>, <s>waters</s></span></li>
+</ul>
+<p>Mais sobre isso na lição Nouns (A1).</p>
+
+<h3>Os "muitos"</h3>
+<table>
+<tr><th>Palavra</th><th>Uso</th><th>Exemplo</th></tr>
+<tr><td><b>many</b></td><td>contável no plural</td><td>We don't have many eggs.</td></tr>
+<tr><td><b>much</b></td><td>incontável</td><td>We don't have much milk.</td></tr>
+<tr><td><b>a lot of</b><br><b>lots of</b></td><td>os dois</td><td>She buys a lot of fruit.<br>He has lots of friends.</td></tr>
+<tr><td><b>a lot</b></td><td>sem substantivo</td><td>I like this market a lot.</td></tr>
+</table>
+
+<h3>Onde cada um aparece</h3>
+<p class="cond">Negativas e perguntas — many e much são naturais</p>
+<ul class="ex">
+<li>There isn't <span class="r3">much</span> <span class="r1">traffic</span> today.</li>
+<li>Do you have <span class="r3">many</span> <span class="r1">clients</span>?</li>
+<li>Is there <span class="r3">much</span> <span class="r1">sugar</span> in this?</li>
+</ul>
+<p class="cond">Afirmativas — prefira a lot of</p>
+<ul class="ex">
+<li>I have <span class="r3">a lot of</span> <span class="r1">work</span>. <span class="pt">— <s>I have much work.</s> soa estranho</span></li>
+<li>We have <span class="r3">a lot of</span> <span class="r1">friends</span> in Recife.</li>
+</ul>
+<p class="cond">Many na afirmativa — comum em textos e frases gerais</p>
+<ul class="ex">
+<li><span class="r3">Many</span> <span class="r1">people</span> believe that…</li>
+<li><span class="r3">Many</span> <span class="r1">companies</span> now allow remote work.</li>
+</ul>
+<p class="cond">Much na afirmativa — formal, ou com so, too, as, very</p>
+<ul class="ex">
+<li><span class="r3">Much</span> has been said about artificial intelligence. <span class="pt">— formal</span></li>
+<li>I have so <span class="r3">much</span> <span class="r1">work</span>! <span class="pt">— natural</span></li>
+<li>Thank you very <span class="r3">much</span>.</li>
+</ul>
+
+<h3>A lot of × a lot</h3>
+<p class="cond">A lot of — antes do substantivo</p>
+<ul class="ex">
+<li>There were <span class="r3">a lot of</span> <span class="r1">people</span> at the party. <span class="pt">— <s>a lot people</s></span></li>
+</ul>
+<p class="cond">A lot — sozinho, sem substantivo depois</p>
+<ul class="ex">
+<li>I have <span class="r3">a lot</span>. <span class="pt">= Tenho bastante.</span></li>
+<li>She travels <span class="r3">a lot</span>. <span class="pt">= Ela viaja muito.</span></li>
+<li>Thanks <span class="r3">a lot</span>!</li>
+</ul>
+<p class="cond">O verbo concorda com o substantivo, não com "a lot"</p>
+<ul class="ex">
+<li><span class="r3">A lot of</span> <span class="r1">people</span> <b>are</b> waiting. <span class="pt">— plural</span></li>
+<li><span class="r3">A lot of</span> <span class="r1">money</span> <b>is</b> missing. <span class="pt">— incontável, singular</span></li>
+</ul>
+
+<h3>Sem substantivo — como pronome</h3>
+<ul class="ex">
+<li>I don't eat <span class="r3">much</span>. <span class="pt">= Não como muito.</span></li>
+<li>"Did you take photos?" "Not <span class="r3">many</span>."</li>
+<li>"What's new?" "Not <span class="r3">much</span>." <span class="pt">= Nada de mais.</span></li>
+</ul>
+<p class="cond">Many of, much of, a lot of + the, my, these, them</p>
+<ul class="ex">
+<li><span class="r3">many of</span> my <span class="r1">friends</span> <span class="pt">— <s>many of friends</s></span></li>
+<li><span class="r3">much of</span> the <span class="r1">time</span> <span class="pt">= boa parte do tempo</span></li>
+<li><span class="r3">a lot of</span> them</li>
+</ul>
+<p>Sem the, my ou outro determinante, não há <i>of</i> depois de many e much: <i>many friends</i>, <i>much time</i>.</p>
+
+<h3>How much × how many</h3>
+<p class="cond">How many — contável</p>
+<ul class="ex">
+<li>How <span class="r3">many</span> <span class="r1">students</span> do you have?</li>
+<li>How <span class="r3">many</span> <span class="r1">times</span> did you visit Rio?</li>
+</ul>
+<p class="cond">How much — incontável</p>
+<ul class="ex">
+<li>How <span class="r3">much</span> <span class="r1">time</span> do you have?</li>
+<li>How <span class="r3">much</span> <span class="r1">rice</span> do we need?</li>
+</ul>
+<p class="cond">How much — preço</p>
+<ul class="ex">
+<li>How <span class="r3">much</span> is it? <span class="pt">= Quanto custa?</span></li>
+<li>How <span class="r3">much</span> are these shoes?</li>
+<li>How <span class="r3">much</span> does it cost? <span class="pt">— <s>How much costs it?</s></span></li>
+</ul>
+
+<h3>So, too, as + much, many</h3>
+<table>
+<tr><th>Forma</th><th>Sentido</th></tr>
+<tr><td>so much<br>so many</td><td>tanto, tantos</td></tr>
+<tr><td>too much<br>too many</td><td>demais</td></tr>
+<tr><td>as much as<br>as many as</td><td>tanto quanto, tantos quanto</td></tr>
+</table>
+<ul class="ex">
+<li>There were so <span class="r3">many</span> <span class="r1">people</span>!</li>
+<li>I ate too <span class="r3">much</span>. <span class="pt">= Comi demais.</span></li>
+<li>There are too <span class="r3">many</span> <span class="r1">cars</span> in this city.</li>
+<li>Take as <span class="r3">much</span> as you want.</li>
+</ul>
+<p>Too sozinho vai com adjetivo: <i>too expensive</i>. Veja a lição So, Such, Very, Too (B1).</p>
+
+<h3>Much e many com comparativos</h3>
+<ul class="ex">
+<li><span class="r3">much</span> better, <span class="r3">much</span> bigger <span class="pt">= muito melhor, muito maior — <s>very better</s></span></li>
+<li><span class="r3">a lot</span> cheaper <span class="pt">— também vale</span></li>
+<li><span class="r3">much</span> more <span class="r1">money</span> <span class="pt">— incontável</span></li>
+<li><span class="r3">many</span> more <span class="r1">people</span> <span class="pt">— contável</span></li>
+</ul>
+
+<h3>Incontáveis que surpreendem</h3>
+<p>Em português, estas palavras têm plural; em inglês, são incontáveis: sem A, sem S, verbo no singular, com <i>much</i>, não <i>many</i>.</p>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td>advice</td><td>conselho, conselhos</td></tr>
+<tr><td>information</td><td>informação, informações</td></tr>
+<tr><td>news</td><td>notícia, notícias</td></tr>
+<tr><td>furniture</td><td>móvel, móveis</td></tr>
+<tr><td>luggage, baggage</td><td>bagagem, malas</td></tr>
+<tr><td>equipment</td><td>equipamento, equipamentos</td></tr>
+<tr><td>homework</td><td>lição de casa</td></tr>
+<tr><td>research</td><td>pesquisa, pesquisas</td></tr>
+<tr><td>bread</td><td>pão, pães</td></tr>
+<tr><td>work</td><td>trabalho</td></tr>
+<tr><td>traffic</td><td>trânsito</td></tr>
+<tr><td>weather</td><td>tempo (clima)</td></tr>
+</table>
+<ul class="ex">
+<li>She gave me some good <span class="r1">advice</span>. <span class="pt">— <s>an advice</s>, <s>advices</s></span></li>
+<li>The <span class="r1">information</span> is on the website.</li>
+<li>The <span class="r1">news</span> <b>is</b> good. <span class="pt">— singular, apesar do S</span></li>
+<li>How <span class="r3">much</span> <span class="r1">luggage</span> do you have?</li>
+<li>I have <span class="r3">a lot of</span> <span class="r1">work</span>. <span class="pt">— job é contável: two jobs</span></li>
+<li>What nice <span class="r1">weather</span>! <span class="pt">— <s>a nice weather</s></span></li>
+</ul>
+
+<h3>Mesma palavra, sentidos diferentes</h3>
+<table>
+<tr><th>Incontável</th><th>Contável</th></tr>
+<tr><td>I don't drink coffee.<br><span class="pt">café, a bebida</span></td><td>Two coffees, please.<br><span class="pt">duas xícaras</span></td></tr>
+<tr><td>I need some paper.<br><span class="pt">papel</span></td><td>I read the paper.<br><span class="pt">o jornal; a paper = um artigo científico</span></td></tr>
+<tr><td>There's no room in the car.<br><span class="pt">espaço</span></td><td>The hotel has 50 rooms.<br><span class="pt">quartos</span></td></tr>
+<tr><td>I don't have time.<br><span class="pt">tempo</span></td><td>I went there three times.<br><span class="pt">vezes</span></td></tr>
+<tr><td>She has long hair.<br><span class="pt">cabelo</span></td><td>There's a hair in my soup!<br><span class="pt">um fio</span></td></tr>
+<tr><td>Glass is made from sand.<br><span class="pt">vidro</span></td><td>a glass of water<br><span class="pt">um copo</span></td></tr>
+</table>
+
+<h3>Como contar um incontável</h3>
+<p class="cond">Com uma unidade</p>
+<ul class="ex">
+<li>a piece of <span class="r1">advice</span>, a piece of <span class="r1">furniture</span>, a piece of <span class="r1">news</span></li>
+<li>a slice of <span class="r1">bread</span>, a loaf of <span class="r1">bread</span> <span class="pt">— um pão inteiro</span></li>
+<li>a cup of <span class="r1">coffee</span>, a glass of <span class="r1">water</span>, a bottle of <span class="r1">wine</span></li>
+<li>a bag of <span class="r1">rice</span>, a kilo of <span class="r1">beans</span>, a carton of <span class="r1">milk</span>, a can of <span class="r1">soda</span></li>
+</ul>
+<ul class="ex">
+<li>She gave me two pieces of <span class="r1">advice</span>.</li>
+</ul>
+
+<h3>Outros jeitos de dizer "muito"</h3>
+<table>
+<tr><th>Forma</th><th>Uso</th></tr>
+<tr><td>lots of</td><td>= a lot of, mais informal</td></tr>
+<tr><td>plenty of</td><td>bastante, mais que o suficiente</td></tr>
+<tr><td>a great deal of</td><td>+ incontável, formal</td></tr>
+<tr><td>a large number of</td><td>+ contável, formal</td></tr>
+<tr><td>numerous</td><td>+ contável, formal</td></tr>
+<tr><td>loads of, tons of</td><td>informal</td></tr>
+</table>
+<ul class="ex">
+<li>Don't worry, we have <span class="r3">plenty of</span> <span class="r1">time</span>.</li>
+<li>The project requires <span class="r3">a great deal of</span> <span class="r1">money</span>.</li>
+<li><span class="r3">A large number of</span> <span class="r1">students</span> passed the test.</li>
+</ul>
+
+<h3>O nosso "muito" em cada caso</h3>
+<p class="cond">Muito + adjetivo — very</p>
+<ul class="ex">
+<li>muito bonito <span class="ar">→</span> very beautiful <span class="pt">— <s>much beautiful</s></span></li>
+</ul>
+<p class="cond">Muitos + contável — a lot of, many</p>
+<ul class="ex">
+<li>muitos amigos <span class="ar">→</span> a lot of friends, many friends <span class="pt">— <s>much friends</s></span></li>
+</ul>
+<p class="cond">Muito + incontável — a lot of, much</p>
+<ul class="ex">
+<li>muito dinheiro <span class="ar">→</span> a lot of money; much money, na negativa e na pergunta <span class="pt">— <s>many money</s></span></li>
+</ul>
+<p class="cond">Verbo + muito — a lot, very much, no fim</p>
+<ul class="ex">
+<li>gosto muito disso <span class="ar">→</span> I like it a lot. I like it very much. <span class="pt">— <s>I like very it.</s> <s>I very like it.</s></span></li>
+</ul>
+<p class="cond">Muito + comparativo — much, a lot</p>
+<ul class="ex">
+<li>muito melhor <span class="ar">→</span> much better, a lot better <span class="pt">— <s>very better</s></span></li>
+</ul>
+<p class="cond">Muito no sentido de "demais" — too</p>
+<ul class="ex">
+<li>É muito caro, não posso comprar. <span class="ar">→</span> It's too expensive. I can't buy it.</li>
+</ul>
+<p><i>Very expensive</i> = caro, mas talvez dê para comprar. <i>Too expensive</i> = caro demais, não dá.</p>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em séries, músicas e redes sociais. Entenda, mas, em textos formais, use a forma padrão.</p>
+<p class="cond">Alot, numa palavra só</p>
+<ul class="ex">
+<li>I like it alot. <span class="pt">— padrão: a lot, separado. É um erro muito comum na internet.</span></li>
+</ul>
+<p class="cond">Grafias que imitam a pronúncia</p>
+<ul class="ex">
+<li>lotsa fun, a lotta people <span class="pt">= lots of fun, a lot of people</span></li>
+</ul>
+<p class="cond">Fórmulas de agradecimento e despedida</p>
+<ul class="ex">
+<li>Much appreciated. <span class="pt">= Muito obrigado. — I appreciate it very much.</span></li>
+<li>Many thanks. <span class="pt">— em e-mails</span></li>
+<li>Thanks a bunch! <span class="pt">= Valeu mesmo!</span></li>
+<li>Much love, Ana <span class="pt">= Beijos, Ana — no fim de mensagens</span></li>
+</ul>
+<p class="cond">Too much — "exagerado"</p>
+<ul class="ex">
+<li>That outfit is a bit too much. <span class="pt">= Essa roupa está meio exagerada.</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Many com contável, much com incontável.</b><br>✓ many friends, much money<br><span class="no">✗ <s>much friends</s></span><br><span class="no">✗ <s>many money</s></span></li>
+<li><b>Na afirmativa, a lot of soa mais natural que much.</b><br>✓ I have a lot of time.<br><span class="no">I have much time. — soa estranho</span></li>
+<li><b>A lot of precisa do OF antes do substantivo.</b><br>✓ a lot of people<br><span class="no">✗ <s>a lot people</s></span></li>
+<li><b>A lot é separado.</b><br>✓ a lot<br><span class="no">✗ <s>alot</s></span></li>
+<li><b>"Muito" + adjetivo é very; + comparativo é much.</b><br>✓ very good, much better<br><span class="no">✗ <s>much good</s></span><br><span class="no">✗ <s>very better</s></span></li>
+<li><b>Very much e a lot vão no fim, depois do objeto.</b><br>✓ I like this song very much.<br><span class="no">✗ <s>I like very much this song.</s></span><br><span class="no">I very much like this song. — correto, mas formal</span></li>
+<li><b>"Muito" de "demais" é too.</b><br>✓ It's too expensive. I can't buy it.<br><span class="no">✗ <s>It's very expensive. I can't buy it.</s> — very não impede a compra</span></li>
+<li><b>Advice, information e news não têm plural.</b><br>✓ some advice, some information, the news is<br><span class="no">✗ <s>advices</s>, <s>informations</s>, <s>the news are</s></span></li>
+<li><b>Many of só com the, my, these, them…</b><br>✓ many friends, many of my friends<br><span class="no">✗ <s>many of friends</s></span></li>
+<li><b>"Quanto custa?" leva DO.</b><br>✓ How much does it cost?<br>✓ How much is it?<br><span class="no">✗ <s>How much costs it?</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Many, much, a lot of</h2>
-    <h3>Countable × uncountable</h3>
-    <ul>
-      <li><b>Countable</b>: you can count them one by one — apples, eggs, bottles</li>
-      <li><b>Uncountable</b>: you can't — money, water, rice, milk, time</li>
-    </ul>
-    <table>
-      <tr><th>Word</th><th>Use</th><th>Example</th></tr>
-      <tr><td><b>many</b></td><td>countable</td><td>We don't have many eggs.</td></tr>
-      <tr><td><b>much</b></td><td>uncountable</td><td>We don't have much milk.</td></tr>
-      <tr><td><b>a lot of</b><br>lots of</td><td>both</td><td>She buys a lot of fruit.</td></tr>
-      <tr><td><b>a lot</b></td><td>with a verb</td><td>I like this market a lot.</td></tr>
-    </table>
-    <p class="note"><i>Much</i> is most common in negatives and questions. In affirmatives, prefer <i>a lot of</i>: I have a lot of time (<s>I have much time</s> sounds odd).</p>
-    <h3>How much × how many</h3>
-    <ul>
-      <li>How <b>much</b> rice do we need?<br>How <b>much</b> is it? (price)</li>
-      <li>How <b>many</b> apples do you want?</li>
-    </ul>
-    <h3>Surprising uncountables</h3>
-    <p>No A, no S, singular verb: <b>advice, information, news, furniture, luggage, homework, bread, money, traffic, weather</b>.</p>
-    <ul>
-      <li>The news <b>is</b> good. (<s>The news are</s>)</li>
-      <li>Can you buy some bread? (<s>breads</s>)</li>
-    </ul>
-    <h3>Counting uncountables</h3>
-    <p>a <b>bottle</b> of water<br>a <b>loaf</b> of bread<br>a <b>bag</b> of rice<br>a <b>kilo</b> of beans<br>a <b>carton</b> of milk<br>a <b>piece</b> of advice</p>
-    <h3>Same word, different meaning</h3>
-    <ul>
-      <li>I don't drink coffee (the drink).<br>Two coffees, please (two cups).</li>
-      <li>I don't have time.<br>I went there three times.</li>
-    </ul>
-    <h3>Careful: Portuguese "muito"</h3>
-    <p>Portuguese uses <i>muito</i> for everything; English chooses by the word that follows:</p>
-    <table>
-      <tr><th>Portuguese</th><th>English</th><th>Don't say</th></tr>
-      <tr><td>muito bonito (+ adjective)</td><td><b>very</b> beautiful</td><td><s>much beautiful</s></td></tr>
-      <tr><td>muitos amigos (+ countable)</td><td><b>a lot of</b> friends / <b>many</b> friends</td><td><s>much friends</s></td></tr>
-      <tr><td>muito dinheiro (+ uncountable)</td><td><b>a lot of</b> money / <b>much</b> money (in negatives)</td><td><s>many money</s></td></tr>
-      <tr><td>gosto muito (+ verb)</td><td>I like it <b>a lot</b>. / I like it <b>very much</b>.</td><td><s>I like very it</s>, <s>I very like it</s></td></tr>
-      <tr><td>muito melhor (+ comparative)</td><td><b>much</b> better / <b>a lot</b> better</td><td><s>very better</s></td></tr>
-    </table>
-    <ul>
-      <li><b>"Muito" meaning "too much" is TOO</b>: It's <b>too</b> expensive. I can't buy it. (<i>very expensive</i> = expensive, but maybe possible)</li>
-      <li><b>VERY MUCH goes at the end</b>, after the object: Thank you <b>very much</b>. I like this song <b>very much</b>.</li>
-    </ul>`
+<div class="kit">
+<h2>Many, Much, A Lot Of</h2>
+<p class="gist">Portuguese has a single "muito"; English chooses according to the word that follows.<br>Many goes with countable nouns, much with uncountable nouns, a lot of with both.</p>
+<div class="legend"><span class="r3">quantity (many, much, a lot of)</span><span class="r1">noun</span></div>
+<div class="formula"><span class="r3">many / much / a lot of</span><i>+</i><span class="r1">noun</span></div>
+
+<ul class="ex">
+<li>I don't have <span class="r3">many</span> <span class="r1">friends</span> here.</li>
+<li>I don't have <span class="r3">much</span> <span class="r1">time</span>.</li>
+<li>She drinks <span class="r3">a lot of</span> <span class="r1">water</span>.</li>
+</ul>
+
+<h3>Countable × uncountable</h3>
+<p class="cond">Countable — you can count them one by one; they have a plural</p>
+<ul class="ex">
+<li>one <span class="r1">friend</span>, two <span class="r1">friends</span></li>
+<li>an <span class="r1">apple</span>, five <span class="r1">apples</span></li>
+</ul>
+<p class="cond">Uncountable — you cannot count them; no A, no plural, singular verb</p>
+<ul class="ex">
+<li><span class="r1">money</span>, <span class="r1">water</span>, <span class="r1">rice</span>, <span class="r1">milk</span>, <span class="r1">time</span></li>
+<li>The <span class="r1">water</span> is cold. <span class="pt">— <s>a water</s>, <s>waters</s></span></li>
+</ul>
+<p>More on this in the lesson Nouns (A1).</p>
+
+<h3>The words for "a lot"</h3>
+<table>
+<tr><th>Word</th><th>Use</th><th>Example</th></tr>
+<tr><td><b>many</b></td><td>plural countable</td><td>We don't have many eggs.</td></tr>
+<tr><td><b>much</b></td><td>uncountable</td><td>We don't have much milk.</td></tr>
+<tr><td><b>a lot of</b><br><b>lots of</b></td><td>both</td><td>She buys a lot of fruit.<br>He has lots of friends.</td></tr>
+<tr><td><b>a lot</b></td><td>no noun after it</td><td>I like this market a lot.</td></tr>
+</table>
+
+<h3>Where each one appears</h3>
+<p class="cond">Negatives and questions — many and much sound natural</p>
+<ul class="ex">
+<li>There isn't <span class="r3">much</span> <span class="r1">traffic</span> today.</li>
+<li>Do you have <span class="r3">many</span> <span class="r1">clients</span>?</li>
+<li>Is there <span class="r3">much</span> <span class="r1">sugar</span> in this?</li>
+</ul>
+<p class="cond">Affirmatives — prefer a lot of</p>
+<ul class="ex">
+<li>I have <span class="r3">a lot of</span> <span class="r1">work</span>. <span class="pt">— <s>I have much work.</s> sounds odd</span></li>
+<li>We have <span class="r3">a lot of</span> <span class="r1">friends</span> in Recife.</li>
+</ul>
+<p class="cond">Many in affirmatives — common in writing and general statements</p>
+<ul class="ex">
+<li><span class="r3">Many</span> <span class="r1">people</span> believe that…</li>
+<li><span class="r3">Many</span> <span class="r1">companies</span> now allow remote work.</li>
+</ul>
+<p class="cond">Much in affirmatives — formal, or with so, too, as, very</p>
+<ul class="ex">
+<li><span class="r3">Much</span> has been said about artificial intelligence. <span class="pt">— formal</span></li>
+<li>I have so <span class="r3">much</span> <span class="r1">work</span>! <span class="pt">— natural</span></li>
+<li>Thank you very <span class="r3">much</span>.</li>
+</ul>
+
+<h3>A lot of × a lot</h3>
+<p class="cond">A lot of — before a noun</p>
+<ul class="ex">
+<li>There were <span class="r3">a lot of</span> <span class="r1">people</span> at the party. <span class="pt">— <s>a lot people</s></span></li>
+</ul>
+<p class="cond">A lot — on its own, with no noun after it</p>
+<ul class="ex">
+<li>I have <span class="r3">a lot</span>.</li>
+<li>She travels <span class="r3">a lot</span>.</li>
+<li>Thanks <span class="r3">a lot</span>!</li>
+</ul>
+<p class="cond">The verb agrees with the noun, not with "a lot"</p>
+<ul class="ex">
+<li><span class="r3">A lot of</span> <span class="r1">people</span> <b>are</b> waiting. <span class="pt">— plural</span></li>
+<li><span class="r3">A lot of</span> <span class="r1">money</span> <b>is</b> missing. <span class="pt">— uncountable, singular</span></li>
+</ul>
+
+<h3>Without a noun — as pronouns</h3>
+<ul class="ex">
+<li>I don't eat <span class="r3">much</span>.</li>
+<li>"Did you take photos?" "Not <span class="r3">many</span>."</li>
+<li>"What's new?" "Not <span class="r3">much</span>." <span class="pt">— nothing special</span></li>
+</ul>
+<p class="cond">Many of, much of, a lot of + the, my, these, them</p>
+<ul class="ex">
+<li><span class="r3">many of</span> my <span class="r1">friends</span> <span class="pt">— <s>many of friends</s></span></li>
+<li><span class="r3">much of</span> the <span class="r1">time</span> <span class="pt">— a large part of the time</span></li>
+<li><span class="r3">a lot of</span> them</li>
+</ul>
+<p>Without the, my or another determiner, there is no <i>of</i> after many and much: <i>many friends</i>, <i>much time</i>.</p>
+
+<h3>How much × how many</h3>
+<p class="cond">How many — countable</p>
+<ul class="ex">
+<li>How <span class="r3">many</span> <span class="r1">students</span> do you have?</li>
+<li>How <span class="r3">many</span> <span class="r1">times</span> did you visit Rio?</li>
+</ul>
+<p class="cond">How much — uncountable</p>
+<ul class="ex">
+<li>How <span class="r3">much</span> <span class="r1">time</span> do you have?</li>
+<li>How <span class="r3">much</span> <span class="r1">rice</span> do we need?</li>
+</ul>
+<p class="cond">How much — price</p>
+<ul class="ex">
+<li>How <span class="r3">much</span> is it?</li>
+<li>How <span class="r3">much</span> are these shoes?</li>
+<li>How <span class="r3">much</span> does it cost? <span class="pt">— <s>How much costs it?</s></span></li>
+</ul>
+
+<h3>So, too, as + much, many</h3>
+<table>
+<tr><th>Form</th><th>Meaning</th></tr>
+<tr><td>so much<br>so many</td><td>a very large amount</td></tr>
+<tr><td>too much<br>too many</td><td>more than you want or need</td></tr>
+<tr><td>as much as<br>as many as</td><td>the same amount as</td></tr>
+</table>
+<ul class="ex">
+<li>There were so <span class="r3">many</span> <span class="r1">people</span>!</li>
+<li>I ate too <span class="r3">much</span>.</li>
+<li>There are too <span class="r3">many</span> <span class="r1">cars</span> in this city.</li>
+<li>Take as <span class="r3">much</span> as you want.</li>
+</ul>
+<p>Too on its own goes with adjectives: <i>too expensive</i>. See the lesson So, Such, Very, Too (B1).</p>
+
+<h3>Much and many with comparatives</h3>
+<ul class="ex">
+<li><span class="r3">much</span> better, <span class="r3">much</span> bigger <span class="pt">— <s>very better</s></span></li>
+<li><span class="r3">a lot</span> cheaper <span class="pt">— also correct</span></li>
+<li><span class="r3">much</span> more <span class="r1">money</span> <span class="pt">— uncountable</span></li>
+<li><span class="r3">many</span> more <span class="r1">people</span> <span class="pt">— countable</span></li>
+</ul>
+
+<h3>Surprising uncountable nouns</h3>
+<p>In Portuguese, these words have a plural; in English, they are uncountable: no A, no S, singular verb, with <i>much</i>, not <i>many</i>.</p>
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td>advice</td><td>conselho, conselhos</td></tr>
+<tr><td>information</td><td>informação, informações</td></tr>
+<tr><td>news</td><td>notícia, notícias</td></tr>
+<tr><td>furniture</td><td>móvel, móveis</td></tr>
+<tr><td>luggage, baggage</td><td>bagagem, malas</td></tr>
+<tr><td>equipment</td><td>equipamento, equipamentos</td></tr>
+<tr><td>homework</td><td>lição de casa</td></tr>
+<tr><td>research</td><td>pesquisa, pesquisas</td></tr>
+<tr><td>bread</td><td>pão, pães</td></tr>
+<tr><td>work</td><td>trabalho</td></tr>
+<tr><td>traffic</td><td>trânsito</td></tr>
+<tr><td>weather</td><td>tempo (clima)</td></tr>
+</table>
+<ul class="ex">
+<li>She gave me some good <span class="r1">advice</span>. <span class="pt">— <s>an advice</s>, <s>advices</s></span></li>
+<li>The <span class="r1">information</span> is on the website.</li>
+<li>The <span class="r1">news</span> <b>is</b> good. <span class="pt">— singular, despite the S</span></li>
+<li>How <span class="r3">much</span> <span class="r1">luggage</span> do you have?</li>
+<li>I have <span class="r3">a lot of</span> <span class="r1">work</span>. <span class="pt">— job is countable: two jobs</span></li>
+<li>What nice <span class="r1">weather</span>! <span class="pt">— <s>a nice weather</s></span></li>
+</ul>
+
+<h3>Same word, different meanings</h3>
+<table>
+<tr><th>Uncountable</th><th>Countable</th></tr>
+<tr><td>I don't drink coffee.<br><span class="pt">the drink</span></td><td>Two coffees, please.<br><span class="pt">two cups</span></td></tr>
+<tr><td>I need some paper.<br><span class="pt">the material</span></td><td>I read the paper.<br><span class="pt">the newspaper; a paper = a scientific article</span></td></tr>
+<tr><td>There's no room in the car.<br><span class="pt">space</span></td><td>The hotel has 50 rooms.<br><span class="pt">bedrooms</span></td></tr>
+<tr><td>I don't have time.<br><span class="pt">time in general</span></td><td>I went there three times.<br><span class="pt">occasions</span></td></tr>
+<tr><td>She has long hair.<br><span class="pt">all of it</span></td><td>There's a hair in my soup!<br><span class="pt">one strand</span></td></tr>
+<tr><td>Glass is made from sand.<br><span class="pt">the material</span></td><td>a glass of water<br><span class="pt">a container</span></td></tr>
+</table>
+
+<h3>How to count an uncountable noun</h3>
+<p class="cond">With a unit</p>
+<ul class="ex">
+<li>a piece of <span class="r1">advice</span>, a piece of <span class="r1">furniture</span>, a piece of <span class="r1">news</span></li>
+<li>a slice of <span class="r1">bread</span>, a loaf of <span class="r1">bread</span> <span class="pt">— a whole loaf</span></li>
+<li>a cup of <span class="r1">coffee</span>, a glass of <span class="r1">water</span>, a bottle of <span class="r1">wine</span></li>
+<li>a bag of <span class="r1">rice</span>, a kilo of <span class="r1">beans</span>, a carton of <span class="r1">milk</span>, a can of <span class="r1">soda</span></li>
+</ul>
+<ul class="ex">
+<li>She gave me two pieces of <span class="r1">advice</span>.</li>
+</ul>
+
+<h3>Other ways to say "a lot"</h3>
+<table>
+<tr><th>Form</th><th>Use</th></tr>
+<tr><td>lots of</td><td>= a lot of, more informal</td></tr>
+<tr><td>plenty of</td><td>more than enough</td></tr>
+<tr><td>a great deal of</td><td>+ uncountable, formal</td></tr>
+<tr><td>a large number of</td><td>+ countable, formal</td></tr>
+<tr><td>numerous</td><td>+ countable, formal</td></tr>
+<tr><td>loads of, tons of</td><td>informal</td></tr>
+</table>
+<ul class="ex">
+<li>Don't worry, we have <span class="r3">plenty of</span> <span class="r1">time</span>.</li>
+<li>The project requires <span class="r3">a great deal of</span> <span class="r1">money</span>.</li>
+<li><span class="r3">A large number of</span> <span class="r1">students</span> passed the test.</li>
+</ul>
+
+<h3>Portuguese "muito" in each case</h3>
+<p class="cond">Muito + adjective — very</p>
+<ul class="ex">
+<li>muito bonito <span class="ar">→</span> very beautiful <span class="pt">— <s>much beautiful</s></span></li>
+</ul>
+<p class="cond">Muitos + countable — a lot of, many</p>
+<ul class="ex">
+<li>muitos amigos <span class="ar">→</span> a lot of friends, many friends <span class="pt">— <s>much friends</s></span></li>
+</ul>
+<p class="cond">Muito + uncountable — a lot of, much</p>
+<ul class="ex">
+<li>muito dinheiro <span class="ar">→</span> a lot of money; much money, in negatives and questions <span class="pt">— <s>many money</s></span></li>
+</ul>
+<p class="cond">Verb + muito — a lot, very much, at the end</p>
+<ul class="ex">
+<li>gosto muito disso <span class="ar">→</span> I like it a lot. I like it very much. <span class="pt">— <s>I like very it.</s> <s>I very like it.</s></span></li>
+</ul>
+<p class="cond">Muito + comparative — much, a lot</p>
+<ul class="ex">
+<li>muito melhor <span class="ar">→</span> much better, a lot better <span class="pt">— <s>very better</s></span></li>
+</ul>
+<p class="cond">Muito meaning "demais" — too</p>
+<ul class="ex">
+<li>É muito caro, não posso comprar. <span class="ar">→</span> It's too expensive. I can't buy it.</li>
+</ul>
+<p><i>Very expensive</i> = expensive, but maybe you can buy it. <i>Too expensive</i> = so expensive that you can't.</p>
+
+<h3>In everyday speech</h3>
+<p>These forms appear in TV series, songs and social media. Understand them, but use the standard form in formal writing.</p>
+<p class="cond">Alot, as one word</p>
+<ul class="ex">
+<li>I like it alot. <span class="pt">— standard: a lot, two words. A very common mistake online.</span></li>
+</ul>
+<p class="cond">Spellings that imitate pronunciation</p>
+<ul class="ex">
+<li>lotsa fun, a lotta people <span class="pt">= lots of fun, a lot of people</span></li>
+</ul>
+<p class="cond">Thank-you and sign-off formulas</p>
+<ul class="ex">
+<li>Much appreciated. <span class="pt">= I appreciate it very much.</span></li>
+<li>Many thanks. <span class="pt">— in emails</span></li>
+<li>Thanks a bunch!</li>
+<li>Much love, Ana <span class="pt">— at the end of messages</span></li>
+</ul>
+<p class="cond">Too much — "over the top"</p>
+<ul class="ex">
+<li>That outfit is a bit too much.</li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Many with countable nouns, much with uncountable nouns.</b><br>✓ many friends, much money<br><span class="no">✗ <s>much friends</s></span><br><span class="no">✗ <s>many money</s></span></li>
+<li><b>In affirmatives, a lot of sounds more natural than much.</b><br>✓ I have a lot of time.<br><span class="no">I have much time. — sounds odd</span></li>
+<li><b>A lot of needs OF before a noun.</b><br>✓ a lot of people<br><span class="no">✗ <s>a lot people</s></span></li>
+<li><b>A lot is two words.</b><br>✓ a lot<br><span class="no">✗ <s>alot</s></span></li>
+<li><b>"Muito" + adjective is very; + comparative is much.</b><br>✓ very good, much better<br><span class="no">✗ <s>much good</s></span><br><span class="no">✗ <s>very better</s></span></li>
+<li><b>Very much and a lot go at the end, after the object.</b><br>✓ I like this song very much.<br><span class="no">✗ <s>I like very much this song.</s></span><br><span class="no">I very much like this song. — correct, but formal</span></li>
+<li><b>"Muito" meaning "demais" is too.</b><br>✓ It's too expensive. I can't buy it.<br><span class="no">✗ <s>It's very expensive. I can't buy it.</s> — very doesn't rule out buying it</span></li>
+<li><b>Advice, information and news have no plural.</b><br>✓ some advice, some information, the news is<br><span class="no">✗ <s>advices</s>, <s>informations</s>, <s>the news are</s></span></li>
+<li><b>Many of only with the, my, these, them…</b><br>✓ many friends, many of my friends<br><span class="no">✗ <s>many of friends</s></span></li>
+<li><b>"How much does it cost?" needs DO.</b><br>✓ How much does it cost?<br>✓ How much is it?<br><span class="no">✗ <s>How much costs it?</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
