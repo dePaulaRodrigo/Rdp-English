@@ -5,77 +5,413 @@ addLesson({
   tags:["question tags","isn't it","don't you","didn't she","aren't I","let's shall we","answering negative questions","reply questions","right?","chatting with friends"],
   explanation:{
 pt:`
-    <h2>O \"né?\" do inglês</h2>
-    <p>A question tag é uma perguntinha no fim da frase para confirmar algo: It's cold, <b>isn't it</b>?</p>
-    <h3>Como montar</h3>
-    <ul>
-      <li>Repita o <b>auxiliar</b> (be, modal, have, will) e o pronome.</li>
-      <li>Frase afirmativa → tag negativa: You're Brazilian, <b>aren't you</b>?</li>
-      <li>Frase negativa → tag afirmativa: She isn't here, <b>is she</b>?</li>
-    </ul>
-    <h3>Sem auxiliar: DO / DOES / DID</h3>
-    <ul>
-      <li>You like coffee, <b>don't you</b>?</li>
-      <li>She works here, <b>doesn't she</b>?</li>
-      <li>They went to Rio, <b>didn't they</b>?</li>
-      <li>Com auxiliar: You've finished, <b>haven't you</b>?<br>You can swim, <b>can't you</b>?<br>He'll come, <b>won't he</b>?</li>
-    </ul>
-    <h3>Palavras negativas</h3>
-    <p><i>never, nothing, nobody, hardly</i> contam como negativa: You never call me, <b>do you</b>?<br>Nothing happened, <b>did it</b>?</p>
-    <h3>Casos especiais</h3>
-    <table>
-      <tr><th>Frase</th><th>Tag</th></tr>
-      <tr><td>I'm right,</td><td><b>aren't I</b>? (am I not? é formal)</td></tr>
-      <tr><td>Let's go,</td><td><b>shall we</b>?</td></tr>
-      <tr><td>Close the door,</td><td><b>will you</b>?<br>can you?</td></tr>
-      <tr><td>There's a problem,</td><td><b>isn't there</b>?</td></tr>
-      <tr><td>Everyone is here,</td><td><b>aren't they</b>?</td></tr>
-    </table>
-    <h3>Respondendo a perguntas negativas</h3>
-    <p>A resposta segue a <b>verdade</b>, não a forma da pergunta: \"You don't like coffee, do you?\" — \"<b>Yes, I do.</b>\" (gosto)<br>\"<b>No, I don't.</b>\" (não gosto)</p>
-    <h3>Entonação</h3>
-    <p>Descendo ↘ = só confirmação<br>subindo ↗ = pergunta de verdade.</p>
-    <h3>Informal e perguntas-eco</h3>
-    <ul>
-      <li><b>right?</b> = \"né?\" universal: You're coming tomorrow, right?</li>
-      <li>Reação: \"I'm getting married!\" — \"<b>Are you?</b>\"<br>\"I've been to Japan.\" — \"<b>Have you?</b>\"</li>
-    </ul>`,
+<div class="kit">
+<h2>Question tags: o "né?" do inglês</h2>
+<p class="gist">Uma perguntinha no fim da frase para confirmar algo: repete o auxiliar, com a polaridade invertida.<br>It's cold, isn't it? = Está frio, né?</p>
+<div class="legend"><span class="r4">auxiliar</span><span class="r1">pronome</span></div>
+<div class="formula"><span>frase afirmativa</span><i>,</i><span class="r4">auxiliar + n't</span><i>+</i><span class="r1">pronome</span><i>?</i></div>
+<div class="formula"><span>frase negativa</span><i>,</i><span class="r4">auxiliar</span><i>+</i><span class="r1">pronome</span><i>?</i></div>
+
+<h3>Como montar</h3>
+<p class="cond">Frase afirmativa — tag negativa</p>
+<ul class="ex">
+<li>It's cold, <span class="r4">isn't</span> <span class="r1">it</span>?</li>
+<li>You're Brazilian, <span class="r4">aren't</span> <span class="r1">you</span>?</li>
+<li>Brazil and Argentina are in South America, <span class="r4">aren't</span> <span class="r1">they</span>?</li>
+</ul>
+<p class="cond">Frase negativa — tag afirmativa</p>
+<ul class="ex">
+<li>She isn't here, <span class="r4">is</span> <span class="r1">she</span>?</li>
+<li>You don't eat meat, <span class="r4">do</span> <span class="r1">you</span>?</li>
+</ul>
+<p>A tag negativa usa sempre a contração: <i>isn't it</i>, nunca <s>is not it</s>. A forma sem contração, <i>is it not?</i>, existe, mas é formal e rara.</p>
+
+<h3>Repita o auxiliar da frase</h3>
+<p class="cond">be — am, is, are, was, were</p>
+<ul class="ex">
+<li>Mary is nice, <span class="r4">isn't</span> <span class="r1">she</span>?</li>
+<li>They were late, <span class="r4">weren't</span> <span class="r1">they</span>?</li>
+</ul>
+<p class="cond">have, has, had — nos tempos perfeitos</p>
+<ul class="ex">
+<li>You've finished, <span class="r4">haven't</span> <span class="r1">you</span>?</li>
+<li>She hasn't called, <span class="r4">has</span> <span class="r1">she</span>?</li>
+</ul>
+<p class="cond">Modais — will, would, can, could, should</p>
+<ul class="ex">
+<li>He'll come, <span class="r4">won't</span> <span class="r1">he</span>?</li>
+<li>You can swim, <span class="r4">can't</span> <span class="r1">you</span>?</li>
+<li>We should leave, <span class="r4">shouldn't</span> <span class="r1">we</span>?</li>
+</ul>
+<p class="cond">Sem auxiliar — do, does, did</p>
+<ul class="ex">
+<li>You like coffee, <span class="r4">don't</span> <span class="r1">you</span>?</li>
+<li>She works here, <span class="r4">doesn't</span> <span class="r1">she</span>?</li>
+<li>They went to Rio, <span class="r4">didn't</span> <span class="r1">they</span>?</li>
+<li>You have a car, <span class="r4">don't</span> <span class="r1">you</span>? <span class="pt">— have de posse</span></li>
+</ul>
+<p>No inglês britânico, com <i>have got</i>: <i>You've got a car, haven't you?</i></p>
+
+<h3>O pronome da tag</h3>
+<table>
+<tr><th>Sujeito da frase</th><th>Pronome da tag</th></tr>
+<tr><td>nomes de pessoas</td><td><span class="r1">he</span>, <span class="r1">she</span>, <span class="r1">they</span></td></tr>
+<tr><td>coisas, this, that</td><td><span class="r1">it</span></td></tr>
+<tr><td>these, those, plurais</td><td><span class="r1">they</span></td></tr>
+<tr><td>everyone, somebody, nobody</td><td><span class="r1">they</span></td></tr>
+<tr><td>everything, something, nothing</td><td><span class="r1">it</span></td></tr>
+<tr><td>there is, there are</td><td><span class="r1">there</span></td></tr>
+</table>
+<ul class="ex">
+<li>That's your car, <span class="r4">isn't</span> <span class="r1">it</span>?</li>
+<li>Those are yours, <span class="r4">aren't</span> <span class="r1">they</span>?</li>
+<li>Everyone is here, <span class="r4">aren't</span> <span class="r1">they</span>?</li>
+<li>Everything is OK, <span class="r4">isn't</span> <span class="r1">it</span>?</li>
+<li>There's a problem, <span class="r4">isn't</span> <span class="r1">there</span>?</li>
+</ul>
+
+<h3>Palavras negativas</h3>
+<p class="cond">never, nothing, nobody, no one, no, hardly, rarely, seldom — a frase conta como negativa</p>
+<ul class="ex">
+<li>You never call me, <span class="r4">do</span> <span class="r1">you</span>?</li>
+<li>Nothing happened, <span class="r4">did</span> <span class="r1">it</span>?</li>
+<li>Nobody called, <span class="r4">did</span> <span class="r1">they</span>?</li>
+<li>There's no milk, <span class="r4">is</span> <span class="r1">there</span>?</li>
+<li>She hardly ever goes out, <span class="r4">does</span> <span class="r1">she</span>?</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exceção</span> Prefixos negativos (un-, dis-, im-) não tornam a frase negativa.<ul class="ex"><li>It's impossible, <span class="r4">isn't</span> <span class="r1">it</span>?</li><li>He's unhappy, <span class="r4">isn't</span> <span class="r1">he</span>?</li></ul></li>
+</ol>
+
+<h3>Casos especiais</h3>
+<p class="cond">I'm — aren't I</p>
+<ul class="ex">
+<li>I'm right, <span class="r4">aren't</span> <span class="r1">I</span>? <span class="pt">— <i>am I not?</i> é formal</span></li>
+<li>I'm not late, <span class="r4">am</span> <span class="r1">I</span>?</li>
+</ul>
+<p class="cond">Let's — shall we</p>
+<ul class="ex">
+<li>Let's go, <span class="r4">shall</span> <span class="r1">we</span>?</li>
+</ul>
+<p class="cond">Imperativo — will you, won't you, would you, can you, could you</p>
+<ul class="ex">
+<li>Close the door, <span class="r4">will</span> <span class="r1">you</span>? <span class="pt">— pedido</span></li>
+<li>Have a seat, <span class="r4">won't</span> <span class="r1">you</span>? <span class="pt">— convite</span></li>
+<li>Don't tell anyone, <span class="r4">will</span> <span class="r1">you</span>?</li>
+</ul>
+<p class="cond">used to, had better, would rather</p>
+<ul class="ex">
+<li>You used to live here, <span class="r4">didn't</span> <span class="r1">you</span>?</li>
+<li>We'd better hurry, <span class="r4">hadn't</span> <span class="r1">we</span>?</li>
+<li>You'd rather stay, <span class="r4">wouldn't</span> <span class="r1">you</span>?</li>
+</ul>
+<p class="cond">must — depende do sentido</p>
+<ul class="ex">
+<li>You must be tired, <span class="r4">aren't</span> <span class="r1">you</span>? <span class="pt">— dedução: a tag segue o be</span></li>
+<li>We must hurry, <span class="r4">mustn't</span> <span class="r1">we</span>? <span class="pt">— obrigação; britânico e raro</span></li>
+</ul>
+<p class="cond">I think, I suppose + oração — a tag segue a segunda oração</p>
+<ul class="ex">
+<li>I think he's right, <span class="r4">isn't</span> <span class="r1">he</span>?</li>
+<li>I don't think she's coming, <span class="r4">is</span> <span class="r1">she</span>?</li>
+</ul>
+
+<h3>Tag com a mesma polaridade</h3>
+<p class="cond">Afirmativa + tag afirmativa — surpresa, interesse ou ironia</p>
+<ul class="ex">
+<li>So you're the new manager, <span class="r4">are</span> <span class="r1">you</span>? <span class="pt">= Então você é o novo gerente, é?</span></li>
+<li>Oh, you think that's funny, <span class="r4">do</span> <span class="r1">you</span>? <span class="pt">— irônico</span></li>
+</ul>
+<p>Não é uma pergunta: é uma reação ao que se acabou de descobrir.</p>
+
+<h3>A entonação</h3>
+<p class="cond">Descendo ↘ — você só quer que a pessoa concorde</p>
+<ul class="ex">
+<li>It's a beautiful day, <span class="r4">isn't</span> <span class="r1">it</span>↘?</li>
+</ul>
+<p class="cond">Subindo ↗ — você não tem certeza: é uma pergunta de verdade</p>
+<ul class="ex">
+<li>You're coming, <span class="r4">aren't</span> <span class="r1">you</span>↗?</li>
+</ul>
+
+<h3>As respostas</h3>
+<p class="cond">Resposta curta — repete o auxiliar</p>
+<ul class="ex">
+<li>It's a company, isn't it?<ul class="ex"><li>Yes, it is.</li><li>No, it isn't. It's a band.</li></ul></li>
+</ul>
+<p class="cond">Depois de frase negativa — a resposta segue a verdade</p>
+<ul class="ex">
+<li>You don't like coffee, do you?<ul class="ex"><li>Yes, I do. <span class="pt">= Gosto, sim.</span></li><li>No, I don't. <span class="pt">= Não gosto.</span></li></ul></li>
+</ul>
+<p>O brasileiro tende a dizer <i>Yes</i> para concordar com a pergunta ("sim, não gosto"). Em inglês, <i>Yes</i> sempre vem com a afirmativa: <i>Yes, I do</i>.</p>
+
+<h3>Perguntas-eco</h3>
+<p class="cond">Auxiliar + pronome — para reagir com interesse ou surpresa</p>
+<ul class="ex">
+<li>"I'm getting married!" — "<span class="r4">Are</span> <span class="r1">you</span>? Congratulations!"</li>
+<li>"I've been to Japan." — "<span class="r4">Have</span> <span class="r1">you</span>? When?"</li>
+<li>"She quit her job." — "<span class="r4">Did</span> <span class="r1">she</span>? Why?"</li>
+<li>"I don't eat sugar." — "<span class="r4">Don't</span> <span class="r1">you</span>? Not even chocolate?"</li>
+</ul>
+<p>Equivalem ao nosso "É mesmo?", "Sério?".</p>
+
+<h3>O nosso "né?"</h3>
+<p>O português usa o mesmo "né?" ou "não é?" em qualquer frase. O inglês ajusta o auxiliar e o pronome a cada frase.</p>
+<table>
+<tr><th>Português</th><th>Inglês</th></tr>
+<tr><td>Você é brasileiro, né?</td><td>You're Brazilian, <span class="r4">aren't</span> <span class="r1">you</span>?</td></tr>
+<tr><td>Você gosta de café, né?</td><td>You like coffee, <span class="r4">don't</span> <span class="r1">you</span>?</td></tr>
+<tr><td>Ele foi, não foi?</td><td>He went, <span class="r4">didn't</span> <span class="r1">he</span>?</td></tr>
+<tr><td>Você não fuma, né?</td><td>You don't smoke, <span class="r4">do</span> <span class="r1">you</span>?</td></tr>
+<tr><td>Vamos, então?</td><td>Let's go, <span class="r4">shall</span> <span class="r1">we</span>?</td></tr>
+</table>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas são muito comuns em conversa, séries e redes sociais. São reais: entenda, mas use com cuidado em contextos formais.</p>
+<p class="cond">right?, yeah?, OK? — "né?" que não muda</p>
+<ul class="ex">
+<li>You're coming tomorrow, right?</li>
+<li>We'll meet at six, yeah?</li>
+</ul>
+<p class="cond">huh? — americano; eh? — canadense</p>
+<ul class="ex">
+<li>Nice car, huh?</li>
+<li>Cold today, eh?</li>
+</ul>
+<p class="cond">innit — gíria britânica, para qualquer frase</p>
+<ul class="ex">
+<li>It's cold, innit? <span class="pt">— padrão: isn't it?</span></li>
+<li>You went there, innit? <span class="pt">— padrão: didn't you?</span></li>
+</ul>
+<p class="cond">ain't I, amn't I — dialetais</p>
+<ul class="ex">
+<li>I'm right, ain't I? <span class="pt">— padrão: aren't I?</span></li>
+<li>I'm late, amn't I? <span class="pt">— Escócia e Irlanda; padrão: aren't I?</span></li>
+</ul>
+<p class="cond">or what? — impaciência</p>
+<ul class="ex">
+<li>Are you coming or what? <span class="pt">= Vem ou não vem?</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>Isn't it não serve para tudo.</b><br>✓ You like coffee, don't you?<br><span class="no">✗ <s>You like coffee, isn't it?</s></span></li>
+<li><b>Sem be na frase, a tag usa do, does, did.</b><br>✓ She works here, doesn't she?<br><span class="no">✗ <s>She works here, isn't she?</s></span></li>
+<li><b>Com be na frase, a tag usa be.</b><br>✓ You're tired, aren't you?<br><span class="no">✗ <s>You're tired, don't you?</s></span></li>
+<li><b>Na tag, só pronome.</b><br>✓ Mary is nice, isn't she?<br><span class="no">✗ <s>Mary is nice, isn't Mary?</s></span></li>
+<li><b>Polaridades opostas.</b><br>✓ You never call, do you?<br><span class="no">✗ <s>You never call, don't you?</s></span></li>
+<li><b>Para I'm, aren't I.</b><br>✓ I'm right, aren't I?<br><span class="no">✗ <s>I'm right, amn't I?</s> <s>I'm right, isn't it?</s></span></li>
+<li><b>Responda pela verdade, não pela forma.</b><br>✓ "You don't smoke, do you?" — "No, I don't." <span class="no">— não fumo</span><br><span class="no">✗ <s>"Yes, I don't."</s></span></li>
+<li><b>A tag acompanha o tempo verbal.</b><br>✓ They went to Rio, didn't they?<br><span class="no">✗ <s>They went to Rio, don't they?</s></span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Question tags</h2>
-    <p>A question tag is a short question at the end of a sentence to confirm something: It's cold, <b>isn't it</b>?</p>
-    <h3>How to form them</h3>
-    <ul>
-      <li>Repeat the <b>auxiliary</b> (be, modal, have, will) and the pronoun.</li>
-      <li>Affirmative sentence → negative tag: You're Brazilian, <b>aren't you</b>?</li>
-      <li>Negative sentence → affirmative tag: She isn't here, <b>is she</b>?</li>
-    </ul>
-    <h3>No auxiliary: DO / DOES / DID</h3>
-    <ul>
-      <li>You like coffee, <b>don't you</b>?</li>
-      <li>She works here, <b>doesn't she</b>?</li>
-      <li>They went to Rio, <b>didn't they</b>?</li>
-      <li>With an auxiliary: You've finished, <b>haven't you</b>?<br>You can swim, <b>can't you</b>?<br>He'll come, <b>won't he</b>?</li>
-    </ul>
-    <h3>Negative words</h3>
-    <p><i>never, nothing, nobody, hardly</i> count as negative: You never call me, <b>do you</b>?<br>Nothing happened, <b>did it</b>?</p>
-    <h3>Special cases</h3>
-    <table>
-      <tr><th>Sentence</th><th>Tag</th></tr>
-      <tr><td>I'm right,</td><td><b>aren't I</b>? (am I not? is formal)</td></tr>
-      <tr><td>Let's go,</td><td><b>shall we</b>?</td></tr>
-      <tr><td>Close the door,</td><td><b>will you</b>?<br>can you?</td></tr>
-      <tr><td>There's a problem,</td><td><b>isn't there</b>?</td></tr>
-      <tr><td>Everyone is here,</td><td><b>aren't they</b>?</td></tr>
-    </table>
-    <h3>Answering negative questions</h3>
-    <p>Answer according to the <b>truth</b>, not the form of the question: \"You don't like coffee, do you?\" — \"<b>Yes, I do.</b>\" (I like it)<br>\"<b>No, I don't.</b>\" (I don't)</p>
-    <h3>Intonation</h3>
-    <p>Falling ↘ = just confirming<br>rising ↗ = a real question.</p>
-    <h3>Informal and reply questions</h3>
-    <ul>
-      <li><b>right?</b> works everywhere: You're coming tomorrow, right?</li>
-      <li>Reacting: \"I'm getting married!\" — \"<b>Are you?</b>\"<br>\"I've been to Japan.\" — \"<b>Have you?</b>\"</li>
-    </ul>`
+<div class="kit">
+<h2>Question Tags</h2>
+<p class="gist">A short question at the end of a sentence to check something: it repeats the auxiliary, with the opposite polarity.<br>It's cold, isn't it? = Está frio, né?</p>
+<div class="legend"><span class="r4">auxiliary</span><span class="r1">pronoun</span></div>
+<div class="formula"><span>affirmative sentence</span><i>,</i><span class="r4">auxiliary + n't</span><i>+</i><span class="r1">pronoun</span><i>?</i></div>
+<div class="formula"><span>negative sentence</span><i>,</i><span class="r4">auxiliary</span><i>+</i><span class="r1">pronoun</span><i>?</i></div>
+
+<h3>How to build them</h3>
+<p class="cond">Affirmative sentence — negative tag</p>
+<ul class="ex">
+<li>It's cold, <span class="r4">isn't</span> <span class="r1">it</span>?</li>
+<li>You're Brazilian, <span class="r4">aren't</span> <span class="r1">you</span>?</li>
+<li>Brazil and Argentina are in South America, <span class="r4">aren't</span> <span class="r1">they</span>?</li>
+</ul>
+<p class="cond">Negative sentence — affirmative tag</p>
+<ul class="ex">
+<li>She isn't here, <span class="r4">is</span> <span class="r1">she</span>?</li>
+<li>You don't eat meat, <span class="r4">do</span> <span class="r1">you</span>?</li>
+</ul>
+<p>A negative tag always uses the contraction: <i>isn't it</i>, never <s>is not it</s>. The uncontracted form, <i>is it not?</i>, exists, but it's formal and rare.</p>
+
+<h3>Repeat the sentence's auxiliary</h3>
+<p class="cond">be — am, is, are, was, were</p>
+<ul class="ex">
+<li>Mary is nice, <span class="r4">isn't</span> <span class="r1">she</span>?</li>
+<li>They were late, <span class="r4">weren't</span> <span class="r1">they</span>?</li>
+</ul>
+<p class="cond">have, has, had — in perfect tenses</p>
+<ul class="ex">
+<li>You've finished, <span class="r4">haven't</span> <span class="r1">you</span>?</li>
+<li>She hasn't called, <span class="r4">has</span> <span class="r1">she</span>?</li>
+</ul>
+<p class="cond">Modals — will, would, can, could, should</p>
+<ul class="ex">
+<li>He'll come, <span class="r4">won't</span> <span class="r1">he</span>?</li>
+<li>You can swim, <span class="r4">can't</span> <span class="r1">you</span>?</li>
+<li>We should leave, <span class="r4">shouldn't</span> <span class="r1">we</span>?</li>
+</ul>
+<p class="cond">No auxiliary — do, does, did</p>
+<ul class="ex">
+<li>You like coffee, <span class="r4">don't</span> <span class="r1">you</span>?</li>
+<li>She works here, <span class="r4">doesn't</span> <span class="r1">she</span>?</li>
+<li>They went to Rio, <span class="r4">didn't</span> <span class="r1">they</span>?</li>
+<li>You have a car, <span class="r4">don't</span> <span class="r1">you</span>? <span class="pt">— have for possession</span></li>
+</ul>
+<p>In British English, with <i>have got</i>: <i>You've got a car, haven't you?</i></p>
+
+<h3>The pronoun in the tag</h3>
+<table>
+<tr><th>Subject of the sentence</th><th>Pronoun in the tag</th></tr>
+<tr><td>people's names</td><td><span class="r1">he</span>, <span class="r1">she</span>, <span class="r1">they</span></td></tr>
+<tr><td>things, this, that</td><td><span class="r1">it</span></td></tr>
+<tr><td>these, those, plurals</td><td><span class="r1">they</span></td></tr>
+<tr><td>everyone, somebody, nobody</td><td><span class="r1">they</span></td></tr>
+<tr><td>everything, something, nothing</td><td><span class="r1">it</span></td></tr>
+<tr><td>there is, there are</td><td><span class="r1">there</span></td></tr>
+</table>
+<ul class="ex">
+<li>That's your car, <span class="r4">isn't</span> <span class="r1">it</span>?</li>
+<li>Those are yours, <span class="r4">aren't</span> <span class="r1">they</span>?</li>
+<li>Everyone is here, <span class="r4">aren't</span> <span class="r1">they</span>?</li>
+<li>Everything is OK, <span class="r4">isn't</span> <span class="r1">it</span>?</li>
+<li>There's a problem, <span class="r4">isn't</span> <span class="r1">there</span>?</li>
+</ul>
+
+<h3>Negative words</h3>
+<p class="cond">never, nothing, nobody, no one, no, hardly, rarely, seldom — the sentence counts as negative</p>
+<ul class="ex">
+<li>You never call me, <span class="r4">do</span> <span class="r1">you</span>?</li>
+<li>Nothing happened, <span class="r4">did</span> <span class="r1">it</span>?</li>
+<li>Nobody called, <span class="r4">did</span> <span class="r1">they</span>?</li>
+<li>There's no milk, <span class="r4">is</span> <span class="r1">there</span>?</li>
+<li>She hardly ever goes out, <span class="r4">does</span> <span class="r1">she</span>?</li>
+</ul>
+<ol class="exc">
+<li><span class="tag">Exception</span> Negative prefixes (un-, dis-, im-) don't make the sentence negative.<ul class="ex"><li>It's impossible, <span class="r4">isn't</span> <span class="r1">it</span>?</li><li>He's unhappy, <span class="r4">isn't</span> <span class="r1">he</span>?</li></ul></li>
+</ol>
+
+<h3>Special cases</h3>
+<p class="cond">I'm — aren't I</p>
+<ul class="ex">
+<li>I'm right, <span class="r4">aren't</span> <span class="r1">I</span>? <span class="pt">— <i>am I not?</i> is formal</span></li>
+<li>I'm not late, <span class="r4">am</span> <span class="r1">I</span>?</li>
+</ul>
+<p class="cond">Let's — shall we</p>
+<ul class="ex">
+<li>Let's go, <span class="r4">shall</span> <span class="r1">we</span>?</li>
+</ul>
+<p class="cond">Imperative — will you, won't you, would you, can you, could you</p>
+<ul class="ex">
+<li>Close the door, <span class="r4">will</span> <span class="r1">you</span>? <span class="pt">— a request</span></li>
+<li>Have a seat, <span class="r4">won't</span> <span class="r1">you</span>? <span class="pt">— an invitation</span></li>
+<li>Don't tell anyone, <span class="r4">will</span> <span class="r1">you</span>?</li>
+</ul>
+<p class="cond">used to, had better, would rather</p>
+<ul class="ex">
+<li>You used to live here, <span class="r4">didn't</span> <span class="r1">you</span>?</li>
+<li>We'd better hurry, <span class="r4">hadn't</span> <span class="r1">we</span>?</li>
+<li>You'd rather stay, <span class="r4">wouldn't</span> <span class="r1">you</span>?</li>
+</ul>
+<p class="cond">must — depends on the meaning</p>
+<ul class="ex">
+<li>You must be tired, <span class="r4">aren't</span> <span class="r1">you</span>? <span class="pt">— deduction: the tag follows be</span></li>
+<li>We must hurry, <span class="r4">mustn't</span> <span class="r1">we</span>? <span class="pt">— obligation; British and rare</span></li>
+</ul>
+<p class="cond">I think, I suppose + clause — the tag follows the second clause</p>
+<ul class="ex">
+<li>I think he's right, <span class="r4">isn't</span> <span class="r1">he</span>?</li>
+<li>I don't think she's coming, <span class="r4">is</span> <span class="r1">she</span>?</li>
+</ul>
+
+<h3>Same-polarity tags</h3>
+<p class="cond">Affirmative + affirmative tag — surprise, interest or sarcasm</p>
+<ul class="ex">
+<li>So you're the new manager, <span class="r4">are</span> <span class="r1">you</span>?</li>
+<li>Oh, you think that's funny, <span class="r4">do</span> <span class="r1">you</span>? <span class="pt">— sarcastic</span></li>
+</ul>
+<p>It isn't really a question: it's a reaction to something you've just found out.</p>
+
+<h3>Intonation</h3>
+<p class="cond">Falling ↘ — you just want the other person to agree</p>
+<ul class="ex">
+<li>It's a beautiful day, <span class="r4">isn't</span> <span class="r1">it</span>↘?</li>
+</ul>
+<p class="cond">Rising ↗ — you're not sure: it's a real question</p>
+<ul class="ex">
+<li>You're coming, <span class="r4">aren't</span> <span class="r1">you</span>↗?</li>
+</ul>
+
+<h3>Answers</h3>
+<p class="cond">Short answer — repeat the auxiliary</p>
+<ul class="ex">
+<li>It's a company, isn't it?<ul class="ex"><li>Yes, it is.</li><li>No, it isn't. It's a band.</li></ul></li>
+</ul>
+<p class="cond">After a negative sentence — the answer follows the facts</p>
+<ul class="ex">
+<li>You don't like coffee, do you?<ul class="ex"><li>Yes, I do. <span class="pt">— I like it</span></li><li>No, I don't. <span class="pt">— I don't like it</span></li></ul></li>
+</ul>
+<p>Brazilians tend to say <i>Yes</i> to agree with the question ("sim, não gosto"). In English, <i>Yes</i> always goes with the affirmative: <i>Yes, I do</i>.</p>
+
+<h3>Echo questions</h3>
+<p class="cond">Auxiliary + pronoun — to react with interest or surprise</p>
+<ul class="ex">
+<li>"I'm getting married!" — "<span class="r4">Are</span> <span class="r1">you</span>? Congratulations!"</li>
+<li>"I've been to Japan." — "<span class="r4">Have</span> <span class="r1">you</span>? When?"</li>
+<li>"She quit her job." — "<span class="r4">Did</span> <span class="r1">she</span>? Why?"</li>
+<li>"I don't eat sugar." — "<span class="r4">Don't</span> <span class="r1">you</span>? Not even chocolate?"</li>
+</ul>
+<p>They're like "Really?" or the Portuguese "É mesmo?".</p>
+
+<h3>Portuguese "né?"</h3>
+<p>Portuguese uses the same "né?" or "não é?" after any sentence. English adjusts the auxiliary and the pronoun to each sentence.</p>
+<table>
+<tr><th>Portuguese</th><th>English</th></tr>
+<tr><td>Você é brasileiro, né?</td><td>You're Brazilian, <span class="r4">aren't</span> <span class="r1">you</span>?</td></tr>
+<tr><td>Você gosta de café, né?</td><td>You like coffee, <span class="r4">don't</span> <span class="r1">you</span>?</td></tr>
+<tr><td>Ele foi, não foi?</td><td>He went, <span class="r4">didn't</span> <span class="r1">he</span>?</td></tr>
+<tr><td>Você não fuma, né?</td><td>You don't smoke, <span class="r4">do</span> <span class="r1">you</span>?</td></tr>
+<tr><td>Vamos, então?</td><td>Let's go, <span class="r4">shall</span> <span class="r1">we</span>?</td></tr>
+</table>
+
+<h3>In everyday speech</h3>
+<p>These forms are very common in conversation, TV shows and social media. They're real: understand them, but use them carefully in formal settings.</p>
+<p class="cond">right?, yeah?, OK? — a tag that never changes</p>
+<ul class="ex">
+<li>You're coming tomorrow, right?</li>
+<li>We'll meet at six, yeah?</li>
+</ul>
+<p class="cond">huh? — American; eh? — Canadian</p>
+<ul class="ex">
+<li>Nice car, huh?</li>
+<li>Cold today, eh?</li>
+</ul>
+<p class="cond">innit — British slang, for any sentence</p>
+<ul class="ex">
+<li>It's cold, innit? <span class="pt">— standard: isn't it?</span></li>
+<li>You went there, innit? <span class="pt">— standard: didn't you?</span></li>
+</ul>
+<p class="cond">ain't I, amn't I — dialect</p>
+<ul class="ex">
+<li>I'm right, ain't I? <span class="pt">— standard: aren't I?</span></li>
+<li>I'm late, amn't I? <span class="pt">— Scotland and Ireland; standard: aren't I?</span></li>
+</ul>
+<p class="cond">or what? — impatience</p>
+<ul class="ex">
+<li>Are you coming or what?</li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>Isn't it doesn't work for everything.</b><br>✓ You like coffee, don't you?<br><span class="no">✗ <s>You like coffee, isn't it?</s></span></li>
+<li><b>No be in the sentence: the tag uses do, does, did.</b><br>✓ She works here, doesn't she?<br><span class="no">✗ <s>She works here, isn't she?</s></span></li>
+<li><b>Be in the sentence: the tag uses be.</b><br>✓ You're tired, aren't you?<br><span class="no">✗ <s>You're tired, don't you?</s></span></li>
+<li><b>Only a pronoun in the tag.</b><br>✓ Mary is nice, isn't she?<br><span class="no">✗ <s>Mary is nice, isn't Mary?</s></span></li>
+<li><b>Opposite polarities.</b><br>✓ You never call, do you?<br><span class="no">✗ <s>You never call, don't you?</s></span></li>
+<li><b>For I'm, aren't I.</b><br>✓ I'm right, aren't I?<br><span class="no">✗ <s>I'm right, amn't I?</s> <s>I'm right, isn't it?</s></span></li>
+<li><b>Answer by the facts, not by the form.</b><br>✓ "You don't smoke, do you?" — "No, I don't." <span class="no">— I don't smoke</span><br><span class="no">✗ <s>"Yes, I don't."</s></span></li>
+<li><b>The tag follows the tense.</b><br>✓ They went to Rio, didn't they?<br><span class="no">✗ <s>They went to Rio, don't they?</s></span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
