@@ -208,7 +208,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-hard","type":"gap","n":9},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"have-to-must","title":"Have To, Need, Must","area":"Inglês Cotidiano","icon":"🛂","color":"#f4ece6","level":"A2","part":7,"order":34,"tags":["have to","must","need to","don't have to","mustn't","had to","obligation","travel rules"],"kw":["HAVE TO = ter que","MUST","NEED TO = precisar","MUSTN'T × DON'T HAVE TO","Cuidado: o nosso \"deve\"","HAVE TO","NEED TO","Careful: Portuguese \"deve\""],"v":"07030589","exercises":[{"id":"mc-easy","type":"mc","n":14},
+{"id":"have-to-must","title":"Have To, Need, Must","area":"Inglês Cotidiano","icon":"🛂","color":"#f4ece6","level":"A2","part":7,"order":34,"tags":["have to","must","need to","don't have to","mustn't","had to","obligation","travel rules"],"kw":["Os três em resumo","HAVE TO — ter que","HAVE GOT TO — ter que, na fala","MUST — dever, ter que","Have to × must na afirmativa","NEED TO — precisar","MUSTN'T × DON'T HAVE TO","No passado: didn't need to × needn't have","Formas formais","O nosso \"deve\"","The three in short","HAVE TO","HAVE GOT TO — in speech","MUST","Have to × must in the affirmative","NEED TO","In the past: didn't need to × needn't have","Formal forms","Portuguese \"deve\""],"v":"01ce4cb2","exercises":[{"id":"mc-easy","type":"mc","n":14},
 {"id":"mc-hard","type":"mc","reveal":"end","n":17},
 {"id":"dialogue-medium","type":"gap","n":11},
 {"id":"dialogue-hard","type":"gap","n":10},
