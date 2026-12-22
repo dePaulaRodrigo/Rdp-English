@@ -59,7 +59,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 71 | `reported-speech` — Reported Speech | B1 | feito (f41f57e) | feito |
 | 73 | `question-tags` — Question Tags | B1 | feito (afe9190) | feito |
 | 9A | `one-ones` — One and Ones | A2 | feito (lição nova, 21/12/2026) | feito |
-| 10 | `whose` — Whose | A2 | em andamento (2026-12-22 01:03 UTC) | — |
+| 10 | `whose` — Whose | A2 | feito (b67f249) | feito |
 | 18 | `have-expressions` — Expressions with HAVE and TAKE | A2 | em andamento (2026-12-22 01:03 UTC) | — |
 | 19 | `have-got` — Have × Have Got | A2 | em andamento (2026-12-22 01:03 UTC) | — |
 | 20 | `past-simple` — Past Simple | A2 | em andamento (2026-12-22 01:03 UTC) | — |
