@@ -74,11 +74,11 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 35 | `modal-verbs` — Modal Verbs: Advice and Possibility | A2 | feito (3332aa2) | feito |
 | 38 | `adverbs` — Adverbs | A2 | feito (7f56c4b) | feito |
 | 41 | `comparatives` — Comparatives and Superlatives | A2 | feito (8a7844d) | feito |
-| 44 | `enough` — Enough | A2 | — | — |
-| 47 | `some-any-few-little` — Few, Little, Some, Any, No | A2 | — | — |
-| 49A | `other-another` — Other, Another, The Other(s) | A2 | — | — |
-| 49B | `most-almost` — Most, Most Of, Almost | A2 | — | — |
-| 51 | `prepositions-place` — Prepositions of Place and Movement | A2 | — | — |
+| 44 | `enough` — Enough | A2 | em andamento (2026-12-22 04:03 UTC) | — |
+| 47 | `some-any-few-little` — Few, Little, Some, Any, No | A2 | em andamento (2026-12-22 04:03 UTC) | — |
+| 49A | `other-another` — Other, Another, The Other(s) | A2 | em andamento (2026-12-22 04:03 UTC) | — |
+| 49B | `most-almost` — Most, Most Of, Almost | A2 | em andamento (2026-12-22 04:03 UTC) | — |
+| 51 | `prepositions-place` — Prepositions of Place and Movement | A2 | em andamento (2026-12-22 04:03 UTC) | — |
 | 53 | `verb-patterns` — Verb Patterns: To or -ING? | A2 | — | — |
 | 56 | `get` — The Many Meanings of GET | A2 | — | — |
 | 62 | `first-conditional` — Zero and First Conditional | A2 | — | — |
