@@ -73,7 +73,7 @@ Lições da parte 16 (collocations, register, near-synonyms, false-friends, disc
 | 34 | `have-to-must` — Have To, Need, Must | A2 | feito (d361aec) | feito |
 | 35 | `modal-verbs` — Modal Verbs: Advice and Possibility | A2 | feito (3332aa2) | feito |
 | 38 | `adverbs` — Adverbs | A2 | feito (7f56c4b) | feito |
-| 41 | `comparatives` — Comparatives and Superlatives | A2 | em andamento (2026-12-22 03:03 UTC) | — |
+| 41 | `comparatives` — Comparatives and Superlatives | A2 | feito (8a7844d) | feito |
 | 44 | `enough` — Enough | A2 | — | — |
 | 47 | `some-any-few-little` — Few, Little, Some, Any, No | A2 | — | — |
 | 49A | `other-another` — Other, Another, The Other(s) | A2 | — | — |
