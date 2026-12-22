@@ -5,109 +5,423 @@ addLesson({
   tags:["demonstratives","this","that","these","those","one","shopping"],
   explanation:{
 pt:`
-    <h2>Pronomes demonstrativos</h2>
-    <table>
-      <tr><th></th><th>Perto</th><th>Longe</th></tr>
-      <tr><td>Singular</td><td><b>this</b></td><td><b>that</b></td></tr>
-      <tr><td>Plural</td><td><b>these</b></td><td><b>those</b></td></tr>
-    </table>
-    <ul>
-      <li><b>this</b> = este, esta, isto<br><b>these</b> = estes, estas</li>
-      <li><b>that</b> = esse, aquele, isso, aquilo<br><b>those</b> = esses, aqueles</li>
-    </ul>
-    <p>O português tem três graus (este, esse, aquele); o inglês tem dois. <i>Esse</i> pode ser <i>this</i> ou <i>that</i>, conforme a distância que você sente.</p>
-    <p class="note">Pronúncia: <i>this</i> tem o I curto, /ðɪs/; <i>these</i> tem o I longo, /ðiːz/. Se o I sai curto, o ouvinte entende singular. Contração: that is → that's. <i>This is</i> não tem contração na escrita.</p>
-    <h3>Com o substantivo ou sozinhos</h3>
-    <ul>
-      <li><b>This shirt</b> is nice.<br><b>This</b> is nice.</li>
-      <li>Para não repetir um contável no singular, usa-se <i>one</i>: "Which shirt?" — "<b>This one</b>."</li>
-      <li>No plural, basta o demonstrativo: "Which shoes?" — "<b>Those</b>."</li>
-    </ul>
-    <h3>No tempo</h3>
-    <ul>
-      <li>this week<br>this year — esta semana, este ano</li>
-      <li>that day — naquele dia</li>
-      <li><b>these days</b> — hoje em dia<br><b>in those days</b> — naquela época</li>
-    </ul>
-    <h3>Apresentações e telefone</h3>
-    <ul>
-      <li>This is my friend Leo. — Este é o meu amigo Leo.</li>
-      <li>Ao telefone: Hi, <b>this is</b> Ana. (<s>I am Ana</s>)<br>Is <b>this</b> Paulo?<br>Who's <b>this</b>?</li>
-    </ul>
-    <h3>Retomar e anunciar</h3>
-    <ul>
-      <li><i>That</i> retoma o que foi dito: "Let's take the train." — "<b>That</b>'s a good idea."</li>
-      <li><i>This</i> anuncia o que vem: Listen to <b>this</b>: the museum is free on Sundays!</li>
-      <li>Na fala, <i>that</i> também é "tão": It's not <b>that</b> expensive.</li>
-    </ul>
-    <h3>Expressões</h3>
-    <table>
-      <tr><th>Inglês</th><th>Português</th></tr>
-      <tr><td>That's it.<br>That's all.</td><td>É isso.<br>É só isso.</td></tr>
-      <tr><td>That's right.</td><td>Isso mesmo.</td></tr>
-      <tr><td>That's too bad.</td><td>Que pena.</td></tr>
-      <tr><td>That's what I'm talking about.</td><td>É disso que eu estou falando.</td></tr>
-      <tr><td>That's why…<br>That's how…</td><td>É por isso que…<br>É assim que…</td></tr>
-      <tr><td>That's where she lives.</td><td>É lá que ela mora.</td></tr>
-      <tr><td>This is it!</td><td>É agora!<br>É este!</td></tr>
-    </table>
-    <h3>Cuidado</h3>
-    <ul>
-      <li><b>O demonstrativo concorda em número com o substantivo</b>, inclusive com as palavras que em inglês são sempre plurais: <b>these</b> jeans, <b>those</b> pants, <b>these</b> scissors, <b>those</b> glasses (óculos). (<s>this jeans</s>, <s>that pants</s>)</li>
-      <li><b>People é plural</b>: <b>These</b> people are my neighbors. (<s>This people is</s>)</li>
-      <li><b>THIS / THESE não são a mesma palavra com sotaque diferente.</b> Alongue o I do plural: <i>these</i> /ðiːz/. Com o I curto, o ouvinte entende <i>this</i>.</li>
-      <li><b>Ao telefone, não use I AM para se apresentar</b>: Hi, <b>this is</b> Ana. Na mensagem de voz ou no e-mail, também: <i>This is</i> Ana from the bank.</li>
-    </ul>`,
+<div class="kit">
+<h2>This, That, These, Those</h2>
+<p class="gist">Os demonstrativos apontam para algo perto ou longe, no espaço, no tempo ou na conversa.<br>O português tem três graus (este, esse, aquele); o inglês tem dois.</p>
+<div class="legend"><span class="r1">perto</span><span class="r2">longe</span></div>
+
+<table>
+<tr><th></th><th>Perto</th><th>Longe</th></tr>
+<tr><td>Singular</td><td><span class="r1">this</span><br><span class="pt">este, esta, isto</span></td><td><span class="r2">that</span><br><span class="pt">esse, aquele, isso, aquilo</span></td></tr>
+<tr><td>Plural</td><td><span class="r1">these</span><br><span class="pt">estes, estas</span></td><td><span class="r2">those</span><br><span class="pt">esses, aqueles</span></td></tr>
+</table>
+<p><i>Esse</i> pode ser <i>this</i> ou <i>that</i>, conforme a distância que você sente. O que está na sua mão é <i>this</i>; o que está com a outra pessoa ou longe de você, <i>that</i>.</p>
+<ul class="ex">
+<li><span class="r1">This</span> is my wallet. <span class="pt">— na minha mão</span></li>
+<li>Is <span class="r2">that</span> your phone? <span class="pt">— na mesa do outro lado</span></li>
+<li><span class="r2">Those</span> days were fantastic.</li>
+</ul>
+
+<h3>A pronúncia</h3>
+<p class="cond">This × these — a vogal decide o número</p>
+<ul class="ex">
+<li><span class="r1">this</span> /ðɪs/ <span class="pt">— I curto, S de "sapo"</span></li>
+<li><span class="r1">these</span> /ðiːz/ <span class="pt">— I longo, S com som de Z</span></li>
+</ul>
+<p>Se o I sai curto, o ouvinte entende singular. O par é o mesmo de <i>sit</i> × <i>seat</i>.</p>
+<p class="cond">That × those</p>
+<ul class="ex">
+<li><span class="r2">that</span> /ðæt/ <span class="pt">— o A aberto, entre "é" e "á"</span></li>
+<li><span class="r2">those</span> /ðoʊz/ <span class="pt">— como "dôuz"</span></li>
+</ul>
+<p>O TH das quatro palavras é o som sonoro /ð/: a ponta da língua entre os dentes, com vibração. Não é "d" nem "z".</p>
+<p class="cond">Contrações</p>
+<ul class="ex">
+<li>that is <span class="ar">→</span> <span class="r2">that's</span></li>
+<li>that will <span class="ar">→</span> <span class="r2">that'll</span>, that would <span class="ar">→</span> <span class="r2">that'd</span></li>
+</ul>
+<p><i>This is</i>, <i>these are</i> e <i>those are</i> não têm contração na escrita padrão. Na fala rápida, <i>this is</i> soa quase como "thiss".</p>
+
+<h3>Com o substantivo ou sozinhos</h3>
+<p class="cond">Antes do substantivo — concorda em número com ele</p>
+<ul class="ex">
+<li><span class="r1">This</span> shirt is nice. <span class="r1">These</span> shirts are nice.</li>
+<li>I love <span class="r2">that</span> song. I love <span class="r2">those</span> shoes.</li>
+</ul>
+<p class="cond">Sozinhos — no lugar do substantivo</p>
+<ul class="ex">
+<li><span class="r1">This</span> is nice.</li>
+<li>I love <span class="r2">those</span>.</li>
+<li>What's <span class="r2">that</span>? <span class="pt">= O que é aquilo?</span></li>
+</ul>
+<p class="cond">Para pessoas, sozinhos só para identificar ou apresentar</p>
+<ul class="ex">
+<li><span class="r1">This</span> is my friend Leo. <span class="pt">= Este é o meu amigo Leo.</span></li>
+<li>Who's <span class="r2">that</span>? <span class="pt">= Quem é aquele?</span></li>
+<li><span class="r1">These</span> are my parents.</li>
+</ul>
+<p>Nos outros casos, use o substantivo: <i><span class="r2">That</span> man wants to talk to you.</i> <span class="pt">— <s>That wants to talk to you.</s></span></p>
+<p class="cond">One e ones — para não repetir o substantivo contável</p>
+<ul class="ex">
+<li>Which shirt do you want? — <span class="r1">This</span> one. <span class="pt">= Esta.</span></li>
+<li>I prefer <span class="r2">that</span> blue one.</li>
+<li>Which shoes? — <span class="r2">Those</span>. <span class="pt">— no plural, basta o demonstrativo</span></li>
+</ul>
+<p><i>These ones</i> e <i>those ones</i> são comuns na fala, mas o plural sozinho é mais cuidado. O uso de <i>one</i> está na lição One and Ones (A2).</p>
+
+<h3>No tempo</h3>
+<p class="cond">THIS — o presente, o que está perto</p>
+<ul class="ex">
+<li><span class="r1">this</span> week, <span class="r1">this</span> year <span class="pt">= esta semana, este ano</span></li>
+<li><span class="r1">this</span> morning, <span class="r1">this</span> afternoon, <span class="r1">this</span> evening <span class="pt">= hoje de manhã, hoje à tarde, hoje à noite</span></li>
+<li><span class="r1">these</span> days <span class="pt">= hoje em dia</span></li>
+<li><span class="r1">this</span> time last year <span class="pt">= nesta mesma época, no ano passado</span></li>
+</ul>
+<p>"Hoje à noite", na hora de dormir, é <i>tonight</i>; <i>this evening</i> é o começo da noite.</p>
+<p class="cond">THAT — o passado ou o distante</p>
+<ul class="ex">
+<li><span class="r2">that</span> day <span class="pt">= naquele dia</span></li>
+<li><span class="r2">that</span> night, at <span class="r2">that</span> time</li>
+<li>in <span class="r2">those</span> days <span class="pt">= naquela época</span></li>
+<li><span class="r2">Those</span> were the days! <span class="pt">= Bons tempos!</span></li>
+</ul>
+<ul class="ex">
+<li>In <span class="r2">those</span> days, letters took weeks to cross the Atlantic. <span class="r1">These</span> days, an email takes less than a second.</li>
+</ul>
+<p class="cond">This + dia da semana — pode ser ambíguo</p>
+<ul class="ex">
+<li>See you <span class="r1">this</span> Friday. <span class="pt">= nesta sexta, a sexta desta semana</span></li>
+<li>See you next Friday. <span class="pt">— para alguns, a mesma sexta; para outros, a da semana que vem</span></li>
+</ul>
+<p>Para não haver dúvida, diga a data: <i>Friday the 12th</i>.</p>
+
+<h3>Na conversa — retomar e anunciar</h3>
+<p class="cond">THAT retoma o que acabou de ser dito, sobretudo pelo outro</p>
+<ul class="ex">
+<li>Let's take the train. — <span class="r2">That</span>'s a good idea.</li>
+<li>I got the job! — <span class="r2">That</span>'s great!</li>
+<li>Is <span class="r2">that</span> true? <span class="pt">= Isso é verdade?</span></li>
+</ul>
+<p class="cond">THIS anuncia o que vem</p>
+<ul class="ex">
+<li>Listen to <span class="r1">this</span>: the museum is free on Sundays!</li>
+<li><span class="r1">This</span> is what I want: a quiet weekend.</li>
+</ul>
+<p class="cond">THIS retoma uma ideia do próprio texto — comum em textos escritos</p>
+<ul class="ex">
+<li>Sales fell by 20%. <span class="r1">This</span> shows that prices are too high.</li>
+</ul>
+<p class="cond">THAT de distância emocional — crítica, ironia ou carinho</p>
+<ul class="ex">
+<li><span class="r2">That</span> brother of yours is always late! <span class="pt">= Aquele seu irmão…</span></li>
+<li>I love <span class="r2">that</span> movie! <span class="pt">— um filme que os dois conhecem</span></li>
+</ul>
+
+<h3>Ao telefone, em mensagens e apresentações</h3>
+<p class="cond">Quem fala se apresenta com THIS</p>
+<ul class="ex">
+<li>Hi, <span class="r1">this</span> is Ana. <span class="pt">— <s>I am Ana.</s></span></li>
+<li><span class="r1">This</span> is Ana from the bank. <span class="pt">— em mensagem de voz e e-mail</span></li>
+</ul>
+<p class="cond">Para perguntar quem é</p>
+<ul class="ex">
+<li>Who's <span class="r1">this</span>? <span class="pt">= Quem fala?</span></li>
+<li>Is <span class="r1">this</span> Paulo? <span class="pt">= É o Paulo?</span></li>
+<li>Is <span class="r2">that</span> you, Ana? <span class="pt">— quando você reconhece a voz</span></li>
+</ul>
+<p>No inglês britânico, ao telefone, também se ouve <i>Who's that?</i></p>
+
+<h3>THAT e THIS como advérbios — "tão"</h3>
+<p class="cond">That — "tão", quase sempre na negativa</p>
+<ul class="ex">
+<li>It's not <span class="r2">that</span> expensive. <span class="pt">= Não é tão caro assim.</span></li>
+<li>I didn't know it was <span class="r2">that</span> far.</li>
+</ul>
+<p class="cond">This — "deste tamanho", com gesto</p>
+<ul class="ex">
+<li>The fish was <span class="r1">this</span> big! <span class="pt">— mostrando com as mãos</span></li>
+</ul>
+
+<h3>Those who e that of</h3>
+<p class="cond">Those who — aqueles que, quem</p>
+<ul class="ex">
+<li><span class="r2">Those</span> who study every day learn faster.</li>
+<li><span class="r2">Those</span> of us who live far away came by bus. <span class="pt">= Os que moramos longe…</span></li>
+</ul>
+<p class="cond">That of e those of — para não repetir o substantivo, em textos formais</p>
+<ul class="ex">
+<li>The climate of Curitiba is colder than <span class="r2">that</span> of Rio. <span class="pt">= do que o do Rio</span></li>
+<li>Our prices are lower than <span class="r2">those</span> of our competitors.</li>
+</ul>
+
+<h3>O THAT que não é demonstrativo</h3>
+<p>O mesmo <i>that</i> também liga orações. Aí ele é fraco, /ðət/, e pode até sumir.</p>
+<ul class="ex">
+<li>I think that she's right. <span class="pt">= Acho que ela tem razão. — conjunção</span></li>
+<li>The book that I bought is great. <span class="pt">= O livro que comprei… — pronome relativo</span></li>
+</ul>
+<p>Os relativos estão na lição Relative Clauses: Who, Which, That, Where (B1).</p>
+
+<h3>Expressões</h3>
+<table>
+<tr><th>Inglês</th><th>Português</th></tr>
+<tr><td>That's it.<br>That's all.</td><td>É isso.<br>É só isso.</td></tr>
+<tr><td>That's it for today.</td><td>Por hoje é só.</td></tr>
+<tr><td>That's right.</td><td>Isso mesmo.</td></tr>
+<tr><td>That's too bad.</td><td>Que pena.</td></tr>
+<tr><td>That's life.</td><td>A vida é assim.</td></tr>
+<tr><td>That's enough!</td><td>Chega!</td></tr>
+<tr><td>That's what I'm talking about.</td><td>É disso que eu estou falando.</td></tr>
+<tr><td>That's why…<br>This is why…</td><td>É por isso que…<br>É por isto que…</td></tr>
+<tr><td>That's how you do it!</td><td>É assim que se faz!</td></tr>
+<tr><td>That's where she lives.</td><td>É lá que ela mora.</td></tr>
+<tr><td>This is it!</td><td>É agora!<br>É este!</td></tr>
+<tr><td>And that's that.</td><td>E ponto final.</td></tr>
+<tr><td>this and that</td><td>isso e aquilo, um pouco de tudo</td></tr>
+</table>
+
+<h3>Na fala do dia a dia</h3>
+<p>Estas formas aparecem em séries, músicas e redes sociais. Entenda, mas, em textos formais, use a forma padrão.</p>
+<p class="cond">THIS para contar uma história — "um", "uma"</p>
+<ul class="ex">
+<li>So <span class="r1">this</span> guy comes up to me and says… <span class="pt">= Aí um cara chega e fala…</span></li>
+</ul>
+<p class="cond">Them no lugar de those</p>
+<ul class="ex">
+<li>Look at them shoes! <span class="pt">— padrão: Look at <span class="r2">those</span> shoes!</span></li>
+</ul>
+<p class="cond">This here e that there — dialetal</p>
+<ul class="ex">
+<li>this here car, that there house <span class="pt">— padrão: <span class="r1">this</span> car, <span class="r2">that</span> house</span></li>
+</ul>
+<p class="cond">Grafias que imitam a pronúncia</p>
+<ul class="ex">
+<li>dis, dat, dese, dose <span class="pt">— em letras de música e mensagens</span></li>
+</ul>
+
+<div class="care">
+<h3>Cuidado</h3>
+<ul>
+<li><b>O demonstrativo concorda com o substantivo, inclusive com os que só existem no plural.</b><br>✓ these jeans, those glasses, these scissors<br><span class="no">✗ <s>this jeans</s></span><br><span class="no">✗ <s>that pants</s></span></li>
+<li><b>People é plural.</b><br>✓ These people are my neighbors.<br><span class="no">✗ <s>This people is…</s></span></li>
+<li><b>Alongue o I do plural.</b><br>✓ these /ðiːz/<br><span class="no">✗ <s>/ðɪs/ para o plural</s> — o ouvinte entende <i>this</i></span></li>
+<li><b>Ao telefone, this is.</b><br>✓ Hi, this is Ana.<br><span class="no">✗ <s>Hi, I am Ana.</s></span></li>
+<li><b>"Hoje de manhã" é this morning.</b><br>✓ I saw her this morning.<br><span class="no">✗ <s>I saw her today morning.</s></span></li>
+<li><b>"Hoje em dia" é these days ou nowadays.</b><br>✓ These days, everyone has a phone.<br><span class="no">✗ <s>In these days, everyone has a phone.</s></span></li>
+<li><b>Pessoa sozinha só para apresentar ou identificar.</b><br>✓ This is my sister.<br>✓ That woman is my sister.<br><span class="no">✗ <s>That is very nice.</s> — falando de uma pessoa</span></li>
+</ul>
+</div>
+</div>
+`,
 en:`
-    <h2>Demonstratives</h2>
-    <table>
-      <tr><th></th><th>Near</th><th>Far</th></tr>
-      <tr><td>Singular</td><td><b>this</b></td><td><b>that</b></td></tr>
-      <tr><td>Plural</td><td><b>these</b></td><td><b>those</b></td></tr>
-    </table>
-    <p>Portuguese has three degrees of distance (este, esse, aquele); English has two.</p>
-    <p class="note">Pronunciation: <i>this</i> has a short I, /ðɪs/; <i>these</i> has a long I, /ðiːz/. If the I is short, the listener hears singular. Contraction: that is → that's. <i>This is</i> has no written contraction.</p>
-    <h3>With a noun or alone</h3>
-    <ul>
-      <li><b>This shirt</b> is nice.<br><b>This</b> is nice.</li>
-      <li>To avoid repeating a singular countable noun, use <i>one</i>: "Which shirt?" — "<b>This one</b>."</li>
-      <li>In the plural, the demonstrative alone is enough: "Which shoes?" — "<b>Those</b>."</li>
-    </ul>
-    <h3>In time</h3>
-    <ul>
-      <li>this week<br>this year</li>
-      <li>that day</li>
-      <li><b>these days</b> — nowadays<br><b>in those days</b> — back then</li>
-    </ul>
-    <h3>Introductions and the phone</h3>
-    <ul>
-      <li>This is my friend Leo.</li>
-      <li>On the phone: Hi, <b>this is</b> Ana. (<s>I am Ana</s>)<br>Is <b>this</b> Paulo?<br>Who's <b>this</b>?</li>
-    </ul>
-    <h3>Referring back and forward</h3>
-    <ul>
-      <li><i>That</i> refers to what was just said: "Let's take the train." — "<b>That</b>'s a good idea."</li>
-      <li><i>This</i> introduces what is coming: Listen to <b>this</b>: the museum is free on Sundays!</li>
-      <li>In speech, <i>that</i> can mean "so": It's not <b>that</b> expensive.</li>
-    </ul>
-    <h3>Expressions</h3>
-    <table>
-      <tr><th>English</th><th>Meaning</th></tr>
-      <tr><td>That's it.<br>That's all.</td><td>Nothing more.</td></tr>
-      <tr><td>That's right.</td><td>Correct.</td></tr>
-      <tr><td>That's too bad.</td><td>What a pity.</td></tr>
-      <tr><td>That's what I'm talking about.</td><td>Exactly my point.</td></tr>
-      <tr><td>That's why…<br>That's how…</td><td>This is the reason…<br>This is the way…</td></tr>
-      <tr><td>That's where she lives.</td><td>She lives in that place.</td></tr>
-      <tr><td>This is it!</td><td>This is the moment!<br>This is the one!</td></tr>
-    </table>
-    <h3>Careful</h3>
-    <ul>
-      <li><b>The demonstrative agrees in number with the noun</b>, including words that are always plural in English: <b>these</b> jeans, <b>those</b> pants, <b>these</b> scissors, <b>those</b> glasses. (<s>this jeans</s>, <s>that pants</s>)</li>
-      <li><b>People is plural</b>: <b>These</b> people are my neighbors. (<s>This people is</s>)</li>
-      <li><b>THIS and THESE are different words.</b> Make the I in the plural long: <i>these</i> /ðiːz/. With a short I, the listener hears <i>this</i>.</li>
-      <li><b>On the phone, don't introduce yourself with I AM</b>: Hi, <b>this is</b> Ana. In voicemails and emails, too: <i>This is</i> Ana from the bank.</li>
-    </ul>`
+<div class="kit">
+<h2>This, That, These, Those</h2>
+<p class="gist">Demonstratives point to something near or far, in space, in time or in the conversation.<br>Portuguese has three degrees (este, esse, aquele); English has two.</p>
+<div class="legend"><span class="r1">near</span><span class="r2">far</span></div>
+
+<table>
+<tr><th></th><th>Near</th><th>Far</th></tr>
+<tr><td>Singular</td><td><span class="r1">this</span><br><span class="pt">este, esta, isto</span></td><td><span class="r2">that</span><br><span class="pt">esse, aquele, isso, aquilo</span></td></tr>
+<tr><td>Plural</td><td><span class="r1">these</span><br><span class="pt">estes, estas</span></td><td><span class="r2">those</span><br><span class="pt">esses, aqueles</span></td></tr>
+</table>
+<p><i>Esse</i> can be <i>this</i> or <i>that</i>, depending on the distance you feel. What is in your hand is <i>this</i>; what is with the other person or far from you, <i>that</i>.</p>
+<ul class="ex">
+<li><span class="r1">This</span> is my wallet. <span class="pt">— in my hand</span></li>
+<li>Is <span class="r2">that</span> your phone? <span class="pt">— on the table across the room</span></li>
+<li><span class="r2">Those</span> days were fantastic.</li>
+</ul>
+
+<h3>Pronunciation</h3>
+<p class="cond">This × these — the vowel decides the number</p>
+<ul class="ex">
+<li><span class="r1">this</span> /ðɪs/ <span class="pt">— short I, S as in "sun"</span></li>
+<li><span class="r1">these</span> /ðiːz/ <span class="pt">— long I, S sounding like Z</span></li>
+</ul>
+<p>If the I comes out short, the listener hears singular. It's the same pair as <i>sit</i> × <i>seat</i>.</p>
+<p class="cond">That × those</p>
+<ul class="ex">
+<li><span class="r2">that</span> /ðæt/ <span class="pt">— open A, between "é" and "á"</span></li>
+<li><span class="r2">those</span> /ðoʊz/ <span class="pt">— like "dôuz"</span></li>
+</ul>
+<p>The TH in all four words is the voiced sound /ð/: the tip of the tongue between the teeth, with vibration. It's not "d" or "z".</p>
+<p class="cond">Contractions</p>
+<ul class="ex">
+<li>that is <span class="ar">→</span> <span class="r2">that's</span></li>
+<li>that will <span class="ar">→</span> <span class="r2">that'll</span>, that would <span class="ar">→</span> <span class="r2">that'd</span></li>
+</ul>
+<p><i>This is</i>, <i>these are</i> and <i>those are</i> have no contraction in standard writing. In fast speech, <i>this is</i> sounds almost like "thiss".</p>
+
+<h3>With a noun or alone</h3>
+<p class="cond">Before a noun — they agree with it in number</p>
+<ul class="ex">
+<li><span class="r1">This</span> shirt is nice. <span class="r1">These</span> shirts are nice.</li>
+<li>I love <span class="r2">that</span> song. I love <span class="r2">those</span> shoes.</li>
+</ul>
+<p class="cond">Alone — in place of the noun</p>
+<ul class="ex">
+<li><span class="r1">This</span> is nice.</li>
+<li>I love <span class="r2">those</span>.</li>
+<li>What's <span class="r2">that</span>? <span class="pt">= O que é aquilo?</span></li>
+</ul>
+<p class="cond">For people, alone only to identify or introduce</p>
+<ul class="ex">
+<li><span class="r1">This</span> is my friend Leo. <span class="pt">= Este é o meu amigo Leo.</span></li>
+<li>Who's <span class="r2">that</span>? <span class="pt">= Quem é aquele?</span></li>
+<li><span class="r1">These</span> are my parents.</li>
+</ul>
+<p>In other cases, use the noun: <i><span class="r2">That</span> man wants to talk to you.</i> <span class="pt">— <s>That wants to talk to you.</s></span></p>
+<p class="cond">One and ones — to avoid repeating a countable noun</p>
+<ul class="ex">
+<li>Which shirt do you want? — <span class="r1">This</span> one. <span class="pt">= Esta.</span></li>
+<li>I prefer <span class="r2">that</span> blue one.</li>
+<li>Which shoes? — <span class="r2">Those</span>. <span class="pt">— in the plural, the demonstrative is enough</span></li>
+</ul>
+<p><i>These ones</i> and <i>those ones</i> are common in speech, but the plural alone is more careful. The use of <i>one</i> is in the lesson One and Ones (A2).</p>
+
+<h3>In time</h3>
+<p class="cond">THIS — the present, what is close</p>
+<ul class="ex">
+<li><span class="r1">this</span> week, <span class="r1">this</span> year <span class="pt">= esta semana, este ano</span></li>
+<li><span class="r1">this</span> morning, <span class="r1">this</span> afternoon, <span class="r1">this</span> evening <span class="pt">= hoje de manhã, hoje à tarde, hoje à noite</span></li>
+<li><span class="r1">these</span> days <span class="pt">= hoje em dia</span></li>
+<li><span class="r1">this</span> time last year <span class="pt">= nesta mesma época, no ano passado</span></li>
+</ul>
+<p>"Hoje à noite", at bedtime, is <i>tonight</i>; <i>this evening</i> is the early part of the night.</p>
+<p class="cond">THAT — the past or the distant</p>
+<ul class="ex">
+<li><span class="r2">that</span> day <span class="pt">= naquele dia</span></li>
+<li><span class="r2">that</span> night, at <span class="r2">that</span> time</li>
+<li>in <span class="r2">those</span> days <span class="pt">= naquela época</span></li>
+<li><span class="r2">Those</span> were the days! <span class="pt">= Bons tempos!</span></li>
+</ul>
+<ul class="ex">
+<li>In <span class="r2">those</span> days, letters took weeks to cross the Atlantic. <span class="r1">These</span> days, an email takes less than a second.</li>
+</ul>
+<p class="cond">This + day of the week — it can be ambiguous</p>
+<ul class="ex">
+<li>See you <span class="r1">this</span> Friday. <span class="pt">= nesta sexta, a sexta desta semana</span></li>
+<li>See you next Friday. <span class="pt">— for some people, the same Friday; for others, the one next week</span></li>
+</ul>
+<p>To avoid any doubt, give the date: <i>Friday the 12th</i>.</p>
+
+<h3>In conversation — referring back and forward</h3>
+<p class="cond">THAT refers back to what was just said, especially by the other person</p>
+<ul class="ex">
+<li>Let's take the train. — <span class="r2">That</span>'s a good idea.</li>
+<li>I got the job! — <span class="r2">That</span>'s great!</li>
+<li>Is <span class="r2">that</span> true? <span class="pt">= Isso é verdade?</span></li>
+</ul>
+<p class="cond">THIS introduces what comes next</p>
+<ul class="ex">
+<li>Listen to <span class="r1">this</span>: the museum is free on Sundays!</li>
+<li><span class="r1">This</span> is what I want: a quiet weekend.</li>
+</ul>
+<p class="cond">THIS refers back to an idea in your own text — common in writing</p>
+<ul class="ex">
+<li>Sales fell by 20%. <span class="r1">This</span> shows that prices are too high.</li>
+</ul>
+<p class="cond">THAT for emotional distance — criticism, irony or affection</p>
+<ul class="ex">
+<li><span class="r2">That</span> brother of yours is always late! <span class="pt">= Aquele seu irmão…</span></li>
+<li>I love <span class="r2">that</span> movie! <span class="pt">— a movie you both know</span></li>
+</ul>
+
+<h3>On the phone, in messages and introductions</h3>
+<p class="cond">The speaker introduces themselves with THIS</p>
+<ul class="ex">
+<li>Hi, <span class="r1">this</span> is Ana. <span class="pt">— <s>I am Ana.</s></span></li>
+<li><span class="r1">This</span> is Ana from the bank. <span class="pt">— in voicemail and email</span></li>
+</ul>
+<p class="cond">To ask who it is</p>
+<ul class="ex">
+<li>Who's <span class="r1">this</span>? <span class="pt">= Quem fala?</span></li>
+<li>Is <span class="r1">this</span> Paulo? <span class="pt">= É o Paulo?</span></li>
+<li>Is <span class="r2">that</span> you, Ana? <span class="pt">— when you recognize the voice</span></li>
+</ul>
+<p>In British English, on the phone, you also hear <i>Who's that?</i></p>
+
+<h3>THAT and THIS as adverbs — "so"</h3>
+<p class="cond">That — "so", usually in the negative</p>
+<ul class="ex">
+<li>It's not <span class="r2">that</span> expensive. <span class="pt">= Não é tão caro assim.</span></li>
+<li>I didn't know it was <span class="r2">that</span> far.</li>
+</ul>
+<p class="cond">This — "this size", with a gesture</p>
+<ul class="ex">
+<li>The fish was <span class="r1">this</span> big! <span class="pt">— showing with your hands</span></li>
+</ul>
+
+<h3>Those who and that of</h3>
+<p class="cond">Those who — the people who</p>
+<ul class="ex">
+<li><span class="r2">Those</span> who study every day learn faster.</li>
+<li><span class="r2">Those</span> of us who live far away came by bus. <span class="pt">= Os que moramos longe…</span></li>
+</ul>
+<p class="cond">That of and those of — to avoid repeating the noun, in formal writing</p>
+<ul class="ex">
+<li>The climate of Curitiba is colder than <span class="r2">that</span> of Rio. <span class="pt">= do que o do Rio</span></li>
+<li>Our prices are lower than <span class="r2">those</span> of our competitors.</li>
+</ul>
+
+<h3>The THAT that isn't a demonstrative</h3>
+<p>The same <i>that</i> also links clauses. Then it is weak, /ðət/, and can even disappear.</p>
+<ul class="ex">
+<li>I think that she's right. <span class="pt">= Acho que ela tem razão. — conjunction</span></li>
+<li>The book that I bought is great. <span class="pt">= O livro que comprei… — relative pronoun</span></li>
+</ul>
+<p>Relative pronouns are in the lesson Relative Clauses: Who, Which, That, Where (B1).</p>
+
+<h3>Expressions</h3>
+<table>
+<tr><th>English</th><th>Portuguese</th></tr>
+<tr><td>That's it.<br>That's all.</td><td>É isso.<br>É só isso.</td></tr>
+<tr><td>That's it for today.</td><td>Por hoje é só.</td></tr>
+<tr><td>That's right.</td><td>Isso mesmo.</td></tr>
+<tr><td>That's too bad.</td><td>Que pena.</td></tr>
+<tr><td>That's life.</td><td>A vida é assim.</td></tr>
+<tr><td>That's enough!</td><td>Chega!</td></tr>
+<tr><td>That's what I'm talking about.</td><td>É disso que eu estou falando.</td></tr>
+<tr><td>That's why…<br>This is why…</td><td>É por isso que…<br>É por isto que…</td></tr>
+<tr><td>That's how you do it!</td><td>É assim que se faz!</td></tr>
+<tr><td>That's where she lives.</td><td>É lá que ela mora.</td></tr>
+<tr><td>This is it!</td><td>É agora!<br>É este!</td></tr>
+<tr><td>And that's that.</td><td>E ponto final.</td></tr>
+<tr><td>this and that</td><td>isso e aquilo, um pouco de tudo</td></tr>
+</table>
+
+<h3>Everyday speech</h3>
+<p>These forms show up in TV shows, songs and social media. Understand them, but use the standard form in formal writing.</p>
+<p class="cond">THIS to tell a story — "a", "some"</p>
+<ul class="ex">
+<li>So <span class="r1">this</span> guy comes up to me and says… <span class="pt">= Aí um cara chega e fala…</span></li>
+</ul>
+<p class="cond">Them instead of those</p>
+<ul class="ex">
+<li>Look at them shoes! <span class="pt">— standard: Look at <span class="r2">those</span> shoes!</span></li>
+</ul>
+<p class="cond">This here and that there — dialectal</p>
+<ul class="ex">
+<li>this here car, that there house <span class="pt">— standard: <span class="r1">this</span> car, <span class="r2">that</span> house</span></li>
+</ul>
+<p class="cond">Spellings that imitate pronunciation</p>
+<ul class="ex">
+<li>dis, dat, dese, dose <span class="pt">— in song lyrics and messages</span></li>
+</ul>
+
+<div class="care">
+<h3>Watch out</h3>
+<ul>
+<li><b>The demonstrative agrees with the noun, even with plural-only nouns.</b><br>✓ these jeans, those glasses, these scissors<br><span class="no">✗ <s>this jeans</s></span><br><span class="no">✗ <s>that pants</s></span></li>
+<li><b>People is plural.</b><br>✓ These people are my neighbors.<br><span class="no">✗ <s>This people is…</s></span></li>
+<li><b>Lengthen the I in the plural.</b><br>✓ these /ðiːz/<br><span class="no">✗ <s>/ðɪs/ for the plural</s> — the listener hears <i>this</i></span></li>
+<li><b>On the phone, this is.</b><br>✓ Hi, this is Ana.<br><span class="no">✗ <s>Hi, I am Ana.</s></span></li>
+<li><b>"Hoje de manhã" is this morning.</b><br>✓ I saw her this morning.<br><span class="no">✗ <s>I saw her today morning.</s></span></li>
+<li><b>"Hoje em dia" is these days or nowadays.</b><br>✓ These days, everyone has a phone.<br><span class="no">✗ <s>In these days, everyone has a phone.</s></span></li>
+<li><b>A person alone only to introduce or identify.</b><br>✓ This is my sister.<br>✓ That woman is my sister.<br><span class="no">✗ <s>That is very nice.</s> — talking about a person</span></li>
+</ul>
+</div>
+</div>
+`
   },
   vocab:{
 pt:`
