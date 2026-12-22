@@ -103,7 +103,7 @@ const CATALOG = [{"id":"capital-letters","title":"Capital Letters","area":"Ingl�
 {"id":"dialogue-medium","type":"gap","n":7},
 {"id":"type-gap","type":"gap","n":8},
 {"id":"rewrite","type":"gap","n":6}]},
-{"id":"present-continuous","title":"Present Continuous","area":"Inglês Cotidiano","icon":"⏳","color":"#f7ede4","level":"A1","part":3,"order":17,"tags":["present continuous","-ing","spelling","stative verbs","present simple vs continuous","right now","home"],"kw":["A grafia do -ING","Present Simple × Present Continuous","Verbos de estado","Being: \"estar sendo\"","-ING spelling","Stative verbs","Being","Careful"],"v":"447ffe94","exercises":[{"id":"mc-easy","type":"mc","n":16},
+{"id":"present-continuous","title":"Present Continuous","area":"Inglês Cotidiano","icon":"⏳","color":"#f7ede4","level":"A1","part":3,"order":17,"tags":["present continuous","-ing","spelling","stative verbs","present simple vs continuous","right now","home"],"kw":["Expressões típicas","Afirmativa","A grafia do -⁠ING","Present Simple × Present Continuous","Verbos de estado","Being: \"estar sendo\"","Typical expressions","Affirmative","Spelling the -⁠ING","State verbs","Being: \"being\" a certain way"],"v":"d788e9ff","exercises":[{"id":"mc-easy","type":"mc","n":16},
 {"id":"mc-hard","type":"mc","reveal":"end","n":18},
 {"id":"dialogue-medium","type":"gap","n":12},
 {"id":"dialogue-hard","type":"gap","n":14},
