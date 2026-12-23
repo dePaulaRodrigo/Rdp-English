@@ -1517,7 +1517,7 @@ function renderMC(l, ex){
     }).join("");
     const au = auOf(l, ex), hasAu = au.includes(i+1) && (ex.listen || shown);
     const why = shown ? `<div class="why ${ans===it.a?"ok":"no"}">${ans===it.a?`<b>${CORRECT[S.lang]||t("correct")}</b> `:""}${tx(it.why)}</div>` : "";
-    return `<div class="q"><div lang="en">${hasAu?playBtn(i+1):""}<span class="qn">${i+1}</span>${q}</div><div class="opts" lang="en">${opts}</div>${why}</div>`;
+    return `${it.part?`<h3 class="qpart">${tx(it.part)}</h3>`:""}<div class="q"><div lang="en">${hasAu?playBtn(i+1):""}<span class="qn">${i+1}</span>${q}</div><div class="opts" lang="en">${opts}</div>${why}</div>`;
   }).join("") + mcSummary(ex,p);
   wirePlay(box, l, ex);
   box.querySelectorAll(".opt").forEach(b=> b.onclick=()=>{

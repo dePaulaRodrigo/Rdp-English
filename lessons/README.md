@@ -38,6 +38,9 @@ Quatro exercícios, ids fixos: `mc-easy`, `mc-hard`, `dialogue-medium`, `dialogu
 ## Tipos de exercício
 - `type:"mc"`, `reveal:"end"` (opcional, usado no `mc-hard`): o aluno responde tudo e só vê a correção no final, com o botão Corrigir respostas.
 - `type:"mc"`: `items:[{q:"frase com ___", o:[opções], a:índice certo, why:"explicação", sub:"subponto"}]`
+  - `part` (opcional, no primeiro item de cada bloco): título do bloco, bilíngue (ex.: "Have ou has?"). Regra do Rodrigo (23/12/2026):
+    itens do mesmo tipo ficam em sequência, nunca misturados. `mc-easy` = só a estrutura central da lição, em dois blocos de cerca de 10;
+    `mc-hard` = o resto (advérbios, contrastes, exceções, traduções), também em blocos. Modelo: `present-perfect`.
 - `type:"gap"`, `layout:"dialogue"` (`lines:[["Fala", "texto com [[1]]"]]`) ou `layout:"list"` (`lines:["texto com [[1]]"]`)
   - No `dialogue`, uma fala com personagem vazio (`["", "Tom turns the corner..."]`) aparece como narração, em itálico e sem áudio.
   - No `text`, uma linha que começa com `"## "` aparece como título de seção (ex.: dois textos no mesmo exercício, com o mesmo banco).

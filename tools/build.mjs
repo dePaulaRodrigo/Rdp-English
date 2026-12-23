@@ -81,6 +81,7 @@ for (const f of files) {
         if (!Array.isArray(it.o) || it.o.length < 2) err(where, `item ${i + 1}: poucas opções`);
         else if (!(it.a >= 0 && it.a < it.o.length)) err(where, `item ${i + 1}: resposta "a" fora das opções`);
         else if (new Set(it.o).size !== it.o.length) err(where, `item ${i + 1}: opções repetidas`);
+        if (it.part !== undefined && !textOk(it.part)) err(where, `item ${i + 1}: part (título do bloco) vazio ou sem pt/en`);
         if (!textOk(it.why)) err(where, `item ${i + 1}: falta explicação (why) ou falta pt/en`);
       });
       if (!ex.items || !ex.items.length) err(where, "sem itens");
