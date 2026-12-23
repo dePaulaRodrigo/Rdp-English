@@ -389,7 +389,7 @@ en:`
     { id:"mc-hard", rev:2, title:"Multiple choice — where can can't go", type:"mc", reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
-        {part:{pt:"Numa ocasião: was able to, managed to", en:"On one occasion: was able to, managed to"},
+        {part:{pt:"Was able to, managed to ou could?", en:"Was able to, managed to or could?"},
          q:"After three hours, I ___ fix the computer.", o:["was able to","could"], a:0, sub:"one occasion",
          why:{pt:"Conquista numa ocasião: was able to.", en:"Achievement on one occasion: was able to."}},
         {q:"I ___ finish the report before midnight. It wasn't easy!", o:["managed to","managed","manage"], a:0, sub:"one occasion",
@@ -402,8 +402,7 @@ en:`
          why:{pt:"Conquista com esforço: managed to.", en:"Achievement with effort: managed to."}},
         {q:"We couldn't ___ the top of the mountain because of the snow.", o:["reach","reached","to reach"], a:0, sub:"general ability",
          why:{pt:"Couldn't + forma base.", en:"Couldn't + base form."}},
-        {part:{pt:"Capacidade geral: could", en:"General ability: could"},
-         q:"He ___ swim when he was four.", o:["could","can","can to"], a:0, sub:"general ability",
+        {q:"He ___ swim when he was four.", o:["could","can","can to"], a:0, sub:"general ability",
          why:{pt:"Habilidade geral no passado: could.", en:"General past ability: could."}},
         {part:{pt:"Being able to, to be able to", en:"Being able to, to be able to"},
          q:"\"Não conseguir dormir é horrível.\" → Not ___ able to sleep is horrible.", o:["being","be","been"], a:0, sub:"-ing",

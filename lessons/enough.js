@@ -461,6 +461,8 @@ en:`
          why:{pt:"Enough + for + alguém + to + verbo.", en:"Enough + for + someone + to + verb."}},
         {q:"I've saved enough ___ the plane ticket.", o:["for","to","of"], a:0, sub:"enough for",
          why:{pt:"Enough + for + coisa.", en:"Enough + for + thing."}},
+        {q:"\"Ela não tem idade para votar.\" → She isn't ___.", o:["old enough to vote","enough old to vote","old for vote"], a:0, sub:"adjective + enough",
+         why:{pt:"Old enough to + verbo.", en:"Old enough to + verb."}},
         {part:{pt:"Too ou enough?", en:"Too or enough?"},
          q:"The hotel is too expensive. We don't have ___ money.", o:["enough","too","too much"], a:0, sub:"enough + noun",
          why:{pt:"Enough + substantivo.", en:"Enough + noun."}},
@@ -495,10 +497,7 @@ en:`
         {q:"They said it would rain, and ___ enough, it rained.", o:["sure","fair","good"], a:0, sub:"expressions",
          why:{pt:"Sure enough = como esperado.", en:"Sure enough = as expected."}},
         {q:"\"Enough\" is pronounced ___.", o:["/ɪˈnʌf/","/ɪˈnʌg/","/ɪˈnaʊ/"], a:0, sub:"pronunciation",
-         why:{pt:"GH = F.", en:"GH = F."}},
-        {part:{pt:"Do português para o inglês", en:"From Portuguese to English"},
-         q:"\"Ela não tem idade para votar.\" → She isn't ___.", o:["old enough to vote","enough old to vote","old for vote"], a:0, sub:"adjective + enough",
-         why:{pt:"Old enough to + verbo.", en:"Old enough to + verb."}}
+         why:{pt:"GH = F.", en:"GH = F."}}
       ]},
     { id:"dialogue-medium", title:"Dialogue: Planning a Trip to Chile", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo com a palavra entre parênteses e enough, na ordem certa.", en:"Complete the dialogue with the word in parentheses and enough, in the right order."},
