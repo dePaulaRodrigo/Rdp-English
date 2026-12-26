@@ -25,6 +25,15 @@ const UI = { pt:{
   newCodeTitle:"Guarde estas <span class=\"hl\">quatro palavras.</span>", newCodeSub:"Anote-as em algum lugar seguro. É com este código que você volta ao seu progresso. Quem tiver o código vê a sua sessão.",
   copyCode:"Copiar código", copy:"Copiar", noted:"Anotei, continuar", copied:"Código copiado.", copyFail:"Não foi possível copiar. Anote o código.",
   yourCode:"Seu código", showCode:"Mostrar código", hideCode:"Ocultar código", logout:"Sair", logoutNote:"Ao sair, o progresso continua guardado com este código.",
+  mailTitle:"Quer receber o código por e-mail?", mailSub:"Opcional. Se você não marcar a opção abaixo, o e-mail serve só para enviar o código.", mailLabel:"Seu e-mail",
+  mailNews:"Quero receber também novidades sobre inglês: conteúdos, e-books, workshops e webinars. Posso cancelar quando quiser.",
+  mailSend:"Enviar", mailSending:"Enviando…", mailBad:"Confira o endereço de e-mail.",
+  mailOk:"Código enviado. Se a mensagem não chegar em alguns minutos, verifique a caixa de spam.",
+  mailOkNews:"Código enviado. Para receber as novidades, toque no link de confirmação da segunda mensagem.",
+  mailNoNews:"Código enviado, mas não foi possível fazer a inscrição nas novidades. Tente novamente mais tarde.",
+  mailLimit:"Limite de envios atingido. Anote o código e tente novamente mais tarde.", mailFail:"Não foi possível enviar agora. Anote o código.",
+  mailPriv:"Como o e-mail é usado", confTitle:"Inscrição confirmada", confText:"Você receberá as novidades por e-mail. Toda mensagem traz um link para cancelar.", confBtn:"Ir para o site",
+  gateSubMail:"Seu código de quatro palavras em inglês guarda o seu progresso, sem cadastro e sem senha.",
   lessons:"Lições", lessonsSub:"Gramática praticada com o vocabulário da sua área.",
   welcomeTitle:"Bem-vindo ao Four Words",
   welcome1:"Pratique inglês com lições de gramática e leituras, cada uma com explicação e exercícios corrigidos na hora.",
@@ -113,6 +122,15 @@ en:{
   newCodeSub:"Write them down somewhere safe. They are how you get back to your progress. Anyone with the code can see your session.",
   copyCode:"Copy code", copy:"Copy", noted:"I wrote it down, continue", copied:"Code copied.", copyFail:"Could not copy. Write the code down.",
   yourCode:"Your code", showCode:"Show code", hideCode:"Hide code", logout:"Log out", logoutNote:"After you log out, your progress stays saved with this code.",
+  mailTitle:"Would you like the code by email?", mailSub:"Optional. If you leave the box below unticked, the address is used only to send the code.", mailLabel:"Your email",
+  mailNews:"I would also like news about English: new content, ebooks, workshops and webinars. I can unsubscribe at any time.",
+  mailSend:"Send", mailSending:"Sending…", mailBad:"Check the email address.",
+  mailOk:"Code sent. If the message does not arrive in a few minutes, check your spam folder.",
+  mailOkNews:"Code sent. To receive the news, tap the confirmation link in the second message.",
+  mailNoNews:"Code sent, but the news subscription failed. Try again later.",
+  mailLimit:"Sending limit reached. Write the code down and try again later.", mailFail:"The message could not be sent now. Write the code down.",
+  mailPriv:"How the address is used", confTitle:"Subscription confirmed", confText:"You will receive the news by email. Every message has an unsubscribe link.", confBtn:"Go to the site",
+  gateSubMail:"Your four-word code in English keeps your progress, with no sign-up and no password.",
   lessons:"Lessons", lessonsSub:"Grammar practice with the vocabulary of your field.",
   welcomeTitle:"Welcome to Four Words",
   welcome1:"Practice English with grammar lessons and readings, each with an explanation and exercises corrected instantly.",
@@ -716,6 +734,7 @@ function route(){
   const MERGED = {"going-to":"will"};
   if(MERGED[h]){ location.replace("#"+MERGED[h]); return; }
   if(h==="privacidade"){ renderPrivacy(); window.scrollTo(0,0); return; }
+  if(h==="confirmado"){ renderConfirmed(); window.scrollTo(0,0); return; }
   if(h==="conteudo"){ if(S.code) track("home",{d:"content"}); renderContent(); window.scrollTo(0,0); return; }
   if(!S.code){ renderGate(); return; }
   if(h==="nao-contar" || h==="contar"){
@@ -750,7 +769,7 @@ function renderPrivacy(){
     ${t("privacyPtOnly") ? `<p class="small" lang="en" data-css="background:var(--soft);padding:10px 14px;border-radius:10px">${t("privacyPtOnly")}</p>` : ""}
     <h1 lang="pt-BR">Privacidade e termos de uso</h1>
     <p class="small muted">Última atualização: ${PRIVACY_UPDATED}</p>
-    <p>O Four Words é um site gratuito de exercícios de inglês, mantido por um professor particular de inglês. Ele foi feito para guardar o mínimo possível sobre quem o usa: não há cadastro, e o site não pede nome, e-mail, telefone nem idade.</p>
+    <p>O Four Words é um site gratuito de exercícios de inglês, mantido por um professor particular de inglês. Ele foi feito para guardar o mínimo possível sobre quem o usa: não há cadastro, e o site não pede nome, telefone nem idade${MAIL_ON ? ". Informar um e-mail é opcional" : ", nem e-mail"}.</p>
     <h2>Quem é responsável</h2>
     <p>O site e os dados descritos aqui estão sob a responsabilidade do professor que o mantém (o controlador dos dados, nos termos da LGPD). Dúvidas, pedidos e avisos: ${contact}.</p>
     <h2>O que o site guarda</h2>
@@ -760,15 +779,22 @@ function renderPrivacy(){
       <li><b>Estatísticas anônimas de uso</b>: contadores por dia de lições abertas, respostas certas e erradas, idioma das explicações, país e tipo de aparelho. Elas não guardam o código, o endereço de internet nem nada que identifique você. Com o código de professor, nada é contado. Nos exercícios em que se digita a resposta, as estatísticas guardam só uma versão curta dela (até 40 caracteres, apenas letras, sem números nem símbolos). Não digite dados pessoais nos exercícios.</li>
       <li><b>Proteção contra abuso</b>: para limitar tentativas de adivinhar códigos, o site usa uma impressão do seu endereço de internet, misturada com um segredo que muda todos os dias. O endereço em si não é guardado, e as impressões são apagadas em até um dia.</li>
     </ul>
+    ${MAIL_ON ? `<h2>Se você informar o seu e-mail</h2>
+    <ul>
+      <li><b>Para receber o código</b>: o e-mail e o código passam pelo servidor do site só para o envio e não são gravados no banco de dados dele. O envio é feito pelo Brevo, serviço de e-mail que mantém um registro da mensagem (destinatário e conteúdo, inclusive o código) pelo prazo definido na conta do site.</li>
+      <li><b>Para receber novidades</b>: só se você marcar a opção e tocar no link de confirmação. O seu e-mail fica na lista guardada no Brevo, separada do seu progresso, até você cancelar. São mensagens sobre inglês: conteúdos, e-books, workshops e webinars, inclusive pagos. Toda mensagem traz um link para cancelar.</li>
+      <li><b>Contra abuso</b>: impressões do e-mail, do código e do endereço de internet, misturadas com o segredo do dia, limitam os envios e são apagadas em até dois dias.</li>
+      <li>O Brevo é uma empresa europeia; os dados podem ser tratados fora do Brasil. Para apagar o seu e-mail, use o link de cancelamento ou escreva para ${contact}.</li>
+    </ul>` : ""}
     <h2>Onde os dados ficam</h2>
     <ul>
       <li>O progresso e as estatísticas ficam no Supabase, em servidores em São Paulo.</li>
       <li>As páginas do site são entregues pelo GitHub Pages. Como qualquer servidor, o GitHub recebe o endereço de internet de quem abre a página, segundo a política de privacidade do próprio GitHub.</li>
-      <li>O site não usa cookies de rastreamento, anúncios nem outros serviços de terceiros. A fonte do texto é hospedada no próprio site.</li>
+      <li>O site não usa cookies de rastreamento, anúncios nem outros serviços de terceiros${MAIL_ON ? ", além do Brevo, no envio de e-mails" : ""}. A fonte do texto é hospedada no próprio site.</li>
       <li>A página Conteúdo em inglês tem links para sites de terceiros. Ao abrir um deles, você sai deste site, e valem as regras de privacidade daquele site.</li>
     </ul>
     <h2>Por que os dados são usados</h2>
-    <p>Só para guardar o seu progresso, proteger o site contra abuso e melhorar os exercícios. Nada é vendido nem compartilhado.</p>
+    <p>Só para guardar o seu progresso, proteger o site contra abuso e melhorar os exercícios. ${MAIL_ON ? "O e-mail, se informado, é usado para enviar o código e, com a sua autorização, as novidades. Nada é vendido." : "Nada é vendido nem compartilhado."}</p>
     <h2>Os seus direitos</h2>
     <p>Pela Lei Geral de Proteção de Dados (Lei 13.709/2018), você pode pedir informações sobre os dados ligados ao seu código e pedir que o progresso seja apagado. Para isso, escreva para ${contact}, informando o código. Códigos criados e nunca usados são apagados automaticamente depois de 30 dias.</p>
     <h2>Termos de uso</h2>
@@ -813,7 +839,7 @@ function renderGate(msg){
   app.innerHTML = `
   <div class="card" data-css="max-width:520px;margin:24px auto">
     <h1 class="gatetitle">${t("gateTitle")}</h1>
-    <p class="muted">${t("gateSub")}</p>
+    <p class="muted">${t(MAIL_ON?"gateSubMail":"gateSub")}</p>
     <div class="gate-new">
       <h2>${t("newHere")}</h2>
       <p class="small muted" data-css="margin:0">${t("newHereSub")}</p>
@@ -896,6 +922,43 @@ function applyServer(server, redraw){
   if(redraw){ const y = window.scrollY; route(); window.scrollTo(0, y); }
 }
 
+/* ---------- Código por e-mail e novidades (26/12/2026) ----------
+   Desligado até existirem o domínio e a conta do Brevo. Para ligar: MAIL_ON = true (a página de privacidade muda junto).
+   Envio: função "email" do Supabase (supabase/functions/email). */
+const MAIL_ON = false;
+function mailBox(){
+  return MAIL_ON ? `<form class="mailbox" id="mailF" novalidate>
+    <h3>${t("mailTitle")}</h3>
+    <p class="small muted">${t("mailSub")} <a href="#privacidade">${t("mailPriv")}</a></p>
+    <label class="small" for="mailIn">${t("mailLabel")}</label>
+    <div class="row"><input class="code" id="mailIn" type="email" autocomplete="email" maxlength="200"><button class="btn ghost" id="mailGo">${t("mailSend")}</button></div>
+    <label class="mailnews small"><input type="checkbox" id="mailNews"><span>${t("mailNews")}</span></label>
+    <p class="small" id="mailMsg" role="status"></p>
+  </form>` : "";
+}
+function wireMail(){
+  const f = $("#mailF"); if(!f) return;
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const email = $("#mailIn").value.trim(), news = $("#mailNews").checked, msg = $("#mailMsg"), go = $("#mailGo");
+    const say = (k, bad) => { msg.textContent = t(k); msg.classList.toggle("bad", !!bad); };
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ say("mailBad", true); $("#mailIn").focus(); return; }
+    go.disabled = true; say("mailSending");
+    try{
+      const r = await fetch(`${SB_URL}/functions/v1/email`, {method:"POST", headers:{"apikey":SB_KEY,"Content-Type":"application/json"}, body:JSON.stringify({code:S.code, email, news, lang:uiLang()})});
+      const j = await r.json().catch(()=>({}));
+      if(r.ok){ say(!news ? "mailOk" : j.news ? "mailOkNews" : "mailNoNews"); $("#mailIn").value = ""; $("#mailNews").checked = false; }
+      else say(j.error==="email" ? "mailBad" : r.status===429 ? "mailLimit" : "mailFail", true);
+    }catch(err){ say("mailFail", true); }
+    go.disabled = false;
+  };
+}
+function renderConfirmed(){
+  setHeader();
+  app.innerHTML = `<div class="card center" data-css="max-width:520px;margin:24px auto"><h1>${t("confTitle")}</h1><p>${t("confText")}</p><button class="btn" id="cfGo">${t("confBtn")}</button></div>`;
+  $("#cfGo").onclick = () => { location.hash = ""; };
+}
+
 function renderNewCode(){
   codeShown = true;   /* tela do código novo: o código aparece logo (o aluno precisa anotá-lo); nas outras telas continua oculto por padrão */
   setHeader();
@@ -909,12 +972,13 @@ function renderNewCode(){
       <button class="btn plain" id="cp">${t("copyCode")}</button>
       <button class="btn" id="go">${t("noted")}</button>
     </div>
+    ${mailBox()}
     <div class="gate-or" data-css="margin-top:22px"></div>
     <p class="small muted">${t("plInvite")}</p>
     <button class="btn ghost" id="pl">${t("plInviteBtn")}</button>
   </div>`;
   $("#pl").onclick = () => { location.hash = "nivelamento"; };
-  $("#cp").onclick = copyCode; refreshCode();
+  $("#cp").onclick = copyCode; refreshCode(); wireMail();
   $("#go").onclick = () => { codeShown=false; location.hash=""; route(); };
 }
 
@@ -1781,8 +1845,8 @@ $("#codepill").onclick=()=>{
   app.innerHTML = `<div class="card" data-css="max-width:520px;margin:24px auto">
     <h2>${t("yourCode")}</h2>${codeBox()}
     <div class="row" data-css="margin-top:16px">${codeToggleBtn()}<button class="btn plain" id="cp">${t("copy")}</button><button class="btn ghost" id="out">${t("logout")}</button><span class="spacer"></span><button class="btn" id="bk">${t("back")}</button></div>
-    <p class="small muted" data-css="margin-top:14px">${t("logoutNote")}</p>${noStats()?`<p class="small muted">${t("noStatsNote")}</p>`:""}</div>`;
-  $("#cp").onclick=copyCode; refreshCode();
+    <p class="small muted" data-css="margin-top:14px">${t("logoutNote")}</p>${noStats()?`<p class="small muted">${t("noStatsNote")}</p>`:""}${mailBox()}</div>`;
+  $("#cp").onclick=copyCode; refreshCode(); wireMail();
   $("#out").onclick=async()=>{
     const ok = await pushRemote();
     /* Enviado: apaga a cópia deste aparelho. Sem conexão: mantém a cópia (sem o código) para enviar na próxima entrada. */

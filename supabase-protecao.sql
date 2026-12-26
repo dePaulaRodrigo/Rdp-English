@@ -1,3 +1,4 @@
+-- ATENÇÃO (26/12/2026): os limites atuais estão em supabase-email.sql. Se rodar este arquivo, rode supabase-email.sql logo depois.
 -- Four Words — proteção contra abuso (rodar uma vez no SQL Editor do Supabase, depois do supabase-setup.sql)
 -- Pode ser rodado mais de uma vez sem problema.
 --
