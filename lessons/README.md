@@ -54,6 +54,8 @@ Quatro exercícios, ids fixos: `mc-easy`, `mc-hard`, `dialogue-medium`, `dialogu
     (e aí o banco geral serve), ou nenhuma tem, e cada lacuna traz suas próprias `opts` (3 opções). Nos tempos verbais: `dialogue-medium` = verbo entre
     parênteses, com o auxiliar já escrito na frase; `dialogue-hard` = `opts` por lacuna, testando também os auxiliares. O build recusa a mistura.
   - `bank` (opcional): lista fixa de opções, permite incluir distratores. Sem ela, o banco são as respostas principais.
+  - `families` (opcional, com `bank`): `[["eat","ate"],["see","saw"]]` — formas do mesmo verbo, mostradas lado a lado (regra do Rodrigo, 26/12/2026).
+    O site embaralha as famílias, não as formas dentro delas. Use em todo banco geral com vários verbos em mais de uma forma, com os pares completos nos tempos verbais.
   - `sub` (opcional): `{1:"subponto"}`
   - `caseSensitive:true` (opcional): maiúsculas e minúsculas contam na correção (ex.: lição de Capital Letters).
 

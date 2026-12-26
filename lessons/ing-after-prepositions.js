@@ -541,7 +541,8 @@ en:`
         ["Renata","OK. Thanks for [[8]] me. (encourage)"],
         ["Diego","Anytime. I look forward to [[9]] your first app! (see)"]
       ],
-      bank:["doing","learning","solving","taking","failing","worrying","encouraging","seeing","to see","to learn","do"],
+      bank:["do","doing","to learn","learning","to see","seeing","solving","taking","failing","worrying","encouraging"],
+      families:[["do","doing"],["to learn","learning"],["to see","seeing"]],
       answers:{1:["doing"],2:["doing"],3:["learning"],4:["solving"],5:["taking"],6:["failing"],7:["worrying"],8:["encouraging"],9:["seeing"]},
       sub:{1:"preposition + -ing",2:"preposition + -ing",3:"preposition + -ing",4:"preposition + -ing",5:"preposition + -ing",6:"preposition + -ing",7:"preposition + -ing",8:"preposition + -ing",9:"to as preposition"},
       why:{
@@ -571,7 +572,8 @@ en:`
         ["Paula","Even the sailing? You get seasick!"],
         ["Tom","I'll get used to [[8]] seasick. For you!"]
       ],
-      bank:["to see","seeing","learning","to learning","to run","running","Running","Run","growing","to grow","to join","joining","being","to be","learn"],
+      bank:["to see","seeing","learn","learning","to learning","Run","to run","running","Running","to grow","growing","to join","joining","to be","being"],
+      families:[["to see","seeing"],["learn","learning","to learning"],["Run","to run","running","Running"],["to grow","growing"],["to join","joining"],["to be","being"]],
       answers:{1:["to see"],2:["learning"],3:["to run"],4:["running","to run"],5:["Running"],6:["growing"],7:["to join"],8:["being"]},
       sub:{1:"to as infinitive",2:"preposition + -ing",3:"to as infinitive",4:"-ing",5:"-ing as subject",6:"to as preposition",7:"to as infinitive",8:"to as preposition"},
       why:{

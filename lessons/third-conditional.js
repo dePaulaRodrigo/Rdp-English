@@ -532,7 +532,8 @@ en:`
         ["Pedro","And the bakery is famous now!"],
         ["Carlos","Exactly. Had I [[6]] differently, maybe I'd be less happy. (choose)"]
       ],
-      bank:["had accepted","wouldn't have married","wouldn't have been","hadn't dropped out","wouldn't have opened","chosen","accepted","wouldn't marry","chose"],
+      bank:["accepted","had accepted","wouldn't marry","wouldn't have married","chose","chosen","wouldn't have been","hadn't dropped out","wouldn't have opened"],
+      families:[["accepted","had accepted"],["wouldn't marry","wouldn't have married"],["chose","chosen"]],
       answers:{1:["had accepted"],2:["wouldn't have married"],3:["wouldn't have been"],4:["hadn't dropped out"],5:["wouldn't have opened"],6:["chosen"]},
       sub:{1:"form",2:"form",3:"form",4:"form",5:"form",6:"inversion"},
       why:{
@@ -558,7 +559,8 @@ en:`
         ["Júlia","I just don't know [[8]] to laugh or cry."],
         ["Marcos","Laugh. In ten years, it'll be a great story."]
       ],
-      bank:["had checked","checked","would have checked","would have left","will have left","would have gone","went","had had","had","Had","If","Without","Unless","Otherwise","whether","if"],
+      bank:["checked","had checked","would have checked","will have left","would have left","went","would have gone","had","Had","had had","if","If","Without","Unless","Otherwise","whether"],
+      families:[["checked","had checked","would have checked"],["will have left","would have left"],["went","would have gone"],["had","Had","had had"],["if","If"]],
       answers:{1:["had checked"],2:["would have left"],3:["would have gone"],4:["had had"],5:["Had"],6:["Without"],7:["Otherwise"],8:["whether"]},
       sub:{1:"form",2:"form",3:"form",4:"form",5:"inversion",6:"without if",7:"without if",8:"whether"},
       why:{

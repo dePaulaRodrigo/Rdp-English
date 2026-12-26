@@ -436,7 +436,8 @@ en:`
         ["Tom","Perfect. By the time we get back, she'll [[8]] (finish) all our coffee!"],
         ["Lia","Probably! I'll [[9]] (send) her the address right now."]
       ],
-      bank:["will be flying","will fly","be walking","walk","be using","use","have taken","be taking","be watching","watch","be taking care","take care","be staying","stay","have finished","be finishing","send","be sending"],
+      bank:["will fly","will be flying","walk","be walking","use","be using","be taking","have taken","watch","be watching","take care","be taking care","stay","be staying","be finishing","have finished","send","be sending"],
+      families:[["will fly","will be flying"],["walk","be walking"],["use","be using"],["be taking","have taken"],["watch","be watching"],["take care","be taking care"],["stay","be staying"],["be finishing","have finished"],["send","be sending"]],
       answers:{1:["will be flying"],2:["be walking"],3:["be using"],4:["have taken"],5:["be watching"],6:["be taking care"],7:["be staying"],8:["have finished"],9:["send"]},
       sub:{1:"form",2:"form",3:"polite questions",4:"future perfect",5:"form",6:"polite questions",7:"form",8:"future perfect",9:"gerundismo"},
       why:{

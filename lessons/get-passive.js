@@ -471,7 +471,8 @@ en:`
         ["Fernanda","Ha! Sorry. Anything good happen?"],
         ["Roberto","Actually, yes. My brother [[6]] there! He proposed at a tango show. (engage)"]
       ],
-      bank:["got delayed","got lost","got robbed","get hurt","got engaged","got hurt","get lost","was delayed"],
+      bank:["got delayed","was delayed","get lost","got lost","get hurt","got hurt","got robbed","got engaged"],
+      families:[["got delayed","was delayed"],["get lost","got lost"],["get hurt","got hurt"]],
       answers:{1:["got delayed","was delayed"],2:["got lost"],3:["got robbed"],4:["get hurt"],5:["got lost"],6:["got engaged"]},
       sub:{1:"events",2:"events",3:"events",4:"questions",5:"fixed expressions",6:"fixed expressions"},
       why:{
@@ -498,7 +499,8 @@ en:`
         ["Júlio","Thanks. Is there a place where I can rest?"],
         ["Agent","The lounge is on the second floor. Just don't [[8]] asleep and miss this one too!"]
       ],
-      bank:["got delayed","get delayed","have been rebooked","got rebooked","get transferred","got transferred","be transferred","got lost","get lost","get paid","got paid","are given","get given","fall","get fallen"],
+      bank:["get delayed","got delayed","got rebooked","have been rebooked","get transferred","got transferred","be transferred","get lost","got lost","get paid","got paid","get given","are given","fall","get fallen"],
+      families:[["get delayed","got delayed"],["got rebooked","have been rebooked"],["get transferred","got transferred","be transferred"],["get lost","got lost"],["get paid","got paid"],["get given","are given"],["fall","get fallen"]],
       answers:{1:["got delayed"],2:["have been rebooked"],3:["get transferred","be transferred"],4:["be transferred","get transferred"],5:["got lost"],6:["get paid"],7:["are given"],8:["fall"]},
       sub:{1:"events",2:"be × get",3:"tenses",4:"tenses",5:"events",6:"questions",7:"be × get",8:"fixed expressions"},
       why:{

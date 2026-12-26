@@ -956,7 +956,8 @@ en:`
         ["Host","Last question: what [[10]] first at your restaurant?"],
         ["Ana","The moqueca!"]
       ],
-      bank:["did you grow up","you grew up","did you grew up","taught","did teach","was she","she was","many people work","many people do work","much people work","do you do","you do","is your new book","your new book is","it comes out","does it come out","is it dedicated to","it is dedicated to","do you enjoy","you enjoy","should we order","we should order"],
+      bank:["you grew up","did you grow up","did you grew up","taught","did teach","she was","was she","many people work","much people work","many people do work","you do","do you do","your new book is","is your new book","it comes out","does it come out","it is dedicated to","is it dedicated to","you enjoy","do you enjoy","we should order","should we order"],
+      families:[["you grew up","did you grow up","did you grew up"],["taught","did teach"],["she was","was she"],["many people work","much people work","many people do work"],["you do","do you do"],["your new book is","is your new book"],["it comes out","does it come out"],["it is dedicated to","is it dedicated to"],["you enjoy","do you enjoy"],["we should order","should we order"]],
       answers:{1:["did you grow up"],2:["taught"],3:["was she"],4:["many people work"],5:["do you do"],6:["is your new book"],7:["it comes out"],8:["is it dedicated to"],9:["do you enjoy"],10:["should we order"]},
       sub:{1:"word order",2:"subject questions",3:"what… like",4:"subject questions",5:"word order",6:"prepositions at the end",7:"indirect questions",8:"prepositions at the end",9:"what / which",10:"word order"},
       why:{

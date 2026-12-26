@@ -694,7 +694,8 @@ en:`
         ["Jonas","See? You need to stop [[7]] so much! (worry)"],
         ["Marta","I know. Remind me [[8]] a list next time. (make)"]
       ],
-      bank:["to lock","locking","to unplug","unplugging","to call","calling","sending","to get","worrying","to make","getting","to worry"],
+      bank:["to lock","locking","to unplug","unplugging","to call","calling","to get","getting","to worry","worrying","sending","to make"],
+      families:[["to lock","locking"],["to unplug","unplugging"],["to call","calling"],["to get","getting"],["to worry","worrying"]],
       answers:{1:["to lock"],2:["locking"],3:["to unplug"],4:["calling","to call"],5:["sending"],6:["to get"],7:["worrying"],8:["to make"]},
       sub:{1:"remember",2:"remember",3:"forget",4:"try",5:"try",6:"stop",7:"stop",8:"verb + person + to"},
       why:{
@@ -724,7 +725,8 @@ en:`
         ["Helena","That's normal. I'd like you [[9]] a note every time you do it."],
         ["Caio","I'll try [[10]] it. Thanks, doctor."]
       ],
-      bank:["biting","to bite","doing","to do","to stop","stopping","using","to use","wearing","keeping","to keep","to take","taking","to think","think","to write","writing","to remember","remembering"],
+      bank:["to bite","biting","to do","doing","to stop","stopping","to use","using","to keep","keeping","to take","taking","think","to think","to write","writing","to remember","remembering","wearing"],
+      families:[["to bite","biting"],["to do","doing"],["to stop","stopping"],["to use","using"],["to keep","keeping"],["to take","taking"],["think","to think"],["to write","writing"],["to remember","remembering"]],
       answers:{1:["biting"],2:["doing"],3:["to stop"],4:["using","doing"],5:["wearing"],6:["keeping"],7:["to take"],8:["to think"],9:["to write"],10:["to remember"]},
       sub:{1:"stop",2:"remember",3:"verb + person + to",4:"try",5:"try",6:"try",7:"stop",8:"verb + person + to",9:"verb + person + to",10:"try"},
       why:{

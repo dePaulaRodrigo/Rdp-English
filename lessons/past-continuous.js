@@ -492,7 +492,8 @@ en:`
         ["Sandra","Unbelievable. I called you at seven. What were you doing?"],
         ["Tiago","I [[9]] (take) a shower!"]
       ],
-      bank:["was waiting","was running","was getting","was standing","were fixing","was answering","arrived","walked","was taking","waited","got","was fixing","was arriving","was walking","took"],
+      bank:["waited","was waiting","was running","were running","got","was getting","was standing","were standing","was fixing","were fixing","was answering","were answering","arrived","was arriving","walked","was walking","took","was taking"],
+      families:[["waited","was waiting"],["was running","were running"],["got","was getting"],["was standing","were standing"],["was fixing","were fixing"],["was answering","were answering"],["arrived","was arriving"],["walked","was walking"],["took","was taking"]],
       answers:{1:["was waiting"],2:["was running"],3:["was getting"],4:["was standing"],5:["were fixing"],6:["was answering"],7:["arrived"],8:["walked"],9:["was taking"]},
       sub:{1:"interrupted action",2:"when / while",3:"when / while",4:"background",5:"form",6:"simultaneous",7:"interrupted action",8:"sequence",9:"moment in the past"},
       why:{

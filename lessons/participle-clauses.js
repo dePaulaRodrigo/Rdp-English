@@ -475,7 +475,8 @@ en:`
         ["Guide","Of course. [[5]] the church, we'll walk to the main square."],
         ["Guide","And please, anyone [[6]] to take photos inside, turn off the flash."]
       ],
-      bank:["Founded","standing","known","Suffering","Having visited","wanting","Founding","stood","knowing","Suffered","Having visit","wanted"],
+      bank:["Founding","Founded","standing","stood","knowing","known","Suffering","Suffered","Having visit","Having visited","wanting","wanted"],
+      families:[["Founding","Founded"],["standing","stood"],["knowing","known"],["Suffering","Suffered"],["Having visit","Having visited"],["wanting","wanted"]],
       answers:{1:["Founded"],2:["standing"],3:["known"],4:["Suffering"],5:["Having visited"],6:["wanting"]},
       sub:{1:"passive",2:"reduced relative",3:"passive",4:"reason",5:"having",6:"reduced relative"},
       why:{

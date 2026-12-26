@@ -778,7 +778,8 @@ en:`
         ["Mark","Good to know! And where will we have lunch?"],
         ["Paula","Lunch [[7]] at a churrascaria. (serve) You'll love it."]
       ],
-      bank:["was opened","was designed","are kept","is being renovated","was built","have been replaced","will be served","opened","is renovating","built"],
+      bank:["opened","was opened","built","was built","is renovating","is being renovated","was designed","are kept","have been replaced","will be served"],
+      families:[["opened","was opened"],["built","was built"],["is renovating","is being renovated"]],
       answers:{1:["was opened"],2:["was designed"],3:["are kept"],4:["is being renovated"],5:["was built"],6:["have been replaced"],7:["will be served"]},
       sub:{1:"past simple",2:"past simple",3:"present simple",4:"present continuous",5:"past simple",6:"present perfect",7:"future"},
       why:{
@@ -807,7 +808,8 @@ en:`
         ["Davi","Can I touch it?"],
         ["Sônia","No. You're not [[9]] to touch anything here, honey."]
       ],
-      bank:["was invented","invented","were copied","copied","was patented","happened","was happened","were thrown","threw","are kept","keep","made","was made","allowed","allow"],
+      bank:["invented","was invented","copied","were copied","happened","was happened","threw","were thrown","keep","are kept","made","was made","allow","allowed","was patented"],
+      families:[["invented","was invented"],["copied","were copied"],["happened","was happened"],["threw","were thrown"],["keep","are kept"],["made","was made"],["allow","allowed"]],
       answers:{1:["was invented","was made"],2:["were copied"],3:["was patented","was invented"],4:["happened"],5:["were thrown"],6:["are kept"],7:["made"],8:["was made"],9:["allowed"]},
       sub:{1:"past simple",2:"past simple",3:"past simple",4:"no passive",5:"phrasal verbs",6:"present simple",7:"when to use",8:"past simple",9:"passive"},
       why:{

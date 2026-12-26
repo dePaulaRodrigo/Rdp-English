@@ -391,7 +391,8 @@ en:`
         ["Diego","Anything else?"],
         ["Helena","Yes. It's essential that nobody [[6]] the guests' rooms without permission."]
       ],
-      bank:["be","arrive","be set","not play","enter","is","arrives","are set","doesn't play","enters","to arrive"],
+      bank:["be","is","arrive","arrives","to arrive","be set","are set","not play","doesn't play","enter","enters"],
+      families:[["be","is"],["arrive","arrives","to arrive"],["be set","are set"],["not play","doesn't play"],["enter","enters"]],
       answers:{1:["be","arrive"],2:["arrive"],3:["be set"],4:["not play"],5:["be"],6:["enter"]},
       sub:{1:"be",2:"base form",3:"passive",4:"negative",5:"fixed expressions",6:"base form"},
       why:{

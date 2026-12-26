@@ -637,7 +637,8 @@ en:`
         ["Zé","Of course. If I [[8]] rich, I'd help a lot of people. (be)"],
         ["Ana","Well, first we need to buy a ticket!"]
       ],
-      bank:["won","would quit","could","would buy","were","should","win","will quit","am","can"],
+      bank:["win","won","will quit","would quit","can","could","am","were","would buy","should"],
+      families:[["win","won"],["will quit","would quit"],["can","could"],["am","were"]],
       answers:{1:["won"],2:["would quit"],3:["could"],4:["would buy"],5:["were"],6:["could"],7:["should"],8:["were"]},
       sub:{1:"form",2:"form",3:"could / might",4:"form",5:"if I were",6:"could / might",7:"form",8:"if I were"},
       why:{
@@ -665,7 +666,8 @@ en:`
         ["Nina","Ugh. If I had a superpower now, I [[7]] the test disappear!"],
         ["Caio","Ha! Come on. If we [[8]] now, we'll make it."]
       ],
-      bank:["could","can","would get","will get","would","will","would visit","will visit","got","get","are","were","would make","will make","go","went"],
+      bank:["can","could","will","would","get","got","will get","would get","will visit","would visit","are","were","will make","would make","go","went"],
+      families:[["can","could"],["will","would"],["get","got","will get","would get"],["will visit","would visit"],["are","were"],["will make","would make"],["go","went"]],
       answers:{1:["could"],2:["would get"],3:["would"],4:["would visit"],5:["got"],6:["are"],7:["would make"],8:["go"]},
       sub:{1:"could / might",2:"form",3:"if I were",4:"form",5:"what if",6:"first × second",7:"form",8:"first × second"},
       why:{

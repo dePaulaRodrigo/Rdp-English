@@ -633,7 +633,8 @@ en:`
         ["Beto","Maybe. I [[7]] she remembers me! (hope)"],
         ["Ana","I wish Mom [[8]] all these photos. They're falling apart! (digitize)"]
       ],
-      bank:["had","were","had spent","had written","hadn't lost","hope","would digitize","have","wish","spent"],
+      bank:["have","had","spent","had spent","were","had written","hadn't lost","hope","would digitize","wish"],
+      families:[["have","had"],["spent","had spent"]],
       answers:{1:["had"],2:["had"],3:["were"],4:["had spent"],5:["had written"],6:["hadn't lost"],7:["hope"],8:["would digitize"]},
       sub:{1:"present",2:"present",3:"present",4:"past",5:"past",6:"past",7:"wish × hope",8:"would"},
       why:{
@@ -662,7 +663,8 @@ en:`
         ["Lia","It's time you [[7]] some rules together."],
         ["Mari","You're right. I wish I [[8]] better at confrontation!"]
       ],
-      bank:["would wash","washed","hadn't moved in","didn't move in","had known","knew","could","would","hope","wish","didn't invite","doesn't invite","set","will set","were","am"],
+      bank:["washed","would wash","didn't move in","hadn't moved in","knew","had known","doesn't invite","didn't invite","set","will set","am","were","could","would","hope","wish"],
+      families:[["washed","would wash"],["didn't move in","hadn't moved in"],["knew","had known"],["doesn't invite","didn't invite"],["set","will set"],["am","were"]],
       answers:{1:["would wash"],2:["hadn't moved in"],3:["had known"],4:["could"],5:["hope"],6:["didn't invite"],7:["set"],8:["were"]},
       sub:{1:"would",2:"past",3:"if only",4:"could",5:"wish × hope",6:"I'd rather",7:"it's time",8:"present"},
       why:{

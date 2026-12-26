@@ -1816,8 +1816,8 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-medium-5.mp3 | Mom | Yes, he's in his room. He says he's studying (study) for his exam. |  |
 | dialogue-medium-6.mp3 | Lia | Really? Are you sure? |  |
 | dialogue-medium-7.mp3 | Mom | Ha! No. I think he's playing (play) video games. |  |
-| dialogue-medium-8.mp3 | Lia | Typical. Hey, is it raining (rain) there? The weather is terrible here. |  |
-| dialogue-medium-9.mp3 | Mom | No, it isn't. But it's getting (get) cold. |  |
+| dialogue-medium-8.mp3 | Lia | Typical. Hey, is it raining there? The weather is terrible here. |  |
+| dialogue-medium-9.mp3 | Mom | No, it isn't. But it's getting cold. |  |
 | dialogue-medium-10.mp3 | Lia | OK. Oh, the bus is stopping (stop). I think there's an accident. |  |
 | dialogue-medium-11.mp3 | Mom | Oh no. Are you OK? |  |
 | dialogue-medium-12.mp3 | Lia | Yes, I'm fine. People are walking (walk) to the next stop. |  |

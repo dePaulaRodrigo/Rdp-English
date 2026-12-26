@@ -121,6 +121,11 @@ for (const f of files) {
         const cued = (ex.lines || []).reduce((n, l) => n + (l[1].match(/\]\][^[(]*\([^)]*\)/g) || []).length, 0);
         if (cued > 1 && cued < blanks.length) err(where, `${cued} de ${blanks.length} lacunas têm pista entre parênteses: dê pista a todas ou use opts por lacuna`);
       }
+      if (ex.families) {
+        const f = ex.families.flat();
+        if (!ex.bank) err(where, "families só vale com bank");
+        else if (f.some(w => !ex.bank.includes(w)) || new Set(f).size !== f.length) err(where, "families com palavra repetida ou fora do bank");
+      }
       if (ex.bank && new Set(ex.bank).size !== ex.bank.length) err(where, "bank com opções repetidas");
       if (ex.opts) keys.forEach(k => {
         const o = ex.opts[k];

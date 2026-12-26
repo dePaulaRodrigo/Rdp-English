@@ -612,7 +612,8 @@ en:`
         ["Clara","Ha! Well, it [[8]] you a responsible adult."],
         ["Fábio","True. Now I [[9]] my kids do chores too!"]
       ],
-      bank:["let","made","make","to have","allowed","have","to make"],
+      bank:["make","made","to make","have","to have","let","allowed"],
+      families:[["make","made","to make"],["have","to have"]],
       answers:{1:["let"],2:["let"],3:["made"],4:["make"],5:["to have"],6:["allowed"],7:["made"],8:["made"],9:["make"]},
       sub:{1:"let",2:"let",3:"make",4:"make × do",5:"passive",6:"passive",7:"make",8:"make + adjective",9:"make"},
       why:{
@@ -642,7 +643,8 @@ en:`
         ["Alex","[[9]] tell them together tonight."],
         ["Sandra","Yes. And [[10]] not let them change our minds!"]
       ],
-      bank:["make","set","allowed","let","to let","do","does","makes","made","did","Let's","Let us","let's","to make"],
+      bank:["make","makes","made","to make","let","to let","Let's","let's","Let us","do","does","did","set","allowed"],
+      families:[["make","makes","made","to make"],["let","to let","Let's","let's","Let us"],["do","does","did"]],
       answers:{1:["make","set"],2:["allowed"],3:["let"],4:["do"],5:["does"],6:["make"],7:["make"],8:["made"],9:["Let's"],10:["let's"]},
       sub:{1:"make × do",2:"passive",3:"let",4:"make × do",5:"make × do",6:"make",7:"make × do",8:"make × do",9:"let's",10:"let's"},
       why:{

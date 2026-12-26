@@ -633,7 +633,8 @@ en:`
         ["Bruna","Go dry off. I'll [[7]] you a coffee."],
         ["Lucas","Thanks. Next time it rains, I'll just [[8]] home."]
       ],
-      bank:["got","get","getting","stay","stayed","was"],
+      bank:["get","got","getting","stay","stayed","was"],
+      families:[["get","got","getting"],["stay","stayed"]],
       answers:{1:["got"],2:["got"],3:["got"],4:["got"],5:["get"],6:["getting"],7:["get"],8:["stay"]},
       sub:{1:"get + adjective",2:"get + adjective",3:"phrasal verbs",4:"phrasal verbs",5:"get + place",6:"getting",7:"get = fetch",8:"get × stay × be"},
       why:{
@@ -663,7 +664,8 @@ en:`
         ["Mom","And will you [[8]] for New Year's?"],
         ["Ana","Of course. I miss the beach. I'll [[9]] over the cold in Fortaleza!"]
       ],
-      bank:["getting","used","got","get","stay","staying","be","use","gotten","to get"],
+      bank:["get","got","gotten","getting","to get","stay","staying","use","used","be"],
+      families:[["get","got","gotten","getting","to get"],["stay","staying"],["use","used"]],
       answers:{1:["getting"],2:["used"],3:["got"],4:["get"],5:["get"],6:["got"],7:["get"],8:["stay"],9:["get"]},
       sub:{1:"get + comparative",2:"getting",3:"get = catch",4:"get + place",5:"phrasal verbs",6:"get = buy",7:"get + place",8:"get × stay × be",9:"phrasal verbs"},
       why:{

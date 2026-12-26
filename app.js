@@ -1588,14 +1588,23 @@ function bankOf(ex){
    A ordem fica guardada no progresso (p.optOrder; chave "b" para o banco geral) e muda a cada "Apagar respostas",
    sem repetir a ordem anterior (p.prevOptOrder). */
 function isPerm(a, n){ return Array.isArray(a) && a.length===n && a.every(j=>Number.isInteger(j) && j>=0 && j<n) && new Set(a).size===n; }
+/* Banco com famílias (ex.families: formas do mesmo verbo): embaralha as famílias, nunca as formas dentro delas. */
+function famGroups(ex, base){
+  const seen = new Set(), g = [];
+  base.forEach((w,i)=>{ if(seen.has(i)) return;
+    const f = ex.families.find(f=>f.includes(w)), ix = f ? f.map(x=>base.indexOf(x)) : [i];
+    ix.forEach(j=>seen.add(j)); g.push(ix); });
+  return g;
+}
 function optionsFor(ex, p, n){
   const own = ex.opts && ex.opts[n];
-  const base = own || bankOf(ex), key = own ? String(n) : "b";
+  const base = own || bankOf(ex), fam = !own && ex.families, key = own ? String(n) : fam ? "f" : "b";
   if(!own && ex._fixed) return base;   /* partículas (up, down, in...) ficam na ordem lógica */
   p.optOrder = isObj(p.optOrder) ? p.optOrder : {};
   if(!isPerm(p.optOrder[key], base.length)){
     const prev = isObj(p.prevOptOrder) && isPerm(p.prevOptOrder[key], base.length) ? p.prevOptOrder[key] : null;
-    p.optOrder[key] = shuffledIdx(base.length, prev);
+    if(fam){ const g = famGroups(ex, base); p.optOrder[key] = shuffledIdx(g.length).flatMap(i=>g[i]); }
+    else p.optOrder[key] = shuffledIdx(base.length, prev);
     if(isObj(p.prevOptOrder)){ delete p.prevOptOrder[key]; if(!Object.keys(p.prevOptOrder).length) delete p.prevOptOrder; }
     persist();
   }
@@ -1739,7 +1748,10 @@ function openSheet(l, ex, n){
   const p = prog(l.id, ex.id);
   $("#sheetTitle").textContent = lt("blank",{n});
   $("#sheetClear").textContent = lt("clear"); $("#sheetClose").textContent = lt("close");
-  $("#chips").innerHTML = optionsFor(ex, p, n).map(o=>`<button class="chip ${p.answers[n]!==undefined && same(ex,p.answers[n],o)?"sel":""}" data-v="${esc(o)}">${esc(o)}</button>`).join("");
+  const chipHTML = o=>`<button class="chip ${p.answers[n]!==undefined && same(ex,p.answers[n],o)?"sel":""}" data-v="${esc(o)}">${esc(o)}</button>`;
+  const os = optionsFor(ex, p, n), fams = !(ex.opts && ex.opts[n]) && ex.families;
+  $("#chips").innerHTML = fams ? os.map(o=>{ const f = fams.find(f=>f.includes(o)); return !f ? chipHTML(o) : f[0]===o ? `<span class="fam">${f.map(chipHTML).join("")}</span>` : ""; }).join("") : os.map(chipHTML).join("");
+  $("#chips").classList.toggle("fams", !!fams);
   $("#chips").querySelectorAll(".chip").forEach(c=> c.onclick=()=> pick(c.dataset.v));
   $("#sheet").classList.add("open");
   refreshGap();

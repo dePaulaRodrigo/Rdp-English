@@ -599,7 +599,8 @@ en:`
         ["Marcos","I can't [[9]] for the show!"],
         ["Paula","Me neither. Oh, listen! Can you [[10]] the kids? They're practicing their song."]
       ],
-      bank:["can","can't","cans","do","sing","sings","juggle","juggling","wait","waiting","hear","hearing"],
+      bank:["can","can't","cans","sing","sings","juggle","juggling","wait","waiting","hear","hearing","do"],
+      families:[["can","can't","cans"],["sing","sings"],["juggle","juggling"],["wait","waiting"],["hear","hearing"]],
       answers:{1:["can"],2:["can"],3:["can"],4:["can't"],5:["sing"],6:["juggle"],7:["can"],8:["can"],9:["wait"],10:["hear"]},
       sub:{1:"questions",2:"ability",3:"questions",4:"short answers",5:"modal rules",6:"modal rules",7:"requests",8:"short answers",9:"expressions",10:"senses"},
       why:{
@@ -630,7 +631,8 @@ en:`
         ["Júlia","Sure! Wow, from this window I can [[10]] the ocean!"],
         ["Sônia","Lucky you. Your desk is right here."]
       ],
-      bank:["can you speak","do you can speak","speak","speaking","can","cans","do","can't","don't can","can hear","am hearing","stand","standing","smiling","smile","can you","do you can","see","seeing"],
+      bank:["can","cans","can't","don't can","can you","do you can","can you speak","do you can speak","speak","speaking","can hear","am hearing","stand","standing","smile","smiling","see","seeing","do"],
+      families:[["can","cans","can't","don't can"],["can you","do you can"],["can you speak","do you can speak"],["speak","speaking"],["can hear","am hearing"],["stand","standing"],["smile","smiling"],["see","seeing"]],
       answers:{1:["can you speak"],2:["speak"],3:["can"],4:["can"],5:["can't"],6:["can hear"],7:["stand"],8:["smiling"],9:["can you"],10:["see"]},
       sub:{1:"questions",2:"modal rules",3:"possibility",4:"permission",5:"permission",6:"senses",7:"expressions",8:"expressions",9:"requests",10:"senses"},
       why:{

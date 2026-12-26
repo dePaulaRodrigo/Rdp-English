@@ -455,7 +455,8 @@ en:`
         ["Marina","Is it a real holiday?"],
         ["Josh","No, it's just [[11]] on social media."]
       ],
-      bank:["a thing","thing","exist","exists","existed","there's","there are","such","so"],
+      bank:["exist","exists","existed","there's","there are","a thing","thing","such","so"],
+      families:[["exist","exists","existed"],["there's","there are"],["a thing","thing"]],
       answers:{1:["a thing"],2:["thing"],3:["there's"],4:["there's"],5:["exist"],6:["there are"],7:["a thing"],8:["there's"],9:["such"],10:["exists"],11:["a thing"]},
       sub:{1:"be a thing",2:"be a thing",3:"exist / there be",4:"exist / there be",5:"exist",6:"exist / there be",7:"be a thing",8:"exist / there be",9:"no such thing",10:"exist",11:"be a thing"},
       why:{
@@ -488,7 +489,8 @@ en:`
         ["Leo","Deep. Is \"philosophy at 2 a.m.\" [[11]] for you?"],
         ["Maya","Only during exam week!"]
       ],
-      bank:["exist","exists","existed","existence","existing","nonexistent","there is","there are","there were","there must be","such","thing","a thing","the thing is"],
+      bank:["exist","exists","existed","existing","existence","nonexistent","there is","there are","there were","there must be","thing","a thing","the thing is","such"],
+      families:[["exist","exists","existed","existing","existence","nonexistent"],["there is","there are","there were","there must be"],["thing","a thing","the thing is"]],
       answers:{1:["exist"],2:["there must be"],3:["existence"],4:["nonexistent"],5:["the thing is"],6:["there are"],7:["existed"],8:["there were"],9:["existing"],10:["such"],11:["a thing"]},
       sub:{1:"exist",2:"exist / there be",3:"word forms",4:"word forms",5:"the thing is",6:"exist / there be",7:"stative verb",8:"exist / there be",9:"word forms",10:"no such thing",11:"be a thing"},
       why:{

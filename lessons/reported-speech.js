@@ -616,7 +616,8 @@ en:`
         ["Léo","Ha! And did you say anything?"],
         ["Paula","I told her she [[6]] amazing. And she said I [[7]] be just like her one day!"]
       ],
-      bank:["told","had","would","were","to","was","should","said","will","has"],
+      bank:["was","were","had","has","will","would","told","to","should","said"],
+      families:[["was","were"],["had","has"],["will","would"]],
       answers:{1:["told"],2:["had"],3:["would"],4:["were"],5:["to"],6:["was"],7:["should"]},
       sub:{1:"say × tell",2:"backshift",3:"backshift",4:"backshift",5:"orders",6:"backshift",7:"backshift"},
       why:{
@@ -645,7 +646,8 @@ en:`
         ["Nelson","That's fair. And Júlia?"],
         ["Rita","She asked me [[7]] tell you she was the one who told the truth!"]
       ],
-      bank:["denied","refused","said","told","admitted","promised","was","is","not to","to not","offered","to","not"],
+      bank:["is","was","to","not to","to not","denied","refused","said","told","admitted","promised","offered","not"],
+      families:[["is","was"],["to","not to","to not"]],
       answers:{1:["denied"],2:["said"],3:["admitted"],4:["was"],5:["not to"],6:["offered","promised"],7:["to"]},
       sub:{1:"reporting verbs",2:"say × tell",3:"reporting verbs",4:"backshift",5:"orders",6:"reporting verbs",7:"orders"},
       why:{

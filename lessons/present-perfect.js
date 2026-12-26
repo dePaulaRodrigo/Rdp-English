@@ -673,7 +673,8 @@ en:`
         ["Pedro","Sand dunes with blue lagoons. I've [[8]] (take) hundreds of photos there."],
         ["Lin","I've just [[9]] (add) it to my bucket list!"]
       ],
-      bank:["been","visited","left","traveled","seen","found","heard","taken","added","was","leave","saw","find","hear","took"],
+      bank:["was","been","visit","visited","leave","left","travel","traveled","saw","seen","find","found","hear","heard","took","taken","add","added"],
+      families:[["was","been"],["visit","visited"],["leave","left"],["travel","traveled"],["saw","seen"],["find","found"],["hear","heard"],["took","taken"],["add","added"]],
       answers:{1:["been"],2:["visited"],3:["left"],4:["traveled"],5:["seen"],6:["found"],7:["heard"],8:["taken"],9:["added"]},
       sub:{1:"participle",2:"participle",3:"participle",4:"participle",5:"participle",6:"participle",7:"participle",8:"participle",9:"participle"},
       why:{

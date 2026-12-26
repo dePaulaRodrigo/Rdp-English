@@ -421,7 +421,8 @@ en:`
         ["Bia","Exactly. If I hadn't stayed, I [[5]] this crazy, happy family today. (not have)"],
         ["Lucas","No regrets, then."]
       ],
-      bank:["wouldn't have","weren't","would be living","hadn't met","wouldn't have had","hadn't been","would have lived","didn't meet"],
+      bank:["weren't","hadn't been","would be living","would have lived","didn't meet","hadn't met","wouldn't have","wouldn't have had"],
+      families:[["weren't","hadn't been"],["would be living","would have lived"],["didn't meet","hadn't met"],["wouldn't have","wouldn't have had"]],
       answers:{1:["wouldn't have"],2:["weren't"],3:["would be living"],4:["hadn't met"],5:["wouldn't have"]},
       sub:{1:"past → present",2:"present → past",3:"past → present",4:"third × mixed",5:"past → present"},
       why:{
@@ -448,7 +449,8 @@ en:`
         ["Igor","So you'd tell me to take risks?"],
         ["Tânia","Calculated ones. If I [[6]] that at your age, I would be even further ahead today."]
       ],
-      bank:["wouldn't have gotten","wouldn't get","weren't","hadn't been","would be working","would have worked","would have been","would be","had known","knew"],
+      bank:["wouldn't get","wouldn't have gotten","weren't","hadn't been","would be working","would have worked","would be","would have been","knew","had known"],
+      families:[["wouldn't get","wouldn't have gotten"],["weren't","hadn't been"],["would be working","would have worked"],["would be","would have been"],["knew","had known"]],
       answers:{1:["wouldn't have gotten"],2:["weren't"],3:["would be working"],4:["would have been"],5:["weren't"],6:["had known"]},
       sub:{1:"third × mixed",2:"present → past",3:"past → present",4:"third × mixed",5:"present → past",6:"past → present"},
       why:{

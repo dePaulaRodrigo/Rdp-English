@@ -729,7 +729,7 @@ en:`
         {q:"\"Is it raining?\" — \"Yes, it ___.\"", o:["is","does","'s"], a:0, sub:"short answers",
          why:{pt:"Resposta curta com To Be, sem contração.", en:"Short answer with To Be, no contraction."}}
       ]},
-    { id:"dialogue-medium", rev:1, title:"Dialogue: On the Bus", type:"gap", layout:"dialogue",
+    { id:"dialogue-medium", rev:2, title:"Dialogue: On the Bus", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo com a forma certa do verbo entre parênteses. O verbo To Be já está nas frases. Toque em uma lacuna e escolha a palavra.", en:"Complete the dialogue with the correct form of the verb in parentheses. The verb To Be is already in the sentences. Tap a blank and choose the word."},
       scene:{pt:"Lia está no ônibus, voltando da faculdade em Porto Alegre. Ela liga para a mãe.", en:"Lia is on the bus, coming home from college in Porto Alegre. She calls her mother."},
       lines:[
@@ -740,16 +740,17 @@ en:`
         ["Mom","Yes, he's in his room. He says he's [[5]] (study) for his exam."],
         ["Lia","Really? Are you sure?"],
         ["Mom","Ha! No. I think he's [[6]] (play) video games."],
-        ["Lia","Typical. Hey, is it [[7]] (rain) there? The weather is terrible here."],
-        ["Mom","No, it isn't. But it's [[8]] (get) cold."],
-        ["Lia","OK. Oh, the bus is [[9]] (stop). I think there's an accident."],
+        ["Lia","Typical. Hey, is it raining there? The weather is terrible here."],
+        ["Mom","No, it isn't. But it's getting cold."],
+        ["Lia","OK. Oh, the bus is [[7]] (stop). I think there's an accident."],
         ["Mom","Oh no. Are you OK?"],
-        ["Lia","Yes, I'm fine. People are [[10]] (walk) to the next stop."],
-        ["Mom","Be careful! We're [[11]] (wait) for you."]
+        ["Lia","Yes, I'm fine. People are [[8]] (walk) to the next stop."],
+        ["Mom","Be careful! We're [[9]] (wait) for you."]
       ],
-      bank:["doing","sitting","coming","making","studying","playing","raining","getting","stopping","walking","waiting","do","come","makes","studies","stops"],
-      answers:{1:["doing"],2:["sitting"],3:["coming"],4:["making"],5:["studying"],6:["playing"],7:["raining"],8:["getting"],9:["stopping"],10:["walking"],11:["waiting"]},
-      sub:{1:"-ing form",2:"spelling",3:"spelling",4:"spelling",5:"spelling",6:"-ing form",7:"-ing form",8:"spelling",9:"spelling",10:"-ing form",11:"-ing form"},
+      bank:["do","doing","sit","sitting","come","coming","make","making","study","studying","play","playing","stop","stopping","walk","walking","wait","waiting"],
+      families:[["do","doing"],["sit","sitting"],["come","coming"],["make","making"],["study","studying"],["play","playing"],["stop","stopping"],["walk","walking"],["wait","waiting"]],
+      answers:{1:["doing"],2:["sitting"],3:["coming"],4:["making"],5:["studying"],6:["playing"],7:["stopping"],8:["walking"],9:["waiting"]},
+      sub:{1:"-ing form",2:"spelling",3:"spelling",4:"spelling",5:"spelling",6:"-ing form",7:"spelling",8:"-ing form",9:"-ing form"},
       why:{
         1:{pt:"To Be + verbo com -ING.", en:"To Be + verb with -ING."},
         2:{pt:"Consoante + vogal + consoante: dobra.", en:"Consonant + vowel + consonant: double."},
@@ -757,11 +758,9 @@ en:`
         4:{pt:"O E mudo cai antes de -ING.", en:"Silent E drops before -ING."},
         5:{pt:"O Y fica antes de -ING.", en:"Y stays before -ING."},
         6:{pt:"To Be + verbo com -ING.", en:"To Be + verb with -ING."},
-        7:{pt:"To Be + verbo com -ING.", en:"To Be + verb with -ING."},
-        8:{pt:"Consoante + vogal + consoante: dobra.", en:"Consonant + vowel + consonant: double."},
-        9:{pt:"Consoante + vogal + consoante: dobra.", en:"Consonant + vowel + consonant: double."},
-        10:{pt:"To Be + verbo com -ING.", en:"To Be + verb with -ING."},
-        11:{pt:"To Be + verbo com -ING.", en:"To Be + verb with -ING."}
+        7:{pt:"Consoante + vogal + consoante: dobra.", en:"Consonant + vowel + consonant: double."},
+        8:{pt:"To Be + verbo com -ING.", en:"To Be + verb with -ING."},
+        9:{pt:"To Be + verbo com -ING.", en:"To Be + verb with -ING."}
       }},
     { id:"dialogue-hard", rev:1, title:"Dialogue: A Video Call Home", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},

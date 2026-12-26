@@ -637,7 +637,8 @@ en:`
         ["Bia","And was the hotel expensive?"],
         ["Rui","Not really. We [[10]] (pay) about four hundred reais a night."]
       ],
-      bank:["stayed","do","took","try","ate","rain","buy","bought","loved","paid","did","take","tried","rained"],
+      bank:["stay","stayed","do","did","take","took","try","tried","eat","ate","rain","rained","buy","bought","love","loved","pay","paid"],
+      families:[["stay","stayed"],["do","did"],["take","took"],["try","tried"],["eat","ate"],["rain","rained"],["buy","bought"],["love","loved"],["pay","paid"]],
       answers:{1:["stayed"],2:["do"],3:["took"],4:["try"],5:["ate"],6:["rain"],7:["buy"],8:["bought"],9:["loved"],10:["paid"]},
       sub:{1:"spelling",2:"did",3:"irregular",4:"did",5:"irregular",6:"did",7:"did",8:"irregular",9:"spelling",10:"irregular"},
       why:{

@@ -765,7 +765,8 @@ en:`
         ["Rosa","And I'll stop [[9]] so much TV. (watch)"],
         ["Lia","Deal! I promise [[10]] you every week. (visit)"]
       ],
-      bank:["to learn","doing","baking","take","to try","to practice","helping","get","watching","to visit","to do","to take"],
+      bank:["take","to take","doing","to do","to learn","baking","to try","to practice","helping","get","watching","to visit"],
+      families:[["take","to take"],["doing","to do"]],
       answers:{1:["to learn"],2:["doing"],3:["baking","to bake"],4:["take"],5:["to try"],6:["to practice"],7:["helping"],8:["get"],9:["watching"],10:["to visit"]},
       sub:{1:"to",2:"-ing",3:"both",4:"bare",5:"would like",6:"to",7:"-ing",8:"bare",9:"-ing",10:"to"},
       why:{
@@ -796,7 +797,8 @@ en:`
         ["Hugo","Fair enough. I suggest [[8]] with fifteen minutes a day."],
         ["Isa","Deal. And I promise [[9]] if I lose!"]
       ],
-      bank:["to think","thinking","not to give","to not giving","practicing","to practice","playing","to play","to learn","learning","teach","to teach","to study","starting","to start","not to cry","not crying"],
+      bank:["to think","thinking","not to give","to not giving","to practice","practicing","to play","playing","to learn","learning","teach","to teach","to start","starting","not to cry","not crying","to study"],
+      families:[["to think","thinking"],["not to give","to not giving"],["to practice","practicing"],["to play","playing"],["to learn","learning"],["teach","to teach"],["to start","starting"],["not to cry","not crying"]],
       answers:{1:["to think"],2:["not to give"],3:["practicing"],4:["playing"],5:["to learn"],6:["teach"],7:["to study"],8:["starting"],9:["not to cry"]},
       sub:{1:"to",2:"negative",3:"-ing",4:"-ing",5:"would like",6:"bare",7:"to",8:"-ing",9:"negative"},
       why:{

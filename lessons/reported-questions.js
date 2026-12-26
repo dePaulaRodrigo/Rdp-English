@@ -551,7 +551,8 @@ en:`
         ["Rita","Sure. Also, could you tell me what the Wi-Fi password [[7]]?"],
         ["Sam","It's on your key card. Enjoy your stay!"]
       ],
-      bank:["is","will be","if","for","is it","are","does"],
+      bank:["is","is it","are","will be","if","for","does"],
+      families:[["is","is it","are","will be"]],
       answers:{1:["is"],2:["is"],3:["will be","are"],4:["if"],5:["is"],6:["for"],7:["is"]},
       sub:{1:"indirect",2:"indirect",3:"indirect",4:"indirect",5:"indirect",6:"ask for",7:"indirect"},
       why:{
@@ -581,7 +582,8 @@ en:`
         ["Bruno","I asked them when they [[6]] get back to me. They said next week."],
         ["Lia","I wonder [[7]] you got the job!"]
       ],
-      bank:["wanted","did I want","if","that","was","was it","dealt","did I deal","what","whether","would","will"],
+      bank:["wanted","did I want","dealt","did I deal","was","was it","will","would","if","that","what","whether"],
+      families:[["wanted","did I want"],["dealt","did I deal"],["was","was it"],["will","would"]],
       answers:{1:["wanted"],2:["if","whether"],3:["was"],4:["dealt"],5:["what"],6:["would"],7:["whether","if"]},
       sub:{1:"word order",2:"if / whether",3:"word order",4:"word order",5:"word order",6:"backshift",7:"if / whether"},
       why:{

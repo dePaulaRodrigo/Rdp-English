@@ -779,7 +779,8 @@ en:`
         ["Ana","Nice! Does she [[9]] (live) with you?"],
         ["Pedro","No, she doesn't. She [[10]] (have) her own apartment."]
       ],
-      bank:["get","take","takes","drives","work","like","read","studies","live","has","drive","works","likes","study","lives","have"],
+      bank:["get","gets","take","takes","drive","drives","work","works","like","likes","read","reads","study","studies","live","lives","have","has"],
+      families:[["get","gets"],["take","takes"],["drive","drives"],["work","works"],["like","likes"],["read","reads"],["study","studies"],["live","lives"],["have","has"]],
       answers:{1:["get"],2:["take"],3:["takes"],4:["drives"],5:["work"],6:["like"],7:["read"],8:["studies"],9:["live"],10:["has"]},
       sub:{1:"do / does",2:"affirmative",3:"third person",4:"third person",5:"do / does",6:"negative",7:"affirmative",8:"third person",9:"do / does",10:"third person"},
       why:{

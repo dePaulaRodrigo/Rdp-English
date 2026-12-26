@@ -517,7 +517,8 @@ en:`
         ["Daniela","He needs to have his suit [[6]]. (clean) And get a haircut!"],
         ["Sofia","Ha! I'll get him [[7]] it this week. (do)"]
       ],
-      bank:["fitted","done","made","printed","cleaned","to do","fit","do","making","to clean"],
+      bank:["fit","fitted","do","to do","done","making","made","to clean","cleaned","printed"],
+      families:[["fit","fitted"],["do","to do","done"],["making","made"],["to clean","cleaned"]],
       answers:{1:["fitted"],2:["done"],3:["done"],4:["made"],5:["printed"],6:["cleaned"],7:["to do"]},
       sub:{1:"form",2:"get",3:"form",4:"tenses",5:"form",6:"form",7:"get someone to"},
       why:{
@@ -547,7 +548,8 @@ en:`
         ["Marcelo","No way. Last time I did that, I had to [[6]] the whole kitchen floor replaced."],
         ["Rafa","OK, this round's on me. And let's get you [[7]] home early tonight!"]
       ],
-      bank:["stolen","stole","installed","install","towed","tow","checked","check","look","looked","have","had","to go","go"],
+      bank:["stole","stolen","install","installed","tow","towed","check","checked","look","looked","have","had","go","to go"],
+      families:[["stole","stolen"],["install","installed"],["tow","towed"],["check","checked"],["look","looked"],["have","had"],["go","to go"]],
       answers:{1:["stolen"],2:["installed"],3:["towed"],4:["checked"],5:["look"],6:["have"],7:["to go"]},
       sub:{1:"bad things",2:"form",3:"form",4:"tenses",5:"have someone do",6:"form",7:"get someone to"},
       why:{

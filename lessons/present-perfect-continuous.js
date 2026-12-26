@@ -435,7 +435,8 @@ en:`
         ["Mila","True! And your piano? Have you [[9]] (play) for anyone yet?"],
         ["Theo","Not yet. I've only been [[10]] (practice) at home."]
       ],
-      bank:["doing","learning","taking","writing","written","working","sleeping","known","played","practicing","took","wrote","worked","slept","been knowing","been playing"],
+      bank:["do","doing","learn","learning","take","taking","wrote","writing","written","work","working","sleep","sleeping","been knowing","known","been playing","played","practice","practicing"],
+      families:[["do","doing"],["learn","learning"],["take","taking"],["wrote","writing","written"],["work","working"],["sleep","sleeping"],["been knowing","known"],["been playing","played"],["practice","practicing"]],
       answers:{1:["doing"],2:["learning"],3:["taking"],4:["writing"],5:["written"],6:["working"],7:["sleeping"],8:["known"],9:["played"],10:["practicing"]},
       sub:{1:"questions",2:"form",3:"questions",4:"form",5:"result vs duration",6:"form",7:"negative",8:"stative verbs",9:"result vs duration",10:"form"},
       why:{
