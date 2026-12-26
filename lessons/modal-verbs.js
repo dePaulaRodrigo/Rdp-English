@@ -572,7 +572,7 @@ en:`
     <p class="note"><i>Worth</i> is followed by a noun or -ING: It's worth the money.<br>It's worth seeing.</p>`
   },
   exercises:[
-    { id:"mc-easy", rev:2, title:"Multiple choice — should, may, might", type:"mc",
+    { id:"mc-easy", rev:3, title:"Multiple choice — should, may, might", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {part:{pt:"Should ou shouldn't + verbo base", en:"Should or shouldn't + base verb"},
@@ -601,7 +601,7 @@ en:`
          why:{pt:"Possibilidade: might + forma base.", en:"Possibility: might + base form."}},
         {q:"He ___ be at home. I'm not sure.", o:["might","must to","may to"], a:0, sub:"deduction",
          why:{pt:"Talvez: might.", en:"Perhaps: might."}},
-        {q:"We ___ not have time to visit the museum.", o:["may","mays","may to"], a:0, sub:"may / might",
+        {q:"We ___ not have time to visit the museum.", o:["may","maybe","may to"], a:0, sub:"may / might",
          why:{pt:"Possibilidade negativa: may not.", en:"Negative possibility: may not."}},
         {q:"We might ___ to Chile next year.", o:["go","to go","going"], a:0, sub:"May and might + base verb",
          why:{pt:"Possibilidade: may, might + verbo base.", en:"Possibility: may, might + base verb."}},

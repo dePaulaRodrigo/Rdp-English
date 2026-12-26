@@ -219,7 +219,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"superlatives",
+      id:"superlatives", rev:1,
       title:"The Longest, the Deepest",
       type:"gap",
       layout:"text",
@@ -235,7 +235,7 @@ Do not change my ideas. My text:
         "1":["the longest","the most long","longer"],
         "2":["the deepest","the most deep","deeper"],
         "3":["highest","most high","higher"],
-        "4":["the biggest","the most big","the bigest"],
+        "4":["the biggest","the most big","most biggest"],
         "5":["the fastest","the most fast","faster"]
       },
       answers:{

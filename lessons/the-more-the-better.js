@@ -418,7 +418,7 @@ en:`
         {q:"The later it is, the ___ the streets are.", o:["quieter","quiet","quietest"], a:0, sub:"The second part: the + comparative",
          why:{pt:"A segunda parte também leva the + comparativo.", en:"The second part also takes the + comparative."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — word order and short forms", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — word order and short forms", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Formas curtas", en:"Short forms"},
@@ -431,7 +431,7 @@ en:`
         {q:"\"The more, the merrier\" means: ___", o:["More people make it more fun.","More money makes you happier.","The more you eat, the happier you are."], a:0, sub:"short version",
          why:{pt:"Usado para convidar mais gente.", en:"Used to invite more people."}},
         {part:{pt:"The less, the fewer e irregulares", en:"The less, the fewer and irregular forms"},
-         q:"The less you sleep, the ___ you feel.", o:["worse","badder","worst"], a:0, sub:"less",
+         q:"The less you sleep, the ___ you feel.", o:["worse","bad","worst"], a:0, sub:"less",
          why:{pt:"Bad → worse.", en:"Bad → worse."}},
         {q:"The ___ mistakes you make, the higher your grade.", o:["fewer","less","least"], a:0, sub:"less",
          why:{pt:"Mistakes é contável: fewer.", en:"Mistakes is countable: fewer."}},
@@ -474,7 +474,7 @@ en:`
         ["Duda","I study for hours, but I forget everything!"],
         ["Gui","Do you review? The [[1]] you review, the less you forget. (often)"],
         ["Duda","Not really. I just read and read."],
-        ["Gui","Try practice tests. The [[2]] tests you take, the [[3]] you get. (many / good)"],
+        ["Gui","Try practice tests. The [[2]] (many) tests you take, the [[3]] (good) you get."],
         ["Duda","OK. And my phone? I check it all the time."],
         ["Gui","Put it in another room. The [[4]] distractions, the better. (few)"],
         ["Duda","What about sleep? I sleep five hours."],

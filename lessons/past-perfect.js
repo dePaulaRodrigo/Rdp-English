@@ -496,17 +496,17 @@ en:`
     <p class="note">In American English, <i>canceled</i> has one L; <i>cancellation</i> has two.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — past perfect", type:"mc", rev:1,
+    { id:"mc-easy", title:"Multiple choice — past perfect", type:"mc", rev:2,
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {part:{pt:"Had + particípio", en:"Had + past participle"},
          q:"When we arrived at the station, the train ___.", o:["had left","has left","leaves"], a:0, sub:"form",
          why:{pt:"A ação mais antiga: had + particípio.", en:"The earlier action: had + past participle."}},
-        {q:"He hadn't ___ the email.", o:["read","readed","reading"], a:0, sub:"participles",
+        {q:"He hadn't ___ the email.", o:["read","reads","reading"], a:0, sub:"participles",
          why:{pt:"Particípio de read: read.", en:"Past participle of read: read."}},
         {q:"The movie had ___ when we arrived.", o:["started","start","starting"], a:0, sub:"participles",
          why:{pt:"Had + particípio.", en:"Had + past participle."}},
-        {q:"We had ___ the tickets online.", o:["bought","buyed","buy"], a:0, sub:"participles",
+        {q:"We had ___ the tickets online.", o:["bought","buying","buy"], a:0, sub:"participles",
          why:{pt:"Particípio de buy: bought.", en:"Past participle of buy: bought."}},
         {q:"She had ___ her keys at home.", o:["left","leave","leaving"], a:0, sub:"Had + past participle",
          why:{pt:"Had + particípio, igual para todos os sujeitos.", en:"Had + past participle, the same for every subject."}},
@@ -594,7 +594,7 @@ en:`
          why:{pt:"'d = would aqui; would + forma base.", en:"'d = would here; would + base form."}}
       ]},
     { id:"dialogue-medium", title:"Dialogue: The Paris Disaster", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Quando houver um verbo entre parênteses, decida entre o Past Perfect e o Past Simple. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue. When there is a verb in parentheses, choose between the Past Perfect and the Past Simple. Tap a blank and choose an option."},
+      instructions:{pt:"Complete o diálogo. Use o verbo entre parênteses e decida entre o Past Perfect e o Past Simple. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue. Use the verb in parentheses and choose between the Past Perfect and the Past Simple. Tap a blank and choose an option."},
       scene:{pt:"Nina voltou de uma viagem a Paris. O amigo Sam pergunta como foi.", en:"Nina has come back from a trip to Paris. Her friend Sam asks how it went."},
       lines:[
         ["Sam","How was your trip to Paris?"],
@@ -627,8 +627,8 @@ en:`
         7:{pt:"Never … before: had never + particípio.", en:"Never … before: had never + participle."},
         8:{pt:"Ação em sequência na história: Past Simple.", en:"Action in sequence in the story: Past Simple."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Great-Grandpa's Diary", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Decida entre o Past Perfect, o Past Simple e o Past Continuous, e entre had e would. O banco tem opções a mais.", en:"Complete the dialogue. Choose between the Past Perfect, the Past Simple and the Past Continuous, and between had and would. The bank has extra options."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: Great-Grandpa's Diary", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Lia e o irmão, Theo, encontram o diário do bisavô, um imigrante italiano que chegou ao Brasil em 1895.", en:"Lia and her brother, Theo, find the diary of their great-grandfather, an Italian immigrant who arrived in Brazil in 1895."},
       lines:[
         ["Lia","Look, Great-Grandpa's diary! It's from 1895."],
@@ -648,7 +648,17 @@ en:`
         ["Lia","Ten years later. By then, he [[8]] enough money to open a bakery."],
         ["Theo","He'd [[9]] such a hard life, and he still built all that."]
       ],
-      bank:["had left","left","had gotten","had got","had","would","was","had finished","finished","had saved","saved","have"],
+      opts:{
+        1:["had left","have left","had leave"],
+        2:["had gotten","have gotten","was gotten"],
+        3:["had","have","would"],
+        4:["was","had","were"],
+        5:["would","had","will"],
+        6:["had","has","was"],
+        7:["had finished","have finished","had finish"],
+        8:["had saved","has saved","had save"],
+        9:["had","have","been"]
+      },
       answers:{1:["had left"],2:["had gotten","had got"],3:["had"],4:["was"],5:["would"],6:["had"],7:["had finished","finished"],8:["had saved"],9:["had"]},
       sub:{1:"form",2:"by the time",3:"never before",4:"simple vs perfect",5:"'d",6:"form",7:"after",8:"by the time",9:"'d"},
       why:{

@@ -776,8 +776,8 @@ en:`
         {q:"\"É verdade.\" → ___ true.", o:["It's","Is","This"], a:0, sub:"common mistakes",
          why:{pt:"O sujeito é obrigatório: it's.", en:"The subject is required: it's."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: First Day of Class", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo com a forma correta do To Be. Toque em uma lacuna e escolha a palavra.", en:"Complete the dialogue with the correct form of To Be. Tap a blank and choose the word."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: First Day of Class", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Primeiro dia de aula numa escola de inglês em Miami. A professora conhece os alunos novos.", en:"First day of class at an English school in Miami. The teacher meets the new students."},
       lines:[
         ["Ms. Lopez","Good morning, everyone! I [[1]] Ms. Lopez, your teacher."],
@@ -791,7 +791,22 @@ en:`
         ["Akira","Excuse me, where [[13]] the restroom?"],
         ["Ms. Lopez","It [[14]] next to the elevator."]
       ],
-      bank:["am","is","are","isn't","aren't","was"],
+      opts:{
+        1:["am","is","are"],
+        2:["is","am","are"],
+        3:["am","is","are"],
+        4:["are","is","do"],
+        5:["aren't","isn't","am not"],
+        6:["are","am","is"],
+        7:["is","am","are"],
+        8:["is","are","does"],
+        9:["isn't","aren't","am not"],
+        10:["is","am","are"],
+        11:["are","am","is"],
+        12:["is","am","are"],
+        13:["is","are","does"],
+        14:["is","am","are"]
+      },
       answers:{1:["am"],2:["is"],3:["am"],4:["are"],5:["aren't"],6:["are"],7:["is"],8:["is"],9:["isn't"],10:["is"],11:["are"],12:["is"],13:["is"],14:["is"]},
       sub:{1:"conjugation",2:"questions",3:"conjugation",4:"questions",5:"short answers",6:"conjugation",7:"conjugation",8:"questions",9:"short answers",10:"conjugation",11:"conjugation",12:"conjugation",13:"questions",14:"conjugation"},
       why:{
@@ -810,8 +825,8 @@ en:`
         13:{pt:"WH + is + sujeito no singular.", en:"WH + is + singular subject."},
         14:{pt:"Com it, usa-se is.", en:"With it, use is."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: On the Road", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Não há pistas: em alguns lugares entra o To Be, em outros, um verbo comum. O banco tem opções a mais.", en:"Complete the dialogue. There are no clues: some blanks need To Be, others an ordinary verb. The bank has extra options."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: On the Road", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Leo, Bia e Rafa estão na estrada, a caminho do casamento da irmã de Bia, no interior de São Paulo.", en:"Leo, Bia and Rafa are on the road, on their way to Bia's sister's wedding in the countryside of São Paulo state."},
       lines:[
         ["Leo","Are you OK back there, Bia?"],
@@ -830,7 +845,20 @@ en:`
         ["Rafa","And [[12]] you afraid of speeches? You're the maid of honor!"],
         ["Bia","Terrified!"]
       ],
-      bank:["am","is","are","have","has","depends","is depend","agree","am agree"],
+      opts:{
+        1:["am","have","is"],
+        2:["are","have","do"],
+        3:["am","have","do"],
+        4:["is","has","are"],
+        5:["are","have","is"],
+        6:["is","has","are"],
+        7:["are","have","is"],
+        8:["depends","is depend","depend"],
+        9:["agree","am agree","agrees"],
+        10:["is","has","are"],
+        11:["is","has","are"],
+        12:["are","have","do"]
+      },
       answers:{1:["am"],2:["are"],3:["am"],4:["is"],5:["are"],6:["is"],7:["are"],8:["depends"],9:["agree"],10:["is"],11:["is"],12:["are"]},
       sub:{1:"be + adjective",2:"be + adjective",3:"short answers",4:"it",5:"be + adjective",6:"conjugation",7:"be + adjective",8:"common mistakes",9:"common mistakes",10:"age",11:"age",12:"be + adjective"},
       why:{

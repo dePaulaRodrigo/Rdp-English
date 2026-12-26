@@ -24,6 +24,13 @@ const catalog = [];
 const LESSONS = {};   // lições carregadas, para os avisos depois das verificações
 // Texto simples ou bilíngue {pt, en}: o bilíngue precisa das duas versões.
 const textOk = v => typeof v === "string" ? v.trim() !== "" : !!(v && typeof v === "object" && v.pt && v.en);
+// Palavras já conferidas das opções de resposta (regra do Rodrigo, 26/12/2026: toda palavra que o aluno vê nos exercícios existe).
+const WORDS_FILE = path.join(ROOT, "tools", "palavras.txt");
+const WORDS = new Set(fs.readFileSync(WORDS_FILE, "utf8").split(/\r?\n/).filter(w => w && !w.startsWith("#")));
+const wordsOf = s => String(s).toLowerCase().replace(/’/g, "'").match(/\p{L}+(?:'\p{L}+)*/gu) || [];
+const checkWords = (where, list) => list.forEach(o => wordsOf(o).forEach(w => {
+  if (!WORDS.has(w)) err(where, `palavra nova nas opções: "${w}" (em "${o}"). Se ela existe, acrescente-a a tools/palavras.txt; se não existe, troque a opção`);
+}));
 const ids = new Set();
 // Títulos das seções da explicação (<h3>), em todos os idiomas, para a busca do site.
 // Os que se repetem em muitas lições ("Cuidado", "Quando usar") saem depois do laço: não ajudam a achar nada.
@@ -74,6 +81,7 @@ for (const f of files) {
   L.exercises.forEach((ex, xi) => {
     const where = `${f} › exercício ${ex.id || xi + 1}`;
     if (!ex.id) err(where, "falta id"); else if (exIds.has(ex.id)) err(where, "id de exercício repetido"); exIds.add(ex.id);
+    checkWords(where, [...(ex.items || []).flatMap(it => it.o || []), ...(ex.bank || []), ...Object.values(ex.opts || {}).flat()]);
     if (ex.type === "mc") {
       (ex.items || []).forEach((it, i) => {
         if (ex.listen && !it.say) err(where, `item ${i + 1}: exercício de áudio sem o texto falado (say)`);
@@ -108,6 +116,11 @@ for (const f of files) {
       blanks.forEach(b => { if (!keys.includes(b)) err(where, `lacuna ${b} sem resposta`); });
       keys.forEach(k => { if (!blanks.includes(k)) err(where, `resposta ${k} sem lacuna no texto`); });
       keys.forEach(k => { if (!textOk((ex.why || {})[k])) err(where, `lacuna ${k} sem explicação (why) ou falta pt/en`); });
+      // Banco geral num diálogo: ou todas as lacunas têm pista entre parênteses, ou nenhuma (nunca misturado).
+      if (ex.bank && ex.layout === "dialogue") {
+        const cued = (ex.lines || []).reduce((n, l) => n + (l[1].match(/\]\][^[(]*\([^)]*\)/g) || []).length, 0);
+        if (cued > 1 && cued < blanks.length) err(where, `${cued} de ${blanks.length} lacunas têm pista entre parênteses: dê pista a todas ou use opts por lacuna`);
+      }
       if (ex.bank && new Set(ex.bank).size !== ex.bank.length) err(where, "bank com opções repetidas");
       if (ex.opts) keys.forEach(k => {
         const o = ex.opts[k];
@@ -157,6 +170,7 @@ let PLACEMENT_V = "";
       const seen = new Set();
       b.items.forEach((it, i) => {
         if (!it.q || !it.q.includes("___")) err(where, `item ${i + 1}: falta ___ na frase`);
+        checkWords(`${where} › item ${i + 1}`, it.o || []);
         if (!Array.isArray(it.o) || it.o.length !== 4) err(where, `item ${i + 1}: precisa de 4 opções`);
         else if (new Set(it.o).size !== 4) err(where, `item ${i + 1}: opções repetidas`);
         if (!(Number.isInteger(it.a) && it.a >= 0 && it.a < 4)) err(where, `item ${i + 1}: resposta "a" fora das opções`);

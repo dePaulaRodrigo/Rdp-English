@@ -520,7 +520,7 @@ en:`
         {q:"If they don't hurry, they ___ the show.", o:["'ll miss","missed","'ll missing"], a:0, sub:"If + present, will",
          why:{pt:"Consequência futura: will + verbo base.", en:"Future result: will + base verb."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — if, when, unless, in case", type:"mc", rev:2, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — if, when, unless, in case", type:"mc", rev:3, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Presente depois de when, as soon as, until, before", en:"Present after when, as soon as, until, before"},
@@ -557,7 +557,7 @@ en:`
          why:{pt:"Hábito: presente (can't).", en:"Habit: present (can't)."}},
         {q:"If you're tired, you ___ go to bed early.", o:["should","should to","should be"], a:0, sub:"first",
          why:{pt:"Conselho: should + verbo.", en:"Advice: should + verb."}},
-        {q:"If the forecast is right, it ___ snow in Urubici tonight.", o:["may","mays","may to"], a:0, sub:"first",
+        {q:"If the forecast is right, it ___ snow in Urubici tonight.", o:["may","maybe","may to"], a:0, sub:"first",
          why:{pt:"Possibilidade: may + verbo.", en:"Possibility: may + verb."}},
         {q:"Call me ___ you need anything. I'll be home.", o:["if","unless","until"], a:0, sub:"first",
          why:{pt:"Condição simples: if.", en:"Simple condition: if."}},

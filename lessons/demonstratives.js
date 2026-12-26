@@ -510,7 +510,7 @@ en:`
         {q:"Can you see ___ boats out at sea?", o:["those","that"], a:0, sub:"Far: that or those?",
          why:{pt:"Longe, plural: those.", en:"Far, plural: those."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — demonstratives in context", type:"mc", rev:2, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — demonstratives in context", type:"mc", rev:3, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Perto ou longe?", en:"Near or far?"},
@@ -556,7 +556,7 @@ en:`
         {part:{pt:"Expressões", en:"Expressions"},
          q:"(na loja, ao ver o vestido) ___ is it! The perfect dress!", o:["This","These","Those"], a:0, sub:"expressions",
          why:{pt:"Expressão fixa: this is it.", en:"Fixed expression: this is it."}},
-        {q:"\"So the total is $45?\" — \"___ right.\"", o:["That's","This's","Those"], a:0, sub:"expressions",
+        {q:"\"So the total is $45?\" — \"___ right.\"", o:["That's","This","Those"], a:0, sub:"expressions",
          why:{pt:"That's right = isso mesmo. This is não tem contração.", en:"That's right = correct. This is has no contraction."}},
         {q:"That's ___ I'm talking about!", o:["what","that","which"], a:0, sub:"expressions",
          why:{pt:"Expressão fixa: that's what.", en:"Fixed expression: that's what."}},
@@ -603,7 +603,7 @@ en:`
         11:{pt:"A semana atual: this week.", en:"The current week: this week."},
         12:{pt:"That retoma o que foi dito.", en:"That refers to what was just said."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: At the Flea Market", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: At the Flea Market", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo. Não há pistas: decida pela distância, pelo tempo e pelas expressões. O banco tem uma forma que não existe.", en:"Complete the dialogue. There are no clues: decide by distance, time and fixed expressions. The bank has one form that does not exist."},
       scene:{pt:"Mel passeia com o avô, Arthur, por uma feira de antiguidades em Ohio. Eles procuram um presente para o aniversário da avó.", en:"Mel is walking around a flea market in Ohio with her grandfather, Arthur. They are looking for a birthday gift for her grandmother."},
       lines:[
@@ -623,7 +623,7 @@ en:`
         ["Seller","Anything else?"],
         ["Arthur","No, [[11]] all, thanks."]
       ],
-      bank:["this","that","these","those","that's","this's"],
+      bank:["this","that","these","those","that's","these are"],
       answers:{1:["that"],2:["those"],3:["that's"],4:["those"],5:["these"],6:["these"],7:["this"],8:["that"],9:["this"],10:["that"],11:["that's"]},
       sub:{1:"far / singular",2:"far / plural",3:"expressions",4:"time",5:"time",6:"near / plural",7:"near / singular",8:"referring back",9:"expressions",10:"expressions",11:"expressions"},
       why:{

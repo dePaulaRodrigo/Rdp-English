@@ -656,15 +656,15 @@ en:`
     <p class="note">Brazil is the fifth-largest country in the world, with about 8.5 million km². The largest is Russia.</p>`
   },
   exercises:[
-    { id:"mc-easy", rev:2, title:"Multiple choice — comparatives and superlatives", type:"mc",
+    { id:"mc-easy", rev:3, title:"Multiple choice — comparatives and superlatives", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {part:{pt:"Comparativo", en:"Comparative"},
-         q:"Brazil is ___ than Argentina.", o:["bigger","more big","biger"], a:0, sub:"-er",
+         q:"Brazil is ___ than Argentina.", o:["bigger","more big","biggest"], a:0, sub:"-er",
          why:{pt:"Curto, consoante-vogal-consoante: bigger.", en:"Short, consonant-vowel-consonant: bigger."}},
         {q:"Rio is ___ than Recife.", o:["more famous","famous","most famous"], a:0, sub:"more",
          why:{pt:"Adjetivo longo: more.", en:"Long adjective: more."}},
-        {q:"My English is ___ than last year.", o:["better","gooder","more good"], a:0, sub:"irregular",
+        {q:"My English is ___ than last year.", o:["better","best","more good"], a:0, sub:"irregular",
          why:{pt:"Good → better.", en:"Good → better."}},
         {q:"The traffic today is ___ than yesterday.", o:["worse","more worse","more bad"], a:0, sub:"irregular",
          why:{pt:"Bad → worse.", en:"Bad → worse."}},
@@ -702,13 +702,13 @@ en:`
         {q:"August is ___ month of the year here.", o:["the driest","the drier","the most dry"], a:0, sub:"Superlative",
          why:{pt:"Adjetivo curto: the + -est.", en:"Short adjective: the + -est."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — more ways to compare", type:"mc", rev:3, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — more ways to compare", type:"mc", rev:4, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Como se escreve", en:"Spelling"},
-         q:"Math is ___ than English for me.", o:["easier","easyer","more easy"], a:0, sub:"spelling",
+         q:"Math is ___ than English for me.", o:["easier","easiest","more easy"], a:0, sub:"spelling",
          why:{pt:"Y vira I: easier.", en:"Y becomes I: easier."}},
-        {q:"Salvador is ___ than São Paulo in the summer.", o:["hotter","hoter","more hot"], a:0, sub:"spelling",
+        {q:"Salvador is ___ than São Paulo in the summer.", o:["hotter","hottest","more hot"], a:0, sub:"spelling",
          why:{pt:"Dobra a consoante: hotter.", en:"Double the consonant: hotter."}},
         {part:{pt:"As … as e the same as", en:"As … as and the same as"},
          q:"Brasília is not as old ___ Salvador.", o:["as","than","like"], a:0, sub:"as … as",
@@ -754,7 +754,7 @@ en:`
         {q:"My new phone is ___ than my old one.", o:["better","more better","more good"], a:0, sub:"irregular",
          why:{pt:"Good → better. Nunca more com -ER.", en:"Good → better. Never more with -ER."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: The Geography Quiz", type:"gap", layout:"dialogue",
+    { id:"dialogue-medium", rev:1, title:"Dialogue: The Geography Quiz", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo com o comparativo ou o superlativo da palavra entre parênteses.", en:"Complete the dialogue with the comparative or superlative of the word in parentheses."},
       scene:{pt:"Num bar, Davi e Lu jogam um quiz de geografia contra outros times.", en:"At a bar, Davi and Lu are playing a geography quiz against other teams."},
       lines:[
@@ -769,11 +769,11 @@ en:`
         ["Host","Question five: which city is [[6]], Rome or Paris? (old)"],
         ["Lu","Rome. It's [[7]] than Paris. It was founded in 753 BC. (ancient)"],
         ["Host","Great! You're [[8]] team tonight! (good)"],
-        ["Davi","We're not as smart [[9]] you think. We just read a lot!"]
+        ["Davi","We're not as smart as you think. We just read a lot!"]
       ],
-      bank:["the biggest","longer","the driest","more populated","older","more ancient","the best","as","bigger","the oldest","than"],
-      answers:{1:["the biggest"],2:["longer"],3:["longer"],4:["the driest"],5:["more populated"],6:["older"],7:["more ancient"],8:["the best"],9:["as"]},
-      sub:{1:"superlative",2:"-er",3:"-er",4:"spelling",5:"more",6:"-er",7:"more",8:"irregular",9:"as … as"},
+      bank:["the biggest","longer","the driest","more populated","older","more ancient","the best","bigger","the oldest"],
+      answers:{1:["the biggest"],2:["longer"],3:["longer"],4:["the driest"],5:["more populated"],6:["older"],7:["more ancient"],8:["the best"]},
+      sub:{1:"superlative",2:"-er",3:"-er",4:"spelling",5:"more",6:"-er",7:"more",8:"irregular"},
       why:{
         1:{pt:"Superlativo: the biggest.", en:"Superlative: the biggest."},
         2:{pt:"Comparando dois: longer.", en:"Comparing two: longer."},
@@ -782,10 +782,9 @@ en:`
         5:{pt:"Adjetivo longo: more populated.", en:"Long adjective: more populated."},
         6:{pt:"Comparando dois: older.", en:"Comparing two: older."},
         7:{pt:"Adjetivo longo: more ancient.", en:"Long adjective: more ancient."},
-        8:{pt:"Good → the best.", en:"Good → the best."},
-        9:{pt:"Not as … as.", en:"Not as … as."}
+        8:{pt:"Good → the best.", en:"Good → the best."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Choosing a City", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: Choosing a City", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo sem pistas. O banco tem formas erradas.", en:"Complete the dialogue without cues. The bank has wrong forms."},
       scene:{pt:"Marcos recebeu duas ofertas de emprego, uma em Florianópolis e outra em Belo Horizonte. Ele conversa com a esposa, Clara.", en:"Marcos got two job offers, one in Florianópolis and one in Belo Horizonte. He talks to his wife, Clara."},
       lines:[
@@ -802,7 +801,7 @@ en:`
         ["Clara","Hmm. It's not an easy choice. It's [[10]] decision of our lives!"],
         ["Marcos","Let's make a list. The more we think, the clearer it gets."]
       ],
-      bank:["better","higher","more","colder","warmer","the best","worse","bigger","worst","the most important","most important","more good","gooder","the more important"],
+      bank:["better","higher","more","colder","warmer","the best","worse","bigger","worst","the most important","most important","more good","more better","the more important"],
       answers:{1:["better"],2:["higher"],3:["more"],4:["colder"],5:["warmer"],6:["the best"],7:["worse"],8:["worse"],9:["worse"],10:["the most important"]},
       sub:{1:"irregular",2:"-er",3:"more",4:"-er",5:"-er",6:"irregular",7:"irregular",8:"-er and -er",9:"-er and -er",10:"superlative"},
       why:{

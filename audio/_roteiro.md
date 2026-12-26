@@ -86,7 +86,7 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-medium-8.mp3 | Tiago | I usually run twice a week. (usual) |  |
 | dialogue-medium-9.mp3 | Paula | Good. You're improving quickly. (quick) |  |
 | dialogue-medium-10.mp3 | Tiago | I want to run a half marathon next year. |  |
-| dialogue-medium-11.mp3 | Paula | You can do it easily. Just train regularly. (easy / regular) |  |
+| dialogue-medium-11.mp3 | Paula | You can do it easily (easy). Just train regularly (regular). |  |
 
 ## adverbs › dialogue-hard  (0/12)
 
@@ -309,7 +309,7 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-medium-1.mp3 | Sofia | So, is everything ready for the wedding? |  |
 | dialogue-medium-2.mp3 | Daniela | Almost! I had my dress fitted last week. (fit) |  |
 | dialogue-medium-3.mp3 | Sofia | And your hair? |  |
-| dialogue-medium-4.mp3 | Daniela | I'm going to get it done on the morning of the wedding. |  |
+| dialogue-medium-4.mp3 | Daniela | I'm going to get it done on the morning of the wedding. (do) |  |
 | dialogue-medium-5.mp3 | Sofia | And the nails? |  |
 | dialogue-medium-6.mp3 | Daniela | I'll have them done the day before. (do) |  |
 | dialogue-medium-7.mp3 | Sofia | What about the cake? |  |
@@ -317,7 +317,7 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-medium-9.mp3 | Sofia | And the invitations? |  |
 | dialogue-medium-10.mp3 | Daniela | We had them printed in June. (print) |  |
 | dialogue-medium-11.mp3 | Sofia | Wow, you're organized! Is Pedro ready? |  |
-| dialogue-medium-12.mp3 | Daniela | He needs to have his suit dry-cleaned. And get a haircut! |  |
+| dialogue-medium-12.mp3 | Daniela | He needs to have his suit cleaned. (clean) And get a haircut! |  |
 | dialogue-medium-13.mp3 | Sofia | Ha! I'll get him to do it this week. (do) |  |
 
 ## causative › dialogue-hard  (0/13)
@@ -1667,16 +1667,16 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | --- | --- | --- | --- |
 | dialogue-medium-1.mp3 | Bia | How was your trip to Salvador? |  |
 | dialogue-medium-2.mp3 | Rui | Amazing! We stayed (stay) there for a week. |  |
-| dialogue-medium-3.mp3 | Bia | What did you do? |  |
-| dialogue-medium-4.mp3 | Rui | We visited (visit) the Pelourinho and took (take) a boat to Morro de São Paulo. |  |
-| dialogue-medium-5.mp3 | Bia | did you try acarajé? |  |
+| dialogue-medium-3.mp3 | Bia | What did you do (do)? |  |
+| dialogue-medium-4.mp3 | Rui | We visited the Pelourinho and took (take) a boat to Morro de São Paulo. |  |
+| dialogue-medium-5.mp3 | Bia | Did you try (try) acarajé? |  |
 | dialogue-medium-6.mp3 | Rui | Yes! I ate (eat) it almost every day. |  |
 | dialogue-medium-7.mp3 | Bia | Ha! And the weather? |  |
-| dialogue-medium-8.mp3 | Rui | It rained (rain) only once. |  |
-| dialogue-medium-9.mp3 | Bia | did you buy any souvenirs? |  |
+| dialogue-medium-8.mp3 | Rui | Perfect. It didn't rain (rain) at all. |  |
+| dialogue-medium-9.mp3 | Bia | Did you buy (buy) any souvenirs? |  |
 | dialogue-medium-10.mp3 | Rui | I bought (buy) a berimbau for my son. He loved (love) it. |  |
-| dialogue-medium-11.mp3 | Bia | And how much did the hotel cost? |  |
-| dialogue-medium-12.mp3 | Rui | Not much. We paid (pay) about four hundred reais a night. |  |
+| dialogue-medium-11.mp3 | Bia | And was the hotel expensive? |  |
+| dialogue-medium-12.mp3 | Rui | Not really. We paid (pay) about four hundred reais a night. |  |
 
 ## past-simple › dialogue-hard  (0/14)
 
@@ -1809,19 +1809,19 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 
 | Arquivo | Voz | Texto | Feito |
 | --- | --- | --- | --- |
-| dialogue-medium-1.mp3 | Mom | Hi, honey! What are you doing? |  |
+| dialogue-medium-1.mp3 | Mom | Hi, honey! What are you doing (do)? |  |
 | dialogue-medium-2.mp3 | Lia | I'm sitting (sit) on the bus. I'm coming (come) home. |  |
 | dialogue-medium-3.mp3 | Mom | Great. Your dad is making (make) lasagna. |  |
 | dialogue-medium-4.mp3 | Lia | Yum! Is Pedro home? |  |
-| dialogue-medium-5.mp3 | Mom | Yes, he's in his room. He is studying (study) for his exam. |  |
-| dialogue-medium-6.mp3 | Lia | is he really studying, or is he playing video games? |  |
-| dialogue-medium-7.mp3 | Mom | Ha! I think he's playing (play) video games. |  |
-| dialogue-medium-8.mp3 | Lia | Typical. Hey, is it raining there? It's raining a lot here. |  |
-| dialogue-medium-9.mp3 | Mom | No, it isn't. But it's getting cold. |  |
+| dialogue-medium-5.mp3 | Mom | Yes, he's in his room. He says he's studying (study) for his exam. |  |
+| dialogue-medium-6.mp3 | Lia | Really? Are you sure? |  |
+| dialogue-medium-7.mp3 | Mom | Ha! No. I think he's playing (play) video games. |  |
+| dialogue-medium-8.mp3 | Lia | Typical. Hey, is it raining (rain) there? The weather is terrible here. |  |
+| dialogue-medium-9.mp3 | Mom | No, it isn't. But it's getting (get) cold. |  |
 | dialogue-medium-10.mp3 | Lia | OK. Oh, the bus is stopping (stop). I think there's an accident. |  |
 | dialogue-medium-11.mp3 | Mom | Oh no. Are you OK? |  |
-| dialogue-medium-12.mp3 | Lia | Yes, I'm fine. Everybody's getting off. People are walking (walk) to the next stop. |  |
-| dialogue-medium-13.mp3 | Mom | Be careful! We are waiting (wait) for you. |  |
+| dialogue-medium-12.mp3 | Lia | Yes, I'm fine. People are walking (walk) to the next stop. |  |
+| dialogue-medium-13.mp3 | Mom | Be careful! We're waiting (wait) for you. |  |
 
 ## present-continuous › dialogue-hard  (0/15)
 
@@ -1850,7 +1850,7 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-medium-1.mp3 | Mila | Hey, Theo! What have you been doing (do) lately? |  |
 | dialogue-medium-2.mp3 | Theo | I've been learning (learn) to play the piano. |  |
 | dialogue-medium-3.mp3 | Mila | Really? How long have you been taking (take) lessons? |  |
-| dialogue-medium-4.mp3 | Theo | since March. And you? |  |
+| dialogue-medium-4.mp3 | Theo | Since March. And you? |  |
 | dialogue-medium-5.mp3 | Mila | I've been writing (write) a novel! |  |
 | dialogue-medium-6.mp3 | Theo | Wow! How many chapters have you written (write)? |  |
 | dialogue-medium-7.mp3 | Mila | Twelve. I've been working (work) on it for two years. |  |
@@ -1887,11 +1887,11 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-medium-3.mp3 | Pedro | Lucky you! I've never left (leave) South America. |  |
 | dialogue-medium-4.mp3 | Lin | Really? But have you traveled (travel) around Brazil? |  |
 | dialogue-medium-5.mp3 | Pedro | Yes! I've seen (see) the Amazon and the Pantanal. |  |
-| dialogue-medium-6.mp3 | Lin | Wow. What's the most amazing place you've ever visited (ever / visit)? |  |
+| dialogue-medium-6.mp3 | Lin | Wow. What's the most amazing place you've ever found (find)? |  |
 | dialogue-medium-7.mp3 | Pedro | Lençóis Maranhenses. Have you heard (hear) of it? |  |
 | dialogue-medium-8.mp3 | Lin | No, I haven't. What is it? |  |
 | dialogue-medium-9.mp3 | Pedro | Sand dunes with blue lagoons. I've taken (take) hundreds of photos there. |  |
-| dialogue-medium-10.mp3 | Lin | I've just added (just / add) it to my bucket list! |  |
+| dialogue-medium-10.mp3 | Lin | I've just added (add) it to my bucket list! |  |
 
 ## present-perfect › dialogue-hard  (0/14)
 
@@ -1916,17 +1916,17 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 
 | Arquivo | Voz | Texto | Feito |
 | --- | --- | --- | --- |
-| dialogue-medium-1.mp3 | Ana | How do you get to work, Pedro? |  |
+| dialogue-medium-1.mp3 | Ana | How do you get (get) to work, Pedro? |  |
 | dialogue-medium-2.mp3 | Pedro | I take (take) the subway. It takes (take) about forty minutes. |  |
 | dialogue-medium-3.mp3 | Ana | Forty minutes! My husband drives (drive) me, so it's faster. |  |
-| dialogue-medium-4.mp3 | Pedro | Lucky you! does your husband work near here? |  |
-| dialogue-medium-5.mp3 | Ana | Yes, his office is (be) two blocks away. |  |
+| dialogue-medium-4.mp3 | Pedro | Lucky you! Does he work (work) near here? |  |
+| dialogue-medium-5.mp3 | Ana | Yes, his office is two blocks away. |  |
 | dialogue-medium-6.mp3 | Pedro | And what time do you leave home? |  |
-| dialogue-medium-7.mp3 | Ana | We leave (leave) at seven-thirty. He doesn't like (not like) traffic. |  |
-| dialogue-medium-8.mp3 | Pedro | Me neither. On the subway, I usually read (usually / read). |  |
-| dialogue-medium-9.mp3 | Ana | What do you read? |  |
+| dialogue-medium-7.mp3 | Ana | At seven-thirty. He doesn't like (like) traffic. |  |
+| dialogue-medium-8.mp3 | Pedro | Me neither. On the subway, I usually read (read). |  |
+| dialogue-medium-9.mp3 | Ana | That's a good idea. What kind of books? |  |
 | dialogue-medium-10.mp3 | Pedro | History books, mostly. My daughter studies (study) history at university. |  |
-| dialogue-medium-11.mp3 | Ana | Nice! does she live with you? |  |
+| dialogue-medium-11.mp3 | Ana | Nice! Does she live (live) with you? |  |
 | dialogue-medium-12.mp3 | Pedro | No, she doesn't. She has (have) her own apartment. |  |
 
 ## present-simple › dialogue-hard  (0/14)
@@ -2420,7 +2420,7 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | dialogue-medium-1.mp3 | Duda | I study for hours, but I forget everything! |  |
 | dialogue-medium-2.mp3 | Gui | Do you review? The more often you review, the less you forget. (often) |  |
 | dialogue-medium-3.mp3 | Duda | Not really. I just read and read. |  |
-| dialogue-medium-4.mp3 | Gui | Try practice tests. The more tests you take, the better you get. (many / good) |  |
+| dialogue-medium-4.mp3 | Gui | Try practice tests. The more (many) tests you take, the better (good) you get. |  |
 | dialogue-medium-5.mp3 | Duda | OK. And my phone? I check it all the time. |  |
 | dialogue-medium-6.mp3 | Gui | Put it in another room. The fewer distractions, the better. (few) |  |
 | dialogue-medium-7.mp3 | Duda | What about sleep? I sleep five hours. |  |
@@ -2589,7 +2589,7 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 
 | Arquivo | Voz | Texto | Feito |
 | --- | --- | --- | --- |
-| dialogue-medium-1.mp3 | Lucas | Grandma, what did you use to do for fun when you were a kid? |  |
+| dialogue-medium-1.mp3 | Lucas | Grandma, what did you use to do (do) for fun when you were a kid? |  |
 | dialogue-medium-2.mp3 | Grandma | We used to play (play) in the street all afternoon. |  |
 | dialogue-medium-3.mp3 | Lucas | In the street? With all the cars? |  |
 | dialogue-medium-4.mp3 | Grandma | There didn't use to be (not be) many cars back then. |  |
@@ -2607,7 +2607,7 @@ Salve cada áudio em `audio/<lição>/<arquivo>` (mp3) e rode `node tools/build.
 | Arquivo | Voz | Texto | Feito |
 | --- | --- | --- | --- |
 | dialogue-hard-1.mp3 | Carlos | I can't believe it! You used to sit next to me in history class! |  |
-| dialogue-hard-2.mp3 | Paula | And you used to copy my homework every Monday! |  |
+| dialogue-hard-2.mp3 | Paula | And you would copy my homework every Monday! |  |
 | dialogue-hard-3.mp3 | Carlos | Guilty! Do you still play volleyball? |  |
 | dialogue-hard-4.mp3 | Paula | Not anymore. I hurt my knee. |  |
 | dialogue-hard-5.mp3 | Carlos | Sorry to hear that. These days, I usually go running every morning. |  |

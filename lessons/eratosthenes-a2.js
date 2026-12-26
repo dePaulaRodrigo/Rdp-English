@@ -213,7 +213,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"numbers-measurements",
+      id:"numbers-measurements", rev:2,
       title:"Numbers and Measurements",
       type:"gap",
       layout:"text",
@@ -229,9 +229,9 @@ Do not change my ideas. My text:
         "Eratosthenes lived more than 2,200 years [[5]]."
       ],
       opts:{
-        "1":["degrees","degree","degreeses"],
+        "1":["degrees","degree","degree's"],
         "2":["5,000","5.000","5'000"],
-        "3":["fiftieth","fifty","fiftith"],
+        "3":["fiftieth","fifty","fifteen"],
         "4":["kilometers","kilometer","kilometres of"],
         "5":["ago","before","past"]
       },

@@ -471,8 +471,8 @@ en:`
         {q:"\"Quando eu era criança, jogava bola todo dia.\" → When I was a kid, I ___ soccer every day.", o:["used to play","was playing","were playing"], a:0, sub:"form",
          why:{pt:"Hábito do passado: used to (ou o Past Simple), não o Continuous.", en:"A past habit: used to (or the Past Simple), not the Continuous."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Why Were You Late?", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Quando houver um verbo entre parênteses, escolha entre o Past Continuous e o Past Simple. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue. When there is a verb in parentheses, choose between the Past Continuous and the Past Simple. Tap a blank and choose an option."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Why Were You Late?", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo com o verbo entre parênteses, no Past Continuous ou no Past Simple. Toque em uma lacuna e escolha uma opção.", en:"Complete the dialogue with the verb in parentheses, in the Past Continuous or the Past Simple. Tap a blank and choose an option."},
       scene:{pt:"Tiago chega ao escritório uma hora atrasado. A chefe, Sandra, quer saber o que aconteceu.", en:"Tiago arrives at the office an hour late. His boss, Sandra, wants to know what happened."},
       lines:[
         ["Sandra","You're late, Tiago. What happened?"],
@@ -485,31 +485,29 @@ en:`
         ["Tiago","A woman [[4]] (stand) next to me, and she picked it up."],
         ["Sandra","Lucky!"],
         ["Tiago","Then the train stopped. The driver said some workers [[5]] (fix) the tracks."],
-        ["Sandra","What [[6]] you doing while you waited?"],
-        ["Tiago","I [[7]] (answer) your emails, actually!"],
+        ["Sandra","What were you doing while you waited?"],
+        ["Tiago","I [[6]] (answer) your emails, actually!"],
         ["Sandra","Ha! And then?"],
-        ["Tiago","When I [[8]] (arrive) at our building, the elevator was out of order. So I [[9]] (walk) up ten floors."],
-        ["Sandra","Unbelievable. I called you at seven. What [[10]] you doing?"],
-        ["Tiago","I [[11]] (take) a shower!"]
+        ["Tiago","When I [[7]] (arrive) at our building, the elevator was out of order. So I [[8]] (walk) up ten floors."],
+        ["Sandra","Unbelievable. I called you at seven. What were you doing?"],
+        ["Tiago","I [[9]] (take) a shower!"]
       ],
-      bank:["was waiting","waited","was running","ran","was getting","got","was standing","stood","were fixing","was fixing","were","was","was answering","answered","arrived","was arriving","walked","was walking","was taking","took"],
-      answers:{1:["was waiting"],2:["was running"],3:["was getting"],4:["was standing"],5:["were fixing"],6:["were"],7:["was answering"],8:["arrived"],9:["walked"],10:["were"],11:["was taking"]},
-      sub:{1:"interrupted action",2:"when / while",3:"when / while",4:"background",5:"form",6:"questions",7:"simultaneous",8:"interrupted action",9:"sequence",10:"questions",11:"moment in the past"},
+      bank:["was waiting","was running","was getting","was standing","were fixing","was answering","arrived","walked","was taking","waited","got","was fixing","was arriving","was walking","took"],
+      answers:{1:["was waiting"],2:["was running"],3:["was getting"],4:["was standing"],5:["were fixing"],6:["was answering"],7:["arrived"],8:["walked"],9:["was taking"]},
+      sub:{1:"interrupted action",2:"when / while",3:"when / while",4:"background",5:"form",6:"simultaneous",7:"interrupted action",8:"sequence",9:"moment in the past"},
       why:{
         1:{pt:"Ação em andamento, interrompida pela chuva.", en:"Action in progress, interrupted by the rain."},
         2:{pt:"While + ação longa.", en:"While + long action."},
         3:{pt:"While + ação longa.", en:"While + long action."},
         4:{pt:"Cenário: o que estava acontecendo.", en:"Background: what was happening."},
         5:{pt:"Workers: were + -ING.", en:"Workers: were + -ING."},
-        6:{pt:"WH + were + you + -ING.", en:"WH + were + you + -ING."},
-        7:{pt:"Ação longa ao mesmo tempo que a espera.", en:"A long action at the same time as the wait."},
-        8:{pt:"Ação curta: Past Simple.", en:"Short action: Past Simple."},
-        9:{pt:"Ação em sequência: Past Simple.", en:"Action in sequence: Past Simple."},
-        10:{pt:"WH + were + you + -ING.", en:"WH + were + you + -ING."},
-        11:{pt:"Ação em andamento num momento do passado.", en:"Action in progress at a past moment."}
+        6:{pt:"Ação longa ao mesmo tempo que a espera.", en:"A long action at the same time as the wait."},
+        7:{pt:"Ação curta: Past Simple.", en:"Short action: Past Simple."},
+        8:{pt:"Ação em sequência: Past Simple.", en:"Action in sequence: Past Simple."},
+        9:{pt:"Ação em andamento num momento do passado.", en:"Action in progress at a past moment."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: How We Met", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete a história. Decida entre o Past Simple e o Past Continuous, e entre when e while. O banco tem opções a mais.", en:"Complete the story. Choose between the Past Simple and the Past Continuous, and between when and while. The bank has extra options."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: How We Met", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Ana pergunta à amiga Rita como ela conheceu o marido, Paulo.", en:"Ana asks her friend Rita how she met her husband, Paulo."},
       lines:[
         ["Ana","How did you and Paulo meet?"],
@@ -527,7 +525,19 @@ en:`
         ["Rita","We [[10]] for an hour while we [[11]] for the lights to come back."],
         ["Ana","And the rest is history!"]
       ],
-      bank:["was studying","studied","was snowing","snowed","while","when","during","was trying","tried","was sitting","sat","did","were","wasn't looking","didn't look","was cleaning","cleaned","talked","were waiting","waited"],
+      opts:{
+        1:["was studying","were studying","study"],
+        2:["was snowing","were snowing","snows"],
+        3:["while","during","until"],
+        4:["was trying","were trying","is trying"],
+        5:["when","while","during"],
+        6:["was sitting","were sitting","sits"],
+        7:["did","were","was"],
+        8:["wasn't looking","weren't looking","didn't looking"],
+        9:["was cleaning","cleaned","were cleaning"],
+        10:["talked","talk","was talking"],
+        11:["were waiting","was waiting","waiting"]
+      },
       answers:{1:["was studying"],2:["was snowing"],3:["while"],4:["was trying"],5:["when"],6:["was sitting"],7:["did"],8:["wasn't looking"],9:["was cleaning"],10:["talked"],11:["were waiting"]},
       sub:{1:"background",2:"background",3:"when / while",4:"background",5:"when / while",6:"interrupted action",7:"questions",8:"form",9:"interrupted action",10:"sequence",11:"when / while"},
       why:{

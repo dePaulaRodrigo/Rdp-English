@@ -50,6 +50,9 @@ Quatro exercícios, ids fixos: `mc-easy`, `mc-hard`, `dialogue-medium`, `dialogu
     (phrasal verbs, preposições, There Be vs. Have). Quando as opções de cada lacuna são variações da mesma forma
     (Capital Letters: China / china; Possessive 's: sister's / sisters' / of my sister), use `opts` por lacuna:
     o banco geral, nesses casos, fica trabalhoso e não ensina mais.
+    **Pistas (regra do Rodrigo, 26/12/2026):** um diálogo nunca mistura lacunas com e sem pista. Ou todas têm o verbo entre parênteses
+    (e aí o banco geral serve), ou nenhuma tem, e cada lacuna traz suas próprias `opts` (3 opções). Nos tempos verbais: `dialogue-medium` = verbo entre
+    parênteses, com o auxiliar já escrito na frase; `dialogue-hard` = `opts` por lacuna, testando também os auxiliares. O build recusa a mistura.
   - `bank` (opcional): lista fixa de opções, permite incluir distratores. Sem ela, o banco são as respostas principais.
   - `sub` (opcional): `{1:"subponto"}`
   - `caseSensitive:true` (opcional): maiúsculas e minúsculas contam na correção (ex.: lição de Capital Letters).
@@ -75,6 +78,10 @@ O objetivo é o aluno transmitir a mensagem do jeito certo, e na língua quase s
 - Banco de opções: uma resposta por lacuna basta, desde que o banco não traga outra opção que também sirva.
 - Na múltipla escolha, ao contrário, só uma opção pode servir: os distratores precisam estar errados para quem domina a língua.
 - O `why` explica a regra; quando houver mais de uma forma, pode citá-las (ex.: "find out, check").
+
+## Só palavras que existem (regra do Rodrigo, 26/12/2026)
+Toda palavra das opções, em todo o site, precisa existir: nada de "staied", "goed" ou "fivety". O distrator é uma palavra real no lugar errado
+(stays, went, fiftieth). O build compara as opções com `tools/palavras.txt`; uma palavra nova só entra na lista depois de conferida.
 
 ## Estilo das explicações (why)
 Só a regra, curta. Não repetir a resposta certa (ela já aparece na correção) e não comentar as opções erradas.

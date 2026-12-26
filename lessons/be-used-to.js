@@ -352,8 +352,8 @@ en:`
         {q:"Wood ___ to build most houses in the US.", o:["is used","is used to","used"], a:0, sub:"passive use",
          why:{pt:"Uma coisa \"é usada para\": passiva + to + forma base.", en:"A thing \"is used to do\": passive + to + base form."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Life in Toronto", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue. Tap a blank and choose an option."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Life in Toronto", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Bia se mudou de Fortaleza para Toronto há seis meses. Ela conversa por vídeo com o primo Davi.", en:"Bia moved from Fortaleza to Toronto six months ago. She is on a video call with her cousin Davi."},
       lines:[
         ["Davi","So, how's life in Toronto?"],
@@ -373,7 +373,18 @@ en:`
         ["Davi","And your mom? Is she used to [[9]] video calls?"],
         ["Bia","She's [[10]] used to them. She calls me every day!"]
       ],
-      bank:["getting","get","got","gotten","used to","use to","was","am","speaking","speak","it","to it","making","make"],
+      opts:{
+        1:["getting","get","got"],
+        2:["used to","use to","am used to"],
+        3:["was","did","used"],
+        4:["gotten","get","getting"],
+        5:["speaking","speak","spoke"],
+        6:["it","to it","its"],
+        7:["get","getting","got"],
+        8:["used to","use to","was used to"],
+        9:["making","make","made"],
+        10:["getting","get","gets"]
+      },
       answers:{1:["getting"],2:["used to"],3:["was"],4:["gotten"],5:["speaking"],6:["it"],7:["get"],8:["used to"],9:["making"],10:["getting"]},
       sub:{1:"get used to",2:"used to vs be used to",3:"be used to",4:"get used to",5:"-ing after to",6:"be used to",7:"get used to",8:"used to vs be used to",9:"-ing after to",10:"get used to"},
       why:{
@@ -388,8 +399,8 @@ en:`
         9:{pt:"Depois de be used to, verbo com -ING.", en:"After be used to, verb + -ING."},
         10:{pt:"Processo em andamento: getting used to.", en:"A process in progress: getting used to."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Welcome to Austin", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Atenção à diferença entre used to, be used to, get used to e a passiva de use. O banco tem opções a mais.", en:"Complete the dialogue. Watch the difference between used to, be used to, get used to and the passive of use. The bank has extra options."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: Welcome to Austin", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Numa oficina para recém-chegados em Austin, no Texas, o Sr. Hart conversa com Rafael, brasileiro, e Nadia, marroquina.", en:"At a workshop for newcomers in Austin, Texas, Mr. Hart talks to Rafael, from Brazil, and Nadia, from Morocco."},
       lines:[
         ["Mr. Hart","Welcome! Moving to a new country isn't easy. You'll need time to [[1]] used to everything."],
@@ -405,7 +416,19 @@ en:`
         ["Rafael","I [[11]] be very shy about speaking English, but now I talk to everyone."],
         ["Mr. Hart","That's the spirit!"]
       ],
-      bank:["get","got","getting","be","use","used to","is used to","are used to","usually","having","have","was used to","used"],
+      opts:{
+        1:["get","got","getting"],
+        2:["use","used to","using"],
+        3:["used to","use to","used"],
+        4:["get","got","getting"],
+        5:["usually","are used to","use to"],
+        6:["having","have","had"],
+        7:["was used to","used to","use to"],
+        8:["is used to","uses to","is using to"],
+        9:["getting","get","gets"],
+        10:["be","being","been"],
+        11:["used to","was used to","use to"]
+      },
       answers:{1:["get"],2:["use"],3:["used to"],4:["get","be"],5:["usually"],6:["having"],7:["was used to"],8:["is used to"],9:["getting"],10:["be","get"],11:["used to"]},
       sub:{1:"get used to",2:"used to vs be used to",3:"be used to",4:"get used to",5:"used to vs be used to",6:"-ing after to",7:"be used to",8:"passive use",9:"get used to",10:"be used to",11:"used to vs be used to"},
       why:{

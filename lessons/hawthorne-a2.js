@@ -208,7 +208,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives-adverbs",
+      id:"comparatives-adverbs", rev:2,
       title:"Faster, Harder, Better",
       type:"gap",
       layout:"text",
@@ -222,9 +222,9 @@ Do not change my ideas. My text:
       ],
       opts:{
         "1":["more","much","most"],
-        "2":["faster","more fast","fastly"],
+        "2":["faster","more fast","fastest"],
         "3":["darker","more dark","darkest"],
-        "4":["better","gooder","more well"],
+        "4":["better","best","more well"],
         "5":["better","best","more good"]
       },
       answers:{

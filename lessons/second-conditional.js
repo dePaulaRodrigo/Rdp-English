@@ -574,7 +574,7 @@ en:`
         {q:"If we took a taxi, we ___ on time.", o:["would arrive","will arrive","arrived"], a:0, sub:"The result: would + base verb",
          why:{pt:"Would + verbo base.", en:"Would + base verb."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — first or second?", type:"mc", rev:2, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — first or second?", type:"mc", rev:3, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Could e might", en:"Could and might"},
@@ -584,7 +584,7 @@ en:`
          why:{pt:"Condição com poder: could.", en:"Condition with ability: could."}},
         {q:"If I had more money, I ___ travel more. (poderia)", o:["could","can","would can"], a:0, sub:"could / might",
          why:{pt:"Poderia: could.", en:"Possibility/ability: could."}},
-        {q:"If he trained harder, he ___ win the race. (talvez)", o:["might","mights","will might"], a:0, sub:"could / might",
+        {q:"If he trained harder, he ___ win the race. (talvez)", o:["might","maybe","will might"], a:0, sub:"could / might",
          why:{pt:"Talvez: might.", en:"Perhaps: might."}},
         {q:"Suppose you ___ speak any language. Which would you choose?", o:["could","can","will"], a:0, sub:"what if",
          why:{pt:"Suppose + passado (could).", en:"Suppose + past (could)."}},

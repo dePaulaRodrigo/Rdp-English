@@ -204,7 +204,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple", rev:1,
+      id:"past-simple", rev:2,
       title:"Telling the Story: Past Simple",
       type:"gap",
       layout:"text",
@@ -224,7 +224,7 @@ Do not change my ideas. My text:
         "2":["bought","buying","buy"],
         "3":["didn't","don't","weren't"],
         "4":["came","coming","come"],
-        "5":["received","receive","receving"]
+        "5":["received","receive","receives"]
       },
       answers:{
         "1":["created"],

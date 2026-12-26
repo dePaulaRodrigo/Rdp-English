@@ -209,7 +209,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-irregular", rev:1,
+      id:"past-irregular", rev:2,
       title:"Who Won?",
       type:"gap",
       layout:"text",
@@ -227,7 +227,7 @@ Do not change my ideas. My text:
       opts:{
         "1":["beat","beating","beaten"],
         "2":["won","winning","win"],
-        "3":["watched","watch","watcht"],
+        "3":["watched","watch","watches"],
         "4":["thought","thinking","thinks"],
         "5":["understood","understanding","understand"]
       },

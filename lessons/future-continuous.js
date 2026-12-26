@@ -334,7 +334,7 @@ en:`
     <p class="note">To get someone at the airport is to <i>pick them up</i>; <i>search</i> means look for.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — future continuous", type:"mc", rev:1,
+    { id:"mc-easy", title:"Multiple choice — future continuous", type:"mc", rev:2,
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {part:{pt:"Will be + -ing", en:"Will be + -ing"},
@@ -361,7 +361,7 @@ en:`
         {part:{pt:"Negativas e perguntas", en:"Negatives and questions"},
          q:"___ you be using the car tonight?", o:["Will","Are","Do"], a:0, sub:"polite questions",
          why:{pt:"Pergunta: will + sujeito + be + -ING.", en:"Question: will + subject + be + -ING."}},
-        {q:"I ___ be working on Sunday.", o:["won't","don't","willn't"], a:0, sub:"negative",
+        {q:"I ___ be working on Sunday.", o:["won't","don't","am not"], a:0, sub:"negative",
          why:{pt:"Negativa: won't be + -ING.", en:"Negative: won't be + -ING."}},
         {q:"Will you be ___ us for dinner tonight?", o:["joining","join","joined"], a:0, sub:"polite questions",
          why:{pt:"Will you be + -ING.", en:"Will you be + -ING."}},
@@ -450,8 +450,8 @@ en:`
         8:{pt:"By the time: will have + particípio.", en:"By the time: will have + past participle."},
         9:{pt:"Ação simples, agora: will + forma base.", en:"A simple action, now: will + base form."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The Late Arrival", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Decida entre o Future Continuous, o Future Perfect, o Future Simple e o Present Simple. O banco tem opções a mais.", en:"Complete the dialogue. Choose between the Future Continuous, the Future Perfect, the Future Simple and the Present Simple. The bank has extra options."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: The Late Arrival", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"A recepcionista de um hotel em Gramado liga para o Sr. Santos para confirmar a reserva.", en:"A receptionist at a hotel in Gramado calls Mr. Santos to confirm his reservation."},
       lines:[
         ["Receptionist","Good morning, Mr. Santos. I'm calling about your reservation. What time [[1]] arriving on Friday?"],
@@ -466,7 +466,19 @@ en:`
         ["Mr. Santos","One more thing: on Sunday, we [[10]] the hotel late. Is that OK?"],
         ["Receptionist","Of course. I [[11]] a note on your reservation."]
       ],
-      bank:["will you be","are you","lands","will be landing","will be","be serving","serve","will","do","will book","will be booking","will have been","will be leaving","will put","will be putting"],
+      opts:{
+        1:["will you be","will you","do you"],
+        2:["lands","land","landing"],
+        3:["will be","will","is being"],
+        4:["be serving","serving","been serving"],
+        5:["will","are","do"],
+        6:["will be","will","be"],
+        7:["will book","will booking","booked"],
+        8:["will have been","have been","are being"],
+        9:["will be","will","be"],
+        10:["will be leaving","will leaving","be leaving"],
+        11:["will put","will putting","am put"]
+      },
       answers:{1:["will you be"],2:["lands"],3:["will be"],4:["be serving"],5:["will"],6:["will be"],7:["will book"],8:["will have been"],9:["will be"],10:["will be leaving"],11:["will put"]},
       sub:{1:"polite questions",2:"timetables",3:"form",4:"polite questions",5:"polite questions",6:"form",7:"gerundismo",8:"future perfect",9:"form",10:"form",11:"gerundismo"},
       why:{

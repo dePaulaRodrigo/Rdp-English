@@ -574,11 +574,11 @@ en:`
         {q:"\"Used to\" is pronounced ___.", o:["/ˈjuːstə/","/ˈjuːzd tuː/","/ˈuːzɛd tu/"], a:0, sub:"pronunciation",
          why:{pt:"Com S, não Z, e o TO fraco.", en:"With S, not Z, and a weak TO."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Grandma's Childhood", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Quando houver um verbo entre parênteses, escolha a forma com used to ou use to. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue. When there is a verb in parentheses, choose the form with used to or use to. Tap a blank and choose an option."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Grandma's Childhood", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo com as palavras entre parênteses. Use a forma com used to ou use to ou, para um hábito de hoje, usually. Toque em uma lacuna e escolha uma opção.", en:"Complete the dialogue with the words in parentheses. Use the form with used to or use to or, for a habit today, usually. Tap a blank and choose an option."},
       scene:{pt:"Lucas, de onze anos, pergunta à avó como era a infância dela no interior de Pernambuco.", en:"Lucas, eleven, asks his grandmother what her childhood was like in the countryside of Pernambuco."},
       lines:[
-        ["Lucas","Grandma, what did you [[1]] do for fun when you were a kid?"],
+        ["Lucas","Grandma, what did you [[1]] (do) for fun when you were a kid?"],
         ["Grandma","We [[2]] (play) in the street all afternoon."],
         ["Lucas","In the street? With all the cars?"],
         ["Grandma","There [[3]] (not be) many cars back then."],
@@ -591,8 +591,8 @@ en:`
         ["Lucas","Really? She tells me to do it every day!"],
         ["Grandma","People change. She [[10]] (be) a bit lazy, but now she works very hard."]
       ],
-      bank:["use to","used to","used to play","use to play","didn't use to be","didn't used to be","use to have","used to have","used to listen","use to listen","use to walk","used to walk","didn't use to like","didn't used to like","usually do","use to do","never used to do","never use to do","used to be","use to be"],
-      answers:{1:["use to"],2:["used to play"],3:["didn't use to be"],4:["use to have"],5:["used to listen"],6:["use to walk"],7:["didn't use to like"],8:["usually do"],9:["never used to do"],10:["used to be"]},
+      bank:["use to do","used to play","didn't use to be","use to have","used to listen","use to walk","didn't use to like","usually do","never used to do","used to be","used to do","use to play","didn't used to be","used to have","used to walk","use to be"],
+      answers:{1:["use to do"],2:["used to play"],3:["didn't use to be"],4:["use to have"],5:["used to listen"],6:["use to walk"],7:["didn't use to like"],8:["usually do"],9:["never used to do"],10:["used to be"]},
       sub:{1:"questions",2:"form",3:"there used to be",4:"questions",5:"form",6:"questions",7:"negative",8:"usually",9:"form",10:"form"},
       why:{
         1:{pt:"Com did, used perde o D.", en:"With did, used loses the D."},
@@ -606,8 +606,8 @@ en:`
         9:{pt:"Never não usa did: never used to.", en:"Never takes no did: never used to."},
         10:{pt:"Estado que mudou: used to be.", en:"A state that changed: used to be."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The School Reunion", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Decida entre used to, would, usually, anymore e no longer. Em alguns casos, mais de uma resposta é aceita.", en:"Complete the dialogue. Choose between used to, would, usually, anymore and no longer. Sometimes more than one answer is accepted."},
+    { id:"dialogue-hard", rev:2, title:"Dialogue: The School Reunion", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Carlos e Paula se reencontram numa festa de vinte anos de formatura do ensino médio, em Belo Horizonte.", en:"Carlos and Paula meet again at their twenty-year high school reunion in Belo Horizonte."},
       lines:[
         ["Carlos","I can't believe it! You [[1]] sit next to me in history class!"],
@@ -623,8 +623,19 @@ en:`
         ["Carlos","Wow. And where [[10]] live back then? Near the park?"],
         ["Paula","Yes, on Rua das Flores. My parents still live there."]
       ],
-      bank:["used to","use to","would","usually","anymore","no longer","already","did you use to","did you used to","were you used to"],
-      answers:{1:["used to"],2:["used to","would"],3:["anymore"],4:["usually"],5:["used to"],6:["used to"],7:["would","used to"],8:["used to"],9:["no longer"],10:["did you use to"]},
+      opts:{
+        1:["used to","use to","am used to"],
+        2:["would","will","use to"],
+        3:["anymore","no longer","already"],
+        4:["usually","used to","would"],
+        5:["used to","would","use to"],
+        6:["used to","would","use to"],
+        7:["would","usually","will"],
+        8:["used to","use to","is used to"],
+        9:["no longer","anymore","any longer"],
+        10:["did you use to","did you used to","do you use to"]
+      },
+      answers:{1:["used to"],2:["would","used to"],3:["anymore"],4:["usually"],5:["used to"],6:["used to"],7:["would","used to"],8:["used to"],9:["no longer"],10:["did you use to"]},
       sub:{1:"form",2:"would",3:"anymore",4:"usually",5:"would",6:"there used to be",7:"would",8:"would",9:"anymore",10:"questions"},
       why:{
         1:{pt:"Hábito do passado que acabou: used to.", en:"A finished past habit: used to."},

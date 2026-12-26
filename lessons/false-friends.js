@@ -372,7 +372,7 @@ en:`
 `
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — false friends", type:"mc",
+    { id:"mc-easy", rev:1, title:"Multiple choice — false friends", type:"mc",
       instructions:{pt:"Escolha a palavra certa. Cuidado com os falsos cognatos.", en:"Choose the right word. Watch out for false friends."},
       items:[
         {q:"About 200 people ___ the conference.", o:["attended","assisted","watched"], a:0, sub:"false friends",
@@ -397,7 +397,7 @@ en:`
          why:{pt:"Preconceito — prejudice.", en:"Bias: prejudice."}},
         {q:"I ___ to study medicine next year.", o:["intend","pretend","attend"], a:0, sub:"false friends",
          why:{pt:"Pretender — intend. Pretend = fingir.", en:"Plan to: intend. Pretend means act as if."}},
-        {q:"I have many ___ in Bahia: uncles, aunts and cousins.", o:["relatives","parents","kins"], a:0, sub:"false friends",
+        {q:"I have many ___ in Bahia: uncles, aunts and cousins.", o:["relatives","parents","familiars"], a:0, sub:"false friends",
          why:{pt:"Parentes — relatives. Parents = pais.", en:"Family members: relatives."}}
       ]},
     { id:"mc-hard", title:"Multiple choice — Portuguese patterns", type:"mc", rev:1, reveal:"end",

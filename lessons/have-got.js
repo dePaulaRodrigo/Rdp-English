@@ -459,8 +459,8 @@ en:`
         {q:"\"I've gotten a new job.\" → ___", o:["Consegui um emprego novo.","Tenho um emprego novo.","Tive um emprego novo."], a:0, sub:"got / gotten",
          why:{pt:"Gotten = conseguiu, obteve.", en:"Gotten = obtained."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: New Neighbors", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Toque em uma lacuna e escolha a palavra.", en:"Complete the dialogue. Tap a blank and choose the word."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: New Neighbors", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Carla acaba de se mudar para uma casa em Ohio. A vizinha, a Sra. Lee, vem dar as boas-vindas.", en:"Carla has just moved into a house in Ohio. Her neighbor, Mrs. Lee, comes to welcome her."},
       lines:[
         ["Mrs. Lee","Welcome to the neighborhood! So, Carla, have you [[1]] any kids?"],
@@ -475,7 +475,20 @@ en:`
         ["Carla","Great, because we [[11]] got a vet yet. Our cat needs a checkup."],
         ["Mrs. Lee","I'll give you her number. Oh, I've [[12]] to go. My soup is on the stove!"]
       ],
-      bank:["got","gotten","have","has","haven't","hasn't","do","does"],
+      opts:{
+        1:["got","have","has"],
+        2:["got","have","has"],
+        3:["have","do","has"],
+        4:["have","has","got"],
+        5:["do","have","are"],
+        6:["has","have","is"],
+        7:["got","have","has"],
+        8:["has","have","is"],
+        9:["have","has","got"],
+        10:["do","have","does"],
+        11:["haven't","hasn't","don't"],
+        12:["got","have","has"]
+      },
       answers:{1:["got"],2:["got"],3:["have"],4:["have"],5:["do"],6:["has"],7:["got"],8:["has"],9:["have"],10:["do"],11:["haven't"],12:["got"]},
       sub:{1:"questions",2:"have got",3:"questions",4:"short answers",5:"questions",6:"have got",7:"questions",8:"have got",9:"questions",10:"short answers",11:"negative",12:"have got to"},
       why:{
@@ -492,8 +505,8 @@ en:`
         11:{pt:"Negativa de have got com we: haven't got.", en:"Negative of have got with we: haven't got."},
         12:{pt:"Have got to = have to.", en:"Have got to = have to."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The New Job", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Decida entre have, have got, had e gotten. O banco tem opções a mais.", en:"Complete the dialogue. Choose between have, have got, had and gotten. The bank has extra options."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: The New Job", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Tom liga para a irmã, Liz. Ele tem uma grande notícia e um pequeno problema.", en:"Tom calls his sister, Liz. He has big news and a small problem."},
       lines:[
         ["Tom","Hey, Liz! Have you [[1]] a minute?"],
@@ -510,7 +523,21 @@ en:`
         ["Liz","True. Listen, I've [[11]] to go. I [[12]] a meeting in five minutes."],
         ["Tom","OK. Thanks, Liz. [[13]] a good meeting!"]
       ],
-      bank:["got","gotten","have","has","had","haven't","hasn't","do","does","take"],
+      opts:{
+        1:["got","have","has"],
+        2:["gotten","get","getting"],
+        3:["have","has","am"],
+        4:["have","got","has"],
+        5:["had","have","has"],
+        6:["got","have","has"],
+        7:["hasn't","haven't","isn't"],
+        8:["have","got","has"],
+        9:["have","do","has"],
+        10:["gotten","get","getting"],
+        11:["got","have","has"],
+        12:["have","has","having"],
+        13:["have","has","had"]
+      },
       answers:{1:["got"],2:["gotten","got"],3:["have"],4:["have"],5:["had"],6:["got"],7:["hasn't"],8:["have"],9:["have"],10:["gotten"],11:["got"],12:["have"],13:["have"]},
       sub:{1:"questions",2:"got / gotten",3:"have got",4:"negative",5:"limits",6:"questions",7:"short answers",8:"questions",9:"questions",10:"got / gotten",11:"have got to",12:"have got",13:"limits"},
       why:{
