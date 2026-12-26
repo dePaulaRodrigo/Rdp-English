@@ -160,7 +160,7 @@ pt:`
 <div class="care">
 <h3>Cuidado</h3>
 <ul>
-<li><b>O verbo vai no particípio.</b><br>✓ I got fired. She got hurt.<br><span class="no">✗ <s>I got fire.</s> <s>She got hurted.</s></span></li>
+<li><b>O verbo vai no particípio.</b><br>✓ I got fired. She got hurt.<br><span class="no">✗ <s>I got fire.</s></span></li>
 <li><b>Pergunta com DID e get na forma base.</b><br>✓ Did you get paid?<br><span class="no">✗ <s>Did you got paid?</s> <s>Were you got paid?</s></span></li>
 <li><b>"Perder-se" é get lost, sem pronome.</b><br>✓ We got lost.<br><span class="no">✗ <s>We lost ourselves.</s> <s>We got lost us.</s></span></li>
 <li><b>"Vestir-se" é get dressed.</b><br>✓ I got dressed.<br><span class="no">✗ <s>I dressed me.</s></span></li>
@@ -327,7 +327,7 @@ en:`
 <div class="care">
 <h3>Watch out</h3>
 <ul>
-<li><b>The verb is a past participle.</b><br>✓ I got fired. She got hurt.<br><span class="no">✗ <s>I got fire.</s> <s>She got hurted.</s></span></li>
+<li><b>The verb is a past participle.</b><br>✓ I got fired. She got hurt.<br><span class="no">✗ <s>I got fire.</s></span></li>
 <li><b>Questions with DID and get in the base form.</b><br>✓ Did you get paid?<br><span class="no">✗ <s>Did you got paid?</s> <s>Were you got paid?</s></span></li>
 <li><b>"Perder-se" is get lost, with no pronoun.</b><br>✓ We got lost.<br><span class="no">✗ <s>We lost ourselves.</s> <s>We got lost us.</s></span></li>
 <li><b>"Vestir-se" is get dressed.</b><br>✓ I got dressed.<br><span class="no">✗ <s>I dressed me.</s></span></li>

@@ -162,7 +162,7 @@ pt:`
 <li><b>Comparativo, nunca superlativo.</b><br>✓ The more, the better.<br><span class="no">✗ <s>The most, the best.</s></span></li>
 <li><b>O substantivo ou o adjetivo vão junto com o comparativo.</b><br>✓ The more books you read… The more difficult it is…<br><span class="no">✗ <s>The more you read books…</s> <s>The more it is difficult…</s></span></li>
 <li><b>Sem inversão de pergunta.</b><br>✓ The longer you wait, the harder it gets.<br><span class="no">✗ <s>The longer you wait, the harder does it get.</s></span></li>
-<li><b>Sem MORE duplo nem -⁠ER com MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s> <s>the expensiver it is</s></span></li>
+<li><b>Sem MORE duplo nem -⁠ER com MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s></span></li>
 <li><b>"Cada vez mais" é comparativo repetido.</b><br>✓ It's getting more and more expensive.<br><span class="no">✗ <s>It's getting the more expensive.</s> <s>It's getting each time more expensive.</s></span></li>
 </ul>
 </div>
@@ -326,7 +326,7 @@ en:`
 <li><b>Comparative, never superlative.</b><br>✓ The more, the better.<br><span class="no">✗ <s>The most, the best.</s></span></li>
 <li><b>The noun or adjective goes with the comparative.</b><br>✓ The more books you read… The more difficult it is…<br><span class="no">✗ <s>The more you read books…</s> <s>The more it is difficult…</s></span></li>
 <li><b>No question inversion.</b><br>✓ The longer you wait, the harder it gets.<br><span class="no">✗ <s>The longer you wait, the harder does it get.</s></span></li>
-<li><b>No double MORE, no -⁠ER with MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s> <s>the expensiver it is</s></span></li>
+<li><b>No double MORE, no -⁠ER with MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s></span></li>
 <li><b>"Cada vez mais" is a repeated comparative.</b><br>✓ It's getting more and more expensive.<br><span class="no">✗ <s>It's getting the more expensive.</s> <s>It's getting each time more expensive.</s></span></li>
 </ul>
 </div>

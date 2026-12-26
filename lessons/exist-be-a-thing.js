@@ -148,7 +148,7 @@ pt:`
 <li><b>"Existe" no começo da frase não vira EXISTS.</b><br>✓ There are many ways to learn.<br><span class="no">✗ <s>Exist many ways to learn.</s> <s>Exists a solution.</s></span></li>
 <li><b>EXIST não vai para o -⁠ING contínuo.</b><br>✓ This problem exists.<br><span class="no">✗ <s>This problem is existing.</s></span></li>
 <li><b>"Não existe isso de…" é THERE'S NO SUCH THING AS.</b><br>✓ There's no such thing as luck.<br><span class="no">✗ <s>Doesn't exist luck.</s> <s>Not exist such thing.</s></span></li>
-<li><b>Existence se escreve com -⁠ENCE.</b><br>✓ existence<br><span class="no">✗ <s>existance</s></span></li>
+<li><b>Existence se escreve com -⁠ENCE.</b><br>✓ existence</li>
 <li><b>"Isso existe?" (é comum?) é IS THAT A THING?</b><br>✓ Is that a thing in Japan?<br><span class="no">✗ <s>Exists that in Japan?</s></span></li>
 </ul>
 </div>
@@ -298,7 +298,7 @@ en:`
 <li><b>Don't start a sentence with EXISTS.</b><br>✓ There are many ways to learn.<br><span class="no">✗ <s>Exist many ways to learn.</s> <s>Exists a solution.</s></span></li>
 <li><b>EXIST takes no continuous -⁠ING.</b><br>✓ This problem exists.<br><span class="no">✗ <s>This problem is existing.</s></span></li>
 <li><b>Use THERE'S NO SUCH THING AS.</b><br>✓ There's no such thing as luck.<br><span class="no">✗ <s>Doesn't exist luck.</s> <s>Not exist such thing.</s></span></li>
-<li><b>Existence is spelled with -⁠ENCE.</b><br>✓ existence<br><span class="no">✗ <s>existance</s></span></li>
+<li><b>Existence is spelled with -⁠ENCE.</b><br>✓ existence</li>
 <li><b>"Is it common?" is IS THAT A THING?</b><br>✓ Is that a thing in Japan?<br><span class="no">✗ <s>Exists that in Japan?</s></span></li>
 </ul>
 </div>

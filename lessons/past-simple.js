@@ -235,7 +235,7 @@ pt:`
 <li><b>Não junte WAS com outro verbo.</b><br>✓ I went to the beach.<br><span class="no">✗ <s>I was go to the beach.</s> <s>I was went to the beach.</s></span></li>
 <li><b>"Há dois anos" é TWO YEARS AGO, com o ago depois.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>I moved here ago two years.</s> <s>There are two years I moved here.</s></span></li>
 <li><b>O "estava" de estado é WAS, WERE, sem -⁠ING.</b><br>✓ I was tired.<br><span class="no">✗ <s>I was tiring.</s></span></li>
-<li><b>"Eu nasci" é I WAS BORN.</b><br>✓ I was born in 1995.<br><span class="no">✗ <s>I born in 1995.</s> <s>I borned in 1995.</s></span></li>
+<li><b>"Eu nasci" é I WAS BORN.</b><br>✓ I was born in 1995.<br><span class="no">✗ <s>I born in 1995.</s></span></li>
 <li><b>A pergunta precisa do DID.</b><br>✓ Where did you go?<br><span class="no">✗ <s>Where you went?</s></span></li>
 <li><b>Sem DID quando who ou what é o sujeito.</b><br>✓ Who told you?<br><span class="no">✗ <s>Who did tell you?</s></span></li>
 <li><b>Last week, sem the.</b><br>✓ I saw her last week.<br><span class="no">✗ <s>I saw her the last week.</s></span></li>
@@ -474,7 +474,7 @@ en:`
 <li><b>Don't put WAS before another verb.</b><br>✓ I went to the beach.<br><span class="no">✗ <s>I was go to the beach.</s> <s>I was went to the beach.</s></span></li>
 <li><b>"Há dois anos" is TWO YEARS AGO, with ago after.</b><br>✓ I moved here two years ago.<br><span class="no">✗ <s>I moved here ago two years.</s> <s>There are two years I moved here.</s></span></li>
 <li><b>The "estava" of a state is WAS, WERE, without -⁠ING.</b><br>✓ I was tired.<br><span class="no">✗ <s>I was tiring.</s></span></li>
-<li><b>"Eu nasci" is I WAS BORN.</b><br>✓ I was born in 1995.<br><span class="no">✗ <s>I born in 1995.</s> <s>I borned in 1995.</s></span></li>
+<li><b>"Eu nasci" is I WAS BORN.</b><br>✓ I was born in 1995.<br><span class="no">✗ <s>I born in 1995.</s></span></li>
 <li><b>Questions need DID.</b><br>✓ Where did you go?<br><span class="no">✗ <s>Where you went?</s></span></li>
 <li><b>No DID when who or what is the subject.</b><br>✓ Who told you?<br><span class="no">✗ <s>Who did tell you?</s></span></li>
 <li><b>Last week, without the.</b><br>✓ I saw her last week.<br><span class="no">✗ <s>I saw her the last week.</s></span></li>

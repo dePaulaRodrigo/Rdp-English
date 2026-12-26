@@ -36,7 +36,7 @@ pt:`
 <p>No inglês americano, o T de -⁠TY depois de vogal ou R soa como o R de "caro": <i>thirty</i>, <i>forty</i>, <i>eighty</i>.</p>
 <p class="cond">Forty, sem U</p>
 <ul class="ex">
-<li><span class="r1">14</span> = <span class="r2">fourteen</span>, mas <span class="r1">40</span> = <span class="r2">forty</span> <span class="pt">— <s>fourty</s></span></li>
+<li><span class="r1">14</span> = <span class="r2">fourteen</span>, mas <span class="r1">40</span> = <span class="r2">forty</span></li>
 </ul>
 <p class="cond">De 21 a 99 — hífen entre dezena e unidade</p>
 <ul class="ex">
@@ -277,7 +277,7 @@ pt:`
 <li><span class="r1">31st</span>, <span class="r1">42nd</span>, <span class="r1">53rd</span>, <span class="r1">64th</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exceção</span> 11, 12 e 13 terminam em -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— <s>11st</s>, <s>12nd</s>, <s>13rd</s>; também 111th, 112th</span></li>
+<li><span class="tag">Exceção</span> 11, 12 e 13 terminam em -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— também 111th, 112th</span></li>
 <li><span class="tag">Exceção</span> Mudam a grafia: five <span class="ar">→</span> <span class="r2">fifth</span>, eight <span class="ar">→</span> <span class="r2">eighth</span>, nine <span class="ar">→</span> <span class="r2">ninth</span>, twelve <span class="ar">→</span> <span class="r2">twelfth</span>.</li>
 <li><span class="tag">Exceção</span> Nas dezenas, o Y vira IE: twent<s>y</s> <span class="ar">→</span> <span class="r2">twentieth</span>, thirt<s>y</s> <span class="ar">→</span> <span class="r2">thirtieth</span>.</li>
 </ol>
@@ -347,7 +347,6 @@ pt:`
 <li><b>Hundred, thousand, million sem S depois de número.</b><br>✓ two hundred people<br><span class="no">✗ <s>two hundreds people</s></span></li>
 <li><b>Vírgula separa milhares; ponto, decimais.</b><br>✓ 1,500 = mil e quinhentos<br>✓ 1.5 = um vírgula cinco<br><span class="no">✗ <s>1.500 people</s></span></li>
 <li><b>Thirteen × thirty: a sílaba forte decide.</b><br>✓ thir<b>TEEN</b> = 13<br>✓ <b>THIR</b>ty = 30</li>
-<li><b>Forty, sem U.</b><br>✓ forty<br><span class="no">✗ <s>fourty</s></span></li>
 <li><b>Número como adjetivo, sem S.</b><br>✓ a five-year-old girl<br><span class="no">✗ <s>a five-years-old girl</s></span></li>
 <li><b>Depois do ponto, algarismo por algarismo.</b><br>✓ three point one four<br><span class="no">✗ <s>three point fourteen</s></span></li>
 <li><b>Décadas sem apóstrofo antes do S.</b><br>✓ the 1980s<br><span class="no">✗ <s>the 1980's</s></span></li>
@@ -390,7 +389,7 @@ en:`
 <p>In American English, the T in -⁠TY after a vowel or R sounds like a quick D: <i>thirty</i>, <i>forty</i>, <i>eighty</i>.</p>
 <p class="cond">Forty, with no U</p>
 <ul class="ex">
-<li><span class="r1">14</span> = <span class="r2">fourteen</span>, but <span class="r1">40</span> = <span class="r2">forty</span> <span class="pt">— <s>fourty</s></span></li>
+<li><span class="r1">14</span> = <span class="r2">fourteen</span>, but <span class="r1">40</span> = <span class="r2">forty</span></li>
 </ul>
 <p class="cond">From 21 to 99 — a hyphen between the ten and the unit</p>
 <ul class="ex">
@@ -631,7 +630,7 @@ en:`
 <li><span class="r1">31st</span>, <span class="r1">42nd</span>, <span class="r1">53rd</span>, <span class="r1">64th</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exception</span> 11, 12 and 13 end in -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— <s>11st</s>, <s>12nd</s>, <s>13rd</s>; also 111th, 112th</span></li>
+<li><span class="tag">Exception</span> 11, 12 and 13 end in -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— also 111th, 112th</span></li>
 <li><span class="tag">Exception</span> Spelling changes: five <span class="ar">→</span> <span class="r2">fifth</span>, eight <span class="ar">→</span> <span class="r2">eighth</span>, nine <span class="ar">→</span> <span class="r2">ninth</span>, twelve <span class="ar">→</span> <span class="r2">twelfth</span>.</li>
 <li><span class="tag">Exception</span> In the tens, Y becomes IE: twent<s>y</s> <span class="ar">→</span> <span class="r2">twentieth</span>, thirt<s>y</s> <span class="ar">→</span> <span class="r2">thirtieth</span>.</li>
 </ol>
@@ -701,7 +700,6 @@ en:`
 <li><b>Hundred, thousand, million with no S after a number.</b><br>✓ two hundred people<br><span class="no">✗ <s>two hundreds people</s></span></li>
 <li><b>Commas separate thousands; a point marks decimals.</b><br>✓ 1,500 = one thousand five hundred<br>✓ 1.5 = one and a half<br><span class="no">✗ <s>1.500 people</s></span></li>
 <li><b>Thirteen × thirty: the stressed syllable decides.</b><br>✓ thir<b>TEEN</b> = 13<br>✓ <b>THIR</b>ty = 30</li>
-<li><b>Forty, with no U.</b><br>✓ forty<br><span class="no">✗ <s>fourty</s></span></li>
 <li><b>A number as an adjective, with no S.</b><br>✓ a five-year-old girl<br><span class="no">✗ <s>a five-years-old girl</s></span></li>
 <li><b>After the point, digit by digit.</b><br>✓ three point one four<br><span class="no">✗ <s>three point fourteen</s></span></li>
 <li><b>Decades with no apostrophe before the S.</b><br>✓ the 1980s<br><span class="no">✗ <s>the 1980's</s></span></li>

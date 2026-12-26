@@ -89,7 +89,7 @@ pt:`
 <li>common, polite, likely, gentle — as duas formas</li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exceção</span> Adjetivos em -⁠ED e particípios usam MORE, mesmo com uma sílaba: <i>more tired</i>, <i>more bored</i>, <i>more scared</i>. <span class="pt">— <s>tireder</s></span></li>
+<li><span class="tag">Exceção</span> Adjetivos em -⁠ED e particípios usam MORE, mesmo com uma sílaba: <i>more tired</i>, <i>more bored</i>, <i>more scared</i>.</li>
 <li><span class="tag">Exceção</span> <b>fun</b>, <b>real</b>, <b>right</b> e <b>wrong</b> usam MORE: <i>more fun</i>, <i>the most real</i>.</li>
 </ol>
 
@@ -150,7 +150,7 @@ pt:`
 <h3>Comparativo dos advérbios</h3>
 <p class="cond">Advérbios em -⁠LY — MORE, THE MOST</p>
 <ul class="ex">
-<li>Can you speak <span class="r2">more slowly</span>? <span class="pt">— <s>slowlier</s></span></li>
+<li>Can you speak <span class="r2">more slowly</span>?</li>
 <li>She drives <span class="r2">more carefully</span> <span class="r3">than</span> her brother.</li>
 </ul>
 <p class="cond">Advérbios curtos, sem -⁠LY — -⁠ER, -⁠EST</p>
@@ -395,7 +395,7 @@ en:`
 <li>common, polite, likely, gentle — both forms</li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exception</span> -⁠ED adjectives and participles use MORE, even with one syllable: <i>more tired</i>, <i>more bored</i>, <i>more scared</i>. <span class="pt">— <s>tireder</s></span></li>
+<li><span class="tag">Exception</span> -⁠ED adjectives and participles use MORE, even with one syllable: <i>more tired</i>, <i>more bored</i>, <i>more scared</i>.</li>
 <li><span class="tag">Exception</span> <b>fun</b>, <b>real</b>, <b>right</b> and <b>wrong</b> use MORE: <i>more fun</i>, <i>the most real</i>.</li>
 </ol>
 
@@ -456,7 +456,7 @@ en:`
 <h3>Comparing adverbs</h3>
 <p class="cond">Adverbs in -⁠LY — MORE, THE MOST</p>
 <ul class="ex">
-<li>Can you speak <span class="r2">more slowly</span>? <span class="pt">— <s>slowlier</s></span></li>
+<li>Can you speak <span class="r2">more slowly</span>?</li>
 <li>She drives <span class="r2">more carefully</span> <span class="r3">than</span> her brother.</li>
 </ul>
 <p class="cond">Short adverbs without -⁠LY — -⁠ER, -⁠EST</p>

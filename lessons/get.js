@@ -233,7 +233,6 @@ pt:`
 <li><b>"Ficar em casa" é stay home; get home é "chegar em casa".</b><br>✓ I stayed home all day.<br><span class="no">✗ <s>I got home all day.</s></span></li>
 <li><b>Home, here, there sem TO.</b><br>✓ I got home at ten.<br><span class="no">✗ <s>I got to home at ten.</s></span></li>
 <li><b>No inglês americano, o particípio é gotten.</b><br>✓ It has gotten colder.<br>✓ I've got a car. <span class="no">— = I have a car</span></li>
-<li><b>O passado é got, nunca getted.</b><br>✓ I got a new phone.<br><span class="no">✗ <s>I getted a new phone.</s></span></li>
 <li><b>Get married TO, ou só marry.</b><br>✓ She got married to Paulo.<br>✓ She married Paulo.<br><span class="no">✗ <s>She got married with Paulo.</s></span><br><span class="no">✗ <s>She married with Paulo.</s></span></li>
 <li><b>"Ficar" + profissão é become, não get.</b><br>✓ He became a lawyer.<br><span class="no">✗ <s>He got a lawyer.</s> — = ele contratou um advogado</span></li>
 <li><b>"Entendeu?" pede o IT.</b><br>✓ Did you get it?<br>✓ Got it?<br><span class="no">✗ <s>Did you get?</s></span></li>
@@ -471,7 +470,6 @@ en:`
 <li><b>"Ficar em casa" is stay home; get home means "arrive home".</b><br>✓ I stayed home all day.<br><span class="no">✗ <s>I got home all day.</s></span></li>
 <li><b>Home, here, there without TO.</b><br>✓ I got home at ten.<br><span class="no">✗ <s>I got to home at ten.</s></span></li>
 <li><b>In American English, the past participle is gotten.</b><br>✓ It has gotten colder.<br>✓ I've got a car. <span class="no">— = I have a car</span></li>
-<li><b>The past is got, never getted.</b><br>✓ I got a new phone.<br><span class="no">✗ <s>I getted a new phone.</s></span></li>
 <li><b>Get married TO, or just marry.</b><br>✓ She got married to Paulo.<br>✓ She married Paulo.<br><span class="no">✗ <s>She got married with Paulo.</s></span><br><span class="no">✗ <s>She married with Paulo.</s></span></li>
 <li><b>"Ficar" + profession is become, not get.</b><br>✓ He became a lawyer.<br><span class="no">✗ <s>He got a lawyer.</s> — = he hired a lawyer</span></li>
 <li><b>"Entendeu?" needs IT.</b><br>✓ Did you get it?<br>✓ Got it?<br><span class="no">✗ <s>Did you get?</s></span></li>

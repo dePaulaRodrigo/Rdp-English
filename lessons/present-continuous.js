@@ -285,7 +285,6 @@ pt:`
 <li><b>"Estou com fome", "estou cansado": To Be + adjetivo, sem -⁠ING.</b><br>✓ I'm hungry.<br><span class="no">✗ <s>I'm being hungry.</s></span></li>
 <li><b>Não junte o To Be com verbo sem -⁠ING.</b><br>✓ I agree.<br><span class="no">✗ <s>I'm agree.</s></span><br>✓ I'm working.<br><span class="no">✗ <s>I'm work.</s></span></li>
 <li><b>Resposta curta afirmativa sem contração.</b><br>✓ Yes, I am.<br><span class="no">✗ <s>Yes, I'm.</s></span></li>
-<li><b>Atenção à grafia.</b><br>✓ writing, coming, studying<br><span class="no">✗ <s>writting</s>, <s>comming</s>, <s>studing</s></span></li>
 </ul>
 </div>
 </div>
@@ -571,7 +570,6 @@ en:`
 <li><b>"Estou com fome", "estou cansado": To Be + adjective, no -⁠ING.</b><br>✓ I'm hungry.<br><span class="no">✗ <s>I'm being hungry.</s></span></li>
 <li><b>Do not put To Be before a verb without -⁠ING.</b><br>✓ I agree.<br><span class="no">✗ <s>I'm agree.</s></span><br>✓ I'm working.<br><span class="no">✗ <s>I'm work.</s></span></li>
 <li><b>Affirmative short answers have no contraction.</b><br>✓ Yes, I am.<br><span class="no">✗ <s>Yes, I'm.</s></span></li>
-<li><b>Watch the spelling.</b><br>✓ writing, coming, studying<br><span class="no">✗ <s>writting</s>, <s>comming</s>, <s>studing</s></span></li>
 </ul>
 </div>
 </div>

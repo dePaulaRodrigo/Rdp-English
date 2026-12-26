@@ -51,7 +51,7 @@ pt:`
 </ul>
 <p class="cond">Plural irregular, sem S — 's</p>
 <ul class="ex">
-<li><span class="r1">the children</span><span class="r2">'s</span> <span class="r3">toys</span> <span class="pt">— <s>the childrens' toys</s></span></li>
+<li><span class="r1">the children</span><span class="r2">'s</span> <span class="r3">toys</span></li>
 <li><span class="r1">women</span><span class="r2">'s</span> <span class="r3">rights</span></li>
 <li><span class="r1">people</span><span class="r2">'s</span> <span class="r3">opinions</span></li>
 <li><span class="r1">men</span><span class="r2">'s</span> <span class="r3">shoes</span></li>
@@ -222,7 +222,7 @@ pt:`
 <li><b>Não traduza "a casa da Maria" palavra por palavra.</b><br>✓ Maria's house<br><span class="no">✗ <s>the house of Maria</s></span></li>
 <li><b>Nome próprio sem artigo antes do 's.</b><br>✓ Pedro's car<br><span class="no">✗ <s>the Pedro's car</s></span></li>
 <li><b>Plural em S: o apóstrofo vem depois do S.</b><br>✓ my parents' house<br><span class="no">✗ <s>my parent's house</s> — seria de um só</span></li>
-<li><b>Plural irregular: 's.</b><br>✓ the children's room<br>✓ people's lives<br><span class="no">✗ <s>the childrens' room</s></span></li>
+<li><b>Plural irregular: 's.</b><br>✓ the children's room<br>✓ people's lives</li>
 <li><b>Its, de coisa, não tem apóstrofo.</b><br>✓ The company changed its name.<br><span class="no">✗ <s>The company changed it's name.</s></span></li>
 <li><b>Pronome possessivo sem apóstrofo.</b><br>✓ Is this yours?<br><span class="no">✗ <s>Is this your's?</s></span></li>
 <li><b>Com coisas, OF e o artigo.</b><br>✓ the end of the movie<br><span class="no">✗ <s>the end of movie</s></span></li>
@@ -278,7 +278,7 @@ en:`
 </ul>
 <p class="cond">Irregular plural, no S — 's</p>
 <ul class="ex">
-<li><span class="r1">the children</span><span class="r2">'s</span> <span class="r3">toys</span> <span class="pt">— <s>the childrens' toys</s></span></li>
+<li><span class="r1">the children</span><span class="r2">'s</span> <span class="r3">toys</span></li>
 <li><span class="r1">women</span><span class="r2">'s</span> <span class="r3">rights</span></li>
 <li><span class="r1">people</span><span class="r2">'s</span> <span class="r3">opinions</span></li>
 <li><span class="r1">men</span><span class="r2">'s</span> <span class="r3">shoes</span></li>
@@ -449,7 +449,7 @@ en:`
 <li><b>Don't translate "a casa da Maria" word for word.</b><br>✓ Maria's house<br><span class="no">✗ <s>the house of Maria</s></span></li>
 <li><b>No article before a proper name with 's.</b><br>✓ Pedro's car<br><span class="no">✗ <s>the Pedro's car</s></span></li>
 <li><b>Plural in S: the apostrophe goes after the S.</b><br>✓ my parents' house<br><span class="no">✗ <s>my parent's house</s> — that would be one parent</span></li>
-<li><b>Irregular plural: 's.</b><br>✓ the children's room<br>✓ people's lives<br><span class="no">✗ <s>the childrens' room</s></span></li>
+<li><b>Irregular plural: 's.</b><br>✓ the children's room<br>✓ people's lives</li>
 <li><b>Its, for things, has no apostrophe.</b><br>✓ The company changed its name.<br><span class="no">✗ <s>The company changed it's name.</s></span></li>
 <li><b>Possessive pronouns have no apostrophe.</b><br>✓ Is this yours?<br><span class="no">✗ <s>Is this your's?</s></span></li>
 <li><b>With things, OF and the article.</b><br>✓ the end of the movie<br><span class="no">✗ <s>the end of movie</s></span></li>

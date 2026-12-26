@@ -153,7 +153,7 @@ pt:`
 <li><span class="r1">businesswoman</span> <span class="ar">→</span> <span class="r2">businesswomen</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exceção</span> Palavras que só terminam em <i>-man</i>, sem ser compostas de <i>man</i>, levam S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>. <span class="pt">— <s>Germen</s></span></li>
+<li><span class="tag">Exceção</span> Palavras que só terminam em <i>-man</i>, sem ser compostas de <i>man</i>, levam S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>.</li>
 <li><span class="tag">Exceção</span> <b>persons</b> existe, mas só em textos jurídicos e avisos: <i>Maximum 8 persons</i> (num elevador). No dia a dia, <i>people</i>.</li>
 <li><span class="tag">Exceção</span> O mouse do computador tem os dois plurais: <span class="r2">mice</span> ou <span class="r2">mouses</span>.</li>
 </ol>
@@ -496,7 +496,7 @@ pt:`
 <li><b>Information, advice, news e furniture não têm plural.</b><br>✓ I need some information.<br><span class="no">✗ <s>I need some informations.</s></span><br>✓ Can I give you some advice?<br><span class="no">✗ <s>Can I give you an advice?</s></span></li>
 <li><b>People já é plural.</b><br>✓ People are friendly here.<br><span class="no">✗ <s>People is friendly here.</s></span><br><span class="no">✗ <s>Peoples are friendly here.</s></span></li>
 <li><b>The news é singular.</b><br>✓ The news is good.<br><span class="no">✗ <s>The news are good.</s></span></li>
-<li><b>Children, men, women: o plural já está na palavra.</b><br>✓ two children<br><span class="no">✗ <s>two childrens</s></span><br><span class="no">✗ <s>two womans</s></span></li>
+<li><b>Children, men, women: o plural já está na palavra.</b><br>✓ two children<br>✓ two women</li>
 <li><b>O adjetivo não vai para o plural.</b><br>✓ beautiful houses<br><span class="no">✗ <s>beautifuls houses</s></span></li>
 <li><b>Substantivo como adjetivo fica no singular.</b><br>✓ a shoe store<br>✓ a ten-year plan<br><span class="no">✗ <s>a shoes store</s></span></li>
 <li><b>Calça, óculos e tesoura são plurais.</b><br>✓ My pants are new.<br>✓ a pair of scissors<br><span class="no">✗ <s>a pant</s></span><br><span class="no">✗ <s>a scissor</s></span></li>
@@ -657,7 +657,7 @@ en:`
 <li><span class="r1">businesswoman</span> <span class="ar">→</span> <span class="r2">businesswomen</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exception</span> Words that merely end in <i>-man</i>, without being compounds of <i>man</i>, take S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>. <span class="pt">— <s>Germen</s></span></li>
+<li><span class="tag">Exception</span> Words that merely end in <i>-man</i>, without being compounds of <i>man</i>, take S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>.</li>
 <li><span class="tag">Exception</span> <b>persons</b> exists, but only in legal texts and notices: <i>Maximum 8 persons</i> (in an elevator). In everyday English, <i>people</i>.</li>
 <li><span class="tag">Exception</span> A computer mouse has two plurals: <span class="r2">mice</span> or <span class="r2">mouses</span>.</li>
 </ol>
@@ -1000,7 +1000,7 @@ en:`
 <li><b>Information, advice, news and furniture have no plural.</b><br>✓ I need some information.<br><span class="no">✗ <s>I need some informations.</s></span><br>✓ Can I give you some advice?<br><span class="no">✗ <s>Can I give you an advice?</s></span></li>
 <li><b>People is already plural.</b><br>✓ People are friendly here.<br><span class="no">✗ <s>People is friendly here.</s></span><br><span class="no">✗ <s>Peoples are friendly here.</s></span></li>
 <li><b>The news is singular.</b><br>✓ The news is good.<br><span class="no">✗ <s>The news are good.</s></span></li>
-<li><b>Children, men, women: the plural is already in the word.</b><br>✓ two children<br><span class="no">✗ <s>two childrens</s></span><br><span class="no">✗ <s>two womans</s></span></li>
+<li><b>Children, men, women: the plural is already in the word.</b><br>✓ two children<br>✓ two women</li>
 <li><b>Adjectives don't go into the plural.</b><br>✓ beautiful houses<br><span class="no">✗ <s>beautifuls houses</s></span></li>
 <li><b>A noun used as an adjective stays singular.</b><br>✓ a shoe store<br>✓ a ten-year plan<br><span class="no">✗ <s>a shoes store</s></span></li>
 <li><b>Pants, glasses and scissors are plural.</b><br>✓ My pants are new.<br>✓ a pair of scissors<br><span class="no">✗ <s>a pant</s></span><br><span class="no">✗ <s>a scissor</s></span></li>

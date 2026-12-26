@@ -83,6 +83,10 @@ O objetivo é o aluno transmitir a mensagem do jeito certo, e na língua quase s
 Toda palavra das opções, em todo o site, precisa existir: nada de "staied", "goed" ou "fivety". O distrator é uma palavra real no lugar errado
 (stays, went, fiftieth). O build compara as opções com `tools/palavras.txt`; uma palavra nova só entra na lista depois de conferida.
 
+**Nas explicações**, a forma errada (✗) só aparece quando o português leva o brasileiro ao erro: "informations", "furnitures", "They are talls",
+"He runs fastly". Erros que o aluno não teria por si (grafias como "comming" e "fourty", regularizações como "getted") não se mostram:
+o aviso criaria um problema novo.
+
 ## Estilo das explicações (why)
 Só a regra, curta. Não repetir a resposta certa (ela já aparece na correção) e não comentar as opções erradas.
 

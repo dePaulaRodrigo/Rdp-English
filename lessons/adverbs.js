@@ -93,7 +93,7 @@ pt:`
 <li>du<s>e</s> <span class="ar">→</span> <span class="r2">duly</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exceção</span> public <span class="ar">→</span> <span class="r2">publicly</span> <span class="pt">— <s>publically</s></span></li>
+<li><span class="tag">Exceção</span> public <span class="ar">→</span> <span class="r2">publicly</span></li>
 <li><span class="tag">Exceção</span> whol<s>e</s> <span class="ar">→</span> <span class="r2">wholly</span>: o E sai.</li>
 <li><span class="tag">Exceção</span> shy <span class="ar">→</span> <span class="r2">shyly</span>; day <span class="ar">→</span> <span class="r2">daily</span>; dry <span class="ar">→</span> <span class="r2">dryly</span> ou <span class="r2">drily</span>.</li>
 </ol>
@@ -216,7 +216,7 @@ pt:`
 
 <h3>Comparativo dos advérbios</h3>
 <ul class="ex">
-<li>Can you speak <span class="r2">more slowly</span>? <span class="pt">— <s>slowlier</s></span></li>
+<li>Can you speak <span class="r2">more slowly</span>?</li>
 <li>She runs <span class="r2">faster</span> than me.</li>
 <li>He sings <span class="r2">better</span> than I do. <span class="pt">— well, better, best</span></li>
 </ul>
@@ -347,7 +347,7 @@ en:`
 <li>du<s>e</s> <span class="ar">→</span> <span class="r2">duly</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exception</span> public <span class="ar">→</span> <span class="r2">publicly</span> <span class="pt">— <s>publically</s></span></li>
+<li><span class="tag">Exception</span> public <span class="ar">→</span> <span class="r2">publicly</span></li>
 <li><span class="tag">Exception</span> whol<s>e</s> <span class="ar">→</span> <span class="r2">wholly</span>: the E drops.</li>
 <li><span class="tag">Exception</span> shy <span class="ar">→</span> <span class="r2">shyly</span>; day <span class="ar">→</span> <span class="r2">daily</span>; dry <span class="ar">→</span> <span class="r2">dryly</span> or <span class="r2">drily</span>.</li>
 </ol>
@@ -470,7 +470,7 @@ en:`
 
 <h3>Comparing adverbs</h3>
 <ul class="ex">
-<li>Can you speak <span class="r2">more slowly</span>? <span class="pt">— <s>slowlier</s></span></li>
+<li>Can you speak <span class="r2">more slowly</span>?</li>
 <li>She runs <span class="r2">faster</span> than me.</li>
 <li>He sings <span class="r2">better</span> than I do. <span class="pt">— well, better, best</span></li>
 </ul>
