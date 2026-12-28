@@ -29,10 +29,10 @@ const UI = { pt:{
   mailNews:"Quero receber também novidades sobre inglês: conteúdos, e-books, workshops e webinars. Posso cancelar quando quiser.",
   mailSend:"Enviar", mailSending:"Enviando…", mailBad:"Confira o endereço de e-mail.",
   mailOk:"Código enviado. Se a mensagem não chegar em alguns minutos, verifique a caixa de spam.",
-  mailOkNews:"Código enviado. Para receber as novidades, toque no link de confirmação da segunda mensagem.",
+  mailOkNews:"Código enviado. Para receber as novidades, toque no link de confirmação que está na mensagem. Se ela não chegar em alguns minutos, verifique a caixa de spam.",
   mailNoNews:"Código enviado, mas não foi possível fazer a inscrição nas novidades. Tente novamente mais tarde.",
   mailLimit:"Limite de envios atingido. Anote o código e tente novamente mais tarde.", mailFail:"Não foi possível enviar agora. Anote o código.",
-  mailPriv:"Como o e-mail é usado", confTitle:"Inscrição confirmada", confText:"Você receberá as novidades por e-mail. Toda mensagem traz um link para cancelar.", confBtn:"Ir para o site",
+  mailPriv:"Como o e-mail é usado", confTitle:"Inscrição confirmada", confText:"Você receberá as novidades por e-mail. Toda mensagem traz um link para cancelar.", confBtn:"Ir para o site", confWait:"Confirmando a inscrição…", confBad:"Este link não é válido ou já venceu. Peça o código por e-mail outra vez, com a opção de novidades marcada.", confFail:"Não foi possível confirmar agora. Tente novamente em instantes.",
   gateSubMail:"Seu código de quatro palavras em inglês guarda o seu progresso, sem cadastro e sem senha.",
   moveMsg:"O Four Words vai mudar de endereço em breve, para <b>fourwordsenglish.com</b>. Guarde o seu código antes da mudança: será preciso digitá-lo no endereço novo. O progresso continua o mesmo.",
   moveCopy:"Copiar código", moveDone:"Já guardei",
@@ -128,10 +128,10 @@ en:{
   mailNews:"I would also like news about English: new content, ebooks, workshops and webinars. I can unsubscribe at any time.",
   mailSend:"Send", mailSending:"Sending…", mailBad:"Check the email address.",
   mailOk:"Code sent. If the message does not arrive in a few minutes, check your spam folder.",
-  mailOkNews:"Code sent. To receive the news, tap the confirmation link in the second message.",
+  mailOkNews:"Code sent. To receive the news, tap the confirmation link in the message. If it does not arrive in a few minutes, check your spam folder.",
   mailNoNews:"Code sent, but the news subscription failed. Try again later.",
   mailLimit:"Sending limit reached. Write the code down and try again later.", mailFail:"The message could not be sent now. Write the code down.",
-  mailPriv:"How the address is used", confTitle:"Subscription confirmed", confText:"You will receive the news by email. Every message has an unsubscribe link.", confBtn:"Go to the site",
+  mailPriv:"How the address is used", confTitle:"Subscription confirmed", confText:"You will receive the news by email. Every message has an unsubscribe link.", confBtn:"Go to the site", confWait:"Confirming your subscription…", confBad:"This link is not valid or has expired. Ask for the code by email again, with the news option ticked.", confFail:"The subscription could not be confirmed now. Try again in a moment.",
   gateSubMail:"Your four-word code in English keeps your progress, with no sign-up and no password.",
   moveMsg:"Four Words is moving soon to <b>fourwordsenglish.com</b>. Save your code before the move: you will need to enter it at the new address. Your progress stays the same.",
   moveCopy:"Copy code", moveDone:"I saved it",
@@ -752,6 +752,7 @@ function route(){
     try{ h==="testar-email" ? localStorage.setItem("fw_mailtest","1") : localStorage.removeItem("fw_mailtest"); }catch(e){}
     history.replaceState(null, "", location.pathname); location.reload(); return;
   }
+  if(h.startsWith("confirmar=")){ confirmNews(h.slice(10)); return; }
   if(h==="confirmado"){ renderConfirmed(); window.scrollTo(0,0); return; }
   if(h==="conteudo"){ if(S.code) track("home",{d:"content"}); renderContent(); window.scrollTo(0,0); return; }
   if(!S.code){ renderGate(); return; }
@@ -972,6 +973,21 @@ function wireMail(){
     }catch(err){ say("mailFail", true); }
     go.disabled = false;
   };
+}
+/* Link de confirmação da mensagem (#confirmar=…): envia o link à função e, se der certo, troca o endereço por #confirmado, para não repetir. */
+async function confirmNews(tok){
+  setHeader();
+  app.innerHTML = `<div class="card center" data-css="max-width:520px;margin:24px auto"><p id="cfMsg" role="status">${t("confWait")}</p></div>`;
+  let k = "confFail", ok = false;
+  try{
+    const r = await fetch(`${SB_URL}/functions/v1/email`, {method:"POST", headers:{"apikey":SB_KEY,"Content-Type":"application/json"}, body:JSON.stringify({confirm:tok})});
+    ok = r.ok; if(r.status===400) k = "confBad";
+  }catch(e){}
+  if(ok){ history.replaceState(null, "", "#confirmado"); renderConfirmed(); return; }
+  const m = $("#cfMsg"); if(!m) return;
+  m.textContent = t(k); m.insertAdjacentHTML("afterend", `<div class="row" data-css="justify-content:center">${k==="confFail" ? `<button class="btn" id="cfRe">${t("retry")}</button>` : ""}<button class="btn plain" id="cfGo">${t("confBtn")}</button></div>`);
+  if($("#cfRe")) $("#cfRe").onclick = () => confirmNews(tok);
+  $("#cfGo").onclick = () => { location.hash = ""; };
 }
 function renderConfirmed(){
   setHeader();

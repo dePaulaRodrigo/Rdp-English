@@ -5,7 +5,7 @@
 
 **Regras**
 - Opcional: nunca bloqueia a entrada. Aparece no código novo e em "Seu código".
-- Duas permissões: receber o código e receber novidades (caixa desmarcada, confirmação por link).
+- Duas permissões: receber o código e receber novidades (caixa desmarcada). A confirmação da lista vai na própria mensagem do código desde 28/12/2026, porque a segunda mensagem caiu no spam.
 - A lista é só sobre inglês. Outros assuntos pedem outra autorização.
 - O banco do site nunca guarda o e-mail. A lista fica no Brevo, sem o código.
 - Brevo: registro de envios por 1 mês, sem guardar cópia do conteúdo (configurado pelo Rodrigo em 28/12/2026).
