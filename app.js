@@ -23,8 +23,8 @@ const UI = { pt:{
   saveRejected:"O servidor recusou o envio do progresso. Ele continua salvo neste aparelho.",
   logoutPending:"Sem conexão: o progresso ainda não enviado fica neste aparelho e será enviado na próxima vez que você entrar com este código aqui.",
   newCodeTitle:"Guarde estas <span class=\"hl\">quatro palavras.</span>", newCodeSub:"Anote-as em algum lugar seguro. É com este código que você volta ao seu progresso. Quem tiver o código vê a sua sessão.",
-  copyCode:"Copiar código", copy:"Copiar", noted:"Anotei, continuar", copied:"Código copiado.", copyFail:"Não foi possível copiar. Anote o código.",
-  yourCode:"Seu código", showCode:"Mostrar código", hideCode:"Ocultar código", logout:"Sair", logoutNote:"Ao sair, o progresso continua guardado com este código.",
+  copy:"Copiar", noted:"Anotei, continuar", copied:"Código copiado.", copyFail:"Não foi possível copiar. Anote o código.",
+  yourCode:"Seu código", showCode:"Mostrar", hideCode:"Ocultar", logout:"Sair", logoutNote:"Ao sair, o progresso continua guardado com este código.",
   mailTitle:"Quer receber o código por e-mail?", mailSub:"Opcional. Se você não marcar a opção abaixo, o e-mail serve só para enviar o código.", mailLabel:"Seu e-mail",
   mailNews:"Quero receber também novidades sobre inglês: conteúdos, e-books, workshops e webinars. Posso cancelar quando quiser.",
   mailSend:"Enviar", mailSending:"Enviando…", mailBad:"Confira o endereço de e-mail.",
@@ -99,7 +99,7 @@ const UI = { pt:{
   behind:"Lições de níveis anteriores ainda não concluídas ({n})", reviewNone:"Nenhuma lição para revisar.",
   howToUse:"Como usar:", contentNote:"Os níveis vão de A1 (básico) a C1 (avançado). Os links abrem os sites em outra aba; eles têm regras de privacidade próprias. Lista revisada em {d}.",
   footContent:"Conteúdo em inglês", footPrivacy:"Privacidade e termos de uso", privacyPtOnly:"", siteLang:"Idioma do site",
-  settings:"Configurações", themeLbl:"Tema", themeL:"Claro", themeD:"Escuro", codeOnScreen:"Código", codeHid:"Oculto", codeVis:"Visível",
+  settings:"Configurações", themeLbl:"Tema", themeL:"Claro", themeD:"Escuro", contrLbl:"Contraste", contrN:"Normal", contrH:"Alto", codeOnScreen:"Código", codeHid:"Oculto", codeVis:"Visível",
   dailyShort:"Gramática", proShort:"Leitura", contentShort:"Conteúdo", nShown1:"1 lição", nShownN:"{n} lições", nText1:"1 texto", nTextN:"{n} textos", nTopicN:"{n} temas", eraRecent:"Recente", eraHist:"Histórico", eraTip:"Recente: dos últimos 15 anos."
 },
 en:{
@@ -120,8 +120,8 @@ en:{
   logoutPending:"No connection: the progress not yet sent stays on this device and will be sent the next time you enter this code here.",
   newCodeTitle:"Keep these <span class=\"hl\">four words.</span>",
   newCodeSub:"Write them down somewhere safe. They are how you get back to your progress. Anyone with the code can see your session.",
-  copyCode:"Copy code", copy:"Copy", noted:"I wrote it down, continue", copied:"Code copied.", copyFail:"Could not copy. Write the code down.",
-  yourCode:"Your code", showCode:"Show code", hideCode:"Hide code", logout:"Log out", logoutNote:"After you log out, your progress stays saved with this code.",
+  copy:"Copy", noted:"Saved, continue", copied:"Code copied.", copyFail:"Could not copy. Write the code down.",
+  yourCode:"Your code", showCode:"Show", hideCode:"Hide", logout:"Log out", logoutNote:"After you log out, your progress stays saved with this code.",
   mailTitle:"Would you like the code by email?", mailSub:"Optional. If you leave the box below unticked, the address is used only to send the code.", mailLabel:"Your email",
   mailNews:"I would also like news about English: new content, ebooks, workshops and webinars. I can unsubscribe at any time.",
   mailSend:"Send", mailSending:"Sending…", mailBad:"Check the email address.",
@@ -191,7 +191,7 @@ en:{
   behind:"Lessons from earlier levels not yet completed ({n})", reviewNone:"No lessons to review.",
   howToUse:"How to use:", contentNote:"Levels go from A1 (basic) to C1 (advanced). The links open the websites in another tab; they have their own privacy rules. List reviewed on {d}.",
   footContent:"English content", footPrivacy:"Privacy and terms of use", privacyPtOnly:"This page is available in Portuguese only.", siteLang:"Site language",
-  settings:"Settings", themeLbl:"Theme", themeL:"Light", themeD:"Dark", codeOnScreen:"Code", codeHid:"Hidden", codeVis:"Visible",
+  settings:"Settings", themeLbl:"Theme", themeL:"Light", themeD:"Dark", contrLbl:"Contrast", contrN:"Normal", contrH:"High", codeOnScreen:"Code", codeHid:"Hidden", codeVis:"Visible",
   dailyShort:"Grammar", proShort:"Reading", contentShort:"Content", nShown1:"1 lesson", nShownN:"{n} lessons", nText1:"1 text", nTextN:"{n} texts", nTopicN:"{n} topics", eraRecent:"Recent", eraHist:"Historical", eraTip:"Recent: from the last 15 years."
 }
 };
@@ -222,9 +222,11 @@ function renderMenu(){
   const th = document.documentElement.dataset.theme==="dark" ? "dark" : "light";
   m.innerHTML = `<div class="setrow"><span>${t("siteLang")}</span>${segBtns("l", UI_LANGS.map(k=>[k,k.toUpperCase()]), uiLang())}</div>
     <div class="setrow"><span>${t("themeLbl")}</span>${segBtns("th", [["light",t("themeL")],["dark",t("themeD")]], th)}</div>
+    <div class="setrow"><span>${t("contrLbl")}</span>${segBtns("ct", [["normal",t("contrN")],["high",t("contrH")]], document.documentElement.dataset.contrast==="high" ? "high" : "normal")}</div>
     ${S.code ? `<div class="setrow"><span>${t("codeOnScreen")}</span>${segBtns("cs", [["0",t("codeHid")],["1",t("codeVis")]], codeShown?"1":"0")}</div>` : ""}`;
   m.querySelectorAll("[data-l]").forEach(x=> x.onclick = () => setLang(x.dataset.l));
   m.querySelectorAll("[data-th]").forEach(x=> x.onclick = () => { if(x.dataset.th!==th) toggleTheme(); });
+  m.querySelectorAll("[data-ct]").forEach(x=> x.onclick = () => setContrast(x.dataset.ct));
   m.querySelectorAll("[data-cs]").forEach(x=> x.onclick = () => { if((x.dataset.cs==="1")!==codeShown) toggleCode(); });
 }
 function openMenu(on){ const m = $("#setMenu"); m.hidden = !on; $("#setBtn").setAttribute("aria-expanded", String(on)); renderMenu(); }
@@ -380,7 +382,7 @@ function sanitize(d){
   if(!isObj(d)) return out;
   if(isObj(d.prefs)){
     out.prefs = {};
-    for(const k of ["lang","native","ui","theme","sort","view"]) if(typeof d.prefs[k]==="string" && d.prefs[k].length<=8) out.prefs[k]=d.prefs[k];
+    for(const k of ["lang","native","ui","theme","contrast","sort","view"]) if(typeof d.prefs[k]==="string" && d.prefs[k].length<=8) out.prefs[k]=d.prefs[k];
     if(typeof d.prefs.t==="number") out.prefs.t = d.prefs.t;
     if(d.prefs.noStats===true) out.prefs.noStats = true;
   }
@@ -985,7 +987,7 @@ function renderNewCode(){
     ${codeBox()}
     <div class="row codeacts" data-css="margin-top:16px">
       ${codeToggleBtn()}
-      <button class="btn plain" id="cp">${t("copyCode")}</button>
+      <button class="btn plain" id="cp">${t("copy")}</button>
       <button class="btn" id="go">${t("noted")}</button>
     </div>
     ${mailBox()}
@@ -1891,12 +1893,26 @@ const THEME_KEY = "ep-theme";
 const okTheme = v => v==="light" || v==="dark";
 const darkMQ = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
 function storedTheme(){ try{ const v = localStorage.getItem(THEME_KEY); return okTheme(v) ? v : null; }catch(e){ return null; } }
+/* Contraste alto (28/12/2026): mesma lógica do tema. Sem escolha, segue o aparelho (prefers-contrast). */
+const CONTRAST_KEY = "ep-contrast";
+const okContrast = v => v==="normal" || v==="high";
+const contrastMQ = window.matchMedia ? matchMedia("(prefers-contrast: more)") : null;
+function storedContrast(){ try{ const v = localStorage.getItem(CONTRAST_KEY); return okContrast(v) ? v : null; }catch(e){ return null; } }
+function setContrast(v){
+  if(!okContrast(v)) return;
+  try{ localStorage.setItem(CONTRAST_KEY, v); }catch(e){}
+  if(S.data){ S.data.prefs = Object.assign({}, S.data.prefs, {contrast:v}); persist(S.data.prefs); }
+  applyTheme();
+}
 function applyTheme(fromCode){
   const c = S.data && S.data.prefs && S.data.prefs.theme;
   if(fromCode && okTheme(c)){ try{ localStorage.setItem(THEME_KEY, c); }catch(e){} }
   const pick = (okTheme(c) ? c : null) || storedTheme();
   const th = pick || (darkMQ && darkMQ.matches ? "dark" : "light");
   document.documentElement.dataset.theme = th;
+  const cc = S.data && S.data.prefs && S.data.prefs.contrast;
+  if(fromCode && okContrast(cc)){ try{ localStorage.setItem(CONTRAST_KEY, cc); }catch(e){} }
+  document.documentElement.dataset.contrast = (okContrast(cc) ? cc : null) || storedContrast() || (contrastMQ && contrastMQ.matches ? "high" : "normal");
   renderMenu();
 }
 function toggleTheme(){

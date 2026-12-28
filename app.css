@@ -433,5 +433,31 @@ h1+.resbar{margin-top:8px}
 .mailnews input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:var(--brand)}
 #mailMsg:empty{display:none}
 #mailMsg.bad{color:var(--bad)}
-/* Código novo: o botão principal ocupa a linha inteira */
-.codeacts #go{flex:1 1 100%;padding:15px 18px;font-size:18px}
+/* Código novo: os três botões na mesma linha, também no celular */
+.codeacts{flex-wrap:nowrap;gap:8px}
+.codeacts .btn{flex:0 1 auto;padding:13px 16px;font-size:16px;white-space:nowrap}
+.codeacts #go{flex:1 1 auto}
+@media (max-width:420px){ .codeacts{gap:6px} .codeacts .btn{padding:12px 10px;font-size:14px} }
+@media (max-width:350px){ .codeacts .btn{padding:11px 6px;font-size:12.5px} }
+/* Contraste alto: textos em 7:1 ou mais e contornos fortes, no claro e no escuro */
+:root[data-contrast="high"]{
+  --bg:#ffffff; --card:#ffffff; --ink:#000000; --muted:#333333; --line:#6b6b6b;
+  --soft:#ffffff; --chip:#ffffff; --field:#ffffff; --optline:#000000; --ctl:#000000;
+  --brand:#7a3a17; --on-brand:#ffffff; --focus:#003f7d; --sel:#00508c; --sel-soft:#cfe6fa;
+  --ok:#0f5127; --ok-soft:#dff3e4; --bad:#8c0f0f; --bad-soft:#fde4e1; --warn-soft:#fff1c2; --r1:#8a2a00; --r2:#00534b; --r3:#5a1aa8; --r4:#614300;
+}
+:root[data-theme="dark"][data-contrast="high"]{
+  --bg:#000000; --card:#000000; --ink:#ffffff; --muted:#dedede; --line:#9a9a9a;
+  --soft:#000000; --chip:#000000; --field:#000000; --optline:#ffffff; --ctl:#ffffff;
+  --primary:#ffffff; --brand:#ffb685; --on-brand:#000000; --focus:#8fd0ff; --sel:#7cc8ff; --sel-soft:#00355c;
+  --ok:#8ff0ad; --ok-soft:#00330f; --bad:#ffb0a8; --bad-soft:#4a0500; --warn-soft:#3d3000; --r1:#ffa97d; --r2:#6fe6d6; --r3:#d4baff; --r4:#ffd24a;
+  --top:#000000; --on-top:#ffffff;
+}
+:root[data-contrast="high"] .btn.plain,:root[data-contrast="high"] .btn.plain:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+:root[data-contrast="high"] .btn.ghost{border-width:2px}
+:root[data-contrast="high"] .opt.sel,:root[data-contrast="high"] .chip.sel{box-shadow:0 0 0 2px var(--sel)}
+:root[data-contrast="high"] .bar{box-shadow:0 0 0 1px var(--ink)}
+:root[data-contrast="high"] .bigcode{border:2px solid var(--ink)}
+:root[data-contrast="high"] .top{border-bottom:1px solid var(--on-top)}
+:root[data-contrast="high"] :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+:root[data-contrast="high"] ::placeholder{color:var(--muted);opacity:1}

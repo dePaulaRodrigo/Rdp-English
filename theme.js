@@ -1,2 +1,2 @@
-/* Tema antes da primeira pintura (evita piscar claro/escuro). */
-(function(){var t=null;try{t=localStorage.getItem("ep-theme");}catch(e){}if(t!=="light"&&t!=="dark")t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";document.documentElement.dataset.theme=t;})();
+/* Tema e contraste antes da primeira pintura (evita piscar claro/escuro). */
+(function(){var t=null;try{t=localStorage.getItem("ep-theme");}catch(e){}if(t!=="light"&&t!=="dark")t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";document.documentElement.dataset.theme=t;var c=null;try{c=localStorage.getItem("ep-contrast");}catch(e){}if(c!=="normal"&&c!=="high")c=(window.matchMedia&&matchMedia("(prefers-contrast: more)").matches)?"high":"normal";document.documentElement.dataset.contrast=c;})();
