@@ -25,6 +25,8 @@ const UI = { pt:{
   newCodeTitle:"Guarde estas <span class=\"hl\">quatro palavras.</span>", newCodeSub:"Anote-as em algum lugar seguro. É com este código que você volta ao seu progresso. Quem tiver o código vê a sua sessão.",
   copyCode:"Copiar código", copy:"Copiar", noted:"Anotei, continuar", copied:"Código copiado.", copyFail:"Não foi possível copiar. Anote o código.",
   yourCode:"Seu código", showCode:"Mostrar código", hideCode:"Ocultar código", logout:"Sair", logoutNote:"Ao sair, o progresso continua guardado com este código.",
+  moveMsg:"O Four Words vai mudar de endereço em breve, para <b>fourwordsenglish.com</b>. Guarde o seu código antes da mudança: será preciso digitá-lo no endereço novo. O progresso continua o mesmo.",
+  moveCopy:"Copiar código", moveDone:"Já guardei",
   lessons:"Lições", lessonsSub:"Gramática praticada com o vocabulário da sua área.",
   welcomeTitle:"Bem-vindo ao Four Words",
   welcome1:"Pratique inglês com lições de gramática e leituras, cada uma com explicação e exercícios corrigidos na hora.",
@@ -113,6 +115,8 @@ en:{
   newCodeSub:"Write them down somewhere safe. They are how you get back to your progress. Anyone with the code can see your session.",
   copyCode:"Copy code", copy:"Copy", noted:"I wrote it down, continue", copied:"Code copied.", copyFail:"Could not copy. Write the code down.",
   yourCode:"Your code", showCode:"Show code", hideCode:"Hide code", logout:"Log out", logoutNote:"After you log out, your progress stays saved with this code.",
+  moveMsg:"Four Words is moving soon to <b>fourwordsenglish.com</b>. Save your code before the move: you will need to enter it at the new address. Your progress stays the same.",
+  moveCopy:"Copy code", moveDone:"I saved it",
   lessons:"Lessons", lessonsSub:"Grammar practice with the vocabulary of your field.",
   welcomeTitle:"Welcome to Four Words",
   welcome1:"Practice English with grammar lessons and readings, each with an explanation and exercises corrected instantly.",
@@ -210,8 +214,18 @@ function renderMenu(){
   m.querySelectorAll("[data-cs]").forEach(x=> x.onclick = () => { if((x.dataset.cs==="1")!==codeShown) toggleCode(); });
 }
 function openMenu(on){ const m = $("#setMenu"); m.hidden = !on; $("#setBtn").setAttribute("aria-expanded", String(on)); renderMenu(); }
+/* Aviso da mudança de endereço (28/12/2026): só no endereço antigo e só para quem está com um código aberto. Apagar depois da mudança. */
+function renderMove(){
+  let done = false; try{ done = localStorage.getItem("fw_move")==="1"; }catch(e){}
+  let b = $("#moveBar");
+  if(!S.code || done || !/\.github\.io$/.test(location.hostname)){ if(b) b.remove(); return; }
+  if(!b){ b = document.createElement("div"); b.id = "moveBar"; b.className = "movebar"; b.setAttribute("role","status"); app.before(b); }
+  b.innerHTML = `<p>${t("moveMsg")}</p><div class="row"><button class="btn" id="mvCopy" type="button">${t("moveCopy")}</button><button class="btn plain" id="mvDone" type="button">${t("moveDone")}</button></div>`;
+  $("#mvCopy").onclick = copyCode;
+  $("#mvDone").onclick = () => { try{ localStorage.setItem("fw_move","1"); }catch(e){} b.remove(); };
+}
 function renderChrome(){
-  renderMenu();
+  renderMenu(); renderMove();
   const f = $("#foot"); if(f) f.innerHTML = `<a href="#conteudo">${t("footContent")}</a><a href="#privacidade">${t("footPrivacy")}</a>`;
 }
 function t(key, vars){
