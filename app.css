@@ -432,7 +432,3 @@ h1+.resbar{margin-top:8px}
 .mailnews input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:var(--brand)}
 #mailMsg:empty{display:none}
 #mailMsg.bad{color:var(--bad)}
-/* Aviso da mudança de endereço (temporário) */
-.movebar{max-width:720px;margin:16px auto 0;padding:14px 18px;background:var(--warn-soft);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);box-sizing:border-box;width:calc(100% - 32px)}
-.movebar p{margin:0 0 10px;font-size:15px}
-.movebar .btn{padding:9px 14px;font-size:15px}

@@ -34,8 +34,6 @@ const UI = { pt:{
   mailLimit:"Limite de envios atingido. Anote o código e tente novamente mais tarde.", mailFail:"Não foi possível enviar agora. Anote o código.",
   mailPriv:"Como o e-mail é usado", confTitle:"Inscrição confirmada", confText:"Você receberá as novidades por e-mail. Toda mensagem traz um link para cancelar.", confBtn:"Ir para o site", confWait:"Confirmando a inscrição…", confBad:"Este link não é válido ou já venceu. Peça o código por e-mail outra vez, com a opção de novidades marcada.", confFail:"Não foi possível confirmar agora. Tente novamente em instantes.",
   gateSubMail:"Seu código de quatro palavras em inglês guarda o seu progresso, sem cadastro e sem senha.",
-  moveMsg:"O Four Words vai mudar de endereço em breve, para <b>fourwordsenglish.com</b>. Guarde o seu código antes da mudança: será preciso digitá-lo no endereço novo. O progresso continua o mesmo.",
-  moveCopy:"Copiar código", moveDone:"Já guardei",
   lessons:"Lições", lessonsSub:"Gramática praticada com o vocabulário da sua área.",
   welcomeTitle:"Bem-vindo ao Four Words",
   welcome1:"Pratique inglês com lições de gramática e leituras, cada uma com explicação e exercícios corrigidos na hora.",
@@ -133,8 +131,6 @@ en:{
   mailLimit:"Sending limit reached. Write the code down and try again later.", mailFail:"The message could not be sent now. Write the code down.",
   mailPriv:"How the address is used", confTitle:"Subscription confirmed", confText:"You will receive the news by email. Every message has an unsubscribe link.", confBtn:"Go to the site", confWait:"Confirming your subscription…", confBad:"This link is not valid or has expired. Ask for the code by email again, with the news option ticked.", confFail:"The subscription could not be confirmed now. Try again in a moment.",
   gateSubMail:"Your four-word code in English keeps your progress, with no sign-up and no password.",
-  moveMsg:"Four Words is moving soon to <b>fourwordsenglish.com</b>. Save your code before the move: you will need to enter it at the new address. Your progress stays the same.",
-  moveCopy:"Copy code", moveDone:"I saved it",
   lessons:"Lessons", lessonsSub:"Grammar practice with the vocabulary of your field.",
   welcomeTitle:"Welcome to Four Words",
   welcome1:"Practice English with grammar lessons and readings, each with an explanation and exercises corrected instantly.",
@@ -232,18 +228,8 @@ function renderMenu(){
   m.querySelectorAll("[data-cs]").forEach(x=> x.onclick = () => { if((x.dataset.cs==="1")!==codeShown) toggleCode(); });
 }
 function openMenu(on){ const m = $("#setMenu"); m.hidden = !on; $("#setBtn").setAttribute("aria-expanded", String(on)); renderMenu(); }
-/* Aviso da mudança de endereço (28/12/2026): só no endereço antigo e só para quem está com um código aberto. Apagar depois da mudança. */
-function renderMove(){
-  let done = false; try{ done = localStorage.getItem("fw_move")==="1"; }catch(e){}
-  let b = $("#moveBar");
-  if(!S.code || done || !/\.github\.io$/.test(location.hostname)){ if(b) b.remove(); return; }
-  if(!b){ b = document.createElement("div"); b.id = "moveBar"; b.className = "movebar"; b.setAttribute("role","status"); app.before(b); }
-  b.innerHTML = `<p>${t("moveMsg")}</p><div class="row"><button class="btn" id="mvCopy" type="button">${t("moveCopy")}</button><button class="btn plain" id="mvDone" type="button">${t("moveDone")}</button></div>`;
-  $("#mvCopy").onclick = copyCode;
-  $("#mvDone").onclick = () => { try{ localStorage.setItem("fw_move","1"); }catch(e){} b.remove(); };
-}
 function renderChrome(){
-  renderMenu(); renderMove();
+  renderMenu();
   const f = $("#foot"); if(f) f.innerHTML = `<a href="#conteudo">${t("footContent")}</a><a href="#privacidade">${t("footPrivacy")}</a>`;
 }
 function t(key, vars){
@@ -748,10 +734,6 @@ function route(){
   const MERGED = {"going-to":"will"};
   if(MERGED[h]){ location.replace("#"+MERGED[h]); return; }
   if(h==="privacidade"){ renderPrivacy(); window.scrollTo(0,0); return; }
-  if(h==="testar-email" || h==="testar-email-fim"){
-    try{ h==="testar-email" ? localStorage.setItem("fw_mailtest","1") : localStorage.removeItem("fw_mailtest"); }catch(e){}
-    history.replaceState(null, "", location.pathname); location.reload(); return;
-  }
   if(h.startsWith("confirmar=")){ confirmNews(h.slice(10)); return; }
   if(h==="confirmado"){ renderConfirmed(); window.scrollTo(0,0); return; }
   if(h==="conteudo"){ if(S.code) track("home",{d:"content"}); renderContent(); window.scrollTo(0,0); return; }
@@ -778,8 +760,8 @@ function route(){
 }
 /* ---------- Privacidade e termos de uso ----------
    Contato público do responsável (canal exigido pela LGPD para agentes de pequeno porte). */
-const PRIVACY_CONTACT = "rodrigogp98@gmail.com";
-const PRIVACY_UPDATED = "17/12/2026";
+const PRIVACY_CONTACT = "contato@fourwordsenglish.com";
+const PRIVACY_UPDATED = "28/12/2026";
 function renderPrivacy(){
   setHeader();
   const contact = PRIVACY_CONTACT ? `<a href="mailto:${esc(PRIVACY_CONTACT)}">${esc(PRIVACY_CONTACT)}</a>` : "o professor responsável pelo site";
@@ -942,11 +924,9 @@ function applyServer(server, redraw){
 }
 
 /* ---------- Código por e-mail e novidades (26/12/2026) ----------
-   Desligado para os alunos até o teste do Rodrigo. Para ligar para todos: MAIL_LIVE = true (a página de privacidade muda junto).
-   Teste: abrir o site com #testar-email liga o formulário só naquele aparelho; #testar-email-fim desliga.
+   Ligado para todos em 28/12/2026. Para desligar numa emergência: MAIL_ON = false (a página de privacidade muda junto).
    Envio: função "email" do Supabase (supabase/functions/email). */
-const MAIL_LIVE = false;
-const MAIL_ON = MAIL_LIVE || (()=>{ try{ return localStorage.getItem("fw_mailtest")==="1"; }catch(e){ return false; } })();
+const MAIL_ON = true;
 function mailBox(){
   return MAIL_ON ? `<form class="mailbox" id="mailF" novalidate>
     <h3>${t("mailTitle")}</h3>
