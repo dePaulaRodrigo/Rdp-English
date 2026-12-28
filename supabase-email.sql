@@ -10,6 +10,7 @@ returns integer language sql immutable set search_path to 'public' as $f$
     when 'miss_global_hour'    then 2000  -- códigos errados no total, por hora
     when 'table_max_mb'        then 300   -- tamanho máximo das tabelas (sessões + registro de uso)
     when 'mail_per_ip_hour'    then 10    -- pedidos de e-mail por endereço de internet, por hora
+    when 'mail_per_ip_day'     then 20    -- pedidos de e-mail por endereço de internet, por dia (28/12/2026)
     when 'mail_per_code_day'   then 3     -- pedidos de e-mail por código, por dia
     when 'mail_per_dest_day'   then 3     -- pedidos para o mesmo destinatário, por dia
     when 'mail_global_day'     then 250   -- mensagens no total, por dia (o plano gratuito do Brevo envia 300)
@@ -51,6 +52,7 @@ begin
   v_code := encode(sha256(convert_to('c|' || p_hash || '|' || s, 'UTF8')), 'hex');
   if _count('mail', null, interval '1 day') + n > _limit('mail_global_day') then return 'limite_dia'; end if;
   if _count('mail_ip', v_ip, interval '1 hour') >= _limit('mail_per_ip_hour')
+     or _count('mail_ip', v_ip, interval '1 day') >= _limit('mail_per_ip_day')
      or _count('mail_code', v_code, interval '1 day') >= _limit('mail_per_code_day')
      or _count('mail_to', v_to, interval '1 day') >= _limit('mail_per_dest_day') then return 'limite'; end if;
   insert into rate_events(ip, kind) values (v_ip, 'mail_ip'), (v_code, 'mail_code'), (v_to, 'mail_to');
