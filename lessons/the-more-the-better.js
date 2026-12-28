@@ -162,7 +162,7 @@ pt:`
 <li><b>Comparativo, nunca superlativo.</b><br>✓ The more, the better.<br><span class="no">✗ <s>The most, the best.</s></span></li>
 <li><b>O substantivo ou o adjetivo vão junto com o comparativo.</b><br>✓ The more books you read… The more difficult it is…<br><span class="no">✗ <s>The more you read books…</s> <s>The more it is difficult…</s></span></li>
 <li><b>Sem inversão de pergunta.</b><br>✓ The longer you wait, the harder it gets.<br><span class="no">✗ <s>The longer you wait, the harder does it get.</s></span></li>
-<li><b>Sem MORE duplo nem -⁠ER com MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s> <s>the expensiver it is</s></span></li>
+<li><b>Sem MORE duplo nem -⁠ER com MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s></span></li>
 <li><b>"Cada vez mais" é comparativo repetido.</b><br>✓ It's getting more and more expensive.<br><span class="no">✗ <s>It's getting the more expensive.</s> <s>It's getting each time more expensive.</s></span></li>
 </ul>
 </div>
@@ -326,7 +326,7 @@ en:`
 <li><b>Comparative, never superlative.</b><br>✓ The more, the better.<br><span class="no">✗ <s>The most, the best.</s></span></li>
 <li><b>The noun or adjective goes with the comparative.</b><br>✓ The more books you read… The more difficult it is…<br><span class="no">✗ <s>The more you read books…</s> <s>The more it is difficult…</s></span></li>
 <li><b>No question inversion.</b><br>✓ The longer you wait, the harder it gets.<br><span class="no">✗ <s>The longer you wait, the harder does it get.</s></span></li>
-<li><b>No double MORE, no -⁠ER with MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s> <s>the expensiver it is</s></span></li>
+<li><b>No double MORE, no -⁠ER with MORE.</b><br>✓ The bigger the house, the more expensive it is.<br><span class="no">✗ <s>The more bigger the house…</s></span></li>
 <li><b>"Cada vez mais" is a repeated comparative.</b><br>✓ It's getting more and more expensive.<br><span class="no">✗ <s>It's getting the more expensive.</s> <s>It's getting each time more expensive.</s></span></li>
 </ul>
 </div>
@@ -418,7 +418,7 @@ en:`
         {q:"The later it is, the ___ the streets are.", o:["quieter","quiet","quietest"], a:0, sub:"The second part: the + comparative",
          why:{pt:"A segunda parte também leva the + comparativo.", en:"The second part also takes the + comparative."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — word order and short forms", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — word order and short forms", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Formas curtas", en:"Short forms"},
@@ -431,7 +431,7 @@ en:`
         {q:"\"The more, the merrier\" means: ___", o:["More people make it more fun.","More money makes you happier.","The more you eat, the happier you are."], a:0, sub:"short version",
          why:{pt:"Usado para convidar mais gente.", en:"Used to invite more people."}},
         {part:{pt:"The less, the fewer e irregulares", en:"The less, the fewer and irregular forms"},
-         q:"The less you sleep, the ___ you feel.", o:["worse","badder","worst"], a:0, sub:"less",
+         q:"The less you sleep, the ___ you feel.", o:["worse","bad","worst"], a:0, sub:"less",
          why:{pt:"Bad → worse.", en:"Bad → worse."}},
         {q:"The ___ mistakes you make, the higher your grade.", o:["fewer","less","least"], a:0, sub:"less",
          why:{pt:"Mistakes é contável: fewer.", en:"Mistakes is countable: fewer."}},
@@ -474,7 +474,7 @@ en:`
         ["Duda","I study for hours, but I forget everything!"],
         ["Gui","Do you review? The [[1]] you review, the less you forget. (often)"],
         ["Duda","Not really. I just read and read."],
-        ["Gui","Try practice tests. The [[2]] tests you take, the [[3]] you get. (many / good)"],
+        ["Gui","Try practice tests. The [[2]] (many) tests you take, the [[3]] (good) you get."],
         ["Duda","OK. And my phone? I check it all the time."],
         ["Gui","Put it in another room. The [[4]] distractions, the better. (few)"],
         ["Duda","What about sleep? I sleep five hours."],

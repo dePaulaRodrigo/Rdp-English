@@ -148,7 +148,7 @@ pt:`
 <li><b>"Existe" no começo da frase não vira EXISTS.</b><br>✓ There are many ways to learn.<br><span class="no">✗ <s>Exist many ways to learn.</s> <s>Exists a solution.</s></span></li>
 <li><b>EXIST não vai para o -⁠ING contínuo.</b><br>✓ This problem exists.<br><span class="no">✗ <s>This problem is existing.</s></span></li>
 <li><b>"Não existe isso de…" é THERE'S NO SUCH THING AS.</b><br>✓ There's no such thing as luck.<br><span class="no">✗ <s>Doesn't exist luck.</s> <s>Not exist such thing.</s></span></li>
-<li><b>Existence se escreve com -⁠ENCE.</b><br>✓ existence<br><span class="no">✗ <s>existance</s></span></li>
+<li><b>Existence se escreve com -⁠ENCE.</b><br>✓ existence</li>
 <li><b>"Isso existe?" (é comum?) é IS THAT A THING?</b><br>✓ Is that a thing in Japan?<br><span class="no">✗ <s>Exists that in Japan?</s></span></li>
 </ul>
 </div>
@@ -298,7 +298,7 @@ en:`
 <li><b>Don't start a sentence with EXISTS.</b><br>✓ There are many ways to learn.<br><span class="no">✗ <s>Exist many ways to learn.</s> <s>Exists a solution.</s></span></li>
 <li><b>EXIST takes no continuous -⁠ING.</b><br>✓ This problem exists.<br><span class="no">✗ <s>This problem is existing.</s></span></li>
 <li><b>Use THERE'S NO SUCH THING AS.</b><br>✓ There's no such thing as luck.<br><span class="no">✗ <s>Doesn't exist luck.</s> <s>Not exist such thing.</s></span></li>
-<li><b>Existence is spelled with -⁠ENCE.</b><br>✓ existence<br><span class="no">✗ <s>existance</s></span></li>
+<li><b>Existence is spelled with -⁠ENCE.</b><br>✓ existence</li>
 <li><b>"Is it common?" is IS THAT A THING?</b><br>✓ Is that a thing in Japan?<br><span class="no">✗ <s>Exists that in Japan?</s></span></li>
 </ul>
 </div>
@@ -455,7 +455,8 @@ en:`
         ["Marina","Is it a real holiday?"],
         ["Josh","No, it's just [[11]] on social media."]
       ],
-      bank:["a thing","thing","exist","exists","existed","there's","there are","such","so"],
+      bank:["exist","exists","existed","there's","there are","a thing","thing","such","so"],
+      families:[["exist","exists","existed"],["there's","there are"],["a thing","thing"]],
       answers:{1:["a thing"],2:["thing"],3:["there's"],4:["there's"],5:["exist"],6:["there are"],7:["a thing"],8:["there's"],9:["such"],10:["exists"],11:["a thing"]},
       sub:{1:"be a thing",2:"be a thing",3:"exist / there be",4:"exist / there be",5:"exist",6:"exist / there be",7:"be a thing",8:"exist / there be",9:"no such thing",10:"exist",11:"be a thing"},
       why:{
@@ -488,7 +489,8 @@ en:`
         ["Leo","Deep. Is \"philosophy at 2 a.m.\" [[11]] for you?"],
         ["Maya","Only during exam week!"]
       ],
-      bank:["exist","exists","existed","existence","existing","nonexistent","there is","there are","there were","there must be","such","thing","a thing","the thing is"],
+      bank:["exist","exists","existed","existing","existence","nonexistent","there is","there are","there were","there must be","thing","a thing","the thing is","such"],
+      families:[["exist","exists","existed","existing","existence","nonexistent"],["there is","there are","there were","there must be"],["thing","a thing","the thing is"]],
       answers:{1:["exist"],2:["there must be"],3:["existence"],4:["nonexistent"],5:["the thing is"],6:["there are"],7:["existed"],8:["there were"],9:["existing"],10:["such"],11:["a thing"]},
       sub:{1:"exist",2:"exist / there be",3:"word forms",4:"word forms",5:"the thing is",6:"exist / there be",7:"stative verb",8:"exist / there be",9:"word forms",10:"no such thing",11:"be a thing"},
       why:{

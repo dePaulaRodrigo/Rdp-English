@@ -187,7 +187,7 @@ pt:`
 <li><b>Sem TO depois do modal.</b><br>✓ I should have called.<br><span class="no">✗ <s>I should to have called.</s></span></li>
 <li><b>A dedução negativa é can't have.</b><br>✓ She can't have seen me.<br><span class="no">✗ <s>She mustn't have seen me.</s> — evite a forma contraída</span></li>
 <li><b>Não existe should of.</b><br>✓ I should've called.<br><span class="no">✗ <s>I should of called.</s></span></li>
-<li><b>Não use o passado do modal sozinho para o passado.</b><br>✓ He must have been tired.<br><span class="no">✗ <s>He must was tired.</s> <s>He musted be tired.</s></span></li>
+<li><b>Não use o passado do modal sozinho para o passado.</b><br>✓ He must have been tired.<br><span class="no">✗ <s>He must was tired.</s></span></li>
 </ul>
 </div>
 </div>
@@ -375,7 +375,7 @@ en:`
 <li><b>No TO after the modal.</b><br>✓ I should have called.<br><span class="no">✗ <s>I should to have called.</s></span></li>
 <li><b>A negative deduction is can't have.</b><br>✓ She can't have seen me.<br><span class="no">✗ <s>She mustn't have seen me.</s> — avoid the contracted form</span></li>
 <li><b>should of does not exist.</b><br>✓ I should've called.<br><span class="no">✗ <s>I should of called.</s></span></li>
-<li><b>Don't put the modal in the past on its own.</b><br>✓ He must have been tired.<br><span class="no">✗ <s>He must was tired.</s> <s>He musted be tired.</s></span></li>
+<li><b>Don't put the modal in the past on its own.</b><br>✓ He must have been tired.<br><span class="no">✗ <s>He must was tired.</s></span></li>
 </ul>
 </div>
 </div>

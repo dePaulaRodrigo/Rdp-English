@@ -474,7 +474,7 @@ en:`
     </table>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — adjective or adverb?", type:"mc", rev:1,
+    { id:"mc-easy", title:"Multiple choice — adjective or adverb?", type:"mc", rev:2,
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {part:{pt:"Adjetivo + substantivo, verbo + advérbio", en:"Adjective + noun, verb + adverb"},
@@ -482,7 +482,7 @@ en:`
          why:{pt:"Descreve a ação: advérbio.", en:"It describes the action: adverb."}},
         {q:"The singer has a ___ voice.", o:["beautiful","beautifully","beauty"], a:0, sub:"adjective",
          why:{pt:"Descreve o substantivo voice: adjetivo.", en:"It describes the noun voice: adjective."}},
-        {q:"She sings ___.", o:["beautifully","beautiful","beautifuly"], a:0, sub:"adverb",
+        {q:"She sings ___.", o:["beautifully","beautiful","beauty"], a:0, sub:"adverb",
          why:{pt:"Descreve o verbo sing: advérbio.", en:"It describes the verb sing: adverb."}},
         {q:"The food arrived ___.", o:["quickly","quick","quickness"], a:0, sub:"adverb",
          why:{pt:"Descreve a ação: advérbio.", en:"It describes the action: adverb."}},
@@ -499,7 +499,7 @@ en:`
         {q:"He answered ___.", o:["quickly","quick","quickness"], a:0, sub:"Adjective + noun, verb + adverb",
          why:{pt:"Descreve a ação: advérbio.", en:"Describes the action: adverb."}},
         {part:{pt:"Look, feel, sound, taste, smell", en:"Look, feel, sound, taste, smell"},
-         q:"This pasta tastes ___.", o:["delicious","deliciously","delicioused"], a:0, sub:"linking verbs",
+         q:"This pasta tastes ___.", o:["delicious","deliciously","deliciousness"], a:0, sub:"linking verbs",
          why:{pt:"Taste é verbo de ligação: adjetivo.", en:"Taste is a linking verb: adjective."}},
         {q:"That sounds ___! Let's go.", o:["great","greatly","greatness"], a:0, sub:"linking verbs",
          why:{pt:"Sound é verbo de ligação: adjetivo.", en:"Sound is a linking verb: adjective."}},
@@ -520,7 +520,7 @@ en:`
         {q:"The baby looks ___.", o:["sleepy","sleepily","sleep"], a:0, sub:"Look, feel, sound, taste, smell",
          why:{pt:"Look, feel, sound, taste, smell, seem + adjetivo.", en:"Look, feel, sound, taste, smell, seem + adjective."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — word families", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — word families", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a forma correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct form for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Antes de adjetivo e de particípio", en:"Before an adjective or a participle"},
@@ -550,7 +550,7 @@ en:`
          why:{pt:"-less = sem: useless.", en:"-less = without: useless."}},
         {q:"We need to ___ the trip. (organizar, inglês americano)", o:["organize","organise","organization"], a:0, sub:"word families",
          why:{pt:"Verbo com -ize no inglês americano.", en:"Verb with -ize in American English."}},
-        {q:"Muslims ___ during Ramadan.", o:["fast","fastly","fasting"], a:0, sub:"same form",
+        {q:"Muslims ___ during Ramadan.", o:["fast","fasts","fasting"], a:0, sub:"same form",
          why:{pt:"Fast também é verbo: jejuar.", en:"Fast is also a verb: not to eat."}},
         {q:"It became ___ that the singer was tired.", o:["clear","clearly","clarity"], a:0, sub:"linking verbs",
          why:{pt:"Become é verbo de ligação: adjetivo.", en:"Become is a linking verb: adjective."}},
@@ -559,7 +559,7 @@ en:`
         {part:{pt:"Well e outros casos", en:"Well and other cases"},
          q:"\"How are you?\" — \"I'm ___, thanks.\"", o:["well","wellness","goodly"], a:0, sub:"well",
          why:{pt:"Well como adjetivo = bem de saúde.", en:"Well as an adjective = healthy."}},
-        {q:"This song is really ___. I can't stop singing it.", o:["catchy","catchily","catch"], a:0, sub:"adjective",
+        {q:"This song is really ___. I can't stop singing it.", o:["catchy","caught","catch"], a:0, sub:"adjective",
          why:{pt:"Depois de be: adjetivo.", en:"After be: adjective."}}
       ]},
     { id:"dialogue-medium", title:"Dialogue: Writing a Restaurant Review", type:"gap", layout:"dialogue",
@@ -593,7 +593,7 @@ en:`
         9:{pt:"Modifica o adjetivo loud: advérbio.", en:"It modifies the adjective loud: adverb."},
         10:{pt:"Modifica o verbo go: advérbio.", en:"It modifies the verb go: adverb."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The Book Club", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: The Book Club", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo sem pistas. O banco tem formas da mesma família.", en:"Complete the dialogue without cues. The bank has forms from the same word family."},
       scene:{pt:"No clube do livro, Ana e Rui discutem o romance do mês: Frankenstein, de Mary Shelley, publicado em 1818.", en:"At the book club, Ana and Rui discuss the novel of the month: Frankenstein, by Mary Shelley, published in 1818."},
       lines:[
@@ -608,7 +608,7 @@ en:`
         ["Ana","Some people call it the first science fiction novel."],
         ["Rui","It's [[8]] one of the first. I'd [[9]] recommend it."]
       ],
-      bank:["beautifully","beautiful","slow","slowly","carefully","careful","lonely","lonelily","cruelly","cruel","loneliness","responsibility","responsible","certainly","certain","highly","high"],
+      bank:["beautifully","beautiful","slow","slowly","carefully","careful","lonely","loner","cruelly","cruel","loneliness","responsibility","responsible","certainly","certain","highly","high"],
       answers:{1:["beautifully"],2:["slow"],3:["carefully"],4:["lonely"],5:["cruelly"],6:["loneliness"],7:["responsibility"],8:["certainly"],9:["highly"]},
       sub:{1:"adverb",2:"linking verbs",3:"adverb",4:"linking verbs",5:"adverb",6:"word families",7:"word families",8:"adverb",9:"adverb"},
       why:{

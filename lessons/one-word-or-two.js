@@ -490,7 +490,7 @@ en:`
     <p class="note">Autocorrect won't catch <i>its/it's</i> or <i>everyday/every day</i>: both forms exist. That's why the rule matters.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — one word or two?", type:"mc", rev:1,
+    { id:"mc-easy", title:"Multiple choice — one word or two?", type:"mc", rev:3,
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {part:{pt:"Everyday ou every day, maybe ou may be…", en:"Everyday or every day, maybe or may be…"},
@@ -498,13 +498,13 @@ en:`
          why:{pt:"Todo dia: every day.", en:"Each day: every day."}},
         {q:"These are my ___ shoes.", o:["everyday","every day","every-days"], a:0, sub:"every day",
          why:{pt:"Adjetivo: everyday.", en:"Adjective: everyday."}},
-        {q:"___ it will rain later.", o:["Maybe","May be","Mayby"], a:0, sub:"maybe",
+        {q:"___ it will rain later.", o:["Maybe","May be","May"], a:0, sub:"maybe",
          why:{pt:"Talvez: maybe.", en:"Perhaps: maybe."}},
-        {q:"She ___ at home. I'm not sure.", o:["may be","maybe","mays be"], a:0, sub:"maybe",
+        {q:"She ___ at home. I'm not sure.", o:["may be","maybe","may"], a:0, sub:"maybe",
          why:{pt:"Verbo: may be.", en:"Verb: may be."}},
-        {q:"I've ___ eaten, thanks.", o:["already","all ready","allready"], a:0, sub:"already",
+        {q:"I've ___ eaten, thanks.", o:["already","all ready","ready"], a:0, sub:"already",
          why:{pt:"Já: already.", en:"Before now: already."}},
-        {q:"We're ___ to go!", o:["all ready","already","allready"], a:0, sub:"already",
+        {q:"We're ___ to go!", o:["all ready","already","all already"], a:0, sub:"already",
          why:{pt:"Todos prontos: all ready.", en:"All prepared: all ready."}},
         {q:"She walks to work ___.", o:["every day","everyday"], a:0, sub:"Everyday or every day, maybe or may be…",
          why:{pt:"Every day = todos os dias; everyday = cotidiano, antes de substantivo.", en:"Every day = each day; everyday = ordinary, before a noun."}},
@@ -515,7 +515,7 @@ en:`
         {q:"It ___ too late to call him.", o:["may be","maybe"], a:0, sub:"Everyday or every day, maybe or may be…",
          why:{pt:"Maybe = talvez; may be = modal + verbo.", en:"Maybe = perhaps; may be = modal + verb."}},
         {part:{pt:"Its ou it's, your ou you're, then ou than…", en:"Its or it's, your or you're, then or than…"},
-         q:"___ coming to the party? (quem vai)", o:["Who's","Whose","Whos"], a:0, sub:"sound-alikes",
+         q:"___ coming to the party? (quem vai)", o:["Who's","Whose","Who"], a:0, sub:"sound-alikes",
          why:{pt:"Who is: who's.", en:"Who is: who's."}},
         {q:"The dog wagged ___ tail.", o:["its","it's","its'"], a:0, sub:"sound-alikes",
          why:{pt:"Posse: its (sem apóstrofo).", en:"Possession: its (no apostrophe)."}},
@@ -525,7 +525,7 @@ en:`
          why:{pt:"Comparação: than.", en:"Comparison: than."}},
         {q:"We had dinner, and ___ we watched a movie.", o:["then","than","them"], a:0, sub:"sound-alikes",
          why:{pt:"Depois: then.", en:"Next: then."}},
-        {q:"___ right! I agree.", o:["You're","Your","Youre"], a:0, sub:"sound-alikes",
+        {q:"___ right! I agree.", o:["You're","Your","Yours"], a:0, sub:"sound-alikes",
          why:{pt:"You are: you're.", en:"You are: you're."}},
         {q:"The bird is in ___ nest.", o:["its","it's"], a:0, sub:"Its or it's, your or you're, then or than…",
          why:{pt:"Com apóstrofo: it is, you are, who is. Sem apóstrofo: posse.", en:"With an apostrophe: it is, you are, who is. Without one: possession."}},
@@ -536,13 +536,13 @@ en:`
         {q:"___ raining again.", o:["It's","Its"], a:0, sub:"Its or it's, your or you're, then or than…",
          why:{pt:"Com apóstrofo: it is, you are, who is. Sem apóstrofo: posse.", en:"With an apostrophe: it is, you are, who is. Without one: possession."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — tricky pairs", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — tricky pairs", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Sempre separado ou sempre junto", en:"Always two words or always one"},
-         q:"I like you ___!", o:["a lot","alot","allot"], a:0, sub:"always two",
+         q:"I like you ___!", o:["a lot","a lots","allot"], a:0, sub:"always two",
          why:{pt:"Sempre separado: a lot.", en:"Always two words: a lot."}},
-        {q:"I ___ come tomorrow.", o:["cannot","can not","can'not"], a:0, sub:"always one",
+        {q:"I ___ come tomorrow.", o:["cannot","can not","can't to"], a:0, sub:"always one",
          why:{pt:"Sempre junto: cannot.", en:"Always one word: cannot."}},
         {part:{pt:"Sometime, altogether, anyone, anyway", en:"Sometime, altogether, anyone, anyway"},
          q:"Let's meet for coffee ___ next week.", o:["sometime","some time","sometimes"], a:0, sub:"sometime",
@@ -551,11 +551,11 @@ en:`
          why:{pt:"Um tempo: some time.", en:"A period of time: some time."}},
         {q:"It cost $200 ___.", o:["altogether","all together","all-together"], a:0, sub:"altogether",
          why:{pt:"No total: altogether.", en:"In total: altogether."}},
-        {q:"Let's sing ___!", o:["all together","altogether","alltogether"], a:0, sub:"altogether",
+        {q:"Let's sing ___!", o:["all together","altogether","all the together"], a:0, sub:"altogether",
          why:{pt:"Todos juntos: all together.", en:"All in one group: all together."}},
-        {q:"___ can learn to code. It's not magic.", o:["Anyone","Any one","Anyones"], a:0, sub:"anyone",
+        {q:"___ can learn to code. It's not magic.", o:["Anyone","Any one","Anyone's"], a:0, sub:"anyone",
          why:{pt:"Qualquer pessoa: anyone.", en:"Any person: anyone."}},
-        {q:"Pick ___ of these three books.", o:["any one","anyone","anyones"], a:0, sub:"anyone",
+        {q:"Pick ___ of these three books.", o:["any one","anyone","anyone's"], a:0, sub:"anyone",
          why:{pt:"Qualquer um do grupo: any one.", en:"Any single one of a group: any one."}},
         {q:"I was tired. ___, I went to the party. (de qualquer forma)", o:["Anyway","Any way","Anyways way"], a:0, sub:"anyway",
          why:{pt:"De qualquer forma: anyway.", en:"In any case: anyway."}},
@@ -567,7 +567,7 @@ en:`
         {q:"Don't forget to ___ your files.", o:["back up","backup","back-ups"], a:0, sub:"verb × noun",
          why:{pt:"Verbo: back up.", en:"Verb: back up."}},
         {part:{pt:"Sons parecidos", en:"Words that sound alike"},
-         q:"___ house is that? (de quem)", o:["Whose","Who's","Whos"], a:0, sub:"sound-alikes",
+         q:"___ house is that? (de quem)", o:["Whose","Who's","Who"], a:0, sub:"sound-alikes",
          why:{pt:"De quem: whose.", en:"Belonging to whom: whose."}},
         {q:"The kids left ___ toys over ___.", o:["their / there","there / their","they're / there"], a:0, sub:"sound-alikes",
          why:{pt:"Deles: their; lá: there.", en:"Belonging to them: their; place: there."}},
@@ -602,7 +602,7 @@ en:`
         7:{pt:"Posse, da irmã: Her (their seria \"deles\").", en:"Possession, the sister's: Her (their means \"belonging to them\")."},
         8:{pt:"You are: you're.", en:"You are: you're."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The Work Email", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: The Work Email", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o e-mail e a resposta sem pistas. O banco tem distratores.", en:"Complete the email and the reply without cues. The bank has distractors."},
       scene:{pt:"Laura, gerente, escreve para a equipe sobre um sistema novo. O colega Marcos responde.", en:"Laura, a manager, writes to her team about a new system. Her coworker Marcos replies."},
       lines:[
@@ -613,7 +613,7 @@ en:`
         ["Marcos","Hi Laura! I tested it. It's much faster [[8]] the old one."],
         ["Marcos","One thing: the [[9]] page doesn't load on my phone. [[10]], great job!"]
       ],
-      bank:["already","all ready","log in","login","sometime","some time","sometimes","let","lose","loose","Your","You're","than","then","Anyway","Any way","at least","atleast"],
+      bank:["already","all ready","log in","login","sometime","some time","sometimes","let","lose","loose","Your","You're","than","then","Anyway","Any way","at least"],
       answers:{1:["already"],2:["log in"],3:["sometime"],4:["let"],5:["sometime"],6:["lose"],7:["Your"],8:["than"],9:["login"],10:["Anyway"]},
       sub:{1:"already",2:"verb × noun",3:"sometime",4:"sound-alikes",5:"sometime",6:"sound-alikes",7:"sound-alikes",8:"sound-alikes",9:"verb × noun",10:"anyway"},
       why:{
@@ -637,7 +637,7 @@ en:`
         "These are my [[4]] clothes. (everyday / every day)",
         "I need to [[5]] early tomorrow. (setup / set up)",
         "The [[6]] takes ten minutes. (setup / set up)",
-        "Thanks [[7]]! (alot / a lot)",
+        "Thanks [[7]]! (allot / a lot)",
         "Please [[8]] in at the front desk. (check)"
       ],
       answers:{1:["maybe"],2:["may be"],3:["every day"],4:["everyday"],5:["set up"],6:["setup"],7:["a lot"],8:["check"]},
@@ -649,7 +649,7 @@ en:`
         4:{pt:"Adjetivo (do dia a dia): everyday.", en:"Adjective: everyday."},
         5:{pt:"Verbo: separado.", en:"Verb: two words."},
         6:{pt:"Substantivo: junto.", en:"Noun: one word."},
-        7:{pt:"A lot: sempre separado (alot não existe).", en:"A lot: always two words (alot doesn't exist)."},
+        7:{pt:"A lot: sempre separado (allot = distribuir).", en:"A lot: always two words (allot = to distribute)."},
         8:{pt:"Verbo: check in, separado.", en:"Verb: check in, two words."}
       }}
   ]

@@ -521,7 +521,8 @@ en:`
         ["Felipe","OK. And we'd better [[7]] the car. Parking there is impossible."],
         ["Marina","True. I'd rather take a taxi [[8]] drive around for an hour."]
       ],
-      bank:["rather","to","better","not","eating","go","not take","than","to eat","going to","to not","to go"],
+      bank:["go","to go","going to","eating","to eat","not","to not","rather","to","better","not take","than"],
+      families:[["go","to go","going to"],["eating","to eat"],["not","to not"]],
       answers:{1:["rather"],2:["to"],3:["better"],4:["not"],5:["eating","to eat","to go"],6:["go"],7:["not take"],8:["than"]},
       sub:{1:"would rather",2:"prefer",3:"had better",4:"negative",5:"prefer",6:"would rather",7:"negative",8:"would rather"},
       why:{

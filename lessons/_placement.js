@@ -17,7 +17,7 @@ addPlacement({
     { l:"A2", items:[
       {q:"We ___ to Salvador last summer.", o:["went","go","have gone","goes"], a:0, lesson:"past-simple"},
       {q:"___ you ever been to Chile?", o:["Have","Did","Are","Do"], a:0, lesson:"present-perfect"},
-      {q:"In the summer, Rio is ___ than São Paulo.", o:["hotter","more hot","the hottest","hoter"], a:0, lesson:"comparatives"},
+      {q:"In the summer, Rio is ___ than São Paulo.", o:["hotter","more hot","the hottest","more hotter"], a:0, lesson:"comparatives"},
       {q:"\"It's cold in here.\" — \"I ___ close the window.\"", o:["will","am","do","going"], a:0, lesson:"will"},
       {q:"You ___ wear a seat belt. It's the law.", o:["have to","don't have to","has to","must to"], a:0, lesson:"have-to-must"},
       {q:"We don't have ___ bread. Can you buy some?", o:["any","some","many","a"], a:0, lesson:"some-any-few-little"},

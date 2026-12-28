@@ -201,7 +201,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple", rev:1,
+      id:"past-simple", rev:2,
       title:"The Story in the Past",
       type:"gap",
       layout:"text",
@@ -219,7 +219,7 @@ Do not change my ideas. My text:
       opts:{
         "1":["started","starts","starting"],
         "2":["died","dies","dyed"],
-        "3":["noticed","noticeed","notice"],
+        "3":["noticed","notices","notice"],
         "4":["told","telling","tells"],
         "5":["did not","do not","not"]
       },

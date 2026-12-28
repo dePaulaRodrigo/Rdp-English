@@ -34,6 +34,8 @@ const UI = { pt:{
   mailLimit:"Limite de envios atingido. Anote o código e tente novamente mais tarde.", mailFail:"Não foi possível enviar agora. Anote o código.",
   mailPriv:"Como o e-mail é usado", confTitle:"Inscrição confirmada", confText:"Você receberá as novidades por e-mail. Toda mensagem traz um link para cancelar.", confBtn:"Ir para o site",
   gateSubMail:"Seu código de quatro palavras em inglês guarda o seu progresso, sem cadastro e sem senha.",
+  moveMsg:"O Four Words vai mudar de endereço em breve, para <b>fourwordsenglish.com</b>. Guarde o seu código antes da mudança: será preciso digitá-lo no endereço novo. O progresso continua o mesmo.",
+  moveCopy:"Copiar código", moveDone:"Já guardei",
   lessons:"Lições", lessonsSub:"Gramática praticada com o vocabulário da sua área.",
   welcomeTitle:"Bem-vindo ao Four Words",
   welcome1:"Pratique inglês com lições de gramática e leituras, cada uma com explicação e exercícios corrigidos na hora.",
@@ -131,6 +133,8 @@ en:{
   mailLimit:"Sending limit reached. Write the code down and try again later.", mailFail:"The message could not be sent now. Write the code down.",
   mailPriv:"How the address is used", confTitle:"Subscription confirmed", confText:"You will receive the news by email. Every message has an unsubscribe link.", confBtn:"Go to the site",
   gateSubMail:"Your four-word code in English keeps your progress, with no sign-up and no password.",
+  moveMsg:"Four Words is moving soon to <b>fourwordsenglish.com</b>. Save your code before the move: you will need to enter it at the new address. Your progress stays the same.",
+  moveCopy:"Copy code", moveDone:"I saved it",
   lessons:"Lessons", lessonsSub:"Grammar practice with the vocabulary of your field.",
   welcomeTitle:"Welcome to Four Words",
   welcome1:"Practice English with grammar lessons and readings, each with an explanation and exercises corrected instantly.",
@@ -228,8 +232,18 @@ function renderMenu(){
   m.querySelectorAll("[data-cs]").forEach(x=> x.onclick = () => { if((x.dataset.cs==="1")!==codeShown) toggleCode(); });
 }
 function openMenu(on){ const m = $("#setMenu"); m.hidden = !on; $("#setBtn").setAttribute("aria-expanded", String(on)); renderMenu(); }
+/* Aviso da mudança de endereço (28/12/2026): só no endereço antigo e só para quem está com um código aberto. Apagar depois da mudança. */
+function renderMove(){
+  let done = false; try{ done = localStorage.getItem("fw_move")==="1"; }catch(e){}
+  let b = $("#moveBar");
+  if(!S.code || done || !/\.github\.io$/.test(location.hostname)){ if(b) b.remove(); return; }
+  if(!b){ b = document.createElement("div"); b.id = "moveBar"; b.className = "movebar"; b.setAttribute("role","status"); app.before(b); }
+  b.innerHTML = `<p>${t("moveMsg")}</p><div class="row"><button class="btn" id="mvCopy" type="button">${t("moveCopy")}</button><button class="btn plain" id="mvDone" type="button">${t("moveDone")}</button></div>`;
+  $("#mvCopy").onclick = copyCode;
+  $("#mvDone").onclick = () => { try{ localStorage.setItem("fw_move","1"); }catch(e){} b.remove(); };
+}
 function renderChrome(){
-  renderMenu();
+  renderMenu(); renderMove();
   const f = $("#foot"); if(f) f.innerHTML = `<a href="#conteudo">${t("footContent")}</a><a href="#privacidade">${t("footPrivacy")}</a>`;
 }
 function t(key, vars){
@@ -734,6 +748,10 @@ function route(){
   const MERGED = {"going-to":"will"};
   if(MERGED[h]){ location.replace("#"+MERGED[h]); return; }
   if(h==="privacidade"){ renderPrivacy(); window.scrollTo(0,0); return; }
+  if(h==="testar-email" || h==="testar-email-fim"){
+    try{ h==="testar-email" ? localStorage.setItem("fw_mailtest","1") : localStorage.removeItem("fw_mailtest"); }catch(e){}
+    history.replaceState(null, "", location.pathname); location.reload(); return;
+  }
   if(h==="confirmado"){ renderConfirmed(); window.scrollTo(0,0); return; }
   if(h==="conteudo"){ if(S.code) track("home",{d:"content"}); renderContent(); window.scrollTo(0,0); return; }
   if(!S.code){ renderGate(); return; }
@@ -781,7 +799,7 @@ function renderPrivacy(){
     </ul>
     ${MAIL_ON ? `<h2>Se você informar o seu e-mail</h2>
     <ul>
-      <li><b>Para receber o código</b>: o e-mail e o código passam pelo servidor do site só para o envio e não são gravados no banco de dados dele. O envio é feito pelo Brevo, serviço de e-mail que mantém um registro da mensagem (destinatário e conteúdo, inclusive o código) pelo prazo definido na conta do site.</li>
+      <li><b>Para receber o código</b>: o e-mail e o código passam pelo servidor do site só para o envio e não são gravados no banco de dados dele. O envio é feito pelo Brevo, serviço de e-mail que mantém por um mês o registro do envio (destinatário, data e assunto), sem cópia do conteúdo da mensagem.</li>
       <li><b>Para receber novidades</b>: só se você marcar a opção e tocar no link de confirmação. O seu e-mail fica na lista guardada no Brevo, separada do seu progresso, até você cancelar. São mensagens sobre inglês: conteúdos, e-books, workshops e webinars, inclusive pagos. Toda mensagem traz um link para cancelar.</li>
       <li><b>Contra abuso</b>: impressões do e-mail, do código e do endereço de internet, misturadas com o segredo do dia, limitam os envios e são apagadas em até dois dias.</li>
       <li>O Brevo é uma empresa europeia; os dados podem ser tratados fora do Brasil. Para apagar o seu e-mail, use o link de cancelamento ou escreva para ${contact}.</li>
@@ -923,9 +941,11 @@ function applyServer(server, redraw){
 }
 
 /* ---------- Código por e-mail e novidades (26/12/2026) ----------
-   Desligado até existirem o domínio e a conta do Brevo. Para ligar: MAIL_ON = true (a página de privacidade muda junto).
+   Desligado para os alunos até o teste do Rodrigo. Para ligar para todos: MAIL_LIVE = true (a página de privacidade muda junto).
+   Teste: abrir o site com #testar-email liga o formulário só naquele aparelho; #testar-email-fim desliga.
    Envio: função "email" do Supabase (supabase/functions/email). */
-const MAIL_ON = false;
+const MAIL_LIVE = false;
+const MAIL_ON = MAIL_LIVE || (()=>{ try{ return localStorage.getItem("fw_mailtest")==="1"; }catch(e){ return false; } })();
 function mailBox(){
   return MAIL_ON ? `<form class="mailbox" id="mailF" novalidate>
     <h3>${t("mailTitle")}</h3>
@@ -1652,14 +1672,23 @@ function bankOf(ex){
    A ordem fica guardada no progresso (p.optOrder; chave "b" para o banco geral) e muda a cada "Apagar respostas",
    sem repetir a ordem anterior (p.prevOptOrder). */
 function isPerm(a, n){ return Array.isArray(a) && a.length===n && a.every(j=>Number.isInteger(j) && j>=0 && j<n) && new Set(a).size===n; }
+/* Banco com famílias (ex.families: formas do mesmo verbo): embaralha as famílias, nunca as formas dentro delas. */
+function famGroups(ex, base){
+  const seen = new Set(), g = [];
+  base.forEach((w,i)=>{ if(seen.has(i)) return;
+    const f = ex.families.find(f=>f.includes(w)), ix = f ? f.map(x=>base.indexOf(x)) : [i];
+    ix.forEach(j=>seen.add(j)); g.push(ix); });
+  return g;
+}
 function optionsFor(ex, p, n){
   const own = ex.opts && ex.opts[n];
-  const base = own || bankOf(ex), key = own ? String(n) : "b";
+  const base = own || bankOf(ex), fam = !own && ex.families, key = own ? String(n) : fam ? "f" : "b";
   if(!own && ex._fixed) return base;   /* partículas (up, down, in...) ficam na ordem lógica */
   p.optOrder = isObj(p.optOrder) ? p.optOrder : {};
   if(!isPerm(p.optOrder[key], base.length)){
     const prev = isObj(p.prevOptOrder) && isPerm(p.prevOptOrder[key], base.length) ? p.prevOptOrder[key] : null;
-    p.optOrder[key] = shuffledIdx(base.length, prev);
+    if(fam){ const g = famGroups(ex, base); p.optOrder[key] = shuffledIdx(g.length).flatMap(i=>g[i]); }
+    else p.optOrder[key] = shuffledIdx(base.length, prev);
     if(isObj(p.prevOptOrder)){ delete p.prevOptOrder[key]; if(!Object.keys(p.prevOptOrder).length) delete p.prevOptOrder; }
     persist();
   }
@@ -1803,7 +1832,10 @@ function openSheet(l, ex, n){
   const p = prog(l.id, ex.id);
   $("#sheetTitle").textContent = lt("blank",{n});
   $("#sheetClear").textContent = lt("clear"); $("#sheetClose").textContent = lt("close");
-  $("#chips").innerHTML = optionsFor(ex, p, n).map(o=>`<button class="chip ${p.answers[n]!==undefined && same(ex,p.answers[n],o)?"sel":""}" data-v="${esc(o)}">${esc(o)}</button>`).join("");
+  const chipHTML = o=>`<button class="chip ${p.answers[n]!==undefined && same(ex,p.answers[n],o)?"sel":""}" data-v="${esc(o)}">${esc(o)}</button>`;
+  const os = optionsFor(ex, p, n), fams = !(ex.opts && ex.opts[n]) && ex.families;
+  $("#chips").innerHTML = fams ? os.map(o=>{ const f = fams.find(f=>f.includes(o)); return !f ? chipHTML(o) : f[0]===o ? `<span class="fam">${f.map(chipHTML).join("")}</span>` : ""; }).join("") : os.map(chipHTML).join("");
+  $("#chips").classList.toggle("fams", !!fams);
   $("#chips").querySelectorAll(".chip").forEach(c=> c.onclick=()=> pick(c.dataset.v));
   $("#sheet").classList.add("open");
   refreshGap();

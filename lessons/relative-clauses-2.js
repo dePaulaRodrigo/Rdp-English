@@ -645,7 +645,8 @@ en:`
         ["Guide","The museum, [[7]] building was once the City Hall and jail, has the tomb of Tiradentes' companions."],
         ["Téo","Can I be the first one [[8]] the next room?"]
       ],
-      bank:["which","that","what","whose","who","whom","taking","taken","to see","seeing"],
+      bank:["taking","taken","to see","seeing","which","that","what","whose","who","whom"],
+      families:[["taking","taken"],["to see","seeing"]],
       answers:{1:["which"],2:["which"],3:["which"],4:["whose"],5:["which"],6:["taking"],7:["whose"],8:["to see"]},
       sub:{1:"commas",2:"which for a clause",3:"of which",4:"whose",5:"which for a clause",6:"reduced",7:"whose",8:"reduced"},
       why:{

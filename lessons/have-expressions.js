@@ -648,6 +648,7 @@ en:`
         ["Marcos","I won't. But first, I'll [[12]] a nap."]
       ],
       bank:["have","has","take","takes","make","do"],
+      families:[["have","has"],["take","takes"]],
       answers:{1:["have"],2:["have","make"],3:["has"],4:["take"],5:["takes"],6:["take"],7:["have"],8:["have"],9:["has"],10:["have"],11:["take"],12:["take"]},
       sub:{1:"have someone over",2:"have: meals",3:"have: possession",4:"take someone to",5:"it takes",6:"take: actions",7:"have: meals",8:"have: meals",9:"have: possession",10:"have: experiences",11:"take: actions",12:"take: actions"},
       why:{
@@ -683,7 +684,8 @@ en:`
         ["Lucas","Of course. And next Sunday, let's [[10]] my parents over and tell them the news."],
         ["Júlia","Good idea. It [[11]] us an hour to drive to their house, so that's easier."]
       ],
-      bank:["have","having","has","take","taking","takes","are having","make","making"],
+      bank:["have","has","having","are having","take","takes","taking","make","making"],
+      families:[["have","has","having","are having"],["take","takes","taking"],["make","making"]],
       answers:{1:["have","take"],2:["have"],3:["taking"],4:["take"],5:["having"],6:["take"],7:["are having"],8:["having"],9:["take"],10:["have"],11:["takes"]},
       sub:{1:"have: experiences",2:"have: meals",3:"take: actions",4:"take: actions",5:"have: meals",6:"it takes",7:"have: experiences",8:"have: experiences",9:"take: actions",10:"have someone over",11:"it takes"},
       why:{

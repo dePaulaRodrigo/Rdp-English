@@ -153,7 +153,7 @@ pt:`
 <li><span class="r1">businesswoman</span> <span class="ar">→</span> <span class="r2">businesswomen</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exceção</span> Palavras que só terminam em <i>-man</i>, sem ser compostas de <i>man</i>, levam S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>. <span class="pt">— <s>Germen</s></span></li>
+<li><span class="tag">Exceção</span> Palavras que só terminam em <i>-man</i>, sem ser compostas de <i>man</i>, levam S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>.</li>
 <li><span class="tag">Exceção</span> <b>persons</b> existe, mas só em textos jurídicos e avisos: <i>Maximum 8 persons</i> (num elevador). No dia a dia, <i>people</i>.</li>
 <li><span class="tag">Exceção</span> O mouse do computador tem os dois plurais: <span class="r2">mice</span> ou <span class="r2">mouses</span>.</li>
 </ol>
@@ -496,7 +496,7 @@ pt:`
 <li><b>Information, advice, news e furniture não têm plural.</b><br>✓ I need some information.<br><span class="no">✗ <s>I need some informations.</s></span><br>✓ Can I give you some advice?<br><span class="no">✗ <s>Can I give you an advice?</s></span></li>
 <li><b>People já é plural.</b><br>✓ People are friendly here.<br><span class="no">✗ <s>People is friendly here.</s></span><br><span class="no">✗ <s>Peoples are friendly here.</s></span></li>
 <li><b>The news é singular.</b><br>✓ The news is good.<br><span class="no">✗ <s>The news are good.</s></span></li>
-<li><b>Children, men, women: o plural já está na palavra.</b><br>✓ two children<br><span class="no">✗ <s>two childrens</s></span><br><span class="no">✗ <s>two womans</s></span></li>
+<li><b>Children, men, women: o plural já está na palavra.</b><br>✓ two children<br>✓ two women</li>
 <li><b>O adjetivo não vai para o plural.</b><br>✓ beautiful houses<br><span class="no">✗ <s>beautifuls houses</s></span></li>
 <li><b>Substantivo como adjetivo fica no singular.</b><br>✓ a shoe store<br>✓ a ten-year plan<br><span class="no">✗ <s>a shoes store</s></span></li>
 <li><b>Calça, óculos e tesoura são plurais.</b><br>✓ My pants are new.<br>✓ a pair of scissors<br><span class="no">✗ <s>a pant</s></span><br><span class="no">✗ <s>a scissor</s></span></li>
@@ -657,7 +657,7 @@ en:`
 <li><span class="r1">businesswoman</span> <span class="ar">→</span> <span class="r2">businesswomen</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exception</span> Words that merely end in <i>-man</i>, without being compounds of <i>man</i>, take S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>. <span class="pt">— <s>Germen</s></span></li>
+<li><span class="tag">Exception</span> Words that merely end in <i>-man</i>, without being compounds of <i>man</i>, take S: <span class="r1">human</span> <span class="ar">→</span> <span class="r2">humans</span>, <span class="r1">German</span> <span class="ar">→</span> <span class="r2">Germans</span>.</li>
 <li><span class="tag">Exception</span> <b>persons</b> exists, but only in legal texts and notices: <i>Maximum 8 persons</i> (in an elevator). In everyday English, <i>people</i>.</li>
 <li><span class="tag">Exception</span> A computer mouse has two plurals: <span class="r2">mice</span> or <span class="r2">mouses</span>.</li>
 </ol>
@@ -1000,7 +1000,7 @@ en:`
 <li><b>Information, advice, news and furniture have no plural.</b><br>✓ I need some information.<br><span class="no">✗ <s>I need some informations.</s></span><br>✓ Can I give you some advice?<br><span class="no">✗ <s>Can I give you an advice?</s></span></li>
 <li><b>People is already plural.</b><br>✓ People are friendly here.<br><span class="no">✗ <s>People is friendly here.</s></span><br><span class="no">✗ <s>Peoples are friendly here.</s></span></li>
 <li><b>The news is singular.</b><br>✓ The news is good.<br><span class="no">✗ <s>The news are good.</s></span></li>
-<li><b>Children, men, women: the plural is already in the word.</b><br>✓ two children<br><span class="no">✗ <s>two childrens</s></span><br><span class="no">✗ <s>two womans</s></span></li>
+<li><b>Children, men, women: the plural is already in the word.</b><br>✓ two children<br>✓ two women</li>
 <li><b>Adjectives don't go into the plural.</b><br>✓ beautiful houses<br><span class="no">✗ <s>beautifuls houses</s></span></li>
 <li><b>A noun used as an adjective stays singular.</b><br>✓ a shoe store<br>✓ a ten-year plan<br><span class="no">✗ <s>a shoes store</s></span></li>
 <li><b>Pants, glasses and scissors are plural.</b><br>✓ My pants are new.<br>✓ a pair of scissors<br><span class="no">✗ <s>a pant</s></span><br><span class="no">✗ <s>a scissor</s></span></li>
@@ -1084,29 +1084,29 @@ en:`
     <p class="note"><i>Groceries</i> is always plural: I need to buy groceries. <i>Shopping</i> is uncountable: I love shopping.</p>`
   },
   exercises:[
-    { id:"mc-easy", rev:2, title:"Multiple choice — plurals", type:"mc",
+    { id:"mc-easy", rev:3, title:"Multiple choice — plurals", type:"mc",
       instructions:{pt:"Escolha a forma correta.", en:"Choose the correct form."},
       items:[
         {part:{pt:"Plural com -s, -es, -ies ou -ves", en:"Plurals with -s, -es, -ies or -ves"},
-         q:"one box → two ___", o:["boxes","boxs","boxies"], a:0, sub:"-es",
+         q:"one box → two ___", o:["boxes","box's","box"], a:0, sub:"-es",
          why:{pt:"Terminados em -X fazem o plural com -ES.", en:"Words ending in -X take -ES."}},
-        {q:"one city → two ___", o:["cities","citys","cityes"], a:0, sub:"-ies",
+        {q:"one city → two ___", o:["cities","city's","city"], a:0, sub:"-ies",
          why:{pt:"Consoante + Y: o Y vira -IES.", en:"Consonant + Y: Y becomes -IES."}},
-        {q:"one day → seven ___", o:["days","daies","dayes"], a:0, sub:"-ies",
+        {q:"one day → seven ___", o:["days","day's","day"], a:0, sub:"-ies",
          why:{pt:"Vogal + Y: só se acrescenta -S.", en:"Vowel + Y: just add -S."}},
-        {q:"one potato → five ___", o:["potatoes","potatos","potatoies"], a:0, sub:"-es",
+        {q:"one potato → five ___", o:["potatoes","potato's","potato"], a:0, sub:"-es",
          why:{pt:"Potato e tomato fazem o plural com -ES.", en:"Potato and tomato take -ES."}},
-        {q:"one photo → a lot of ___", o:["photos","photoes"], a:0, sub:"-es",
+        {q:"one photo → a lot of ___", o:["photos","photo's"], a:0, sub:"-es",
          why:{pt:"Palavras em -O que vêm de abreviações ficam só com -S — photo vem de photograph.", en:"Words in -O that are short forms take just -S — photo comes from photograph."}},
         {q:"one knife → four ___", o:["knives","knife","knife's"], a:0, sub:"-ves",
          why:{pt:"Algumas palavras em -F/-FE trocam por -VES.", en:"Some words in -F/-FE change to -VES."}},
         {q:"one bus → three ___", o:["buses","bus","busies"], a:0, sub:"Plurals with -s, -es, -ies or -ves",
          why:{pt:"Depois de s, sh, ch, x: -es.", en:"After s, sh, ch, x: -es."}},
-        {q:"one baby → two ___", o:["babies","babys","babyes"], a:0, sub:"Plurals with -s, -es, -ies or -ves",
+        {q:"one baby → two ___", o:["babies","baby's","baby"], a:0, sub:"Plurals with -s, -es, -ies or -ves",
          why:{pt:"Consoante + y: -ies.", en:"Consonant + y: -ies."}},
-        {q:"one watch → two ___", o:["watches","watchs","watchies"], a:0, sub:"Plurals with -s, -es, -ies or -ves",
+        {q:"one watch → two ___", o:["watches","watch's","watch"], a:0, sub:"Plurals with -s, -es, -ies or -ves",
          why:{pt:"Depois de s, sh, ch, x: -es.", en:"After s, sh, ch, x: -es."}},
-        {q:"one book → ten ___", o:["books","bookes","book"], a:0, sub:"Plurals with -s, -es, -ies or -ves",
+        {q:"one book → ten ___", o:["books","book's","book"], a:0, sub:"Plurals with -s, -es, -ies or -ves",
          why:{pt:"Regra geral: -s.", en:"General rule: -s."}},
         {part:{pt:"Plurais irregulares", en:"Irregular plurals"},
          q:"one child → three ___", o:["children","child","child's"], a:0, sub:"irregular",
@@ -1181,7 +1181,7 @@ en:`
         {q:"Alberto Santos-Dumont, who flew the 14-bis in Paris in 1906, was a Brazilian ___.", o:["inventor","invention","inventive"], a:0, sub:"-or",
          why:{pt:"Alguns verbos de origem latina usam -OR — act actor, invent inventor.", en:"Some verbs of Latin origin take -OR — act actor, invent inventor."}}
       ]},
-    { id:"dialogue-medium", rev:1, title:"Dialogue: The Party Shopping List", type:"gap", layout:"dialogue",
+    { id:"dialogue-medium", rev:2, title:"Dialogue: The Party Shopping List", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo com o plural da palavra entre parênteses. Toque em uma lacuna e escolha a palavra.", en:"Complete the dialogue with the plural of the word in parentheses. Tap a blank and choose the word."},
       scene:{pt:"Lia e Sam dividem um apartamento em Chicago. No sábado, vão dar uma festa e fazem a lista de compras.", en:"Lia and Sam share an apartment in Chicago. They are having a party on Saturday and are making the shopping list."},
       lines:[
@@ -1198,7 +1198,7 @@ en:`
         ["Lia","Three [[11]] (loaf) should be enough."],
         ["Sam","Perfect. I'll take a lot of [[12]] (photo) at the party!"]
       ],
-      bank:["batteries","batterys","bags","boxes","boxs","children","child","dishes","dishs","glasses","glass","knives","knife","loaves","loaf","people","peoples","photos","photoes","potatoes","potatos","tomatoes","tomatos"],
+      bank:["batteries","battery","bags","boxes","box","children","child","dishes","dish","glasses","glass","knives","knife","loaves","loaf","people","person","photos","photo","potatoes","potato","tomatoes","tomato"],
       answers:{1:["people"],2:["children"],3:["bags"],4:["tomatoes"],5:["potatoes"],6:["boxes"],7:["knives"],8:["dishes"],9:["glasses"],10:["batteries"],11:["loaves"],12:["photos"]},
       sub:{1:"irregular",2:"irregular",3:"-s",4:"-es",5:"-es",6:"-es",7:"-ves",8:"-es",9:"-es",10:"-ies",11:"-ves",12:"-es"},
       why:{

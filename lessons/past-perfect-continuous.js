@@ -369,7 +369,8 @@ en:`
         ["Ana","And did the suitcase arrive?"],
         ["Rafael","Two days later. The airline [[5]] me three times to apologize by then. (call)"]
       ],
-      bank:["had been standing","had had","had been waiting","hadn't been sleeping","had called","was standing","had been having","was waiting","had been calling","hadn't been sleep"],
+      bank:["was standing","had been standing","had had","had been having","was waiting","had been waiting","hadn't been sleep","hadn't been sleeping","had called","had been calling"],
+      families:[["was standing","had been standing"],["had had","had been having"],["was waiting","had been waiting"],["hadn't been sleep","hadn't been sleeping"],["had called","had been calling"]],
       answers:{1:["had been standing"],2:["had had"],3:["had been waiting"],4:["hadn't been sleeping"],5:["had called"]},
       sub:{1:"form",2:"simple × continuous",3:"form",4:"negative",5:"simple × continuous"},
       why:{

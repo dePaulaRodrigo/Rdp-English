@@ -469,8 +469,8 @@ en:`
         {q:"\"Há quanto tempo você trabalha aqui?\" → ___", o:["How long have you worked here?","How long do you work here?","Since when you work here?"], a:0, sub:"how long",
          why:{pt:"How long + Present Perfect.", en:"How long + Present Perfect."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Long Time No See!", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo com for, since, ago, how long ou when. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue with for, since, ago, how long or when. Tap a blank and choose an option."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Long Time No See!", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Numa festa de família em Goiânia, a tia Rosa reencontra o sobrinho Bruno, que mora no Canadá.", en:"At a family party in Goiânia, Aunt Rosa sees her nephew Bruno, who lives in Canada, again."},
       lines:[
         ["Rosa","Look at you! I haven't seen you [[1]] years!"],
@@ -486,7 +486,19 @@ en:`
         ["Rosa","Your mom says you haven't visited Brazil [[10]] a long time."],
         ["Bruno","That's true. The last time was two years [[11]]."]
       ],
-      bank:["for","since","ago","how long","when","before"],
+      opts:{
+        1:["for","since","ago"],
+        2:["ago","for","since"],
+        3:["since","for","ago"],
+        4:["since","for","ago"],
+        5:["how long","when","how many"],
+        6:["for","since","ago"],
+        7:["when","how long","since"],
+        8:["since","for","ago"],
+        9:["since","for","ago"],
+        10:["for","since","ago"],
+        11:["ago","for","since"]
+      },
       answers:{1:["for"],2:["ago"],3:["since"],4:["since"],5:["how long"],6:["for"],7:["when"],8:["since"],9:["since"],10:["for"],11:["ago"]},
       sub:{1:"for",2:"ago",3:"since",4:"since",5:"how long",6:"for",7:"ago",8:"it's been",9:"since",10:"for",11:"ago"},
       why:{
@@ -502,8 +514,8 @@ en:`
         10:{pt:"Período: for.", en:"A period: for."},
         11:{pt:"Atrás, com Past Simple: ago.", en:"Back from now, with the Past Simple: ago."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Networking", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Escolha o tempo verbal e a palavra de tempo pelo contexto. O banco tem opções a mais.", en:"Complete the dialogue. Choose the tense and the time word from the context. The bank has extra options."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: Networking", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Num evento de networking em São Paulo, Ana conversa com Leo, que acabou de se mudar para a cidade.", en:"At a networking event in São Paulo, Ana talks to Leo, who has just moved to the city."},
       lines:[
         ["Ana","So, how long [[1]] in marketing?"],
@@ -518,7 +530,18 @@ en:`
         ["Leo","Yes. It's been a year [[9]] I arrived, and I still find new restaurants every week."],
         ["Ana","[[10]] you're new in town, let me send you my list!"]
       ],
-      bank:["have you worked","did you work","for","since","ago","worked","have worked","joined","have joined","how long","when","have lived","lived","live"],
+      opts:{
+        1:["have you worked","did you work","do you work"],
+        2:["for","since","ago"],
+        3:["since","for","ago"],
+        4:["worked","have worked","work"],
+        5:["joined","have joined","join"],
+        6:["how long","when","how much"],
+        7:["have lived","lived","live"],
+        8:["ago","for","since"],
+        9:["since","for","ago"],
+        10:["since","for","ago"]
+      },
       answers:{1:["have you worked"],2:["for"],3:["since"],4:["worked"],5:["joined"],6:["how long"],7:["have lived"],8:["ago"],9:["since"],10:["since"]},
       sub:{1:"how long",2:"for",3:"since",4:"tense",5:"ago",6:"how long",7:"tense",8:"ago",9:"it's been",10:"since = because"},
       why:{

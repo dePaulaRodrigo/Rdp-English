@@ -199,7 +199,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"more-than", rev:1,
+      id:"more-than", rev:2,
       title:"Comparing Values",
       type:"gap",
       layout:"text",
@@ -218,7 +218,7 @@ Do not change my ideas. My text:
         "1":["more important","important","most important"],
         "2":["than","that","then"],
         "3":["the most","the more","most"],
-        "4":["better","gooder","more good"],
+        "4":["better","best","more good"],
         "5":["less","least","fewer"]
       },
       answers:{

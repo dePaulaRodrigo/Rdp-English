@@ -220,7 +220,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"comparatives", rev:1,
+      id:"comparatives", rev:4,
       title:"Earth and Mars",
       type:"gap",
       layout:"text",
@@ -233,11 +233,11 @@ Do not change my ideas. My text:
         "Ingenuity was much [[5]] than a normal helicopter."
       ],
       opts:{
-        "1":["thinner","more thin","thiner"],
+        "1":["thinner","more thin","thinnest"],
         "2":["farther","far","more far"],
-        "3":["faster","more fast","fastly"],
+        "3":["faster","more fast","fastest"],
         "4":["more difficult","difficult","most difficult"],
-        "5":["lighter","more light","lightter"]
+        "5":["lighter","more light","lightest"]
       },
       answers:{
         "1":["thinner"],

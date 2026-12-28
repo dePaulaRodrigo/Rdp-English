@@ -567,8 +567,8 @@ en:`
         {q:"___ quiet, please! The exam has started.", o:["Be","Being","You be"], a:0, sub:"affirmative",
          why:{pt:"Imperativo de To Be: be.", en:"Imperative of To Be: be."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Grandma's Cake", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Toque em uma lacuna e escolha a opção.", en:"Complete the dialogue. Tap a blank and choose an option."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Grandma's Cake", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Bia aprende a receita de bolo de fubá da avó pelo telefone.", en:"Bia learns her grandmother's cornmeal cake recipe over the phone."},
       lines:[
         ["Bia","Grandma, I'm in the kitchen. What do I do first?"],
@@ -583,7 +583,15 @@ en:`
         ["Grandma","Yes, forty minutes. And [[7]] the oven door before thirty minutes, or the cake falls!"],
         ["Bia","Got it. Thanks, Grandma!"]
       ],
-      bank:["preheat","put","Don't drop","be","Let's","add","don't open","you preheat","not open","to add","We go"],
+      opts:{
+        1:["preheat","you preheat","to preheat"],
+        2:["put","to put","puts"],
+        3:["Don't drop","Not drop","Doesn't drop"],
+        4:["be","are","is"],
+        5:["Let's","Lets","We go"],
+        6:["add","to add","adding"],
+        7:["don't open","not open","no open"]
+      },
       answers:{1:["preheat"],2:["put"],3:["Don't drop"],4:["be"],5:["Let's"],6:["add"],7:["don't open"]},
       sub:{1:"affirmative",2:"affirmative",3:"negative",4:"affirmative",5:"let's",6:"affirmative",7:"negative"},
       why:{

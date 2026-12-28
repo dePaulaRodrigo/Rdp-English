@@ -574,7 +574,7 @@ en:`
         {q:"If we took a taxi, we ___ on time.", o:["would arrive","will arrive","arrived"], a:0, sub:"The result: would + base verb",
          why:{pt:"Would + verbo base.", en:"Would + base verb."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — first or second?", type:"mc", rev:2, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — first or second?", type:"mc", rev:3, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Could e might", en:"Could and might"},
@@ -584,7 +584,7 @@ en:`
          why:{pt:"Condição com poder: could.", en:"Condition with ability: could."}},
         {q:"If I had more money, I ___ travel more. (poderia)", o:["could","can","would can"], a:0, sub:"could / might",
          why:{pt:"Poderia: could.", en:"Possibility/ability: could."}},
-        {q:"If he trained harder, he ___ win the race. (talvez)", o:["might","mights","will might"], a:0, sub:"could / might",
+        {q:"If he trained harder, he ___ win the race. (talvez)", o:["might","maybe","will might"], a:0, sub:"could / might",
          why:{pt:"Talvez: might.", en:"Perhaps: might."}},
         {q:"Suppose you ___ speak any language. Which would you choose?", o:["could","can","will"], a:0, sub:"what if",
          why:{pt:"Suppose + passado (could).", en:"Suppose + past (could)."}},
@@ -637,7 +637,8 @@ en:`
         ["Zé","Of course. If I [[8]] rich, I'd help a lot of people. (be)"],
         ["Ana","Well, first we need to buy a ticket!"]
       ],
-      bank:["won","would quit","could","would buy","were","should","win","will quit","am","can"],
+      bank:["win","won","will quit","would quit","can","could","am","were","would buy","should"],
+      families:[["win","won"],["will quit","would quit"],["can","could"],["am","were"]],
       answers:{1:["won"],2:["would quit"],3:["could"],4:["would buy"],5:["were"],6:["could"],7:["should"],8:["were"]},
       sub:{1:"form",2:"form",3:"could / might",4:"form",5:"if I were",6:"could / might",7:"form",8:"if I were"},
       why:{
@@ -665,7 +666,8 @@ en:`
         ["Nina","Ugh. If I had a superpower now, I [[7]] the test disappear!"],
         ["Caio","Ha! Come on. If we [[8]] now, we'll make it."]
       ],
-      bank:["could","can","would get","will get","would","will","would visit","will visit","got","get","are","were","would make","will make","go","went"],
+      bank:["can","could","will","would","get","got","will get","would get","will visit","would visit","are","were","will make","would make","go","went"],
+      families:[["can","could"],["will","would"],["get","got","will get","would get"],["will visit","would visit"],["are","were"],["will make","would make"],["go","went"]],
       answers:{1:["could"],2:["would get"],3:["would"],4:["would visit"],5:["got"],6:["are"],7:["would make"],8:["go"]},
       sub:{1:"could / might",2:"form",3:"if I were",4:"form",5:"what if",6:"first × second",7:"form",8:"first × second"},
       why:{

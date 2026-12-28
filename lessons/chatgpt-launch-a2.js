@@ -209,7 +209,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"superlatives", rev:1,
+      id:"superlatives", rev:2,
       title:"The Fastest App",
       type:"gap",
       layout:"text",
@@ -228,7 +228,7 @@ Do not change my ideas. My text:
         "1":["the fastest-growing","faster-growing","the most fast"],
         "2":["faster","fastest","more fast"],
         "3":["the most impressive","more impressive","the more impressive"],
-        "4":["better","the best","gooder"],
+        "4":["better","the best","best"],
         "5":["more intense","most intense","intense"]
       },
       answers:{

@@ -214,7 +214,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple", rev:1,
+      id:"past-simple", rev:2,
       title:"What Happened?",
       type:"gap",
       layout:"text",
@@ -230,7 +230,7 @@ Do not change my ideas. My text:
         "In the end, Google [[5]] the case."
       ],
       opts:{
-        "1":["created","create","creat"],
+        "1":["created","create","creating"],
         "2":["bought","buying","buys"],
         "3":["wrote","writing","written"],
         "4":["took","taking","takes"],

@@ -8,7 +8,7 @@
 - Duas permissões: receber o código e receber novidades (caixa desmarcada, confirmação por link).
 - A lista é só sobre inglês. Outros assuntos pedem outra autorização.
 - O banco do site nunca guarda o e-mail. A lista fica no Brevo, sem o código.
-- Limite aceito: o registro de envios do Brevo contém e-mail e código juntos; usar o menor prazo de retenção.
+- Brevo: registro de envios por 1 mês, sem guardar cópia do conteúdo (configurado pelo Rodrigo em 28/12/2026).
 
 **Abordagens**
 - A (escolhida): função no Supabase + Brevo. Envio, lista, confirmação e cancelamento num só serviço.

@@ -520,7 +520,7 @@ en:`
         {q:"If they don't hurry, they ___ the show.", o:["'ll miss","missed","'ll missing"], a:0, sub:"If + present, will",
          why:{pt:"Consequência futura: will + verbo base.", en:"Future result: will + base verb."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — if, when, unless, in case", type:"mc", rev:2, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — if, when, unless, in case", type:"mc", rev:3, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Presente depois de when, as soon as, until, before", en:"Present after when, as soon as, until, before"},
@@ -557,7 +557,7 @@ en:`
          why:{pt:"Hábito: presente (can't).", en:"Habit: present (can't)."}},
         {q:"If you're tired, you ___ go to bed early.", o:["should","should to","should be"], a:0, sub:"first",
          why:{pt:"Conselho: should + verbo.", en:"Advice: should + verb."}},
-        {q:"If the forecast is right, it ___ snow in Urubici tonight.", o:["may","mays","may to"], a:0, sub:"first",
+        {q:"If the forecast is right, it ___ snow in Urubici tonight.", o:["may","maybe","may to"], a:0, sub:"first",
          why:{pt:"Possibilidade: may + verbo.", en:"Possibility: may + verb."}},
         {q:"Call me ___ you need anything. I'll be home.", o:["if","unless","until"], a:0, sub:"first",
          why:{pt:"Condição simples: if.", en:"Simple condition: if."}},
@@ -593,7 +593,8 @@ en:`
         ["Gabi","I'll do it as soon as I [[7]] home. (get)"],
         ["Rafa","Great. And take a jacket in case it [[8]] cold at night. (get)"]
       ],
-      bank:["is","will stay","get","leave","will be","won't find","gets","will be good","don't find"],
+      bank:["get","gets","don't find","won't find","is","will be","will be good","will stay","leave"],
+      families:[["get","gets"],["don't find","won't find"],["is","will be","will be good"]],
       answers:{1:["is"],2:["will stay"],3:["get"],4:["leave"],5:["will be"],6:["won't find"],7:["get"],8:["gets"]},
       sub:{1:"no will after if",2:"first",3:"first",4:"no will after if",5:"first",6:"first",7:"no will after if",8:"in case"},
       why:{
@@ -624,7 +625,8 @@ en:`
         ["Vivi","No! At seven. And call me as soon as it [[7]]!"],
         ["Léo","I will. If I [[8]] the job, dinner's on me!"]
       ],
-      bank:["as long as","ask","will ask","tell","told","won't","don't","in case","unless","Unless","If","ends","will end","get","will get"],
+      bank:["ask","will ask","tell","told","don't","won't","unless","Unless","ends","will end","get","will get","as long as","in case","If"],
+      families:[["ask","will ask"],["tell","told"],["don't","won't"],["unless","Unless"],["ends","will end"],["get","will get"]],
       answers:{1:["as long as"],2:["ask"],3:["tell"],4:["won't"],5:["in case"],6:["Unless"],7:["ends"],8:["get"]},
       sub:{1:"as long as",2:"no will after if",3:"imperative",4:"first",5:"in case",6:"unless",7:"no will after if",8:"no will after if"},
       why:{

@@ -36,7 +36,7 @@ pt:`
 <p>No inglês americano, o T de -⁠TY depois de vogal ou R soa como o R de "caro": <i>thirty</i>, <i>forty</i>, <i>eighty</i>.</p>
 <p class="cond">Forty, sem U</p>
 <ul class="ex">
-<li><span class="r1">14</span> = <span class="r2">fourteen</span>, mas <span class="r1">40</span> = <span class="r2">forty</span> <span class="pt">— <s>fourty</s></span></li>
+<li><span class="r1">14</span> = <span class="r2">fourteen</span>, mas <span class="r1">40</span> = <span class="r2">forty</span></li>
 </ul>
 <p class="cond">De 21 a 99 — hífen entre dezena e unidade</p>
 <ul class="ex">
@@ -277,7 +277,7 @@ pt:`
 <li><span class="r1">31st</span>, <span class="r1">42nd</span>, <span class="r1">53rd</span>, <span class="r1">64th</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exceção</span> 11, 12 e 13 terminam em -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— <s>11st</s>, <s>12nd</s>, <s>13rd</s>; também 111th, 112th</span></li>
+<li><span class="tag">Exceção</span> 11, 12 e 13 terminam em -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— também 111th, 112th</span></li>
 <li><span class="tag">Exceção</span> Mudam a grafia: five <span class="ar">→</span> <span class="r2">fifth</span>, eight <span class="ar">→</span> <span class="r2">eighth</span>, nine <span class="ar">→</span> <span class="r2">ninth</span>, twelve <span class="ar">→</span> <span class="r2">twelfth</span>.</li>
 <li><span class="tag">Exceção</span> Nas dezenas, o Y vira IE: twent<s>y</s> <span class="ar">→</span> <span class="r2">twentieth</span>, thirt<s>y</s> <span class="ar">→</span> <span class="r2">thirtieth</span>.</li>
 </ol>
@@ -347,7 +347,6 @@ pt:`
 <li><b>Hundred, thousand, million sem S depois de número.</b><br>✓ two hundred people<br><span class="no">✗ <s>two hundreds people</s></span></li>
 <li><b>Vírgula separa milhares; ponto, decimais.</b><br>✓ 1,500 = mil e quinhentos<br>✓ 1.5 = um vírgula cinco<br><span class="no">✗ <s>1.500 people</s></span></li>
 <li><b>Thirteen × thirty: a sílaba forte decide.</b><br>✓ thir<b>TEEN</b> = 13<br>✓ <b>THIR</b>ty = 30</li>
-<li><b>Forty, sem U.</b><br>✓ forty<br><span class="no">✗ <s>fourty</s></span></li>
 <li><b>Número como adjetivo, sem S.</b><br>✓ a five-year-old girl<br><span class="no">✗ <s>a five-years-old girl</s></span></li>
 <li><b>Depois do ponto, algarismo por algarismo.</b><br>✓ three point one four<br><span class="no">✗ <s>three point fourteen</s></span></li>
 <li><b>Décadas sem apóstrofo antes do S.</b><br>✓ the 1980s<br><span class="no">✗ <s>the 1980's</s></span></li>
@@ -390,7 +389,7 @@ en:`
 <p>In American English, the T in -⁠TY after a vowel or R sounds like a quick D: <i>thirty</i>, <i>forty</i>, <i>eighty</i>.</p>
 <p class="cond">Forty, with no U</p>
 <ul class="ex">
-<li><span class="r1">14</span> = <span class="r2">fourteen</span>, but <span class="r1">40</span> = <span class="r2">forty</span> <span class="pt">— <s>fourty</s></span></li>
+<li><span class="r1">14</span> = <span class="r2">fourteen</span>, but <span class="r1">40</span> = <span class="r2">forty</span></li>
 </ul>
 <p class="cond">From 21 to 99 — a hyphen between the ten and the unit</p>
 <ul class="ex">
@@ -631,7 +630,7 @@ en:`
 <li><span class="r1">31st</span>, <span class="r1">42nd</span>, <span class="r1">53rd</span>, <span class="r1">64th</span></li>
 </ul>
 <ol class="exc">
-<li><span class="tag">Exception</span> 11, 12 and 13 end in -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— <s>11st</s>, <s>12nd</s>, <s>13rd</s>; also 111th, 112th</span></li>
+<li><span class="tag">Exception</span> 11, 12 and 13 end in -⁠TH: <span class="r1">11th</span>, <span class="r1">12th</span>, <span class="r1">13th</span> <span class="pt">— also 111th, 112th</span></li>
 <li><span class="tag">Exception</span> Spelling changes: five <span class="ar">→</span> <span class="r2">fifth</span>, eight <span class="ar">→</span> <span class="r2">eighth</span>, nine <span class="ar">→</span> <span class="r2">ninth</span>, twelve <span class="ar">→</span> <span class="r2">twelfth</span>.</li>
 <li><span class="tag">Exception</span> In the tens, Y becomes IE: twent<s>y</s> <span class="ar">→</span> <span class="r2">twentieth</span>, thirt<s>y</s> <span class="ar">→</span> <span class="r2">thirtieth</span>.</li>
 </ol>
@@ -701,7 +700,6 @@ en:`
 <li><b>Hundred, thousand, million with no S after a number.</b><br>✓ two hundred people<br><span class="no">✗ <s>two hundreds people</s></span></li>
 <li><b>Commas separate thousands; a point marks decimals.</b><br>✓ 1,500 = one thousand five hundred<br>✓ 1.5 = one and a half<br><span class="no">✗ <s>1.500 people</s></span></li>
 <li><b>Thirteen × thirty: the stressed syllable decides.</b><br>✓ thir<b>TEEN</b> = 13<br>✓ <b>THIR</b>ty = 30</li>
-<li><b>Forty, with no U.</b><br>✓ forty<br><span class="no">✗ <s>fourty</s></span></li>
 <li><b>A number as an adjective, with no S.</b><br>✓ a five-year-old girl<br><span class="no">✗ <s>a five-years-old girl</s></span></li>
 <li><b>After the point, digit by digit.</b><br>✓ three point one four<br><span class="no">✗ <s>three point fourteen</s></span></li>
 <li><b>Decades with no apostrophe before the S.</b><br>✓ the 1980s<br><span class="no">✗ <s>the 1980's</s></span></li>
@@ -882,7 +880,7 @@ en:`
     <p class="note">Age is expressed with the verb To Be: <i>I am 30</i> (<s>I have 30 years</s>). <i>Anniversary</i> is not someone's birthday: it is the date of an event, such as a wedding.</p>`
   },
   exercises:[
-    { id:"mc-easy", title:"Multiple choice — numbers", type:"mc", rev:3,
+    { id:"mc-easy", title:"Multiple choice — numbers", type:"mc", rev:4,
       instructions:{pt:"Escolha a forma correta de escrever o número.", en:"Choose the correct way to write the number."},
       items:[
         {part:{pt:"-teen ou -ty?", en:"-teen or -ty?"},
@@ -894,9 +892,9 @@ en:`
          why:{pt:"As dezenas terminam em -ty — 20 twenty.", en:"Tens end in -ty — 20 twenty."}},
         {q:"30 → ___", o:["thirty","thirteen","twenty","twelve"], a:0, sub:"teen / ty",
          why:{pt:"As dezenas terminam em -ty — 30 thirty.", en:"Tens end in -ty — 30 thirty."}},
-        {q:"15 → ___", o:["fifteen","fiveteen","fifty","fivety"], a:0, sub:"teen / ty; spelling",
+        {q:"15 → ___", o:["fifteen","five","fifty","fifteenth"], a:0, sub:"teen / ty; spelling",
          why:{pt:"Em 15 e 50, five vira fif- — 15 fifteen.", en:"In 15 and 50, five becomes fif- — 15 fifteen."}},
-        {q:"50 → ___", o:["fifty","fivety","fifteen","fiveteen"], a:0, sub:"teen / ty; spelling",
+        {q:"50 → ___", o:["fifty","fiftieth","fifteen","five"], a:0, sub:"teen / ty; spelling",
          why:{pt:"Em 15 e 50, five vira fif- — 50 fifty.", en:"In 15 and 50, five becomes fif- — 50 fifty."}},
         {q:"14 → ___", o:["fourteen","forty","four"], a:0, sub:"-teen or -ty?",
          why:{pt:"De 13 a 19: -teen. Dezenas: -ty.", en:"13 to 19: -teen. Tens: -ty."}},
@@ -909,7 +907,7 @@ en:`
         {q:"90 → ___", o:["ninety","nineteen","nine"], a:0, sub:"-teen or -ty?",
          why:{pt:"De 13 a 19: -teen. Dezenas: -ty.", en:"13 to 19: -teen. Tens: -ty."}},
         {part:{pt:"Ordinais", en:"Ordinal numbers"},
-         q:"5th → ___", o:["fifth","fiveth","fifteenth"], a:0, sub:"ordinals",
+         q:"5th → ___", o:["fifth","five","fifteenth"], a:0, sub:"ordinals",
          why:{pt:"Alguns ordinais mudam a grafia — 5th fifth.", en:"Some ordinal numbers change their spelling — 5th fifth."}},
         {q:"1st → ___", o:["first","one","once"], a:0, sub:"Ordinal numbers",
          why:{pt:"Ordinal irregular.", en:"Irregular ordinal."}},
@@ -917,24 +915,24 @@ en:`
          why:{pt:"Ordinal irregular.", en:"Irregular ordinal."}},
         {q:"3rd → ___", o:["third","three","thirteenth"], a:0, sub:"Ordinal numbers",
          why:{pt:"Ordinal irregular.", en:"Irregular ordinal."}},
-        {q:"12th → ___", o:["twelfth","twelveth","twentieth","thirteenth"], a:0, sub:"ordinals",
+        {q:"12th → ___", o:["twelfth","twelve","twentieth","thirteenth"], a:0, sub:"ordinals",
          why:{pt:"Alguns ordinais mudam a grafia — 12th twelfth.", en:"Some ordinal numbers change their spelling — 12th twelfth."}},
         {q:"13th → ___", o:["thirteenth","thirtieth","twelfth","twentieth"], a:0, sub:"ordinals; teen / ty",
          why:{pt:"De 13 a 19, o ordinal acrescenta -th — 13th thirteenth.", en:"From 13 to 19, the ordinal adds -th — 13th thirteenth."}},
-        {q:"20th → ___", o:["twentieth","twentyth","twelfth","thirtieth"], a:0, sub:"ordinals",
+        {q:"20th → ___", o:["twentieth","twenty","twelfth","thirtieth"], a:0, sub:"ordinals",
          why:{pt:"Nas dezenas, o Y vira IE — 20th twentieth.", en:"In the tens, Y becomes IE — 20th twentieth."}},
-        {q:"21st → ___", o:["twenty-first","twenty-oneth","twentieth-first","thirty-first"], a:0, sub:"ordinals",
+        {q:"21st → ___", o:["twenty-first","twenty-one","twentieth-first","thirty-first"], a:0, sub:"ordinals",
          why:{pt:"No ordinal composto, só a última palavra muda.", en:"In a compound ordinal, only the last word changes."}},
         {q:"9th → ___", o:["ninth","nine","nineteenth"], a:0, sub:"Ordinal numbers",
          why:{pt:"Nine perde o e no ordinal.", en:"Nine loses the e in the ordinal."}},
         {q:"10th → ___", o:["tenth","ten","twelfth"], a:0, sub:"Ordinal numbers",
          why:{pt:"Número + -th.", en:"Number + -th."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — prices, dates and measurements", type:"mc", reveal:"end", rev:3,
+    { id:"mc-hard", title:"Multiple choice — prices, dates and measurements", type:"mc", reveal:"end", rev:4,
       instructions:{pt:"Escolha a leitura correta em todos os itens e depois toque em Corrigir respostas. Confira cada palavra das opções.", en:"Choose the correct reading for every item, then tap Corrigir respostas. Check every word in the options."},
       items:[
         {part:{pt:"Como se escreve e se lê", en:"Writing and reading numbers"},
-         q:"40 → ___", o:["forty","fourty","fourteen"], a:0, sub:"spelling",
+         q:"40 → ___", o:["forty","fortieth","fourteen"], a:0, sub:"spelling",
          why:{pt:"40 se escreve forty, sem U.", en:"40 is spelled forty, with no U."}},
         {q:"24 → ___", o:["twenty-four","twenty-fourth","thirty-four","twelve-four"], a:0, sub:"cardinals",
          why:{pt:"Para contar, usa-se o cardinal. Dezenas e unidades são ligadas por hífen.", en:"To count, we use the cardinal number. Tens and units are joined by a hyphen."}},
@@ -945,7 +943,7 @@ en:`
         {q:"3.5 → three ___ five", o:["point","comma"], a:0, sub:"decimals",
          why:{pt:"No inglês, a casa decimal é marcada pelo ponto e lida como point.", en:"In English, decimals are marked with a period and read as point."}},
         {part:{pt:"Dinheiro e porcentagem", en:"Money and percentages"},
-         q:"The new TV costs $1,500. → ___", o:["fifteen hundred dollars","fiveteen hundred dollars","fifteen hundreds dollars","fifty hundred dollars"], a:0, sub:"hundreds for thousands",
+         q:"The new TV costs $1,500. → ___", o:["fifteen hundred dollars","fifteen thousand dollars","fifteen hundreds dollars","fifty hundred dollars"], a:0, sub:"hundreds for thousands",
          why:{pt:"Números de quatro dígitos terminados em 00 podem ser lidos como centenas. Hundred não vai para o plural depois de um número.", en:"Four-digit numbers ending in 00 can be read as hundreds. Hundred takes no plural after a number."}},
         {q:"The total at the checkout is $23.75. → ___", o:["twenty-three seventy-five","twenty-three point seventy-five","thirty-three seventy-five","twenty-three dollars point seventy-five"], a:0, sub:"prices",
          why:{pt:"Preço não se lê com point: dólares e centavos são lidos como dois números.", en:"Prices are not read with point: dollars and cents are read as two numbers."}},
@@ -956,11 +954,11 @@ en:`
          why:{pt:"lb é a abreviação de pound (≈ 454 g), que vai para o plural.", en:"lb is short for pound (≈ 454 g), which takes the plural."}},
         {q:"The recipe needs 12 oz of cheese. → ___ of cheese", o:["twelve ounces","twenty ounces","twelve pounds","twelve once"], a:0, sub:"measurements",
          why:{pt:"oz é a abreviação de ounce (≈ 28 g).", en:"oz is short for ounce (≈ 28 g)."}},
-        {q:"The shelf is 30 in long. → It's ___ long.", o:["thirty inches","thirteen inches","thirty inchs","thirty feet"], a:0, sub:"measurements",
+        {q:"The shelf is 30 in long. → It's ___ long.", o:["thirty inches","thirteen inches","thirty inch","thirty feet"], a:0, sub:"measurements",
          why:{pt:"in é a abreviação de inch (≈ 2,5 cm). Palavras terminadas em -ch fazem o plural com -es.", en:"in is short for inch (≈ 2.5 cm). Words ending in -ch take -es in the plural."}},
-        {q:"The room is 13 ft wide. → It's ___ wide.", o:["thirteen feet","thirty feet","thirteen foots","thirteen fits"], a:0, sub:"measurements",
+        {q:"The room is 13 ft wide. → It's ___ wide.", o:["thirteen feet","thirty feet","thirty foot","thirteen fits"], a:0, sub:"measurements",
          why:{pt:"ft é a abreviação de foot (≈ 30 cm); o plural é irregular: feet.", en:"ft is short for foot (≈ 30 cm); the plural is irregular: feet."}},
-        {q:"In Chicago today: 50 °F. → It's ___ degrees.", o:["fifty","fivety","fifteen","fiveteen"], a:0, sub:"temperature; teen / ty",
+        {q:"In Chicago today: 50 °F. → It's ___ degrees.", o:["fifty","fiftieth","fifteen","five"], a:0, sub:"temperature; teen / ty",
          why:{pt:"Nos EUA, a temperatura é dada em Fahrenheit — 50 °F ≈ 10 °C.", en:"In the US, temperature is given in Fahrenheit — 50 °F ≈ 10 °C."}},
         {part:{pt:"Datas e anos", en:"Dates and years"},
          q:"My daughter's birth certificate from Texas says 03/08/2019. → She was born on ___.", o:["March eighth, twenty nineteen","August third, twenty nineteen","March eight, twenty nineteen","the eighth of August, twenty nineteen"], a:0, sub:"dates; ordinals",
@@ -969,9 +967,9 @@ en:`
          why:{pt:"80 é eighty. No ordinal composto, só a última palavra muda: twenty-first.", en:"80 is eighty. In a compound ordinal, only the last word changes: twenty-first."}},
         {q:"My grandfather was born in 1913. → ___", o:["nineteen thirteen","nineteen thirty","nineteen twelve","one nine one three"], a:0, sub:"years; teen / ty",
          why:{pt:"Anos são lidos em pares de dois dígitos.", en:"Years are read in pairs of two digits."}},
-        {q:"Brazil was discovered in 1500, in the 16th century. → Brazil was discovered ___.", o:["in fifteen hundred, in the sixteenth century","in fiveteen hundred, in the sixteenth century","in fifteen hundreds, in the sixteen century","in fifteen hundred, in the fifteenth century"], a:0, sub:"years; centuries",
+        {q:"Brazil was discovered in 1500, in the 16th century. → Brazil was discovered ___.", o:["in fifteen hundred, in the sixteenth century","in fifty hundred, in the sixteenth century","in fifteen hundreds, in the sixteen century","in fifteen hundred, in the fifteenth century"], a:0, sub:"years; centuries",
          why:{pt:"1500 é lido como fifteen hundred. Os anos 1500 são o século XVI: the sixteenth century.", en:"1500 is read as fifteen hundred. The 1500s are the 16th century: the sixteenth century."}},
-        {q:"My grandparents got married in the 1950s, in the ___.", o:["fifties","fivties","fifteens","fiftys"], a:0, sub:"decades",
+        {q:"My grandparents got married in the 1950s, in the ___.", o:["fifties","fifty","fifteens","fiftieth"], a:0, sub:"decades",
          why:{pt:"Décadas levam S no final; nas dezenas, o Y vira IE — the fifties.", en:"Decades take an S at the end; in the tens, Y becomes IE — the fifties."}},
         {part:{pt:"Frações e contas", en:"Fractions and calculations"},
          q:"½ kg of tomatoes → ___", o:["half a kilo of tomatoes","middle a kilo of tomatoes","half of kilo of tomatoes","a half of a kilo tomatoes"], a:0, sub:"fractions",
@@ -981,7 +979,7 @@ en:`
         {q:"12 ÷ 4 = 3 → ___", o:["twelve divided by four equals three","twenty divided by four equals three","twelve divided for four equals three","twelve divides four equals three"], a:0, sub:"math",
          why:{pt:"O sinal ÷ é lido como divided by.", en:"The ÷ sign is read as divided by."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: At the Farmers' Market", type:"gap", layout:"dialogue", rev:1,
+    { id:"dialogue-medium", title:"Dialogue: At the Farmers' Market", type:"gap", layout:"dialogue", rev:2,
       instructions:{pt:"Complete o diálogo com o número por extenso. O número aparece entre parênteses. Toque em uma lacuna e escolha a forma correta.", en:"Complete the dialogue with the number in words. The number is in parentheses. Tap a blank and choose the correct form."},
       scene:{pt:"Ana mora em Boston. No sábado de manhã, ela compra frutas e ovos na feira do bairro para o aniversário da mãe.", en:"Ana lives in Boston. On Saturday morning, she buys fruit and eggs at the neighborhood farmers' market for her mother's birthday."},
       lines:[
@@ -1006,7 +1004,7 @@ en:`
         ["Seller","You too! And happy [[12]] (60th) birthday to your mom!"]
       ],
       opts:{
-        1:["two","second","twenty"], 2:["three","third","thirty"], 3:["fifty","fifteen","fivety"],
+        1:["two","second","twenty"], 2:["three","third","thirty"], 3:["fifty","fifteen","fiftieth"],
         4:["twelve","twenty","twelfth"], 5:["sixty","sixteen","sixtieth"], 6:["fourteenth","fourteen","fortieth"],
         7:["second","two","twentieth"], 8:["ten","tenth","twelve"], 9:["nine","ninth","nineteen"],
         10:["half","quarter","halve"], 11:["eight","eighth","eighteen"], 12:["sixtieth","sixty","sixteenth"]
@@ -1027,7 +1025,7 @@ en:`
         11:{pt:"Para dizer as horas, usa-se o cardinal — 8 eight.", en:"To tell the time, we use the cardinal number — 8 eight."},
         12:{pt:"Aniversários se contam com ordinal; nas dezenas, o Y vira IE — 60th sixtieth.", en:"Birthdays are counted with ordinal numbers; in the tens, Y becomes IE — 60th sixtieth."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Grandma's Eightieth", type:"gap", layout:"dialogue", rev:1,
+    { id:"dialogue-hard", title:"Dialogue: Grandma's Eightieth", type:"gap", layout:"dialogue", rev:2,
       instructions:{pt:"Complete o diálogo. Não há números entre parênteses: descubra cada número pelo contexto. Cada lacuna tem quatro opções.", en:"Complete the dialogue. There are no numbers in parentheses: work out each number from the context. Each blank has four options."},
       scene:{pt:"Júlia e Lucas, irmãos brasileiros que moram em Miami, planejam a festa de aniversário da avó. É junho de 2026.", en:"Júlia and Lucas, a Brazilian brother and sister who live in Miami, are planning their grandmother's birthday party. It is June 2026."},
       lines:[
@@ -1054,11 +1052,11 @@ en:`
       ],
       opts:{
         1:["June","July","September","January"], 2:["eighty","eighteen","eightieth","seventy"],
-        3:["forties","forty","fourties","fortieth"], 4:["twenty","twelve","twentieth","thirty"],
+        3:["forties","forty","fourteenth","fortieth"], 4:["twenty","twelve","twentieth","thirty"],
         5:["two","second","twelve","ten"], 6:["seventy","seventeen","seventy-five","fifty"],
-        7:["fifty","fifteen","fivety","half"], 8:["thirty-five","thirty five","thirteen-five","seventy"],
+        7:["fifty","fifteen","fiftieth","half"], 8:["thirty-five","thirty five","thirteen-five","seventy"],
         9:["eight","eighty","eighth","eighteen"], 10:["quarter","half","third","quart"],
-        11:["twelfth","twelve","twentieth","twelveth"], 12:["twenty","twelve","eighty","twentieth"]
+        11:["twelfth","twelve","twentieth","second"], 12:["twenty","twelve","eighty","twentieth"]
       },
       answers:{1:["June"],2:["eighty"],3:["forties"],4:["twenty"],5:["two"],6:["seventy"],7:["fifty"],8:["thirty-five"],9:["eight"],10:["quarter"],11:["twelfth"],12:["twenty"]},
       sub:{1:"dates",2:"teen / ty",3:"decades",4:"cardinals",5:"cardinals",6:"teen / ty",7:"percent",8:"cardinals",9:"cardinals",10:"fractions",11:"ordinals",12:"cardinals"},
@@ -1117,8 +1115,8 @@ en:`
       why:{
         1:{pt:"Dezenas + unidade com hífen: twenty-one.", en:"Tens + unit with a hyphen: twenty-one."},
         2:{pt:"Forty, sem U.", en:"Forty, with no U."},
-        3:{pt:"Fifteen (não fiveteen).", en:"Fifteen (not fiveteen)."},
-        4:{pt:"Fifty (não fivety).", en:"Fifty (not fivety)."},
+        3:{pt:"Antes de -teen, five vira fif-.", en:"Before -teen, five becomes fif-."},
+        4:{pt:"Antes de -ty, five vira fif-.", en:"Before -ty, five becomes fif-."},
         5:{pt:"Twelve.", en:"Twelve."},
         6:{pt:"Ordinal irregular: third.", en:"Irregular ordinal: third."},
         7:{pt:"Ordinal: fifth (VE vira F).", en:"Ordinal: fifth (VE becomes F)."},

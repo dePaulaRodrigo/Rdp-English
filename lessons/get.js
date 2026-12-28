@@ -233,7 +233,6 @@ pt:`
 <li><b>"Ficar em casa" é stay home; get home é "chegar em casa".</b><br>✓ I stayed home all day.<br><span class="no">✗ <s>I got home all day.</s></span></li>
 <li><b>Home, here, there sem TO.</b><br>✓ I got home at ten.<br><span class="no">✗ <s>I got to home at ten.</s></span></li>
 <li><b>No inglês americano, o particípio é gotten.</b><br>✓ It has gotten colder.<br>✓ I've got a car. <span class="no">— = I have a car</span></li>
-<li><b>O passado é got, nunca getted.</b><br>✓ I got a new phone.<br><span class="no">✗ <s>I getted a new phone.</s></span></li>
 <li><b>Get married TO, ou só marry.</b><br>✓ She got married to Paulo.<br>✓ She married Paulo.<br><span class="no">✗ <s>She got married with Paulo.</s></span><br><span class="no">✗ <s>She married with Paulo.</s></span></li>
 <li><b>"Ficar" + profissão é become, não get.</b><br>✓ He became a lawyer.<br><span class="no">✗ <s>He got a lawyer.</s> — = ele contratou um advogado</span></li>
 <li><b>"Entendeu?" pede o IT.</b><br>✓ Did you get it?<br>✓ Got it?<br><span class="no">✗ <s>Did you get?</s></span></li>
@@ -471,7 +470,6 @@ en:`
 <li><b>"Ficar em casa" is stay home; get home means "arrive home".</b><br>✓ I stayed home all day.<br><span class="no">✗ <s>I got home all day.</s></span></li>
 <li><b>Home, here, there without TO.</b><br>✓ I got home at ten.<br><span class="no">✗ <s>I got to home at ten.</s></span></li>
 <li><b>In American English, the past participle is gotten.</b><br>✓ It has gotten colder.<br>✓ I've got a car. <span class="no">— = I have a car</span></li>
-<li><b>The past is got, never getted.</b><br>✓ I got a new phone.<br><span class="no">✗ <s>I getted a new phone.</s></span></li>
 <li><b>Get married TO, or just marry.</b><br>✓ She got married to Paulo.<br>✓ She married Paulo.<br><span class="no">✗ <s>She got married with Paulo.</s></span><br><span class="no">✗ <s>She married with Paulo.</s></span></li>
 <li><b>"Ficar" + profession is become, not get.</b><br>✓ He became a lawyer.<br><span class="no">✗ <s>He got a lawyer.</s> — = he hired a lawyer</span></li>
 <li><b>"Entendeu?" needs IT.</b><br>✓ Did you get it?<br>✓ Got it?<br><span class="no">✗ <s>Did you get?</s></span></li>
@@ -635,7 +633,8 @@ en:`
         ["Bruna","Go dry off. I'll [[7]] you a coffee."],
         ["Lucas","Thanks. Next time it rains, I'll just [[8]] home."]
       ],
-      bank:["got","get","getting","stay","stayed","was"],
+      bank:["get","got","getting","stay","stayed","was"],
+      families:[["get","got","getting"],["stay","stayed"]],
       answers:{1:["got"],2:["got"],3:["got"],4:["got"],5:["get"],6:["getting"],7:["get"],8:["stay"]},
       sub:{1:"get + adjective",2:"get + adjective",3:"phrasal verbs",4:"phrasal verbs",5:"get + place",6:"getting",7:"get = fetch",8:"get × stay × be"},
       why:{
@@ -665,7 +664,8 @@ en:`
         ["Mom","And will you [[8]] for New Year's?"],
         ["Ana","Of course. I miss the beach. I'll [[9]] over the cold in Fortaleza!"]
       ],
-      bank:["getting","used","got","get","stay","staying","be","use","gotten","to get"],
+      bank:["get","got","gotten","getting","to get","stay","staying","use","used","be"],
+      families:[["get","got","gotten","getting","to get"],["stay","staying"],["use","used"]],
       answers:{1:["getting"],2:["used"],3:["got"],4:["get"],5:["get"],6:["got"],7:["get"],8:["stay"],9:["get"]},
       sub:{1:"get + comparative",2:"getting",3:"get = catch",4:"get + place",5:"phrasal verbs",6:"get = buy",7:"get + place",8:"get × stay × be",9:"phrasal verbs"},
       why:{

@@ -478,7 +478,7 @@ en:`
         {q:"He gave me a ___ bill.", o:["five-dollar","five-dollars","five dollars"], a:0, sub:"Number + noun",
          why:{pt:"Número + substantivo no singular, com hífen, antes de outro substantivo.", en:"Number + singular noun, with a hyphen, before another noun."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — hyphens, plurals and stress", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — hyphens, plurals and stress", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Números, casos difíceis", en:"Numbers, harder cases"},
@@ -504,7 +504,7 @@ en:`
          why:{pt:"Antes do substantivo: com hífen.", en:"Before the noun: with a hyphen."}},
         {q:"I forgot my ___. I can't log in.", o:["password","word pass","pass-words"], a:0, sub:"compound nouns",
          why:{pt:"Password, junto.", en:"Password, one word."}},
-        {q:"I love my grandma's ___ bread.", o:["homemade","home-mades","made home"], a:0, sub:"compound adjectives",
+        {q:"I love my grandma's ___ bread.", o:["homemade","made-home","made home"], a:0, sub:"compound adjectives",
          why:{pt:"Homemade = caseiro.", en:"Homemade = made at home."}},
         {q:"I need to ___ to see my grades. (verbo)", o:["log in","login","log-in"], a:0, sub:"verb × noun",
          why:{pt:"Verbo: separado.", en:"Verb: two words."}},
@@ -512,7 +512,7 @@ en:`
          why:{pt:"Substantivo: junto.", en:"Noun: one word."}},
         {q:"We had a ___ on the highway. The car stopped.", o:["breakdown","broke down","break down"], a:0, sub:"verb × noun",
          why:{pt:"Substantivo: breakdown.", en:"Noun: breakdown."}},
-        {q:"The singer is ___ in Brazil.", o:["well known","well-knowns","known well"], a:0, sub:"hyphen",
+        {q:"The singer is ___ in Brazil.", o:["well known","good-known","known well"], a:0, sub:"hyphen",
          why:{pt:"Depois do verbo: sem hífen.", en:"After the verb: no hyphen."}},
         {q:"This app is very ___. My grandpa uses it.", o:["user-friendly","friendly-user","users-friendly"], a:0, sub:"compound adjectives",
          why:{pt:"Substantivo + adjetivo.", en:"Noun + adjective."}},
@@ -559,7 +559,7 @@ en:`
         7:{pt:"Drugstore, junto.", en:"Drugstore, one word."},
         8:{pt:"Substantivo: login, junto.", en:"Noun: login, one word."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: The Family Visit", type:"gap", layout:"dialogue",
+    { id:"dialogue-hard", rev:1, title:"Dialogue: The Family Visit", type:"gap", layout:"dialogue",
       instructions:{pt:"Complete o diálogo sem pistas. O banco tem formas erradas.", en:"Complete the dialogue without cues. The bank has wrong forms."},
       scene:{pt:"Júlio vai receber os sogros no fim de semana. Ele conversa com a esposa, Bia.", en:"Júlio's in-laws are visiting for the weekend. He talks to his wife, Bia."},
       lines:[
@@ -576,7 +576,7 @@ en:`
         ["Bia","Don't remind me! This time we'll take the car to the mechanic first."],
         ["Júlio","Good idea. I'll [[8]] and book a time now."]
       ],
-      bank:["three-hour","three-hours","toothbrushes","teethbrushes","brothers-in-law","brother-in-laws","famous","world-famous","sugar-free","free-sugar","breakdown","broke down","log in","login","homemade"],
+      bank:["three-hour","three-hours","toothbrushes","toothbrush","brothers-in-law","brother-in-laws","famous","world-famous","sugar-free","free-sugar","breakdown","broke down","log in","login","homemade"],
       answers:{1:["three-hour"],2:["toothbrushes"],3:["brothers-in-law"],4:["homemade","famous","world-famous"],5:["sugar-free"],6:["world-famous"],7:["breakdown"],8:["log in"]},
       sub:{1:"number + noun",2:"plural",3:"plural",4:"compound adjectives",5:"compound adjectives",6:"compound adjectives",7:"verb × noun",8:"verb × noun"},
       why:{

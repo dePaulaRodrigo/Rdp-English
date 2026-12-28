@@ -216,7 +216,7 @@ Do not change my ideas. My text:
       }
     },
     {
-      id:"past-simple-irregular", rev:1,
+      id:"past-simple-irregular", rev:2,
       title:"Past Simple: Regular and Irregular Verbs",
       type:"gap",
       layout:"text",
@@ -233,7 +233,7 @@ Do not change my ideas. My text:
         "2":["believed","belief","believes"],
         "3":["scored","scoring","score"],
         "4":["drew","drawing","draw"],
-        "5":["celebrated","celebrate","celebratted"]
+        "5":["celebrated","celebrate","celebrates"]
       },
       answers:{
         "1":["won"],

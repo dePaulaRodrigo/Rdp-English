@@ -499,14 +499,14 @@ en:`
         {q:"\"Roubaram meu celular.\" → ___", o:["I had my phone stolen.","I stole my phone.","I had stolen my phone."], a:0, sub:"bad things",
          why:{pt:"Causativo para algo ruim que aconteceu.", en:"Causative for something bad that happened."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Getting Ready for the Wedding", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo com o particípio do verbo entre parênteses ou com have/get.", en:"Complete the dialogue with the past participle of the verb in parentheses or with have/get."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Getting Ready for the Wedding", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo com a forma certa do verbo entre parênteses. Have e get já estão nas frases.", en:"Complete the dialogue with the correct form of the verb in parentheses. Have and get are already in the sentences."},
       scene:{pt:"Daniela vai casar em duas semanas. Ela conversa com a irmã, Sofia, sobre os preparativos.", en:"Daniela is getting married in two weeks. She talks to her sister, Sofia, about the preparations."},
       lines:[
         ["Sofia","So, is everything ready for the wedding?"],
         ["Daniela","Almost! I had my dress [[1]] last week. (fit)"],
         ["Sofia","And your hair?"],
-        ["Daniela","I'm going to [[2]] it done on the morning of the wedding."],
+        ["Daniela","I'm going to get it [[2]] on the morning of the wedding. (do)"],
         ["Sofia","And the nails?"],
         ["Daniela","I'll have them [[3]] the day before. (do)"],
         ["Sofia","What about the cake?"],
@@ -514,19 +514,20 @@ en:`
         ["Sofia","And the invitations?"],
         ["Daniela","We had them [[5]] in June. (print)"],
         ["Sofia","Wow, you're organized! Is Pedro ready?"],
-        ["Daniela","He needs to [[6]] his suit dry-cleaned. And get a haircut!"],
+        ["Daniela","He needs to have his suit [[6]]. (clean) And get a haircut!"],
         ["Sofia","Ha! I'll get him [[7]] it this week. (do)"]
       ],
-      bank:["fitted","get","done","made","printed","have","to do","fit","do","making"],
-      answers:{1:["fitted"],2:["get","have"],3:["done"],4:["made"],5:["printed"],6:["have","get"],7:["to do"]},
+      bank:["fit","fitted","do","to do","done","making","made","to clean","cleaned","printed"],
+      families:[["fit","fitted"],["do","to do","done"],["making","made"],["to clean","cleaned"]],
+      answers:{1:["fitted"],2:["done"],3:["done"],4:["made"],5:["printed"],6:["cleaned"],7:["to do"]},
       sub:{1:"form",2:"get",3:"form",4:"tenses",5:"form",6:"form",7:"get someone to"},
       why:{
         1:{pt:"Particípio: fitted (ajustado).", en:"Past participle: fitted (adjusted)."},
-        2:{pt:"Get + objeto + particípio (também aceito: have).", en:"Get + object + participle (also accepted: have)."},
+        2:{pt:"Get + objeto + particípio: done.", en:"Get + object + participle: done."},
         3:{pt:"Particípio: done.", en:"Past participle: done."},
         4:{pt:"Particípio: made.", en:"Past participle: made."},
         5:{pt:"Particípio: printed.", en:"Past participle: printed."},
-        6:{pt:"Have + objeto + particípio (também aceito: get).", en:"Have + object + participle (also accepted: get)."},
+        6:{pt:"Have + objeto + particípio: cleaned.", en:"Have + object + participle: cleaned."},
         7:{pt:"Get + pessoa + TO = convencer.", en:"Get + person + TO = persuade."}
       }},
     { id:"dialogue-hard", title:"Dialogue: A Terrible Week", type:"gap", layout:"dialogue",
@@ -547,7 +548,8 @@ en:`
         ["Marcelo","No way. Last time I did that, I had to [[6]] the whole kitchen floor replaced."],
         ["Rafa","OK, this round's on me. And let's get you [[7]] home early tonight!"]
       ],
-      bank:["stolen","stole","installed","install","towed","tow","checked","check","look","looked","have","had","to go","go"],
+      bank:["stole","stolen","install","installed","tow","towed","check","checked","look","looked","have","had","go","to go"],
+      families:[["stole","stolen"],["install","installed"],["tow","towed"],["check","checked"],["look","looked"],["have","had"],["go","to go"]],
       answers:{1:["stolen"],2:["installed"],3:["towed"],4:["checked"],5:["look"],6:["have"],7:["to go"]},
       sub:{1:"bad things",2:"form",3:"form",4:"tenses",5:"have someone do",6:"form",7:"get someone to"},
       why:{

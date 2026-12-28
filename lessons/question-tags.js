@@ -496,7 +496,7 @@ en:`
         {q:"Your parents aren't home, ___?", o:["are they","aren't they","do they"], a:0, sub:"Negative → affirmative tag",
          why:{pt:"Frase negativa, tag afirmativa, com o mesmo auxiliar.", en:"Negative sentence, affirmative tag, with the same auxiliary."}}
       ]},
-    { id:"mc-hard", title:"Multiple choice — tricky tags and answers", type:"mc", rev:1, reveal:"end",
+    { id:"mc-hard", title:"Multiple choice — tricky tags and answers", type:"mc", rev:2, reveal:"end",
       instructions:{pt:"Escolha a opção correta em todos os itens e depois toque em Corrigir respostas.", en:"Choose the correct option for every item, then tap Corrigir respostas."},
       items:[
         {part:{pt:"Never, nothing, nobody, hardly ever", en:"Never, nothing, nobody, hardly ever"},
@@ -516,7 +516,7 @@ en:`
         {part:{pt:"I am, let's, there is, everyone, imperativo", en:"I am, let's, there is, everyone, imperatives"},
          q:"Let's go to the beach, ___?", o:["shall we","don't we","let we"], a:0, sub:"special",
          why:{pt:"Let's → shall we.", en:"Let's → shall we."}},
-        {q:"I'm right, ___?", o:["aren't I","amn't I","isn't I"], a:0, sub:"special",
+        {q:"I'm right, ___?", o:["aren't I","don't I","isn't I"], a:0, sub:"special",
          why:{pt:"I'm → aren't I.", en:"I'm → aren't I."}},
         {q:"There's a problem, ___?", o:["isn't there","isn't it","is there"], a:0, sub:"special",
          why:{pt:"There is → isn't there.", en:"There is → isn't there."}},

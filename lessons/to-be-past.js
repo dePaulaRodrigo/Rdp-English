@@ -659,8 +659,8 @@ en:`
         {q:"\"O jantar foi caro?\" → ___ expensive?", o:["Was the dinner","Did the dinner was","Did the dinner be"], a:0, sub:"questions",
          why:{pt:"Com o To Be, não se usa DID: was + sujeito.", en:"With To Be, no DID: was + subject."}}
       ]},
-    { id:"dialogue-medium", title:"Dialogue: Monday Morning", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo com was, were, wasn't, weren't ou o To Be no presente. Toque em uma lacuna e escolha a palavra.", en:"Complete the dialogue with was, were, wasn't, weren't or To Be in the present. Tap a blank and choose the word."},
+    { id:"dialogue-medium", rev:1, title:"Dialogue: Monday Morning", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Segunda-feira de manhã, no escritório. Paula pergunta ao colega Marcos sobre o fim de semana dele.", en:"Monday morning at the office. Paula asks her coworker Marcos about his weekend."},
       lines:[
         ["Paula","Hi, Marcos! How [[1]] your weekend?"],
@@ -675,7 +675,23 @@ en:`
         ["Marcos","Oh no! [[14]] you better now?"],
         ["Paula","Yes, thanks. I [[15]] fine today."]
       ],
-      bank:["was","were","wasn't","weren't","am","are","is"],
+      opts:{
+        1:["was","were","did"],
+        2:["was","were","are"],
+        3:["were","was","is"],
+        4:["was","were","did"],
+        5:["wasn't","weren't","didn't"],
+        6:["were","was","is"],
+        7:["were","was","is"],
+        8:["was","were","are"],
+        9:["was","were","are"],
+        10:["were","was","did"],
+        11:["were","was","did"],
+        12:["wasn't","weren't","aren't"],
+        13:["was","were","are"],
+        14:["are","were","is"],
+        15:["am","was","are"]
+      },
       answers:{1:["was"],2:["was"],3:["were"],4:["was"],5:["wasn't"],6:["were"],7:["were"],8:["was"],9:["was"],10:["were"],11:["were"],12:["wasn't"],13:["was"],14:["are"],15:["am"]},
       sub:{1:"questions",2:"was / were",3:"was / were",4:"questions",5:"short answers",6:"there was / were",7:"was / were",8:"was / were",9:"was / were",10:"questions",11:"short answers",12:"negative",13:"was / were",14:"present",15:"present"},
       why:{
@@ -695,8 +711,8 @@ en:`
         14:{pt:"Agora: presente. Com you: are.", en:"Now: present. With you: are."},
         15:{pt:"Hoje: presente. Com I: am.", en:"Today: present. With I: am."}
       }},
-    { id:"dialogue-hard", title:"Dialogue: Grandpa's Hometown", type:"gap", layout:"dialogue",
-      instructions:{pt:"Complete o diálogo. Não há pistas: decida o tempo e a pessoa pelo contexto.", en:"Complete the dialogue. There are no clues: decide the tense and the person from the context."},
+    { id:"dialogue-hard", rev:1, title:"Dialogue: Grandpa's Hometown", type:"gap", layout:"dialogue",
+      instructions:{pt:"Complete o diálogo. Cada lacuna tem suas próprias opções: escolha a certa pelo contexto.", en:"Complete the dialogue. Each blank has its own options: choose the right one from the context."},
       scene:{pt:"Clara, de doze anos, entrevista o avô para um trabalho da escola sobre a infância dos avós.", en:"Clara, twelve, is interviewing her grandfather for a school project about her grandparents' childhood."},
       lines:[
         ["Clara","Grandpa, where [[1]] you born?"],
@@ -712,7 +728,23 @@ en:`
         ["Clara","Ha! And how old [[14]] you when you met Grandma?"],
         ["Grandpa","Twenty. And she [[15]] seventy-five next month!"]
       ],
-      bank:["was","were","wasn't","weren't","will be","is"],
+      opts:{
+        1:["were","was","did"],
+        2:["was","were","am"],
+        3:["was","were","did"],
+        4:["was","were","are"],
+        5:["was","were","had"],
+        6:["was","were","had"],
+        7:["wasn't","weren't","didn't"],
+        8:["was","were","had"],
+        9:["were","was","did"],
+        10:["was","were","are"],
+        11:["was","were","are"],
+        12:["were","was","did"],
+        13:["was","were","are"],
+        14:["were","was","had"],
+        15:["will be","was","were"]
+      },
       answers:{1:["were"],2:["was"],3:["was"],4:["was"],5:["was"],6:["was"],7:["wasn't"],8:["was"],9:["were"],10:["was"],11:["was"],12:["were"],13:["was"],14:["were"],15:["will be"]},
       sub:{1:"be born",2:"be born",3:"questions",4:"was / were",5:"there was / were",6:"there was / were",7:"short answers",8:"there was / were",9:"questions",10:"was / were",11:"was / were",12:"questions",13:"was / were",14:"questions",15:"future"},
       why:{
