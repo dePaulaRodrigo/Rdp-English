@@ -983,7 +983,7 @@ function renderNewCode(){
     <h1 class="gatetitle inl">${t("newCodeTitle")}</h1>
     <p class="muted">${t("newCodeSub")}</p>
     ${codeBox()}
-    <div class="row" data-css="margin-top:16px">
+    <div class="row codeacts" data-css="margin-top:16px">
       ${codeToggleBtn()}
       <button class="btn plain" id="cp">${t("copyCode")}</button>
       <button class="btn" id="go">${t("noted")}</button>
